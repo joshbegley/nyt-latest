@@ -1,3 +1,7 @@
+**Macy’s Thanksgiving Day Parade Hits 100 — Give or Take a Couple of Days**\
+`Severe weather bumped the parade from its usual schedule, but Saturday’s procession went smoothly.`\
+https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html
+
 **Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
 `View the epicenter location and track the aftershocks.`\
 https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html

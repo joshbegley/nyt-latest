@@ -1,3 +1,7 @@
+**Thousands Remain Without Power After Thanksgiving Day Storm**\
+`More than 85,000 customers on the East Coast were without electricity on Saturday, days after the powerful storm toppled trees and power lines.`\
+https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html
+
 **Macy’s Thanksgiving Day Parade Hits 100 — Give or Take a Couple of Days**\
 `Severe weather bumped the parade from its usual schedule, but Saturday’s procession went smoothly.`\
 https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html
@@ -146,13 +150,13 @@ https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strike
 `You’ll want to start by making some demands of your condo board.`\
 https://www.nytimes.com/2026/11/28/realestate/condos-insurance-plumbing-leaks.html
 
-**Paprika Powers This Village in Serbia**\
-`A Serbian town fights for a pepper and a tradition that has colored local life for centuries.`\
-https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
-
 **This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish**\
 `What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?`\
 https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html
+
+**Paprika Powers This Village in Serbia**\
+`A Serbian town fights for a pepper and a tradition that has colored local life for centuries.`\
+https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
 
 **Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’**\
 `He is performing his Grammy-nominated LP, which explores universal human connections, at two shows in Brooklyn.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/arts/television/fiona-shaw-pride-and-prejudic
 **COPD Is the World’s Third Leading Cause of Death. Are Better Treatments Coming?**\
 `Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
 https://www.nytimes.com/2026/11/28/well/copd-treatments.html
-
-**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
-`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
-https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
 
