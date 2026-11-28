@@ -1,3 +1,7 @@
+**Millions of Children Are Losing Food Stamps**\
+`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
+https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
+
 **Sinister New Horror Novels**\
 `Our columnist on terrific new horror fiction.`\
 https://www.nytimes.com/2026/11/28/books/review/new-horror-novels.html

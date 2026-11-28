@@ -94,13 +94,13 @@ https://www.nytimes.com/interactive/2026/11/28/business/gift-guide-impossible-it
 `On “The Interview,” the actor Pedro Pascal discussed his career and how he unconsciously code-switches, depending on his environment.`\
 https://www.nytimes.com/video/podcasts/100000011305387/pedro-pascal-interview-spanglish-code-switch.html
 
-**Why Pedro Pascal Was Once Peter. And Then Alex.**\
-`On “The Interview,” the actor Pedro Pascal talked about why he tried out different names during his childhood and early career.`\
-https://www.nytimes.com/video/podcasts/100000011305386/pedro-pascal-interview-name-change.html
-
 **Pedro Pascal on Being Separated From His Mother as a Baby**\
 `When the actor Pedro Pascal was a baby, his parents went into hiding in Chile to escape possible arrest during the repressive Augusto Pinochet regime. He discussed how that experience has come up in his therapy sessions on “The Interview.”`\
 https://www.nytimes.com/video/podcasts/100000011305375/pedro-pascal-interview-mother.html
+
+**Why Pedro Pascal Was Once Peter. And Then Alex.**\
+`On “The Interview,” the actor Pedro Pascal talked about why he tried out different names during his childhood and early career.`\
+https://www.nytimes.com/video/podcasts/100000011305386/pedro-pascal-interview-name-change.html
 
 **Pedro Pascal on His Family’s Narrow Escape in Chile**\
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
@@ -166,13 +166,13 @@ https://www.nytimes.com/2026/11/28/arts/television/fiona-shaw-pride-and-prejudic
 `Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
 https://www.nytimes.com/2026/11/28/well/copd-treatments.html
 
-**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
-`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
-https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
-
 **A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
 `The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
 https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
+
+**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
+`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
+https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
 
 **Matching Book Recommendations to Your Mood**\
 `MJ Franklin of The New York Times Book Review recommends books to match your mood.`\
