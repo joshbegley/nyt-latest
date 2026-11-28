@@ -78,7 +78,7 @@ https://www.nytimes.com/2026/11/28/crosswords/strands-sidekick-1001.html
 `Scroll down for hints and conversation about the puzzle for Sunday, Nov. 29, 2026.`\
 https://www.nytimes.com/2026/11/28/crosswords/connections-companion-1267.html
 
-**Live Updates: Macy’s Thanksgiving Parade Steps Off After 2-Day Delay**\
+**Live Updates: After Delay, Macy’s Parade Finally Floats Down Sixth Avenue**\
 `Spectators crammed the sidewalks along the parade route as the 100th procession got underway. The city’s decision to postpone the parade because of a storm disrupted the plans of many fans and performers.`\
 https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-parade
 
@@ -94,25 +94,25 @@ https://www.nytimes.com/interactive/2026/11/28/business/gift-guide-impossible-it
 `On “The Interview,” the actor Pedro Pascal discussed his career and how he unconsciously code-switches, depending on his environment.`\
 https://www.nytimes.com/video/podcasts/100000011305387/pedro-pascal-interview-spanglish-code-switch.html
 
-**Why Pedro Pascal Was Once Peter. And Then Alex.**\
-`On “The Interview,” the actor Pedro Pascal talked about why he tried out different names during his childhood and early career.`\
-https://www.nytimes.com/video/podcasts/100000011305386/pedro-pascal-interview-name-change.html
-
 **Pedro Pascal on Being Separated From His Mother as a Baby**\
 `When the actor Pedro Pascal was a baby, his parents went into hiding in Chile to escape possible arrest during the repressive Augusto Pinochet regime. He discussed how that experience has come up in his therapy sessions on “The Interview.”`\
 https://www.nytimes.com/video/podcasts/100000011305375/pedro-pascal-interview-mother.html
+
+**Why Pedro Pascal Was Once Peter. And Then Alex.**\
+`On “The Interview,” the actor Pedro Pascal talked about why he tried out different names during his childhood and early career.`\
+https://www.nytimes.com/video/podcasts/100000011305386/pedro-pascal-interview-name-change.html
 
 **Pedro Pascal on His Family’s Narrow Escape in Chile**\
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
 https://www.nytimes.com/video/podcasts/100000011305369/pedro-pascal-interview-family-chile.html
 
+**Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps**\
+`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
+https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
+
 **Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
 `At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
 https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
-
-**Millions of Children Are Losing Food Stamps**\
-`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
-https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
 
 **Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
 `A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
@@ -166,13 +166,13 @@ https://www.nytimes.com/2026/11/28/arts/television/fiona-shaw-pride-and-prejudic
 `Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
 https://www.nytimes.com/2026/11/28/well/copd-treatments.html
 
-**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
-`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
-https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
-
 **A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
 `The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
 https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
+
+**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
+`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
+https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
 
 **Matching Book Recommendations to Your Mood**\
 `MJ Franklin of The New York Times Book Review recommends books to match your mood.`\
