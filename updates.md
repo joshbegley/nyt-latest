@@ -1,3 +1,7 @@
+**Travelers Pack Caution and Patience as They Head to Airports**\
+`On one of the busiest travel weekends of the year, passengers say they are approaching flights with wary optimism after a series of aviation problems.`\
+https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html
+
 **Approaching the Green**\
 `Derrick Niederman gets us all to play through.`\
 https://www.nytimes.com/2026/11/28/crosswords/daily-puzzle-2026-11-29.html
