@@ -1,6 +1,6 @@
 **Map: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
 `View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/11/28/world/earthquake-los-angeles.html
+https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html
 
 **Medical Charity Says Israeli Strike Kills Two Workers at Gaza Clinic**\
 `Doctors Without Borders said an Israeli attack on a medical facility in Gaza killed two of its workers. Israel said it had conducted a targeted strike on Friday that killed two Hamas operatives working as guards.`\

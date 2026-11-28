@@ -1,4 +1,8 @@
-**Map: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
+**Earthquake of Nearly 5.0 Magnitude Strikes Offshore Near Los Angeles**\
+`The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.`\
+https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
+
+**Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
 **Matching Book Recommendations to Your Mood**\
 `MJ Franklin of The New York Times Book Review recommends books to match your mood.`\
 https://www.nytimes.com/video/books/100000011223791/matching-book-recommendations-to-your-mood.html
-
-**How Michael McDowell’s “Blackwater” Brought Alabama to France. Sort of.**\
-`“Blackwater,” by Michael McDowell, has become an unexpected sensation on the continent. But hardly anyone in southern Alabama, where he grew up, had a clue.`\
-https://www.nytimes.com/2026/11/28/books/michael-mcdowell-blackwater-perdido-alabama.html
 
