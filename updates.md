@@ -1,3 +1,11 @@
+**Earthquake of Nearly 5.0 Magnitude Strikes Offshore Near Los Angeles**\
+`The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.`\
+https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
+
+**Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html
+
 **Map: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html
