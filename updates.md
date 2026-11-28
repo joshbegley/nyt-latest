@@ -1,3 +1,15 @@
+**Black Friday Shoppers Spend Big on Tech Despite Tight Budgets**\
+`Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.`\
+https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html
+
+**Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)**\
+`Severe weather bumped the parade from its usual schedule, but Saturday’s procession went smoothly.`\
+https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html
+
+**EPA Sees No Elevated Lead in Water After Iowa Detonation, but Key Data Is Still to Come**\
+`The agency’s early tests showed no rise in lead levels in drinking water sources outside the plume. Results from soil, dust and the detonation site are pending.`\
+https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html
+
 **Thousands Remain Without Power After Thanksgiving Day Storm**\
 `More than 85,000 customers on the East Coast were without electricity on Saturday, days after the powerful storm toppled trees and power lines.`\
 https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html

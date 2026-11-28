@@ -1,8 +1,12 @@
+**Black Friday Shoppers Spend Big on Tech Despite Tight Budgets**\
+`Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.`\
+https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html
+
 **Thousands Remain Without Power After Thanksgiving Day Storm**\
 `More than 85,000 customers on the East Coast were without electricity on Saturday, days after the powerful storm toppled trees and power lines.`\
 https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html
 
-**Macy’s Thanksgiving Day Parade Hits 100 — Give or Take a Couple of Days**\
+**Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)**\
 `Severe weather bumped the parade from its usual schedule, but Saturday’s procession went smoothly.`\
 https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html
 
@@ -22,7 +26,7 @@ https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html
 `Doctors Without Borders said an Israeli attack on a medical facility in Gaza killed two of its workers. Israel said it had conducted a targeted strike on Friday that killed two Hamas operatives working as guards.`\
 https://www.nytimes.com/video/world/middleeast/100000011312619/israel-strike-gaza-clinic-hamas-guards.html
 
-**E.P.A. Sees No Elevated Lead in Water After Iowa Blast, but Key Data Is Still to Come**\
+**EPA Sees No Elevated Lead in Water After Iowa Detonation, but Key Data Is Still to Come**\
 `The agency’s early tests showed no rise in lead levels in drinking water sources outside the plume. Results from soil, dust and the detonation site are pending.`\
 https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html
 
@@ -150,13 +154,13 @@ https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strike
 `You’ll want to start by making some demands of your condo board.`\
 https://www.nytimes.com/2026/11/28/realestate/condos-insurance-plumbing-leaks.html
 
-**This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish**\
-`What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?`\
-https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html
-
 **Paprika Powers This Village in Serbia**\
 `A Serbian town fights for a pepper and a tradition that has colored local life for centuries.`\
 https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
+
+**This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish**\
+`What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?`\
+https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html
 
 **Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’**\
 `He is performing his Grammy-nominated LP, which explores universal human connections, at two shows in Brooklyn.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html
 **Where Fiona Shaw Finds ‘Unmatchable and Seemingly Simple Joy’**\
 `A star of the latest “Sense and Sensibility” adaptation, the veteran stage actress loves yoga, growing tomatoes and sitting around with friends.`\
 https://www.nytimes.com/2026/11/28/arts/television/fiona-shaw-pride-and-prejudice.html
-
-**COPD Is the World’s Third Leading Cause of Death. Are Better Treatments Coming?**\
-`Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
-https://www.nytimes.com/2026/11/28/well/copd-treatments.html
 
