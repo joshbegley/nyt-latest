@@ -1,3 +1,7 @@
+**Sinister New Horror Novels**\
+`Our columnist on terrific new horror fiction.`\
+https://www.nytimes.com/2026/11/28/books/review/new-horror-novels.html
+
 **What Is Chopped Garlic? Minced Garlic? Grated Garlic?**\
 `I explain the difference (and what to look for) and share Ali Slagle’s easy-peasy lemony pasta (to put that garlic to good use).`\
 https://www.nytimes.com/2026/11/28/dining/what-is-chopped-garlic-minced-garlic-grated-garlic.html
@@ -158,17 +162,17 @@ https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html
 `A star of the latest “Sense and Sensibility” adaptation, the veteran stage actress loves yoga, growing tomatoes and sitting around with friends.`\
 https://www.nytimes.com/2026/11/28/arts/television/fiona-shaw-pride-and-prejudice.html
 
-**It’s the World’s Third Leading Cause of Death. Are Better Treatments Coming?**\
+**COPD Is the World’s Third Leading Cause of Death. Are Better Treatments Coming?**\
 `Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
 https://www.nytimes.com/2026/11/28/well/copd-treatments.html
-
-**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
-`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
-https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
 
 **A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
 `The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
 https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
+
+**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
+`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
+https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
 
 **Matching Book Recommendations to Your Mood**\
 `MJ Franklin of The New York Times Book Review recommends books to match your mood.`\
@@ -184,13 +188,9 @@ https://www.nytimes.com/2026/11/28/us/texas-water-town.html
 
 **Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror**\
 `Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.`\
-https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html
+https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html
 
 **5 Minutes That Will Make You Love Andrew Lloyd Webber**\
 `Fans including John Legend, Donny Osmond, André De Shields and Emily Saliers of the Indigo Girls explain what makes the composer of “Cats” Broadway’s biggest hitmaker.`\
 https://www.nytimes.com/2026/11/28/theater/andrew-lloyd-webber-cats.html
-
-**Listen to James Earl Jones, the Greatest Voice Ever to Perform Othello**\
-`It took James Earl Jones a lifetime of performing this complex role to come to a “full comprehension of the man.”`\
-https://www.nytimes.com/2026/11/28/theater/othello-james-earl-jones.html
 

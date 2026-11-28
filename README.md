@@ -106,13 +106,13 @@ https://www.nytimes.com/video/podcasts/100000011305375/pedro-pascal-interview-mo
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
 https://www.nytimes.com/video/podcasts/100000011305369/pedro-pascal-interview-family-chile.html
 
-**Millions of Children Are Losing Food Stamps**\
-`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
-https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html
-
 **Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
 `At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
 https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
+
+**Millions of Children Are Losing Food Stamps**\
+`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
+https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
 
 **Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
 `A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
@@ -166,13 +166,13 @@ https://www.nytimes.com/2026/11/28/arts/television/fiona-shaw-pride-and-prejudic
 `Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
 https://www.nytimes.com/2026/11/28/well/copd-treatments.html
 
-**A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
-`The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
-https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
-
 **Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
 `Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
 https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
+
+**A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
+`The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
+https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
 
 **Matching Book Recommendations to Your Mood**\
 `MJ Franklin of The New York Times Book Review recommends books to match your mood.`\

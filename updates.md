@@ -1,3 +1,15 @@
+**Sinister New Horror Novels**\
+`Our columnist on terrific new horror fiction.`\
+https://www.nytimes.com/2026/11/28/books/review/new-horror-novels.html
+
+**COPD Is the World’s Third Leading Cause of Death. Are Better Treatments Coming?**\
+`Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
+https://www.nytimes.com/2026/11/28/well/copd-treatments.html
+
+**Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror**\
+`Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.`\
+https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html
+
 **What Is Chopped Garlic? Minced Garlic? Grated Garlic?**\
 `I explain the difference (and what to look for) and share Ali Slagle’s easy-peasy lemony pasta (to put that garlic to good use).`\
 https://www.nytimes.com/2026/11/28/dining/what-is-chopped-garlic-minced-garlic-grated-garlic.html
