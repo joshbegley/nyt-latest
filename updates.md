@@ -1,3 +1,7 @@
+**What Is Chopped Garlic? Minced Garlic? Grated Garlic?**\
+`I explain the difference (and what to look for) and share Ali Slagle’s easy-peasy lemony pasta (to put that garlic to good use).`\
+https://www.nytimes.com/2026/11/28/dining/what-is-chopped-garlic-minced-garlic-grated-garlic.html
+
 **A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
 `The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
 https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html

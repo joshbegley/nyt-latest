@@ -1,3 +1,7 @@
+**What Is Chopped Garlic? Minced Garlic? Grated Garlic?**\
+`I explain the difference (and what to look for) and share Ali Slagle’s easy-peasy lemony pasta (to put that garlic to good use).`\
+https://www.nytimes.com/2026/11/28/dining/what-is-chopped-garlic-minced-garlic-grated-garlic.html
+
 **The Show Goes On for an Indiana High School Band in Macy’s Parade**\
 `The Concord Marching Minutemen took a bus to New York City from Elkhart, Indiana. They weren’t leaving until they got to play the Macy’s parade.`\
 https://www.nytimes.com/2026/11/28/nyregion/indiana-high-school-band-macys-parade.html
@@ -98,13 +102,13 @@ https://www.nytimes.com/video/podcasts/100000011305375/pedro-pascal-interview-mo
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
 https://www.nytimes.com/video/podcasts/100000011305369/pedro-pascal-interview-family-chile.html
 
-**Millions of Children Are Losing Food Stamps**\
-`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
-https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html
-
 **Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
 `At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
 https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
+
+**Millions of Children Are Losing Food Stamps**\
+`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
+https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html
 
 **Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
 `A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/theater/andrew-lloyd-webber-cats.html
 **Listen to James Earl Jones, the Greatest Voice Ever to Perform Othello**\
 `It took James Earl Jones a lifetime of performing this complex role to come to a “full comprehension of the man.”`\
 https://www.nytimes.com/2026/11/28/theater/othello-james-earl-jones.html
-
-**A Big Bookstore Arrives Near a Shop on the Corner. This Isn’t a Movie.**\
-`In a scenario straight out of “You’ve Got Mail,” a Barnes & Noble opened across from an indie bookstore. Some readers are rejoicing.`\
-https://www.nytimes.com/2026/11/28/nyregion/small-bookstore-barnes-and-noble.html
 
