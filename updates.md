@@ -1,5 +1,9 @@
 **Live Updates: After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue**\
 `Spectators crammed the sidewalks along the parade route as balloons, floats and bands went by. The city’s decision to postpone the parade because of a storm disrupted many plans.`\
+https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-day-parade
+
+**Live Updates: After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue**\
+`Spectators crammed the sidewalks along the parade route as balloons, floats and bands went by. The city’s decision to postpone the parade because of a storm disrupted many plans.`\
 https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-parade
 
 **Live Updates: After Delay, Macy’s Parade Finally Floats Down Sixth Avenue**\
