@@ -1,3 +1,7 @@
+**A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
+`The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
+https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
+
 **The Show Goes On for an Indiana High School Band in Macy’s Parade**\
 `The Concord Marching Minutemen took a bus to New York City from Elkhart, Indiana. They weren’t leaving until they got to play the Macy’s parade.`\
 https://www.nytimes.com/2026/11/28/nyregion/indiana-high-school-band-macys-parade.html
