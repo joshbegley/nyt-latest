@@ -54,8 +54,8 @@ https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html
 `As Rodrigo Duterte faces trial, Trump is attacking the court that offers his victims a rare chance at justice.`\
 https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html
 
-**I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.**\
-`The SS guards weren’t monsters. They were human. That’s worse.`\
+**My Experiences at Auschwitz Were Inhuman. My Captors Were All Too Human.**\
+`A new play shows the leisure time of my captors at Auschwitz.`\
 https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html
 
 **Don’t Buy the A.I. Bubble Talk. This Is How Markets Should Work.**\
