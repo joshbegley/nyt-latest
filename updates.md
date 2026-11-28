@@ -1,3 +1,11 @@
+**My Experiences at Auschwitz Were Inhuman. My Captors Were All Too Human.**\
+`A new play shows the leisure time of my captors at Auschwitz.`\
+https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html
+
+**Don’t Buy the A.I. Bubble Talk. This Is How Markets Should Work.**\
+`The boom will waste billions in investments. It’s messy, but still the best way to nurture new tech companies.`\
+https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html
+
 **Crowds Gather at Macy’s Thanksgiving Day Parade After Weather Delay**\
 `The 100th Macy’s Thanksgiving Day Parade took place on Saturday after a two-day weather delay. As a result of the postponement, it was the first time the parade was held on a day other than Thanksgiving.`\
 https://www.nytimes.com/video/us/100000011312725/macys-thanksgiving-day-parade.html
