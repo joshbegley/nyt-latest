@@ -1,3 +1,7 @@
+**After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue**\
+`Spectators crammed the sidewalks along the parade route as balloons, floats and bands went by. The city’s decision to postpone the parade because of a storm disrupted many plans.`\
+https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-day-parade
+
 **E.P.A. Sees No Elevated Lead in Water After Iowa Blast, but Key Data Is Still to Come**\
 `The agency’s early tests showed no rise in lead levels in drinking water sources outside the plume. Results from soil, dust and the detonation site are pending.`\
 https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html
