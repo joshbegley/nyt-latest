@@ -1,3 +1,7 @@
+**Approaching the Green**\
+`Derrick Niederman gets us all to play through.`\
+https://www.nytimes.com/2026/11/28/crosswords/daily-puzzle-2026-11-29.html
+
 **Netanyahu, Under Pressure, Offers Rival Lead in Unity Government**\
 `Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.`\
 https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html
@@ -142,13 +146,13 @@ https://www.nytimes.com/video/podcasts/100000011305386/pedro-pascal-interview-na
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
 https://www.nytimes.com/video/podcasts/100000011305369/pedro-pascal-interview-family-chile.html
 
-**Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps**\
-`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
-https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
-
 **Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
 `At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
 https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
+
+**Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps**\
+`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
+https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
 
 **Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
 `A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/style/social-media-privacy-luxury-eroticism.h
 **Can This ‘Jungle Book’ Define a New Era at Britain’s National Theater?**\
 `About 18 months into her tenure, the artistic director Indhu Rubasingham is betting on a contemporary, puppet-driven take on Rudyard Kipling’s classic to showcase her vision.`\
 https://www.nytimes.com/2026/11/28/theater/jungle-book-national-theatre-indhu-rubasingham.html
-
-**A.I. Has Upended Math. Is Physics Next?**\
-`The need to test theories in the world will limit what the technology can do on its own. But physicists say it’s becoming increasingly skilled — and useful.`\
-https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html
 

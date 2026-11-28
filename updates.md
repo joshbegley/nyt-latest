@@ -1,3 +1,7 @@
+**Approaching the Green**\
+`Derrick Niederman gets us all to play through.`\
+https://www.nytimes.com/2026/11/28/crosswords/daily-puzzle-2026-11-29.html
+
 **Netanyahu, Under Pressure, Offers Rival Lead in Unity Government**\
 `Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.`\
 https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html
