@@ -1,3 +1,7 @@
+**Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says**\
+`The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.`\
+https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html
+
 **My Six Months With Saddam Hussein**\
 `As the Iraqi dictator’s chief F.B.I. interrogator, I learned how much pre-Iraq war profilers got wrong about him.`\
 https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/pageoneplus/quote-of-the-day-war-is-exacting-
 **Trump’s Embrace of Xi and Huang Stuns China Critics in Washington**\
 `Warnings from hard-liners have grown more urgent amid what some call a winner-take-all race for A.I. dominance.`\
 https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html
-
-**Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?**\
-`Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.`\
-https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html
 

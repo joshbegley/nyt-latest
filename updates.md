@@ -1,3 +1,7 @@
+**Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says**\
+`The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.`\
+https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html
+
 **Live Updates: Macy’s Thanksgiving Parade Steps Off After 2-Day Delay**\
 `Spectators crammed the sidewalks along the parade route as the 100th procession got underway. The city’s decision to postpone the parade because of a storm disrupted the plans of many fans and performers.`\
 https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-parade
