@@ -102,13 +102,13 @@ https://www.nytimes.com/video/podcasts/100000011305375/pedro-pascal-interview-mo
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
 https://www.nytimes.com/video/podcasts/100000011305369/pedro-pascal-interview-family-chile.html
 
-**Millions of Children Are Losing Food Stamps**\
-`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
-https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html
-
 **Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
 `At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
 https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
+
+**Millions of Children Are Losing Food Stamps**\
+`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
+https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html
 
 **Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
 `A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
@@ -118,13 +118,13 @@ https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strike
 `You’ll want to start by making some demands of your condo board.`\
 https://www.nytimes.com/2026/11/28/realestate/condos-insurance-plumbing-leaks.html
 
-**This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish**\
-`What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?`\
-https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html
-
 **Paprika Powers This Village in Serbia**\
 `A Serbian town fights for a pepper and a tradition that has colored local life for centuries.`\
 https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
+
+**This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish**\
+`What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?`\
+https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html
 
 **Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’**\
 `He is performing his Grammy-nominated LP, which explores universal human connections, at two shows in Brooklyn.`\
@@ -184,7 +184,7 @@ https://www.nytimes.com/2026/11/28/us/texas-water-town.html
 
 **Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror**\
 `Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.`\
-https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html
+https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html
 
 **5 Minutes That Will Make You Love Andrew Lloyd Webber**\
 `Fans including John Legend, Donny Osmond, André De Shields and Emily Saliers of the Indigo Girls explain what makes the composer of “Cats” Broadway’s biggest hitmaker.`\
