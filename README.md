@@ -1,4 +1,4 @@
-**Map: 5.0-Magnitude Earthquake Strikes Offshore Mear Los Angeles**\
+**Map: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/28/world/earthquake-los-angeles.html
 

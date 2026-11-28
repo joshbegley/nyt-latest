@@ -1,5 +1,9 @@
+**Map: 5.0-Magnitude Earthquake Strikes Offshore Mear Los Angeles**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/11/28/world/earthquake-los-angeles.html
+
 **Medical Charity Says Israeli Strike Kills Two Workers at Gaza Clinic**\
-`Doctors Without Borders, the aid group, said an Israeli attack on a medical facility in Gaza killed two of its workers. Israel said it had conducted a targeted strike on Friday that killed two Hamas operatives working as security guards at the clinic.`\
+`Doctors Without Borders said an Israeli attack on a medical facility in Gaza killed two of its workers. Israel said it had conducted a targeted strike on Friday that killed two Hamas operatives working as guards.`\
 https://www.nytimes.com/video/world/middleeast/100000011312619/israel-strike-gaza-clinic-hamas-guards.html
 
 **E.P.A. Sees No Elevated Lead in Water After Iowa Blast, but Key Data Is Still to Come**\
@@ -31,7 +35,7 @@ https://www.nytimes.com/2026/11/28/dining/cookie-week-is-almost-upon-us.html
 https://www.nytimes.com/2026/11/28/dining/where-to-eat-your-questions-answered.html
 
 **Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says**\
-`The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.`\
+`The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.`\
 https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html
 
 **I Interrogated Saddam Hussein. This Is What We Got Wrong.**\
@@ -174,13 +178,13 @@ https://www.nytimes.com/2026/11/28/arts/television/fiona-shaw-pride-and-prejudic
 `Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
 https://www.nytimes.com/2026/11/28/well/copd-treatments.html
 
-**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
-`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
-https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
-
 **A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
 `The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
 https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
+
+**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
+`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
+https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
 
 **Matching Book Recommendations to Your Mood**\
 `MJ Franklin of The New York Times Book Review recommends books to match your mood.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/books/100000011223791/matching-book-recommendation
 **How Michael McDowell’s “Blackwater” Brought Alabama to France. Sort of.**\
 `“Blackwater,” by Michael McDowell, has become an unexpected sensation on the continent. But hardly anyone in southern Alabama, where he grew up, had a clue.`\
 https://www.nytimes.com/2026/11/28/books/michael-mcdowell-blackwater-perdido-alabama.html
-
-**How One Woman’s Quest for Clean Water Shook Up Trinidad, Texas**\
-`An arrest over a Facebook post was followed by investigations, resignations and the disbanding of the city’s police force.`\
-https://www.nytimes.com/2026/11/28/us/texas-water-town.html
 
