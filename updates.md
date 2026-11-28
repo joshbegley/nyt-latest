@@ -1,3 +1,7 @@
+**Thousands Remain Without Power After Thanksgiving Day Storm**\
+`More than 85,000 customers on the East Coast were without electricity on Saturday, days after the powerful storm toppled trees and power lines.`\
+https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html
+
 **Macy’s Thanksgiving Day Parade Hits 100 — Give or Take a Couple of Days**\
 `Severe weather bumped the parade from its usual schedule, but Saturday’s procession went smoothly.`\
 https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html
