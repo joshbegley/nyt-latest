@@ -1,4 +1,4 @@
-**Map: 5.0-Magnitude Earthquake Strikes Offshore Mear Los Angeles**\
+**Map: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/28/world/earthquake-los-angeles.html
 
@@ -178,13 +178,13 @@ https://www.nytimes.com/2026/11/28/arts/television/fiona-shaw-pride-and-prejudic
 `Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
 https://www.nytimes.com/2026/11/28/well/copd-treatments.html
 
-**A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
-`The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
-https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
-
 **Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
 `Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
 https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
+
+**A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
+`The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
+https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
 
 **Matching Book Recommendations to Your Mood**\
 `MJ Franklin of The New York Times Book Review recommends books to match your mood.`\
