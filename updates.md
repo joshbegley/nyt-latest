@@ -1,3 +1,7 @@
+**Medical Charity Says Israeli Strike Kills Two Workers at Gaza Clinic**\
+`Doctors Without Borders, the aid group, said an Israeli attack on a medical facility in Gaza killed two of its workers. Israel said it had conducted a targeted strike on Friday that killed two Hamas operatives working as security guards at the clinic.`\
+https://www.nytimes.com/video/world/middleeast/100000011312619/israel-strike-gaza-clinic-hamas-guards.html
+
 **After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue**\
 `Spectators crammed the sidewalks along the parade route as balloons, floats and bands went by. The city’s decision to postpone the parade because of a storm disrupted many plans.`\
 https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-day-parade

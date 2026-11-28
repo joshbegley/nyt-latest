@@ -1,3 +1,7 @@
+**Medical Charity Says Israeli Strike Kills Two Workers at Gaza Clinic**\
+`Doctors Without Borders, the aid group, said an Israeli attack on a medical facility in Gaza killed two of its workers. Israel said it had conducted a targeted strike on Friday that killed two Hamas operatives working as security guards at the clinic.`\
+https://www.nytimes.com/video/world/middleeast/100000011312619/israel-strike-gaza-clinic-hamas-guards.html
+
 **E.P.A. Sees No Elevated Lead in Water After Iowa Blast, but Key Data Is Still to Come**\
 `The agency’s early tests showed no rise in lead levels in drinking water sources outside the plume. Results from soil, dust and the detonation site are pending.`\
 https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/books/michael-mcdowell-blackwater-perdido-ala
 **How One Woman’s Quest for Clean Water Shook Up Trinidad, Texas**\
 `An arrest over a Facebook post was followed by investigations, resignations and the disbanding of the city’s police force.`\
 https://www.nytimes.com/2026/11/28/us/texas-water-town.html
-
-**Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror**\
-`Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.`\
-https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html
 
