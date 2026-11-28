@@ -1,3 +1,11 @@
+**Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles**\
+`The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.`\
+https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
+
+**The Show Goes On for an Indiana High School Band in Macy’s Parade**\
+`The Concord Marching Minutemen took a bus to New York City from Elkhart, Ind. They weren’t leaving until they got to play the Macy’s parade.`\
+https://www.nytimes.com/2026/11/28/nyregion/indiana-high-school-band-macys-parade.html
+
 **Earthquake of Nearly 5.0 Magnitude Strikes Offshore Near Los Angeles**\
 `The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.`\
 https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
