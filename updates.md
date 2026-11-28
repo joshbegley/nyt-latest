@@ -1,3 +1,7 @@
+**Crowds Gather at Macy’s Thanksgiving Day Parade After Weather Delay**\
+`The 100th Macy’s Thanksgiving Day Parade took place on Saturday after a two-day weather delay. As a result of the postponement, it was the first time the parade was held on a day other than Thanksgiving.`\
+https://www.nytimes.com/video/us/100000011312725/macys-thanksgiving-day-parade.html
+
 **Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles**\
 `The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.`\
 https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
