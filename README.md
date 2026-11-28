@@ -1,3 +1,7 @@
+**Sinister New Horror Novels**\
+`Our columnist on terrific new horror fiction.`\
+https://www.nytimes.com/2026/11/28/books/review/new-horror-novels.html
+
 **What Is Chopped Garlic? Minced Garlic? Grated Garlic?**\
 `I explain the difference (and what to look for) and share Ali Slagle’s easy-peasy lemony pasta (to put that garlic to good use).`\
 https://www.nytimes.com/2026/11/28/dining/what-is-chopped-garlic-minced-garlic-grated-garlic.html
@@ -102,13 +106,13 @@ https://www.nytimes.com/video/podcasts/100000011305375/pedro-pascal-interview-mo
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
 https://www.nytimes.com/video/podcasts/100000011305369/pedro-pascal-interview-family-chile.html
 
-**Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
-`At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
-https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
-
 **Millions of Children Are Losing Food Stamps**\
 `Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
 https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html
+
+**Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
+`At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
+https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
 
 **Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
 `A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
@@ -118,13 +122,13 @@ https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strike
 `You’ll want to start by making some demands of your condo board.`\
 https://www.nytimes.com/2026/11/28/realestate/condos-insurance-plumbing-leaks.html
 
-**Paprika Powers This Village in Serbia**\
-`A Serbian town fights for a pepper and a tradition that has colored local life for centuries.`\
-https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
-
 **This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish**\
 `What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?`\
 https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html
+
+**Paprika Powers This Village in Serbia**\
+`A Serbian town fights for a pepper and a tradition that has colored local life for centuries.`\
+https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
 
 **Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’**\
 `He is performing his Grammy-nominated LP, which explores universal human connections, at two shows in Brooklyn.`\
@@ -158,17 +162,17 @@ https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html
 `A star of the latest “Sense and Sensibility” adaptation, the veteran stage actress loves yoga, growing tomatoes and sitting around with friends.`\
 https://www.nytimes.com/2026/11/28/arts/television/fiona-shaw-pride-and-prejudice.html
 
-**It’s the World’s Third Leading Cause of Death. Are Better Treatments Coming?**\
+**COPD Is the World’s Third Leading Cause of Death. Are Better Treatments Coming?**\
 `Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.`\
 https://www.nytimes.com/2026/11/28/well/copd-treatments.html
-
-**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
-`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
-https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
 
 **A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
 `The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
 https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
+
+**Canada’s Arctic Reservists Know the Land. Fewer Young People Do.**\
+`Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.`\
+https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html
 
 **Matching Book Recommendations to Your Mood**\
 `MJ Franklin of The New York Times Book Review recommends books to match your mood.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivo
 **5 Minutes That Will Make You Love Andrew Lloyd Webber**\
 `Fans including John Legend, Donny Osmond, André De Shields and Emily Saliers of the Indigo Girls explain what makes the composer of “Cats” Broadway’s biggest hitmaker.`\
 https://www.nytimes.com/2026/11/28/theater/andrew-lloyd-webber-cats.html
-
-**Listen to James Earl Jones, the Greatest Voice Ever to Perform Othello**\
-`It took James Earl Jones a lifetime of performing this complex role to come to a “full comprehension of the man.”`\
-https://www.nytimes.com/2026/11/28/theater/othello-james-earl-jones.html
 
