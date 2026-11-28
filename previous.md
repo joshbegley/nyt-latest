@@ -1,3 +1,7 @@
+**E.P.A. Sees No Elevated Lead in Water After Iowa Blast, but Key Data Is Still to Come**\
+`The agency’s early tests showed no rise in lead levels in drinking water sources outside the plume. Results from soil, dust and the detonation site are pending.`\
+https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html
+
 **Sinister New Horror Novels**\
 `Our columnist on terrific new horror fiction.`\
 https://www.nytimes.com/2026/11/28/books/review/new-horror-novels.html
@@ -106,13 +110,13 @@ https://www.nytimes.com/video/podcasts/100000011305386/pedro-pascal-interview-na
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
 https://www.nytimes.com/video/podcasts/100000011305369/pedro-pascal-interview-family-chile.html
 
-**Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
-`At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
-https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
-
 **Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps**\
 `Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
 https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
+
+**Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
+`At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
+https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
 
 **Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
 `A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/us/texas-water-town.html
 **Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror**\
 `Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.`\
 https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html
-
-**5 Minutes That Will Make You Love Andrew Lloyd Webber**\
-`Fans including John Legend, Donny Osmond, André De Shields and Emily Saliers of the Indigo Girls explain what makes the composer of “Cats” Broadway’s biggest hitmaker.`\
-https://www.nytimes.com/2026/11/28/theater/andrew-lloyd-webber-cats.html
 
