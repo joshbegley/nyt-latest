@@ -106,13 +106,13 @@ https://www.nytimes.com/video/podcasts/100000011305386/pedro-pascal-interview-na
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
 https://www.nytimes.com/video/podcasts/100000011305369/pedro-pascal-interview-family-chile.html
 
-**Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
-`At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
-https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
-
 **Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps**\
 `Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
 https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
+
+**Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
+`At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
+https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
 
 **Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
 `A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
