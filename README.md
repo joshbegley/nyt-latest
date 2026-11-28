@@ -1,3 +1,7 @@
+**Crowds Gather at Macy’s Thanksgiving Day Parade After Weather Delay**\
+`The 100th Macy’s Thanksgiving Day Parade took place on Saturday after a two-day weather delay. As a result of the postponement, it was the first time the parade was held on a day other than Thanksgiving.`\
+https://www.nytimes.com/video/us/100000011312725/macys-thanksgiving-day-parade.html
+
 **Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles**\
 `The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.`\
 https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-mil
 **A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It**\
 `The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.`\
 https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html
-
-**Matching Book Recommendations to Your Mood**\
-`MJ Franklin of The New York Times Book Review recommends books to match your mood.`\
-https://www.nytimes.com/video/books/100000011223791/matching-book-recommendations-to-your-mood.html
 
