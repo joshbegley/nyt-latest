@@ -1,3 +1,7 @@
+**Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
+`View the epicenter location and track the aftershocks.`\
+https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html
+
 **My Experiences at Auschwitz Were Inhuman. My Captors Were All Too Human.**\
 `A new play shows the leisure time of my captors at Auschwitz.`\
 https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html

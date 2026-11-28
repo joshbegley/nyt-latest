@@ -7,7 +7,7 @@ https://www.nytimes.com/video/us/100000011312725/macys-thanksgiving-day-parade.h
 https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
 
 **Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
-`View the location of the quake’s epicenter and shake area.`\
+`View the epicenter location and track the aftershocks.`\
 https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html
 
 **Medical Charity Says Israeli Strike Kills Two Workers at Gaza Clinic**\
