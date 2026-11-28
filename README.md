@@ -58,7 +58,7 @@ https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html
 `The SS guards weren’t monsters. They were human. That’s worse.`\
 https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html
 
-**Wasting Money Is Exactly What A.I. Companies Should Be Doing**\
+**Don’t Buy the A.I. Bubble Talk. This Is How Markets Should Work.**\
 `The boom will waste billions in investments. It’s messy, but still the best way to nurture new tech companies.`\
 https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html
 
@@ -142,13 +142,13 @@ https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strike
 `You’ll want to start by making some demands of your condo board.`\
 https://www.nytimes.com/2026/11/28/realestate/condos-insurance-plumbing-leaks.html
 
-**Paprika Powers This Village in Serbia**\
-`A Serbian town fights for a pepper and a tradition that has colored local life for centuries.`\
-https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
-
 **This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish**\
 `What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?`\
 https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html
+
+**Paprika Powers This Village in Serbia**\
+`A Serbian town fights for a pepper and a tradition that has colored local life for centuries.`\
+https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
 
 **Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’**\
 `He is performing his Grammy-nominated LP, which explores universal human connections, at two shows in Brooklyn.`\
