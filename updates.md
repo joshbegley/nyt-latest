@@ -1,3 +1,11 @@
+**The Show Goes On for an Indiana High School Band in Macy’s Parade**\
+`The Concord Marching Minutemen took a bus to New York City from Elkhart, Indiana. They weren’t leaving until they got to play the Macy’s parade.`\
+https://www.nytimes.com/2026/11/28/nyregion/indiana-high-school-band-macys-parade.html
+
+**I Interrogated Saddam Hussein. This Is What We Got Wrong.**\
+`As the Iraqi dictator’s chief F.B.I. interrogator, I learned how much pre-Iraq war profilers got wrong about him.`\
+https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html
+
 **A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election**\
 `The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.`\
 https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html
