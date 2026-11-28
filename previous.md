@@ -50,8 +50,8 @@ https://www.nytimes.com/2026/11/28/crosswords/strands-sidekick-1001.html
 `Scroll down for hints and conversation about the puzzle for Sunday, Nov. 29, 2026.`\
 https://www.nytimes.com/2026/11/28/crosswords/connections-companion-1267.html
 
-**Live Updates: Macy’s Thanksgiving Parade Set To Go Ahead After 2-Day Delay**\
-`The city’s decision to postpone the parade because of a storm disrupted the plans of many fans and performers, but the show will go on.`\
+**Live Updates: Macy’s Thanksgiving Parade Steps Off After 2-Day Delay**\
+`Spectators crammed the sidewalks along the parade route as the 100th procession got underway. The city’s decision to postpone the parade because of a storm disrupted the plans of many fans and performers.`\
 https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-parade
 
 **Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\

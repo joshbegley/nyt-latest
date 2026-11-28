@@ -1,3 +1,7 @@
+**Live Updates: Macy’s Thanksgiving Parade Steps Off After 2-Day Delay**\
+`Spectators crammed the sidewalks along the parade route as the 100th procession got underway. The city’s decision to postpone the parade because of a storm disrupted the plans of many fans and performers.`\
+https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-parade
+
 **My Six Months With Saddam Hussein**\
 `As the Iraqi dictator’s chief F.B.I. interrogator, I learned how much pre-Iraq war profilers got wrong about him.`\
 https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html
