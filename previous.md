@@ -1,3 +1,11 @@
+**Cookie Week Is (Almost) Upon Us**\
+`We’re two days away from the sweetest week of the year.`\
+https://www.nytimes.com/2026/11/28/dining/cookie-week-is-almost-upon-us.html
+
+**Where to Eat: Your Questions, Answered**\
+`Tex-Mex where everybody knows your name and the best custom birthday cakes. Plus, the latest review.`\
+https://www.nytimes.com/2026/11/28/dining/where-to-eat-your-questions-answered.html
+
 **Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says**\
 `The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.`\
 https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/11/28/nyregion/nyc-greenways.html
 **NYT Spelling Bee Answers for November 28, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/11/28/crosswords/spelling-bee-forum.html
-
-**Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say**\
-`Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.`\
-https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html
-
-**Quote of the Day: War Is Exacting an Ever-Growing Toll on Ukraine’s Wildlife, Too**\
-`Quotation of the Day for Saturday, November 28, 2026.`\
-https://www.nytimes.com/2026/11/28/pageoneplus/quote-of-the-day-war-is-exacting-an-ever-growing-toll-on-ukraines-wildlife-too.html
 

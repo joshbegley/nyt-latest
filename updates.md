@@ -1,3 +1,11 @@
+**Cookie Week Is (Almost) Upon Us**\
+`We’re two days away from the sweetest week of the year.`\
+https://www.nytimes.com/2026/11/28/dining/cookie-week-is-almost-upon-us.html
+
+**Where to Eat: Your Questions, Answered**\
+`Tex-Mex where everybody knows your name and the best custom birthday cakes. Plus, the latest review.`\
+https://www.nytimes.com/2026/11/28/dining/where-to-eat-your-questions-answered.html
+
 **Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says**\
 `The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.`\
 https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html
