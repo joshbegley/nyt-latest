@@ -1,3 +1,11 @@
+**A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election**\
+`The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.`\
+https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html
+
+**Where to Eat: Your Questions, Answered**\
+`Tex-Mex where everybody knows your name and the best custom birthday cakes.`\
+https://www.nytimes.com/2026/11/28/dining/where-to-eat-your-questions-answered.html
+
 **Cookie Week Is (Almost) Upon Us**\
 `We’re two days away from the sweetest week of the year.`\
 https://www.nytimes.com/2026/11/28/dining/cookie-week-is-almost-upon-us.html

@@ -1,9 +1,13 @@
+**A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election**\
+`The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.`\
+https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html
+
 **Cookie Week Is (Almost) Upon Us**\
 `We’re two days away from the sweetest week of the year.`\
 https://www.nytimes.com/2026/11/28/dining/cookie-week-is-almost-upon-us.html
 
 **Where to Eat: Your Questions, Answered**\
-`Tex-Mex where everybody knows your name and the best custom birthday cakes. Plus, the latest review.`\
+`Tex-Mex where everybody knows your name and the best custom birthday cakes.`\
 https://www.nytimes.com/2026/11/28/dining/where-to-eat-your-questions-answered.html
 
 **Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/nyregion/small-bookstore-barnes-and-noble.htm
 **Greenways Are Designed to Unite Neighborhoods. Sometimes, They Divide.**\
 `New York has more than 500 miles of car-free, linear paths, but some have been overlooked or blocked by drivers and private property owners.`\
 https://www.nytimes.com/2026/11/28/nyregion/nyc-greenways.html
-
-**NYT Spelling Bee Answers for November 28, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/11/28/crosswords/spelling-bee-forum.html
 
