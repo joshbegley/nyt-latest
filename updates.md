@@ -1,3 +1,7 @@
+**Netanyahu, Under Pressure, Offers Rival Lead in Unity Government**\
+`Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.`\
+https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html
+
 **Black Friday Shoppers Spend Big on Tech Despite Tight Budgets**\
 `Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.`\
 https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html
