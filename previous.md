@@ -1,3 +1,7 @@
+**Mike Love, Beach Boys Singer, Is Dead at 85**\
+`Mike Love, the Beach Boys singer of classic hits like “California Girls” and “Surfin’ U.S.A.,” died on Saturday in Malibu, Calif. He was 85.`\
+https://www.nytimes.com/video/arts/music/100000011313633/mike-love-dead.html
+
 **Saudi Warplanes and Cardamom Tea**\
 `We talk to a Times reporter covering the war in Yemen about life on the front, the resilient port city of Aden and the conflict’s global consequences.`\
 https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html
@@ -189,12 +193,4 @@ https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jh
 **Spain’s Far Right Could Break Through in Elections on Sunday: What to Know**\
 `After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.`\
 https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html
-
-**From the Front Page: The U.N. Approves Plan for Separate Arab and Jewish States on Nov. 29, 1947**\
-`The General Assembly approved a proposal for the “partition of Palestine” into two states.`\
-https://www.nytimes.com/2026/11/29/learning/from-the-front-page-the-un-approves-plan-for-separate-arab-and-jewish-states-on-nov-29-1947.html
-
-**Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85**\
-`He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.`\
-https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html
 
