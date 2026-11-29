@@ -1,3 +1,7 @@
+**Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez**\
+`Prime Minister Pedro Sánchez, Europe’s most prominent left-wing leader, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.`\
+https://www.nytimes.com/live/2026/11/29/world/spain-election-results
+
 **Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election**\
 `With more than 80 percent of votes counted, Prime Minister Pedro Sánchez was set to lose power, and far-right leaders were on track to join a Spanish government for the first time in decades.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
