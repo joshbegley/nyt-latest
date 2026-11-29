@@ -1,3 +1,7 @@
+**From the Front Page: The U.N. Approves Plan for Separate Arab and Jewish States on Nov. 29, 1947**\
+`The General Assembly approved a proposal for the “partition of Palestine” into two states.`\
+https://www.nytimes.com/2026/11/29/learning/from-the-front-page-the-un-approves-plan-for-separate-arab-and-jewish-states-on-nov-29-1947.html
+
 **Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85**\
 `He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.`\
 https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
 **Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’**\
 `He is performing his Grammy-nominated LP, which explores universal human connections, at two shows in Brooklyn.`\
 https://www.nytimes.com/2026/11/28/arts/chronixx-roots-reggae-revivalist-returns-from-exile.html
-
-**California Cities Are Adding Extra Insurance Against El Niño**\
-`Communities are looking for quicker access to recovery money in the face of a super El Niño and shrinking federal help.`\
-https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html
 
