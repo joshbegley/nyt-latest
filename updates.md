@@ -1,3 +1,7 @@
+**Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez**\
+`Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.`\
+https://www.nytimes.com/live/2026/11/29/world/spain-election-results
+
 **Mike Love, Beach Boys Singer, Is Dead at 85**\
 `Mike Love, the Beach Boys singer of classic hits like “California Girls” and “Surfin’ U.S.A.,” died on Saturday in Malibu, Calif. He was 85.`\
 https://www.nytimes.com/video/arts/music/100000011313633/mike-love-dead.html

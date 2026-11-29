@@ -23,7 +23,7 @@ https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html
 
 **Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez**\
-`Prime Minister Pedro Sánchez, Europe’s most prominent left-wing leader, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.`\
+`Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
 
 **No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
@@ -189,8 +189,4 @@ https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html
 **It Took Her Years to Land a Government Job in India. Then It Got Canceled.**\
 `Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.`\
 https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html
-
-**Spain’s Far Right Could Break Through in Elections on Sunday: What to Know**\
-`After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.`\
-https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html
 
