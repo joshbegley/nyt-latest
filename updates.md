@@ -1,3 +1,7 @@
+**15-Year-Old Died in Brooklyn Juvenile Detention Center, Police Say**\
+`The teenager was found unresponsive Saturday morning. A cause of death has not been made public.`\
+https://www.nytimes.com/2026/11/28/nyregion/brooklyn-juvenile-detention-death.html
+
 **Thousands Remain Without Power After Thanksgiving Day Storm**\
 `More than 50,000 customers on the East Coast were without electricity on Saturday night, days after the powerful storm toppled trees and power lines.`\
 https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html

@@ -1,3 +1,7 @@
+**15-Year-Old Died in Brooklyn Juvenile Detention Center, Police Say**\
+`The teenager was found unresponsive Saturday morning. A cause of death has not been made public.`\
+https://www.nytimes.com/2026/11/28/nyregion/brooklyn-juvenile-detention-death.html
+
 **Travelers Pack Caution and Patience as They Head to Airports**\
 `On one of the busiest travel weekends of the year, passengers say they are approaching flights with wary optimism after a series of aviation problems.`\
 https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html
@@ -150,13 +154,13 @@ https://www.nytimes.com/video/podcasts/100000011305386/pedro-pascal-interview-na
 `On “The Interview,” the actor Pedro Pascal talked about the events during the repressive dictatorship of Augusto Pinochet in Chile that led his parents to go into hiding. They eventually fled the country.`\
 https://www.nytimes.com/video/podcasts/100000011305369/pedro-pascal-interview-family-chile.html
 
-**Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps**\
-`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
-https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
-
 **Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
 `At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
 https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
+
+**Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps**\
+`Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.`\
+https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
 
 **Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
 `A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
@@ -166,13 +170,13 @@ https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strike
 `You’ll want to start by making some demands of your condo board.`\
 https://www.nytimes.com/2026/11/28/realestate/condos-insurance-plumbing-leaks.html
 
-**This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish**\
-`What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?`\
-https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html
-
 **Paprika Powers This Village in Serbia**\
 `A Serbian town fights for a pepper and a tradition that has colored local life for centuries.`\
 https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html
+
+**This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish**\
+`What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?`\
+https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html
 
 **Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’**\
 `He is performing his Grammy-nominated LP, which explores universal human connections, at two shows in Brooklyn.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html
 **Are You Still Friends With Your Bridesmaids?**\
 `Years after their weddings, some former brides are grieving friendships with bridesmaids who are no longer a part of their lives.`\
 https://www.nytimes.com/2026/11/28/style/bridesmaids-friendship-breakup.html
-
-**Privacy Is a Luxury, Yes. It’s Also Kinda Sexy.**\
-`When everybody can see everything, what’s left to desire?`\
-https://www.nytimes.com/2026/11/28/style/social-media-privacy-luxury-eroticism.html
 
