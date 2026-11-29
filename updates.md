@@ -1,3 +1,7 @@
+**Thousands Remain Without Power After Thanksgiving Day Storm**\
+`More than 50,000 customers on the East Coast were without electricity on Saturday night, days after the powerful storm toppled trees and power lines.`\
+https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html
+
 **Travelers Pack Caution and Patience as They Head to Airports**\
 `On one of the busiest travel weekends of the year, passengers say they are approaching flights with wary optimism after a series of aviation problems.`\
 https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html
