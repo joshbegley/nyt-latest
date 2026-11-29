@@ -1,3 +1,7 @@
+**Gen Z New Yorkers Can’t Afford to Skip This Line**\
+`The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.`\
+https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html
+
 **Saudi Warplanes and Cardamom Tea**\
 `We talk to a Times reporter covering the war in Yemen about life on the front, the resilient port city of Aden and the conflict’s global consequences.`\
 https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html
