@@ -1,5 +1,9 @@
+**Mike Love’s 6 Essential Beach Boys Songs**\
+`Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.`\
+https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html
+
 **Live Updates: Polls Close After High Turnout in Spanish Elections**\
-`The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in 1975.`\
+`The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in the 1970s.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
 
 **No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html
 **Approaching the Green**\
 `Derrick Niederman gets us all to play through.`\
 https://www.nytimes.com/2026/11/28/crosswords/daily-puzzle-2026-11-29.html
-
-**Netanyahu, Under Pressure, Offers Rival Lead in Unity Government**\
-`Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.`\
-https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html
 

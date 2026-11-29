@@ -19,7 +19,7 @@ https://www.nytimes.com/2026/11/29/dining/this-sheet-pan-squash-dinner-is-a-read
 https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html
 
 **Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**\
-`In the band’s real and mythologized history, Love was antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
+`In the band’s real and mythologized history, Love was the antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html
 
 **Spain Votes in Election That Could See Far Right Break Through**\

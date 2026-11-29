@@ -1,3 +1,11 @@
+**Mike Love’s 6 Essential Beach Boys Songs**\
+`Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.`\
+https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html
+
+**Live Updates: Polls Close After High Turnout in Spanish Elections**\
+`The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in the 1970s.`\
+https://www.nytimes.com/live/2026/11/29/world/spain-election-results
+
 **Live Updates: Polls Close After High Turnout in Spanish Elections**\
 `The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in 1975.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
