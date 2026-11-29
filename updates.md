@@ -1,3 +1,7 @@
+**Live Updates: Spain Votes in Snap Election That Could Topple Sánchez**\
+`Polls indicated that a right-wing bloc could win Sunday’s elections, potentially unseating Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders.`\
+https://www.nytimes.com/live/2026/11/29/world/spain-election-results
+
 **No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
 `Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.`\
 https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html
