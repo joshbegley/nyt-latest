@@ -1,3 +1,7 @@
+**Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?**\
+`Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.`\
+https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
+
 **‘Afterward, I Agreed to Walk Her Back to Her Office on Mercer Street’**\
 `Getting a compliment on the record, having a slapstick day and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/11/29/nyregion/metropolitan-diary.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/podcasts/100000011305387/pedro-pascal-interview-sp
 **Pedro Pascal on Being Separated From His Mother as a Baby**\
 `When the actor Pedro Pascal was a baby, his parents went into hiding in Chile to escape possible arrest during the repressive Augusto Pinochet regime. He discussed how that experience has come up in his therapy sessions on “The Interview.”`\
 https://www.nytimes.com/video/podcasts/100000011305375/pedro-pascal-interview-mother.html
-
-**Why Pedro Pascal Was Once Peter. And Then Alex.**\
-`On “The Interview,” the actor Pedro Pascal talked about why he tried out different names during his childhood and early career.`\
-https://www.nytimes.com/video/podcasts/100000011305386/pedro-pascal-interview-name-change.html
 
