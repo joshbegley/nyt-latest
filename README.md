@@ -1,3 +1,7 @@
+**Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**\
+`In the band’s real and mythologized history, Love was antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
+https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html
+
 **Spain Votes in Election That Could See Far Right Break Through**\
 `Polls opened in Spain on Sunday in an election that could oust Prime Minister Pedro Sánchez and bring the far right into a coalition government.`\
 https://www.nytimes.com/video/world/europe/100000011312527/spain-snap-elections-sanchez-far-right.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-ny
 **Crowds Gather at Macy’s Thanksgiving Day Parade After Weather Delay**\
 `The 100th Macy’s Thanksgiving Day Parade took place on Saturday after a two-day weather delay. As a result of the postponement, it was the first time the parade was held on a day other than Thanksgiving.`\
 https://www.nytimes.com/video/us/100000011312725/macys-thanksgiving-day-parade.html
-
-**Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles**\
-`The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.`\
-https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
 
