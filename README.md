@@ -18,8 +18,8 @@ https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html
 `Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.`\
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html
 
-**Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election**\
-`With more than 80 percent of votes counted, Prime Minister Pedro Sánchez was set to lose power, and far-right leaders were on track to join a Spanish government for the first time in decades.`\
+**Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez**\
+`Prime Minister Pedro Sánchez, Europe’s most prominent left-wing leader, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
 
 **No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
