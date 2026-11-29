@@ -1,3 +1,7 @@
+**This Sheet-Pan Squash Dinner Is a Reader Favorite**\
+`“Love this recipe. It’s perfect.”`\
+https://www.nytimes.com/2026/11/29/dining/this-sheet-pan-squash-dinner-is-a-reader-favorite.html
+
 **Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack**\
 `Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov. 14.`\
 https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html
 **Thousands Remain Without Power After Thanksgiving Day Storm**\
 `More than 50,000 customers on the East Coast were without electricity on Saturday night, days after the powerful storm toppled trees and power lines.`\
 https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html
-
-**Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)**\
-`Severe weather bumped the parade from its usual schedule, but Saturday’s procession went smoothly.`\
-https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html
 
