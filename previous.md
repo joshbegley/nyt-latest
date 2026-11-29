@@ -1,3 +1,63 @@
+**‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics**\
+`The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.`\
+https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html
+
+**G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout**\
+`A fight is escalating over the direction of the political movement that President Trump started.`\
+https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html
+
+**Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.**\
+`The term, coined by a group of British activists, was a finalist for Collins Dictionary’s Word of the Year.`\
+https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html
+
+**History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be**\
+`The picturesque Telephone Hill in Alaska’s capital captured what people “thought Alaska would be.” But a city facing an affordable housing shortage wants the real estate for apartments.`\
+https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html
+
+**Can Exposure to Black Mold Really Induce Murderous Rage?**\
+`Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.`\
+https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html
+
+**How We Chose the 10 Most Important Days of the Last 175 Years**\
+`A panel of historians, including the filmmaker Ken Burns, debated the news from a span of nearly 64,000 dates.`\
+https://www.nytimes.com/2026/11/29/insider/most-important-days-in-modern-history.html
+
+**How Shakespeare’s ‘Much Ado’ Birthed the ‘Enemies-to-Lovers’ Genre**\
+`A new Broadway revival reminds us that the “enemies-to-lovers” genre was born when Shakespeare met Sally … and Harry and Rachel and Ross.`\
+https://www.nytimes.com/2026/11/29/theater/shakespeare-much-ado-about-nothing-rom-coms.html
+
+**Record Gold Prices Are Fueling Deadly Disease Outbreaks**\
+`Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.`\
+https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html
+
+**Mover’s Remorse: Conservatives Rethink Leaving California for Texas**\
+`The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.`\
+https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html
+
+**How Demand for Gold Is Fueling Tuberculosis**\
+`Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.`\
+https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html
+
+**At These Nuptials, Wedding Crashers Are Welcome**\
+`A new website lets strangers R.S.V.P. to weddings for a fee. Here’s a firsthand look at what happens when you don’t know the couple.`\
+https://www.nytimes.com/2026/11/29/style/not-a-wedding-crasher-wedding-tickets-invite.html
+
+**Asha Puthli Finally Gets Her Due**\
+`At 81, a singer who dared to blend disco, jazz and South Asian sounds is finally getting her due.`\
+https://www.nytimes.com/2026/11/29/style/asha-puthli-singer-comeback-gorillaz.html
+
+**A Town in Portugal Is Home to Just One Full-Time Resident**\
+`Destination: Talasnal, Portugal. Population: One.`\
+https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html
+
+**A.I. Is His Wingman**\
+`To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?`\
+https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html
+
+**Your Holiday Politics Quiz Is Here**\
+`Test your knowledge of current events with a classic quiz from Gail Collins.`\
+https://www.nytimes.com/quiz/2026/11/29/opinion/holiday-politics-quiz.html
+
 **Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?**\
 `Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.`\
 https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
@@ -134,63 +194,7 @@ https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html
 `A new play shows the leisure time of my captors at Auschwitz.`\
 https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html
 
-**Don’t Buy the A.I. Bubble Talk. This Is How Markets Should Work.**\
-`The boom will waste billions in investments. It’s messy, but still the best way to nurture new tech companies.`\
-https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html
-
-**America’s Power Is Eroding, One Bad Decision at a Time**\
-`Foreigners are still investing in the United States. But the country’s economic standing is still eroding.`\
-https://www.nytimes.com/2026/11/28/opinion/trump-america-economic-power.html
-
-**What the World’s Richest Man Did to the World’s Poorest Children**\
-`In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.`\
-https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html
-
-**Min Jin Lee: My Origin Story as an American**\
-`My father, like any ordinary parent, had to figure out how to live.`\
-https://www.nytimes.com/2026/11/28/opinion/min-jin-lee-nyt-175.html
-
-**Retail Therapy**\
-`It’s holiday shopping season. Do not panic.`\
-https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html
-
-**Is It OK to Read My Late Daughter’s Diaries?**\
-`She was intensely private her whole life.`\
-https://www.nytimes.com/2026/11/28/magazine/late-daughter-diaries-ethics.html
-
-**Behind the Story: Canada’s Border Rules Are Splitting Up Haitian Families**\
-`Asylum seekers coming from the U.S. must qualify for an exception to the Safe Third Country Agreement to make a refugee claim at a Canadian border crossing.`\
-https://www.nytimes.com/2026/11/28/world/canada/us-border-haitian-families-third-safe-country.html
-
-**Today’s Wordle Hints for November 29, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Nov. 29, 2026.`\
-https://www.nytimes.com/2026/11/28/crosswords/wordle-review-1989.html
-
-**NYT Strands Hints for November 29, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Nov. 29, 2026.`\
-https://www.nytimes.com/2026/11/28/crosswords/strands-sidekick-1001.html
-
-**NYT Connections Answers for November 29, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Nov. 29, 2026.`\
-https://www.nytimes.com/2026/11/28/crosswords/connections-companion-1267.html
-
 **After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue**\
 `Spectators crammed the sidewalks along the parade route as balloons, floats and bands went by. The city’s decision to postpone the parade because of a storm disrupted many plans.`\
 https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-day-parade
-
-**Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
-`At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
-https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html
-
-**The Ultimate Guide for Gifts You Can’t Buy**\
-`Blame it on tariffs, national security or geographic scarcity — in the land of plenty, not everything is for sale.`\
-https://www.nytimes.com/interactive/2026/11/28/business/gift-guide-impossible-items-us-tariffs-security.html
-
-**Pedro Pascal: ‘That’s How It Goes When You’re Spanglish’**\
-`On “The Interview,” the actor Pedro Pascal discussed his career and how he unconsciously code-switches, depending on his environment.`\
-https://www.nytimes.com/video/podcasts/100000011305387/pedro-pascal-interview-spanglish-code-switch.html
-
-**Pedro Pascal on Being Separated From His Mother as a Baby**\
-`When the actor Pedro Pascal was a baby, his parents went into hiding in Chile to escape possible arrest during the repressive Augusto Pinochet regime. He discussed how that experience has come up in his therapy sessions on “The Interview.”`\
-https://www.nytimes.com/video/podcasts/100000011305375/pedro-pascal-interview-mother.html
 
