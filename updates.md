@@ -1,3 +1,27 @@
+**Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis**\
+`The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.`\
+https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html
+
+**Education Should Not Be a Luxury Good**\
+`Here’s how you can give back this holiday season.`\
+https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html
+
+**A.I. Zombie Celebrities Are Super Creepy**\
+`A.I. makes it possible to keep celebrities alive and performing forever. But is that what we really want?`\
+https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html
+
+**As a Mother, It’s My Duty to Raise Better Men**\
+`I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.`\
+https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html
+
+**‘Pride and Prejudice’ Was Published 213 Years Ago. It Hasn’t Gotten Old Yet.**\
+`Jane Austen miraculously transcends the centuries with her flawed and fabulous characters.`\
+https://www.nytimes.com/2026/11/29/opinion/pride-and-prejudice-netflix-adaptation.html
+
+**My Father, John le Carré, Knew Whom to Trust**\
+`In a world where everything, and everyone, seems untrustworthy, here’s why spies have become beacons of moral clarity.`\
+https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html
+
 **Today’s Wordle Hints for November 30, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
 https://www.nytimes.com/2026/11/29/crosswords/wordle-review-1990.html

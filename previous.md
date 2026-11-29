@@ -1,3 +1,27 @@
+**Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis**\
+`The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.`\
+https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html
+
+**Education Should Not Be a Luxury Good**\
+`Here’s how you can give back this holiday season.`\
+https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html
+
+**A.I. Zombie Celebrities Are Super Creepy**\
+`A.I. makes it possible to keep celebrities alive and performing forever. But is that what we really want?`\
+https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html
+
+**As a Mother, It’s My Duty to Raise Better Men**\
+`I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.`\
+https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html
+
+**‘Pride and Prejudice’ Was Published 213 Years Ago. It Hasn’t Gotten Old Yet.**\
+`Jane Austen miraculously transcends the centuries with her flawed and fabulous characters.`\
+https://www.nytimes.com/2026/11/29/opinion/pride-and-prejudice-netflix-adaptation.html
+
+**My Father, John le Carré, Knew Whom to Trust**\
+`In a world where everything, and everyone, seems untrustworthy, here’s why spies have become beacons of moral clarity.`\
+https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html
+
 **Today’s Wordle Hints for November 30, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
 https://www.nytimes.com/2026/11/29/crosswords/wordle-review-1990.html
@@ -173,28 +197,4 @@ https://www.nytimes.com/2026/11/28/books/review/new-horror-novels.html
 **What Is Chopped Garlic? Minced Garlic? Grated Garlic?**\
 `I explain the difference (and what to look for) and share Ali Slagle’s easy-peasy lemony pasta (to put that garlic to good use).`\
 https://www.nytimes.com/2026/11/28/dining/what-is-chopped-garlic-minced-garlic-grated-garlic.html
-
-**The Show Goes On for an Indiana High School Band in Macy’s Parade**\
-`The Concord Marching Minutemen took a bus to New York City from Elkhart, Ind. They weren’t leaving until they got to play the Macy’s parade.`\
-https://www.nytimes.com/2026/11/28/nyregion/indiana-high-school-band-macys-parade.html
-
-**A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election**\
-`The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.`\
-https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html
-
-**Cookie Week Is (Almost) Upon Us**\
-`We’re two days away from the sweetest week of the year.`\
-https://www.nytimes.com/2026/11/28/dining/cookie-week-is-almost-upon-us.html
-
-**Where to Eat: Your Questions, Answered**\
-`Tex-Mex where everybody knows your name and the best custom birthday cakes.`\
-https://www.nytimes.com/2026/11/28/dining/where-to-eat-your-questions-answered.html
-
-**Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says**\
-`The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.`\
-https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html
-
-**After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue**\
-`Spectators crammed the sidewalks along the parade route as balloons, floats and bands went by. The city’s decision to postpone the parade because of a storm disrupted many plans.`\
-https://www.nytimes.com/live/2026/11/28/nyregion/macys-thanksgiving-day-parade
 
