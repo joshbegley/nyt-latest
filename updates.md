@@ -1,3 +1,11 @@
+**Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout**\
+`A fight is escalating over the direction of the political movement that President Trump started.`\
+https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html
+
+**Thanksgiving Travelers Brace for Busy Airports After Aviation Problems**\
+`On one of the busiest travel weekends of the year, passengers say they are approaching flights with wary optimism after a series of aviation problems.`\
+https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html
+
 **Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists**\
 `Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.`\
 https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html

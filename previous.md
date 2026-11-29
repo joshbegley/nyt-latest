@@ -70,7 +70,7 @@ https://www.nytimes.com/2026/11/29/crosswords/connections-companion-1268.html
 `The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.`\
 https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html
 
-**G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout**\
+**Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout**\
 `A fight is escalating over the direction of the political movement that President Trump started.`\
 https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html
 
@@ -178,7 +178,7 @@ https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html
 `The teenager was found unresponsive Saturday morning. A cause of death has not been made public.`\
 https://www.nytimes.com/2026/11/28/nyregion/brooklyn-juvenile-detention-death.html
 
-**Travelers Pack Caution and Patience as They Head to Airports**\
+**Thanksgiving Travelers Brace for Busy Airports After Aviation Problems**\
 `On one of the busiest travel weekends of the year, passengers say they are approaching flights with wary optimism after a series of aviation problems.`\
 https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html
 
