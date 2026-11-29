@@ -1,3 +1,15 @@
+**It’s Time for Genevieve Ko’s Chile Crisp Fettuccine Alfredo With Spinach**\
+`No-chop? Yes, please.`\
+https://www.nytimes.com/2026/11/29/dining/its-time-for-genevieve-kos-chile-crisp-fettuccine-alfredo-with-spinach.html
+
+**A Round of Opinions on the Supreme Court**\
+`Readers respond to “Celebrate, Don’t Condemn, the Supreme Court,” an Opinion guest essay by William Baude.`\
+https://www.nytimes.com/2026/11/29/opinion/supreme-court.html
+
+**Did I Raise My Sons to be Good to Women?**\
+`I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.`\
+https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html
+
 **Our Education System Is Broken. You Can Help Fix It.**\
 `Here’s how you can give back this holiday season.`\
 https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html

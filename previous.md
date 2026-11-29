@@ -1,3 +1,11 @@
+**It’s Time for Genevieve Ko’s Chile Crisp Fettuccine Alfredo With Spinach**\
+`No-chop? Yes, please.`\
+https://www.nytimes.com/2026/11/29/dining/its-time-for-genevieve-kos-chile-crisp-fettuccine-alfredo-with-spinach.html
+
+**A Round of Opinions on the Supreme Court**\
+`Readers respond to “Celebrate, Don’t Condemn, the Supreme Court,” an Opinion guest essay by William Baude.`\
+https://www.nytimes.com/2026/11/29/opinion/supreme-court.html
+
 **New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine**\
 `Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.`\
 https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html
@@ -18,7 +26,7 @@ https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.ht
 `A.I. makes it possible to keep celebrities alive and performing forever. But is that what we really want?`\
 https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html
 
-**As a Mother, It’s My Duty to Raise Better Men**\
+**Did I Raise My Sons to be Good to Women?**\
 `I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.`\
 https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
 **Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
 `View the epicenter location and track the aftershocks.`\
 https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html
-
-**Medical Charity Says Israeli Strike Kills Two Workers at Gaza Clinic**\
-`Doctors Without Borders said an Israeli attack on a medical facility in Gaza killed two of its workers. Israel said it had conducted a targeted strike on Friday that killed two Hamas operatives working as guards.`\
-https://www.nytimes.com/video/world/middleeast/100000011312619/israel-strike-gaza-clinic-hamas-guards.html
-
-**EPA Sees No Elevated Lead in Water After Iowa Detonation, but Key Data Is Still to Come**\
-`The agency’s early tests showed no rise in lead levels in drinking water sources outside the plume. Results from soil, dust and the detonation site are pending.`\
-https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html
 
