@@ -1,3 +1,7 @@
+**Let Celebrities Rest in Peace**\
+`A.I. makes it possible to keep celebrities alive and performing forever. But is that what we really want?`\
+https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html
+
 **Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack**\
 `Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov. 14.`\
 https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html

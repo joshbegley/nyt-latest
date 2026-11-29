@@ -34,7 +34,7 @@ https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-ara
 `Here’s how you can give back this holiday season.`\
 https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html
 
-**A.I. Zombie Celebrities Are Super Creepy**\
+**Let Celebrities Rest in Peace**\
 `A.I. makes it possible to keep celebrities alive and performing forever. But is that what we really want?`\
 https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html
 
