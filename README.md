@@ -18,8 +18,8 @@ https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html
 `Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.`\
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html
 
-**Live Updates: Early Results Show Right-Wing Bloc Ahead in Spanish Elections**\
-`Formal results were not expected until later on Sunday. But if early trends hold, far-right ministers could join a Spanish government for the first time since the country’s dictatorship ended in the 1970s.`\
+**Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election**\
+`With more than 70 percent of votes counted, far-right ministers are on track to join a Spanish government for the first time since the country’s dictatorship ended in the 1970s.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
 
 **No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
