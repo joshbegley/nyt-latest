@@ -1,3 +1,7 @@
+**Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?**\
+`Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.`\
+https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
+
 **‘Afterward, I Agreed to Walk Her Back to Her Office on Mercer Street’**\
 `Getting a compliment on the record, having a slapstick day and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/11/29/nyregion/metropolitan-diary.html
