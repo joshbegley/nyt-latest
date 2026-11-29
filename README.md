@@ -1,3 +1,7 @@
+**Spain Votes in Election That Could See Far Right Break Through**\
+`Polls opened in Spain on Sunday in an election that could oust Prime Minister Pedro Sánchez and bring the far right into a coalition government.`\
+https://www.nytimes.com/video/world/europe/100000011312527/spain-snap-elections-sanchez-far-right.html
+
 **It’s Time for Genevieve Ko’s Chile Crisp Fettuccine Alfredo With Spinach**\
 `No-chop? Yes, please.`\
 https://www.nytimes.com/2026/11/29/dining/its-time-for-genevieve-kos-chile-crisp-fettuccine-alfredo-with-spinach.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/us/100000011312725/macys-thanksgiving-day-parade.h
 **Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles**\
 `The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.`\
 https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html
-
-**Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles**\
-`View the epicenter location and track the aftershocks.`\
-https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html
 
