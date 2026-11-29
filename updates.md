@@ -1,3 +1,7 @@
+**Our Education System Is Broken. You Can Help Fix It.**\
+`Here’s how you can give back this holiday season.`\
+https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html
+
 **New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine**\
 `Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.`\
 https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html

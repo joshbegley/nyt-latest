@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/11/29/briefing/the-most-memorable-gift.html
 `The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.`\
 https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html
 
-**Education Should Not Be a Luxury Good**\
+**Our Education System Is Broken. You Can Help Fix It.**\
 `Here’s how you can give back this holiday season.`\
 https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html
 
