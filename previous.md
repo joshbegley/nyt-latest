@@ -1,3 +1,7 @@
+**Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack**\
+`Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov. 14.`\
+https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html
+
 **Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**\
 `In the band’s real and mythologized history, Love was antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coas
 **Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)**\
 `Severe weather bumped the parade from its usual schedule, but Saturday’s procession went smoothly.`\
 https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html
-
-**Crowds Gather at Macy’s Thanksgiving Day Parade After Weather Delay**\
-`The 100th Macy’s Thanksgiving Day Parade took place on Saturday after a two-day weather delay. As a result of the postponement, it was the first time the parade was held on a day other than Thanksgiving.`\
-https://www.nytimes.com/video/us/100000011312725/macys-thanksgiving-day-parade.html
 

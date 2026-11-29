@@ -1,3 +1,7 @@
+**Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack**\
+`Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov. 14.`\
+https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html
+
 **Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**\
 `In the band’s real and mythologized history, Love was antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html
