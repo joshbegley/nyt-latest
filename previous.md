@@ -1,5 +1,5 @@
-**Live Updates: Spain Votes in Snap Election That Could Topple Sánchez**\
-`Polls indicated that a right-wing bloc could win Sunday’s elections, potentially unseating Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders.`\
+**Live Updates: Polls Close After High Turnout in Spanish Elections**\
+`The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
 
 **No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
