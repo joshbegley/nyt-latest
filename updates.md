@@ -1,3 +1,7 @@
+**Saudi Warplanes and Cardamom Tea**\
+`We talk to a Times reporter covering the war in Yemen about life on the front, the resilient port city of Aden and the conflict’s global consequences.`\
+https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html
+
 **What to Know About Rodrigo Duterte’s Trial at the I.C.C.**\
 `Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.`\
 https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html

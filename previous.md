@@ -1,3 +1,7 @@
+**Saudi Warplanes and Cardamom Tea**\
+`We talk to a Times reporter covering the war in Yemen about life on the front, the resilient port city of Aden and the conflict’s global consequences.`\
+https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html
+
 **What to Know About Rodrigo Duterte’s Trial at the I.C.C.**\
 `Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.`\
 https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/29/learning/from-the-front-page-the-un-approves-
 **Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85**\
 `He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.`\
 https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html
-
-**Powerful Storm Is Poised to Inundate Southern California Next Week**\
-`The storm could bring the biggest rainfall event of the season so far to Southern California and lead to flooding and mudslides, forecasters said.`\
-https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html
 
