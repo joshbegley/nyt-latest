@@ -1,3 +1,7 @@
+**What to Know About Rodrigo Duterte’s Trial at the I.C.C.**\
+`Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.`\
+https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html
+
 **Who Might Be the Next Leader of the New York State Senate?**\
 `Andrea Stewart-Cousins had been unanimously re-elected as leader weeks before her sudden death on Friday. Several lawmakers are jousting to replace her.`\
 https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html
@@ -10,8 +14,8 @@ https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html
 `Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.`\
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html
 
-**Live Updates: Polls Close After High Turnout in Spanish Elections**\
-`The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in the 1970s.`\
+**Live Updates: Early Results Show Right-Wing Bloc Ahead in Spanish Elections**\
+`Formal results were not expected until later on Sunday. But if early trends hold, far-right ministers could join a Spanish government for the first time since the country’s dictatorship ended in the 1970s.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
 
 **No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html
 **Powerful Storm Is Poised to Inundate Southern California Next Week**\
 `The storm could bring the biggest rainfall event of the season so far to Southern California and lead to flooding and mudslides, forecasters said.`\
 https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html
-
-**15-Year-Old Died in Brooklyn Juvenile Detention Center, Police Say**\
-`The teenager was found unresponsive Saturday morning. A cause of death has not been made public.`\
-https://www.nytimes.com/2026/11/28/nyregion/brooklyn-juvenile-detention-death.html
 
