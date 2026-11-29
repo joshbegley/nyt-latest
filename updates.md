@@ -1,3 +1,7 @@
+**Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**\
+`In the band’s real and mythologized history, Love was antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
+https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html
+
 **Spain Votes in Election That Could See Far Right Break Through**\
 `Polls opened in Spain on Sunday in an election that could oust Prime Minister Pedro Sánchez and bring the far right into a coalition government.`\
 https://www.nytimes.com/video/world/europe/100000011312527/spain-snap-elections-sanchez-far-right.html
