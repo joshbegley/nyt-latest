@@ -1,3 +1,11 @@
+**Theodore Zeldin, Historian Who Dazzled the French, Dies at 93**\
+`An idiosyncratic exploration of fascinating details, his 2,000-page account of France from 1848 to 1945 created a literary sensation in the 1970s.`\
+https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html
+
+**Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**\
+`In the band’s real and mythologized history, Love was the antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
+https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html
+
 **Mike Love’s 6 Essential Beach Boys Songs**\
 `Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.`\
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html

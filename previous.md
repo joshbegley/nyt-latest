@@ -1,3 +1,7 @@
+**Theodore Zeldin, Historian Who Dazzled the French, Dies at 93**\
+`An idiosyncratic exploration of fascinating details, his 2,000-page account of France from 1848 to 1945 created a literary sensation in the 1970s.`\
+https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html
+
 **Mike Love’s 6 Essential Beach Boys Songs**\
 `Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.`\
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html
@@ -19,7 +23,7 @@ https://www.nytimes.com/2026/11/29/dining/this-sheet-pan-squash-dinner-is-a-read
 https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html
 
 **Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**\
-`In the band’s real and mythologized history, Love was antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
+`In the band’s real and mythologized history, Love was the antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
 https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html
 
 **Spain Votes in Election That Could See Far Right Break Through**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/nyregion/brooklyn-juvenile-detention-death.ht
 **Thanksgiving Travelers Brace for Busy Airports After Aviation Problems**\
 `On one of the busiest travel weekends of the year, passengers say they are approaching flights with wary optimism after a series of aviation problems.`\
 https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html
-
-**Approaching the Green**\
-`Derrick Niederman gets us all to play through.`\
-https://www.nytimes.com/2026/11/28/crosswords/daily-puzzle-2026-11-29.html
 
