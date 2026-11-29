@@ -1,3 +1,15 @@
+**‘Afterward, I Agreed to Walk Her Back to Her Office on Mercer Street’**\
+`Getting a compliment on the record, having a slapstick day and more reader tales of New York City in this week’s Metropolitan Diary.`\
+https://www.nytimes.com/2026/11/29/nyregion/metropolitan-diary.html
+
+**Apply for Jobs in Person? Young New Yorkers Can’t Wait to Line Up.**\
+`The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.`\
+https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html
+
+**NYT Spelling Bee Answers for November 29, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/11/29/crosswords/spelling-bee-forum.html
+
 **5.0-Magnitude Earthquake Strikes Southern California**\
 `An earthquake of 5.0 magnitude shook Southern California on Saturday, rattling buildings, triggering car alarms and forcing at least one plane to abort its landing at Los Angeles International Airport.`\
 https://www.nytimes.com/video/us/100000011313367/los-angeles-earthquake-california.html
