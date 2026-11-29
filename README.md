@@ -1,3 +1,7 @@
+**No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
+`Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.`\
+https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html
+
 **This Sheet-Pan Squash Dinner Is a Reader Favorite**\
 `“Love this recipe. It’s perfect.”`\
 https://www.nytimes.com/2026/11/29/dining/this-sheet-pan-squash-dinner-is-a-reader-favorite.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-un
 **Black Friday Shoppers Spend Big on Tech Despite Tight Budgets**\
 `Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.`\
 https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html
-
-**Thousands Remain Without Power After Thanksgiving Day Storm**\
-`More than 50,000 customers on the East Coast were without electricity on Saturday night, days after the powerful storm toppled trees and power lines.`\
-https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html
 
