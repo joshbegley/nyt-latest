@@ -1,4 +1,8 @@
 **Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election**\
+`With more than 80 percent of votes counted, Prime Minister Pedro Sánchez was set to lose power, and far-right leaders were on track to join a Spanish government for the first time in decades.`\
+https://www.nytimes.com/live/2026/11/29/world/spain-election-results
+
+**Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election**\
 `With more than 70 percent of votes counted, far-right ministers are on track to join a Spanish government for the first time since the country’s dictatorship ended in the 1970s.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
 
