@@ -1,5 +1,9 @@
 **NYT Crossword Answers for Nov. 30, 2026**\
 `Danny Reichert gives precise coordinates.`\
+https://www.nytimes.com/2026/11/29/crosswords/daily-puzzle-2026-11-30.html
+
+**NYT Crossword Answers for Nov. 30, 2026**\
+`Danny Reichert gives precise coordinates.`\
 https://www.nytimes.com/2026/11/29/crosswords/daily-puzzlde-2026-11-30.html
 
 **Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez**\
