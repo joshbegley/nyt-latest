@@ -1,6 +1,6 @@
 **NYT Crossword Answers for Nov. 30, 2026**\
 `Danny Reichert gives precise coordinates.`\
-https://www.nytimes.com/2026/11/29/crosswords/daily-puzzlde-2026-11-30.html
+https://www.nytimes.com/2026/11/29/crosswords/daily-puzzle-2026-11-30.html
 
 **Mike Love, Beach Boys Singer, Is Dead at 85**\
 `Mike Love, the Beach Boys singer of classic hits like “California Girls” and “Surfin’ U.S.A.,” died on Saturday in Malibu, Calif. He was 85.`\
