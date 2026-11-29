@@ -1,3 +1,7 @@
+**Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis**\
+`The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.`\
+https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html
+
 **Education Should Not Be a Luxury Good**\
 `Here’s how you can give back this holiday season.`\
 https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/books/review/new-horror-novels.html
 **What Is Chopped Garlic? Minced Garlic? Grated Garlic?**\
 `I explain the difference (and what to look for) and share Ali Slagle’s easy-peasy lemony pasta (to put that garlic to good use).`\
 https://www.nytimes.com/2026/11/28/dining/what-is-chopped-garlic-minced-garlic-grated-garlic.html
-
-**The Show Goes On for an Indiana High School Band in Macy’s Parade**\
-`The Concord Marching Minutemen took a bus to New York City from Elkhart, Ind. They weren’t leaving until they got to play the Macy’s parade.`\
-https://www.nytimes.com/2026/11/28/nyregion/indiana-high-school-band-macys-parade.html
 
