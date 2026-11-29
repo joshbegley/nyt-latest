@@ -1,3 +1,15 @@
+**Today’s Wordle Hints for November 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
+https://www.nytimes.com/2026/11/29/crosswords/wordle-review-1990.html
+
+**NYT Strands Hints for November 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
+https://www.nytimes.com/2026/11/29/crosswords/strands-sidekick-1002.html
+
+**NYT Connections Answers for November 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
+https://www.nytimes.com/2026/11/29/crosswords/connections-companion-1268.html
+
 **‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics**\
 `The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.`\
 https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html

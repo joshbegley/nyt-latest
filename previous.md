@@ -1,3 +1,15 @@
+**Today’s Wordle Hints for November 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
+https://www.nytimes.com/2026/11/29/crosswords/wordle-review-1990.html
+
+**NYT Strands Hints for November 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
+https://www.nytimes.com/2026/11/29/crosswords/strands-sidekick-1002.html
+
+**NYT Connections Answers for November 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
+https://www.nytimes.com/2026/11/29/crosswords/connections-companion-1268.html
+
 **‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics**\
 `The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.`\
 https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html
@@ -181,18 +193,6 @@ https://www.nytimes.com/2026/11/28/dining/where-to-eat-your-questions-answered.h
 **Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says**\
 `The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.`\
 https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html
-
-**I Interrogated Saddam Hussein. This Is What We Got Wrong.**\
-`As the Iraqi dictator’s chief F.B.I. interrogator, I learned how much pre-Iraq war profilers got wrong about him.`\
-https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html
-
-**Trump’s War on the I.C.C. Would Leave Victims Nowhere to Turn**\
-`As Rodrigo Duterte faces trial, Trump is attacking the court that offers his victims a rare chance at justice.`\
-https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html
-
-**My Experiences at Auschwitz Were Inhuman. My Captors Were All Too Human.**\
-`A new play shows the leisure time of my captors at Auschwitz.`\
-https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html
 
 **After Delay, Macy’s 100th Parade Finally Floats Down Sixth Avenue**\
 `Spectators crammed the sidewalks along the parade route as balloons, floats and bands went by. The city’s decision to postpone the parade because of a storm disrupted many plans.`\
