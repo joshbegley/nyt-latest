@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Nov. 30, 2026**\
+`Danny Reichert gives precise coordinates.`\
+https://www.nytimes.com/2026/11/29/crosswords/daily-puzzlde-2026-11-30.html
+
 **Mike Love, Beach Boys Singer, Is Dead at 85**\
 `Mike Love, the Beach Boys singer of classic hits like “California Girls” and “Surfin’ U.S.A.,” died on Saturday in Malibu, Calif. He was 85.`\
 https://www.nytimes.com/video/arts/music/100000011313633/mike-love-dead.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-fewer-than-befor
 **Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists**\
 `Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.`\
 https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html
-
-**It Took Her Years to Land a Government Job in India. Then It Got Canceled.**\
-`Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.`\
-https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html
 
