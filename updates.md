@@ -1,3 +1,7 @@
+**5.0-Magnitude Earthquake Strikes Southern California**\
+`An earthquake of 5.0 magnitude shook Southern California on Saturday, rattling buildings, triggering car alarms and forcing at least one plane to abort its landing at Los Angeles International Airport.`\
+https://www.nytimes.com/video/us/100000011313367/los-angeles-earthquake-california.html
+
 **Quote of the Day: Fewer Than Before Know the Land and the Sky**\
 `Quotation of the Day for Sunday, November 29, 2026.`\
 https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-fewer-than-before-know-the-land-and-the-sky.html

@@ -1,3 +1,7 @@
+**5.0-Magnitude Earthquake Strikes Southern California**\
+`An earthquake of 5.0 magnitude shook Southern California on Saturday, rattling buildings, triggering car alarms and forcing at least one plane to abort its landing at Los Angeles International Airport.`\
+https://www.nytimes.com/video/us/100000011313367/los-angeles-earthquake-california.html
+
 **Quote of the Day: Fewer Than Before Know the Land and the Sky**\
 `Quotation of the Day for Sunday, November 29, 2026.`\
 https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-fewer-than-before-know-the-land-and-the-sky.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html
 **Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.**\
 `At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.`\
 https://www.nytimes.com/video/podcasts/100000011304113/pedro-pascal-behemoth-interview.html
-
-**Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond**\
-`A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.`\
-https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html
 
