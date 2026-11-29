@@ -1,3 +1,7 @@
+**The Most Memorable Gift**\
+`We asked readers to tell us about the best present they ever received.`\
+https://www.nytimes.com/2026/11/29/briefing/the-most-memorable-gift.html
+
 **Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis**\
 `The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.`\
 https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html

@@ -1,3 +1,7 @@
+**The Most Memorable Gift**\
+`We asked readers to tell us about the best present they ever received.`\
+https://www.nytimes.com/2026/11/29/briefing/the-most-memorable-gift.html
+
 **Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis**\
 `The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.`\
 https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html
 **Sinister New Horror Novels**\
 `Our columnist on terrific new horror fiction.`\
 https://www.nytimes.com/2026/11/28/books/review/new-horror-novels.html
-
-**What Is Chopped Garlic? Minced Garlic? Grated Garlic?**\
-`I explain the difference (and what to look for) and share Ali Slagle’s easy-peasy lemony pasta (to put that garlic to good use).`\
-https://www.nytimes.com/2026/11/28/dining/what-is-chopped-garlic-minced-garlic-grated-garlic.html
 
