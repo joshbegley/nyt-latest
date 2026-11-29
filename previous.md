@@ -150,7 +150,7 @@ https://www.nytimes.com/video/us/100000011313367/los-angeles-earthquake-californ
 `Quotation of the Day for Sunday, November 29, 2026.`\
 https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-fewer-than-before-know-the-land-and-the-sky.html
 
-**Afrikaners Cry Foul Over White Supremacy Accusations**\
+**Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists**\
 `Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.`\
 https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html
 

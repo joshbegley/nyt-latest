@@ -1,3 +1,7 @@
+**Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists**\
+`Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.`\
+https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html
+
 **This Sheet-Pan Squash Dinner Is a Reader Favorite**\
 `“Love this recipe. It’s perfect.”`\
 https://www.nytimes.com/2026/11/29/dining/this-sheet-pan-squash-dinner-is-a-reader-favorite.html
