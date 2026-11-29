@@ -1,3 +1,7 @@
+**Powerful Storm Is Poised to Inundate Southern California Next Week**\
+`The storm could bring the biggest rainfall event of the season so far to Southern California and lead to flooding and mudslides, forecasters said.`\
+https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html
+
 **15-Year-Old Died in Brooklyn Juvenile Detention Center, Police Say**\
 `The teenager was found unresponsive Saturday morning. A cause of death has not been made public.`\
 https://www.nytimes.com/2026/11/28/nyregion/brooklyn-juvenile-detention-death.html
