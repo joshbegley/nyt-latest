@@ -1,3 +1,7 @@
+**Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85**\
+`He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.`\
+https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html
+
 **Powerful Storm Is Poised to Inundate Southern California Next Week**\
 `The storm could bring the biggest rainfall event of the season so far to Southern California and lead to flooding and mudslides, forecasters said.`\
 https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html

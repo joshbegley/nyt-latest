@@ -1,3 +1,7 @@
+**Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85**\
+`He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.`\
+https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html
+
 **Powerful Storm Is Poised to Inundate Southern California Next Week**\
 `The storm could bring the biggest rainfall event of the season so far to Southern California and lead to flooding and mudslides, forecasters said.`\
 https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/28/arts/chronixx-roots-reggae-revivalist-returns
 **California Cities Are Adding Extra Insurance Against El Niño**\
 `Communities are looking for quicker access to recovery money in the face of a super El Niño and shrinking federal help.`\
 https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html
-
-**How a Cold War Peptide Landed on the F.D.A.’s Agenda**\
-`The peptide epitalon is now available by prescription in the United States. Its origin story starts with a Soviet meat-processing plant.`\
-https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html
 
