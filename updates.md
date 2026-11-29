@@ -1,3 +1,7 @@
+**Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election**\
+`With more than 70 percent of votes counted, far-right ministers are on track to join a Spanish government for the first time since the country’s dictatorship ended in the 1970s.`\
+https://www.nytimes.com/live/2026/11/29/world/spain-election-results
+
 **Gen Z New Yorkers Can’t Afford to Skip This Line**\
 `The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.`\
 https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html
