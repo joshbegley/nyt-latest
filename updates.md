@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Nov. 30, 2026**\
+`Danny Reichert gives precise coordinates.`\
+https://www.nytimes.com/2026/11/29/crosswords/daily-puzzlde-2026-11-30.html
+
 **Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez**\
 `Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.`\
 https://www.nytimes.com/live/2026/11/29/world/spain-election-results
