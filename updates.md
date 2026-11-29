@@ -1,3 +1,7 @@
+**New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine**\
+`Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.`\
+https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html
+
 **The Most Memorable Gift**\
 `We asked readers to tell us about the best present they ever received.`\
 https://www.nytimes.com/2026/11/29/briefing/the-most-memorable-gift.html

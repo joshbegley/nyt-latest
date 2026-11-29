@@ -1,3 +1,7 @@
+**New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine**\
+`Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.`\
+https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html
+
 **The Most Memorable Gift**\
 `We asked readers to tell us about the best present they ever received.`\
 https://www.nytimes.com/2026/11/29/briefing/the-most-memorable-gift.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/world/middleeast/100000011312619/israel-strike-gaz
 **EPA Sees No Elevated Lead in Water After Iowa Detonation, but Key Data Is Still to Come**\
 `The agency’s early tests showed no rise in lead levels in drinking water sources outside the plume. Results from soil, dust and the detonation site are pending.`\
 https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html
-
-**Sinister New Horror Novels**\
-`Our columnist on terrific new horror fiction.`\
-https://www.nytimes.com/2026/11/28/books/review/new-horror-novels.html
 
