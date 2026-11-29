@@ -1,3 +1,7 @@
+**No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
+`Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.`\
+https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html
+
 **Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout**\
 `A fight is escalating over the direction of the political movement that President Trump started.`\
 https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html
