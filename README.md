@@ -162,7 +162,7 @@ https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
 `Getting a compliment on the record, having a slapstick day and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/11/29/nyregion/metropolitan-diary.html
 
-**Apply for Jobs in Person? Young New Yorkers Can’t Wait to Line Up.**\
+**Gen Z New Yorkers Can’t Afford to Skip This Line**\
 `The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.`\
 https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html
 
