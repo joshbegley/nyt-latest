@@ -1,3 +1,7 @@
+**Live Updates: Spain Votes in Snap Election That Could Topple Sánchez**\
+`Polls indicated that a right-wing bloc could win Sunday’s elections, potentially unseating Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders.`\
+https://www.nytimes.com/live/2026/11/29/world/spain-election-results
+
 **No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
 `Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.`\
 https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/28/crosswords/daily-puzzle-2026-11-29.html
 **Netanyahu, Under Pressure, Offers Rival Lead in Unity Government**\
 `Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.`\
 https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html
-
-**Black Friday Shoppers Spend Big on Tech Despite Tight Budgets**\
-`Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.`\
-https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html
 
