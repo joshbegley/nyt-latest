@@ -1,3 +1,23 @@
+**Quote of the Day: Fewer Than Before Know the Land and the Sky**\
+`Quotation of the Day for Sunday, November 29, 2026.`\
+https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-fewer-than-before-know-the-land-and-the-sky.html
+
+**Afrikaners Cry Foul Over White Supremacy Accusations**\
+`Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.`\
+https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html
+
+**It Took Her Years to Land a Government Job in India. Then It Got Canceled.**\
+`Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.`\
+https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html
+
+**Spain’s Far Right Could Break Through in Elections on Sunday: What to Know**\
+`After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.`\
+https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html
+
+**From the Front Page: The U.N. Approves Plan for Separate Arab and Jewish States on Nov. 29, 1947**\
+`The General Assembly approved a proposal for the “partition of Palestine” into two states.`\
+https://www.nytimes.com/2026/11/29/learning/from-the-front-page-the-un-approves-plan-for-separate-arab-and-jewish-states-on-nov-29-1947.html
+
 **Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85**\
 `He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.`\
 https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html
