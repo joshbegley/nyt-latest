@@ -1,3 +1,7 @@
+**Who Might Be the Next Leader of the New York State Senate?**\
+`Andrea Stewart-Cousins had been unanimously re-elected as leader weeks before her sudden death on Friday. Several lawmakers are jousting to replace her.`\
+https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html
+
 **Theodore Zeldin, Historian Who Dazzled the French, Dies at 93**\
 `An idiosyncratic exploration of fascinating details, his 2,000-page account of France from 1848 to 1945 created a literary sensation in the 1970s.`\
 https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html
