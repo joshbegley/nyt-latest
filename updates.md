@@ -1,3 +1,7 @@
+**Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny**\
+`The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
+https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html
+
 **Sweet Treats**\
 `We have some cookie recipes for you.`\
 https://www.nytimes.com/2026/11/30/briefing/sweet-treats.html
