@@ -1,3 +1,15 @@
+**Sweet Treats**\
+`We have some cookie recipes for you.`\
+https://www.nytimes.com/2026/11/30/briefing/sweet-treats.html
+
+**Why Is Kim Jong-un Going to China, and What’s in It for Xi?**\
+`The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.`\
+https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html
+
+**French Onion Soup, Only Heartier and Faster**\
+`Hetty Lui McKinnon adds white beans — and a clever onion cooking technique — to her take on the bistro classic.`\
+https://www.nytimes.com/2026/11/30/dining/french-onion-soup-only-heartier-and-faster.html
+
 **Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny**\
 `The chipmaker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
 https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html
@@ -181,16 +193,4 @@ https://www.nytimes.com/video/arts/dance/100000011262042/nyc-rave-wheelchair.htm
 **A Manhattan Love Story in Search of an Apartment**\
 `A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.`\
 https://www.nytimes.com/2026/11/30/realestate/a-manhattan-love-story-in-search-of-an-apartment.html
-
-**You May Not Know It, but You Are Financing the A.I. Boom**\
-`How higher borrowing costs, power bills and concentrated retirement accounts finance the A.I. boom.`\
-https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-costs.html
-
-**Navigating a New Body, She Found That a Rave Could Be a Refuge**\
-`An invitation to the dance floor helped a writer who was coming to terms with grief and disability. What she discovered was possibility.`\
-https://www.nytimes.com/2026/11/30/arts/dance/rave-dance-music-disability.html
-
-**Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon**\
-`The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\
-https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html
 
