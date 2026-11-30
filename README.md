@@ -1,3 +1,7 @@
+**Learning Network: 10 Tips on Conducting Interviews**\
+`We share advice on a core part of reporting: getting sources to talk.`\
+https://www.nytimes.com/2026/11/30/learning/learning-network-10-tips-on-conducting-interviews.html
+
 **Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks**\
 `The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/30/arts/television/pride-prejudice-emma-corrin-j
 **Nature Is Scary. So Are These Horror Movies.**\
 `After “The Host” and “Godzilla Minus Zero,” stream these 6 eco-horror movies.`\
 https://www.nytimes.com/2026/11/30/movies/eco-horror-movies-host-godzilla.html
-
-**A Long-Overlooked Breast Cancer is Becoming More Common**\
-`Lobular breast cancer often doesn’t cause a lump. As rates rise, scientists are looking for better ways to detect it.`\
-https://www.nytimes.com/2026/11/30/well/lobular-breast-cancer-rates-programs.html
 
