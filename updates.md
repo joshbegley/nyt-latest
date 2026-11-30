@@ -1,3 +1,11 @@
+**Permission to Build**\
+`We look at a big bill aimed at speeding up building.`\
+https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html
+
+**Trump Can’t Veto Blue State Governors**\
+`By embracing interstate agreements, states controlled by Democrats can advance an affordability agenda without waiting for Congress or the president.`\
+https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html
+
 **Stocks Set to Climb, Rallying at the End of Another Month of Declines**\
 `The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
 https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html

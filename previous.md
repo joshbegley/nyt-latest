@@ -1,3 +1,7 @@
+**Permission to Build**\
+`We look at a big bill aimed at speeding up building.`\
+https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html
+
 **Stocks Set to Climb, Rallying at the End of Another Month of Declines**\
 `The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
 https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
@@ -86,7 +90,7 @@ https://www.nytimes.com/2026/11/30/movies/eco-horror-movies-host-godzilla.html
 `Lobular breast cancer often doesn’t cause a lump. As rates rise, scientists are looking for better ways to detect it.`\
 https://www.nytimes.com/2026/11/30/well/lobular-breast-cancer-rates-programs.html
 
-**Democrats Can Lower Costs. They Don’t Need Trump to Do It.**\
+**Trump Can’t Veto Blue State Governors**\
 `By embracing interstate agreements, states controlled by Democrats can advance an affordability agenda without waiting for Congress or the president.`\
 https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/world/europe/100000011314202/spain-election-far-ri
 **How a Bartender Lives on $40,000 in Brooklyn**\
 `Kaela Eagleston, 36, works five days a week closing a slew of bars in Brooklyn. Despite the hectic schedule, she has nightmares about leaving New York.`\
 https://www.nytimes.com/interactive/2026/11/30/nyregion/nyc-budgeting-affordability-eagleston.html
-
-**N.Y.C. Comptroller to Order Mamdani to Tighten Security Against Hackers**\
-`The New York City comptroller is expected to require the Mamdani administration to better protect city financial systems from cyberattacks in the wake of a hack on the Queens library system.`\
-https://www.nytimes.com/2026/11/30/nyregion/nyc-cybersecurity-hackers-mamdani.html
 
