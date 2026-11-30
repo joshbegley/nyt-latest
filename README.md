@@ -1,3 +1,11 @@
+**In France, to Feast Is Political**\
+`Like it or not, to feast in France has become political.`\
+https://www.nytimes.com/2026/11/30/opinion/france-far-right.html
+
+**‘Pride and Prejudice’ and 6 More Shows to Watch on TV This Week**\
+`The Jane Austen novel gets a new TV adaptation, and a docu-series about World War II premieres.`\
+https://www.nytimes.com/2026/11/30/arts/television/pride-and-prejudice-tv-this-week.html
+
 **Vox Party Gains as Spain Swings Right, Testing European Politics**\
 `The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.`\
 https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-i
 **At These Nuptials, Wedding Crashers Are Welcome**\
 `A new website lets strangers R.S.V.P. to weddings for a fee. Here’s a firsthand look at what happens when you don’t know the couple.`\
 https://www.nytimes.com/2026/11/29/style/not-a-wedding-crasher-wedding-tickets-invite.html
-
-**Asha Puthli Finally Gets Her Due**\
-`At 81, a singer who dared to blend disco, jazz and South Asian sounds is finally getting her due.`\
-https://www.nytimes.com/2026/11/29/style/asha-puthli-singer-comeback-gorillaz.html
-
-**A Town in Portugal Is Home to Just One Full-Time Resident**\
-`Destination: Talasnal, Portugal. Population: One.`\
-https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html
 
