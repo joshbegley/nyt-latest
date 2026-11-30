@@ -2,7 +2,7 @@
 `The fight over Chuck Schumer reflects a big divide in his party.`\
 https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html
 
-**Alabama Reaches Deal with Justice Department to Fix Violent Prisons**\
+**Alabama Reaches Deal With Justice Department to Fix Violent Prisons**\
 `For years, the state has faced accusations that it did little to prevent rampant violence and sexual abuse in its prisons. A proposed federal court order would allow the state to phase in reforms.`\
 https://www.nytimes.com/2026/11/30/us/alabama-justice-department-prisons-court-order.html
 
