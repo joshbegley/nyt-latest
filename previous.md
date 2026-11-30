@@ -82,13 +82,13 @@ https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html
 `President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html
 
-**Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.**\
-`The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.`\
-https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html
-
 **Trump Family’s Ties to Nvidia Draw Questions and Criticism**\
 `The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.`\
 https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html
+
+**Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.**\
+`The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.`\
+https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html
 
 **Book Review: ‘The Bridge,” by Colm Toibin**\
 `In Colm Toibin’s spare new novella, a new bridge brings opportunity, and trouble, to a remote Spanish valley.`\
