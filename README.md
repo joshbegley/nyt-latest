@@ -1,3 +1,7 @@
+**Spain’s Election Gives Far Right Route to Power**\
+`Conservatives defeated Prime Minister Pedro Sánchez, potentially letting far-right politicians into the Spanish government for the first time in decades.`\
+https://www.nytimes.com/video/world/europe/100000011314202/spain-election-far-right.html
+
 **How a Bartender Lives on $40,000 in Brooklyn**\
 `Kaela Eagleston, 36, works five days a week closing a slew of bars in Brooklyn. Despite the hectic schedule, she has nightmares about leaving New York.`\
 https://www.nytimes.com/interactive/2026/11/30/nyregion/nyc-budgeting-affordability-eagleston.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html
 **How We Chose the 10 Most Important Days of the Last 175 Years**\
 `A panel of historians, including the filmmaker Ken Burns, debated the news from a span of nearly 64,000 dates.`\
 https://www.nytimes.com/2026/11/29/insider/most-important-days-in-modern-history.html
-
-**How Shakespeare’s ‘Much Ado’ Birthed the ‘Enemies-to-Lovers’ Genre**\
-`A new Broadway revival reminds us that the “enemies-to-lovers” genre was born when Shakespeare met Sally … and Harry and Rachel and Ross.`\
-https://www.nytimes.com/2026/11/29/theater/shakespeare-much-ado-about-nothing-rom-coms.html
 
