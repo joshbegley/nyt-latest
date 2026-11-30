@@ -1,3 +1,11 @@
+**Hoisin Garlic Noodles**\
+`A staple Cantonese ingredient, thick and fragrant hoisin sauce is often used as a glaze for meat, but also serves as a robust, sweet and salty seasoning for these noodles.`\
+https://www.nytimes.com/video/dining/100000011316130/hoisin-garlic-noodles.html
+
+**N.Y.C. Transit Discount Expands to Include 340,000 More Riders**\
+`The city’s Fair Fares program now offers half-price rides on the subway, bus and paratransit systems to 1.3 million lower-income New Yorkers.`\
+https://www.nytimes.com/2026/11/30/nyregion/nyc-public-transit-discount-subway-bus-paratransit.html
+
 **French Runners Detained for Allegedly Trespassing Historical Chilean Site**\
 `Fourteen runners were detained for allegedly trespassing onto the Atacama Giant in Chile. Officials have launched an investigation to inspect for any damage.`\
 https://www.nytimes.com/video/world/americas/100000011315576/chile-france-atacama-giant-preservation.html
@@ -134,8 +142,8 @@ https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hea
 `We look at a big bill aimed at speeding up building.`\
 https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html
 
-**Wall St. Faces Third Losing Month After A.I. Trade Unravels**\
-`The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
+**Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels**\
+`The S&P 500 had its worst monthly performance since March, despite a rally in the last week.`\
 https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
 
 **The Far Right’s Big Night in Spain, and the Link Between Gold and Deadly Diseases**\
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/11/30/us/la-trash-geyser-landfill-explosion.html
 **Science Can Still Save Humanity**\
 `Scientific inquiry was targeted because the animating force behind it — curiosity — is one of the most powerful weapons that we the people have.`\
 https://www.nytimes.com/2026/11/30/opinion/charity-holiday-gift-science-education.html
-
-**What Role, If Any, Should A.I. Have in Schools?**\
-`Do you think A.I. has positively impacted your learning experience?`\
-https://www.nytimes.com/2026/11/30/learning/what-role-if-any-should-ai-have-in-schools.html
-
-**Sweater Weather Is Canceled. Blame El Niño.**\
-`Warmer weather is depressing sales of winter wear. On the West Coast, though, where El Niño has fueled a dramatic surf, wet suits are selling out.`\
-https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailers.html
 
