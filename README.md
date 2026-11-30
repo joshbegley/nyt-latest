@@ -1,5 +1,5 @@
 **With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace**\
-`President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Benjamin Netanyahu to move ahead with the truce.`\
+`President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html
 
 **Trump Family’s Ties to Nvidia Draw Questions and Criticism**\
