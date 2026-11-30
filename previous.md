@@ -1,3 +1,15 @@
+**Chocolate Chia Pudding**\
+`Ideal for a quick, grab-and-go breakfast or snack, chocolate chia pudding is a nutritional powerhouse that takes minimal effort to prepare.`\
+https://www.nytimes.com/video/dining/100000011316118/chocolate-chia-pudding.html
+
+**Beef Braciole**\
+`Braciole is a hearty southern Italian dish involving thinly pounded top round steaks that are stuffed, rolled and simmered; traditional fillings vary by location.`\
+https://www.nytimes.com/video/dining/100000011316117/beef-braciole.html
+
+**Former President of France, Nicolas Sarkozy, Loses Appeal in Graft Case**\
+`Nicolas Sarkozy, a former president of France, has lost an appeal in a graft case after he was found guilty last year of conspiring to seek presidential campaign funding from the Libyan government.`\
+https://www.nytimes.com/video/world/europe/100000011315507/sarkozy-loses-appeal-former-france-president.html
+
 **Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree**\
 `A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.`\
 https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html
@@ -66,7 +78,7 @@ https://www.nytimes.com/2026/11/30/us/pregnant-inmate-captured-new-mexico.html
 `People crossed the border between Estonia and Russia a day before it was expected to close for at least six months in response to what Estonian officials called Russian acts of sabotage. Travelers, who declined to share their full names for their own safety, said they were sad to see the border close.`\
 https://www.nytimes.com/video/world/europe/100000011314848/russia-estonia-border-closure.html
 
-**The Pendant that Niecy Nash-Betts Helps Remind Her of Her Brother**\
+**Niecy Nash-Betts Keeps Her Brother Close With This Pendant**\
 `The Emmy-winning actress keeps her brother’s memory alive with a simple piece of jewelry.`\
 https://www.nytimes.com/2026/11/30/style/pendant-jewelry-niecy-nash-betts-brother.html
 
@@ -181,16 +193,4 @@ https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.ht
 **Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.**\
 `The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.`\
 https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html
-
-**Trump Family’s Ties to Nvidia Draw Questions and Criticism**\
-`The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.`\
-https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html
-
-**Book Review: ‘The Bridge,” by Colm Toibin**\
-`In Colm Toibin’s spare new novella, a new bridge brings opportunity, and trouble, to a remote Spanish valley.`\
-https://www.nytimes.com/2026/11/30/books/review/colm-toibin-bridge.html
-
-**‘Trash Geyser’ Is Latest Trouble at a Closed California Landfill**\
-`A powerful eruption of gas and waste at the Chiquita Canyon Landfill on Nov. 16 prompted many residents to temporarily relocate. Complaints about the site have persisted for years.`\
-https://www.nytimes.com/2026/11/30/us/la-trash-geyser-landfill-explosion.html
 

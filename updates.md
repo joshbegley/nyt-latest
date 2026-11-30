@@ -1,3 +1,19 @@
+**Chocolate Chia Pudding**\
+`Ideal for a quick, grab-and-go breakfast or snack, chocolate chia pudding is a nutritional powerhouse that takes minimal effort to prepare.`\
+https://www.nytimes.com/video/dining/100000011316118/chocolate-chia-pudding.html
+
+**Beef Braciole**\
+`Braciole is a hearty southern Italian dish involving thinly pounded top round steaks that are stuffed, rolled and simmered; traditional fillings vary by location.`\
+https://www.nytimes.com/video/dining/100000011316117/beef-braciole.html
+
+**Former President of France, Nicolas Sarkozy, Loses Appeal in Graft Case**\
+`Nicolas Sarkozy, a former president of France, has lost an appeal in a graft case after he was found guilty last year of conspiring to seek presidential campaign funding from the Libyan government.`\
+https://www.nytimes.com/video/world/europe/100000011315507/sarkozy-loses-appeal-former-france-president.html
+
+**Niecy Nash-Betts Keeps Her Brother Close With This Pendant**\
+`The Emmy-winning actress keeps her brother’s memory alive with a simple piece of jewelry.`\
+https://www.nytimes.com/2026/11/30/style/pendant-jewelry-niecy-nash-betts-brother.html
+
 **Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree**\
 `A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.`\
 https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html
