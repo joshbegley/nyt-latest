@@ -1,3 +1,11 @@
+**Video Shows Agent Dragging Man From California Market**\
+`The agent used a spray to deter people who were trying to prevent the man’s detention on Sunday at the Fiesta Market in Lamont, Calif., southeast of Bakersfield.`\
+https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html
+
+**Fired Warner Bros. Film Chiefs Land at Netflix**\
+`Pamela Abdy and Michael De Luca will run their own film label, which will produce five movies a year.`\
+https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html
+
 **Map: 4.4-Magnitude Earthquake Shakes Nevada**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html
