@@ -1,3 +1,11 @@
+**Thomas Noguchi, Hollywood’s ‘Coroner to the Stars,’ Dies at 99**\
+`Before being forced out of office, he investigated — and spoke freely about — the deaths of stars like Marilyn Monroe and Sharon Tate.`\
+https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html
+
+**Learning Network: 10 Tips on Conducting Interviews**\
+`We share advice on a core part of reporting: getting sources to talk.`\
+https://www.nytimes.com/2026/11/30/learning/learning-network-10-tips-on-conducting-interviews.html
+
 **Sweater Weather Is Canceled. Blame El Niño.**\
 `Warmer weather is depressing sales of winter wear. On the West Coast, though, where El Niño has fueled a dramatic surf, wet suits are selling out.`\
 https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailers.html
