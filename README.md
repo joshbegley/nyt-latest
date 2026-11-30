@@ -128,7 +128,7 @@ https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html
 
 **Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.**\
 `A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.`\
-https://www.nytimes.com/2026/11/30/us/hegseth-is-eager-to-bring-back-firing-squads-in-1945-the-army-hid-one.html
+https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html
 
 **‘EuroTrip’: The Predictably Raunchy, but Daringly Loony, Teen Sex Comedy**\
 `Written by three “Seinfeld” alums, this R-rated 2004 romp transcended its formulaic premise with an iconic Matt Damon cameo and gags pushed to cartoonish lengths.`\
