@@ -1,6 +1,6 @@
 **Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Warning**\
 `View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/11/29/world/29wea-quake-tracker-bering-sea-nytjc8o1-v2.html
+https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html
 
 **Teen, 15, Slept on Floor in Juvenile Center Where He Died, Mother Says**\
 `Omari Harrell died Saturday at a juvenile detention center in Brooklyn. He had been stabbed days before, and his mother said he should not have been discharged from the hospital.`\
