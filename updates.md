@@ -1,3 +1,15 @@
+**Sweet Treats**\
+`We have some cookie recipes for you.`\
+https://www.nytimes.com/2026/11/30/briefing/sweet-treats.html
+
+**Why Is Kim Jong-un Going to China, and What’s in It for Xi?**\
+`The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.`\
+https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html
+
+**French Onion Soup, Only Heartier and Faster**\
+`Hetty Lui McKinnon adds white beans — and a clever onion cooking technique — to her take on the bistro classic.`\
+https://www.nytimes.com/2026/11/30/dining/french-onion-soup-only-heartier-and-faster.html
+
 **Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny**\
 `The chipmaker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
 https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html
