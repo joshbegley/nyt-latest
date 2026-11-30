@@ -1,3 +1,7 @@
+**Judge Delays Execution of Fort Hood Shooter**\
+`Also, an unusually strong storm threatens Southern California. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/11/30/briefing/fort-hood-execution-california-rain.html
+
 **An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.**\
 `Los Angeles residents are preparing for a deluge that could flood streets and cause mudslides. The region has become all too familiar with perilous moments.`\
 https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/interactive/2026/11/30/world/americas/earthquake-mexico.
 **Spain’s Election Gives Far Right Route to Power**\
 `Prime Minister Pedro Sánchez of Spain resigned as leader of the left-wing Socialist Party after right-wing groups swept to a resounding victory. Far-right politicians could enter the government for the first time in decades.`\
 https://www.nytimes.com/video/world/europe/100000011314952/spain-election-sanchez-right.html
-
-**Jensen Huang in the Hot Seat**\
-`Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.`\
-https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html
 

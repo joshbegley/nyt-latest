@@ -1,3 +1,7 @@
+**An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.**\
+`Los Angeles residents are preparing for a deluge that could flood streets and cause mudslides. The region has become all too familiar with perilous moments.`\
+https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html
+
 **Student News Quiz: Public Schools, Bag Charms, Nvidia**\
 `Have you been paying attention to current events recently? See how well you do on this week’s news quiz for students.`\
 https://www.nytimes.com/quiz/2026/11/30/learning/30studentnewsquiz-ln.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/world/europe/100000011314952/spain-election-sanche
 **Jensen Huang in the Hot Seat**\
 `Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.`\
 https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html
-
-**Permission to Build**\
-`We look at a big bill aimed at speeding up building.`\
-https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html
 
