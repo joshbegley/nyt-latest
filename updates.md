@@ -1,3 +1,7 @@
+**Navigating a New Body, She Found That a Rave Could Be a Refuge**\
+`An invitation to the dance floor helped a writer who was coming to terms with grief and disability. What she discovered was possibility.`\
+https://www.nytimes.com/2026/11/30/arts/dance/rave-dance-music-disability.html
+
 **How Many Species Still Exist?**\
 `And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.`\
 https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html
