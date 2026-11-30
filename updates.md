@@ -1,4 +1,8 @@
 **Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance**\
+`The producers of the “Christmas Spectacular” at Radio City Music Hall did not explain the circumstances of Julie Branam’s exit so early in the holiday run.`\
+https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html
+
+**Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance**\
 `The producers of the “Christmas Spectacular” at Radio City Music Hall have not explained why Julie Branam exited during its holiday run.`\
 https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html
 
