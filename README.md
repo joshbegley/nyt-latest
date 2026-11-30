@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hea
 `We look at a big bill aimed at speeding up building.`\
 https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html
 
-**Stocks Set to Climb, but Rally Isn’t Enough to Offset Another Monthly Decline**\
+**Stocks Set to Climb, but Not Enough to Offset Another Monthly Decline**\
 `The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
 https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
 
@@ -31,7 +31,7 @@ https://www.nytimes.com/2026/11/30/crosswords/strands-sidekick-1003.html
 https://www.nytimes.com/2026/11/30/crosswords/wordle-review-1991.html
 
 **French Politician Convicted of Glorifying Terrorism in Social Media Post**\
-`Rima Hassan, a far-left member of the European Parliament and a well-known advocate of Palestinian rights, stood trial over a post in which she quoted a perpetrator of a 1972 massacre in Israel.`\
+`Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel.`\
 https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html
 
 **Held Back on Gaza Deal, Trump Convenes Board of Peace**\
