@@ -1,3 +1,11 @@
+**In France, to Feast Is Political**\
+`Like it or not, to feast in France has become political.`\
+https://www.nytimes.com/2026/11/30/opinion/france-far-right.html
+
+**‘Pride and Prejudice’ and 6 More Shows to Watch on TV This Week**\
+`The Jane Austen novel gets a new TV adaptation, and a docu-series about World War II premieres.`\
+https://www.nytimes.com/2026/11/30/arts/television/pride-and-prejudice-tv-this-week.html
+
 **Vox Party Gains as Spain Swings Right, Testing European Politics**\
 `The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.`\
 https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html
