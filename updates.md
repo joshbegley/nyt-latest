@@ -1,3 +1,11 @@
+**How Much Pro Bono in Big Law?**\
+`Readers respond to “The Big Flaw in Big Law,” an Opinion guest essay by John C. Coffee Jr.`\
+https://www.nytimes.com/2026/11/30/opinion/letters/big-law-pro-bono.html
+
+**Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings**\
+`Weather forecasters have issued one of their most intense rain warnings for Tuesday.`\
+https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html
+
 **Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison**\
 `The Turkish government annulled the diploma of a former Istanbul mayor, barring him from challenging President Recep Tayyip Erdogan. So he got another.`\
 https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html

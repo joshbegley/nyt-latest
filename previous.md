@@ -1,3 +1,7 @@
+**How Much Pro Bono in Big Law?**\
+`Readers respond to “The Big Flaw in Big Law,” an Opinion guest essay by John C. Coffee Jr.`\
+https://www.nytimes.com/2026/11/30/opinion/letters/big-law-pro-bono.html
+
 **Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison**\
 `The Turkish government annulled the diploma of a former Istanbul mayor, barring him from challenging President Recep Tayyip Erdogan. So he got another.`\
 https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.ht
 `Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.`\
 https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html
 
-**Unusually Strong Storm Prompts Evacuation Warnings in Southern California**\
+**Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings**\
 `Weather forecasters have issued one of their most intense rain warnings for Tuesday.`\
 https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-h
 **‘EuroTrip’: The Predictably Raunchy, but Daringly Loony, Teen Sex Comedy**\
 `Written by three “Seinfeld” alums, this R-rated 2004 romp transcended its formulaic premise with an iconic Matt Damon cameo and gags pushed to cartoonish lengths.`\
 https://www.nytimes.com/2026/11/30/movies/eurotrip-matt-damon-scotty-doesnt-know.html
-
-**In Brooklyn, the Brownstone Boys Take On an Indian Adaptation**\
-`An Indian couple wanted to connect their new home in Bedford-Stuyvesant to their home country.`\
-https://www.nytimes.com/2026/11/30/realestate/in-brooklyn-the-brownstone-boys-take-on-an-indian-adaptation.html
 
