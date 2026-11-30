@@ -1,3 +1,7 @@
+**Un fuerte sismo sacude el sur de México**\
+`Mira la localización del epicentro del sismo y el área de movimiento.`\
+https://www.nytimes.com/interactive/2026/11/30/espanol/terremoto-mexico-oaxaca.html
+
 **Navigating a New Body, She Found That a Rave Could Be a Refuge**\
 `An invitation to the dance floor helped a writer who was coming to terms with grief and disability. What she discovered was possibility.`\
 https://www.nytimes.com/2026/11/30/arts/dance/rave-dance-music-disability.html
