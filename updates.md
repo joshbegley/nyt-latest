@@ -1,3 +1,7 @@
+**Pregnant New Mexico Inmate Arrested Days After Escape From Whataburger Parking Lot**\
+`Rebecca Taylor, 26, fled in a New Mexico Corrections Department transport vehicle on Wednesday on her way back to prison from a prenatal appointment.`\
+https://www.nytimes.com/2026/11/30/us/pregnant-inmate-captured-new-mexico.html
+
 **Final Day of Crossing as Estonia Is Set to Close Russia Border**\
 `People crossed the border between Estonia and Russia a day before it was expected to close for at least six months in response to what Estonian officials called Russian acts of sabotage. Travelers, who declined to share their full names for their own safety, said they were sad to see the border close.`\
 https://www.nytimes.com/video/world/europe/100000011314848/russia-estonia-border-closure.html
