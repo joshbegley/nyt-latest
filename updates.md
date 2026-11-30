@@ -1,3 +1,11 @@
+**Oxford’s 2026 Word of the Year Is ‘Slopaganda’**\
+`The term — used to describe obviously fake political messaging created with A.I. — beat out “doomerism,” “post-literate” and “microdrama.”`\
+https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html
+
+**The Best Movies and TV Shows Coming to Netflix in December**\
+`Yet another “Pride and Prejudice” adaptation and a new animated film from Brad Bird are among this month’s highlights.`\
+https://www.nytimes.com/2026/11/30/arts/television/netflix-new-december.html
+
 **David Fincher Used A.I. to Construct a Scene in ‘Cliff Booth’**\
 `The director said moviemaking should embrace technologies that increase speed and allow for creative risks.`\
 https://www.nytimes.com/2026/11/30/movies/david-fincher-ai-cliff-booth.html
