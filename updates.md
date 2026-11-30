@@ -1,3 +1,7 @@
+**French Politician Convicted of Glorifying Terrorism in Social Media Post**\
+`Rima Hassan, a far-left member of the European Parliament and a well-known advocate of Palestinian rights, stood trial over a post in which she quoted a perpetrator of a 1972 massacre in Israel.`\
+https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html
+
 **With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace**\
 `President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html

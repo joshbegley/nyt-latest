@@ -1,3 +1,7 @@
+**French Politician Convicted of Glorifying Terrorism in Social Media Post**\
+`Rima Hassan, a far-left member of the European Parliament and a well-known advocate of Palestinian rights, stood trial over a post in which she quoted a perpetrator of a 1972 massacre in Israel.`\
+https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html
+
 **With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace**\
 `President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html
 **A Real-Life Riff on ‘The Truman Show’ Shocks Denmark**\
 `A comedian thought his moviemaking dreams had come true. He had been tricked, for months, by a cast of nearly 150 people.`\
 https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html
-
-**From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022**\
-`The chatbot gave millions of people their first hands-on experience with generative artificial intelligence and set off debate about technology’s role in education and the workplace.`\
-https://www.nytimes.com/2026/11/30/learning/from-the-front-page-openai-releases-chatgpt-on-nov-30-2022.html
 
