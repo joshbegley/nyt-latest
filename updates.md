@@ -1,3 +1,11 @@
+**Stocks Set to Climb, Rallying at the End of Another Month of Declines**\
+`The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
+https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
+
+**Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief**\
+`Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.`\
+https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html
+
 **The Far Right’s Big Night in Spain, and the Link Between Gold and Deadly Diseases**\
 `Plus, the fight over the Beach Boys.`\
 https://www.nytimes.com/2026/11/30/podcasts/the-headlines/spain-far-right-gold-disease.html
