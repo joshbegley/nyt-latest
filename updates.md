@@ -1,3 +1,7 @@
+**David Fincher Used A.I. to Construct a Scene in ‘Cliff Booth’**\
+`The director said moviemaking should embrace technologies that increase speed and allow for creative risks.`\
+https://www.nytimes.com/2026/11/30/movies/david-fincher-ai-cliff-booth.html
+
 **Ginger Chicken and Rice Soup With Zucchini**\
 `A simple base of aromatic garlic, ginger, bay leaf and turmeric flavors this cozy and nourishing chicken soup.`\
 https://www.nytimes.com/video/dining/100000011316133/ginger-chicken-and-rice-soup-with-zucchini.html
