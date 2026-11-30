@@ -82,7 +82,7 @@ https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.ht
 `A.I. makes it possible to keep celebrities alive and performing forever. But is that what we really want?`\
 https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html
 
-**Did I Raise My Sons to be Good to Women?**\
+**If You Want Better Men, Start With Your Sons**\
 `I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.`\
 https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html
 

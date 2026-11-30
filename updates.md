@@ -1,3 +1,15 @@
+**Pedro Sánchez Loses Re-Election in Spain to Conservatives**\
+`The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.`\
+https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html
+
+**Right-Wing Bloc Wins Spanish Election, Defeating Sánchez**\
+`Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.`\
+https://www.nytimes.com/live/2026/11/29/world/spain-election-results
+
+**A.I. Immortality Is the Ultimate Indignity**\
+`A.I. makes it possible to keep celebrities alive and performing forever. But is that what we really want?`\
+https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html
+
 **NYT Crossword Answers for Nov. 30, 2026**\
 `Danny Reichert gives precise coordinates.`\
 https://www.nytimes.com/2026/11/29/crosswords/daily-puzzle-2026-11-30.html
