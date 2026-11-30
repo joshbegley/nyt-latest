@@ -1,3 +1,7 @@
+**Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree**\
+`A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.`\
+https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html
+
 **Hoisin Garlic Noodles**\
 `A staple Cantonese ingredient, thick and fragrant hoisin sauce is often used as a glaze for meat, but also serves as a robust, sweet and salty seasoning for these noodles.`\
 https://www.nytimes.com/video/dining/100000011316130/hoisin-garlic-noodles.html
