@@ -1,3 +1,7 @@
+**Held Back on Gaza Deal, Trump Convenes Board of Peace**\
+`President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.`\
+https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html
+
 **Stocks Set to Climb, but Rally Isn’t Enough to Offset Another Monthly Decline**\
 `The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
 https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html

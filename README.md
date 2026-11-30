@@ -1,3 +1,7 @@
+**Jensen Huang in the Hot Seat**\
+`Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.`\
+https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html
+
 **Permission to Build**\
 `We look at a big bill aimed at speeding up building.`\
 https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/learning/15-minute-lesson-plan-dialect-quiz.h
 **Spain’s Election Gives Far Right Route to Power**\
 `Conservatives defeated Prime Minister Pedro Sánchez, potentially letting far-right politicians into the Spanish government for the first time in decades.`\
 https://www.nytimes.com/video/world/europe/100000011314202/spain-election-far-right.html
-
-**How a Bartender Lives on $40,000 in Brooklyn**\
-`Kaela Eagleston, 36, works five days a week closing a slew of bars in Brooklyn. Despite the hectic schedule, she has nightmares about leaving New York.`\
-https://www.nytimes.com/interactive/2026/11/30/nyregion/nyc-budgeting-affordability-eagleston.html
 
