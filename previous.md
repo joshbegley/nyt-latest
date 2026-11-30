@@ -1,3 +1,11 @@
+**Final Day of Crossing as Estonia Is Set to Close Russia Border**\
+`People crossed the border between Estonia and Russia a day before it was expected to close for at least six months in response to what Estonian officials called Russian acts of sabotage. Travelers, who declined to share their full names for their own safety, said they were sad to see the border close.`\
+https://www.nytimes.com/video/world/europe/100000011314848/russia-estonia-border-closure.html
+
+**The Pendant that Niecy Nash-Betts Helps Remind Her of Her Brother**\
+`The Emmy-winning actress keeps her brother’s memory alive with a simple piece of jewelry.`\
+https://www.nytimes.com/2026/11/30/style/pendant-jewelry-niecy-nash-betts-brother.html
+
 **Duterte Pleads Not Guilty to Crimes Against Humanity**\
 `Former President Rodrigo Duterte of the Philippines pleaded not guilty to three counts of crimes against humanity at his trial before the International Criminal Court.`\
 https://www.nytimes.com/video/world/asia/100000011314923/philippines-duterte-crimes-against-humanity-trial.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/11/30/t-magazine/slipper-shoes.html
 **For Art at Kennedy Airport, the Sky Is the Limit**\
 `“Great civic spaces need great art,” said Kathryn Garcia, executive director of the Port Authority. Check out these installations at J.F.K. while you’re waiting for your plane.`\
 https://www.nytimes.com/2026/11/30/arts/design/art-kennedy-airport.html
-
-**In Hotels and on Cruise Ships, Bunk Beds May Be the Cheaper Option**\
-`Bunk beds aren’t just in hostels. Lately, they can be found in resorts, urban boutique inns and even adults-only cruise ships.`\
-https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html
-
-**Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.**\
-`A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.`\
-https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html
 

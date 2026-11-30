@@ -1,3 +1,11 @@
+**Final Day of Crossing as Estonia Is Set to Close Russia Border**\
+`People crossed the border between Estonia and Russia a day before it was expected to close for at least six months in response to what Estonian officials called Russian acts of sabotage. Travelers, who declined to share their full names for their own safety, said they were sad to see the border close.`\
+https://www.nytimes.com/video/world/europe/100000011314848/russia-estonia-border-closure.html
+
+**The Pendant that Niecy Nash-Betts Helps Remind Her of Her Brother**\
+`The Emmy-winning actress keeps her brother’s memory alive with a simple piece of jewelry.`\
+https://www.nytimes.com/2026/11/30/style/pendant-jewelry-niecy-nash-betts-brother.html
+
 **Duterte Pleads Not Guilty to Crimes Against Humanity**\
 `Former President Rodrigo Duterte of the Philippines pleaded not guilty to three counts of crimes against humanity at his trial before the International Criminal Court.`\
 https://www.nytimes.com/video/world/asia/100000011314923/philippines-duterte-crimes-against-humanity-trial.html
