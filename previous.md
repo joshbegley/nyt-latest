@@ -1,0 +1,192 @@
+**NYT Crossword Answers for Nov. 30, 2026**\
+`Danny Reichert gives precise coordinates.`\
+https://www.nytimes.com/2026/11/29/crosswords/daily-puzzle-2026-11-30.html
+
+**Mike Love, Beach Boys Singer, Is Dead at 85**\
+`Mike Love, the Beach Boys singer of classic hits like “California Girls” and “Surfin’ U.S.A.,” died on Saturday in Malibu, Calif. He was 85.`\
+https://www.nytimes.com/video/arts/music/100000011313633/mike-love-dead.html
+
+**Saudi Warplanes and Cardamom Tea**\
+`We talk to a Times reporter covering the war in Yemen about life on the front, the resilient port city of Aden and the conflict’s global consequences.`\
+https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html
+
+**What to Know About Rodrigo Duterte’s Trial at the I.C.C.**\
+`Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.`\
+https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html
+
+**Who Might Be the Next Leader of the New York State Senate?**\
+`Andrea Stewart-Cousins had been unanimously re-elected as leader weeks before her sudden death on Friday. Several lawmakers are jousting to replace her.`\
+https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html
+
+**Theodore Zeldin, Historian Who Dazzled the French, Dies at 93**\
+`An idiosyncratic exploration of fascinating details, his 2,000-page account of France from 1848 to 1945 created a literary sensation in the 1970s.`\
+https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html
+
+**Mike Love’s 6 Essential Beach Boys Songs**\
+`Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.`\
+https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html
+
+**Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez**\
+`Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.`\
+https://www.nytimes.com/live/2026/11/29/world/spain-election-results
+
+**No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
+`Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.`\
+https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html
+
+**This Sheet-Pan Squash Dinner Is a Reader Favorite**\
+`“Love this recipe. It’s perfect.”`\
+https://www.nytimes.com/2026/11/29/dining/this-sheet-pan-squash-dinner-is-a-reader-favorite.html
+
+**Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack**\
+`Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov. 14.`\
+https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html
+
+**Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**\
+`In the band’s real and mythologized history, Love was the antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
+https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html
+
+**Spain Votes in Election That Could See Far Right Break Through**\
+`Polls opened in Spain on Sunday in an election that could oust Prime Minister Pedro Sánchez and bring the far right into a coalition government.`\
+https://www.nytimes.com/video/world/europe/100000011312527/spain-snap-elections-sanchez-far-right.html
+
+**It’s Time for Genevieve Ko’s Chile Crisp Fettuccine Alfredo With Spinach**\
+`No-chop? Yes, please.`\
+https://www.nytimes.com/2026/11/29/dining/its-time-for-genevieve-kos-chile-crisp-fettuccine-alfredo-with-spinach.html
+
+**A Round of Opinions on the Supreme Court**\
+`Readers respond to “Celebrate, Don’t Condemn, the Supreme Court,” an Opinion guest essay by William Baude.`\
+https://www.nytimes.com/2026/11/29/opinion/supreme-court.html
+
+**New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine**\
+`Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.`\
+https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html
+
+**The Most Memorable Gift**\
+`We asked readers to tell us about the best present they ever received.`\
+https://www.nytimes.com/2026/11/29/briefing/the-most-memorable-gift.html
+
+**Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis**\
+`The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.`\
+https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html
+
+**Our Education System Is Broken. You Can Help Fix It.**\
+`Here’s how you can give back this holiday season.`\
+https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html
+
+**Let Celebrities Rest in Peace**\
+`A.I. makes it possible to keep celebrities alive and performing forever. But is that what we really want?`\
+https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html
+
+**Did I Raise My Sons to be Good to Women?**\
+`I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.`\
+https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html
+
+**‘Pride and Prejudice’ Was Published 213 Years Ago. It Hasn’t Gotten Old Yet.**\
+`Jane Austen miraculously transcends the centuries with her flawed and fabulous characters.`\
+https://www.nytimes.com/2026/11/29/opinion/pride-and-prejudice-netflix-adaptation.html
+
+**My Father, John le Carré, Knew Whom to Trust**\
+`In a world where everything, and everyone, seems untrustworthy, here’s why spies have become beacons of moral clarity.`\
+https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html
+
+**Today’s Wordle Hints for November 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
+https://www.nytimes.com/2026/11/29/crosswords/wordle-review-1990.html
+
+**NYT Strands Hints for November 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
+https://www.nytimes.com/2026/11/29/crosswords/strands-sidekick-1002.html
+
+**NYT Connections Answers for November 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
+https://www.nytimes.com/2026/11/29/crosswords/connections-companion-1268.html
+
+**‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics**\
+`The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.`\
+https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html
+
+**Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout**\
+`A fight is escalating over the direction of the political movement that President Trump started.`\
+https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html
+
+**Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.**\
+`The term, coined by a group of British activists, was a finalist for Collins Dictionary’s Word of the Year.`\
+https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html
+
+**History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be**\
+`The picturesque Telephone Hill in Alaska’s capital captured what people “thought Alaska would be.” But a city facing an affordable housing shortage wants the real estate for apartments.`\
+https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html
+
+**Can Exposure to Black Mold Really Induce Murderous Rage?**\
+`Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.`\
+https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html
+
+**How We Chose the 10 Most Important Days of the Last 175 Years**\
+`A panel of historians, including the filmmaker Ken Burns, debated the news from a span of nearly 64,000 dates.`\
+https://www.nytimes.com/2026/11/29/insider/most-important-days-in-modern-history.html
+
+**How Shakespeare’s ‘Much Ado’ Birthed the ‘Enemies-to-Lovers’ Genre**\
+`A new Broadway revival reminds us that the “enemies-to-lovers” genre was born when Shakespeare met Sally … and Harry and Rachel and Ross.`\
+https://www.nytimes.com/2026/11/29/theater/shakespeare-much-ado-about-nothing-rom-coms.html
+
+**Record Gold Prices Are Fueling Deadly Disease Outbreaks**\
+`Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.`\
+https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html
+
+**Mover’s Remorse: Conservatives Rethink Leaving California for Texas**\
+`The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.`\
+https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html
+
+**How Demand for Gold Is Fueling Tuberculosis**\
+`Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.`\
+https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html
+
+**At These Nuptials, Wedding Crashers Are Welcome**\
+`A new website lets strangers R.S.V.P. to weddings for a fee. Here’s a firsthand look at what happens when you don’t know the couple.`\
+https://www.nytimes.com/2026/11/29/style/not-a-wedding-crasher-wedding-tickets-invite.html
+
+**Asha Puthli Finally Gets Her Due**\
+`At 81, a singer who dared to blend disco, jazz and South Asian sounds is finally getting her due.`\
+https://www.nytimes.com/2026/11/29/style/asha-puthli-singer-comeback-gorillaz.html
+
+**A Town in Portugal Is Home to Just One Full-Time Resident**\
+`Destination: Talasnal, Portugal. Population: One.`\
+https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html
+
+**A.I. Is His Wingman**\
+`To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?`\
+https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html
+
+**Your Holiday Politics Quiz Is Here**\
+`Test your knowledge of current events with a classic quiz from Gail Collins.`\
+https://www.nytimes.com/quiz/2026/11/29/opinion/holiday-politics-quiz.html
+
+**Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?**\
+`Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.`\
+https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
+
+**‘Afterward, I Agreed to Walk Her Back to Her Office on Mercer Street’**\
+`Getting a compliment on the record, having a slapstick day and more reader tales of New York City in this week’s Metropolitan Diary.`\
+https://www.nytimes.com/2026/11/29/nyregion/metropolitan-diary.html
+
+**Gen Z New Yorkers Can’t Afford to Skip This Line**\
+`The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.`\
+https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html
+
+**NYT Spelling Bee Answers for November 29, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/11/29/crosswords/spelling-bee-forum.html
+
+**5.0-Magnitude Earthquake Strikes Southern California**\
+`An earthquake of 5.0 magnitude shook Southern California on Saturday, rattling buildings, triggering car alarms and forcing at least one plane to abort its landing at Los Angeles International Airport.`\
+https://www.nytimes.com/video/us/100000011313367/los-angeles-earthquake-california.html
+
+**Quote of the Day: Fewer Than Before Know the Land and the Sky**\
+`Quotation of the Day for Sunday, November 29, 2026.`\
+https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-fewer-than-before-know-the-land-and-the-sky.html
+
+**Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists**\
+`Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.`\
+https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html
+
