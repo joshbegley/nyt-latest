@@ -1,3 +1,15 @@
+**How a Bartender Lives on $40,000 in Brooklyn**\
+`Kaela Eagleston, 36, works five days a week closing a slew of bars in Brooklyn. Despite the hectic schedule, she has nightmares about leaving New York.`\
+https://www.nytimes.com/interactive/2026/11/30/nyregion/nyc-budgeting-affordability-eagleston.html
+
+**N.Y.C. Comptroller to Order Mamdani to Tighten Security Against Hackers**\
+`The New York City comptroller is expected to require the Mamdani administration to better protect city financial systems from cyberattacks in the wake of a hack on the Queens library system.`\
+https://www.nytimes.com/2026/11/30/nyregion/nyc-cybersecurity-hackers-mamdani.html
+
+**NYT Spelling Bee Answers for November 30, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/11/30/crosswords/spelling-bee-forum.html
+
 **Word of the Day: intrinsically**\
 `This word has appeared in 48 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/11/30/learning/word-of-the-day-intrinsically.html
