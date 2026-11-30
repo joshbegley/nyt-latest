@@ -1,3 +1,7 @@
+**Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison**\
+`The Turkish government annulled the diploma of a former Istanbul mayor, barring him from challenging President Recep Tayyip Erdogan. So he got another.`\
+https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html
+
 **Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind**\
 `Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.`\
 https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html
