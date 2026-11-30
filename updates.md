@@ -1,3 +1,7 @@
+**The Local: Remembering David Carr**\
+`Also, why Minnesota’s immigration case backlog is down.`\
+https://www.nytimes.com/2026/11/30/briefing/david-carr.html
+
 **In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government**\
 `A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.`\
 https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html
