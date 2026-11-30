@@ -1,3 +1,15 @@
+**A White House Ally Could Soon Assume Watchdog Role**\
+`If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.`\
+https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html
+
+**Judge Delays Execution of Fort Hood Shooter**\
+`Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009.`\
+https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html
+
+**San Diego, California Weather Forecast**\
+`The sky will be filled with clouds tonight. The early morning hours likely will be cloudy and breezy. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
 **Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance**\
 `The producers of the “Christmas Spectacular” at Radio City Music Hall did not explain the circumstances of Julie Branam’s exit so early in the holiday run.`\
 https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html
