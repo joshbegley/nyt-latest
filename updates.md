@@ -1,3 +1,7 @@
+**Stocks Set to Climb, but Rally Isn’t Enough to Offset Another Monthly Decline**\
+`The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
+https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
+
 **Permission to Build**\
 `We look at a big bill aimed at speeding up building.`\
 https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html
