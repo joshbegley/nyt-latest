@@ -1,3 +1,7 @@
+**The Local: Remembering David Carr**\
+`Also, why Minnesota’s immigration case backlog is down.`\
+https://www.nytimes.com/2026/11/30/briefing/david-carr.html
+
 **In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government**\
 `A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.`\
 https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/30/well/lobular-breast-cancer-rates-programs.htm
 **Trump Can’t Veto Blue State Governors**\
 `By embracing interstate agreements, states controlled by Democrats can advance an affordability agenda without waiting for Congress or the president.`\
 https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html
-
-**Health Care Is the Affordability Crisis**\
-`The amount America spends on health care is already huge, and it’s growing fast.`\
-https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html
 

@@ -1,3 +1,11 @@
+**In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government**\
+`A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.`\
+https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html
+
+**Video Shows Man Dragged From California Market During Immigration Raid**\
+`An agent used a spray to deter people who were trying to prevent the man’s detention on Sunday at the Fiesta Market in Lamont, Calif., southeast of Bakersfield.`\
+https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html
+
 **Video Shows Agent Dragging Man From California Market**\
 `The agent used a spray to deter people who were trying to prevent the man’s detention on Sunday at the Fiesta Market in Lamont, Calif., southeast of Bakersfield.`\
 https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html
