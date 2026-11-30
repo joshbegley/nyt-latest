@@ -1,3 +1,7 @@
+**North Korean Leader Kim Jong Un to Visit China**\
+`The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”`\
+https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html
+
 **Pedro Sánchez Loses Re-Election in Spain to Conservatives**\
 `The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.`\
 https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/11/29/crosswords/spelling-bee-forum.html
 **5.0-Magnitude Earthquake Strikes Southern California**\
 `An earthquake of 5.0 magnitude shook Southern California on Saturday, rattling buildings, triggering car alarms and forcing at least one plane to abort its landing at Los Angeles International Airport.`\
 https://www.nytimes.com/video/us/100000011313367/los-angeles-earthquake-california.html
-
-**Quote of the Day: Fewer Than Before Know the Land and the Sky**\
-`Quotation of the Day for Sunday, November 29, 2026.`\
-https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-fewer-than-before-know-the-land-and-the-sky.html
 
