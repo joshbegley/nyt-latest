@@ -1,3 +1,7 @@
+**Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Warning**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/11/29/world/29wea-quake-tracker-bering-sea-nytjc8o1-v2.html
+
 **Teen, 15, Slept on Floor in Juvenile Center Where He Died, Mother Says**\
 `Omari Harrell died Saturday at a juvenile detention center in Brooklyn. He had been stabbed days before, and his mother said he should not have been discharged from the hospital.`\
 https://www.nytimes.com/2026/11/29/nyregion/brooklyn-juvenile-center-death-omari-harrell.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/11/29/nyregion/metropolitan-diary.html
 **Gen Z New Yorkers Can’t Afford to Skip This Line**\
 `The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.`\
 https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html
-
-**NYT Spelling Bee Answers for November 29, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/11/29/crosswords/spelling-bee-forum.html
 

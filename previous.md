@@ -62,13 +62,13 @@ https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.
 `Polls opened in Spain on Sunday in an election that could oust Prime Minister Pedro Sánchez and bring the far right into a coalition government.`\
 https://www.nytimes.com/video/world/europe/100000011312527/spain-snap-elections-sanchez-far-right.html
 
-**It’s Time for Genevieve Ko’s Chile Crisp Fettuccine Alfredo With Spinach**\
-`No-chop? Yes, please.`\
-https://www.nytimes.com/2026/11/29/dining/its-time-for-genevieve-kos-chile-crisp-fettuccine-alfredo-with-spinach.html
-
 **A Round of Opinions on the Supreme Court**\
 `Readers respond to “Celebrate, Don’t Condemn, the Supreme Court,” an Opinion guest essay by William Baude.`\
 https://www.nytimes.com/2026/11/29/opinion/supreme-court.html
+
+**It’s Time for Genevieve Ko’s Chile Crisp Fettuccine Alfredo With Spinach**\
+`No-chop? Yes, please.`\
+https://www.nytimes.com/2026/11/29/dining/its-time-for-genevieve-kos-chile-crisp-fettuccine-alfredo-with-spinach.html
 
 **New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine**\
 `Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.`\
