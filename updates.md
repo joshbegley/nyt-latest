@@ -1,3 +1,7 @@
+**ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.**\
+`The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.`\
+https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html
+
 **French Former President Loses Appeal in Graft Case**\
 `Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.`\
 https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html
