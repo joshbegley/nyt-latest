@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: Dialect Quiz**\
+`Y’all? Youse? You Guys? What does the way you speak say about where you’re from and who you are? Why does that matter?`\
+https://www.nytimes.com/2026/11/30/learning/15-minute-lesson-plan-dialect-quiz.html
+
 **Spain’s Election Gives Far Right Route to Power**\
 `Conservatives defeated Prime Minister Pedro Sánchez, potentially letting far-right politicians into the Spanish government for the first time in decades.`\
 https://www.nytimes.com/video/world/europe/100000011314202/spain-election-far-right.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-pre
 **Can Exposure to Black Mold Really Induce Murderous Rage?**\
 `Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.`\
 https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html
-
-**How We Chose the 10 Most Important Days of the Last 175 Years**\
-`A panel of historians, including the filmmaker Ken Burns, debated the news from a span of nearly 64,000 dates.`\
-https://www.nytimes.com/2026/11/29/insider/most-important-days-in-modern-history.html
 
