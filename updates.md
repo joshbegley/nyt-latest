@@ -1,3 +1,7 @@
+**Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.**\
+`A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.`\
+https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html
+
 **Stocks Set to Climb, but Not Enough to Offset Another Monthly Decline**\
 `The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
 https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
