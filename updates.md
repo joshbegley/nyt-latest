@@ -1,3 +1,11 @@
+**Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece**\
+`A three-story building on Flatbush Avenue has become more unstable since the structure next to it crumbled earlier this month, killing eight people.`\
+https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html
+
+**Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be**\
+`Here are the key things to know about the storm hitting Southern California this week.`\
+https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html
+
 **Judge Delays Execution of Fort Hood Shooter**\
 `Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.`\
 https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html
