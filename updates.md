@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: Dialect Quiz**\
+`Y’all? Youse? You Guys? What does the way you speak say about where you’re from and who you are? Why does that matter?`\
+https://www.nytimes.com/2026/11/30/learning/15-minute-lesson-plan-dialect-quiz.html
+
 **Spain’s Election Gives Far Right Route to Power**\
 `Conservatives defeated Prime Minister Pedro Sánchez, potentially letting far-right politicians into the Spanish government for the first time in decades.`\
 https://www.nytimes.com/video/world/europe/100000011314202/spain-election-far-right.html

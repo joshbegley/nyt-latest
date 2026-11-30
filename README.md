@@ -1,3 +1,7 @@
+**Spain’s Far Right Expected to Offer Clues About Joining New Government**\
+`Vox, a far-right party, made large gains in the general election and could either join a coalition or support the mainstream conservative candidate to become prime minister.`\
+https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html
+
 **15-Minute Lesson Plan: Dialect Quiz**\
 `Y’all? Youse? You Guys? What does the way you speak say about where you’re from and who you are? Why does that matter?`\
 https://www.nytimes.com/2026/11/30/learning/15-minute-lesson-plan-dialect-quiz.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html
 **History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be**\
 `The picturesque Telephone Hill in Alaska’s capital captured what people “thought Alaska would be.” But a city facing an affordable housing shortage wants the real estate for apartments.`\
 https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html
-
-**Can Exposure to Black Mold Really Induce Murderous Rage?**\
-`Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.`\
-https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html
 
