@@ -172,7 +172,7 @@ https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-cos
 
 **Navigating a New Body, She Found That a Rave Could Be a Refuge**\
 `An invitation to the dance floor helped a writer who was coming to terms with grief and disability. What she discovered was possibility.`\
-https://www.nytimes.com/2026/11/30/arts/dance/navigating-a-new-body-she-found-that-a-rave-could-be-a-refuge.html
+https://www.nytimes.com/2026/11/30/arts/dance/rave-dance-music-disability.html
 
 **Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon**\
 `The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\

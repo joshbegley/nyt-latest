@@ -1,3 +1,7 @@
+**How Many Species Still Exist?**\
+`And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.`\
+https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html
+
 **ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.**\
 `The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.`\
 https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html

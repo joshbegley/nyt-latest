@@ -190,7 +190,7 @@ https://www.nytimes.com/2026/11/30/well/mind/dementia-caregivers-influencers.htm
 `In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.`\
 https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html
 
-**ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.**\
-`The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.`\
-https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html
+**How Many Species Still Exist?**\
+`And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.`\
+https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html
 
