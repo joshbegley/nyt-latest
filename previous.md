@@ -1,3 +1,7 @@
+**Their Mother Was Deported to Sierra Leone. She’d Never Been There.**\
+`After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.`\
+https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html
+
 **Sweet Treats**\
 `We have some cookie recipes for you.`\
 https://www.nytimes.com/2026/11/30/briefing/sweet-treats.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.
 **How I Rave in My Wheelchair**\
 `Yewande Komolafe of The New York Times reports from a rave in New York City for queer disabled people and their allies.`\
 https://www.nytimes.com/video/arts/dance/100000011262042/nyc-rave-wheelchair.html
-
-**A Manhattan Love Story in Search of an Apartment**\
-`A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.`\
-https://www.nytimes.com/2026/11/30/realestate/a-manhattan-love-story-in-search-of-an-apartment.html
 

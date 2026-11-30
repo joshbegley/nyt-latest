@@ -1,3 +1,7 @@
+**Their Mother Was Deported to Sierra Leone. She’d Never Been There.**\
+`After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.`\
+https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html
+
 **Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software**\
 `The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
 https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html
