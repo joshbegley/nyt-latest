@@ -1,3 +1,7 @@
+**Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny**\
+`The chipmaker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
+https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html
+
 **The Homeowners Building Rooms, Cabins and Pools for Their Pets**\
 `Catios are just the beginning, as more pet-loving homeowners invest in dedicated spaces for their animals.`\
 https://www.nytimes.com/2026/11/30/realestate/extreme-pet-homes.html

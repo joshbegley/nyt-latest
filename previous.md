@@ -1,3 +1,7 @@
+**Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny**\
+`The chipmaker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
+https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html
+
 **Do You Know These Books That Got New Screen Adaptations in 2026?**\
 `Good literature is often the foundation for great film and television productions. Try this short quiz to see how many books you recognize in this year’s theatrical and streaming releases.`\
 https://www.nytimes.com/quiz/2026/11/30/bookreview/movie-versions-2026.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/arts/dance/rave-dance-music-disability.html
 **Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon**\
 `The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html
-
-**What Taiwan Can Teach America About Building a Chip Industry**\
-`As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can — and cannot — accomplish.`\
-https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html
 
