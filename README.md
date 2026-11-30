@@ -1,3 +1,7 @@
+**Spain’s Election Gives Far Right Route to Power**\
+`Prime Minister Pedro Sánchez of Spain resigned as leader of the left-wing Socialist Party after right-wing groups swept to a resounding victory. Far-right politicians could enter the government for the first time in decades.`\
+https://www.nytimes.com/video/world/europe/100000011314952/spain-election-sanchez-right.html
+
 **Jensen Huang in the Hot Seat**\
 `Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.`\
 https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijo
 **15-Minute Lesson Plan: Dialect Quiz**\
 `Y’all? Youse? You Guys? What does the way you speak say about where you’re from and who you are? Why does that matter?`\
 https://www.nytimes.com/2026/11/30/learning/15-minute-lesson-plan-dialect-quiz.html
-
-**Spain’s Election Gives Far Right Route to Power**\
-`Conservatives defeated Prime Minister Pedro Sánchez, potentially letting far-right politicians into the Spanish government for the first time in decades.`\
-https://www.nytimes.com/video/world/europe/100000011314202/spain-election-far-right.html
 
