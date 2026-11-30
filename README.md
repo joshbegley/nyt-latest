@@ -27,7 +27,7 @@ https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.
 https://www.nytimes.com/interactive/2026/11/30/espanol/terremoto-mexico-oaxaca.html
 
 **Former President of France Loses Appeal in Graft Case**\
-`Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.`\
+`Lawyers for Nicolas Sarkozy, who was found guilty of conspiring to seek campaign funding from the Libyan government of Col. Muammar el-Qaddafi, said he would lodge a further appeal.`\
 https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html
 
 **Book Review: ‘The Last Emperor of China,’ by Paul French**\
