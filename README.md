@@ -1,3 +1,15 @@
+**A White House Ally Could Soon Assume Watchdog Role**\
+`If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.`\
+https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html
+
+**Judge Delays Execution of Fort Hood Shooter**\
+`Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009.`\
+https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html
+
+**San Diego, California Weather Forecast**\
+`The sky will be filled with clouds tonight. The early morning hours likely will be cloudy and breezy. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
 **Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance**\
 `The producers of the “Christmas Spectacular” at Radio City Music Hall did not explain the circumstances of Julie Branam’s exit so early in the holiday run.`\
 https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html
@@ -181,16 +193,4 @@ https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html
 **Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels**\
 `The S&P 500 had its worst monthly performance since March, despite a rally in the last week.`\
 https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
-
-**The Far Right’s Big Night in Spain, and the Link Between Gold and Deadly Diseases**\
-`Plus, the fight over the Beach Boys.`\
-https://www.nytimes.com/2026/11/30/podcasts/the-headlines/spain-far-right-gold-disease.html
-
-**Why A.I. Is Pitting Schools Against Google**\
-`A refusal to unbundle A.I. features from search for students has led some large American school districts to consider removing Google from the classroom.`\
-https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html
-
-**NYT Connections Answers for December 1, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
-https://www.nytimes.com/2026/11/30/crosswords/connections-companion-1269.html
 
