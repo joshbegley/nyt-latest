@@ -1,3 +1,7 @@
+**If You Want Better Men, Start With Your Sons**\
+`I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.`\
+https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html
+
 **Pedro Sánchez Loses Re-Election in Spain to Conservatives**\
 `The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.`\
 https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html
