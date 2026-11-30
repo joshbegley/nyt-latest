@@ -1,3 +1,7 @@
+**College Board Says Hackers Used A.I. Tool to Access Student Accounts**\
+`The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.`\
+https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html
+
 **Thomas Noguchi, Hollywood’s ‘Coroner to the Stars,’ Dies at 99**\
 `Before being forced out of office, he investigated — and spoke freely about — the deaths of stars like Marilyn Monroe and Sharon Tate.`\
 https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html
