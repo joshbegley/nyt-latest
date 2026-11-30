@@ -1,4 +1,4 @@
-**In France, to Feast Is Political**\
+**The French Culture War That Became a Food Fight**\
 `Like it or not, to feast in France has become political.`\
 https://www.nytimes.com/2026/11/30/opinion/france-far-right.html
 
