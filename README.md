@@ -1,3 +1,7 @@
+**Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree**\
+`A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.`\
+https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html
+
 **Hoisin Garlic Noodles**\
 `A staple Cantonese ingredient, thick and fragrant hoisin sauce is often used as a glaze for meat, but also serves as a robust, sweet and salty seasoning for these noodles.`\
 https://www.nytimes.com/video/dining/100000011316130/hoisin-garlic-noodles.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/books/review/colm-toibin-bridge.html
 **‘Trash Geyser’ Is Latest Trouble at a Closed California Landfill**\
 `A powerful eruption of gas and waste at the Chiquita Canyon Landfill on Nov. 16 prompted many residents to temporarily relocate. Complaints about the site have persisted for years.`\
 https://www.nytimes.com/2026/11/30/us/la-trash-geyser-landfill-explosion.html
-
-**Science Can Still Save Humanity**\
-`Scientific inquiry was targeted because the animating force behind it — curiosity — is one of the most powerful weapons that we the people have.`\
-https://www.nytimes.com/2026/11/30/opinion/charity-holiday-gift-science-education.html
 

@@ -1,3 +1,19 @@
+**Hoisin Garlic Noodles**\
+`A staple Cantonese ingredient, thick and fragrant hoisin sauce is often used as a glaze for meat, but also serves as a robust, sweet and salty seasoning for these noodles.`\
+https://www.nytimes.com/video/dining/100000011316130/hoisin-garlic-noodles.html
+
+**N.Y.C. Transit Discount Expands to Include 340,000 More Riders**\
+`The city’s Fair Fares program now offers half-price rides on the subway, bus and paratransit systems to 1.3 million lower-income New Yorkers.`\
+https://www.nytimes.com/2026/11/30/nyregion/nyc-public-transit-discount-subway-bus-paratransit.html
+
+**French Runners Detained for Allegedly Trespassing Historical Chilean Site**\
+`Fourteen runners were detained for allegedly trespassing onto the Atacama Giant in Chile. Officials have launched an investigation to inspect for any damage.`\
+https://www.nytimes.com/video/world/americas/100000011315576/chile-france-atacama-giant-preservation.html
+
+**Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels**\
+`The S&P 500 had its worst monthly performance since March, despite a rally in the last week.`\
+https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
+
 **Another Step Toward a Changed Europe?**\
 `A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.`\
 https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html
