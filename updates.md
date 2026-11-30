@@ -1,3 +1,15 @@
+**Do You Know These Books That Got New Screen Adaptations in 2026?**\
+`Good literature is often the foundation for great film and television productions. Try this short quiz to see how many books you recognize in this year’s theatrical and streaming releases.`\
+https://www.nytimes.com/quiz/2026/11/30/bookreview/movie-versions-2026.html
+
+**Unions Put Health Care Atop Wish List for Democrats in Congress**\
+`Labor leaders want lawmakers they helped get elected to focus on health care cuts and costs that are eating into wages.`\
+https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html
+
+**Former President of France Loses Appeal in Graft Case**\
+`Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.`\
+https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html
+
 **Un fuerte sismo sacude el sur de México**\
 `Mira la localización del epicentro del sismo y el área de movimiento.`\
 https://www.nytimes.com/interactive/2026/11/30/espanol/terremoto-mexico-oaxaca.html
