@@ -1,3 +1,7 @@
+**Student News Quiz: Public Schools, Bag Charms, Nvidia**\
+`Have you been paying attention to current events recently? See how well you do on this week’s news quiz for students.`\
+https://www.nytimes.com/quiz/2026/11/30/learning/30studentnewsquiz-ln.html
+
 **A White House Ally Could Soon Assume Watchdog Role**\
 `If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.`\
 https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html
