@@ -166,8 +166,8 @@ https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html
 `Test your knowledge of current events with a classic quiz from Gail Collins.`\
 https://www.nytimes.com/quiz/2026/11/29/opinion/holiday-politics-quiz.html
 
-**Who Is Alberto Núñez Feijóo, Spain’s Presumed Next Leader?**\
-`With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to lead the next government.`\
+**Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?**\
+`With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.`\
 https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
 
 **‘Afterward, I Agreed to Walk Her Back to Her Office on Mercer Street’**\

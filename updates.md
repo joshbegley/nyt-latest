@@ -1,3 +1,7 @@
+**Who Is Alberto Núñez Feijóo, Spain’s Presumed Next Leader?**\
+`With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to lead the next government.`\
+https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
+
 **If You Want Better Men, Start With Your Sons**\
 `I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.`\
 https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html
