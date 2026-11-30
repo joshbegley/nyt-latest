@@ -1,3 +1,7 @@
+**Stocks Set to Climb, Rallying at the End of Another Month of Declines**\
+`The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
+https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
+
 **The Far Right’s Big Night in Spain, and the Link Between Gold and Deadly Diseases**\
 `Plus, the fight over the Beach Boys.`\
 https://www.nytimes.com/2026/11/30/podcasts/the-headlines/spain-far-right-gold-disease.html
@@ -170,8 +174,8 @@ https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.h
 `And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.`\
 https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html
 
-**Spain’s Far Right Expected to Offer Clues About Joining New Government**\
-`Vox, a far-right party, made large gains in the general election and could either join a coalition or support the mainstream conservative candidate to become prime minister.`\
+**Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief**\
+`Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.`\
 https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html
 
 **15-Minute Lesson Plan: Dialect Quiz**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/interactive/2026/11/30/nyregion/nyc-budgeting-affordabil
 **N.Y.C. Comptroller to Order Mamdani to Tighten Security Against Hackers**\
 `The New York City comptroller is expected to require the Mamdani administration to better protect city financial systems from cyberattacks in the wake of a hack on the Queens library system.`\
 https://www.nytimes.com/2026/11/30/nyregion/nyc-cybersecurity-hackers-mamdani.html
-
-**NYT Spelling Bee Answers for November 30, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/11/30/crosswords/spelling-bee-forum.html
 
