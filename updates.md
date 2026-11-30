@@ -1,3 +1,7 @@
+**Map: 4.4-Magnitude Earthquake Shakes Nevada**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html
+
 **Map: 4.8-Magnitude Earthquake Shakes Nevada**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html

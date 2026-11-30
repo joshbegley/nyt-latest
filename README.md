@@ -1,3 +1,11 @@
+**Video Shows Agent Dragging Man From California Market**\
+`The agent used a spray to deter people who were trying to prevent the man’s detention on Sunday at the Fiesta Market in Lamont, Calif., southeast of Bakersfield.`\
+https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html
+
+**Fired Warner Bros. Film Chiefs Land at Netflix**\
+`Pamela Abdy and Michael De Luca will run their own film label, which will produce five movies a year.`\
+https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html
+
 **Map: 4.4-Magnitude Earthquake Shakes Nevada**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html
 **What’s Your Favorite Good-Bad Movie? We Want to Know.**\
 `Pitch us the campy, crude or misunderstood movie you’ll defend forever. A top submission will get its own installment.`\
 https://www.nytimes.com/2026/11/30/movies/good-bad-movie-readers.html
-
-**Book Review: ‘The Interrogation of Saddam Hussein,’ by George Piro**\
-`In “The Interrogation of Saddam Hussein,” the former F.B.I. agent George Piro recalls the six months he spent in close quarters with the fallen dictator of Iraq.`\
-https://www.nytimes.com/2026/11/30/books/review/the-interrogation-of-saddam-hussein-george-piro.html
-
-**Admiration Society: Kate O’Flynn and Viv Albertine**\
-`The actress Kate O’Flynn sat down with the musician and memoirist Viv Albertine for a discussion on intuition, nonconformity and the upside of panic.`\
-https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html
 
