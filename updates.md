@@ -1,3 +1,7 @@
+**Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?**\
+`With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.`\
+https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
+
 **Who Is Alberto Núñez Feijóo, Spain’s Presumed Next Leader?**\
 `With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to lead the next government.`\
 https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
