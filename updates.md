@@ -1,3 +1,7 @@
+**Modi’s Plan to Supersize India’s Parliament Heads to a Vote**\
+`India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring.`\
+https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html
+
 **Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Warning**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html
