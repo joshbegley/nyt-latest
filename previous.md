@@ -1,3 +1,7 @@
+**Ginger Chicken and Rice Soup With Zucchini**\
+`A simple base of aromatic garlic, ginger, bay leaf and turmeric flavors this cozy and nourishing chicken soup.`\
+https://www.nytimes.com/video/dining/100000011316133/ginger-chicken-and-rice-soup-with-zucchini.html
+
 **Chocolate Chia Pudding**\
 `Ideal for a quick, grab-and-go breakfast or snack, chocolate chia pudding is a nutritional powerhouse that takes minimal effort to prepare.`\
 https://www.nytimes.com/video/dining/100000011316118/chocolate-chia-pudding.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html
 **Held Back on Gaza Deal, Trump Convenes Board of Peace**\
 `President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html
-
-**Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.**\
-`The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.`\
-https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html
 

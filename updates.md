@@ -1,3 +1,7 @@
+**Ginger Chicken and Rice Soup With Zucchini**\
+`A simple base of aromatic garlic, ginger, bay leaf and turmeric flavors this cozy and nourishing chicken soup.`\
+https://www.nytimes.com/video/dining/100000011316133/ginger-chicken-and-rice-soup-with-zucchini.html
+
 **Chocolate Chia Pudding**\
 `Ideal for a quick, grab-and-go breakfast or snack, chocolate chia pudding is a nutritional powerhouse that takes minimal effort to prepare.`\
 https://www.nytimes.com/video/dining/100000011316118/chocolate-chia-pudding.html
