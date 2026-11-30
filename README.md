@@ -1,3 +1,11 @@
+**Oxford’s 2026 Word of the Year Is ‘Slopaganda’**\
+`The term — used to describe obviously fake political messaging created with A.I. — beat out “doomerism,” “post-literate” and “microdrama.”`\
+https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html
+
+**The Best Movies and TV Shows Coming to Netflix in December**\
+`Yet another “Pride and Prejudice” adaptation and a new animated film from Brad Bird are among this month’s highlights.`\
+https://www.nytimes.com/2026/11/30/arts/television/netflix-new-december.html
+
 **David Fincher Used A.I. to Construct a Scene in ‘Cliff Booth’**\
 `The director said moviemaking should embrace technologies that increase speed and allow for creative risks.`\
 https://www.nytimes.com/2026/11/30/movies/david-fincher-ai-cliff-booth.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/11/30/crosswords/connections-companion-1269.html
 **NYT Strands Hints for December 1, 2026**\
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
 https://www.nytimes.com/2026/11/30/crosswords/strands-sidekick-1003.html
-
-**Today’s Wordle HInts for December 1, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
-https://www.nytimes.com/2026/11/30/crosswords/wordle-review-1991.html
-
-**French Politician Convicted of Glorifying Terrorism in Social Media Post**\
-`Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel.`\
-https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html
 
