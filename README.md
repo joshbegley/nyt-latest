@@ -1,3 +1,7 @@
+**Modi’s Plan to Supersize India’s Parliament Heads to a Vote**\
+`India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring.`\
+https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html
+
 **Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Warning**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
 **‘Afterward, I Agreed to Walk Her Back to Her Office on Mercer Street’**\
 `Getting a compliment on the record, having a slapstick day and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/11/29/nyregion/metropolitan-diary.html
-
-**Gen Z New Yorkers Can’t Afford to Skip This Line**\
-`The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.`\
-https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html
 
