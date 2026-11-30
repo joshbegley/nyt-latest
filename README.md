@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hea
 `We look at a big bill aimed at speeding up building.`\
 https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html
 
-**Stocks Set to Climb, but Not Enough to Offset Another Monthly Decline**\
+**Wall St. Faces Third Losing Month After A.I. Trade Unravels**\
 `The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
 https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
 
@@ -126,7 +126,7 @@ https://www.nytimes.com/2026/11/30/arts/design/art-kennedy-airport.html
 `Bunk beds aren’t just in hostels. Lately, they can be found in resorts, urban boutique inns and even adults-only cruise ships.`\
 https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html
 
-**Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.**\
+**Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.**\
 `A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.`\
 https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html
 
@@ -158,7 +158,7 @@ https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-cos
 `An invitation to the dance floor helped a writer who was coming to terms with grief and disability. What she discovered was possibility.`\
 https://www.nytimes.com/2026/11/30/arts/dance/navigating-a-new-body-she-found-that-a-rave-could-be-a-refuge.html
 
-**Beyond Resilience: How Life Goes On in Lebanon**\
+**Amid Israel-Hezbollah Conflict, How Life Goes on in Lebanon**\
 `The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html
 
