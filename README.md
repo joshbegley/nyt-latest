@@ -1,3 +1,7 @@
+**Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece**\
+`A three-story building on Flatbush Avenue has become more unstable since the structure next to it crumbled earlier this month, killing eight people.`\
+https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html
+
 **Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be**\
 `Here are the key things to know about the storm hitting Southern California this week.`\
 https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.
 **Un fuerte sismo sacude el sur de México**\
 `Mira la localización del epicentro del sismo y el área de movimiento.`\
 https://www.nytimes.com/interactive/2026/11/30/espanol/terremoto-mexico-oaxaca.html
-
-**Former President of France Loses Appeal in Graft Case**\
-`Lawyers for Nicolas Sarkozy, who was found guilty of conspiring to seek campaign funding from the Libyan government of Col. Muammar el-Qaddafi, said he would lodge a further appeal.`\
-https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html
 
