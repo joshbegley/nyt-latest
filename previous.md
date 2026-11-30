@@ -1,6 +1,6 @@
 **Map: 4.8-Magnitude Earthquake Shakes Nevada**\
 `View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/11/30/world/30wea-quake-tracker-nevada-nyti694a-v2.html
+https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html
 
 **Pregnant New Mexico Inmate Arrested Days After Escape From Whataburger Parking Lot**\
 `Rebecca Taylor, 26, fled in a New Mexico Corrections Department transport vehicle on Wednesday on her way back to prison from a prenatal appointment.`\
