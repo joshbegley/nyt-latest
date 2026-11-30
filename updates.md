@@ -1,3 +1,23 @@
+**The Far Right’s Big Night in Spain, and the Link Between Gold and Deadly Diseases**\
+`Plus, the fight over the Beach Boys.`\
+https://www.nytimes.com/2026/11/30/podcasts/the-headlines/spain-far-right-gold-disease.html
+
+**Why A.I. Is Pitting Schools Against Google**\
+`A refusal to unbundle A.I. features from search for students has led some large American school districts to consider removing Google from the classroom.`\
+https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html
+
+**NYT Connections Answers for December 1, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
+https://www.nytimes.com/2026/11/30/crosswords/connections-companion-1269.html
+
+**NYT Strands Hints for December 1, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
+https://www.nytimes.com/2026/11/30/crosswords/strands-sidekick-1003.html
+
+**Today’s Wordle HInts for December 1, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
+https://www.nytimes.com/2026/11/30/crosswords/wordle-review-1991.html
+
 **French Politician Convicted of Glorifying Terrorism in Social Media Post**\
 `Rima Hassan, a far-left member of the European Parliament and a well-known advocate of Palestinian rights, stood trial over a post in which she quoted a perpetrator of a 1972 massacre in Israel.`\
 https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html

@@ -1,3 +1,23 @@
+**The Far Right’s Big Night in Spain, and the Link Between Gold and Deadly Diseases**\
+`Plus, the fight over the Beach Boys.`\
+https://www.nytimes.com/2026/11/30/podcasts/the-headlines/spain-far-right-gold-disease.html
+
+**Why A.I. Is Pitting Schools Against Google**\
+`A refusal to unbundle A.I. features from search for students has led some large American school districts to consider removing Google from the classroom.`\
+https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html
+
+**NYT Connections Answers for December 1, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
+https://www.nytimes.com/2026/11/30/crosswords/connections-companion-1269.html
+
+**NYT Strands Hints for December 1, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
+https://www.nytimes.com/2026/11/30/crosswords/strands-sidekick-1003.html
+
+**Today’s Wordle HInts for December 1, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
+https://www.nytimes.com/2026/11/30/crosswords/wordle-review-1991.html
+
 **French Politician Convicted of Glorifying Terrorism in Social Media Post**\
 `Rima Hassan, a far-left member of the European Parliament and a well-known advocate of Palestinian rights, stood trial over a post in which she quoted a perpetrator of a 1972 massacre in Israel.`\
 https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html
@@ -173,24 +193,4 @@ https://www.nytimes.com/2026/11/30/nyregion/nyc-cybersecurity-hackers-mamdani.ht
 **NYT Spelling Bee Answers for November 30, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/11/30/crosswords/spelling-bee-forum.html
-
-**Word of the Day: intrinsically**\
-`This word has appeared in 48 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/11/30/learning/word-of-the-day-intrinsically.html
-
-**The French Culture War That Became a Food Fight**\
-`Like it or not, to feast in France has become political.`\
-https://www.nytimes.com/2026/11/30/opinion/france-far-right.html
-
-**‘Pride and Prejudice’ and 6 More Shows to Watch on TV This Week**\
-`The Jane Austen novel gets a new TV adaptation, and a docu-series about World War II premieres.`\
-https://www.nytimes.com/2026/11/30/arts/television/pride-and-prejudice-tv-this-week.html
-
-**Vox Party Gains as Spain Swings Right, Testing European Politics**\
-`The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.`\
-https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html
-
-**A Real-Life Riff on ‘The Truman Show’ Shocks Denmark**\
-`A comedian thought his moviemaking dreams had come true. He had been tricked, for months, by a cast of nearly 150 people.`\
-https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html
 
