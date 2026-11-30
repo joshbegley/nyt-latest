@@ -1,3 +1,7 @@
+**Word of the Day: intrinsically**\
+`This word has appeared in 48 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/11/30/learning/word-of-the-day-intrinsically.html
+
 **The French Culture War That Became a Food Fight**\
 `Like it or not, to feast in France has become political.`\
 https://www.nytimes.com/2026/11/30/opinion/france-far-right.html

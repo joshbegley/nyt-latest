@@ -1,3 +1,7 @@
+**Word of the Day: intrinsically**\
+`This word has appeared in 48 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/11/30/learning/word-of-the-day-intrinsically.html
+
 **The French Culture War That Became a Food Fight**\
 `Like it or not, to feast in France has become political.`\
 https://www.nytimes.com/2026/11/30/opinion/france-far-right.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.h
 **How Demand for Gold Is Fueling Tuberculosis**\
 `Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.`\
 https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html
-
-**At These Nuptials, Wedding Crashers Are Welcome**\
-`A new website lets strangers R.S.V.P. to weddings for a fee. Here’s a firsthand look at what happens when you don’t know the couple.`\
-https://www.nytimes.com/2026/11/29/style/not-a-wedding-crasher-wedding-tickets-invite.html
 
