@@ -1,3 +1,7 @@
+**Former President of France Loses Appeal in Graft Case**\
+`Lawyers for Nicolas Sarkozy, who was found guilty of conspiring to seek campaign funding from the Libyan government of Col. Muammar el-Qaddafi, said he would lodge a further appeal.`\
+https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html
+
 **Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny**\
 `The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
 https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html
