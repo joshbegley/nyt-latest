@@ -1,3 +1,19 @@
+**Vox Party Gains as Spain Swings Right, Testing European Politics**\
+`The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.`\
+https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html
+
+**A Real-Life Riff on ‘The Truman Show’ Shocks Denmark**\
+`A comedian thought his moviemaking dreams had come true. He had been tricked, for months, by a cast of nearly 150 people.`\
+https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html
+
+**From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022**\
+`The chatbot gave millions of people their first hands-on experience with generative artificial intelligence and set off debate about technology’s role in education and the workplace.`\
+https://www.nytimes.com/2026/11/30/learning/from-the-front-page-openai-releases-chatgpt-on-nov-30-2022.html
+
+**Quote of the Day: After Moving, Republicans Rethink Texas**\
+`Quotation of the Day for Monday, November 30, 2026.`\
+https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-after-moving-republicans-rethink-texas.html
+
 **Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html

@@ -1,3 +1,19 @@
+**Vox Party Gains as Spain Swings Right, Testing European Politics**\
+`The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.`\
+https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html
+
+**A Real-Life Riff on ‘The Truman Show’ Shocks Denmark**\
+`A comedian thought his moviemaking dreams had come true. He had been tricked, for months, by a cast of nearly 150 people.`\
+https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html
+
+**From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022**\
+`The chatbot gave millions of people their first hands-on experience with generative artificial intelligence and set off debate about technology’s role in education and the workplace.`\
+https://www.nytimes.com/2026/11/30/learning/from-the-front-page-openai-releases-chatgpt-on-nov-30-2022.html
+
+**Quote of the Day: After Moving, Republicans Rethink Texas**\
+`Quotation of the Day for Monday, November 30, 2026.`\
+https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-after-moving-republicans-rethink-texas.html
+
 **Modi’s Plan to Supersize India’s Parliament Heads to a Vote**\
 `India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring.`\
 https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html
@@ -173,20 +189,4 @@ https://www.nytimes.com/2026/11/29/style/asha-puthli-singer-comeback-gorillaz.ht
 **A Town in Portugal Is Home to Just One Full-Time Resident**\
 `Destination: Talasnal, Portugal. Population: One.`\
 https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html
-
-**A.I. Is His Wingman**\
-`To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?`\
-https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html
-
-**Your Holiday Politics Quiz Is Here**\
-`Test your knowledge of current events with a classic quiz from Gail Collins.`\
-https://www.nytimes.com/quiz/2026/11/29/opinion/holiday-politics-quiz.html
-
-**Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?**\
-`With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.`\
-https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
-
-**‘Afterward, I Agreed to Walk Her Back to Her Office on Mercer Street’**\
-`Getting a compliment on the record, having a slapstick day and more reader tales of New York City in this week’s Metropolitan Diary.`\
-https://www.nytimes.com/2026/11/29/nyregion/metropolitan-diary.html
 
