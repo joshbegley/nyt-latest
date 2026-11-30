@@ -1,3 +1,7 @@
+**Spain’s Far Right Expected to Offer Clues About Joining New Government**\
+`Vox, a far-right party, made large gains in the general election and could either join a coalition or support the mainstream conservative candidate to become prime minister.`\
+https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html
+
 **15-Minute Lesson Plan: Dialect Quiz**\
 `Y’all? Youse? You Guys? What does the way you speak say about where you’re from and who you are? Why does that matter?`\
 https://www.nytimes.com/2026/11/30/learning/15-minute-lesson-plan-dialect-quiz.html
