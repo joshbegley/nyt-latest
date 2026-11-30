@@ -1,3 +1,11 @@
+**Another Step Toward a Changed Europe?**\
+`A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.`\
+https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html
+
+**For L.A. Mayor Karen Bass, Relief and a Few Regrets**\
+`The outgoing mayor said in an interview that she knew her re-election bid would be an uphill fight. If she could redo the campaign, she would be more aggressive with her message, she said.`\
+https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html
+
 **College Board Says Hackers Used A.I. Tool to Access Student Accounts**\
 `The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.`\
 https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailer
 **The Strange Story of How Britain’s Greatest Living Explorer Disappeared**\
 `Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.`\
 https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html
-
-**When the McCourt Brothers Wrote Newspaper Columns**\
-`Before they became well-known authors, Frank and Malachy McCourt wrote for a Manhattan weekly. Some of their pieces have been collected in a book.`\
-https://www.nytimes.com/2026/11/30/nyregion/frank-malachy-mccourt-west-side-spirit.html
-
-**How Do I Learn to Style Myself?**\
-`A reader wants to take charge of his own look but doesn’t know how to start.`\
-https://www.nytimes.com/2026/11/30/style/fashion-styling-mens-style.html
 
