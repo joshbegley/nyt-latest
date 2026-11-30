@@ -166,7 +166,7 @@ https://www.nytimes.com/2026/11/30/opinion/charity-holiday-gift-science-educatio
 `Do you think A.I. has positively impacted your learning experience?`\
 https://www.nytimes.com/2026/11/30/learning/what-role-if-any-should-ai-have-in-schools.html
 
-**A New Headache for Retailers Selling Cozy Winter Sweaters: El Niño**\
+**Sweater Weather Is Canceled. Blame El Niño.**\
 `Warmer weather is depressing sales of winter wear. On the West Coast, though, where El Niño has fueled a dramatic surf, wet suits are selling out.`\
 https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailers.html
 

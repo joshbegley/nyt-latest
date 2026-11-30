@@ -1,3 +1,7 @@
+**Sweater Weather Is Canceled. Blame El Niño.**\
+`Warmer weather is depressing sales of winter wear. On the West Coast, though, where El Niño has fueled a dramatic surf, wet suits are selling out.`\
+https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailers.html
+
 **Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks**\
 `The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html
