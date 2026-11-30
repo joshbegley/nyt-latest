@@ -1,3 +1,11 @@
+**Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind**\
+`Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.`\
+https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html
+
+**Unusually Strong Storm Prompts Evacuation Warnings in Southern California**\
+`Weather forecasters have issued one of their most intense rain warnings for Tuesday.`\
+https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html
+
 **Their Mother Was Deported to Sierra Leone. She’d Never Been There.**\
 `After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.`\
 https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/11/30/movies/eurotrip-matt-damon-scotty-doesnt-know
 **In Brooklyn, the Brownstone Boys Take On an Indian Adaptation**\
 `An Indian couple wanted to connect their new home in Bedford-Stuyvesant to their home country.`\
 https://www.nytimes.com/2026/11/30/realestate/in-brooklyn-the-brownstone-boys-take-on-an-indian-adaptation.html
-
-**‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina**\
-`Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills.`\
-https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html
-
-**How I Rave in My Wheelchair**\
-`Yewande Komolafe of The New York Times reports from a rave in New York City for queer disabled people and their allies.`\
-https://www.nytimes.com/video/arts/dance/100000011262042/nyc-rave-wheelchair.html
 

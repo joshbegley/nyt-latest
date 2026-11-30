@@ -1,3 +1,11 @@
+**Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind**\
+`Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.`\
+https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html
+
+**Unusually Strong Storm Prompts Evacuation Warnings in Southern California**\
+`Weather forecasters have issued one of their most intense rain warnings for Tuesday.`\
+https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html
+
 **Their Mother Was Deported to Sierra Leone. She’d Never Been There.**\
 `After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.`\
 https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html
