@@ -1,3 +1,15 @@
+**Wall St. Faces Third Losing Month After A.I. Trade Unravels**\
+`The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
+https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html
+
+**Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.**\
+`A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.`\
+https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html
+
+**Amid Israel-Hezbollah Conflict, How Life Goes on in Lebanon**\
+`The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\
+https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html
+
 **Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.**\
 `A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.`\
 https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html

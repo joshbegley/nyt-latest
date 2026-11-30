@@ -158,7 +158,7 @@ https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-cos
 `An invitation to the dance floor helped a writer who was coming to terms with grief and disability. What she discovered was possibility.`\
 https://www.nytimes.com/2026/11/30/arts/dance/navigating-a-new-body-she-found-that-a-rave-could-be-a-refuge.html
 
-**Amid Israel-Hezbollah Conflict, How Life Goes on in Lebanon**\
+**Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon**\
 `The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html
 
