@@ -10,9 +10,9 @@ https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summ
 `Hetty Lui McKinnon adds white beans — and a clever onion cooking technique — to her take on the bistro classic.`\
 https://www.nytimes.com/2026/11/30/dining/french-onion-soup-only-heartier-and-faster.html
 
-**Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny**\
+**Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software**\
 `The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
-https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html
+https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html
 
 **Do You Know These Books That Got New Screen Adaptations in 2026?**\
 `Good literature is often the foundation for great film and television productions. Try this short quiz to see how many books you recognize in this year’s theatrical and streaming releases.`\
