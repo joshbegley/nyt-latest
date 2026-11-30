@@ -1,3 +1,7 @@
+**North Korean Leader Kim Jong Un to Visit China**\
+`The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”`\
+https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html
+
 **Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?**\
 `With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.`\
 https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html
