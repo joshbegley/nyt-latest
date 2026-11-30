@@ -1,3 +1,15 @@
+**French Former President Loses Appeal in Graft Case**\
+`Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.`\
+https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html
+
+**Book Review: ‘The Last Emperor of China,’ by Paul French**\
+`In “The Last Emperor of China,” Paul French tells the haunting story of the end of an indulgent era.`\
+https://www.nytimes.com/2026/11/30/books/review/the-last-emperor-of-china-paul-french.html
+
+**Map: Strong Earthquake Shakes Southern Mexico**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/11/30/world/americas/earthquake-mexico.html
+
 **Spain’s Election Gives Far Right Route to Power**\
 `Prime Minister Pedro Sánchez of Spain resigned as leader of the left-wing Socialist Party after right-wing groups swept to a resounding victory. Far-right politicians could enter the government for the first time in decades.`\
 https://www.nytimes.com/video/world/europe/100000011314952/spain-election-sanchez-right.html

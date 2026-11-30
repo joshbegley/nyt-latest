@@ -1,3 +1,15 @@
+**French Former President Loses Appeal in Graft Case**\
+`Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.`\
+https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html
+
+**Book Review: ‘The Last Emperor of China,’ by Paul French**\
+`In “The Last Emperor of China,” Paul French tells the haunting story of the end of an indulgent era.`\
+https://www.nytimes.com/2026/11/30/books/review/the-last-emperor-of-china-paul-french.html
+
+**Map: Strong Earthquake Shakes Southern Mexico**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/11/30/world/americas/earthquake-mexico.html
+
 **Spain’s Election Gives Far Right Route to Power**\
 `Prime Minister Pedro Sánchez of Spain resigned as leader of the left-wing Socialist Party after right-wing groups swept to a resounding victory. Far-right politicians could enter the government for the first time in decades.`\
 https://www.nytimes.com/video/world/europe/100000011314952/spain-election-sanchez-right.html
@@ -178,19 +190,7 @@ https://www.nytimes.com/2026/11/30/well/mind/dementia-caregivers-influencers.htm
 `In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.`\
 https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html
 
-**ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.**\
-`The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.`\
-https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html
-
 **How Many Species Still Exist?**\
 `And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.`\
 https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html
-
-**Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief**\
-`Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.`\
-https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html
-
-**15-Minute Lesson Plan: Dialect Quiz**\
-`Y’all? Youse? You Guys? What does the way you speak say about where you’re from and who you are? Why does that matter?`\
-https://www.nytimes.com/2026/11/30/learning/15-minute-lesson-plan-dialect-quiz.html
 
