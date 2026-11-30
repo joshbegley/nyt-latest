@@ -1,3 +1,7 @@
+**Jensen Huang in the Hot Seat**\
+`Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.`\
+https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html
+
 **Held Back on Gaza Deal, Trump Convenes Board of Peace**\
 `President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html
