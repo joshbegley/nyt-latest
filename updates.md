@@ -1,3 +1,7 @@
+**Spain’s Election Gives Far Right Route to Power**\
+`Conservatives defeated Prime Minister Pedro Sánchez, potentially letting far-right politicians into the Spanish government for the first time in decades.`\
+https://www.nytimes.com/video/world/europe/100000011314202/spain-election-far-right.html
+
 **How a Bartender Lives on $40,000 in Brooklyn**\
 `Kaela Eagleston, 36, works five days a week closing a slew of bars in Brooklyn. Despite the hectic schedule, she has nightmares about leaving New York.`\
 https://www.nytimes.com/interactive/2026/11/30/nyregion/nyc-budgeting-affordability-eagleston.html
