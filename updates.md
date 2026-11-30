@@ -1,3 +1,7 @@
+**Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks**\
+`The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.`\
+https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html
+
 **The Local: Remembering David Carr**\
 `Also, why Minnesota’s immigration case backlog is down.`\
 https://www.nytimes.com/2026/11/30/briefing/david-carr.html

@@ -1,3 +1,7 @@
+**Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks**\
+`The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.`\
+https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html
+
 **The Local: Remembering David Carr**\
 `Also, why Minnesota’s immigration case backlog is down.`\
 https://www.nytimes.com/2026/11/30/briefing/david-carr.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/30/movies/eco-horror-movies-host-godzilla.html
 **A Long-Overlooked Breast Cancer is Becoming More Common**\
 `Lobular breast cancer often doesn’t cause a lump. As rates rise, scientists are looking for better ways to detect it.`\
 https://www.nytimes.com/2026/11/30/well/lobular-breast-cancer-rates-programs.html
-
-**Trump Can’t Veto Blue State Governors**\
-`By embracing interstate agreements, states controlled by Democrats can advance an affordability agenda without waiting for Congress or the president.`\
-https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html
 
