@@ -1,3 +1,11 @@
+**What the Senate Rumble Between Schumer and Van Hollen Means for Democrats**\
+`The fight over Chuck Schumer reflects a big divide in his party.`\
+https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html
+
+**Alabama Reaches Deal with Justice Department to Fix Violent Prisons**\
+`For years, the state has faced accusations that it did little to prevent rampant violence and sexual abuse in its prisons. A proposed federal court order would allow the state to phase in reforms.`\
+https://www.nytimes.com/2026/11/30/us/alabama-justice-department-prisons-court-order.html
+
 **Judge Delays Execution of Fort Hood Shooter**\
 `Also, an unusually strong storm threatens Southern California. Here’s the latest at the end of Monday.`\
 https://www.nytimes.com/2026/11/30/briefing/fort-hood-execution-california-rain.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.h
 **Book Review: ‘The Last Emperor of China,’ by Paul French**\
 `In “The Last Emperor of China,” Paul French tells the haunting story of the end of an indulgent era.`\
 https://www.nytimes.com/2026/11/30/books/review/the-last-emperor-of-china-paul-french.html
-
-**Map: Strong Earthquake Shakes Southern Mexico**\
-`View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/11/30/world/americas/earthquake-mexico.html
-
-**Spain’s Election Gives Far Right Route to Power**\
-`Prime Minister Pedro Sánchez of Spain resigned as leader of the left-wing Socialist Party after right-wing groups swept to a resounding victory. Far-right politicians could enter the government for the first time in decades.`\
-https://www.nytimes.com/video/world/europe/100000011314952/spain-election-sanchez-right.html
 

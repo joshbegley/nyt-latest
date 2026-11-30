@@ -1,3 +1,7 @@
+**Judge Delays Execution of Fort Hood Shooter**\
+`Also, an unusually strong storm threatens Southern California. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/11/30/briefing/fort-hood-execution-california-rain.html
+
 **An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.**\
 `Los Angeles residents are preparing for a deluge that could flood streets and cause mudslides. The region has become all too familiar with perilous moments.`\
 https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html
