@@ -1,3 +1,15 @@
+**How a Bartender Lives on $40,000 in Brooklyn**\
+`Kaela Eagleston, 36, works five days a week closing a slew of bars in Brooklyn. Despite the hectic schedule, she has nightmares about leaving New York.`\
+https://www.nytimes.com/interactive/2026/11/30/nyregion/nyc-budgeting-affordability-eagleston.html
+
+**N.Y.C. Comptroller to Order Mamdani to Tighten Security Against Hackers**\
+`The New York City comptroller is expected to require the Mamdani administration to better protect city financial systems from cyberattacks in the wake of a hack on the Queens library system.`\
+https://www.nytimes.com/2026/11/30/nyregion/nyc-cybersecurity-hackers-mamdani.html
+
+**NYT Spelling Bee Answers for November 30, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/11/30/crosswords/spelling-bee-forum.html
+
 **Word of the Day: intrinsically**\
 `This word has appeared in 48 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/11/30/learning/word-of-the-day-intrinsically.html
@@ -177,16 +189,4 @@ https://www.nytimes.com/2026/11/29/insider/most-important-days-in-modern-history
 **How Shakespeare’s ‘Much Ado’ Birthed the ‘Enemies-to-Lovers’ Genre**\
 `A new Broadway revival reminds us that the “enemies-to-lovers” genre was born when Shakespeare met Sally … and Harry and Rachel and Ross.`\
 https://www.nytimes.com/2026/11/29/theater/shakespeare-much-ado-about-nothing-rom-coms.html
-
-**Record Gold Prices Are Fueling Deadly Disease Outbreaks**\
-`Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.`\
-https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html
-
-**Mover’s Remorse: Conservatives Rethink Leaving California for Texas**\
-`The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.`\
-https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html
-
-**How Demand for Gold Is Fueling Tuberculosis**\
-`Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.`\
-https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html
 
