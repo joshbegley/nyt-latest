@@ -1,3 +1,7 @@
+**Teen, 15, Slept on Floor in Juvenile Center Where He Died, Mother Says**\
+`Omari Harrell died Saturday at a juvenile detention center in Brooklyn. He had been stabbed days before, and his mother said he should not have been discharged from the hospital.`\
+https://www.nytimes.com/2026/11/29/nyregion/brooklyn-juvenile-center-death-omari-harrell.html
+
 **North Korean Leader Kim Jong Un to Visit China**\
 `The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”`\
 https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html
