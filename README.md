@@ -1,3 +1,27 @@
+**Beyond Resilience: How Life Goes On in Lebanon**\
+`The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\
+https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html
+
+**What Taiwan Can Teach America About Building a Chip Industry**\
+`As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can — and cannot — accomplish.`\
+https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html
+
+**Dementia Caregivers Are Becoming Influencers, and Filming it All**\
+`Their posts can provide comfort and community to fellow caretakers. But what does it mean when the patients can’t give consent?`\
+https://www.nytimes.com/2026/11/30/well/mind/dementia-caregivers-influencers.html
+
+**Are We Closer Than We Think to World War III?**\
+`In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.`\
+https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html
+
+**ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.**\
+`The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.`\
+https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html
+
+**How Many Species Still Exist?**\
+`And how quickly are they disappearing? Firm answers are hard to find, and they rely on a vanishing scientific tradition.`\
+https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html
+
 **Spain’s Far Right Expected to Offer Clues About Joining New Government**\
 `Vox, a far-right party, made large gains in the general election and could either join a coalition or support the mainstream conservative candidate to become prime minister.`\
 https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html
@@ -165,28 +189,4 @@ https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html
 **Today’s Wordle Hints for November 30, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
 https://www.nytimes.com/2026/11/29/crosswords/wordle-review-1990.html
-
-**NYT Strands Hints for November 30, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
-https://www.nytimes.com/2026/11/29/crosswords/strands-sidekick-1002.html
-
-**NYT Connections Answers for November 30, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
-https://www.nytimes.com/2026/11/29/crosswords/connections-companion-1268.html
-
-**‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics**\
-`The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.`\
-https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html
-
-**Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout**\
-`A fight is escalating over the direction of the political movement that President Trump started.`\
-https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html
-
-**Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.**\
-`The term, coined by a group of British activists, was a finalist for Collins Dictionary’s Word of the Year.`\
-https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html
-
-**History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be**\
-`The picturesque Telephone Hill in Alaska’s capital captured what people “thought Alaska would be.” But a city facing an affordable housing shortage wants the real estate for apartments.`\
-https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html
 
