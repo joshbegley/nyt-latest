@@ -1,3 +1,7 @@
+**Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance**\
+`The producers of the “Christmas Spectacular” at Radio City Music Hall have not explained why Julie Branam exited during its holiday run.`\
+https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html
+
 **Oxford’s 2026 Word of the Year Is ‘Slopaganda’**\
 `The term — used to describe obviously fake political messaging created with A.I. — beat out “doomerism,” “post-literate” and “microdrama.”`\
 https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-g
 **NYT Connections Answers for December 1, 2026**\
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
 https://www.nytimes.com/2026/11/30/crosswords/connections-companion-1269.html
-
-**NYT Strands Hints for December 1, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 1, 2026.`\
-https://www.nytimes.com/2026/11/30/crosswords/strands-sidekick-1003.html
 
