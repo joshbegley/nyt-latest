@@ -1,3 +1,7 @@
+**French Runners Detained for Allegedly Trespassing Historical Chilean Site**\
+`Fourteen runners were detained for allegedly trespassing onto the Atacama Giant in Chile. Officials have launched an investigation to inspect for any damage.`\
+https://www.nytimes.com/video/world/americas/100000011315576/chile-france-atacama-giant-preservation.html
+
 **Another Step Toward a Changed Europe?**\
 `A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.`\
 https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/learning/what-role-if-any-should-ai-have-in-s
 **Sweater Weather Is Canceled. Blame El Niño.**\
 `Warmer weather is depressing sales of winter wear. On the West Coast, though, where El Niño has fueled a dramatic surf, wet suits are selling out.`\
 https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailers.html
-
-**The Strange Story of How Britain’s Greatest Living Explorer Disappeared**\
-`Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.`\
-https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html
 
