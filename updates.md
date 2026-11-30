@@ -1,3 +1,7 @@
+**The Homeowners Building Rooms, Cabins and Pools for Their Pets**\
+`Catios are just the beginning, as more pet-loving homeowners invest in dedicated spaces for their animals.`\
+https://www.nytimes.com/2026/11/30/realestate/extreme-pet-homes.html
+
 **Do You Know These Books That Got New Screen Adaptations in 2026?**\
 `Good literature is often the foundation for great film and television productions. Try this short quiz to see how many books you recognize in this year’s theatrical and streaming releases.`\
 https://www.nytimes.com/quiz/2026/11/30/bookreview/movie-versions-2026.html
