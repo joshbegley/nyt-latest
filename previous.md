@@ -1,3 +1,7 @@
+**Duterte Pleads Not Guilty to Crimes Against Humanity**\
+`Former President Rodrigo Duterte of the Philippines pleaded not guilty to three counts of crimes against humanity at his trial before the International Criminal Court.`\
+https://www.nytimes.com/video/world/asia/100000011314923/philippines-duterte-crimes-against-humanity-trial.html
+
 **How Much Pro Bono in Big Law?**\
 `Readers respond to “The Big Flaw in Big Law,” an Opinion guest essay by John C. Coffee Jr.`\
 https://www.nytimes.com/2026/11/30/opinion/letters/big-law-pro-bono.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html
 **Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.**\
 `A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.`\
 https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html
-
-**‘EuroTrip’: The Predictably Raunchy, but Daringly Loony, Teen Sex Comedy**\
-`Written by three “Seinfeld” alums, this R-rated 2004 romp transcended its formulaic premise with an iconic Matt Damon cameo and gags pushed to cartoonish lengths.`\
-https://www.nytimes.com/2026/11/30/movies/eurotrip-matt-damon-scotty-doesnt-know.html
 

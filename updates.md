@@ -1,3 +1,7 @@
+**Duterte Pleads Not Guilty to Crimes Against Humanity**\
+`Former President Rodrigo Duterte of the Philippines pleaded not guilty to three counts of crimes against humanity at his trial before the International Criminal Court.`\
+https://www.nytimes.com/video/world/asia/100000011314923/philippines-duterte-crimes-against-humanity-trial.html
+
 **How Much Pro Bono in Big Law?**\
 `Readers respond to “The Big Flaw in Big Law,” an Opinion guest essay by John C. Coffee Jr.`\
 https://www.nytimes.com/2026/11/30/opinion/letters/big-law-pro-bono.html
