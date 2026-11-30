@@ -1,3 +1,127 @@
+**With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace**\
+`President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Benjamin Netanyahu to move ahead with the truce.`\
+https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html
+
+**Trump Family’s Ties to Nvidia Draw Questions and Criticism**\
+`The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.`\
+https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html
+
+**Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.**\
+`The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.`\
+https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html
+
+**Book Review: ‘The Bridge,” by Colm Toibin**\
+`In Colm Toibin’s spare new novella, a new bridge brings opportunity, and trouble, to a remote Spanish valley.`\
+https://www.nytimes.com/2026/11/30/books/review/colm-toibin-bridge.html
+
+**‘Trash Geyser’ Is Latest Trouble at a Closed California Landfill**\
+`A powerful eruption of gas and waste at the Chiquita Canyon Landfill on Nov. 16 prompted many residents to temporarily relocate. Complaints about the site have persisted for years.`\
+https://www.nytimes.com/2026/11/30/us/la-trash-geyser-landfill-explosion.html
+
+**Science Can Still Save Humanity**\
+`Scientific inquiry was targeted because the animating force behind it — curiosity — is one of the most powerful weapons that we the people have.`\
+https://www.nytimes.com/2026/11/30/opinion/charity-holiday-gift-science-education.html
+
+**What Role, If Any, Should A.I. Have in Schools?**\
+`Do you think A.I. has positively impacted your learning experience?`\
+https://www.nytimes.com/2026/11/30/learning/what-role-if-any-should-ai-have-in-schools.html
+
+**A New Headache for Retailers Selling Cozy Winter Sweaters: El Niño**\
+`Warmer weather is depressing sales of winter wear. On the West Coast, though, where El Niño has fueled a dramatic surf, wet suits are selling out.`\
+https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailers.html
+
+**The Strange Story of How Britain’s Greatest Living Explorer Disappeared**\
+`Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.`\
+https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html
+
+**When the McCourt Brothers Wrote Newspaper Columns**\
+`Before they became well-known authors, Frank and Malachy McCourt wrote for a Manhattan weekly. Some of their pieces have been collected in a book.`\
+https://www.nytimes.com/2026/11/30/nyregion/frank-malachy-mccourt-west-side-spirit.html
+
+**How Do I Learn to Style Myself?**\
+`A reader wants to take charge of his own look but doesn’t know how to start.`\
+https://www.nytimes.com/2026/11/30/style/fashion-styling-mens-style.html
+
+**The Homeowners Building Rooms, Barns and Pools for Their Pets**\
+`Catios are just the beginning, as more pet-loving homeowners invest in dedicated spaces for their animals.`\
+https://www.nytimes.com/2026/11/30/realestate/extreme-pet-homes.html
+
+**‘Pride and Prejudice’ Gets the Millennial Treatment**\
+`A new Netflix adaptation of Jane Austen’s second novel stays faithful to the book while embracing modern ideas about romance.`\
+https://www.nytimes.com/2026/11/30/arts/television/pride-prejudice-emma-corrin-jack-lowden-dolly-alderton.html
+
+**Nature Is Scary. So Are These Horror Movies.**\
+`After “The Host” and “Godzilla Minus Zero,” stream these 6 eco-horror movies.`\
+https://www.nytimes.com/2026/11/30/movies/eco-horror-movies-host-godzilla.html
+
+**A Long-Overlooked Breast Cancer is Becoming More Common**\
+`Lobular breast cancer often doesn’t cause a lump. As rates rise, scientists are looking for better ways to detect it.`\
+https://www.nytimes.com/2026/11/30/well/lobular-breast-cancer-rates-programs.html
+
+**Democrats Can Lower Costs. They Don’t Need Trump to Do It.**\
+`By embracing interstate agreements, states controlled by Democrats can advance an affordability agenda without waiting for Congress or the president.`\
+https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html
+
+**Health Care Is the Affordability Crisis**\
+`The amount America spends on health care is already huge, and it’s growing fast.`\
+https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html
+
+**What’s Your Favorite Good-Bad Movie? We Want to Know.**\
+`Pitch us the campy, crude or misunderstood movie you’ll defend forever. A top submission will get its own installment.`\
+https://www.nytimes.com/2026/11/30/movies/good-bad-movie-readers.html
+
+**Book Review: ‘The Interrogation of Saddam Hussein,’ by George Piro**\
+`In “The Interrogation of Saddam Hussein,” the former F.B.I. agent George Piro recalls the six months he spent in close quarters with the fallen dictator of Iraq.`\
+https://www.nytimes.com/2026/11/30/books/review/the-interrogation-of-saddam-hussein-george-piro.html
+
+**Admiration Society: Kate O’Flynn and Viv Albertine**\
+`The actress Kate O’Flynn sat down with the musician and memoirist Viv Albertine for a discussion on intuition, nonconformity and the upside of panic.`\
+https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html
+
+**Slip-On Shoes With Unexpected Details**\
+`Unexpected colors, fun patterns and pared-down shapes bring new life to a classic shoe.`\
+https://www.nytimes.com/2026/11/30/t-magazine/slipper-shoes.html
+
+**For Art at Kennedy Airport, the Sky Is the Limit**\
+`“Great civic spaces need great art,” said Kathryn Garcia, executive director of the Port Authority. Check out these installations at J.F.K. while you’re waiting for your plane.`\
+https://www.nytimes.com/2026/11/30/arts/design/art-kennedy-airport.html
+
+**In Hotels and on Cruise Ships, Bunk Beds May Be the Cheaper Option**\
+`Bunk beds aren’t just in hostels. Lately, they can be found in resorts, urban boutique inns and even adults-only cruise ships.`\
+https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html
+
+**Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.**\
+`A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.`\
+https://www.nytimes.com/2026/11/30/us/hegseth-is-eager-to-bring-back-firing-squads-in-1945-the-army-hid-one.html
+
+**‘EuroTrip’: The Predictably Raunchy, but Daringly Loony, Teen Sex Comedy**\
+`Written by three “Seinfeld” alums, this R-rated 2004 romp transcended its formulaic premise with an iconic Matt Damon cameo and gags pushed to cartoonish lengths.`\
+https://www.nytimes.com/2026/11/30/movies/eurotrip-matt-damon-scotty-doesnt-know.html
+
+**In Brooklyn, the Brownstone Boys Take On an Indian Adaptation**\
+`An Indian couple wanted to connect their new home in Bedford-Stuyvesant to their home country.`\
+https://www.nytimes.com/2026/11/30/realestate/in-brooklyn-the-brownstone-boys-take-on-an-indian-adaptation.html
+
+**‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina**\
+`Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills.`\
+https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html
+
+**How I Rave in My Wheelchair**\
+`Yewande Komolafe of The New York Times reports from a rave in New York City for queer disabled people and their allies.`\
+https://www.nytimes.com/video/arts/dance/100000011262042/nyc-rave-wheelchair.html
+
+**A Manhattan Love Story in Search of an Apartment**\
+`A couple needed more space, but they worried that health concerns would limit their options. They moved into the first building they visited, in Murray Hill.`\
+https://www.nytimes.com/2026/11/30/realestate/a-manhattan-love-story-in-search-of-an-apartment.html
+
+**You May Not Know It, but You Are Financing the A.I. Boom**\
+`How higher borrowing costs, power bills and concentrated retirement accounts finance the A.I. boom.`\
+https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-costs.html
+
+**Navigating a New Body, She Found That a Rave Could Be a Refuge**\
+`An invitation to the dance floor helped a writer who was coming to terms with grief and disability. What she discovered was possibility.`\
+https://www.nytimes.com/2026/11/30/arts/dance/navigating-a-new-body-she-found-that-a-rave-could-be-a-refuge.html
+
 **Beyond Resilience: How Life Goes On in Lebanon**\
 `The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html
@@ -69,124 +193,4 @@ https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv
 **From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022**\
 `The chatbot gave millions of people their first hands-on experience with generative artificial intelligence and set off debate about technology’s role in education and the workplace.`\
 https://www.nytimes.com/2026/11/30/learning/from-the-front-page-openai-releases-chatgpt-on-nov-30-2022.html
-
-**Quote of the Day: After Moving, Republicans Rethink Texas**\
-`Quotation of the Day for Monday, November 30, 2026.`\
-https://www.nytimes.com/2026/11/29/pageoneplus/quote-of-the-day-after-moving-republicans-rethink-texas.html
-
-**Modi’s Plan to Supersize India’s Parliament Heads to a Vote**\
-`India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring.`\
-https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html
-
-**Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Alerts**\
-`View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html
-
-**Teen, 15, Slept on Floor in Juvenile Center Where He Died, Mother Says**\
-`Omari Harrell died Saturday at a juvenile detention center in Brooklyn. He had been stabbed days before, and his mother said he should not have been discharged from the hospital.`\
-https://www.nytimes.com/2026/11/29/nyregion/brooklyn-juvenile-center-death-omari-harrell.html
-
-**North Korean Leader Kim Jong Un to Visit China**\
-`The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”`\
-https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html
-
-**Pedro Sánchez Loses Re-Election in Spain to Conservatives**\
-`The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.`\
-https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html
-
-**NYT Crossword Answers for Nov. 30, 2026**\
-`Danny Reichert gives precise coordinates.`\
-https://www.nytimes.com/2026/11/29/crosswords/daily-puzzle-2026-11-30.html
-
-**Mike Love, Beach Boys Singer, Is Dead at 85**\
-`Mike Love, the Beach Boys singer of classic hits like “California Girls” and “Surfin’ U.S.A.,” died on Saturday in Malibu, Calif. He was 85.`\
-https://www.nytimes.com/video/arts/music/100000011313633/mike-love-dead.html
-
-**Saudi Warplanes and Cardamom Tea**\
-`We talk to a Times reporter covering the war in Yemen about life on the front, the resilient port city of Aden and the conflict’s global consequences.`\
-https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html
-
-**What to Know About Rodrigo Duterte’s Trial at the I.C.C.**\
-`Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.`\
-https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html
-
-**Who Might Be the Next Leader of the New York State Senate?**\
-`Andrea Stewart-Cousins had been unanimously re-elected as leader weeks before her sudden death on Friday. Several lawmakers are jousting to replace her.`\
-https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html
-
-**Theodore Zeldin, Historian Who Dazzled the French, Dies at 93**\
-`An idiosyncratic exploration of fascinating details, his 2,000-page account of France from 1848 to 1945 created a literary sensation in the 1970s.`\
-https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html
-
-**Mike Love’s 6 Essential Beach Boys Songs**\
-`Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.`\
-https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html
-
-**Right-Wing Bloc Wins Spanish Election, Defeating Sánchez**\
-`Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.`\
-https://www.nytimes.com/live/2026/11/29/world/spain-election-results
-
-**No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End**\
-`Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.`\
-https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html
-
-**This Sheet-Pan Squash Dinner Is a Reader Favorite**\
-`“Love this recipe. It’s perfect.”`\
-https://www.nytimes.com/2026/11/29/dining/this-sheet-pan-squash-dinner-is-a-reader-favorite.html
-
-**Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack**\
-`Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov. 14.`\
-https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html
-
-**Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’**\
-`In the band’s real and mythologized history, Love was the antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.`\
-https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html
-
-**Spain Votes in Election That Could See Far Right Break Through**\
-`Polls opened in Spain on Sunday in an election that could oust Prime Minister Pedro Sánchez and bring the far right into a coalition government.`\
-https://www.nytimes.com/video/world/europe/100000011312527/spain-snap-elections-sanchez-far-right.html
-
-**A Round of Opinions on the Supreme Court**\
-`Readers respond to “Celebrate, Don’t Condemn, the Supreme Court,” an Opinion guest essay by William Baude.`\
-https://www.nytimes.com/2026/11/29/opinion/supreme-court.html
-
-**It’s Time for Genevieve Ko’s Chile Crisp Fettuccine Alfredo With Spinach**\
-`No-chop? Yes, please.`\
-https://www.nytimes.com/2026/11/29/dining/its-time-for-genevieve-kos-chile-crisp-fettuccine-alfredo-with-spinach.html
-
-**New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine**\
-`Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.`\
-https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html
-
-**The Most Memorable Gift**\
-`We asked readers to tell us about the best present they ever received.`\
-https://www.nytimes.com/2026/11/29/briefing/the-most-memorable-gift.html
-
-**Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis**\
-`The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.`\
-https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html
-
-**Our Education System Is Broken. You Can Help Fix It.**\
-`Here’s how you can give back this holiday season.`\
-https://www.nytimes.com/2026/11/29/opinion/communities-fund-charitable-giving.html
-
-**A.I. Immortality Is the Ultimate Indignity**\
-`A.I. makes it possible to keep celebrities alive and performing forever. But is that what we really want?`\
-https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html
-
-**If You Want Better Men, Start With Your Sons**\
-`I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.`\
-https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html
-
-**‘Pride and Prejudice’ Was Published 213 Years Ago. It Hasn’t Gotten Old Yet.**\
-`Jane Austen miraculously transcends the centuries with her flawed and fabulous characters.`\
-https://www.nytimes.com/2026/11/29/opinion/pride-and-prejudice-netflix-adaptation.html
-
-**My Father, John le Carré, Knew Whom to Trust**\
-`In a world where everything, and everyone, seems untrustworthy, here’s why spies have become beacons of moral clarity.`\
-https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html
-
-**Today’s Wordle Hints for November 30, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Nov. 30, 2026.`\
-https://www.nytimes.com/2026/11/29/crosswords/wordle-review-1990.html
 
