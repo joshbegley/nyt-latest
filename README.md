@@ -1,3 +1,7 @@
+**Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be**\
+`Here are the key things to know about the storm hitting Southern California this week.`\
+https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html
+
 **What the Senate Rumble Between Schumer and Van Hollen Means for Democrats**\
 `The fight over Chuck Schumer reflects a big divide in his party.`\
 https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/interactive/2026/11/30/espanol/terremoto-mexico-oaxaca.h
 **Former President of France Loses Appeal in Graft Case**\
 `Lawyers for Nicolas Sarkozy, who was found guilty of conspiring to seek campaign funding from the Libyan government of Col. Muammar el-Qaddafi, said he would lodge a further appeal.`\
 https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html
-
-**Book Review: ‘The Last Emperor of China,’ by Paul French**\
-`In “The Last Emperor of China,” Paul French tells the haunting story of the end of an indulgent era.`\
-https://www.nytimes.com/2026/11/30/books/review/the-last-emperor-of-china-paul-french.html
 

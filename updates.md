@@ -1,3 +1,7 @@
+**Judge Delays Execution of Fort Hood Shooter**\
+`Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.`\
+https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html
+
 **What the Senate Rumble Between Schumer and Van Hollen Means for Democrats**\
 `The fight over Chuck Schumer reflects a big divide in his party.`\
 https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html
