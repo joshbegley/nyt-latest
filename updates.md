@@ -1,3 +1,11 @@
+**Spain’s Election Gives Far Right Route to Power**\
+`Prime Minister Pedro Sánchez of Spain resigned as leader of the left-wing Socialist Party after right-wing groups swept to a resounding victory. Far-right politicians could enter the government for the first time in decades.`\
+https://www.nytimes.com/video/world/europe/100000011314952/spain-election-sanchez-right.html
+
+**Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon**\
+`The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\
+https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html
+
 **Wall St. Faces Third Losing Month After A.I. Trade Unravels**\
 `The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.`\
 https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html

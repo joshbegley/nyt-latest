@@ -1,3 +1,7 @@
+**Spain’s Election Gives Far Right Route to Power**\
+`Prime Minister Pedro Sánchez of Spain resigned as leader of the left-wing Socialist Party after right-wing groups swept to a resounding victory. Far-right politicians could enter the government for the first time in decades.`\
+https://www.nytimes.com/video/world/europe/100000011314952/spain-election-sanchez-right.html
+
 **Jensen Huang in the Hot Seat**\
 `Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.`\
 https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html
@@ -158,7 +162,7 @@ https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-cos
 `An invitation to the dance floor helped a writer who was coming to terms with grief and disability. What she discovered was possibility.`\
 https://www.nytimes.com/2026/11/30/arts/dance/navigating-a-new-body-she-found-that-a-rave-could-be-a-refuge.html
 
-**Amid Israel-Hezbollah Conflict, How Life Goes on in Lebanon**\
+**Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon**\
 `The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.`\
 https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijo
 **15-Minute Lesson Plan: Dialect Quiz**\
 `Y’all? Youse? You Guys? What does the way you speak say about where you’re from and who you are? Why does that matter?`\
 https://www.nytimes.com/2026/11/30/learning/15-minute-lesson-plan-dialect-quiz.html
-
-**Spain’s Election Gives Far Right Route to Power**\
-`Conservatives defeated Prime Minister Pedro Sánchez, potentially letting far-right politicians into the Spanish government for the first time in decades.`\
-https://www.nytimes.com/video/world/europe/100000011314202/spain-election-far-right.html
 
