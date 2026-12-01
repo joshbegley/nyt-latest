@@ -1,3 +1,7 @@
+**Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill**\
+`The Nvidia chief, who was reinstated at President Trump’s behest, faces bipartisan skepticism about whether his personal conduct risked national security.`\
+https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
+
 **Colorado Starts an Effort to Provide Health Care Cost Transparency**\
 `Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.`\
 https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html
