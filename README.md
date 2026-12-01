@@ -1,3 +1,15 @@
+**Inside JFK Airport’s New State-of-the-Art Terminal**\
+`The unveiling of Terminal 6 this week is the latest phase of a $19 billion overhaul designed to modernize Kennedy Airport.`\
+https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html
+
+**N.Y.C. Commission Approves Plan to Demolish Church After Yearslong Fight**\
+`West Park Presbyterian Church had applied to remove a landmark designation for its aging building on Manhattan’s Upper West Side so that the building could be replaced with apartments.`\
+https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-church-demolition.html
+
+**At the Gotham Awards, Celebrities Kick Off Red Carpet Season in Style**\
+`Olivia Wilde’s sex comedy “The Invite” and Lee Chang-dong’s Korean drama “Possible Love” were the big winners at the Gotham Awards in Lower Manhattan.`\
+https://www.nytimes.com/2026/12/01/style/gotham-awards-nyc-winners.html
+
 **Editor’s Note: Updates to Crossword Submissions**\
 `Next year, we will make changes to how we accept and pay for crossword puzzles.`\
 https://www.nytimes.com/2026/12/01/crosswords/2027-changes-to-crossword-submissions.html
@@ -165,16 +177,4 @@ https://www.nytimes.com/interactive/2026/12/01/books/cool-machine-colson-whitehe
 **My Favorite Novel About A.I. Isn’t Really About A.I.**\
 `The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.`\
 https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html
-
-**Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose**\
-`The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.`\
-https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html
-
-**The Next Way to Talk to A.I. Might Be Not Talking at All**\
-`A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.`\
-https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html
-
-**Jensen Huang Tells Lawmakers Nvidia Broke No Laws**\
-`The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
-https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
 
