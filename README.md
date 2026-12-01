@@ -1,3 +1,7 @@
+**Remains of Four Murdered Women Found in a Michigan House Are Identified**\
+`The victims were all reported missing from the Flint area a decade ago. The homeowner died in 2024, the authorities said.`\
+https://www.nytimes.com/2026/12/01/us/flint-michigan-women-remains-found-house.html
+
 **Millions of Trump Accounts Are Unclaimed, But Children Are Already Collecting Money**\
 `Also known as 530A accounts, the savings vehicles have accumulated a total of $9 billion, according to the Trump administration.`\
 https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.htm
 **Street Style Look of the Week: Lambskin Leather for Functionality**\
 `Jiaqi Feng, a 19-year-old fashion student, spends too much time in his school’s sewing studio to be hemmed in with restrictive clothing. Enter the T-shirt.`\
 https://www.nytimes.com/2026/12/01/style/street-style-look-functionality.html
-
-**Storm Prompts Closures Across Southern California**\
-`Museums, theme parks and other Los Angeles landmarks closed on Tuesday as heavy rainfall pounded the region.`\
-https://www.nytimes.com/2026/12/01/weather/storm-closures-california-universal-studios-getty-center-lausd.html
 
 **Live Updates: Rescuers Pluck People From Floodwaters as Rain Pounds L.A. Region**\
 `(No description)`\
