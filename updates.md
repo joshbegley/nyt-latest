@@ -1,3 +1,7 @@
+**‘The Invite,’ Julianne Moore and John Malkovich Are Big Winners at the Gothams**\
+`The Olivia Wilde comedy took the top honor. Prizes also went to Julianne Moore and John Malkovich, while the Korean drama “Possible Love” took two prizes.`\
+https://www.nytimes.com/2026/12/01/movies/gotham-awards-winners-list-the-invite-julianne-moore.html
+
 **San Diego, California Weather Forecast**\
 `The sky will be filled with clouds tonight. The early morning hours should be cloudy and breezy. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california

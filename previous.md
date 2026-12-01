@@ -1,3 +1,7 @@
+**‘The Invite,’ Julianne Moore and John Malkovich Are Big Winners at the Gothams**\
+`The Olivia Wilde comedy took the top honor. Prizes also went to Julianne Moore and John Malkovich, while the Korean drama “Possible Love” took two prizes.`\
+https://www.nytimes.com/2026/12/01/movies/gotham-awards-winners-list-the-invite-julianne-moore.html
+
 **Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?**\
 `Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.`\
 https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/world/europe/100000011314848/russia-estonia-border
 **Niecy Nash-Betts Keeps Her Brother Close With This Pendant**\
 `The Emmy-winning actress keeps her brother’s memory alive with a simple piece of jewelry.`\
 https://www.nytimes.com/2026/11/30/style/pendant-jewelry-niecy-nash-betts-brother.html
-
-**Duterte Pleads Not Guilty to Crimes Against Humanity**\
-`Former President Rodrigo Duterte of the Philippines pleaded not guilty to three counts of crimes against humanity at his trial before the International Criminal Court.`\
-https://www.nytimes.com/video/world/asia/100000011314923/philippines-duterte-crimes-against-humanity-trial.html
 
