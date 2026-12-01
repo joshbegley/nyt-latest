@@ -1,3 +1,7 @@
+**Pokémon Cards Worth $46,000 Stolen From Florida UPS Site, Officials Say**\
+`The authorities arrested a 40-year-old Florida man and charged him with a felony after he sold three packs of cards to a local dealer whose friend was missing a shipment.`\
+https://www.nytimes.com/2026/11/30/us/pokemon-cards-stolen-florida.html
+
 **Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram**\
 `The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.`\
 https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html

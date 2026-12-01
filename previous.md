@@ -1,3 +1,7 @@
+**Pokémon Cards Worth $46,000 Stolen From Florida UPS Site, Officials Say**\
+`The authorities arrested a 40-year-old Florida man and charged him with a felony after he sold three packs of cards to a local dealer whose friend was missing a shipment.`\
+https://www.nytimes.com/2026/11/30/us/pokemon-cards-stolen-florida.html
+
 **Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram**\
 `The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.`\
 https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html
 **Do You Know These Books That Got New Screen Adaptations in 2026?**\
 `Good literature is often the foundation for great film and television productions. Try this short quiz to see how many books you recognize in this year’s theatrical and streaming releases.`\
 https://www.nytimes.com/quiz/2026/11/30/bookreview/movie-versions-2026.html
-
-**Unions Put Health Care Atop Wish List for Democrats in Congress**\
-`Labor leaders want lawmakers they helped get elected to focus on health care cuts and costs that are eating into wages.`\
-https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html
 
