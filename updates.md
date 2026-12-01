@@ -1,3 +1,7 @@
+**Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram**\
+`The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.`\
+https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html
+
 **Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece**\
 `A three-story building on Flatbush Avenue has become more unstable since the structure next to it crumbled earlier this month, killing eight people.`\
 https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html

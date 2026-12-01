@@ -1,3 +1,7 @@
+**Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram**\
+`The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.`\
+https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html
+
 **Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece**\
 `A three-story building on Flatbush Avenue has become more unstable since the structure next to it crumbled earlier this month, killing eight people.`\
 https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/quiz/2026/11/30/bookreview/movie-versions-2026.html
 **Unions Put Health Care Atop Wish List for Democrats in Congress**\
 `Labor leaders want lawmakers they helped get elected to focus on health care cuts and costs that are eating into wages.`\
 https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html
-
-**Un fuerte sismo sacude el sur de México**\
-`Mira la localización del epicentro del sismo y el área de movimiento.`\
-https://www.nytimes.com/interactive/2026/11/30/espanol/terremoto-mexico-oaxaca.html
 
