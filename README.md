@@ -70,13 +70,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**This Is What Republicans Should Stand For**\
-`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
-https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
-
 **Schumer Faces Van Hollen in Fight for Senate Majority Leader**\
 `The battle between Senators Chuck Schumer, the longtime party leader, and Chris Van Hollen, backed by progressives, has exposed Democratic divides following the midterms.`\
 https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
+
+**This Is What Republicans Should Stand For**\
+`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
+https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
