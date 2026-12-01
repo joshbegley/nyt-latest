@@ -1,3 +1,7 @@
+**The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?**\
+`Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.`\
+https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html
+
 **San Diego, California Weather Forecast**\
 `Light rain is quite likely in these wee hours. Windy and rainy conditions are forecast during the daytime. There are currently risks of tornadoes, high winds and excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california

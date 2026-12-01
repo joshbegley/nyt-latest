@@ -26,7 +26,7 @@ https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html
 `The Olivia Wilde comedy took the top honor. Prizes also went to Julianne Moore and John Malkovich, while the Korean drama “Possible Love” took two prizes.`\
 https://www.nytimes.com/2026/12/01/movies/gotham-awards-winners-list-the-invite-julianne-moore.html
 
-**Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?**\
+**The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?**\
 `Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.`\
 https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html
 
