@@ -1,3 +1,23 @@
+**Two Marathoners Recently Died From This Rare Muscle Condition. What Causes It?**\
+`The runners developed rhabdomyolysis, which can be brought on by intense exercise.`\
+https://www.nytimes.com/2026/12/01/well/move/rhabdomyolysis-runners-causes.html
+
+**Michael Caine, Two-Time Oscar-Winning Actor, Dies at 93**\
+`The British actor Michael Caine, best known for playing a wide range of characters in films such as “Alfie,” “Hannah and Her Sisters” and the “Batman” movies, has died at age 93.`\
+https://www.nytimes.com/video/obituaries/100000011318563/michael-caine-dead.html
+
+**Fires Damage 2 Mosques in South Texas, Prompting Investigations**\
+`The authorities said they were examining fires at both religious buildings, which are 17 miles apart in Edinburg and Weslaco. Anti-Muslim rhetoric surged in Texas during midterm election campaigns.`\
+https://www.nytimes.com/2026/12/01/us/texas-weslaco-edinburg-mosque-fires.html
+
+**John Wayne’s Name Is Removed From Orange County Airport Over Racist Comments**\
+`Orange County, Calif., officials removed the name of Mr. Wayne, the famed Western actor, because of racist comments he made in 1971.`\
+https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html
+
+**Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
+`Rescuers carried out daring operations to save people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Lengthy Outages Hit Insurers Allstate and Prudential**\
 `The companies have not commented on the causes of disruptions affecting online access to pension accounts, life insurance policies and other critical financial systems.`\
 https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html
