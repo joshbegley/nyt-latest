@@ -1,3 +1,15 @@
+**El-Sayed’s Pitch to the President: ‘TrumpCare’**\
+`Michigan Senator-elect Abdul El-Sayed, once called a “jihadist” by Trump, joined Michael Barbaro on “The Daily” to talk about his proposal for the president: Trump-branded golden insurance cards in exchange for passing universal health care.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011317713/el-sayeds-pitch-to-the-president-trumpcare.html
+
+**Outrage Over Cuts in Food Stamps for Children**\
+`Readers object to cuts in food aid that affect as many as two million American children. Also: Guns and a misquote; A.I. and poverty.`\
+https://www.nytimes.com/2026/12/01/opinion/food-stamps-children-cuts.html
+
+**Live Updates: Rain Pummels L.A. Region as Rescuers Wade Through Floodwaters**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **She Put Aging Women’s Bodies on Display. The Art World Wasn’t Ready.**\
 `Elizabeth Layton’s unvarnished drawings of furrows and sagging flesh, paired with political messages, challenged notions of what belonged in a gallery.`\
 https://www.nytimes.com/2026/12/01/obituaries/elizabeth-layton-overlooked.html
