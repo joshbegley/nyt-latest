@@ -1,3 +1,7 @@
+**Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa**\
+`Democrats are seeing an inquiry into why the Army rejected a cleaner alternative to detonating 10,000 pounds of degraded munitions at an Iowa factory.`\
+https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html
+
 **Puck Buys Tina Brown’s Fresh Hell Newsletter**\
 `The former Vanity Fair editor sold her two-year-old newsletter to the media company for an undisclosed sum. “It was enough to get my attention,” she said in an interview.`\
 https://www.nytimes.com/2026/12/01/business/media/puck-tina-brown-fresh-hell-newsletter.html
