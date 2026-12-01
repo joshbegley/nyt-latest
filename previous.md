@@ -114,21 +114,21 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.
 `Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
 https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
 
-**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
-`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
-https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
-
 **Talking About Our 10 Best Books of 2026**\
 `After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
 https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
 
-**Our 10 Best Books of 2026, Revealed**\
-`Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
-https://www.nytimes.com/video/podcasts/100000011316854/our-10-best-books-of-2026-revealed.html
+**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
+`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
+https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
 
 **How We Choose the 10 Best Books of the Year**\
 `Hundreds of books, months of reading, a lot of debating and even a little bit of begging. How do our editors narrow it all down to just 10 books? On this week’s Book Review podcast, Gilbert Cruz is joined by his fellow editors to discuss our 10 Best Books of 2026 and what made them stand out.`\
 https://www.nytimes.com/video/podcasts/100000011316726/how-we-choose-the-10-best-books-of-the-year.html
+
+**Our 10 Best Books of 2026, Revealed**\
+`Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
+https://www.nytimes.com/video/podcasts/100000011316854/our-10-best-books-of-2026-revealed.html
 
 **Democrats Are Quietly Rewriting Their Climate Agenda**\
 `In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.`\
