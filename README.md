@@ -1,3 +1,7 @@
+**Estonia Shuts Border With Russia Over Suspected Sabotage**\
+`Estonia closed its border with Russia on Monday stopping land crossings for at least six months, the country’s officials said. The decision followed suspected acts of sabotage that Estonia blamed on Moscow.`\
+https://www.nytimes.com/video/world/europe/100000011317406/estonia-border-russia-closed.html
+
 **Mississippi State House Special Election 2026: Live Results**\
 `Get live results and maps from the December 1, 2026 Mississippi special elections.`\
 https://www.nytimes.com/interactive/2026/12/01/us/elections/results-mississippi-state-house-specials.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/01/crosswords/strands-sidekick-1004.html
 **Live Updates: At Least 6 Stranded in Floodwaters as Rain Pummels L.A. Region**\
 `Rescues have been complicated by fierce rain falling largely to the northwest of downtown Los Angeles. The storm is expected to spread.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
-
-**Ukraine Tests Limits of Law With Strikes on Distant Russian Ships**\
-`Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.`\
-https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html
 

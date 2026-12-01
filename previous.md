@@ -90,6 +90,10 @@ https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-leg
 `With Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” which played over the opening credits to the 1990 film “Pretty Woman.”`\
 https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
 
+**Is El Niño to blame for the California storm?**\
+`(No description)`\
+https://www.nytimes.com/2026/12/01/weather/el-nino-california-storm.html
+
 **What Did North Korea’s Kim Jong-un Get in Beijing?**\
 `The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.`\
 https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html
@@ -113,6 +117,10 @@ https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.htm
 **Street Style Look of the Week: Lambskin Leather for Functionality**\
 `Jiaqi Feng, a 19-year-old fashion student, spends too much time in his school’s sewing studio to be hemmed in with restrictive clothing. Enter the T-shirt.`\
 https://www.nytimes.com/2026/12/01/style/street-style-look-functionality.html
+
+**The storm has prompted closures across Southern California.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/01/weather/storm-closures-california-universal-studios-getty-center-lausd.html
 
 **Colorado Starts an Effort to Provide Health Care Cost Transparency**\
 `Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.`\

@@ -1,3 +1,11 @@
+**Is El Niño to blame for the California storm?**\
+`(No description)`\
+https://www.nytimes.com/2026/12/01/weather/el-nino-california-storm.html
+
+**The storm has prompted closures across Southern California.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/01/weather/storm-closures-california-universal-studios-getty-center-lausd.html
+
 **Mississippi State House Special Election 2026: Live Results**\
 `Get live results and maps from the December 1, 2026 Mississippi special elections.`\
 https://www.nytimes.com/interactive/2026/12/01/us/elections/results-mississippi-state-house-specials.html
