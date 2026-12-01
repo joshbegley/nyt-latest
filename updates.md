@@ -1,3 +1,7 @@
+**Plan to Transform India’s Parliament Passes Its First Test**\
+`The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women.`\
+https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html
+
 **We Bought Trump’s Memecoin. Here’s What Happened.**\
 `Ahead of President Trump’s exclusive crypto dinner in April of this year, our technology reporter David Yaffe-Bellany bought enough $TRUMP memecoins to earn a seat at the Mar-a-Lago event. He explains why, even with an invitation, he still didn’t get in.`\
 https://www.nytimes.com/video/us/politics/100000011317867/we-bought-trumps-memecoin-heres-what-happened.html

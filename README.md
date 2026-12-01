@@ -22,7 +22,7 @@ https://www.nytimes.com/2026/12/01/briefing/the-color-of-2027.html
 `Everything is cooked in a covered skillet that traps the aromatic, soy-imbued vapor, flavoring fish and greens with its salty, umami goodness.`\
 https://www.nytimes.com/2026/12/01/dining/you-dont-need-a-steamer-for-this-ginger-scallion-steamed-fish.html
 
-**Democrats Need a Fresh Start on Immigration**\
+**What Democrats Should Learn From Their Past Failures on Immigration**\
 `To deliver a plan for the future, the party must reckon with the failures of the past.`\
 https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
 
@@ -51,7 +51,7 @@ https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
 https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html
 
 **Israel’s Eisenkot Poised to Form New Government Without Netanyahu**\
-`Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote, and a transfer of power, could come within days.`\
+`Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html
 
 **Read Jensen Huang’s Statement to Congress**\
