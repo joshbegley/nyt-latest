@@ -1,3 +1,15 @@
+**NYC Inspectors Stop Work at Dozens of Sites Tied to Brooklyn Building Collapse**\
+`The Buildings Department found numerous violations at construction projects across the city, but did not identify any urgent danger to the public, officials said.`\
+https://www.nytimes.com/2026/12/01/nyregion/nyc-inspectors-stop-work-building-collapse.html
+
+**The Bukeleization of the Americas**\
+`Why is the president of El Salvador one of the most popular leaders in the Western Hemisphere?`\
+https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html
+
+**Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money**\
+`Also known as 530A accounts, the savings vehicles for children have accumulated a total of $9 billion, according to the Trump administration.`\
+https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
+
 **NYC Juvenile Jails Under Investigation After 15-Year-Old’s Death**\
 `Attorney General Letitia James said the inquiry would focus on the detention and health care systems at the city’s two youth jails. Omari Harrell died Saturday at the Brooklyn facility.`\
 https://www.nytimes.com/2026/12/01/nyregion/juvenile-center-investigation-omari-harrell.html
