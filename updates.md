@@ -1,3 +1,7 @@
+**Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.**\
+`Anthropic’s chief executive, Dario Amodei, called for tougher government guardrails on his industry. Investors still piled into his company’s shares.`\
+https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html
+
 **L.A. Public Schools Will Stay Open During Storm, District Says**\
 `The school district, the country’s second largest, said it planned to continue to provide instruction and essential services.`\
 https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html
