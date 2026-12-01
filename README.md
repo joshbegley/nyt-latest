@@ -1,3 +1,19 @@
+**Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?**\
+`Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.`\
+https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html
+
+**Quote of the Day: Great Art Can Inspire, Even at an Airport**\
+`Quotation of the Day for Tuesday, December 1, 2026.`\
+https://www.nytimes.com/2026/12/01/pageoneplus/quote-of-the-day-great-art-can-inspire-even-at-an-airport.html
+
+**U.N. Releases ‘Nature Relationship Index’ to Compare Countries**\
+`A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.`\
+https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html
+
+**From the Front Page: Antarctic Treaty Is Signed by 12 Nations on Dec. 1, 1959**\
+`The treaty reserved Antarctica for peaceful purposes and guaranteed freedom of scientific research, applying to the area south of 60 degrees south latitude, “including all ice shelves.”`\
+https://www.nytimes.com/2026/12/01/learning/from-the-front-page-antarctic-treaty-is-signed-by-12-nations-on-dec-1-1959.html
+
 **North Korean Leaders Usually Travel Abroad by Train — and in Style**\
 `​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.`\
 https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html
@@ -177,20 +193,4 @@ https://www.nytimes.com/2026/11/30/style/pendant-jewelry-niecy-nash-betts-brothe
 **Duterte Pleads Not Guilty to Crimes Against Humanity**\
 `Former President Rodrigo Duterte of the Philippines pleaded not guilty to three counts of crimes against humanity at his trial before the International Criminal Court.`\
 https://www.nytimes.com/video/world/asia/100000011314923/philippines-duterte-crimes-against-humanity-trial.html
-
-**How Much Pro Bono in Big Law?**\
-`Readers respond to “The Big Flaw in Big Law,” an Opinion guest essay by John C. Coffee Jr.`\
-https://www.nytimes.com/2026/11/30/opinion/letters/big-law-pro-bono.html
-
-**Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison**\
-`The Turkish government annulled the diploma of a former Istanbul mayor, barring him from challenging President Recep Tayyip Erdogan. So he got another.`\
-https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html
-
-**Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind**\
-`Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.`\
-https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html
-
-**Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings**\
-`Weather forecasters have issued one of their most intense rain warnings for Tuesday.`\
-https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html
 
