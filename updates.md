@@ -1,3 +1,11 @@
+**Live Updates: At Least 6 Stranded in Floodwaters as Rain Pummels L.A. Region**\
+`Rescues have been complicated by fierce rain falling largely to the northwest of downtown Los Angeles. The storm is expected to spread.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
+**Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen**\
+`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
+
 **Editor’s Note: Updates to Crossword Submissions**\
 `Next year, we will make changes to how we accept and pay for crossword puzzles.`\
 https://www.nytimes.com/2026/12/01/crosswords/2027-changes-to-crossword-submissions.html
