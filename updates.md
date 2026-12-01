@@ -1,3 +1,7 @@
+**Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67**\
+`With his bandmate Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” the title track in the 1990 film “Pretty Woman.”`\
+https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
+
 **What Did North Korea’s Kim Jong-un Get in Beijing?**\
 `The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.`\
 https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html
