@@ -1,3 +1,11 @@
+**NYT Spelling Bee Answers for December 1, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/01/crosswords/spelling-bee-forum.html
+
+**Inside the NYC Traffic Control Center That Fights Gridlock**\
+`Some of the worst congestion of the year is expected Wednesday as crowds descend on Manhattan for the Rockefeller Center tree lighting. The city’s Traffic Management Center will be ready.`\
+https://www.nytimes.com/interactive/2026/12/01/nyregion/nyc-traffic-management-center.html
+
 **Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack**\
 `Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.`\
 https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.ht
 **Fired Warner Bros. Film Chiefs Land at Netflix**\
 `Pamela Abdy and Michael De Luca will run their own film label, which will produce five movies a year.`\
 https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html
-
-**Map: 4.4-Magnitude Earthquake Shakes Nevada**\
-`View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html
-
-**Pregnant New Mexico Inmate Arrested Days After Escape From Whataburger Parking Lot**\
-`Rebecca Taylor, 26, fled in a New Mexico Corrections Department transport vehicle on Wednesday on her way back to prison from a prenatal appointment.`\
-https://www.nytimes.com/2026/11/30/us/pregnant-inmate-captured-new-mexico.html
 
