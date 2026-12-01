@@ -1,3 +1,7 @@
+**Live Updates: Rain Pounds Southern California, Raising Fears of Flash Flooding**\
+`A fast-moving storm is forecast to bring several inches of rain to areas left vulnerable by recent wildfires. Officials warned tens of thousands of people in Los Angeles to be ready to evacuate.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Ukraine Tests Limits of Law With Strikes on Distant Russian Ships**\
 `Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.`\
 https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/opinion/100000011314592/my-favorite-novel-about-ai
 **Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says**\
 `L3Harris Technologies, which maintains the U.S. air traffic communication system, said an incompatibility between two types of routers overwhelmed the network on Nov. 13.`\
 https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html
-
-**15-Minute Lesson Plan: ‘Ten Days That Changed the World’**\
-`What do you think of the Times’s list of the most important days in the last 175 years? What would you add?`\
-https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-ten-days-that-changed-the-world.html
 
