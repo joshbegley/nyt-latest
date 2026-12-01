@@ -1,3 +1,7 @@
+**San Diego, California Weather Forecast**\
+`Light rain is quite likely tonight. The early morning hours, expect no precipitation with cloudy skies and breezy conditions. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
 **Pokémon Cards Worth $46,000 Stolen From Florida UPS Site, Officials Say**\
 `The authorities arrested a 40-year-old Florida man and charged him with a felony after he sold three packs of cards to a local dealer whose friend was missing a shipment.`\
 https://www.nytimes.com/2026/11/30/us/pokemon-cards-stolen-florida.html
