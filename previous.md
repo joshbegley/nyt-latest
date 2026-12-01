@@ -92,7 +92,7 @@ https://www.nytimes.com/2026/12/01/podcasts/how-to-prepare-your-home-for-the-nex
 
 **From NYT’s 10 Best Books of 2026: A.O. Scott on Colson Whitehead’s “Cool Machine”**\
 `“Cool Machine” is the last volume of Colson Whitehead’s Harlem Trilogy. A.O. Scott says it’s a great place to start.`\
-https://www.nytimes.com/interactive/2026/12/01/books/cool-machine-colson-white-head-10-best-books.html
+https://www.nytimes.com/interactive/2026/12/01/books/cool-machine-colson-whitehead-10-best-books.html
 
 **My Favorite Novel About A.I. Isn’t Really About A.I.**\
 `The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.`\

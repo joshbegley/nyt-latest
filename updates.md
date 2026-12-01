@@ -1,3 +1,7 @@
+**From NYT’s 10 Best Books of 2026: A.O. Scott on Colson Whitehead’s “Cool Machine”**\
+`“Cool Machine” is the last volume of Colson Whitehead’s Harlem Trilogy. A.O. Scott says it’s a great place to start.`\
+https://www.nytimes.com/interactive/2026/12/01/books/cool-machine-colson-whitehead-10-best-books.html
+
 **Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says**\
 `A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html
