@@ -1,9 +1,13 @@
+**How President Trump Became a Crypto Billionaire**\
+`President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.`\
+https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html
+
 **A Gun Ban Born After the Sandy Hook Massacre Faces a Crucial Test**\
 `The Supreme Court review of Connecticut’s ban on AR-15-style weapons threatens to undo a signal achievement for Sandy Hook families who backed it.`\
 https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html
 
 **Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67**\
-`With Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” the title track to the 1990 film “Pretty Woman.”`\
+`With Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” which played over the opening credits to the 1990 film “Pretty Woman.”`\
 https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
 
 **What Did North Korea’s Kim Jong-un Get in Beijing?**\
@@ -98,13 +102,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
+**Schumer Elected Majority Leader, Defeating Challenge From the Left**\
+`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
+
 **This Is What Republicans Should Stand For**\
 `Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
 https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
-
-**Schumer Faces Van Hollen in Fight for Senate Majority Leader**\
-`The battle between Senators Chuck Schumer, the longtime party leader, and Chris Van Hollen, backed by progressives, has exposed Democratic divides following the midterms.`\
-https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
@@ -127,7 +131,7 @@ https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.h
 https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html
 
 **Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill**\
-`The Nvidia chief also planned to say he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
+`The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
 https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
 
 **Jackie Kennedy’s Secret French Fashion Habit**\
@@ -177,12 +181,4 @@ https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html
 **Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?**\
 `Legislative bodies are trying to protect their residents. Will five or six justices stand in their way?`\
 https://www.nytimes.com/2026/12/01/opinion/supreme-court-assault-weapons-ban.html
-
-**What Are Your 5 Favorite Places Where You Live?**\
-`Read about some of the places celebrities love in their cities, then introduce us to your own.`\
-https://www.nytimes.com/2026/12/01/learning/what-are-your-5-favorite-places-where-you-live.html
-
-**Is the AR-15 Too Common to Ban? This Gun Company Says Yes.**\
-`The Supreme Court will hear arguments on laws banning semiautomatic rifles. A point of contention: Are they in “common use” and protected by the Second Amendment?`\
-https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html
 
