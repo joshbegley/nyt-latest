@@ -1,3 +1,7 @@
+**Street Style Look of the Week: Lambskin Leather for Functionality**\
+`Jiaqi Feng, a 19-year-old fashion student, spends too much time in his school’s sewing studio to be hemmed in with restrictive clothing. Enter the T-shirt.`\
+https://www.nytimes.com/2026/12/01/style/street-style-look-functionality.html
+
 **Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill**\
 `The Nvidia chief, who was reinstated at President Trump’s behest, faces bipartisan skepticism about whether his personal conduct risked national security.`\
 https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html

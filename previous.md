@@ -1,3 +1,7 @@
+**Street Style Look of the Week: Lambskin Leather for Functionality**\
+`Jiaqi Feng, a 19-year-old fashion student, spends too much time in his school’s sewing studio to be hemmed in with restrictive clothing. Enter the T-shirt.`\
+https://www.nytimes.com/2026/12/01/style/street-style-look-functionality.html
+
 **Colorado Starts an Effort to Provide Health Care Cost Transparency**\
 `Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.`\
 https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.
 **Malin Akerman on ‘Hunting Wives’ Season 2 and Her Juiciest Role Yet**\
 `Malin Akerman on playing Margo Banks, in the raunchiest, most murderous show of our time.`\
 https://www.nytimes.com/2026/12/01/style/malin-akerman-hunting-wives-season-2.html
-
-**The Top Books of 2026**\
-`The editors at The New York Times Book Review read thousands of books to find their favorites of 2026. Three editors share theirs.`\
-https://www.nytimes.com/video/books/100000011273361/the-top-books-of-2026.html
 
