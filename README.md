@@ -1,3 +1,7 @@
+**North Korean Leaders Usually Travel Abroad by Train — and in Style**\
+`​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.`\
+https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html
+
 **NYT Crossword Answers for Dec. 1, 2026**\
 `Stephan Prock and Jeff Chen play the season opener.`\
 https://www.nytimes.com/2026/11/30/crosswords/daily-puzzle-2026-12-01.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html
 **Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings**\
 `Weather forecasters have issued one of their most intense rain warnings for Tuesday.`\
 https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html
-
-**Their Mother Was Deported to Sierra Leone. She’d Never Been There.**\
-`After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.`\
-https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html
 
