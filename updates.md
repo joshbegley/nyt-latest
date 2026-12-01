@@ -1,3 +1,7 @@
+**Southern California Braces for ‘Life-Threatening’ Storm**\
+`Los Angeles residents are preparing for flooding that could block streets and cause mudslides.`\
+https://www.nytimes.com/video/us/100000011316994/california-weather-storm.html
+
 **NYT Spelling Bee Answers for December 1, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/01/crosswords/spelling-bee-forum.html
