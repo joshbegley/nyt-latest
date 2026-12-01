@@ -1,3 +1,7 @@
+**San Diego, California Weather Forecast**\
+`The sky will be filled with clouds tonight. The early morning hours should be cloudy and breezy. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
 **Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?**\
 `Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.`\
 https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html
