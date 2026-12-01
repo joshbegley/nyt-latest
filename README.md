@@ -134,8 +134,8 @@ https://www.nytimes.com/2026/12/01/arts/chateau-mouton-rothschild-labels-artists
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
 https://www.nytimes.com/2026/12/01/crosswords/strands-sidekick-1004.html
 
-**Live Updates: Public Schools Are Open, but Pounding Rain Shuts Down Much of L.A.**\
-`Roads, piers, parks and cultural institutions closed as a fast-moving storm hit, bringing a strong risk of flooding, landslides and tornadoes.`\
+**Live Updates: At Least 6 Stranded in Floodwaters as Rain Pummels L.A. Region**\
+`Rescues have been complicated by fierce rain falling largely to the northwest of downtown Los Angeles. The storm is expected to spread.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 
 **Ukraine Tests Limits of Law With Strikes on Distant Russian Ships**\
@@ -146,13 +146,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**Schumer Elected Majority Leader, Defeating Challenge From the Left**\
-`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
-https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
-
 **This Is What Republicans Should Stand For**\
 `Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
 https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
+
+**Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen**\
+`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\

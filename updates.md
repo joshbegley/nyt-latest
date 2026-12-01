@@ -1,3 +1,11 @@
+**Editor’s Note: Updates to Crossword Submissions**\
+`Next year, we will make changes to how we accept and pay for crossword puzzles.`\
+https://www.nytimes.com/2026/12/01/crosswords/2027-changes-to-crossword-submissions.html
+
+**Kim Jong-un Makes First State Visit to China Amid Drift Toward Russia**\
+`China’s leader, Xi Jinping, welcomed Kim Jong-un to Beijing for the North Korean leader’s first official state visit since he took power in 2011. Mr. Kim has drifted closer to Russia amid its war in Ukraine.`\
+https://www.nytimes.com/video/world/asia/100000011317454/kim-jong-un-north-korea-china-xi-jinping.html
+
 **What Democrats Should Learn From Their Past Failures on Immigration**\
 `To deliver a plan for the future, the party must reckon with the failures of the past.`\
 https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
