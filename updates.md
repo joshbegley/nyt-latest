@@ -1,3 +1,19 @@
+**How President Trump Became a Crypto Billionaire**\
+`President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.`\
+https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html
+
+**Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67**\
+`With Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” which played over the opening credits to the 1990 film “Pretty Woman.”`\
+https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
+
+**Schumer Elected Majority Leader, Defeating Challenge From the Left**\
+`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
+
+**Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill**\
+`The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
+https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
+
 **Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67**\
 `With Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” the title track to the 1990 film “Pretty Woman.”`\
 https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
