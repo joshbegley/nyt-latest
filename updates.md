@@ -1,3 +1,7 @@
+**San Diego, California Weather Forecast**\
+`There’s a moderate chance of light rain in these wee hours. Windy and rainy conditions are forecast during the daytime. There are currently risks of excessive rain, tornadoes and high winds. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
 **Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says**\
 `L3Harris Technologies, which maintains the U.S. air traffic communication system, said an incompatibility between two types of routers overwhelmed the network on Nov. 13.`\
 https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html
