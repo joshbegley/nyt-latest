@@ -1,3 +1,7 @@
+**Who Fixes the 2,500 Citi Bike Stations in New York City?**\
+`Rudy Paul, who works the night shift, might be one of the most skilled bike-share technicians in the city. He is certainly one of the most enthusiastic.`\
+https://www.nytimes.com/interactive/2026/11/30/nyregion/citi-bike-nyc-workers.html
+
 **San Diego, California Weather Forecast**\
 `A light rain is almost certain tonight. The early morning hours, expect no precipitation with cloudy skies and breezy conditions. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california
