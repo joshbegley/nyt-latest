@@ -1,3 +1,15 @@
+**Why El-Sayed Wanted Schumer Replaced as Senate Leader**\
+`Abdul El-Sayed, Michigan’s newly elected senator, joined Michael Barbaro on “The Daily” and discussed why he thought Democrats needed new Senate leadership.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011317739/why-el-sayed-wanted-schumer-replaced-as-senate-leader.html
+
+**Bennett College Auctions Harriet Tubman Painting for $14.5 Million**\
+`Bennett College in North Carolina wants to use the funds from the Aaron Douglas artwork for development and a women’s health initiative. Some alumnae objected to the sale.`\
+https://www.nytimes.com/2026/12/01/arts/design/bennett-college-harriet-tubman-painting-health-initiative.html
+
+**Kennedy Appoints Former Adviser as Acting F.D.A. Commissioner**\
+`The new acting commissioner of the F.D.A., Dr. Sara Brenner, was previously a senior adviser to Health Secretary Robert F. Kennedy Jr. She is also a devotee of his Make America Healthy Again agenda.`\
+https://www.nytimes.com/video/us/politics/100000011318149/washington-dc-fda-brenner-rfk-trump.html
+
 **Playing the Inside Game, Schumer Returns as Majority Leader**\
 `The veteran of almost 50 years in Congress held off a challenge as his colleagues took a look and voted their own interests, not the demands of activist groups.`\
 https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html

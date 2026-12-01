@@ -1,3 +1,19 @@
+**NYC Juvenile Jails Under Investigation After 15-Year-Old’s Death**\
+`Attorney General Letitia James said the inquiry would focus on the detention and health care systems at the city’s two youth jails. Omari Harrell died Saturday at the Brooklyn facility.`\
+https://www.nytimes.com/2026/12/01/nyregion/juvenile-center-investigation-omari-harrell.html
+
+**How Nvidia’s A.I. Chips Were Smuggled Into China**\
+`How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know.`\
+https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html
+
+**Senator Says Lutnick Refusing to Testify**\
+`The commerce secretary was supposed to testify before lawmakers about chip sales to China.`\
+https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
+
+**GTA VI Sounds Like ’80s Mischief**\
+`The track that opens “Grand Theft Auto VI” is a soulful ’80s production by the French electronic duo Justice, featuring the crooning voice of Michael McDonald. Our critic Jon Caramanica discusses how the song, “Starting From Zero” — as well as the game’s greater soundtrack — channels the energy of four decades ago to signal modern mischief.`\
+https://www.nytimes.com/video/podcasts/100000011318814/gta-vi-sounds-like-80s-mischief.html
+
 **Why El-Sayed Wanted Schumer Replaced as Senate Leader**\
 `Abdul El-Sayed, Michigan’s newly elected senator, joined Michael Barbaro on “The Daily” and discussed why he thought Democrats needed new Senate leadership.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011317739/why-el-sayed-wanted-schumer-replaced-as-senate-leader.html
@@ -169,18 +185,6 @@ https://www.nytimes.com/2026/12/01/theater/a-kidman-carol-review-marla-mindelle.
 **Inside President Trump’s First Crypto Dinner**\
 `President Trump has gotten rich on a scale that no other U.S. president has come close to, bringing in an estimated $1.4 billion last year from crypto alone. Nicholas Pinto, a $TRUMP memecoin buyer, explained what it was like to attend Trump’s first crypto dinner in 2025.`\
 https://www.nytimes.com/video/us/100000011317504/inside-president-trumps-first-crypto-dinner.html
-
-**How President Trump Became a Crypto Billionaire**\
-`President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.`\
-https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html
-
-**Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban**\
-`The Supreme Court review of Connecticut’s ban on AR-15-style weapons threatens to undo a signal achievement for Sandy Hook families who backed it.`\
-https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html
-
-**Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67**\
-`With Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” which played over the opening credits to the 1990 film “Pretty Woman.”`\
-https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
 
 **Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
 `(No description)`\
