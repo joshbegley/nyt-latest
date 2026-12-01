@@ -1,3 +1,7 @@
+**16 Great Michael Caine Movies: ‘The Cider House Rules,’ ‘Dirty Rotten Scoundrels,’ ‘The Prestige’ and More**\
+`These standout roles highlight Caine’s range over a career that included more than 100 movies.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html
+
 **Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
 `Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm was moving southeast.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
