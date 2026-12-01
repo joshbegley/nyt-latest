@@ -1,3 +1,15 @@
+**Inside JFK Airport’s New State-of-the-Art Terminal**\
+`The unveiling of Terminal 6 this week is the latest phase of a $19 billion overhaul designed to modernize Kennedy Airport.`\
+https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html
+
+**N.Y.C. Commission Approves Plan to Demolish Church After Yearslong Fight**\
+`West Park Presbyterian Church had applied to remove a landmark designation for its aging building on Manhattan’s Upper West Side so that the building could be replaced with apartments.`\
+https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-church-demolition.html
+
+**At the Gotham Awards, Celebrities Kick Off Red Carpet Season in Style**\
+`Olivia Wilde’s sex comedy “The Invite” and Lee Chang-dong’s Korean drama “Possible Love” were the big winners at the Gotham Awards in Lower Manhattan.`\
+https://www.nytimes.com/2026/12/01/style/gotham-awards-nyc-winners.html
+
 **Live Updates: At Least 6 Stranded in Floodwaters as Rain Pummels L.A. Region**\
 `Rescues have been complicated by fierce rain falling largely to the northwest of downtown Los Angeles. The storm is expected to spread.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding

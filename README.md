@@ -1,3 +1,7 @@
+**Michael Caine Dies: Oscar-Winning Actor Appeared in More Than 100 Films**\
+`He rose from poverty to become a star in films like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and won two Academy Awards.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html
+
 **Inside JFK Airport’s New State-of-the-Art Terminal**\
 `The unveiling of Terminal 6 this week is the latest phase of a $19 billion overhaul designed to modernize Kennedy Airport.`\
 https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html
@@ -58,7 +62,7 @@ https://www.nytimes.com/video/us/100000011317504/inside-president-trumps-first-c
 `President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.`\
 https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html
 
-**A Gun Ban Born After the Sandy Hook Massacre Faces a Crucial Test**\
+**Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban**\
 `The Supreme Court review of Connecticut’s ban on AR-15-style weapons threatens to undo a signal achievement for Sandy Hook families who backed it.`\
 https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html
 
@@ -158,13 +162,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**This Is What Republicans Should Stand For**\
-`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
-https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
-
 **Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen**\
 `Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
 https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
+
+**This Is What Republicans Should Stand For**\
+`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
+https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/01/podcasts/how-to-prepare-your-home-for-the-nex
 **From NYT’s 10 Best Books of 2026: A.O. Scott on Colson Whitehead’s “Cool Machine”**\
 `“Cool Machine” is the last volume of Colson Whitehead’s Harlem Trilogy. A.O. Scott says it’s a great place to start.`\
 https://www.nytimes.com/interactive/2026/12/01/books/cool-machine-colson-whitehead-10-best-books.html
-
-**My Favorite Novel About A.I. Isn’t Really About A.I.**\
-`The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.`\
-https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html
 
