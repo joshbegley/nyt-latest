@@ -46,13 +46,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**This Is What Republicans Should Stand For**\
-`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
-https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
-
 **Schumer Faces Van Hollen in Fight for Senate Majority Leader**\
 `The battle between Senators Chuck Schumer, the longtime party leader, and Chris Van Hollen, backed by progressives, has exposed Democratic divides following the midterms.`\
 https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
+
+**This Is What Republicans Should Stand For**\
+`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
+https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
@@ -94,13 +94,13 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.
 `Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
 https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
 
-**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
-`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
-https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
-
 **Talking About Our 10 Best Books of 2026**\
 `After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
 https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
+
+**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
+`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
+https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
 
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
@@ -186,11 +186,11 @@ https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.htm
 `An artist who has always enjoyed the sheer expanse of classical music, Trifonov explores unfamiliar terrain on his new album and recital program.`\
 https://www.nytimes.com/2026/12/01/arts/music/daniil-trifonov-piano.html
 
-**As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It**\
-`The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.`\
-https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html
-
 **What Was the Cybertruck?**\
 `It was built to look like the future, but its demise has more to tell us about Elon Musk’s distorted sense of the present.`\
 https://www.nytimes.com/2026/12/01/magazine/cybertruck-elon-musk.html
+
+**As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It**\
+`The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.`\
+https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html
 
