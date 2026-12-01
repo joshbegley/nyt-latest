@@ -1,3 +1,7 @@
+**Ford Plans to Stop Making Cars in Germany After Almost a Century**\
+`The U.S. automaker has been selling fewer cars in Europe as Chinese brands expand by offering more affordable electric and hybrid vehicles.`\
+https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html
+
 **Street Style Look of the Week: Lambskin Leather for Functionality**\
 `Jiaqi Feng, a 19-year-old fashion student, spends too much time in his school’s sewing studio to be hemmed in with restrictive clothing. Enter the T-shirt.`\
 https://www.nytimes.com/2026/12/01/style/street-style-look-functionality.html
@@ -99,7 +103,7 @@ https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.h
 https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html
 
 **Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill**\
-`The Nvidia chief, who was reinstated at President Trump’s behest, faces bipartisan skepticism about whether his personal conduct risked national security.`\
+`The Nvidia chief also planned to say he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
 https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
 
 **Jackie Kennedy’s Secret French Fashion Habit**\
@@ -124,7 +128,7 @@ https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-co
 
 **Talking About Our 10 Best Books of 2026**\
 `After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
-https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
+https://www.nytimes.com/2026/12/01/podcasts/top-books-2026.html
 
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/01/opinion/charity-holiday-gift-food-banks.html
 **The Case of a Cessna, a Six-Pack and a Dry Alaska Town Lands at the Supreme Court**\
 `Kenneth Jouppi was convicted of trying to transport alcohol into a dry Alaskan village. He says the state’s punishment violates protections against excessive fines.`\
 https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.html
-
-**Malin Akerman on ‘Hunting Wives’ Season 2 and Her Juiciest Role Yet**\
-`Malin Akerman on playing Margo Banks, in the raunchiest, most murderous show of our time.`\
-https://www.nytimes.com/2026/12/01/style/malin-akerman-hunting-wives-season-2.html
 

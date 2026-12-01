@@ -1,3 +1,7 @@
+**Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says**\
+`A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html
+
 **Ford Plans to Stop Making Cars in Germany After Almost a Century**\
 `The U.S. automaker has been selling fewer cars in Europe as Chinese brands expand by offering more affordable electric and hybrid vehicles.`\
 https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html
@@ -180,13 +184,9 @@ https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to
 
 **Our Favorite Real Estate Listings of 2026**\
 `This year, the market was rife with architectural marvels, including two Frank Lloyd Wright homes, Walter Neff’s “bubble house” and Mariah Carey’s 12,378-square-foot penthouse.`\
-https://www.nytimes.com/2026/12/01/style/our-favorite-real-estate-listings-of-2026.html
+https://www.nytimes.com/2026/12/01/realestate/best-real-estate-listings-2026.html
 
 **Donate This Holiday Season: Food Banks Need Your Help**\
 `Charity can’t be a substitute for a federal safety net, but while Congress hashes out policy questions, groups on the ground are keeping many families fed.`\
 https://www.nytimes.com/2026/12/01/opinion/charity-holiday-gift-food-banks.html
-
-**The Case of a Cessna, a Six-Pack and a Dry Alaska Town Lands at the Supreme Court**\
-`Kenneth Jouppi was convicted of trying to transport alcohol into a dry Alaskan village. He says the state’s punishment violates protections against excessive fines.`\
-https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.html
 

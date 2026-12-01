@@ -1,3 +1,15 @@
+**Ford Plans to Stop Making Cars in Germany After Almost a Century**\
+`The U.S. automaker has been selling fewer cars in Europe as Chinese brands expand by offering more affordable electric and hybrid vehicles.`\
+https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html
+
+**Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill**\
+`The Nvidia chief also planned to say he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
+https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
+
+**Talking About Our 10 Best Books of 2026**\
+`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
+https://www.nytimes.com/2026/12/01/podcasts/top-books-2026.html
+
 **Street Style Look of the Week: Lambskin Leather for Functionality**\
 `Jiaqi Feng, a 19-year-old fashion student, spends too much time in his school’s sewing studio to be hemmed in with restrictive clothing. Enter the T-shirt.`\
 https://www.nytimes.com/2026/12/01/style/street-style-look-functionality.html
