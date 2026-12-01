@@ -30,7 +30,7 @@ https://www.nytimes.com/interactive/2026/12/01/us/elections/results-georgia-stat
 `He rose from poverty to become a star in films like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and won two Academy Awards.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html
 
-**Inside JFK Airport’s New State-of-the-Art Terminal**\
+**Inside JFK’s New Terminal: Luggage Robots and Local Restaurants**\
 `The unveiling of Terminal 6 this week is the latest phase of a $19 billion overhaul designed to modernize Kennedy Airport.`\
 https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html
 
@@ -98,8 +98,8 @@ https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-leg
 `With Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” which played over the opening credits to the 1990 film “Pretty Woman.”`\
 https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
 
-**Is El Niño to blame for the California storm?**\
-`(No description)`\
+**Is El Niño to Blame for the California Storm?**\
+`El Niño helps set the stage for major storms, but does not directly cause or create then.`\
 https://www.nytimes.com/2026/12/01/weather/el-nino-california-storm.html
 
 **What Did North Korea’s Kim Jong-un Get in Beijing?**\
