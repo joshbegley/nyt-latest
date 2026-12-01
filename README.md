@@ -1,3 +1,7 @@
+**A Sushi Master Opens an Outpost in New York**\
+`Masahiro Yoshitake brings his mastery to a Philip Johnson landmark in Midtown, Anthony Falco takes his pizza story back to Brooklyn and more food news.`\
+https://www.nytimes.com/2026/12/01/dining/nyc-restaurant-news.html
+
 **Estonia Shuts Border With Russia Over Suspected Sabotage**\
 `Estonia closed its border with Russia on Monday stopping land crossings for at least six months, the country’s officials said. The decision followed suspected acts of sabotage that Estonia blamed on Moscow.`\
 https://www.nytimes.com/video/world/europe/100000011317406/estonia-border-russia-closed.html
@@ -122,8 +126,8 @@ https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.htm
 `Jiaqi Feng, a 19-year-old fashion student, spends too much time in his school’s sewing studio to be hemmed in with restrictive clothing. Enter the T-shirt.`\
 https://www.nytimes.com/2026/12/01/style/street-style-look-functionality.html
 
-**The storm has prompted closures across Southern California.**\
-`(No description)`\
+**Storm Prompts Closures Across Southern California**\
+`Museums, theme parks and other Los Angeles landmarks closed on Tuesday as heavy rainfall pounded the region.`\
 https://www.nytimes.com/2026/12/01/weather/storm-closures-california-universal-studios-getty-center-lausd.html
 
 **Colorado Starts an Effort to Provide Health Care Cost Transparency**\
