@@ -1,3 +1,7 @@
+**Anxious Israelis Watch for Which Comes First: New Government or Renewed War**\
+`Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html
+
 **Abdul El-Sayed on Shaking Up Washington, and His Own Party**\
 `“The Daily” goes to Capitol Hill to talk with the newly elected senator from Michigan.`\
 https://www.nytimes.com/2026/12/01/podcasts/the-daily/abdul-el-sayed-democrats-washington.html
