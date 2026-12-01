@@ -1,3 +1,19 @@
+**Death Valley Could Shatter Its Annual Rain Total in a Single Day**\
+`One of the driest places in North America, the park usually records only about 2 inches of rain all year.`\
+https://www.nytimes.com/2026/12/01/weather/death-valley-rain.html
+
+**What Turning 40 Sounds Like**\
+`Hear tracks that Bonnie Raitt, Willie Nelson, Beyoncé and more released near their 40th birthdays.`\
+https://www.nytimes.com/2026/12/01/arts/music/amplifier-newsletter-bonnie-raitt-beyonce-40.html
+
+**Skeletal Remains Found in Car of New Hampshire Man Arrested in Road Rage Crash**\
+`Remains were also found in a storage unit of the driver, who had crashed into a vehicle while “aggressively pursuing” another driver, police said.`\
+https://www.nytimes.com/2026/12/01/us/road-rage-arrest-new-hampshire-human-remains.html
+
+**Michael Caine Dies at 93: Oscar-Winning Actor Appeared in More Than 100 Films**\
+`He rose from poverty to act in over 100 movies, like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and he won two Academy Awards.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html
+
 **Democrats Put Climate Policy in Stealth Mode**\
 `As they prepare to take control of Congress and several statehouses, Democrats are adopting a quieter approach to addressing climate change.`\
 https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html
