@@ -186,7 +186,3 @@ https://www.nytimes.com/2026/12/01/dining/restaurant-review-tacos-royale-los-ang
 `Four hoteliers and a designer debate which properties have wielded the most influence in the hospitality industry.`\
 https://www.nytimes.com/2026/12/01/t-magazine/25-hotels-travel-design.html
 
-**36 Fun Things to Do in N.Y.C. in December**\
-`This month’s highlights include the Rockettes, Lea Salonga, free ice skating lessons and circuses galore.`\
-https://www.nytimes.com/2026/12/01/arts/fun-things-to-do-nyc-december.html
-
