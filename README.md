@@ -1,3 +1,7 @@
+**Media Literacy Lesson Plan: Grand Theft Auto VI**\
+`Are you playing? What do you think? How might these Times analyses of the game’s cultural significance connect to — or push — your thinking?`\
+https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-grand-theft-auto-vi.html
+
 **NYC Inspectors Stop Work at Dozens of Sites Tied to Brooklyn Building Collapse**\
 `The Buildings Department found numerous violations at construction projects across the city, but did not identify any urgent danger to the public, officials said.`\
 https://www.nytimes.com/2026/12/01/nyregion/nyc-inspectors-stop-work-building-collapse.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/briefing/the-color-of-2027.html
 **You Don’t Need a Steamer for This Ginger-Scallion Steamed Fish**\
 `Everything is cooked in a covered skillet that traps the aromatic, soy-imbued vapor, flavoring fish and greens with its salty, umami goodness.`\
 https://www.nytimes.com/2026/12/01/dining/you-dont-need-a-steamer-for-this-ginger-scallion-steamed-fish.html
-
-**‘Comprehensive Immigration Reform’ Has Failed. Democrats Need a New Approach.**\
-`To deliver a plan for the future, the party must reckon with the failures of the past.`\
-https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
 
 **Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
 `(No description)`\
