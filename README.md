@@ -94,7 +94,7 @@ https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.h
 `A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.`\
 https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html
 
-**Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China**\
+**Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill**\
 `The Nvidia chief, who was reinstated at President Trump’s behest, faces bipartisan skepticism about whether his personal conduct risked national security.`\
 https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
 
@@ -114,13 +114,13 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.
 `Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
 https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
 
-**Talking About Our 10 Best Books of 2026**\
-`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
-https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
-
 **James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
 `In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
 https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
+
+**Talking About Our 10 Best Books of 2026**\
+`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
+https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
 
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
