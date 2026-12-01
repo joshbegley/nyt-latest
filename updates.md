@@ -1,3 +1,11 @@
+**Mamdani’s Plan for New York City’s Streets: 5 Takeaways**\
+`Mayor Zohran Mamdani released a sweeping plan to make the city’s streets safer for pedestrians and cyclists. It could take at least a decade to accomplish.`\
+https://www.nytimes.com/2026/12/01/nyregion/mamdani-nyc-street-safety-plan.html
+
+**Democrats Overwhelmingly Back Schumer as Leader**\
+`Also, an Israeli government without Netanyahu is taking shape. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/01/briefing/democrats-elect-schumer-california-rain.html
+
 **Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.**\
 `A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.`\
 https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html

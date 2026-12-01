@@ -1,3 +1,11 @@
+**Mamdani’s Plan for New York City’s Streets: 5 Takeaways**\
+`Mayor Zohran Mamdani released a sweeping plan to make the city’s streets safer for pedestrians and cyclists. It could take at least a decade to accomplish.`\
+https://www.nytimes.com/2026/12/01/nyregion/mamdani-nyc-street-safety-plan.html
+
+**Democrats Overwhelmingly Back Schumer as Leader**\
+`Also, an Israeli government without Netanyahu is taking shape. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/01/briefing/democrats-elect-schumer-california-rain.html
+
 **Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.**\
 `A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.`\
 https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html
@@ -169,14 +177,6 @@ https://www.nytimes.com/2026/12/01/opinion/food-stamps-children-cuts.html
 **She Put Aging Women’s Bodies on Display. The Art World Wasn’t Ready.**\
 `Elizabeth Layton’s unvarnished drawings of furrows and sagging flesh, paired with political messages, challenged notions of what belonged in a gallery.`\
 https://www.nytimes.com/2026/12/01/obituaries/elizabeth-layton-overlooked.html
-
-**A Sushi Master Opens an Outpost in New York**\
-`Masahiro Yoshitake brings his mastery to a Philip Johnson landmark in Midtown, Anthony Falco takes his pizza story back to Brooklyn and more food news.`\
-https://www.nytimes.com/2026/12/01/dining/nyc-restaurant-news.html
-
-**Estonia Shuts Border With Russia Over Suspected Sabotage**\
-`Estonia closed its border with Russia on Monday stopping land crossings for at least six months, the country’s officials said. The decision followed suspected acts of sabotage that Estonia blamed on Moscow.`\
-https://www.nytimes.com/video/world/europe/100000011317406/estonia-border-russia-closed.html
 
 **Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
 `Rescuers carried out daring operations to save people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
