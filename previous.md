@@ -1,3 +1,7 @@
+**Kennedy Names a Loyalist to Lead F.D.A. as Acting Commissioner**\
+`Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.`\
+https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html
+
 **The Color of 2027**\
 `Can you guess what it is?`\
 https://www.nytimes.com/2026/12/01/briefing/the-color-of-2027.html
@@ -173,12 +177,4 @@ https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.h
 **James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
 `In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
 https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
-
-**Talking About Our 10 Best Books of 2026**\
-`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
-https://www.nytimes.com/2026/12/01/podcasts/top-books-2026.html
-
-**Our 10 Best Books of 2026, Revealed**\
-`Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
-https://www.nytimes.com/video/podcasts/100000011316854/our-10-best-books-of-2026-revealed.html
 
