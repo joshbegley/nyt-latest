@@ -1,3 +1,7 @@
+**My Favorite Novel About A.I. Isn’t Really About A.I.**\
+`The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.`\
+https://www.nytimes.com/video/opinion/100000011314592/my-favorite-novel-about-ai-isnt-really-about-ai.html
+
 **Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says**\
 `L3Harris Technologies, which maintains the U.S. air traffic communication system, said an incompatibility between two types of routers overwhelmed the network on Nov. 13.`\
 https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html
 **Learning Network: 10 Tips on Conducting Interviews**\
 `We share advice on a core part of reporting: getting sources to talk.`\
 https://www.nytimes.com/2026/11/30/learning/learning-network-10-tips-on-conducting-interviews.html
-
-**Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks**\
-`The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.`\
-https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html
 
