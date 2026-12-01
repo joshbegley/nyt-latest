@@ -1,3 +1,11 @@
+**Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang**\
+`Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.`\
+https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html
+
+**Israeli Settlers Set Fire to 2 Palestinian Churches in the West Bank**\
+`Israeli settlers targeted churches in two Palestinian towns overnight on Tuesday, trying to set them on fire and covering their walls with violent graffiti.`\
+https://www.nytimes.com/video/world/middleeast/100000011317327/west-bank-israeli-settler-attack-church-fires.html
+
 **15 Great Michael Caine Performances to Stream**\
 `These standout roles highlight Caine’s range over a career that included more than 100 movies.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html
@@ -177,14 +185,6 @@ https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html
 **Abdul El-Sayed on Shaking Up Washington, and His Own Party**\
 `“The Daily” goes to Capitol Hill to talk with the newly elected senator from Michigan.`\
 https://www.nytimes.com/2026/12/01/podcasts/the-daily/abdul-el-sayed-democrats-washington.html
-
-**Pantone’s Color of the Year for 2027: ‘Aqua Splash’**\
-`Dive into 2027.`\
-https://www.nytimes.com/2026/12/01/style/pantone-2027-color-aqua-splash.html
-
-**NYT Connections Answers for December 2, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
-https://www.nytimes.com/2026/12/01/crosswords/connections-companion-1270.html
 
 **Live Updates: Rain Pummels L.A. Region as Rescuers Wade Through Floodwaters**\
 `(No description)`\
