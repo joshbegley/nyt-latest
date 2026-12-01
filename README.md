@@ -1,3 +1,11 @@
+**Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96**\
+`One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.`\
+https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html
+
+**House Passes Another Epstein Files Bill, Defying G.O.P. Leaders**\
+`It was the second time that rank-and-file Republicans joined Democrats to force action on a measure to compel the Justice Department to release files related to its inquiry into Jeffrey Epstein.`\
+https://www.nytimes.com/2026/12/01/us/politics/house-passes-another-epstein-files-bill-defying-gop-leaders.html
+
 **Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care**\
 `JD Vance’s speech in Alabama came as he was navigating precarious political terrain after the midterm elections, and weighing whether to run for president.`\
 https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html
@@ -169,14 +177,6 @@ https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-steal
 **Sexual Assault Lawsuits Against Tyler Perry Are Dismissed**\
 `The actors Mario Rodriguez and Derek Dixon had accused the filmmaker of unwanted sexual advances.`\
 https://www.nytimes.com/2026/12/01/movies/tyler-perry-sexual-assault-lawsuits-dismissed.html
-
-**Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang**\
-`Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.`\
-https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html
-
-**Israeli Settlers Set Fire to 2 Palestinian Churches in the West Bank**\
-`Israeli settlers targeted churches in two Palestinian towns overnight on Tuesday, trying to set them on fire and covering their walls with violent graffiti.`\
-https://www.nytimes.com/video/world/middleeast/100000011317327/west-bank-israeli-settler-attack-church-fires.html
 
 **Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
 `Rescuers carried out daring operations to save people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
