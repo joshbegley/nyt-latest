@@ -1,3 +1,11 @@
+**Michael Caine Dies: Oscar-Winning Actor Appeared in More Than 100 Films**\
+`He rose from poverty to become a star in films like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and won two Academy Awards.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html
+
+**Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban**\
+`The Supreme Court review of Connecticut’s ban on AR-15-style weapons threatens to undo a signal achievement for Sandy Hook families who backed it.`\
+https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html
+
 **Inside JFK Airport’s New State-of-the-Art Terminal**\
 `The unveiling of Terminal 6 this week is the latest phase of a $19 billion overhaul designed to modernize Kennedy Airport.`\
 https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html
