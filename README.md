@@ -1,3 +1,7 @@
+**Plan to Transform India’s Parliament Passes Its First Test**\
+`The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women.`\
+https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html
+
 **We Bought Trump’s Memecoin. Here’s What Happened.**\
 `Ahead of President Trump’s exclusive crypto dinner in April of this year, our technology reporter David Yaffe-Bellany bought enough $TRUMP memecoins to earn a seat at the Mar-a-Lago event. He explains why, even with an invitation, he still didn’t get in.`\
 https://www.nytimes.com/video/us/politics/100000011317867/we-bought-trumps-memecoin-heres-what-happened.html
@@ -134,13 +138,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**Schumer Elected Majority Leader, Defeating Challenge From the Left**\
-`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
-https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
-
 **This Is What Republicans Should Stand For**\
 `Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
 https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
+
+**Schumer Elected Majority Leader, Defeating Challenge From the Left**\
+`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/01/style/jackie-kennedy-french-fashion-letter.ht
 **Flu Cases Are Rising in the U.S. Here’s What to Expect This Season.**\
 `With the virus circulating nationwide, we asked experts about symptoms, testing and who is most at risk.`\
 https://www.nytimes.com/2026/12/01/well/flu-season-cases-symptoms-tests.html
-
-**Will New York Approve Demolition of West Park Presbyterian Church?**\
-`The Landmarks Preservation Commission is expected to make a decision today in the long fight over West Park Presbyterian Church. Mark Ruffalo and other actors have fought to save it.`\
-https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.html
 
