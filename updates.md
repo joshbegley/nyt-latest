@@ -1,3 +1,7 @@
+**U.S. Military Kills 6 in Latest Caribbean Boat Strike**\
+`The Trump administration has killed at least 250 since its boat strike campaign began last year.`\
+https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html
+
 **How the Guns Likely to Be Discussed in the Supreme Court Hearing on AR-15s Compare**\
 `The Times tested guns likely to be discussed during the court’s argument to show how these weapons work.`\
 https://www.nytimes.com/interactive/2026/11/30/us/supreme-court-guns-ar-15.html

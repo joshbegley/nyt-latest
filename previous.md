@@ -1,3 +1,7 @@
+**U.S. Military Kills 6 in Latest Caribbean Boat Strike**\
+`The Trump administration has killed at least 250 since its boat strike campaign began last year.`\
+https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html
+
 **How the Guns Likely to Be Discussed in the Supreme Court Hearing on AR-15s Compare**\
 `The Times tested guns likely to be discussed during the court’s argument to show how these weapons work.`\
 https://www.nytimes.com/interactive/2026/11/30/us/supreme-court-guns-ar-15.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/briefing/sweet-treats.html
 **Why Is Kim Jong-un Going to China, and What’s in It for Xi?**\
 `The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.`\
 https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html
-
-**French Onion Soup, Only Heartier and Faster**\
-`Hetty Lui McKinnon adds white beans — and a clever onion cooking technique — to her take on the bistro classic.`\
-https://www.nytimes.com/2026/11/30/dining/french-onion-soup-only-heartier-and-faster.html
 
