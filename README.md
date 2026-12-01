@@ -1,3 +1,7 @@
+**Lengthy Outages Hit Insurers Allstate and Prudential**\
+`The companies have not commented on the causes of disruptions affecting online access to pension accounts, life insurance policies and other critical financial systems.`\
+https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html
+
 **ICE Declines to Detain Iowa Father of 4 Featured in Times Article**\
 `Oumar Diallo feared he would be detained at his regular immigration check-in because his wife, who has the same immigration status, was deported in October. His fate is still uncertain.`\
 https://www.nytimes.com/2026/12/01/us/politics/iowa-father-ice.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.ht
 **Senate Republicans Advance Trump Ally for Federal Watchdog Role at G.A.O.**\
 `A key committee vote on Tuesday opened the door for the Senate to confirm Eric Ueland, a senior White House aide, for a key role overseeing the Trump administration.`\
 https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html
-
-**Georgia State House District 151 Runoff 2026: Live Election Results**\
-`Get live results and maps from the 2026 Georgia runoff election.`\
-https://www.nytimes.com/interactive/2026/12/01/us/elections/results-georgia-state-house-district-151-runoff.html
 
 **Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
 `Rescuers carried out daring operations to rescue people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
