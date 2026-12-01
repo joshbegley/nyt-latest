@@ -1,3 +1,7 @@
+**Media Literacy Lesson Plan: Grand Theft Auto VI**\
+`Are you playing? What do you think? How might these Times analyses of the game’s cultural significance connect to — or push — your thinking?`\
+https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-grand-theft-auto-vi.html
+
 **NYC Inspectors Stop Work at Dozens of Sites Tied to Brooklyn Building Collapse**\
 `The Buildings Department found numerous violations at construction projects across the city, but did not identify any urgent danger to the public, officials said.`\
 https://www.nytimes.com/2026/12/01/nyregion/nyc-inspectors-stop-work-building-collapse.html

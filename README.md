@@ -1,3 +1,15 @@
+**Schumer Re-elected as Senate Majority Leader**\
+`Democrats re-elected Senator Chuck Schumer as their party leader over his progressive challenger, Senator Chris Van Hollen of Maryland on Tuesday. Thirty-eight senators voted for Mr. Schumer behind closed doors compared to 12 for Mr. Van Hollen.`\
+https://www.nytimes.com/video/us/politics/100000011317934/schumer-elected-senate-majority-leader.html
+
+**Surprised by Changing Prices? The Morning Wants to Hear.**\
+`Expenses are rising in some unexpected places. Tell us where you’ve noticed it.`\
+https://www.nytimes.com/2026/12/01/briefing/the-morning-expenses-reader-callout.html
+
+**Carolyne Roehm Has Died. Her Clothing, and Lifestyle, Defined an Era.**\
+`Her fashion designs provided a style template for the newly minted millionaire class of the Reagan era. She was 75.`\
+https://www.nytimes.com/2026/12/01/arts/design/carolyn-roehm-dead.html
+
 **Media Literacy Lesson Plan: Grand Theft Auto VI**\
 `Are you playing? What do you think? How might these Times analyses of the game’s cultural significance connect to — or push — your thinking?`\
 https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-grand-theft-auto-vi.html
@@ -177,14 +189,6 @@ https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.ht
 **Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner**\
 `Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.`\
 https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html
-
-**The Color of 2027**\
-`Can you guess what it is?`\
-https://www.nytimes.com/2026/12/01/briefing/the-color-of-2027.html
-
-**You Don’t Need a Steamer for This Ginger-Scallion Steamed Fish**\
-`Everything is cooked in a covered skillet that traps the aromatic, soy-imbued vapor, flavoring fish and greens with its salty, umami goodness.`\
-https://www.nytimes.com/2026/12/01/dining/you-dont-need-a-steamer-for-this-ginger-scallion-steamed-fish.html
 
 **Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
 `(No description)`\
