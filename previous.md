@@ -1,3 +1,7 @@
+**What Did North Korea’s Kim Jong-un Get in Beijing?**\
+`The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.`\
+https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html
+
 **Israel’s Eisenkot Poised to Form New Government Without Netanyahu**\
 `Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote, and a transfer of power, could come within days.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html
@@ -34,7 +38,7 @@ https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html
 `Through novels like “Never Let Me Go” and “Klara and the Sun,” Kazuo Ishiguro, a Nobel laureate, has considered the “profound implications” genetic engineering technologies could have on humanity. On “The Ezra Klein Show,” he discusses alternate visions of the future.`\
 https://www.nytimes.com/video/opinion/100000011314595/ishiguro-on-sam-altmans-vision-of-the-future.html
 
-**Israeli Extremists Attack 2 Palestinian Churches in West Bank**\
+**Israeli Extremists Attack 2 Churches in West Bank**\
 `The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html
 
@@ -74,8 +78,8 @@ https://www.nytimes.com/2026/12/01/arts/chateau-mouton-rothschild-labels-artists
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
 https://www.nytimes.com/2026/12/01/crosswords/strands-sidekick-1004.html
 
-**Live Updates: Rain Pounds Southern California, Raising Fears of Flash Flooding**\
-`A fast-moving storm is forecast to bring several inches of rain to areas left vulnerable by recent wildfires. Officials warned tens of thousands of people in Los Angeles to be ready to evacuate.`\
+**Live Updates: Public Schools Are Open, but Pounding Rain Shuts Down Much of L.A.**\
+`Roads, piers, parks and cultural institutions closed as a fast-moving storm hit, bringing a strong risk of flooding, landslides and tornadoes.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 
 **Ukraine Tests Limits of Law With Strikes on Distant Russian Ships**\
@@ -134,21 +138,21 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.
 `Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
 https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
 
-**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
-`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
-https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
-
 **Talking About Our 10 Best Books of 2026**\
 `After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
 https://www.nytimes.com/2026/12/01/podcasts/top-books-2026.html
 
-**How We Choose the 10 Best Books of the Year**\
-`Hundreds of books, months of reading, a lot of debating and even a little bit of begging. How do our editors narrow it all down to just 10 books? On this week’s Book Review podcast, Gilbert Cruz is joined by his fellow editors to discuss our 10 Best Books of 2026 and what made them stand out.`\
-https://www.nytimes.com/video/podcasts/100000011316726/how-we-choose-the-10-best-books-of-the-year.html
+**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
+`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
+https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
 
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
 https://www.nytimes.com/video/podcasts/100000011316854/our-10-best-books-of-2026-revealed.html
+
+**How We Choose the 10 Best Books of the Year**\
+`Hundreds of books, months of reading, a lot of debating and even a little bit of begging. How do our editors narrow it all down to just 10 books? On this week’s Book Review podcast, Gilbert Cruz is joined by his fellow editors to discuss our 10 Best Books of 2026 and what made them stand out.`\
+https://www.nytimes.com/video/podcasts/100000011316726/how-we-choose-the-10-best-books-of-the-year.html
 
 **Democrats Are Quietly Rewriting Their Climate Agenda**\
 `In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/01/t-magazine/25-hotels-travel-design.html
 **36 Fun Things to Do in N.Y.C. in December**\
 `This month’s highlights include the Rockettes, Lea Salonga, free ice skating lessons and circuses galore.`\
 https://www.nytimes.com/2026/12/01/arts/fun-things-to-do-nyc-december.html
-
-**Binance Executive Tied to Drug Traffickers**\
-`Binance kept an executive on staff for two months after an internal report raised concerns about his account’s links to illicit networks. Our investigative reporter Michael Forsythe describes his investigation with our crypto reporter David Yaffe-Bellany.`\
-https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html
 

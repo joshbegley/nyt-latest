@@ -1,3 +1,15 @@
+**What Did North Korea’s Kim Jong-un Get in Beijing?**\
+`The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.`\
+https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html
+
+**Israeli Extremists Attack 2 Churches in West Bank**\
+`The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html
+
+**Live Updates: Public Schools Are Open, but Pounding Rain Shuts Down Much of L.A.**\
+`Roads, piers, parks and cultural institutions closed as a fast-moving storm hit, bringing a strong risk of flooding, landslides and tornadoes.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Israel’s Eisenkot Poised to Form New Government Without Netanyahu**\
 `Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote, and a transfer of power, could come within days.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html
