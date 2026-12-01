@@ -1,3 +1,11 @@
+**Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96**\
+`One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.`\
+https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html
+
+**House Passes Another Epstein Files Bill, Defying G.O.P. Leaders**\
+`It was the second time that rank-and-file Republicans joined Democrats to force action on a measure to compel the Justice Department to release files related to its inquiry into Jeffrey Epstein.`\
+https://www.nytimes.com/2026/12/01/us/politics/house-passes-another-epstein-files-bill-defying-gop-leaders.html
+
 **Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care**\
 `JD Vance’s speech in Alabama came as he was navigating precarious political terrain after the midterm elections, and weighing whether to run for president.`\
 https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html
