@@ -1,3 +1,7 @@
+**French ISIS Propagandist Sentenced to 16 Years in Prison**\
+`Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.`\
+https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html
+
 **Immigration Judge Says She Was Fired Over Photograph With Joan Baez**\
 `Federal officials say the judge, Victoria Levin, allowed celebrity to cloud her judgment. She has filed a lawsuit claiming that her First Amendment rights were violated.`\
 https://www.nytimes.com/2026/12/01/us/politics/immigration-judge-joan-baez-retaliation.html
