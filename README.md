@@ -1,3 +1,7 @@
+**Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa**\
+`Democrats are seeing an inquiry into why the Army rejected a cleaner alternative to detonating 10,000 pounds of degraded munitions at an Iowa factory.`\
+https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html
+
 **Puck Buys Tina Brown’s Fresh Hell Newsletter**\
 `The former Vanity Fair editor sold her two-year-old newsletter to the media company for an undisclosed sum. “It was enough to get my attention,” she said in an interview.`\
 https://www.nytimes.com/2026/12/01/business/media/puck-tina-brown-fresh-hell-newsletter.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html
 **N.Y.C. Commission Approves Plan to Demolish Church After Yearslong Fight**\
 `West Park Presbyterian Church had applied to remove a landmark designation for its aging building on Manhattan’s Upper West Side so that the building could be replaced with apartments.`\
 https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-church-demolition.html
-
-**At the Gotham Awards, Celebrities Kick Off Red Carpet Season in Style**\
-`Olivia Wilde’s sex comedy “The Invite” and Lee Chang-dong’s Korean drama “Possible Love” were the big winners at the Gotham Awards in Lower Manhattan.`\
-https://www.nytimes.com/2026/12/01/style/gotham-awards-nyc-winners.html
 
 **Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
 `Rescuers carried out daring operations to rescue people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
