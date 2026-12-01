@@ -1,3 +1,11 @@
+**A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.**\
+`Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.`\
+https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html
+
+**Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner**\
+`Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.`\
+https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html
+
 **Kennedy Names a Loyalist to Lead F.D.A. as Acting Commissioner**\
 `Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.`\
 https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html
