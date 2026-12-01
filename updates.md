@@ -1,3 +1,15 @@
+**Schumer Re-elected as Senate Majority Leader**\
+`Democrats re-elected Senator Chuck Schumer as their party leader over his progressive challenger, Senator Chris Van Hollen of Maryland on Tuesday. Thirty-eight senators voted for Mr. Schumer behind closed doors compared to 12 for Mr. Van Hollen.`\
+https://www.nytimes.com/video/us/politics/100000011317934/schumer-elected-senate-majority-leader.html
+
+**Surprised by Changing Prices? The Morning Wants to Hear.**\
+`Expenses are rising in some unexpected places. Tell us where you’ve noticed it.`\
+https://www.nytimes.com/2026/12/01/briefing/the-morning-expenses-reader-callout.html
+
+**Carolyne Roehm Has Died. Her Clothing, and Lifestyle, Defined an Era.**\
+`Her fashion designs provided a style template for the newly minted millionaire class of the Reagan era. She was 75.`\
+https://www.nytimes.com/2026/12/01/arts/design/carolyn-roehm-dead.html
+
 **Media Literacy Lesson Plan: Grand Theft Auto VI**\
 `Are you playing? What do you think? How might these Times analyses of the game’s cultural significance connect to — or push — your thinking?`\
 https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-grand-theft-auto-vi.html
