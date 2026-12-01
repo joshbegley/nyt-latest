@@ -182,7 +182,7 @@ https://www.nytimes.com/interactive/2026/12/01/us/jensen-huang-nvidia-statement.
 `A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html
 
-**Live Updates: Rescuers Pluck People From Floodwaters as Rain Pounds L.A. Region**\
-`(No description)`\
+**Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
+`Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm was moving southeast.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 

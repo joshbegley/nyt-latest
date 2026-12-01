@@ -1,3 +1,7 @@
+**Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
+`Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm was moving southeast.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Jensen Huang’s Return Won’t Solve China’s A.I. Problems**\
 `Nvidia’s chief may be back, but new U.S. chip restrictions put China’s goal of A.I. supremacy further out of reach.`\
 https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html
