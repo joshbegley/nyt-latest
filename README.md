@@ -2,9 +2,9 @@
 `We look at U.S. boat strikes on fishing boats off the coast of Ecuador.`\
 https://www.nytimes.com/2026/12/01/briefing/boat-attacks-military.html
 
-**Anxious Israelis Watch for Which Comes First: New Government or Renewed War**\
+**Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?**\
 `Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.`\
-https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html
+https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html
 
 **Abdul El-Sayed on Shaking Up Washington, and His Own Party**\
 `“The Daily” goes to Capitol Hill to talk with the newly elected senator from Michigan.`\
@@ -94,13 +94,13 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.
 `Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
 https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
 
-**Talking About Our 10 Best Books of 2026**\
-`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
-https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
-
 **James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
 `In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
 https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
+
+**Talking About Our 10 Best Books of 2026**\
+`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
+https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
 
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\

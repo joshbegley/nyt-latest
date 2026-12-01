@@ -1,3 +1,7 @@
+**Attacked at Sea**\
+`We look at U.S. boat strikes on fishing boats off the coast of Ecuador.`\
+https://www.nytimes.com/2026/12/01/briefing/boat-attacks-military.html
+
 **Anxious Israelis Watch for Which Comes First: New Government or Renewed War**\
 `Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html
