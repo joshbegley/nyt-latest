@@ -1,3 +1,11 @@
+**Inside JFK’s New Terminal: Luggage Robots and Local Restaurants**\
+`The unveiling of Terminal 6 this week is the latest phase of a $19 billion overhaul designed to modernize Kennedy Airport.`\
+https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html
+
+**Is El Niño to Blame for the California Storm?**\
+`El Niño helps set the stage for major storms, but does not directly cause or create then.`\
+https://www.nytimes.com/2026/12/01/weather/el-nino-california-storm.html
+
 **A Sushi Master Opens an Outpost in New York**\
 `Masahiro Yoshitake brings his mastery to a Philip Johnson landmark in Midtown, Anthony Falco takes his pizza story back to Brooklyn and more food news.`\
 https://www.nytimes.com/2026/12/01/dining/nyc-restaurant-news.html
