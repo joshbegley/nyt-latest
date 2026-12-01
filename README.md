@@ -1,3 +1,7 @@
+**Who Fixes the 2,500 Citi Bike Stations in New York City?**\
+`Rudy Paul, who works the night shift, might be one of the most skilled bike-share technicians in the city. He is certainly one of the most enthusiastic.`\
+https://www.nytimes.com/interactive/2026/11/30/nyregion/citi-bike-nyc-workers.html
+
 **U.S. Military Kills 6 in Latest Caribbean Boat Strike**\
 `The Trump administration has killed at least 250 since its boat strike campaign began last year.`\
 https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leo
 **Sweet Treats**\
 `We have some cookie recipes for you.`\
 https://www.nytimes.com/2026/11/30/briefing/sweet-treats.html
-
-**Why Is Kim Jong-un Going to China, and What’s in It for Xi?**\
-`The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.`\
-https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html
 
