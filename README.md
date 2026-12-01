@@ -1,3 +1,11 @@
+**NYC Inspectors Stop Work at Dozens of Sites Tied to Brooklyn Building Collapse**\
+`The Buildings Department found numerous violations at construction projects across the city, but did not identify any urgent danger to the public, officials said.`\
+https://www.nytimes.com/2026/12/01/nyregion/nyc-inspectors-stop-work-building-collapse.html
+
+**The Bukeleization of the Americas**\
+`Why is the president of El Salvador one of the most popular leaders in the Western Hemisphere?`\
+https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html
+
 **NYC Juvenile Jails Under Investigation After 15-Year-Old’s Death**\
 `Attorney General Letitia James said the inquiry would focus on the detention and health care systems at the city’s two youth jails. Omari Harrell died Saturday at the Brooklyn facility.`\
 https://www.nytimes.com/2026/12/01/nyregion/juvenile-center-investigation-omari-harrell.html
@@ -42,8 +50,8 @@ https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-h
 `The victims were all reported missing from the Flint area a decade ago. The homeowner died in 2024, the authorities said.`\
 https://www.nytimes.com/2026/12/01/us/flint-michigan-women-remains-found-house.html
 
-**Millions of Trump Accounts Are Unclaimed, But Children Are Already Collecting Money**\
-`Also known as 530A accounts, the savings vehicles have accumulated a total of $9 billion, according to the Trump administration.`\
+**Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money**\
+`Also known as 530A accounts, the savings vehicles for children have accumulated a total of $9 billion, according to the Trump administration.`\
 https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
 
 **French ISIS Propagandist Sentenced to 16 Years in Prison**\
@@ -177,14 +185,6 @@ https://www.nytimes.com/2026/12/01/dining/you-dont-need-a-steamer-for-this-ginge
 **‘Comprehensive Immigration Reform’ Has Failed. Democrats Need a New Approach.**\
 `To deliver a plan for the future, the party must reckon with the failures of the past.`\
 https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
-
-**‘A Kidman Carol’ Review: When Nicole Tries to Save Cate’s Soul**\
-`In this campy spoof, Marla Mindelle stars as the ghosts of Oscars past, present and yet to come (a.k.a. Nicole Kidman) to save Cate Blanchett from another snub.`\
-https://www.nytimes.com/2026/12/01/theater/a-kidman-carol-review-marla-mindelle.html
-
-**Inside President Trump’s First Crypto Dinner**\
-`President Trump has gotten rich on a scale that no other U.S. president has come close to, bringing in an estimated $1.4 billion last year from crypto alone. Nicholas Pinto, a $TRUMP memecoin buyer, explained what it was like to attend Trump’s first crypto dinner in 2025.`\
-https://www.nytimes.com/video/us/100000011317504/inside-president-trumps-first-crypto-dinner.html
 
 **Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
 `(No description)`\
