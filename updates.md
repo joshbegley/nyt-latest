@@ -1,3 +1,7 @@
+**Remains of Four Murdered Women Found in a Michigan House Are Identified**\
+`The victims were all reported missing from the Flint area a decade ago. The homeowner died in 2024, the authorities said.`\
+https://www.nytimes.com/2026/12/01/us/flint-michigan-women-remains-found-house.html
+
 **Millions of Trump Accounts Are Unclaimed, But Children Are Already Collecting Money**\
 `Also known as 530A accounts, the savings vehicles have accumulated a total of $9 billion, according to the Trump administration.`\
 https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
