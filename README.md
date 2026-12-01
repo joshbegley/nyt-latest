@@ -1,3 +1,11 @@
+**Israel’s Eisenkot Poised to Form New Government Without Netanyahu**\
+`Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote, and a transfer of power, could come within days.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html
+
+**Read Jensen Huang’s Statement to Congress**\
+`Jensen Huang, the chief executive of the chip giant Nvidia, denies breaking any laws or providing advanced chips to companies that would divert them to China in prepared remarks.`\
+https://www.nytimes.com/interactive/2026/12/01/us/jensen-huang-nvidia-statement.html
+
 **Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says**\
 `A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html
@@ -134,13 +142,13 @@ https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-co
 `After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
 https://www.nytimes.com/2026/12/01/podcasts/top-books-2026.html
 
-**Our 10 Best Books of 2026, Revealed**\
-`Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
-https://www.nytimes.com/video/podcasts/100000011316854/our-10-best-books-of-2026-revealed.html
-
 **How We Choose the 10 Best Books of the Year**\
 `Hundreds of books, months of reading, a lot of debating and even a little bit of begging. How do our editors narrow it all down to just 10 books? On this week’s Book Review podcast, Gilbert Cruz is joined by his fellow editors to discuss our 10 Best Books of 2026 and what made them stand out.`\
 https://www.nytimes.com/video/podcasts/100000011316726/how-we-choose-the-10-best-books-of-the-year.html
+
+**Our 10 Best Books of 2026, Revealed**\
+`Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
+https://www.nytimes.com/video/podcasts/100000011316854/our-10-best-books-of-2026-revealed.html
 
 **Democrats Are Quietly Rewriting Their Climate Agenda**\
 `In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.`\
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/01/arts/fun-things-to-do-nyc-december.html
 **Binance Executive Tied to Drug Traffickers**\
 `Binance kept an executive on staff for two months after an internal report raised concerns about his account’s links to illicit networks. Our investigative reporter Michael Forsythe describes his investigation with our crypto reporter David Yaffe-Bellany.`\
 https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html
-
-**Our Favorite Real Estate Listings of 2026**\
-`This year, the market was rife with architectural marvels, including two Frank Lloyd Wright homes, Walter Neff’s “bubble house” and Mariah Carey’s 12,378-square-foot penthouse.`\
-https://www.nytimes.com/2026/12/01/realestate/best-real-estate-listings-2026.html
-
-**Donate This Holiday Season: Food Banks Need Your Help**\
-`Charity can’t be a substitute for a federal safety net, but while Congress hashes out policy questions, groups on the ground are keeping many families fed.`\
-https://www.nytimes.com/2026/12/01/opinion/charity-holiday-gift-food-banks.html
 
