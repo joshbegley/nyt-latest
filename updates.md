@@ -1,3 +1,19 @@
+**NYC Juvenile Jails Under Investigation After 15-Year-Old’s Death**\
+`Attorney General Letitia James said the inquiry would focus on the detention and health care systems at the city’s two youth jails. Omari Harrell died Saturday at the Brooklyn facility.`\
+https://www.nytimes.com/2026/12/01/nyregion/juvenile-center-investigation-omari-harrell.html
+
+**How Nvidia’s A.I. Chips Were Smuggled Into China**\
+`How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know.`\
+https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html
+
+**Senator Says Lutnick Refusing to Testify**\
+`The commerce secretary was supposed to testify before lawmakers about chip sales to China.`\
+https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
+
+**GTA VI Sounds Like ’80s Mischief**\
+`The track that opens “Grand Theft Auto VI” is a soulful ’80s production by the French electronic duo Justice, featuring the crooning voice of Michael McDonald. Our critic Jon Caramanica discusses how the song, “Starting From Zero” — as well as the game’s greater soundtrack — channels the energy of four decades ago to signal modern mischief.`\
+https://www.nytimes.com/video/podcasts/100000011318814/gta-vi-sounds-like-80s-mischief.html
+
 **Why El-Sayed Wanted Schumer Replaced as Senate Leader**\
 `Abdul El-Sayed, Michigan’s newly elected senator, joined Michael Barbaro on “The Daily” and discussed why he thought Democrats needed new Senate leadership.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011317739/why-el-sayed-wanted-schumer-replaced-as-senate-leader.html
