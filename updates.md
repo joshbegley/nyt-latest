@@ -1,3 +1,7 @@
+**North Korean Leaders Usually Travel Abroad by Train — and in Style**\
+`​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.`\
+https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html
+
 **NYT Crossword Answers for Dec. 1, 2026**\
 `Stephan Prock and Jeff Chen play the season opener.`\
 https://www.nytimes.com/2026/11/30/crosswords/daily-puzzle-2026-12-01.html
