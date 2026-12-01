@@ -1,3 +1,7 @@
+**San Diego, California Weather Forecast**\
+`A light rain is almost certain tonight. The early morning hours, expect no precipitation with cloudy skies and breezy conditions. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
 **U.S. Military Kills 6 in Latest Caribbean Boat Strike**\
 `The Trump administration has killed at least 250 since its boat strike campaign began last year.`\
 https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html
