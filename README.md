@@ -62,13 +62,13 @@ https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-co
 `After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
 https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
 
-**How We Choose the 10 Best Books of the Year**\
-`Hundreds of books, months of reading, a lot of debating and even a little bit of begging. How do our editors narrow it all down to just 10 books? On this week’s Book Review podcast, Gilbert Cruz is joined by his fellow editors to discuss our 10 Best Books of 2026 and what made them stand out.`\
-https://www.nytimes.com/video/podcasts/100000011316726/how-we-choose-the-10-best-books-of-the-year.html
-
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
 https://www.nytimes.com/video/podcasts/100000011316854/our-10-best-books-of-2026-revealed.html
+
+**How We Choose the 10 Best Books of the Year**\
+`Hundreds of books, months of reading, a lot of debating and even a little bit of begging. How do our editors narrow it all down to just 10 books? On this week’s Book Review podcast, Gilbert Cruz is joined by his fellow editors to discuss our 10 Best Books of 2026 and what made them stand out.`\
+https://www.nytimes.com/video/podcasts/100000011316726/how-we-choose-the-10-best-books-of-the-year.html
 
 **Democrats Are Quietly Rewriting Their Climate Agenda**\
 `In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.`\
@@ -146,13 +146,13 @@ https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.htm
 `An artist who has always enjoyed the sheer expanse of classical music, Trifonov explores unfamiliar terrain on his new album and recital program.`\
 https://www.nytimes.com/2026/12/01/arts/music/daniil-trifonov-piano.html
 
-**What Was the Cybertruck?**\
-`It was built to look like the future, but its demise has more to tell us about Elon Musk’s distorted sense of the present.`\
-https://www.nytimes.com/2026/12/01/magazine/cybertruck-elon-musk.html
-
 **As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It**\
 `The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.`\
 https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html
+
+**What Was the Cybertruck?**\
+`It was built to look like the future, but its demise has more to tell us about Elon Musk’s distorted sense of the present.`\
+https://www.nytimes.com/2026/12/01/magazine/cybertruck-elon-musk.html
 
 **The 10 Best Books of 2026**\
 `The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.`\
