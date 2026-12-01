@@ -1,3 +1,7 @@
+**Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack**\
+`Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.`\
+https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html
+
 **I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.**\
 `It is now obvious that Britain needs to be back in a powerful bloc — one that we can help shape — for both security and prosperity.`\
 https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html
