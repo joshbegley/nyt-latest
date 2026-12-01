@@ -1,3 +1,7 @@
+**She Put Aging Women’s Bodies on Display. The Art World Wasn’t Ready.**\
+`Elizabeth Layton’s unvarnished drawings of furrows and sagging flesh, paired with political messages, challenged notions of what belonged in a gallery.`\
+https://www.nytimes.com/2026/12/01/obituaries/elizabeth-layton-overlooked.html
+
 **A Sushi Master Opens an Outpost in New York**\
 `Masahiro Yoshitake brings his mastery to a Philip Johnson landmark in Midtown, Anthony Falco takes his pizza story back to Brooklyn and more food news.`\
 https://www.nytimes.com/2026/12/01/dining/nyc-restaurant-news.html
@@ -26,7 +30,7 @@ https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao
 `Get live results and maps from the 2026 Georgia runoff election.`\
 https://www.nytimes.com/interactive/2026/12/01/us/elections/results-georgia-state-house-district-151-runoff.html
 
-**Michael Caine Dies: Oscar-Winning Actor Appeared in More Than 100 Films**\
+**Michael Caine Dies at 93: Oscar-Winning Actor Appeared in More Than 100 Films**\
 `He rose from poverty to become a star in films like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and won two Academy Awards.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html
 
@@ -182,11 +186,7 @@ https://www.nytimes.com/2026/12/01/podcasts/the-headlines/kids-food-stamps-wall-
 `Château Mouton Rothschild is celebrating 100 years since the release of its first artist-designed label. Can you name some of the artists from their labels?`\
 https://www.nytimes.com/2026/12/01/arts/chateau-mouton-rothschild-labels-artists.html
 
-**NYT Strands Hints for December 2, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
-https://www.nytimes.com/2026/12/01/crosswords/strands-sidekick-1004.html
-
-**Live Updates: At Least 6 Stranded in Floodwaters as Rain Pummels L.A. Region**\
+**Live Updates: Rain Pummels L.A. Region as Rescuers Wade Through Floodwaters**\
 `Rescues have been complicated by fierce rain falling largely to the northwest of downtown Los Angeles. The storm is expected to spread.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 

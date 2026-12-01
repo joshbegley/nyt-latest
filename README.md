@@ -1,3 +1,7 @@
+**Outrage Over Cuts in Food Stamps for Children**\
+`Readers object to cuts in food aid that affect as many as two million American children. Also: Guns and a misquote; A.I. and poverty.`\
+https://www.nytimes.com/2026/12/01/opinion/food-stamps-children-cuts.html
+
 **She Put Aging Women’s Bodies on Display. The Art World Wasn’t Ready.**\
 `Elizabeth Layton’s unvarnished drawings of furrows and sagging flesh, paired with political messages, challenged notions of what belonged in a gallery.`\
 https://www.nytimes.com/2026/12/01/obituaries/elizabeth-layton-overlooked.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/crosswords/wordle-review-1992.html
 **Millions of Kids Are Losing Food Stamps, and Wall Street’s Bad Month**\
 `Plus, good luck finding that book you want.`\
 https://www.nytimes.com/2026/12/01/podcasts/the-headlines/kids-food-stamps-wall-streets-bad-month-books-out-of-stock.html
-
-**100 Years On, This Fine Wine Still Comes With a Fine Art Label**\
-`Château Mouton Rothschild is celebrating 100 years since the release of its first artist-designed label. Can you name some of the artists from their labels?`\
-https://www.nytimes.com/2026/12/01/arts/chateau-mouton-rothschild-labels-artists.html
 
 **Live Updates: Rain Pummels L.A. Region as Rescuers Wade Through Floodwaters**\
 `Rescues have been complicated by fierce rain falling largely to the northwest of downtown Los Angeles. The storm is expected to spread.`\

@@ -1,3 +1,15 @@
+**She Put Aging Women’s Bodies on Display. The Art World Wasn’t Ready.**\
+`Elizabeth Layton’s unvarnished drawings of furrows and sagging flesh, paired with political messages, challenged notions of what belonged in a gallery.`\
+https://www.nytimes.com/2026/12/01/obituaries/elizabeth-layton-overlooked.html
+
+**Michael Caine Dies at 93: Oscar-Winning Actor Appeared in More Than 100 Films**\
+`He rose from poverty to become a star in films like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and won two Academy Awards.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html
+
+**Live Updates: Rain Pummels L.A. Region as Rescuers Wade Through Floodwaters**\
+`Rescues have been complicated by fierce rain falling largely to the northwest of downtown Los Angeles. The storm is expected to spread.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Inside JFK’s New Terminal: Luggage Robots and Local Restaurants**\
 `The unveiling of Terminal 6 this week is the latest phase of a $19 billion overhaul designed to modernize Kennedy Airport.`\
 https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html
