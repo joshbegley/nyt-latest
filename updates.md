@@ -1,3 +1,23 @@
+**Mississippi State House Special Election 2026: Live Results**\
+`Get live results and maps from the December 1, 2026 Mississippi special elections.`\
+https://www.nytimes.com/interactive/2026/12/01/us/elections/results-mississippi-state-house-specials.html
+
+**Shopping for Jeans in Grand Theft Auto VI**\
+`Some players get their thrills from thrifting.`\
+https://www.nytimes.com/2026/12/01/style/grand-theft-auto-vi-thrift-shopping.html
+
+**Banks Balk at Treasury Push to Handle U.S.-Controlled Venezuela Funds**\
+`Some U.S. financial institutions have expressed concern that transactions they have been asked to process from a fund filled with oil revenues could violate anti-money-laundering regulations.`\
+https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html
+
+**Senate Republicans Advance Trump Ally for Federal Watchdog Role at G.A.O.**\
+`A key committee vote on Tuesday opened the door for the Senate to confirm Eric Ueland, a senior White House aide, for a key role overseeing the Trump administration.`\
+https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html
+
+**Georgia State House District 151 Runoff 2026: Live Election Results**\
+`Get live results and maps from the 2026 Georgia runoff election.`\
+https://www.nytimes.com/interactive/2026/12/01/us/elections/results-georgia-state-house-district-151-runoff.html
+
 **Michael Caine Dies: Oscar-Winning Actor Appeared in More Than 100 Films**\
 `He rose from poverty to become a star in films like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and won two Academy Awards.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html
