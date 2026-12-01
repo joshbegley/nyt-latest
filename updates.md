@@ -1,3 +1,11 @@
+**Israel’s Eisenkot Poised to Form New Government Without Netanyahu**\
+`Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote, and a transfer of power, could come within days.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html
+
+**Read Jensen Huang’s Statement to Congress**\
+`Jensen Huang, the chief executive of the chip giant Nvidia, denies breaking any laws or providing advanced chips to companies that would divert them to China in prepared remarks.`\
+https://www.nytimes.com/interactive/2026/12/01/us/jensen-huang-nvidia-statement.html
+
 **From NYT’s 10 Best Books of 2026: A.O. Scott on Colson Whitehead’s “Cool Machine”**\
 `“Cool Machine” is the last volume of Colson Whitehead’s Harlem Trilogy. A.O. Scott says it’s a great place to start.`\
 https://www.nytimes.com/interactive/2026/12/01/books/cool-machine-colson-whitehead-10-best-books.html
