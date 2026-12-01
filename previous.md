@@ -1,3 +1,7 @@
+**We Bought Trump’s Memecoin. Here’s What Happened.**\
+`Ahead of President Trump’s exclusive crypto dinner in April of this year, our technology reporter David Yaffe-Bellany bought enough $TRUMP memecoins to earn a seat at the Mar-a-Lago event. He explains why, even with an invitation, he still didn’t get in.`\
+https://www.nytimes.com/video/us/politics/100000011317867/we-bought-trumps-memecoin-heres-what-happened.html
+
 **A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.**\
 `Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.`\
 https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html
@@ -130,13 +134,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**This Is What Republicans Should Stand For**\
-`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
-https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
-
 **Schumer Elected Majority Leader, Defeating Challenge From the Left**\
 `Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
 https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
+
+**This Is What Republicans Should Stand For**\
+`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
+https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/01/well/flu-season-cases-symptoms-tests.html
 **Will New York Approve Demolition of West Park Presbyterian Church?**\
 `The Landmarks Preservation Commission is expected to make a decision today in the long fight over West Park Presbyterian Church. Mark Ruffalo and other actors have fought to save it.`\
 https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.html
-
-**Dueling Editorials: Frederick Douglass vs. The Times**\
-`Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
-https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
 

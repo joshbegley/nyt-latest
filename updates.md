@@ -1,3 +1,7 @@
+**We Bought Trump’s Memecoin. Here’s What Happened.**\
+`Ahead of President Trump’s exclusive crypto dinner in April of this year, our technology reporter David Yaffe-Bellany bought enough $TRUMP memecoins to earn a seat at the Mar-a-Lago event. He explains why, even with an invitation, he still didn’t get in.`\
+https://www.nytimes.com/video/us/politics/100000011317867/we-bought-trumps-memecoin-heres-what-happened.html
+
 **A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.**\
 `Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.`\
 https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html
