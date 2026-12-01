@@ -1,3 +1,7 @@
+**A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.**\
+`Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.`\
+https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html
+
 **Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner**\
 `Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.`\
 https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html
@@ -126,13 +130,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**Schumer Elected Majority Leader, Defeating Challenge From the Left**\
-`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
-https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
-
 **This Is What Republicans Should Stand For**\
 `Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
 https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
+
+**Schumer Elected Majority Leader, Defeating Challenge From the Left**\
+`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.
 **Dueling Editorials: Frederick Douglass vs. The Times**\
 `Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
 https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
-
-**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
-`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
-https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
 
