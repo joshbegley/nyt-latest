@@ -1,3 +1,7 @@
+**Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says**\
+`L3Harris Technologies, which maintains the U.S. air traffic communication system, said an incompatibility between two types of routers overwhelmed the network on Nov. 13.`\
+https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html
+
 **15-Minute Lesson Plan: ‘Ten Days That Changed the World’**\
 `What do you think of the Times’s list of the most important days in the last 175 years? What would you add?`\
 https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-ten-days-that-changed-the-world.html
