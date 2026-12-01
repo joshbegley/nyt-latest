@@ -1,3 +1,11 @@
+**Ishiguro on Sam Altman’s Vision of the Future**\
+`Through novels like “Never Let Me Go” and “Klara and the Sun,” Kazuo Ishiguro, a Nobel laureate, has considered the “profound implications” genetic engineering technologies could have on humanity. On “The Ezra Klein Show,” he discusses alternate visions of the future.`\
+https://www.nytimes.com/video/opinion/100000011314595/ishiguro-on-sam-altmans-vision-of-the-future.html
+
+**Israeli Extremists Attack 2 Palestinian Churches in West Bank**\
+`The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html
+
 **Attacked at Sea**\
 `We look at U.S. boat strikes on fishing boats off the coast of Ecuador.`\
 https://www.nytimes.com/2026/12/01/briefing/boat-attacks-military.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.htm
 **The Pianist Daniil Trifonov’s Repertoire Has No Limits**\
 `An artist who has always enjoyed the sheer expanse of classical music, Trifonov explores unfamiliar terrain on his new album and recital program.`\
 https://www.nytimes.com/2026/12/01/arts/music/daniil-trifonov-piano.html
-
-**As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It**\
-`The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.`\
-https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html
-
-**What Was the Cybertruck?**\
-`It was built to look like the future, but its demise has more to tell us about Elon Musk’s distorted sense of the present.`\
-https://www.nytimes.com/2026/12/01/magazine/cybertruck-elon-musk.html
 

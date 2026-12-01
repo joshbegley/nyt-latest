@@ -1,3 +1,11 @@
+**Ishiguro on Sam Altman’s Vision of the Future**\
+`Through novels like “Never Let Me Go” and “Klara and the Sun,” Kazuo Ishiguro, a Nobel laureate, has considered the “profound implications” genetic engineering technologies could have on humanity. On “The Ezra Klein Show,” he discusses alternate visions of the future.`\
+https://www.nytimes.com/video/opinion/100000011314595/ishiguro-on-sam-altmans-vision-of-the-future.html
+
+**Israeli Extremists Attack 2 Palestinian Churches in West Bank**\
+`The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html
+
 **Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?**\
 `Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html
