@@ -1,3 +1,15 @@
+**Death Valley Could Shatter Its Annual Rain Total in a Single Day**\
+`One of the driest places in North America, the park usually records only about 2 inches of rain all year.`\
+https://www.nytimes.com/2026/12/01/weather/death-valley-rain.html
+
+**What Turning 40 Sounds Like**\
+`Hear tracks that Bonnie Raitt, Willie Nelson, Beyoncé and more released near their 40th birthdays.`\
+https://www.nytimes.com/2026/12/01/arts/music/amplifier-newsletter-bonnie-raitt-beyonce-40.html
+
+**Skeletal Remains Found in Car of New Hampshire Man Arrested in Road Rage Crash**\
+`Remains were also found in a storage unit of the driver, who had crashed into a vehicle while “aggressively pursuing” another driver, police said.`\
+https://www.nytimes.com/2026/12/01/us/road-rage-arrest-new-hampshire-human-remains.html
+
 **Democrats Put Climate Policy in Stealth Mode**\
 `As they prepare to take control of Congress and several statehouses, Democrats are adopting a quieter approach to addressing climate change.`\
 https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html
@@ -59,7 +71,7 @@ https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao
 https://www.nytimes.com/interactive/2026/12/01/us/elections/results-georgia-state-house-district-151-runoff.html
 
 **Michael Caine Dies at 93: Oscar-Winning Actor Appeared in More Than 100 Films**\
-`He rose from poverty to become a star in films like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and won two Academy Awards.`\
+`He rose from poverty to act in over 100 movies, like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and he won two Academy Awards.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html
 
 **Inside JFK’s New Terminal: Luggage Robots and Local Restaurants**\
@@ -173,18 +185,6 @@ https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-gua
 **L.A. Public Schools Will Stay Open During Storm, District Says**\
 `The school district, the country’s second largest, said it planned to continue to provide instruction and essential services.`\
 https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html
-
-**Ishiguro on Sam Altman’s Vision of the Future**\
-`Through novels like “Never Let Me Go” and “Klara and the Sun,” Kazuo Ishiguro, a Nobel laureate, has considered the “profound implications” genetic engineering technologies could have on humanity. On “The Ezra Klein Show,” he discusses alternate visions of the future.`\
-https://www.nytimes.com/video/opinion/100000011314595/ishiguro-on-sam-altmans-vision-of-the-future.html
-
-**Israeli Extremists Attack 2 Churches in West Bank**\
-`The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.`\
-https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html
-
-**Attacked at Sea**\
-`We look at U.S. boat strikes on fishing boats off the coast of Ecuador.`\
-https://www.nytimes.com/2026/12/01/briefing/boat-attacks-military.html
 
 **Live Updates: Rain Pummels L.A. Region as Rescuers Wade Through Floodwaters**\
 `(No description)`\

@@ -1,3 +1,23 @@
+**Democrats Put Climate Policy in Stealth Mode**\
+`As they prepare to take control of Congress and several statehouses, Democrats are adopting a quieter approach to addressing climate change.`\
+https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html
+
+**Sexual Assault Lawsuits Against Tyler Perry Are Dismissed**\
+`The actors Mario Rodriguez and Derek Dixon had accused the filmmaker of unwanted sexual advances.`\
+https://www.nytimes.com/2026/12/01/movies/tyler-perry-sexual-assault-lawsuits-dismissed.html
+
+**15 Great Michael Caine Movies: ‘The Cider House Rules,’ ‘Dirty Rotten Scoundrels,’ ‘The Prestige’ and More**\
+`These standout roles highlight Caine’s range over a career that included more than 100 movies.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html
+
+**Banks See Red Flags in U.S. Requests on Venezuela Money Transfers**\
+`Some U.S. financial institutions have expressed concern that transactions they have been asked to process from a fund filled with oil revenues could violate anti-money-laundering regulations.`\
+https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html
+
+**‘Comprehensive Immigration Reform’ Has Failed. Democrats Need a New Approach.**\
+`To deliver a plan for the future, the party must reckon with the failures of the past.`\
+https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
+
 **Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang**\
 `Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.`\
 https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html
