@@ -1,3 +1,7 @@
+**Since ‘Batman Begins,’ Michael Caine Was Christopher Nolan’s Go-To Guy**\
+`He took the role of Alfred in “Batman Begins” and appeared in seven more films by the director.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html
+
 **Jensen Huang’s Return Won’t Solve China’s A.I. Problems**\
 `Nvidia’s chief may be back, but new U.S. chip restrictions put China’s goal of A.I. supremacy further out of reach.`\
 https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html
@@ -46,7 +50,7 @@ https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html
 `Israeli settlers targeted churches in two Palestinian towns overnight on Tuesday, trying to set them on fire and covering their walls with violent graffiti.`\
 https://www.nytimes.com/video/world/middleeast/100000011317327/west-bank-israeli-settler-attack-church-fires.html
 
-**16 Great Michael Caine Movies: ‘The Cider House Rules,’ ‘Dirty Rotten Scoundrels,’ ‘The Prestige’ and More**\
+**16 Great Michael Caine Movies: ‘The Dark Knight’ ‘Dirty Rotten Scoundrels’ ‘The Prestige’ and More**\
 `These standout roles highlight Caine’s range over a career that included more than 100 movies.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html
 
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-n
 **Read Jensen Huang’s Statement to Congress**\
 `Jensen Huang, the chief executive of the chip giant Nvidia, denies breaking any laws or providing advanced chips to companies that would divert them to China in prepared remarks.`\
 https://www.nytimes.com/interactive/2026/12/01/us/jensen-huang-nvidia-statement.html
-
-**Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says**\
-`A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.`\
-https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html
 
 **Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
 `Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm was moving southeast.`\

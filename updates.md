@@ -1,3 +1,11 @@
+**Since ‘Batman Begins,’ Michael Caine Was Christopher Nolan’s Go-To Guy**\
+`He took the role of Alfred in “Batman Begins” and appeared in seven more films by the director.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html
+
+**16 Great Michael Caine Movies: ‘The Dark Knight’ ‘Dirty Rotten Scoundrels’ ‘The Prestige’ and More**\
+`These standout roles highlight Caine’s range over a career that included more than 100 movies.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html
+
 **16 Great Michael Caine Movies: ‘The Cider House Rules,’ ‘Dirty Rotten Scoundrels,’ ‘The Prestige’ and More**\
 `These standout roles highlight Caine’s range over a career that included more than 100 movies.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html

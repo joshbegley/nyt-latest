@@ -1,3 +1,7 @@
+**Playing the Inside Game, Schumer Returns as Majority Leader**\
+`The veteran of almost 50 years in Congress held off a challenge as his colleagues took a look and voted their own interests, not the demands of activist groups.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html
+
 **Since ‘Batman Begins,’ Michael Caine Was Christopher Nolan’s Go-To Guy**\
 `He took the role of Alfred in “Batman Begins” and appeared in seven more films by the director.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html
@@ -178,11 +182,7 @@ https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nucl
 `Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html
 
-**Read Jensen Huang’s Statement to Congress**\
-`Jensen Huang, the chief executive of the chip giant Nvidia, denies breaking any laws or providing advanced chips to companies that would divert them to China in prepared remarks.`\
-https://www.nytimes.com/interactive/2026/12/01/us/jensen-huang-nvidia-statement.html
-
 **Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
-`Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm was moving southeast.`\
+`(No description)`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 
