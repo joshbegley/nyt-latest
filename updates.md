@@ -1,3 +1,11 @@
+**NYT Spelling Bee Answers for December 1, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/01/crosswords/spelling-bee-forum.html
+
+**Inside the NYC Traffic Control Center That Fights Gridlock**\
+`Some of the worst congestion of the year is expected Wednesday as crowds descend on Manhattan for the Rockefeller Center tree lighting. The city’s Traffic Management Center will be ready.`\
+https://www.nytimes.com/interactive/2026/12/01/nyregion/nyc-traffic-management-center.html
+
 **San Diego, California Weather Forecast**\
 `Tonight should be cloudy and comfortable. There’s a moderate chance of light rain in the early morning hours. There are currently risks of tornadoes, high winds and excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california
