@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 1, 2026**\
+`Stephan Prock and Jeff Chen play the season opener.`\
+https://www.nytimes.com/2026/11/30/crosswords/daily-puzzle-2026-12-01.html
+
 **Who Fixes the 2,500 Citi Bike Stations in New York City?**\
 `Rudy Paul, who works the night shift, might be one of the most skilled bike-share technicians in the city. He is certainly one of the most enthusiastic.`\
 https://www.nytimes.com/interactive/2026/11/30/nyregion/citi-bike-nyc-workers.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html
 **Their Mother Was Deported to Sierra Leone. She’d Never Been There.**\
 `After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.`\
 https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html
-
-**Sweet Treats**\
-`We have some cookie recipes for you.`\
-https://www.nytimes.com/2026/11/30/briefing/sweet-treats.html
 
