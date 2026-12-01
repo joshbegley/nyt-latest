@@ -1,3 +1,7 @@
+**Anxious Israelis Watch for Which Comes First: New Government or Renewed War**\
+`Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html
+
 **Abdul El-Sayed on Shaking Up Washington, and His Own Party**\
 `“The Daily” goes to Capitol Hill to talk with the newly elected senator from Michigan.`\
 https://www.nytimes.com/2026/12/01/podcasts/the-daily/abdul-el-sayed-democrats-washington.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html
 **U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?**\
 `U.S. forces blew up eight large fishing vessels off the coast of Ecuador, saying they were refueling drug boats. One boat’s crew described what happened.`\
 https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html
-
-**My ‘Health Age’ Is Younger Than I Am. What Does That Mean?**\
-`Many fitness trackers claim to estimate how well you’re aging. Here’s what they actually measure.`\
-https://www.nytimes.com/2026/12/01/well/move/age-health-fitness-cardiovascular-health.html
 
