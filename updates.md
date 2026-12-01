@@ -1,3 +1,7 @@
+**San Diego, California Weather Forecast**\
+`Rain almost certainly will fall tonight. Rainy conditions will continue in the early morning hours. There are currently risks of tornadoes, high winds and excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
 **Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack**\
 `Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.`\
 https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html
