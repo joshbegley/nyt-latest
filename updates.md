@@ -1,3 +1,19 @@
+**Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?**\
+`Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.`\
+https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html
+
+**Quote of the Day: Great Art Can Inspire, Even at an Airport**\
+`Quotation of the Day for Tuesday, December 1, 2026.`\
+https://www.nytimes.com/2026/12/01/pageoneplus/quote-of-the-day-great-art-can-inspire-even-at-an-airport.html
+
+**U.N. Releases ‘Nature Relationship Index’ to Compare Countries**\
+`A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.`\
+https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html
+
+**From the Front Page: Antarctic Treaty Is Signed by 12 Nations on Dec. 1, 1959**\
+`The treaty reserved Antarctica for peaceful purposes and guaranteed freedom of scientific research, applying to the area south of 60 degrees south latitude, “including all ice shelves.”`\
+https://www.nytimes.com/2026/12/01/learning/from-the-front-page-antarctic-treaty-is-signed-by-12-nations-on-dec-1-1959.html
+
 **San Diego, California Weather Forecast**\
 `There’s a moderate chance of light rain tonight. The early morning hours, expect no precipitation with cloudy skies and breezy conditions. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california
