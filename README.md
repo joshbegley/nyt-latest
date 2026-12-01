@@ -1,3 +1,11 @@
+**Democrats Put Climate Policy in Stealth Mode**\
+`As they prepare to take control of Congress and several statehouses, Democrats are adopting a quieter approach to addressing climate change.`\
+https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html
+
+**Sexual Assault Lawsuits Against Tyler Perry Are Dismissed**\
+`The actors Mario Rodriguez and Derek Dixon had accused the filmmaker of unwanted sexual advances.`\
+https://www.nytimes.com/2026/12/01/movies/tyler-perry-sexual-assault-lawsuits-dismissed.html
+
 **Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang**\
 `Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.`\
 https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html
@@ -6,7 +14,7 @@ https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html
 `Israeli settlers targeted churches in two Palestinian towns overnight on Tuesday, trying to set them on fire and covering their walls with violent graffiti.`\
 https://www.nytimes.com/video/world/middleeast/100000011317327/west-bank-israeli-settler-attack-church-fires.html
 
-**15 Great Michael Caine Performances to Stream**\
+**15 Great Michael Caine Movies: ‘The Cider House Rules,’ ‘Dirty Rotten Scoundrels,’ ‘The Prestige’ and More**\
 `These standout roles highlight Caine’s range over a career that included more than 100 movies.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html
 
@@ -38,7 +46,7 @@ https://www.nytimes.com/interactive/2026/12/01/us/elections/results-mississippi-
 `Some players get their thrills from thrifting.`\
 https://www.nytimes.com/2026/12/01/style/grand-theft-auto-vi-thrift-shopping.html
 
-**Banks Balk at Treasury Push to Handle U.S.-Controlled Venezuela Funds**\
+**Banks See Red Flags in U.S. Requests on Venezuela Money Transfers**\
 `Some U.S. financial institutions have expressed concern that transactions they have been asked to process from a fund filled with oil revenues could violate anti-money-laundering regulations.`\
 https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html
 
@@ -98,7 +106,7 @@ https://www.nytimes.com/2026/12/01/briefing/the-color-of-2027.html
 `Everything is cooked in a covered skillet that traps the aromatic, soy-imbued vapor, flavoring fish and greens with its salty, umami goodness.`\
 https://www.nytimes.com/2026/12/01/dining/you-dont-need-a-steamer-for-this-ginger-scallion-steamed-fish.html
 
-**What Democrats Should Learn From Their Past Failures on Immigration**\
+**‘Comprehensive Immigration Reform’ Has Failed. Democrats Need a New Approach.**\
 `To deliver a plan for the future, the party must reckon with the failures of the past.`\
 https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
 
@@ -177,14 +185,6 @@ https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.
 **Attacked at Sea**\
 `We look at U.S. boat strikes on fishing boats off the coast of Ecuador.`\
 https://www.nytimes.com/2026/12/01/briefing/boat-attacks-military.html
-
-**Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?**\
-`Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.`\
-https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html
-
-**Abdul El-Sayed on Shaking Up Washington, and His Own Party**\
-`“The Daily” goes to Capitol Hill to talk with the newly elected senator from Michigan.`\
-https://www.nytimes.com/2026/12/01/podcasts/the-daily/abdul-el-sayed-democrats-washington.html
 
 **Live Updates: Rain Pummels L.A. Region as Rescuers Wade Through Floodwaters**\
 `(No description)`\
