@@ -1,4 +1,4 @@
-**Kennedy Names a Loyalist to Lead F.D.A. as Acting Commissioner**\
+**Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner**\
 `Dr. Sara Brenner has extolled the health benefits of exercise and expressed skepticism about some vaccines. She worked on deep staff cuts last year that tanked morale at the agency.`\
 https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html
 
