@@ -1,3 +1,7 @@
+**How the Guns Likely to Be Discussed in the Supreme Court Hearing on AR-15s Compare**\
+`The Times tested guns likely to be discussed during the court’s argument to show how these weapons work.`\
+https://www.nytimes.com/interactive/2026/11/30/us/supreme-court-guns-ar-15.html
+
 **Judge Postpones Execution of Fort Hood Shooter**\
 `A federal judge on Monday delayed the execution of Nidal Malik Hasan, a former army major. Hasan had been scheduled to die by firing squad on Dec. 3 for killing 13 people at Fort Hood, Texas, in 2009.`\
 https://www.nytimes.com/video/us/100000011316827/fort-hood-shooter-execution-delay.html
