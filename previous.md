@@ -1,3 +1,131 @@
+**Solve a ‘Survivor’ Themed Special Crossword Puzzle**\
+`This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
+https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
+
+**Schumer Faces Van Hollen in Fight for Senate Majority Leader**\
+`The battle between Senators Chuck Schumer, the longtime party leader, and Chris Van Hollen, backed by progressives, has exposed Democratic divides following the midterms.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
+
+**This Is What Republicans Should Stand For**\
+`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
+https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
+
+**How to Prepare Your Home for the Next Power Outage**\
+`Our experts share the best gear to keep the lights on.`\
+https://www.nytimes.com/2026/12/01/podcasts/how-to-prepare-your-home-for-the-next-power-outage.html
+
+**From NYT’s 10 Best Books of 2026: A.O. Scott on Colson Whitehead’s “Cool Machine”**\
+`“Cool Machine” is the last volume of Colson Whitehead’s Harlem Trilogy. A.O. Scott says it’s a great place to start.`\
+https://www.nytimes.com/interactive/2026/12/01/books/cool-machine-colson-white-head-10-best-books.html
+
+**My Favorite Novel About A.I. Isn’t Really About A.I.**\
+`The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.`\
+https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html
+
+**Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose**\
+`The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.`\
+https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html
+
+**The Next Way to Talk to A.I. Might Be Not Talking at All**\
+`A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.`\
+https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html
+
+**Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China**\
+`The Nvidia chief, who was reinstated at President Trump’s behest, faces bipartisan skepticism about whether his personal conduct risked national security.`\
+https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
+
+**Jackie Kennedy’s Secret French Fashion Habit**\
+`A never-before-seen trove of letters reveals that during her time in the White House, Mrs. Kennedy and a friend concocted an elaborate ruse so the first lady could keep shopping in Paris.`\
+https://www.nytimes.com/2026/12/01/style/jackie-kennedy-french-fashion-letter.html
+
+**Flu Cases Are Rising in the U.S. Here’s What to Expect This Season.**\
+`With the virus circulating nationwide, we asked experts about symptoms, testing and who is most at risk.`\
+https://www.nytimes.com/2026/12/01/well/flu-season-cases-symptoms-tests.html
+
+**Will New York Approve Demolition of West Park Presbyterian Church?**\
+`The Landmarks Preservation Commission is expected to make a decision today in the long fight over West Park Presbyterian Church. Mark Ruffalo and other actors have fought to save it.`\
+https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.html
+
+**Dueling Editorials: Frederick Douglass vs. The Times**\
+`Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
+https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
+
+**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
+`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
+https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
+
+**Talking About Our 10 Best Books of 2026**\
+`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
+https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
+
+**Our 10 Best Books of 2026, Revealed**\
+`Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
+https://www.nytimes.com/video/podcasts/100000011316854/our-10-best-books-of-2026-revealed.html
+
+**How We Choose the 10 Best Books of the Year**\
+`Hundreds of books, months of reading, a lot of debating and even a little bit of begging. How do our editors narrow it all down to just 10 books? On this week’s Book Review podcast, Gilbert Cruz is joined by his fellow editors to discuss our 10 Best Books of 2026 and what made them stand out.`\
+https://www.nytimes.com/video/podcasts/100000011316726/how-we-choose-the-10-best-books-of-the-year.html
+
+**Democrats Are Quietly Rewriting Their Climate Agenda**\
+`In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.`\
+https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html
+
+**Big Apple Circus, ‘Hole!’ and 17 More Off Broadway Shows to See in December**\
+`Renée Elise Goldsberry leads a reading of “His Girl Friday,” Grace McLean stars in “Penelope,” while family fare, like the Big Apple Circus, abounds.`\
+https://www.nytimes.com/2026/12/01/theater/big-apple-circus-saigon-penelope-off-broadway-december.html
+
+**Will This Be Mike Leigh’s Last Movie? Reluctantly, He Thinks So.**\
+`As his 17th feature-length film, “Tender Loving Care,” arrives in U.S. theaters, the director, 83, looks back on his six-decade career.`\
+https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html
+
+**Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?**\
+`Legislative bodies are trying to protect their residents. Will five or six justices stand in their way?`\
+https://www.nytimes.com/2026/12/01/opinion/supreme-court-assault-weapons-ban.html
+
+**What Are Your 5 Favorite Places Where You Live?**\
+`Read about some of the places celebrities love in their cities, then introduce us to your own.`\
+https://www.nytimes.com/2026/12/01/learning/what-are-your-5-favorite-places-where-you-live.html
+
+**Is the AR-15 Too Common to Ban? This Gun Company Says Yes.**\
+`The Supreme Court will hear arguments on laws banning semiautomatic rifles. A point of contention: Are they in “common use” and protected by the Second Amendment?`\
+https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html
+
+**Restaurant Review: Tacos Royale in Los Angeles**\
+`A laser-focused taqueria bets on Hermosillo-style steak tacos.`\
+https://www.nytimes.com/2026/12/01/dining/restaurant-review-tacos-royale-los-angeles.html
+
+**The 25 Hotels That Transformed Travel**\
+`Four hoteliers and a designer debate which properties have wielded the most influence in the hospitality industry.`\
+https://www.nytimes.com/2026/12/01/t-magazine/25-hotels-travel-design.html
+
+**36 Fun Things to Do in N.Y.C. in December**\
+`This month’s highlights include the Rockettes, Lea Salonga, free ice skating lessons and circuses galore.`\
+https://www.nytimes.com/2026/12/01/arts/fun-things-to-do-nyc-december.html
+
+**Binance Executive Tied to Drug Traffickers**\
+`Binance kept an executive on staff for two months after an internal report raised concerns about his account’s links to illicit networks. Our investigative reporter Michael Forsythe describes his investigation with our crypto reporter David Yaffe-Bellany.`\
+https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html
+
+**Our Favorite Real Estate Listings of 2026**\
+`This year, the market was rife with architectural marvels, including two Frank Lloyd Wright homes, Walter Neff’s “bubble house” and Mariah Carey’s 12,378-square-foot penthouse.`\
+https://www.nytimes.com/2026/12/01/style/our-favorite-real-estate-listings-of-2026.html
+
+**Donate This Holiday Season: Food Banks Need Your Help**\
+`Charity can’t be a substitute for a federal safety net, but while Congress hashes out policy questions, groups on the ground are keeping many families fed.`\
+https://www.nytimes.com/2026/12/01/opinion/charity-holiday-gift-food-banks.html
+
+**The Case of a Cessna, a Six-Pack and a Dry Alaska Town Lands at the Supreme Court**\
+`Kenneth Jouppi was convicted of trying to transport alcohol into a dry Alaskan village. He says the state’s punishment violates protections against excessive fines.`\
+https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.html
+
+**Malin Akerman on ‘Hunting Wives’ Season 2 and Her Juiciest Role Yet**\
+`Malin Akerman on playing Margo Banks, in the raunchiest, most murderous show of our time.`\
+https://www.nytimes.com/2026/12/01/style/malin-akerman-hunting-wives-season-2.html
+
+**The Top Books of 2026**\
+`The editors at The New York Times Book Review read thousands of books to find their favorites of 2026. Three editors share theirs.`\
+https://www.nytimes.com/video/books/100000011273361/the-top-books-of-2026.html
+
 **A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges**\
 `Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter.`\
 https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html
@@ -69,132 +197,4 @@ https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-ten-days-that-
 **Christmas Comes Early for ‘Jimmy Kimmel Live’**\
 `“The judge agreed with us bigly,” Kimmel said, after a federal judge blocked the F.C.C. from targeting Disney’s local broadcast licenses.`\
 https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html
-
-**Southern California Braces for ‘Life-Threatening’ Storm**\
-`Los Angeles residents are preparing for flooding that could block streets and cause mudslides.`\
-https://www.nytimes.com/video/us/100000011316994/california-weather-storm.html
-
-**NYT Spelling Bee Answers for December 1, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/01/crosswords/spelling-bee-forum.html
-
-**Inside the NYC Traffic Control Center That Fights Gridlock**\
-`Some of the worst congestion of the year is expected Wednesday as crowds descend on Manhattan for the Rockefeller Center tree lighting. The city’s Traffic Management Center will be ready.`\
-https://www.nytimes.com/interactive/2026/12/01/nyregion/nyc-traffic-management-center.html
-
-**Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack**\
-`Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.`\
-https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html
-
-**I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.**\
-`It is now obvious that Britain needs to be back in a powerful bloc — one that we can help shape — for both security and prosperity.`\
-https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html
-
-**‘The Invite,’ Julianne Moore and John Malkovich Are Big Winners at the Gothams**\
-`The Olivia Wilde comedy took the top honor. Prizes also went to Julianne Moore and John Malkovich, while the Korean drama “Possible Love” took two prizes.`\
-https://www.nytimes.com/2026/12/01/movies/gotham-awards-winners-list-the-invite-julianne-moore.html
-
-**The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?**\
-`Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.`\
-https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html
-
-**Quote of the Day: Great Art Can Inspire, Even at an Airport**\
-`Quotation of the Day for Tuesday, December 1, 2026.`\
-https://www.nytimes.com/2026/12/01/pageoneplus/quote-of-the-day-great-art-can-inspire-even-at-an-airport.html
-
-**U.N. Releases ‘Nature Relationship Index’ to Compare Countries**\
-`A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.`\
-https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html
-
-**From the Front Page: Antarctic Treaty Is Signed by 12 Nations on Dec. 1, 1959**\
-`The treaty reserved Antarctica for peaceful purposes and guaranteed freedom of scientific research, applying to the area south of 60 degrees south latitude, “including all ice shelves.”`\
-https://www.nytimes.com/2026/12/01/learning/from-the-front-page-antarctic-treaty-is-signed-by-12-nations-on-dec-1-1959.html
-
-**North Korean Leaders Usually Travel Abroad by Train — and in Style**\
-`​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.`\
-https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html
-
-**NYT Crossword Answers for Dec. 1, 2026**\
-`Stephan Prock and Jeff Chen play the season opener.`\
-https://www.nytimes.com/2026/11/30/crosswords/daily-puzzle-2026-12-01.html
-
-**Who Fixes the 2,500 Citi Bike Stations in New York City?**\
-`Rudy Paul, who works the night shift, might be one of the most skilled bike-share technicians in the city. He is certainly one of the most enthusiastic.`\
-https://www.nytimes.com/interactive/2026/11/30/nyregion/citi-bike-nyc-workers.html
-
-**U.S. Military Kills 6 in Latest Caribbean Boat Strike**\
-`The Trump administration has killed at least 250 since its boat strike campaign began last year.`\
-https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html
-
-**How the Guns Likely to Be Discussed in the Supreme Court Hearing on AR-15s Compare**\
-`The Times tested guns likely to be discussed during the court’s argument to show how these weapons work.`\
-https://www.nytimes.com/interactive/2026/11/30/us/supreme-court-guns-ar-15.html
-
-**Judge Postpones Execution of Fort Hood Shooter**\
-`A federal judge on Monday delayed the execution of Nidal Malik Hasan, a former army major. Hasan had been scheduled to die by firing squad on Dec. 3 for killing 13 people at Fort Hood, Texas, in 2009.`\
-https://www.nytimes.com/video/us/100000011316827/fort-hood-shooter-execution-delay.html
-
-**Pokémon Cards Worth $46,000 Stolen From Florida UPS Site, Officials Say**\
-`The authorities arrested a 40-year-old Florida man and charged him with a felony after he sold three packs of cards to a local dealer whose friend was missing a shipment.`\
-https://www.nytimes.com/2026/11/30/us/pokemon-cards-stolen-florida.html
-
-**Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram**\
-`The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.`\
-https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html
-
-**Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece**\
-`A three-story building on Flatbush Avenue has become more unstable since the structure next to it crumbled earlier this month, killing eight people.`\
-https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html
-
-**Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be**\
-`Here are the key things to know about the storm hitting Southern California this week.`\
-https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html
-
-**What the Senate Rumble Between Schumer and Van Hollen Means for Democrats**\
-`The fight over Chuck Schumer reflects a big divide in his party.`\
-https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html
-
-**Alabama Reaches Deal With Justice Department to Fix Violent Prisons**\
-`For years, the state has faced accusations that it did little to prevent rampant violence and sexual abuse in its prisons. A proposed federal court order would allow the state to phase in reforms.`\
-https://www.nytimes.com/2026/11/30/us/alabama-justice-department-prisons-court-order.html
-
-**Judge Delays Execution of Fort Hood Shooter**\
-`Also, an unusually strong storm threatens Southern California. Here’s the latest at the end of Monday.`\
-https://www.nytimes.com/2026/11/30/briefing/fort-hood-execution-california-rain.html
-
-**An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.**\
-`Los Angeles residents are preparing for a deluge that could flood streets and cause mudslides. The region has become all too familiar with perilous moments.`\
-https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html
-
-**Student News Quiz: Public Schools, Bag Charms, Nvidia**\
-`Have you been paying attention to current events recently? See how well you do on this week’s news quiz for students.`\
-https://www.nytimes.com/quiz/2026/11/30/learning/30studentnewsquiz-ln.html
-
-**A White House Ally Could Soon Assume Watchdog Role**\
-`If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.`\
-https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html
-
-**Judge Delays Execution of Fort Hood Shooter**\
-`Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.`\
-https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html
-
-**San Diego, California Weather Forecast**\
-`There’s a moderate chance of light rain in these wee hours. Windy and rainy conditions are forecast during the daytime. There are currently risks of excessive rain, tornadoes and high winds. See the hourly and 7-day forecast for San Diego, California.`\
-https://www.nytimes.com/weather/san-diego-california
-
-**Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance**\
-`The producers of the “Christmas Spectacular” at Radio City Music Hall did not explain the circumstances of Julie Branam’s exit so early in the holiday run.`\
-https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html
-
-**Oxford’s 2026 Word of the Year Is ‘Slopaganda’**\
-`The term — used to describe obviously fake political messaging created with A.I. — beat out “doomerism,” “post-literate” and “microdrama.”`\
-https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html
-
-**The Best Movies and TV Shows Coming to Netflix in December**\
-`Yet another “Pride and Prejudice” adaptation and a new animated film from Brad Bird are among this month’s highlights.`\
-https://www.nytimes.com/2026/11/30/arts/television/netflix-new-december.html
-
-**David Fincher Used A.I. to Construct a Scene in ‘Cliff Booth’**\
-`The director said moviemaking should embrace technologies that increase speed and allow for creative risks.`\
-https://www.nytimes.com/2026/11/30/movies/david-fincher-ai-cliff-booth.html
 
