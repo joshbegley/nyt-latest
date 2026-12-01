@@ -1,3 +1,7 @@
+**Judge Postpones Execution of Fort Hood Shooter**\
+`A federal judge on Monday delayed the execution of Nidal Malik Hasan, a former army major. Hasan had been scheduled to die by firing squad on Dec. 3 for killing 13 people at Fort Hood, Texas, in 2009.`\
+https://www.nytimes.com/video/us/100000011316827/fort-hood-shooter-execution-delay.html
+
 **Pokémon Cards Worth $46,000 Stolen From Florida UPS Site, Officials Say**\
 `The authorities arrested a 40-year-old Florida man and charged him with a felony after he sold three packs of cards to a local dealer whose friend was missing a shipment.`\
 https://www.nytimes.com/2026/11/30/us/pokemon-cards-stolen-florida.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/dining/french-onion-soup-only-heartier-and-fa
 **Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software**\
 `The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
 https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html
-
-**Do You Know These Books That Got New Screen Adaptations in 2026?**\
-`Good literature is often the foundation for great film and television productions. Try this short quiz to see how many books you recognize in this year’s theatrical and streaming releases.`\
-https://www.nytimes.com/quiz/2026/11/30/bookreview/movie-versions-2026.html
 

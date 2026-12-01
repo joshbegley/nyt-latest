@@ -1,3 +1,7 @@
+**Judge Postpones Execution of Fort Hood Shooter**\
+`A federal judge on Monday delayed the execution of Nidal Malik Hasan, a former army major. Hasan had been scheduled to die by firing squad on Dec. 3 for killing 13 people at Fort Hood, Texas, in 2009.`\
+https://www.nytimes.com/video/us/100000011316827/fort-hood-shooter-execution-delay.html
+
 **San Diego, California Weather Forecast**\
 `There’s a moderate chance of light rain tonight. The early morning hours, expect no precipitation with cloudy skies and breezy conditions. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california
