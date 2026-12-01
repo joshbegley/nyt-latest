@@ -1,3 +1,7 @@
+**Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100**\
+`A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.`\
+https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html
+
 **Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96**\
 `One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.`\
 https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/01/us/road-rage-arrest-new-hampshire-human-remai
 **Democrats Put Climate Policy in Stealth Mode**\
 `As they prepare to take control of Congress and several statehouses, Democrats are adopting a quieter approach to addressing climate change.`\
 https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html
-
-**Sexual Assault Lawsuits Against Tyler Perry Are Dismissed**\
-`The actors Mario Rodriguez and Derek Dixon had accused the filmmaker of unwanted sexual advances.`\
-https://www.nytimes.com/2026/12/01/movies/tyler-perry-sexual-assault-lawsuits-dismissed.html
 
 **Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
 `Rescuers carried out daring operations to save people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
