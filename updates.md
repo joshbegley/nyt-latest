@@ -1,3 +1,11 @@
+**Puck Buys Tina Brown’s Fresh Hell Newsletter**\
+`The former Vanity Fair editor sold her two-year-old newsletter to the media company for an undisclosed sum. “It was enough to get my attention,” she said in an interview.`\
+https://www.nytimes.com/2026/12/01/business/media/puck-tina-brown-fresh-hell-newsletter.html
+
+**Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
+`Rescuers carried out daring operations to rescue people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Trump and His Team Have Sided With the Enemy**\
 `The U.S. has supported unsavory leaders in the past, but the sycophancy directed at Vladimir Putin is unique.`\
 https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html
