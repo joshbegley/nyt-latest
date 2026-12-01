@@ -111,7 +111,7 @@ https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html
 https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html
 
 **San Diego, California Weather Forecast**\
-`Tonight should be cloudy and comfortable. There’s a moderate chance of light rain in the early morning hours. There are currently risks of tornadoes, high winds and excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+`Light rain is quite likely in these wee hours. Windy and rainy conditions are forecast during the daytime. There are currently risks of tornadoes, high winds and excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california
 
 **Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance**\

@@ -1,3 +1,7 @@
+**San Diego, California Weather Forecast**\
+`Light rain is quite likely in these wee hours. Windy and rainy conditions are forecast during the daytime. There are currently risks of tornadoes, high winds and excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
 **Christmas Comes Early for ‘Jimmy Kimmel Live’**\
 `“The judge agreed with us bigly,” Kimmel said, after a federal judge blocked the F.C.C. from targeting Disney’s local broadcast licenses.`\
 https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html
