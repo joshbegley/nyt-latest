@@ -1,3 +1,7 @@
+**15 Great Michael Caine Performances to Stream**\
+`These standout roles highlight Caine’s range over a career that included more than 100 movies.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html
+
 **El-Sayed’s Pitch to the President: ‘TrumpCare’**\
 `Michigan Senator-elect Abdul El-Sayed, once called a “jihadist” by Trump, joined Michael Barbaro on “The Daily” to talk about his proposal for the president: Trump-branded golden insurance cards in exchange for passing universal health care.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011317713/el-sayeds-pitch-to-the-president-trumpcare.html
