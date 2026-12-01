@@ -1,4 +1,8 @@
 **San Diego, California Weather Forecast**\
+`There’s a moderate chance of light rain tonight. The early morning hours, expect no precipitation with cloudy skies and breezy conditions. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
+**San Diego, California Weather Forecast**\
 `There's about a 50-50 chance of rain tonight. The early morning hours, expect no precipitation with cloudy skies and breezy conditions. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california
 
