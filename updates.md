@@ -1,3 +1,7 @@
+**Lengthy Outages Hit Insurers Allstate and Prudential**\
+`The companies have not commented on the causes of disruptions affecting online access to pension accounts, life insurance policies and other critical financial systems.`\
+https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html
+
 **ICE Declines to Detain Iowa Father of 4 Featured in Times Article**\
 `Oumar Diallo feared he would be detained at his regular immigration check-in because his wife, who has the same immigration status, was deported in October. His fate is still uncertain.`\
 https://www.nytimes.com/2026/12/01/us/politics/iowa-father-ice.html
