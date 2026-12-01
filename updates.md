@@ -1,3 +1,7 @@
+**I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.**\
+`It is now obvious that Britain needs to be back in a powerful bloc — one that we can help shape — for both security and prosperity.`\
+https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html
+
 **‘The Invite,’ Julianne Moore and John Malkovich Are Big Winners at the Gothams**\
 `The Olivia Wilde comedy took the top honor. Prizes also went to Julianne Moore and John Malkovich, while the Korean drama “Possible Love” took two prizes.`\
 https://www.nytimes.com/2026/12/01/movies/gotham-awards-winners-list-the-invite-julianne-moore.html
