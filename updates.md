@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: ‘Ten Days That Changed the World’**\
+`What do you think of the Times’s list of the most important days in the last 175 years? What would you add?`\
+https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-ten-days-that-changed-the-world.html
+
 **The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?**\
 `Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.`\
 https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html

@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: ‘Ten Days That Changed the World’**\
+`What do you think of the Times’s list of the most important days in the last 175 years? What would you add?`\
+https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-ten-days-that-changed-the-world.html
+
 **Christmas Comes Early for ‘Jimmy Kimmel Live’**\
 `“The judge agreed with us bigly,” Kimmel said, after a federal judge blocked the F.C.C. from targeting Disney’s local broadcast licenses.`\
 https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-sy
 **The Local: Remembering David Carr**\
 `Also, why Minnesota’s immigration case backlog is down.`\
 https://www.nytimes.com/2026/11/30/briefing/david-carr.html
-
-**In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government**\
-`A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.`\
-https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html
 
