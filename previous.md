@@ -1,3 +1,7 @@
+**Colorado Starts an Effort to Provide Health Care Cost Transparency**\
+`Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.`\
+https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html
+
 **Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.**\
 `Anthropic’s chief executive, Dario Amodei, called for tougher government guardrails on his industry. Investors still piled into his company’s shares.`\
 https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html
@@ -62,13 +66,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**Schumer Faces Van Hollen in Fight for Senate Majority Leader**\
-`The battle between Senators Chuck Schumer, the longtime party leader, and Chris Van Hollen, backed by progressives, has exposed Democratic divides following the midterms.`\
-https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
-
 **This Is What Republicans Should Stand For**\
 `Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
 https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
+
+**Schumer Faces Van Hollen in Fight for Senate Majority Leader**\
+`The battle between Senators Chuck Schumer, the longtime party leader, and Chris Van Hollen, backed by progressives, has exposed Democratic divides following the midterms.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/books/100000011273361/the-top-books-of-2026.html
 **A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges**\
 `Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter.`\
 https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html
-
-**At Ailey, Dancing to Luther Vandross’s Songs of Love and Longing**\
-`The choreographer Jamar Roberts has set a new dance to Vandross songs for Alvin Ailey American Dance Theater. Throughout it all, the common theme is love.`\
-https://www.nytimes.com/2026/12/01/arts/dance/alvin-ailey-luther-vandross-jamar-roberts.html
 

@@ -1,3 +1,7 @@
+**Colorado Starts an Effort to Provide Health Care Cost Transparency**\
+`Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.`\
+https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html
+
 **Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.**\
 `Anthropic’s chief executive, Dario Amodei, called for tougher government guardrails on his industry. Investors still piled into his company’s shares.`\
 https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html
