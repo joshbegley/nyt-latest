@@ -1,3 +1,7 @@
+**Live Updates: Rain Pounds Southern California, Raising Fears of Flash Flooding**\
+`A fast-moving storm is forecast to bring several inches of rain to areas left vulnerable by recent wildfires. Officials warned tens of thousands of people in Los Angeles to be ready to evacuate.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Ukraine Tests Limits of Law With Strikes on Distant Russian Ships**\
 `Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.`\
 https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html
