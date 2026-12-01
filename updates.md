@@ -1,3 +1,7 @@
+**San Diego, California Weather Forecast**\
+`There's about a 50-50 chance of rain tonight. The early morning hours, expect no precipitation with cloudy skies and breezy conditions. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
 **North Korean Leaders Usually Travel Abroad by Train — and in Style**\
 `​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.`\
 https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html
