@@ -1,3 +1,11 @@
+**Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says**\
+`A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html
+
+**Our Favorite Real Estate Listings of 2026**\
+`This year, the market was rife with architectural marvels, including two Frank Lloyd Wright homes, Walter Neff’s “bubble house” and Mariah Carey’s 12,378-square-foot penthouse.`\
+https://www.nytimes.com/2026/12/01/realestate/best-real-estate-listings-2026.html
+
 **Ford Plans to Stop Making Cars in Germany After Almost a Century**\
 `The U.S. automaker has been selling fewer cars in Europe as Chinese brands expand by offering more affordable electric and hybrid vehicles.`\
 https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html
