@@ -1,3 +1,11 @@
+**Editor’s Note: Updates to Crossword Submissions**\
+`Next year, we will make changes to how we accept and pay for crossword puzzles.`\
+https://www.nytimes.com/2026/12/01/crosswords/2027-changes-to-crossword-submissions.html
+
+**Kim Jong-un Makes First State Visit to China Amid Drift Toward Russia**\
+`China’s leader, Xi Jinping, welcomed Kim Jong-un to Beijing for the North Korean leader’s first official state visit since he took power in 2011. Mr. Kim has drifted closer to Russia amid its war in Ukraine.`\
+https://www.nytimes.com/video/world/asia/100000011317454/kim-jong-un-north-korea-china-xi-jinping.html
+
 **Plan to Transform India’s Parliament Passes Its First Test**\
 `The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women.`\
 https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html
@@ -138,13 +146,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**This Is What Republicans Should Stand For**\
-`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
-https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
-
 **Schumer Elected Majority Leader, Defeating Challenge From the Left**\
 `Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
 https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
+
+**This Is What Republicans Should Stand For**\
+`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
+https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
@@ -169,12 +177,4 @@ https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html
 **Jensen Huang Tells Lawmakers Nvidia Broke No Laws**\
 `The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
 https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
-
-**Jackie Kennedy’s Secret French Fashion Habit**\
-`A never-before-seen trove of letters reveals that during her time in the White House, Mrs. Kennedy and a friend concocted an elaborate ruse so the first lady could keep shopping in Paris.`\
-https://www.nytimes.com/2026/12/01/style/jackie-kennedy-french-fashion-letter.html
-
-**Flu Cases Are Rising in the U.S. Here’s What to Expect This Season.**\
-`With the virus circulating nationwide, we asked experts about symptoms, testing and who is most at risk.`\
-https://www.nytimes.com/2026/12/01/well/flu-season-cases-symptoms-tests.html
 

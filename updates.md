@@ -1,3 +1,15 @@
+**What Democrats Should Learn From Their Past Failures on Immigration**\
+`To deliver a plan for the future, the party must reckon with the failures of the past.`\
+https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
+
+**Israel’s Eisenkot Poised to Form New Government Without Netanyahu**\
+`Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.`\
+https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html
+
+**Jensen Huang Tells Lawmakers Nvidia Broke No Laws**\
+`The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
+https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
+
 **Plan to Transform India’s Parliament Passes Its First Test**\
 `The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women.`\
 https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html

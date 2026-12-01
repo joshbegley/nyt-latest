@@ -22,7 +22,7 @@ https://www.nytimes.com/2026/12/01/briefing/the-color-of-2027.html
 `Everything is cooked in a covered skillet that traps the aromatic, soy-imbued vapor, flavoring fish and greens with its salty, umami goodness.`\
 https://www.nytimes.com/2026/12/01/dining/you-dont-need-a-steamer-for-this-ginger-scallion-steamed-fish.html
 
-**Democrats Need a Fresh Start on Immigration**\
+**What Democrats Should Learn From Their Past Failures on Immigration**\
 `To deliver a plan for the future, the party must reckon with the failures of the past.`\
 https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
 
@@ -51,7 +51,7 @@ https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
 https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html
 
 **Israel’s Eisenkot Poised to Form New Government Without Netanyahu**\
-`Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote, and a transfer of power, could come within days.`\
+`Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html
 
 **Read Jensen Huang’s Statement to Congress**\
@@ -166,7 +166,7 @@ https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.h
 `A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.`\
 https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html
 
-**Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill**\
+**Jensen Huang Tells Lawmakers Nvidia Broke No Laws**\
 `The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
 https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
 
