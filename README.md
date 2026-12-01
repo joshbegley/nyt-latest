@@ -1,3 +1,15 @@
+**Why El-Sayed Wanted Schumer Replaced as Senate Leader**\
+`Abdul El-Sayed, Michigan’s newly elected senator, joined Michael Barbaro on “The Daily” and discussed why he thought Democrats needed new Senate leadership.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011317739/why-el-sayed-wanted-schumer-replaced-as-senate-leader.html
+
+**Bennett College Auctions Harriet Tubman Painting for $14.5 Million**\
+`Bennett College in North Carolina wants to use the funds from the Aaron Douglas artwork for development and a women’s health initiative. Some alumnae objected to the sale.`\
+https://www.nytimes.com/2026/12/01/arts/design/bennett-college-harriet-tubman-painting-health-initiative.html
+
+**Kennedy Appoints Former Adviser as Acting F.D.A. Commissioner**\
+`The new acting commissioner of the F.D.A., Dr. Sara Brenner, was previously a senior adviser to Health Secretary Robert F. Kennedy Jr. She is also a devotee of his Make America Healthy Again agenda.`\
+https://www.nytimes.com/video/us/politics/100000011318149/washington-dc-fda-brenner-rfk-trump.html
+
 **Playing the Inside Game, Schumer Returns as Majority Leader**\
 `The veteran of almost 50 years in Congress held off a challenge as his colleagues took a look and voted their own interests, not the demands of activist groups.`\
 https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html
@@ -169,18 +181,6 @@ https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-leg
 **Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67**\
 `With Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” which played over the opening credits to the 1990 film “Pretty Woman.”`\
 https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
-
-**Is El Niño to Blame for the California Storm?**\
-`El Niño helps set the stage for major storms, but does not directly cause or create then.`\
-https://www.nytimes.com/2026/12/01/weather/el-nino-california-storm.html
-
-**What Did North Korea’s Kim Jong-un Get in Beijing?**\
-`The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.`\
-https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html
-
-**Israel’s Eisenkot Poised to Form New Government Without Netanyahu**\
-`Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.`\
-https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html
 
 **Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
 `(No description)`\
