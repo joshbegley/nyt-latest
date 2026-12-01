@@ -1,3 +1,11 @@
+**Airport Names Keep Getting Bumped Over Politics, Prestige and the Past**\
+`California’s fifth-busiest airport will no longer be named after John Wayne, whose 1971 comments condoning white supremacy contributed to the change. It’s the latest U.S. airport to become a political flashpoint.`\
+https://www.nytimes.com/2026/12/01/us/airport-name-changes-john-wayne-california.html
+
+**Video Shows Officer Dragging Man From California Market During Raid**\
+`Video captured a masked federal officer dragging a worker out of a California grocery store on Sunday. The officer sprayed people inside the store who tried to prevent the arrest.`\
+https://www.nytimes.com/video/us/politics/100000011319136/video-shows-officer-dragging-man-from-california-market-during-raid.html
+
 **Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100**\
 `A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.`\
 https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html
@@ -174,11 +182,7 @@ https://www.nytimes.com/2026/12/01/arts/music/amplifier-newsletter-bonnie-raitt-
 `Remains were also found in a storage unit of the driver, who had crashed into a vehicle while “aggressively pursuing” another driver, police said.`\
 https://www.nytimes.com/2026/12/01/us/road-rage-arrest-new-hampshire-human-remains.html
 
-**Democrats Put Climate Policy in Stealth Mode**\
-`As they prepare to take control of Congress and several statehouses, Democrats are adopting a quieter approach to addressing climate change.`\
-https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html
-
-**Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
-`Rescuers carried out daring operations to save people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
+**Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
+`Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 
