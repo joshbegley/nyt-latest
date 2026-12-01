@@ -1,3 +1,7 @@
+**A Gun Ban Born After the Sandy Hook Massacre Faces a Crucial Test**\
+`The Supreme Court review of Connecticut’s ban on AR-15-style weapons threatens to undo a signal achievement for Sandy Hook families who backed it.`\
+https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html
+
 **Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67**\
 `With his bandmate Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” the title track in the 1990 film “Pretty Woman.”`\
 https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
@@ -94,13 +98,13 @@ https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
 
-**Schumer Faces Van Hollen in Fight for Senate Majority Leader**\
-`The battle between Senators Chuck Schumer, the longtime party leader, and Chris Van Hollen, backed by progressives, has exposed Democratic divides following the midterms.`\
-https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
-
 **This Is What Republicans Should Stand For**\
 `Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
 https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
+
+**Schumer Faces Van Hollen in Fight for Senate Majority Leader**\
+`The battle between Senators Chuck Schumer, the longtime party leader, and Chris Van Hollen, backed by progressives, has exposed Democratic divides following the midterms.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
 
 **How to Prepare Your Home for the Next Power Outage**\
 `Our experts share the best gear to keep the lights on.`\
@@ -142,13 +146,13 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.
 `Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
 https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
 
-**Talking About Our 10 Best Books of 2026**\
-`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
-https://www.nytimes.com/2026/12/01/podcasts/top-books-2026.html
-
 **James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
 `In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
 https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
+
+**Talking About Our 10 Best Books of 2026**\
+`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
+https://www.nytimes.com/2026/12/01/podcasts/top-books-2026.html
 
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/01/learning/what-are-your-5-favorite-places-wher
 **Is the AR-15 Too Common to Ban? This Gun Company Says Yes.**\
 `The Supreme Court will hear arguments on laws banning semiautomatic rifles. A point of contention: Are they in “common use” and protected by the Second Amendment?`\
 https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html
-
-**Restaurant Review: Tacos Royale in Los Angeles**\
-`A laser-focused taqueria bets on Hermosillo-style steak tacos.`\
-https://www.nytimes.com/2026/12/01/dining/restaurant-review-tacos-royale-los-angeles.html
 
