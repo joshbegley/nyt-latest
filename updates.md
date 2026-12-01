@@ -1,3 +1,11 @@
+**Trump and His Team Have Sided With the Enemy**\
+`The U.S. has supported unsavory leaders in the past, but the sycophancy directed at Vladimir Putin is unique.`\
+https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html
+
+**John Wayne’s Name Is Removed From a Southern California Airport**\
+`Orange County, Calif., officials removed the name of Mr. Wayne, the famed Western actor, because of racist comments he made in 1971.`\
+https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html
+
 **Schumer Re-elected as Senate Majority Leader**\
 `Democrats re-elected Senator Chuck Schumer as their party leader over his progressive challenger, Senator Chris Van Hollen of Maryland on Tuesday. Thirty-eight senators voted for Mr. Schumer behind closed doors compared to 12 for Mr. Van Hollen.`\
 https://www.nytimes.com/video/us/politics/100000011317934/schumer-elected-senate-majority-leader.html

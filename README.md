@@ -1,3 +1,7 @@
+**Puck Buys Tina Brown’s Fresh Hell Newsletter**\
+`The former Vanity Fair editor sold her two-year-old newsletter to the media company for an undisclosed sum. “It was enough to get my attention,” she said in an interview.`\
+https://www.nytimes.com/2026/12/01/business/media/puck-tina-brown-fresh-hell-newsletter.html
+
 **Trump and His Team Have Sided With the Enemy**\
 `The U.S. has supported unsavory leaders in the past, but the sycophancy directed at Vladimir Putin is unique.`\
 https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html
@@ -174,23 +178,7 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-church-demoli
 `Olivia Wilde’s sex comedy “The Invite” and Lee Chang-dong’s Korean drama “Possible Love” were the big winners at the Gotham Awards in Lower Manhattan.`\
 https://www.nytimes.com/2026/12/01/style/gotham-awards-nyc-winners.html
 
-**Editor’s Note: Updates to Crossword Submissions**\
-`Next year, we will make changes to how we accept and pay for crossword puzzles.`\
-https://www.nytimes.com/2026/12/01/crosswords/2027-changes-to-crossword-submissions.html
-
-**Kim Jong-un Makes First State Visit to China Amid Drift Toward Russia**\
-`China’s leader, Xi Jinping, welcomed Kim Jong-un to Beijing for the North Korean leader’s first official state visit since he took power in 2011. Mr. Kim has drifted closer to Russia amid its war in Ukraine.`\
-https://www.nytimes.com/video/world/asia/100000011317454/kim-jong-un-north-korea-china-xi-jinping.html
-
-**Plan to Transform India’s Parliament Passes Its First Test**\
-`The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women.`\
-https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html
-
-**We Bought Trump’s Memecoin. Here’s What Happened.**\
-`Ahead of President Trump’s exclusive crypto dinner in April of this year, our technology reporter David Yaffe-Bellany bought enough $TRUMP memecoins to earn a seat at the Mar-a-Lago event. He explains why, even with an invitation, he still didn’t get in.`\
-https://www.nytimes.com/video/us/politics/100000011317867/we-bought-trumps-memecoin-heres-what-happened.html
-
-**Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
-`(No description)`\
+**Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
+`Rescuers carried out daring operations to rescue people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 
