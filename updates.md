@@ -1,3 +1,59 @@
+**A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges**\
+`Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter.`\
+https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html
+
+**At Ailey, Dancing to Luther Vandross’s Songs of Love and Longing**\
+`The choreographer Jamar Roberts has set a new dance to Vandross songs for Alvin Ailey American Dance Theater. Throughout it all, the common theme is love.`\
+https://www.nytimes.com/2026/12/01/arts/dance/alvin-ailey-luther-vandross-jamar-roberts.html
+
+**‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s**\
+`Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.`\
+https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html
+
+**The Pianist Daniil Trifonov’s Repertoire Has No Limits**\
+`An artist who has always enjoyed the sheer expanse of classical music, Trifonov explores unfamiliar terrain on his new album and recital program.`\
+https://www.nytimes.com/2026/12/01/arts/music/daniil-trifonov-piano.html
+
+**What Was the Cybertruck?**\
+`It was built to look like the future, but its demise has more to tell us about Elon Musk’s distorted sense of the present.`\
+https://www.nytimes.com/2026/12/01/magazine/cybertruck-elon-musk.html
+
+**As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It**\
+`The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.`\
+https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html
+
+**The 10 Best Books of 2026**\
+`The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.`\
+https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html
+
+**U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?**\
+`U.S. forces blew up eight large fishing vessels off the coast of Ecuador, saying they were refueling drug boats. One boat’s crew described what happened.`\
+https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html
+
+**My ‘Health Age’ Is Younger Than I Am. What Does That Mean?**\
+`Many fitness trackers claim to estimate how well you’re aging. Here’s what they actually measure.`\
+https://www.nytimes.com/2026/12/01/well/move/age-health-fitness-cardiovascular-health.html
+
+**Word of the Day: supplant**\
+`This word has appeared in 108 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/01/learning/word-of-the-day-supplant.html
+
+**Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show**\
+`Three years after pleading guilty to violating money-laundering rules, the world’s largest crypto exchange has enabled drug smugglers and the Iranian military.`\
+https://www.nytimes.com/2026/12/01/us/binance-drug-traffickers-iran-north-korea.html
+
+**How Harvard Math Students Are Using A.I.**\
+`Harvard professors are studying what happens when their math students use A.I. Some of their findings are surprising.`\
+https://www.nytimes.com/2026/12/01/us/harvard-math-students-artificial-intelligence-experiment.html
+
+**A Church Intern Packed the Pews. Then, the Pastor Discovered His Posts.**\
+`Fresh out of high school, Richard Ackerman devoted himself to two causes: breathing new life into Protestant congregations, and building a brand as an online provocateur.`\
+https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html
+
+**Traveling to Dallas-Fort Worth to Live a Line-Dancing Fantasy**\
+`A reporter with honky-tonk dreams and a new pair of cowboy boots hit dance floors across the Dallas-Fort Worth area for a four-day crash course.`\
+https://www.nytimes.com/2026/12/01/travel/texas-line-dancing-dallas-fort-worth.html
+
 **My Favorite Novel About A.I. Isn’t Really About A.I.**\
 `The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.`\
 https://www.nytimes.com/video/opinion/100000011314592/my-favorite-novel-about-ai-isnt-really-about-ai.html
