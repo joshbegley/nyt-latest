@@ -1,3 +1,7 @@
+**My Favorite Novel About A.I. Isn’t Really About A.I.**\
+`The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.`\
+https://www.nytimes.com/video/opinion/100000011314592/my-favorite-novel-about-ai-isnt-really-about-ai.html
+
 **San Diego, California Weather Forecast**\
 `There’s a moderate chance of light rain in these wee hours. Windy and rainy conditions are forecast during the daytime. There are currently risks of excessive rain, tornadoes and high winds. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california

@@ -1,3 +1,59 @@
+**A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges**\
+`Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter.`\
+https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html
+
+**At Ailey, Dancing to Luther Vandross’s Songs of Love and Longing**\
+`The choreographer Jamar Roberts has set a new dance to Vandross songs for Alvin Ailey American Dance Theater. Throughout it all, the common theme is love.`\
+https://www.nytimes.com/2026/12/01/arts/dance/alvin-ailey-luther-vandross-jamar-roberts.html
+
+**‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s**\
+`Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.`\
+https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html
+
+**The Pianist Daniil Trifonov’s Repertoire Has No Limits**\
+`An artist who has always enjoyed the sheer expanse of classical music, Trifonov explores unfamiliar terrain on his new album and recital program.`\
+https://www.nytimes.com/2026/12/01/arts/music/daniil-trifonov-piano.html
+
+**What Was the Cybertruck?**\
+`It was built to look like the future, but its demise has more to tell us about Elon Musk’s distorted sense of the present.`\
+https://www.nytimes.com/2026/12/01/magazine/cybertruck-elon-musk.html
+
+**As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It**\
+`The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.`\
+https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html
+
+**The 10 Best Books of 2026**\
+`The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.`\
+https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html
+
+**U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?**\
+`U.S. forces blew up eight large fishing vessels off the coast of Ecuador, saying they were refueling drug boats. One boat’s crew described what happened.`\
+https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html
+
+**My ‘Health Age’ Is Younger Than I Am. What Does That Mean?**\
+`Many fitness trackers claim to estimate how well you’re aging. Here’s what they actually measure.`\
+https://www.nytimes.com/2026/12/01/well/move/age-health-fitness-cardiovascular-health.html
+
+**Word of the Day: supplant**\
+`This word has appeared in 108 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/01/learning/word-of-the-day-supplant.html
+
+**Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show**\
+`Three years after pleading guilty to violating money-laundering rules, the world’s largest crypto exchange has enabled drug smugglers and the Iranian military.`\
+https://www.nytimes.com/2026/12/01/us/binance-drug-traffickers-iran-north-korea.html
+
+**How Harvard Math Students Are Using A.I.**\
+`Harvard professors are studying what happens when their math students use A.I. Some of their findings are surprising.`\
+https://www.nytimes.com/2026/12/01/us/harvard-math-students-artificial-intelligence-experiment.html
+
+**A Church Intern Packed the Pews. Then, the Pastor Discovered His Posts.**\
+`Fresh out of high school, Richard Ackerman devoted himself to two causes: breathing new life into Protestant congregations, and building a brand as an online provocateur.`\
+https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html
+
+**Traveling to Dallas-Fort Worth to Live a Line-Dancing Fantasy**\
+`A reporter with honky-tonk dreams and a new pair of cowboy boots hit dance floors across the Dallas-Fort Worth area for a four-day crash course.`\
+https://www.nytimes.com/2026/12/01/travel/texas-line-dancing-dallas-fort-worth.html
+
 **My Favorite Novel About A.I. Isn’t Really About A.I.**\
 `The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.`\
 https://www.nytimes.com/video/opinion/100000011314592/my-favorite-novel-about-ai-isnt-really-about-ai.html
@@ -141,56 +197,4 @@ https://www.nytimes.com/2026/11/30/arts/television/netflix-new-december.html
 **David Fincher Used A.I. to Construct a Scene in ‘Cliff Booth’**\
 `The director said moviemaking should embrace technologies that increase speed and allow for creative risks.`\
 https://www.nytimes.com/2026/11/30/movies/david-fincher-ai-cliff-booth.html
-
-**Ginger Chicken and Rice Soup With Zucchini**\
-`A simple base of aromatic garlic, ginger, bay leaf and turmeric flavors this cozy and nourishing chicken soup.`\
-https://www.nytimes.com/video/dining/100000011316133/ginger-chicken-and-rice-soup-with-zucchini.html
-
-**Chocolate Chia Pudding**\
-`Ideal for a quick, grab-and-go breakfast or snack, chocolate chia pudding is a nutritional powerhouse that takes minimal effort to prepare.`\
-https://www.nytimes.com/video/dining/100000011316118/chocolate-chia-pudding.html
-
-**Beef Braciole**\
-`Braciole is a hearty southern Italian dish involving thinly pounded top round steaks that are stuffed, rolled and simmered; traditional fillings vary by location.`\
-https://www.nytimes.com/video/dining/100000011316117/beef-braciole.html
-
-**Former President of France, Nicolas Sarkozy, Loses Appeal in Graft Case**\
-`Nicolas Sarkozy, a former president of France, has lost an appeal in a graft case after he was found guilty last year of conspiring to seek presidential campaign funding from the Libyan government.`\
-https://www.nytimes.com/video/world/europe/100000011315507/sarkozy-loses-appeal-former-france-president.html
-
-**Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree**\
-`A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.`\
-https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html
-
-**Hoisin Garlic Noodles**\
-`A staple Cantonese ingredient, thick and fragrant hoisin sauce is often used as a glaze for meat, but also serves as a robust, sweet and salty seasoning for these noodles.`\
-https://www.nytimes.com/video/dining/100000011316130/hoisin-garlic-noodles.html
-
-**N.Y.C. Transit Discount Expands to Include 340,000 More Riders**\
-`The city’s Fair Fares program now offers half-price rides on the subway, bus and paratransit systems to 1.3 million lower-income New Yorkers.`\
-https://www.nytimes.com/2026/11/30/nyregion/nyc-public-transit-discount-subway-bus-paratransit.html
-
-**French Runners Detained for Allegedly Trespassing Historical Chilean Site**\
-`Fourteen runners were detained for allegedly trespassing onto the Atacama Giant in Chile. Officials have launched an investigation to inspect for any damage.`\
-https://www.nytimes.com/video/world/americas/100000011315576/chile-france-atacama-giant-preservation.html
-
-**Another Step Toward a Changed Europe?**\
-`A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.`\
-https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html
-
-**For L.A. Mayor Karen Bass, Relief and a Few Regrets**\
-`The outgoing mayor said in an interview that she knew her re-election bid would be an uphill fight. If she could redo the campaign, she would be more aggressive with her message, she said.`\
-https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html
-
-**College Board Says Hackers Used A.I. Tool to Access Student Accounts**\
-`The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.`\
-https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html
-
-**Thomas Noguchi, Hollywood’s ‘Coroner to the Stars,’ Dies at 99**\
-`Before being forced out of office, he investigated — and spoke freely about — the deaths of stars like Marilyn Monroe and Sharon Tate.`\
-https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html
-
-**Learning Network: 10 Tips on Conducting Interviews**\
-`We share advice on a core part of reporting: getting sources to talk.`\
-https://www.nytimes.com/2026/11/30/learning/learning-network-10-tips-on-conducting-interviews.html
 
