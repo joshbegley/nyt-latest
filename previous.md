@@ -1,3 +1,31 @@
+**Abdul El-Sayed on Shaking Up Washington, and His Own Party**\
+`“The Daily” goes to Capitol Hill to talk with the newly elected senator from Michigan.`\
+https://www.nytimes.com/2026/12/01/podcasts/the-daily/abdul-el-sayed-democrats-washington.html
+
+**Pantone’s Color of the Year for 2027: ‘Aqua Splash’**\
+`Dive into 2027.`\
+https://www.nytimes.com/2026/12/01/style/pantone-2027-color-aqua-splash.html
+
+**NYT Connections Answers for December 2, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
+https://www.nytimes.com/2026/12/01/crosswords/connections-companion-1270.html
+
+**Today’s Wordle Hints for December 2, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
+https://www.nytimes.com/2026/12/01/crosswords/wordle-review-1992.html
+
+**Millions of Kids Are Losing Food Stamps, and Wall Street’s Bad Month**\
+`Plus, good luck finding that book you want.`\
+https://www.nytimes.com/2026/12/01/podcasts/the-headlines/kids-food-stamps-wall-streets-bad-month-books-out-of-stock.html
+
+**100 Years On, This Fine Wine Still Comes With a Fine Art Label**\
+`Château Mouton Rothschild is celebrating 100 years since the release of its first artist-designed label. Can you name some of the artists from their labels?`\
+https://www.nytimes.com/2026/12/01/arts/chateau-mouton-rothschild-labels-artists.html
+
+**NYT Strands Hints for December 2, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
+https://www.nytimes.com/2026/12/01/crosswords/strands-sidekick-1004.html
+
 **Live Updates: Rain Pounds Southern California, Raising Fears of Flash Flooding**\
 `A fast-moving storm is forecast to bring several inches of rain to areas left vulnerable by recent wildfires. Officials warned tens of thousands of people in Los Angeles to be ready to evacuate.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
@@ -169,32 +197,4 @@ https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ec
 **My ‘Health Age’ Is Younger Than I Am. What Does That Mean?**\
 `Many fitness trackers claim to estimate how well you’re aging. Here’s what they actually measure.`\
 https://www.nytimes.com/2026/12/01/well/move/age-health-fitness-cardiovascular-health.html
-
-**Word of the Day: supplant**\
-`This word has appeared in 108 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/01/learning/word-of-the-day-supplant.html
-
-**Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show**\
-`Three years after pleading guilty to violating money-laundering rules, the world’s largest crypto exchange has enabled drug smugglers and the Iranian military.`\
-https://www.nytimes.com/2026/12/01/us/binance-drug-traffickers-iran-north-korea.html
-
-**How Harvard Math Students Are Using A.I.**\
-`Harvard professors are studying what happens when their math students use A.I. Some of their findings are surprising.`\
-https://www.nytimes.com/2026/12/01/us/harvard-math-students-artificial-intelligence-experiment.html
-
-**A Church Intern Packed the Pews. Then, the Pastor Discovered His Posts.**\
-`Fresh out of high school, Richard Ackerman devoted himself to two causes: breathing new life into Protestant congregations, and building a brand as an online provocateur.`\
-https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html
-
-**Traveling to Dallas-Fort Worth to Live a Line-Dancing Fantasy**\
-`A reporter with honky-tonk dreams and a new pair of cowboy boots hit dance floors across the Dallas-Fort Worth area for a four-day crash course.`\
-https://www.nytimes.com/2026/12/01/travel/texas-line-dancing-dallas-fort-worth.html
-
-**My Favorite Novel About A.I. Isn’t Really About A.I.**\
-`The Nobel Prize-winning novelist Kazuo Ishiguro explores what it means to be human amid sweeping historical and technological changes.`\
-https://www.nytimes.com/video/opinion/100000011314592/my-favorite-novel-about-ai-isnt-really-about-ai.html
-
-**Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says**\
-`L3Harris Technologies, which maintains the U.S. air traffic communication system, said an incompatibility between two types of routers overwhelmed the network on Nov. 13.`\
-https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html
 

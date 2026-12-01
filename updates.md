@@ -1,3 +1,31 @@
+**Abdul El-Sayed on Shaking Up Washington, and His Own Party**\
+`“The Daily” goes to Capitol Hill to talk with the newly elected senator from Michigan.`\
+https://www.nytimes.com/2026/12/01/podcasts/the-daily/abdul-el-sayed-democrats-washington.html
+
+**Pantone’s Color of the Year for 2027: ‘Aqua Splash’**\
+`Dive into 2027.`\
+https://www.nytimes.com/2026/12/01/style/pantone-2027-color-aqua-splash.html
+
+**NYT Connections Answers for December 2, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
+https://www.nytimes.com/2026/12/01/crosswords/connections-companion-1270.html
+
+**Today’s Wordle Hints for December 2, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
+https://www.nytimes.com/2026/12/01/crosswords/wordle-review-1992.html
+
+**Millions of Kids Are Losing Food Stamps, and Wall Street’s Bad Month**\
+`Plus, good luck finding that book you want.`\
+https://www.nytimes.com/2026/12/01/podcasts/the-headlines/kids-food-stamps-wall-streets-bad-month-books-out-of-stock.html
+
+**100 Years On, This Fine Wine Still Comes With a Fine Art Label**\
+`Château Mouton Rothschild is celebrating 100 years since the release of its first artist-designed label. Can you name some of the artists from their labels?`\
+https://www.nytimes.com/2026/12/01/arts/chateau-mouton-rothschild-labels-artists.html
+
+**NYT Strands Hints for December 2, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 2, 2026.`\
+https://www.nytimes.com/2026/12/01/crosswords/strands-sidekick-1004.html
+
 **Live Updates: Rain Pounds Southern California, Raising Fears of Flash Flooding**\
 `A fast-moving storm is forecast to bring several inches of rain to areas left vulnerable by recent wildfires. Officials warned tens of thousands of people in Los Angeles to be ready to evacuate.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
