@@ -1,3 +1,7 @@
+**Christmas Comes Early for ‘Jimmy Kimmel Live’**\
+`“The judge agreed with us bigly,” Kimmel said, after a federal judge blocked the F.C.C. from targeting Disney’s local broadcast licenses.`\
+https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html
+
 **Southern California Braces for ‘Life-Threatening’ Storm**\
 `Los Angeles residents are preparing for flooding that could block streets and cause mudslides.`\
 https://www.nytimes.com/video/us/100000011316994/california-weather-storm.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/briefing/david-carr.html
 **In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government**\
 `A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.`\
 https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html
-
-**Video Shows Man Dragged From California Market During Immigration Raid**\
-`An agent used a spray to deter people who were trying to prevent the man’s detention on Sunday at the Fiesta Market in Lamont, Calif., southeast of Bakersfield.`\
-https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html
 
