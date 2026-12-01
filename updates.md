@@ -1,3 +1,7 @@
+**L.A. Public Schools Will Stay Open During Storm, District Says**\
+`The school district, the country’s second largest, said it planned to continue to provide instruction and essential services.`\
+https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html
+
 **Ishiguro on Sam Altman’s Vision of the Future**\
 `Through novels like “Never Let Me Go” and “Klara and the Sun,” Kazuo Ishiguro, a Nobel laureate, has considered the “profound implications” genetic engineering technologies could have on humanity. On “The Ezra Klein Show,” he discusses alternate visions of the future.`\
 https://www.nytimes.com/video/opinion/100000011314595/ishiguro-on-sam-altmans-vision-of-the-future.html
