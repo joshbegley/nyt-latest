@@ -186,7 +186,7 @@ https://www.nytimes.com/2026/12/01/weather/storm-closures-california-universal-s
 `Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.`\
 https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html
 
-**Live Updates: Rescuers Pluck People and Pets From Raging Floodwaters in L.A. Region**\
-`Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm is expected to spread.`\
+**Live Updates: Rescuers Pluck People From Floodwaters as Rain Pounds L.A. Region**\
+`Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm was moving southeast.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 

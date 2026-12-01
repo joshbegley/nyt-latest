@@ -1,3 +1,7 @@
+**Live Updates: Rescuers Pluck People From Floodwaters as Rain Pounds L.A. Region**\
+`Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm was moving southeast.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **French ISIS Propagandist Sentenced to 16 Years in Prison**\
 `Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.`\
 https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html
