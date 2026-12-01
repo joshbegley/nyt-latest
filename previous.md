@@ -1,3 +1,23 @@
+**The Color of 2027**\
+`Can you guess what it is?`\
+https://www.nytimes.com/2026/12/01/briefing/the-color-of-2027.html
+
+**You Don’t Need a Steamer for This Ginger-Scallion Steamed Fish**\
+`Everything is cooked in a covered skillet that traps the aromatic, soy-imbued vapor, flavoring fish and greens with its salty, umami goodness.`\
+https://www.nytimes.com/2026/12/01/dining/you-dont-need-a-steamer-for-this-ginger-scallion-steamed-fish.html
+
+**Democrats Need a Fresh Start on Immigration**\
+`To deliver a plan for the future, the party must reckon with the failures of the past.`\
+https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
+
+**‘A Kidman Carol’ Review: When Nicole Tries to Save Cate’s Soul**\
+`In this campy spoof, Marla Mindelle stars as the ghosts of Oscars past, present and yet to come (a.k.a. Nicole Kidman) to save Cate Blanchett from another snub.`\
+https://www.nytimes.com/2026/12/01/theater/a-kidman-carol-review-marla-mindelle.html
+
+**Inside President Trump’s First Crypto Dinner**\
+`President Trump has gotten rich on a scale that no other U.S. president has come close to, bringing in an estimated $1.4 billion last year from crypto alone. Nicholas Pinto, a $TRUMP memecoin buyer, explained what it was like to attend Trump’s first crypto dinner in 2025.`\
+https://www.nytimes.com/video/us/100000011317504/inside-president-trumps-first-crypto-dinner.html
+
 **How President Trump Became a Crypto Billionaire**\
 `President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.`\
 https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html
@@ -161,24 +181,4 @@ https://www.nytimes.com/2026/12/01/podcasts/top-books-2026.html
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
 https://www.nytimes.com/video/podcasts/100000011316854/our-10-best-books-of-2026-revealed.html
-
-**How We Choose the 10 Best Books of the Year**\
-`Hundreds of books, months of reading, a lot of debating and even a little bit of begging. How do our editors narrow it all down to just 10 books? On this week’s Book Review podcast, Gilbert Cruz is joined by his fellow editors to discuss our 10 Best Books of 2026 and what made them stand out.`\
-https://www.nytimes.com/video/podcasts/100000011316726/how-we-choose-the-10-best-books-of-the-year.html
-
-**Democrats Are Quietly Rewriting Their Climate Agenda**\
-`In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.`\
-https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html
-
-**Big Apple Circus, ‘Hole!’ and 17 More Off Broadway Shows to See in December**\
-`Renée Elise Goldsberry leads a reading of “His Girl Friday,” Grace McLean stars in “Penelope,” while family fare, like the Big Apple Circus, abounds.`\
-https://www.nytimes.com/2026/12/01/theater/big-apple-circus-saigon-penelope-off-broadway-december.html
-
-**Will This Be Mike Leigh’s Last Movie? Reluctantly, He Thinks So.**\
-`As his 17th feature-length film, “Tender Loving Care,” arrives in U.S. theaters, the director, 83, looks back on his six-decade career.`\
-https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html
-
-**Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?**\
-`Legislative bodies are trying to protect their residents. Will five or six justices stand in their way?`\
-https://www.nytimes.com/2026/12/01/opinion/supreme-court-assault-weapons-ban.html
 

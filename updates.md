@@ -1,3 +1,23 @@
+**The Color of 2027**\
+`Can you guess what it is?`\
+https://www.nytimes.com/2026/12/01/briefing/the-color-of-2027.html
+
+**You Don’t Need a Steamer for This Ginger-Scallion Steamed Fish**\
+`Everything is cooked in a covered skillet that traps the aromatic, soy-imbued vapor, flavoring fish and greens with its salty, umami goodness.`\
+https://www.nytimes.com/2026/12/01/dining/you-dont-need-a-steamer-for-this-ginger-scallion-steamed-fish.html
+
+**Democrats Need a Fresh Start on Immigration**\
+`To deliver a plan for the future, the party must reckon with the failures of the past.`\
+https://www.nytimes.com/2026/12/01/opinion/democrats-immigration-trump.html
+
+**‘A Kidman Carol’ Review: When Nicole Tries to Save Cate’s Soul**\
+`In this campy spoof, Marla Mindelle stars as the ghosts of Oscars past, present and yet to come (a.k.a. Nicole Kidman) to save Cate Blanchett from another snub.`\
+https://www.nytimes.com/2026/12/01/theater/a-kidman-carol-review-marla-mindelle.html
+
+**Inside President Trump’s First Crypto Dinner**\
+`President Trump has gotten rich on a scale that no other U.S. president has come close to, bringing in an estimated $1.4 billion last year from crypto alone. Nicholas Pinto, a $TRUMP memecoin buyer, explained what it was like to attend Trump’s first crypto dinner in 2025.`\
+https://www.nytimes.com/video/us/100000011317504/inside-president-trumps-first-crypto-dinner.html
+
 **How President Trump Became a Crypto Billionaire**\
 `President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.`\
 https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html
