@@ -1,3 +1,15 @@
+**ICE Declines to Detain Iowa Father of 4 Featured in Times Article**\
+`Oumar Diallo feared he would be detained at his regular immigration check-in because his wife, who has the same immigration status, was deported in October. His fate is still uncertain.`\
+https://www.nytimes.com/2026/12/01/us/politics/iowa-father-ice.html
+
+**A Netflix Romance Is Caught in the Rivalry Between India and Pakistan**\
+`The Pakistani drama about love and intergenerational trauma is coming out on Dec. 4, but not in India. Pakistan asked Netflix for a retaliatory ban on Indian content.`\
+https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html
+
+**Can You Blow the Doors Off This Michael Caine Quiz?**\
+`Test your knowledge of some of his greatest performances.`\
+https://www.nytimes.com/quiz/2026/12/01/movies/michael-caine-quiz.html
+
 **Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa**\
 `Democrats are seeing an inquiry into why the Army rejected a cleaner alternative to detonating 10,000 pounds of degraded munitions at an Iowa factory.`\
 https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html
