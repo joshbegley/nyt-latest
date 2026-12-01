@@ -1,3 +1,7 @@
+**I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.**\
+`It is now obvious that Britain needs to be back in a powerful bloc — one that we can help shape — for both security and prosperity.`\
+https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html
+
 **‘The Invite,’ Julianne Moore and John Malkovich Are Big Winners at the Gothams**\
 `The Olivia Wilde comedy took the top honor. Prizes also went to Julianne Moore and John Malkovich, while the Korean drama “Possible Love” took two prizes.`\
 https://www.nytimes.com/2026/12/01/movies/gotham-awards-winners-list-the-invite-julianne-moore.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/11/30/us/pregnant-inmate-captured-new-mexico.html
 **Final Day of Crossing as Estonia Is Set to Close Russia Border**\
 `People crossed the border between Estonia and Russia a day before it was expected to close for at least six months in response to what Estonian officials called Russian acts of sabotage. Travelers, who declined to share their full names for their own safety, said they were sad to see the border close.`\
 https://www.nytimes.com/video/world/europe/100000011314848/russia-estonia-border-closure.html
-
-**Niecy Nash-Betts Keeps Her Brother Close With This Pendant**\
-`The Emmy-winning actress keeps her brother’s memory alive with a simple piece of jewelry.`\
-https://www.nytimes.com/2026/11/30/style/pendant-jewelry-niecy-nash-betts-brother.html
 
