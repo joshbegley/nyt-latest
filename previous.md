@@ -1,0 +1,196 @@
+**Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece**\
+`A three-story building on Flatbush Avenue has become more unstable since the structure next to it crumbled earlier this month, killing eight people.`\
+https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html
+
+**Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be**\
+`Here are the key things to know about the storm hitting Southern California this week.`\
+https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html
+
+**What the Senate Rumble Between Schumer and Van Hollen Means for Democrats**\
+`The fight over Chuck Schumer reflects a big divide in his party.`\
+https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html
+
+**Alabama Reaches Deal With Justice Department to Fix Violent Prisons**\
+`For years, the state has faced accusations that it did little to prevent rampant violence and sexual abuse in its prisons. A proposed federal court order would allow the state to phase in reforms.`\
+https://www.nytimes.com/2026/11/30/us/alabama-justice-department-prisons-court-order.html
+
+**Judge Delays Execution of Fort Hood Shooter**\
+`Also, an unusually strong storm threatens Southern California. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/11/30/briefing/fort-hood-execution-california-rain.html
+
+**An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.**\
+`Los Angeles residents are preparing for a deluge that could flood streets and cause mudslides. The region has become all too familiar with perilous moments.`\
+https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html
+
+**Student News Quiz: Public Schools, Bag Charms, Nvidia**\
+`Have you been paying attention to current events recently? See how well you do on this week’s news quiz for students.`\
+https://www.nytimes.com/quiz/2026/11/30/learning/30studentnewsquiz-ln.html
+
+**A White House Ally Could Soon Assume Watchdog Role**\
+`If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.`\
+https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html
+
+**Judge Delays Execution of Fort Hood Shooter**\
+`Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.`\
+https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html
+
+**San Diego, California Weather Forecast**\
+`The sky will be filled with clouds tonight. The early morning hours likely will be cloudy and breezy. There is currently a risk of excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
+**Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance**\
+`The producers of the “Christmas Spectacular” at Radio City Music Hall did not explain the circumstances of Julie Branam’s exit so early in the holiday run.`\
+https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html
+
+**Oxford’s 2026 Word of the Year Is ‘Slopaganda’**\
+`The term — used to describe obviously fake political messaging created with A.I. — beat out “doomerism,” “post-literate” and “microdrama.”`\
+https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html
+
+**The Best Movies and TV Shows Coming to Netflix in December**\
+`Yet another “Pride and Prejudice” adaptation and a new animated film from Brad Bird are among this month’s highlights.`\
+https://www.nytimes.com/2026/11/30/arts/television/netflix-new-december.html
+
+**David Fincher Used A.I. to Construct a Scene in ‘Cliff Booth’**\
+`The director said moviemaking should embrace technologies that increase speed and allow for creative risks.`\
+https://www.nytimes.com/2026/11/30/movies/david-fincher-ai-cliff-booth.html
+
+**Ginger Chicken and Rice Soup With Zucchini**\
+`A simple base of aromatic garlic, ginger, bay leaf and turmeric flavors this cozy and nourishing chicken soup.`\
+https://www.nytimes.com/video/dining/100000011316133/ginger-chicken-and-rice-soup-with-zucchini.html
+
+**Chocolate Chia Pudding**\
+`Ideal for a quick, grab-and-go breakfast or snack, chocolate chia pudding is a nutritional powerhouse that takes minimal effort to prepare.`\
+https://www.nytimes.com/video/dining/100000011316118/chocolate-chia-pudding.html
+
+**Beef Braciole**\
+`Braciole is a hearty southern Italian dish involving thinly pounded top round steaks that are stuffed, rolled and simmered; traditional fillings vary by location.`\
+https://www.nytimes.com/video/dining/100000011316117/beef-braciole.html
+
+**Former President of France, Nicolas Sarkozy, Loses Appeal in Graft Case**\
+`Nicolas Sarkozy, a former president of France, has lost an appeal in a graft case after he was found guilty last year of conspiring to seek presidential campaign funding from the Libyan government.`\
+https://www.nytimes.com/video/world/europe/100000011315507/sarkozy-loses-appeal-former-france-president.html
+
+**Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree**\
+`A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.`\
+https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html
+
+**Hoisin Garlic Noodles**\
+`A staple Cantonese ingredient, thick and fragrant hoisin sauce is often used as a glaze for meat, but also serves as a robust, sweet and salty seasoning for these noodles.`\
+https://www.nytimes.com/video/dining/100000011316130/hoisin-garlic-noodles.html
+
+**N.Y.C. Transit Discount Expands to Include 340,000 More Riders**\
+`The city’s Fair Fares program now offers half-price rides on the subway, bus and paratransit systems to 1.3 million lower-income New Yorkers.`\
+https://www.nytimes.com/2026/11/30/nyregion/nyc-public-transit-discount-subway-bus-paratransit.html
+
+**French Runners Detained for Allegedly Trespassing Historical Chilean Site**\
+`Fourteen runners were detained for allegedly trespassing onto the Atacama Giant in Chile. Officials have launched an investigation to inspect for any damage.`\
+https://www.nytimes.com/video/world/americas/100000011315576/chile-france-atacama-giant-preservation.html
+
+**Another Step Toward a Changed Europe?**\
+`A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.`\
+https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html
+
+**For L.A. Mayor Karen Bass, Relief and a Few Regrets**\
+`The outgoing mayor said in an interview that she knew her re-election bid would be an uphill fight. If she could redo the campaign, she would be more aggressive with her message, she said.`\
+https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html
+
+**College Board Says Hackers Used A.I. Tool to Access Student Accounts**\
+`The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.`\
+https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html
+
+**Thomas Noguchi, Hollywood’s ‘Coroner to the Stars,’ Dies at 99**\
+`Before being forced out of office, he investigated — and spoke freely about — the deaths of stars like Marilyn Monroe and Sharon Tate.`\
+https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html
+
+**Learning Network: 10 Tips on Conducting Interviews**\
+`We share advice on a core part of reporting: getting sources to talk.`\
+https://www.nytimes.com/2026/11/30/learning/learning-network-10-tips-on-conducting-interviews.html
+
+**Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks**\
+`The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.`\
+https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html
+
+**The Local: Remembering David Carr**\
+`Also, why Minnesota’s immigration case backlog is down.`\
+https://www.nytimes.com/2026/11/30/briefing/david-carr.html
+
+**In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government**\
+`A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.`\
+https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html
+
+**Video Shows Man Dragged From California Market During Immigration Raid**\
+`An agent used a spray to deter people who were trying to prevent the man’s detention on Sunday at the Fiesta Market in Lamont, Calif., southeast of Bakersfield.`\
+https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html
+
+**Fired Warner Bros. Film Chiefs Land at Netflix**\
+`Pamela Abdy and Michael De Luca will run their own film label, which will produce five movies a year.`\
+https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html
+
+**Map: 4.4-Magnitude Earthquake Shakes Nevada**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html
+
+**Pregnant New Mexico Inmate Arrested Days After Escape From Whataburger Parking Lot**\
+`Rebecca Taylor, 26, fled in a New Mexico Corrections Department transport vehicle on Wednesday on her way back to prison from a prenatal appointment.`\
+https://www.nytimes.com/2026/11/30/us/pregnant-inmate-captured-new-mexico.html
+
+**Final Day of Crossing as Estonia Is Set to Close Russia Border**\
+`People crossed the border between Estonia and Russia a day before it was expected to close for at least six months in response to what Estonian officials called Russian acts of sabotage. Travelers, who declined to share their full names for their own safety, said they were sad to see the border close.`\
+https://www.nytimes.com/video/world/europe/100000011314848/russia-estonia-border-closure.html
+
+**Niecy Nash-Betts Keeps Her Brother Close With This Pendant**\
+`The Emmy-winning actress keeps her brother’s memory alive with a simple piece of jewelry.`\
+https://www.nytimes.com/2026/11/30/style/pendant-jewelry-niecy-nash-betts-brother.html
+
+**Duterte Pleads Not Guilty to Crimes Against Humanity**\
+`Former President Rodrigo Duterte of the Philippines pleaded not guilty to three counts of crimes against humanity at his trial before the International Criminal Court.`\
+https://www.nytimes.com/video/world/asia/100000011314923/philippines-duterte-crimes-against-humanity-trial.html
+
+**How Much Pro Bono in Big Law?**\
+`Readers respond to “The Big Flaw in Big Law,” an Opinion guest essay by John C. Coffee Jr.`\
+https://www.nytimes.com/2026/11/30/opinion/letters/big-law-pro-bono.html
+
+**Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison**\
+`The Turkish government annulled the diploma of a former Istanbul mayor, barring him from challenging President Recep Tayyip Erdogan. So he got another.`\
+https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html
+
+**Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind**\
+`Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.`\
+https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html
+
+**Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings**\
+`Weather forecasters have issued one of their most intense rain warnings for Tuesday.`\
+https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html
+
+**Their Mother Was Deported to Sierra Leone. She’d Never Been There.**\
+`After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.`\
+https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html
+
+**Sweet Treats**\
+`We have some cookie recipes for you.`\
+https://www.nytimes.com/2026/11/30/briefing/sweet-treats.html
+
+**Why Is Kim Jong-un Going to China, and What’s in It for Xi?**\
+`The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.`\
+https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html
+
+**French Onion Soup, Only Heartier and Faster**\
+`Hetty Lui McKinnon adds white beans — and a clever onion cooking technique — to her take on the bistro classic.`\
+https://www.nytimes.com/2026/11/30/dining/french-onion-soup-only-heartier-and-faster.html
+
+**Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software**\
+`The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.`\
+https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html
+
+**Do You Know These Books That Got New Screen Adaptations in 2026?**\
+`Good literature is often the foundation for great film and television productions. Try this short quiz to see how many books you recognize in this year’s theatrical and streaming releases.`\
+https://www.nytimes.com/quiz/2026/11/30/bookreview/movie-versions-2026.html
+
+**Unions Put Health Care Atop Wish List for Democrats in Congress**\
+`Labor leaders want lawmakers they helped get elected to focus on health care cuts and costs that are eating into wages.`\
+https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html
+
+**Un fuerte sismo sacude el sur de México**\
+`Mira la localización del epicentro del sismo y el área de movimiento.`\
+https://www.nytimes.com/interactive/2026/11/30/espanol/terremoto-mexico-oaxaca.html
+
