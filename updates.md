@@ -1,3 +1,11 @@
+**Playing the Inside Game, Schumer Returns as Majority Leader**\
+`The veteran of almost 50 years in Congress held off a challenge as his colleagues took a look and voted their own interests, not the demands of activist groups.`\
+https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html
+
+**Live Updates: Rescuers Pull People From Floodwaters as Rain Pounds L.A. Region**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Since ‘Batman Begins,’ Michael Caine Was Christopher Nolan’s Go-To Guy**\
 `He took the role of Alfred in “Batman Begins” and appeared in seven more films by the director.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html
