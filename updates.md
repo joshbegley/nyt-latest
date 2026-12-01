@@ -1,3 +1,15 @@
+**Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care**\
+`JD Vance’s speech in Alabama came as he was navigating precarious political terrain after the midterm elections, and weighing whether to run for president.`\
+https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html
+
+**Texas Sheriffs Face Deadline to Sign Agreements With ICE**\
+`At least 215 counties in the state have joined a federal program that lets deputies enforce immigration law.`\
+https://www.nytimes.com/2026/12/01/us/texas-sheriffs-ice-immigration-deadline.html
+
+**Senator Says Lutnick Refusing to Testify On Chip Exports**\
+`The commerce secretary was supposed to testify before lawmakers about chip sales to China in the wake of a scandal involving Nvidia.`\
+https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
+
 **House Passes BAAJA Permitting Bill, Sending to Trump to Sign**\
 `The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying. President Trump is expected to sign it.`\
 https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html
