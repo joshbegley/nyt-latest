@@ -1,3 +1,11 @@
+**Timeline of the Fight Over a Landmark Church’s Demolition**\
+`Celebrities fought to save West Park Presbyterian Church, a New York City landmark, but the congregation has long argued it cannot afford to restore the dilapidated 140-year-old structure.`\
+https://www.nytimes.com/2026/12/01/nyregion/west-park-church-landmark-timeline.html
+
+**John Wayne’s Name Will Be Removed From Orange County Airport Over Racist Comments**\
+`Orange County, Calif., officials voted to remove the name of Mr. Wayne, the famed Western actor, because of racist comments he made in 1971.`\
+https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html
+
 **Mamdani’s Plan for New York City’s Streets: 5 Takeaways**\
 `Mayor Zohran Mamdani released a sweeping plan to make the city’s streets safer for pedestrians and cyclists. It could take at least a decade to accomplish.`\
 https://www.nytimes.com/2026/12/01/nyregion/mamdani-nyc-street-safety-plan.html
