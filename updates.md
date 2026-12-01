@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 1, 2026**\
+`Stephan Prock and Jeff Chen play the season opener.`\
+https://www.nytimes.com/2026/11/30/crosswords/daily-puzzle-2026-12-01.html
+
 **Who Fixes the 2,500 Citi Bike Stations in New York City?**\
 `Rudy Paul, who works the night shift, might be one of the most skilled bike-share technicians in the city. He is certainly one of the most enthusiastic.`\
 https://www.nytimes.com/interactive/2026/11/30/nyregion/citi-bike-nyc-workers.html
