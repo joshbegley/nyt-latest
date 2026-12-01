@@ -1,3 +1,11 @@
+**Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100**\
+`A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.`\
+https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html
+
+**House Passes Another Epstein Files Bill, Defying G.O.P. Leaders**\
+`It was the second time that rank-and-file Republicans joined Democrats to force action on a measure to compel the Justice Department to release files related to its inquiry into Jeffrey Epstein.`\
+https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html
+
 **Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96**\
 `One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.`\
 https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html
