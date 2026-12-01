@@ -1,4 +1,8 @@
 **San Diego, California Weather Forecast**\
+`Tonight should be cloudy and comfortable. There’s a moderate chance of light rain in the early morning hours. There are currently risks of tornadoes, high winds and excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
+https://www.nytimes.com/weather/san-diego-california
+
+**San Diego, California Weather Forecast**\
 `Rain almost certainly will fall tonight. Rainy conditions will continue in the early morning hours. There are currently risks of tornadoes, high winds and excessive rain. See the hourly and 7-day forecast for San Diego, California.`\
 https://www.nytimes.com/weather/san-diego-california
 
