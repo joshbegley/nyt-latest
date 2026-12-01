@@ -1,3 +1,7 @@
+**Jensen Huang’s Return Won’t Solve China’s A.I. Problems**\
+`Nvidia’s chief may be back, but new U.S. chip restrictions put China’s goal of A.I. supremacy further out of reach.`\
+https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html
+
 **Remains of Four Murdered Women Found in a Michigan House Are Identified**\
 `The victims were all reported missing from the Flint area a decade ago. The homeowner died in 2024, the authorities said.`\
 https://www.nytimes.com/2026/12/01/us/flint-michigan-women-remains-found-house.html
@@ -177,14 +181,6 @@ https://www.nytimes.com/interactive/2026/12/01/us/jensen-huang-nvidia-statement.
 **Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says**\
 `A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.`\
 https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html
-
-**Ford Plans to Stop Making Cars in Germany After Almost a Century**\
-`The U.S. automaker has been selling fewer cars in Europe as Chinese brands expand by offering more affordable electric and hybrid vehicles.`\
-https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html
-
-**Street Style Look of the Week: Lambskin Leather for Functionality**\
-`Jiaqi Feng, a 19-year-old fashion student, spends too much time in his school’s sewing studio to be hemmed in with restrictive clothing. Enter the T-shirt.`\
-https://www.nytimes.com/2026/12/01/style/street-style-look-functionality.html
 
 **Live Updates: Rescuers Pluck People From Floodwaters as Rain Pounds L.A. Region**\
 `(No description)`\
