@@ -166,7 +166,7 @@ https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.h
 `A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.`\
 https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html
 
-**Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill**\
+**Jensen Huang Tells Lawmakers Nvidia Broke No Laws**\
 `The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.`\
 https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html
 
