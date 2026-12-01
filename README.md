@@ -1,3 +1,23 @@
+**Mississippi State House Special Election 2026: Live Results**\
+`Get live results and maps from the December 1, 2026 Mississippi special elections.`\
+https://www.nytimes.com/interactive/2026/12/01/us/elections/results-mississippi-state-house-specials.html
+
+**Shopping for Jeans in Grand Theft Auto VI**\
+`Some players get their thrills from thrifting.`\
+https://www.nytimes.com/2026/12/01/style/grand-theft-auto-vi-thrift-shopping.html
+
+**Banks Balk at Treasury Push to Handle U.S.-Controlled Venezuela Funds**\
+`Some U.S. financial institutions have expressed concern that transactions they have been asked to process from a fund filled with oil revenues could violate anti-money-laundering regulations.`\
+https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html
+
+**Senate Republicans Advance Trump Ally for Federal Watchdog Role at G.A.O.**\
+`A key committee vote on Tuesday opened the door for the Senate to confirm Eric Ueland, a senior White House aide, for a key role overseeing the Trump administration.`\
+https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html
+
+**Georgia State House District 151 Runoff 2026: Live Election Results**\
+`Get live results and maps from the 2026 Georgia runoff election.`\
+https://www.nytimes.com/interactive/2026/12/01/us/elections/results-georgia-state-house-district-151-runoff.html
+
 **Michael Caine Dies: Oscar-Winning Actor Appeared in More Than 100 Films**\
 `He rose from poverty to become a star in films like “Alfie,” “Hannah and Her Sisters” and three Batman pictures, and won two Academy Awards.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html
@@ -157,24 +177,4 @@ https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-floodin
 **Ukraine Tests Limits of Law With Strikes on Distant Russian Ships**\
 `Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.`\
 https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html
-
-**Solve a ‘Survivor’ Themed Special Crossword Puzzle**\
-`This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
-https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
-
-**Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen**\
-`Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.`\
-https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html
-
-**This Is What Republicans Should Stand For**\
-`Will the party’s future be based on the politics of resentment or the politics of aspiration?`\
-https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html
-
-**How to Prepare Your Home for the Next Power Outage**\
-`Our experts share the best gear to keep the lights on.`\
-https://www.nytimes.com/2026/12/01/podcasts/how-to-prepare-your-home-for-the-next-power-outage.html
-
-**From NYT’s 10 Best Books of 2026: A.O. Scott on Colson Whitehead’s “Cool Machine”**\
-`“Cool Machine” is the last volume of Colson Whitehead’s Harlem Trilogy. A.O. Scott says it’s a great place to start.`\
-https://www.nytimes.com/interactive/2026/12/01/books/cool-machine-colson-whitehead-10-best-books.html
 
