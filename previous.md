@@ -1,3 +1,7 @@
+**Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.**\
+`A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.`\
+https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html
+
 **Two Marathoners Recently Died From This Rare Muscle Condition. What Causes It?**\
 `The runners developed rhabdomyolysis, which can be brought on by intense exercise.`\
 https://www.nytimes.com/2026/12/01/well/move/rhabdomyolysis-runners-causes.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/01/dining/nyc-restaurant-news.html
 **Estonia Shuts Border With Russia Over Suspected Sabotage**\
 `Estonia closed its border with Russia on Monday stopping land crossings for at least six months, the country’s officials said. The decision followed suspected acts of sabotage that Estonia blamed on Moscow.`\
 https://www.nytimes.com/video/world/europe/100000011317406/estonia-border-russia-closed.html
-
-**Mississippi State House Special Election 2026: Live Results**\
-`Get live results and maps from the December 1, 2026 Mississippi special elections.`\
-https://www.nytimes.com/interactive/2026/12/01/us/elections/results-mississippi-state-house-specials.html
 
 **Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
 `Rescuers carried out daring operations to save people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\

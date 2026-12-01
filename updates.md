@@ -1,3 +1,7 @@
+**Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.**\
+`A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.`\
+https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html
+
 **Two Marathoners Recently Died From This Rare Muscle Condition. What Causes It?**\
 `The runners developed rhabdomyolysis, which can be brought on by intense exercise.`\
 https://www.nytimes.com/2026/12/01/well/move/rhabdomyolysis-runners-causes.html
