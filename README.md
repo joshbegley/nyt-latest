@@ -1,3 +1,7 @@
+**Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67**\
+`With his bandmate Peter Cox, Mr. Drummie created enduring songs like “King of Wishful Thinking,” the title track in the 1990 film “Pretty Woman.”`\
+https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html
+
 **What Did North Korea’s Kim Jong-un Get in Beijing?**\
 `The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.`\
 https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html
@@ -138,13 +142,13 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.
 `Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
 https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
 
-**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
-`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
-https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
-
 **Talking About Our 10 Best Books of 2026**\
 `After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
 https://www.nytimes.com/2026/12/01/podcasts/top-books-2026.html
+
+**James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
+`In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
+https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
 
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic
 **Restaurant Review: Tacos Royale in Los Angeles**\
 `A laser-focused taqueria bets on Hermosillo-style steak tacos.`\
 https://www.nytimes.com/2026/12/01/dining/restaurant-review-tacos-royale-los-angeles.html
-
-**The 25 Hotels That Transformed Travel**\
-`Four hoteliers and a designer debate which properties have wielded the most influence in the hospitality industry.`\
-https://www.nytimes.com/2026/12/01/t-magazine/25-hotels-travel-design.html
 
