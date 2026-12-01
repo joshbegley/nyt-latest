@@ -1,3 +1,7 @@
+**Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.**\
+`Anthropic’s chief executive, Dario Amodei, called for tougher government guardrails on his industry. Investors still piled into his company’s shares.`\
+https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html
+
 **L.A. Public Schools Will Stay Open During Storm, District Says**\
 `The school district, the country’s second largest, said it planned to continue to provide instruction and essential services.`\
 https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html
@@ -106,13 +110,13 @@ https://www.nytimes.com/2026/12/01/nyregion/west-park-presbyterian-landmark-nyc.
 `Nearly 10 years before the Civil War, two men argued a fundamental question of American justice. It was the New York paper’s second day.`\
 https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html
 
-**Talking About Our 10 Best Books of 2026**\
-`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
-https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
-
 **James Acaster Lets His Inner Critic Loose in ‘Craig Simons is James Acaster’**\
 `In the comic’s audacious new concept, he lets loose his inner critic via a character named Craig Simons, a stand-up impersonating Acaster. Got that?`\
 https://www.nytimes.com/2026/12/01/arts/television/james-acaster-craig-simons-comedy-special-youtube.html
+
+**Talking About Our 10 Best Books of 2026**\
+`After almost a year of lively debate, our editors have chosen their favorites. On this week’s episode, they discuss what made these 10 books stand out.`\
+https://www.nytimes.com/2026/12/01/podcasts/01tbr-top-books-2026.html
 
 **Our 10 Best Books of 2026, Revealed**\
 `Introducing our 10 Best Books of 2026: five works of fiction and five of nonfiction. On this week’s “Book Review” podcast, our host, Gilbert Cruz, and his fellow editors discuss the books that earned a spot on this year’s list and why they’re worth your time.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-y
 **At Ailey, Dancing to Luther Vandross’s Songs of Love and Longing**\
 `The choreographer Jamar Roberts has set a new dance to Vandross songs for Alvin Ailey American Dance Theater. Throughout it all, the common theme is love.`\
 https://www.nytimes.com/2026/12/01/arts/dance/alvin-ailey-luther-vandross-jamar-roberts.html
-
-**‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s**\
-`Toxic tangles of the brain protein tau spread more aggressively in young patients with the disease, suggesting a new way to approach possible treatments.`\
-https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html
 
