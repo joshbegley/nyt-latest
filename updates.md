@@ -1,3 +1,7 @@
+**Christmas Comes Early for ‘Jimmy Kimmel Live’**\
+`“The judge agreed with us bigly,” Kimmel said, after a federal judge blocked the F.C.C. from targeting Disney’s local broadcast licenses.`\
+https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html
+
 **Southern California Braces for ‘Life-Threatening’ Storm**\
 `Los Angeles residents are preparing for flooding that could block streets and cause mudslides.`\
 https://www.nytimes.com/video/us/100000011316994/california-weather-storm.html
