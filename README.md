@@ -1,3 +1,11 @@
+**Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care**\
+`JD Vance’s speech in Alabama came as he was navigating precarious political terrain after the midterm elections, and weighing whether to run for president.`\
+https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html
+
+**Texas Sheriffs Face Deadline to Sign Agreements With ICE**\
+`At least 215 counties in the state have joined a federal program that lets deputies enforce immigration law.`\
+https://www.nytimes.com/2026/12/01/us/texas-sheriffs-ice-immigration-deadline.html
+
 **House Passes BAAJA Permitting Bill, Sending to Trump to Sign**\
 `The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying. President Trump is expected to sign it.`\
 https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html
@@ -94,8 +102,8 @@ https://www.nytimes.com/2026/12/01/nyregion/juvenile-center-investigation-omari-
 `How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know.`\
 https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html
 
-**Senator Says Lutnick Refusing to Testify**\
-`The commerce secretary was supposed to testify before lawmakers about chip sales to China.`\
+**Senator Says Lutnick Refusing to Testify On Chip Exports**\
+`The commerce secretary was supposed to testify before lawmakers about chip sales to China in the wake of a scandal involving Nvidia.`\
 https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
 
 **GTA VI Sounds Like ’80s Mischief**\
@@ -169,14 +177,6 @@ https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html
 **Israeli Settlers Set Fire to 2 Palestinian Churches in the West Bank**\
 `Israeli settlers targeted churches in two Palestinian towns overnight on Tuesday, trying to set them on fire and covering their walls with violent graffiti.`\
 https://www.nytimes.com/video/world/middleeast/100000011317327/west-bank-israeli-settler-attack-church-fires.html
-
-**16 Great Michael Caine Movies: ‘The Dark Knight’ ‘Dirty Rotten Scoundrels’ ‘The Prestige’ and More**\
-`These standout roles highlight Caine’s range over a career that included more than 100 movies.`\
-https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html
-
-**El-Sayed’s Pitch to the President: ‘TrumpCare’**\
-`Michigan Senator-elect Abdul El-Sayed, once called a “jihadist” by Trump, joined Michael Barbaro on “The Daily” to talk about his proposal for the president: Trump-branded golden insurance cards in exchange for passing universal health care.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011317713/el-sayeds-pitch-to-the-president-trumpcare.html
 
 **Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
 `Rescuers carried out daring operations to save people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\

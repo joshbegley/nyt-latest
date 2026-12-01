@@ -1,3 +1,7 @@
+**House Passes BAAJA Permitting Bill, Sending to Trump to Sign**\
+`The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying. President Trump is expected to sign it.`\
+https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html
+
 **Timeline of the Fight Over a Landmark Church’s Demolition**\
 `Celebrities fought to save West Park Presbyterian Church, a New York City landmark, but the congregation has long argued it cannot afford to restore the dilapidated 140-year-old structure.`\
 https://www.nytimes.com/2026/12/01/nyregion/west-park-church-landmark-timeline.html

@@ -1,3 +1,7 @@
+**House Passes BAAJA Permitting Bill, Sending to Trump to Sign**\
+`The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying. President Trump is expected to sign it.`\
+https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html
+
 **Timeline of the Fight Over a Landmark Church’s Demolition**\
 `Celebrities fought to save West Park Presbyterian Church, a New York City landmark, but the congregation has long argued it cannot afford to restore the dilapidated 140-year-old structure.`\
 https://www.nytimes.com/2026/12/01/nyregion/west-park-church-landmark-timeline.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.h
 **El-Sayed’s Pitch to the President: ‘TrumpCare’**\
 `Michigan Senator-elect Abdul El-Sayed, once called a “jihadist” by Trump, joined Michael Barbaro on “The Daily” to talk about his proposal for the president: Trump-branded golden insurance cards in exchange for passing universal health care.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011317713/el-sayeds-pitch-to-the-president-trumpcare.html
-
-**Outrage Over Cuts in Food Stamps for Children**\
-`Readers object to cuts in food aid that affect as many as two million American children. Also: Guns and a misquote; A.I. and poverty.`\
-https://www.nytimes.com/2026/12/01/opinion/food-stamps-children-cuts.html
 
 **Live Updates: Heavy Rain Spreads Across L.A. as San Diego Warned of Flash Floods**\
 `Rescuers carried out daring operations to save people and pets from raging currents. Warnings and evacuation orders sprawled across Southern California.`\
