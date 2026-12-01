@@ -1,3 +1,11 @@
+**Immigration Judge Says She Was Fired Over Photograph With Joan Baez**\
+`Federal officials say the judge, Victoria Levin, allowed celebrity to cloud her judgment. She has filed a lawsuit claiming that her First Amendment rights were violated.`\
+https://www.nytimes.com/2026/12/01/us/politics/immigration-judge-joan-baez-retaliation.html
+
+**Live Updates: Rescuers Pluck People and Pets From Raging Floodwaters in L.A. Region**\
+`Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm is expected to spread.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Death Valley Could Shatter Its Annual Rain Total in a Single Day**\
 `One of the driest places in North America, the park usually records only about 2 inches of rain all year.`\
 https://www.nytimes.com/2026/12/01/weather/death-valley-rain.html
