@@ -1,3 +1,7 @@
+**Millions of Trump Accounts Are Unclaimed, But Children Are Already Collecting Money**\
+`Also known as 530A accounts, the savings vehicles have accumulated a total of $9 billion, according to the Trump administration.`\
+https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
+
 **French ISIS Propagandist Sentenced to 16 Years in Prison**\
 `Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.`\
 https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html
@@ -182,11 +186,7 @@ https://www.nytimes.com/2026/12/01/style/street-style-look-functionality.html
 `Museums, theme parks and other Los Angeles landmarks closed on Tuesday as heavy rainfall pounded the region.`\
 https://www.nytimes.com/2026/12/01/weather/storm-closures-california-universal-studios-getty-center-lausd.html
 
-**Colorado Starts an Effort to Provide Health Care Cost Transparency**\
-`Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.`\
-https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html
-
 **Live Updates: Rescuers Pluck People From Floodwaters as Rain Pounds L.A. Region**\
-`Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm was moving southeast.`\
+`(No description)`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 

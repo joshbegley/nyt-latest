@@ -1,3 +1,11 @@
+**Millions of Trump Accounts Are Unclaimed, But Children Are Already Collecting Money**\
+`Also known as 530A accounts, the savings vehicles have accumulated a total of $9 billion, according to the Trump administration.`\
+https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
+
+**Live Updates: Rescuers Pluck People From Floodwaters as Rain Pounds L.A. Region**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Live Updates: Rescuers Pluck People From Floodwaters as Rain Pounds L.A. Region**\
 `Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm was moving southeast.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
