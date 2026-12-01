@@ -1,3 +1,7 @@
+**French ISIS Propagandist Sentenced to 16 Years in Prison**\
+`Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.`\
+https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html
+
 **Immigration Judge Says She Was Fired Over Photograph With Joan Baez**\
 `Federal officials say the judge, Victoria Levin, allowed celebrity to cloud her judgment. She has filed a lawsuit claiming that her First Amendment rights were violated.`\
 https://www.nytimes.com/2026/12/01/us/politics/immigration-judge-joan-baez-retaliation.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/weather/storm-closures-california-universal-s
 **Colorado Starts an Effort to Provide Health Care Cost Transparency**\
 `Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.`\
 https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html
-
-**Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.**\
-`Anthropic’s chief executive, Dario Amodei, called for tougher government guardrails on his industry. Investors still piled into his company’s shares.`\
-https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html
 
 **Live Updates: Rescuers Pluck People and Pets From Raging Floodwaters in L.A. Region**\
 `Water swept through usually dry waterways that often house encampments. The fiercest rain fell in and around the San Fernando Valley, but the storm is expected to spread.`\
