@@ -1,3 +1,7 @@
+**Jensen Huang’s Return Won’t Solve China’s A.I. Problems**\
+`Nvidia’s chief may be back, but new U.S. chip restrictions put China’s goal of A.I. supremacy further out of reach.`\
+https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html
+
 **Remains of Four Murdered Women Found in a Michigan House Are Identified**\
 `The victims were all reported missing from the Flint area a decade ago. The homeowner died in 2024, the authorities said.`\
 https://www.nytimes.com/2026/12/01/us/flint-michigan-women-remains-found-house.html
