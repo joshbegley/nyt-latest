@@ -1,3 +1,7 @@
+**Ukraine Tests Limits of Law With Strikes on Distant Russian Ships**\
+`Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.`\
+https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html
+
 **Solve a ‘Survivor’ Themed Special Crossword Puzzle**\
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html

@@ -1,3 +1,7 @@
+**Ukraine Tests Limits of Law With Strikes on Distant Russian Ships**\
+`Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.`\
+https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html
+
 **Solve a ‘Survivor’ Themed Special Crossword Puzzle**\
 `This puzzle, constructed by Nate Cardin, puts the show in the spotlight.`\
 https://www.nytimes.com/2026/12/01/crosswords/survivor-special-crossword-puzzle.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html
 **15-Minute Lesson Plan: ‘Ten Days That Changed the World’**\
 `What do you think of the Times’s list of the most important days in the last 175 years? What would you add?`\
 https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-ten-days-that-changed-the-world.html
-
-**Christmas Comes Early for ‘Jimmy Kimmel Live’**\
-`“The judge agreed with us bigly,” Kimmel said, after a federal judge blocked the F.C.C. from targeting Disney’s local broadcast licenses.`\
-https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html
 
