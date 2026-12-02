@@ -174,7 +174,3 @@ https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-inte
 `A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.`\
 https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html
 
-**Every Nation Has ‘Buried Giants’**\
-`Can the truth rip a society apart? On “The Ezra Klein Show,” Kazuo Ishiguro explores the tension between peace and historical memory, drawing on his novel “The Buried Giant.”`\
-https://www.nytimes.com/video/opinion/100000011314602/every-nation-has-buried-giants.html
-

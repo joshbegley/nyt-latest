@@ -1,3 +1,7 @@
+**Old and Deadly Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court Case**\
+`The justices may look to old bans on especially dangerous weapons in assessing the constitutionality of laws prohibiting AR-15s.`\
+https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html
+
 **Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends**\
 `Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epstein.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html
