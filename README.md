@@ -1,3 +1,7 @@
+**Michael Caine: A Life in Pictures**\
+`Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html
+
 **Warren Buffett Wanted Most People Investing in Index Funds**\
 `Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn’t mean he wanted you to try to do the same thing.`\
 https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/01/us/flint-michigan-women-remains-found-house.h
 **Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money**\
 `Also known as 530A accounts, the savings vehicles for children have accumulated a total of $9 billion, according to the Trump administration.`\
 https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
-
-**French ISIS Propagandist Sentenced to 16 Years in Prison**\
-`Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.`\
-https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
