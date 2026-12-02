@@ -1,5 +1,5 @@
 **Restaurant Review: Tavern Next Door in New York**\
-`At Tavern Next Door — the sibling to Red Hook Tavern that shares its kitchen and menu — its best to stick to the marquee dish.`\
+`At Tavern Next Door — the sibling to Red Hook Tavern that shares its kitchen and menu — it’s best to stick to the marquee dish.`\
 https://www.nytimes.com/2026/12/02/dining/restaurant-review-tavern-next-door-nyc.html
 
 **Actually Helpful Career Advice**\
