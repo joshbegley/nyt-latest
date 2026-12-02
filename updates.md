@@ -1,3 +1,11 @@
+**Adrienne Kennedy Has Died. Her Fierce Plays Challenged Audiences.**\
+`Her experimental works carried political overtones and explored issues related to being Black in general and a Black woman in particular. She was 95.`\
+https://www.nytimes.com/2026/12/02/theater/adrienne-kennedy-dead.html
+
+**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
+`In this episode of “The Call,” Natalie Kitroeff calls tech reporter Tripp Mickle at the Nvidia GTC conference in Washington, D.C., where Jensen Huang made a surprise appearance between two days of congressional questioning.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011321722/jensen-huang-makes-surprise-appearance-at-nvidia-conference.html
+
 **Who Cares About Distant Atrocities?**\
 `The Trump administration seems indifferent to mass murder and mass rape in Sudan, now the world’s worst humanitarian crisis.`\
 https://www.nytimes.com/2026/12/02/opinion/sudan-uae-trump.html
