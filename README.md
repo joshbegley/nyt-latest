@@ -1,3 +1,7 @@
+**In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain**\
+`Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.`\
+https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html
+
 **NYT Crossword Answers for Dec. 2, 2026**\
 `Vasu Seralathan’s crossword is not what it seems at first blush.`\
 https://www.nytimes.com/2026/12/01/crosswords/daily-puzzle-2026-12-02.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were
 **White House Confirms Lutnick Will Testify, Reversing Earlier Refusal**\
 `The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.`\
 https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
-
-**GTA VI Sounds Like ’80s Mischief**\
-`The track that opens “Grand Theft Auto VI” is a soulful ’80s production by the French electronic duo Justice, featuring the crooning voice of Michael McDonald. Our critic Jon Caramanica discusses how the song, “Starting From Zero” — as well as the game’s greater soundtrack — channels the energy of four decades ago to signal modern mischief.`\
-https://www.nytimes.com/video/podcasts/100000011318814/gta-vi-sounds-like-80s-mischief.html
 
 **Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Mud Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
