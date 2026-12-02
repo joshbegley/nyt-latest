@@ -1,3 +1,7 @@
+**Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack**\
+`A man suffered severe head injuries and was in critical condition following the assault in Brooklyn on the night before Thanksgiving.`\
+https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html
+
 **OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion**\
 `A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.`\
 https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html

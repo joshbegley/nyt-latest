@@ -1,3 +1,7 @@
+**Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack**\
+`A man suffered severe head injuries and was in critical condition following the assault in Brooklyn on the night before Thanksgiving.`\
+https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html
+
 **OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion**\
 `A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.`\
 https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011317739/why-el-sayed-wa
 **Bennett College Auctions Harriet Tubman Painting for $14.5 Million**\
 `Bennett College in North Carolina wants to use the funds from the Aaron Douglas artwork for development and a women’s health initiative. Some alumnae objected to the sale.`\
 https://www.nytimes.com/2026/12/01/arts/design/bennett-college-harriet-tubman-painting-health-initiative.html
-
-**Kennedy Appoints Former Adviser as Acting F.D.A. Commissioner**\
-`The new acting commissioner of the F.D.A., Dr. Sara Brenner, was previously a senior adviser to Health Secretary Robert F. Kennedy Jr. She is also a devotee of his Make America Healthy Again agenda.`\
-https://www.nytimes.com/video/us/politics/100000011318149/washington-dc-fda-brenner-rfk-trump.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
