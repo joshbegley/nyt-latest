@@ -1,3 +1,7 @@
+**A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says**\
+`The sale price was more than double what the auction house had expected for the serving bowl, which was sculpted during the 1730s and weighs about 44 pounds.`\
+https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html
+
 **Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
 `Former Maj. Nidal Malik Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009 and sentenced to death.`\
 https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
