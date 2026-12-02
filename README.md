@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 2, 2026**\
+`Vasu Seralathan’s crossword is not what it seems at first blush.`\
+https://www.nytimes.com/2026/12/01/crosswords/daily-puzzle-2026-12-02.html
+
 **People and Pets Are Rescued From Floods as Rain Drenches Southern California**\
 `Multiple people and pets were rescued from rushing waters in Southern California on Tuesday, as a powerful storm lashed the region.`\
 https://www.nytimes.com/video/weather/100000011318216/california-storm-la-floods-rescues.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
 **GTA VI Sounds Like ’80s Mischief**\
 `The track that opens “Grand Theft Auto VI” is a soulful ’80s production by the French electronic duo Justice, featuring the crooning voice of Michael McDonald. Our critic Jon Caramanica discusses how the song, “Starting From Zero” — as well as the game’s greater soundtrack — channels the energy of four decades ago to signal modern mischief.`\
 https://www.nytimes.com/video/podcasts/100000011318814/gta-vi-sounds-like-80s-mischief.html
-
-**Why El-Sayed Wanted Schumer Replaced as Senate Leader**\
-`Abdul El-Sayed, Michigan’s newly elected senator, joined Michael Barbaro on “The Daily” and discussed why he thought Democrats needed new Senate leadership.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011317739/why-el-sayed-wanted-schumer-replaced-as-senate-leader.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hard hit by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\

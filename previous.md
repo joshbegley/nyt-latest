@@ -1,3 +1,7 @@
+**People and Pets Are Rescued From Floods as Rain Drenches Southern California**\
+`Multiple people and pets were rescued from rushing waters in Southern California on Tuesday, as a powerful storm lashed the region.`\
+https://www.nytimes.com/video/weather/100000011318216/california-storm-la-floods-rescues.html
+
 **Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack**\
 `A man suffered severe head injuries and was in critical condition following the assault in Brooklyn on the night before Thanksgiving.`\
 https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html
@@ -22,7 +26,7 @@ https://www.nytimes.com/2026/12/01/weather/los-angeles-tourist-spots-rain.html
 `Like his work onscreen, his sartorial style was sharp and seemingly effortless.`\
 https://www.nytimes.com/2026/12/01/style/michael-caine-style-fashion.html
 
-**Warren Buffett Remembered as Folksy ‘Oracle’ and Investing Trailblazer**\
+**Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders**\
 `Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.`\
 https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html
 
@@ -182,11 +186,7 @@ https://www.nytimes.com/video/podcasts/100000011318814/gta-vi-sounds-like-80s-mi
 `Abdul El-Sayed, Michigan’s newly elected senator, joined Michael Barbaro on “The Daily” and discussed why he thought Democrats needed new Senate leadership.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011317739/why-el-sayed-wanted-schumer-replaced-as-senate-leader.html
 
-**Bennett College Auctions Harriet Tubman Painting for $14.5 Million**\
-`Bennett College in North Carolina wants to use the funds from the Aaron Douglas artwork for development and a women’s health initiative. Some alumnae objected to the sale.`\
-https://www.nytimes.com/2026/12/01/arts/design/bennett-college-harriet-tubman-painting-health-initiative.html
-
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
-`Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
+`Ventura County was hard hit by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 

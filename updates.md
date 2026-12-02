@@ -1,3 +1,15 @@
+**People and Pets Are Rescued From Floods as Rain Drenches Southern California**\
+`Multiple people and pets were rescued from rushing waters in Southern California on Tuesday, as a powerful storm lashed the region.`\
+https://www.nytimes.com/video/weather/100000011318216/california-storm-la-floods-rescues.html
+
+**Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders**\
+`Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.`\
+https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html
+
+**Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
+`Ventura County was hard hit by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack**\
 `A man suffered severe head injuries and was in critical condition following the assault in Brooklyn on the night before Thanksgiving.`\
 https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html
