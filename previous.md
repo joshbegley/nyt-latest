@@ -1,3 +1,27 @@
+**At Art Basel Miami Beach, a Shared Past In North Africa and Latin America Converge**\
+`In Miami Beach, two galleries will bring together two artists with more in common than meets the eye.`\
+https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-tunisia-chile-galleries.html
+
+**How Miami Art Week Handles Art Fair Fatigue**\
+`The amount of art fairs worldwide has swelled, as has the price for galleries to participate. What’s the art world to do?`\
+https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-fairs.html
+
+**At Miami Art Week, a Study of Music and Migration Lands on the Beach**\
+`A monumental work by the multimedia artist Christopher Joshua Benton explores music and migration.`\
+https://www.nytimes.com/2026/12/02/arts/design/miami-art-week-faena-hotel.html
+
+**Catherine Petitgas Has Been the Impetus Behind the Bienal de Yucatán**\
+`Catherine Petitgas has been the impetus behind the Bienal de Yucatán, which made its debut last month.`\
+https://www.nytimes.com/2026/12/02/arts/design/yucatan-merida-catherine-petitgas.html
+
+**Film Club: ‘A More Neurodiverse Stage’**\
+`A Times culture reporter visits with a theater company for neurodiverse actors. What can we learn from their artistic model?`\
+https://www.nytimes.com/2026/12/02/learning/film-club-a-more-neurodiverse-stage.html
+
+**F.A.A. Oversight Failure Contributed to Ground Stop, Duffy Says**\
+`But the transportation secretary again blamed the contractor L3Harris for the incident, which led to widespread flight delays.`\
+https://www.nytimes.com/2026/12/02/us/politics/faa-ground-stop-duffy-hearing.html
+
 **Art Basel Miami Beach’s First-Time Galleries Have High Hopes**\
 `These galleries are showing at Art Basel Miami for the first time. They have high hopes for the art fair constellation’s biggest star.`\
 https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-new-galleries.html
@@ -154,19 +178,7 @@ https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-pro
 `Clearer skies were forecast for Wednesday as the storm moved east and weakened.`\
 https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html
 
-**Swiss 1930s Building Is Lifted and Relocated in Six Hours**\
-`A building from the 1930s was lifted and relocated in about six hours to make space for new construction in Bern, Switzerland.`\
-https://www.nytimes.com/video/world/europe/100000011320311/building-moved-bern-switzerland.html
-
-**At a Lunch With Warren Buffett, Lessons About Index Funds**\
-`As a student of value investing at Columbia University, our columnist picked up some wisdom from the Oracle of Omaha.`\
-https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html
-
-**Here’s What Happened to the Semiautomatic Weapons Ban**\
-`From 1994 to 2004, a federal law banned the manufacturing, sale and possession of certain types of semiautomatic rifles.`\
-https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html
-
-**Live Updates: Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
+**Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
