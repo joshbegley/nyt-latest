@@ -1,3 +1,7 @@
+**Warren Buffett, Billionaire Investor and Philanthropist, Dies at 96**\
+`One of the world’s richest men, Warren Buffett earned widespread admiration for his financial wisdom and generous philanthropy.`\
+https://www.nytimes.com/video/us/100000011319677/warren-buffett-dead.html
+
 **As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets**\
 `With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.`\
 https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html

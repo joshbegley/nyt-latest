@@ -1,3 +1,7 @@
+**The Indiana Trucker Documenting Life as a Wife Under the Taliban**\
+`Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?`\
+https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html
+
 **Warren Buffett, Billionaire Investor and Philanthropist, Dies at 96**\
 `One of the world’s richest men, Warren Buffett earned widespread admiration for his financial wisdom and generous philanthropy.`\
 https://www.nytimes.com/video/us/100000011319677/warren-buffett-dead.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/video/us/politics/100000011317934/schumer-elected-senate
 **Surprised by Changing Prices? The Morning Wants to Hear.**\
 `Expenses are rising in some unexpected places. Tell us where you’ve noticed it.`\
 https://www.nytimes.com/2026/12/01/briefing/the-morning-expenses-reader-callout.html
-
-**Carolyne Roehm Has Died. Her Clothing, and Lifestyle, Defined an Era.**\
-`Her fashion designs provided a style template for the newly minted millionaire class of the Reagan era. She was 75.`\
-https://www.nytimes.com/2026/12/01/arts/design/carolyn-roehm-dead.html
 
 **Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
