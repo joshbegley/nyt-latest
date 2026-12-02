@@ -1,3 +1,7 @@
+**At a Lunch With Warren Buffett, Lessons about Index Funds**\
+`As a student of value investing at Columbia University, our columnist picked up some wisdom from the Oracle of Omaha.`\
+https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html
+
 **Silicon Valley’s Spying Problem Goes Beyond Nvidia**\
 `Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.`\
 https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html
