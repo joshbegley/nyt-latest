@@ -1,3 +1,7 @@
+**Trump Calls Schumer, Hinting at Possible Deals in New Congress**\
+`The president called Senator Chuck Schumer following his election as majority leader to talk about potential areas of compromise, including health care and immigration.`\
+https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html
+
 **What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More**\
 `From ketchup to batteries to insurance, Berkshire Hathaway, Mr. Buffett’s firm, invested in or took over dozens of companies.`\
 https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html
