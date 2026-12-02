@@ -84,7 +84,7 @@ https://www.nytimes.com/2026/12/02/opinion/charity-holiday-gift-global-health.ht
 
 **U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case**\
 `U.S. Attorney Andrew S. Boutros is due to testify before a federal judge as part of an inquiry into potential prosecutorial misconduct.`\
-https://www.nytimes.com/2026/12/02/us/prosecutor-who-charged-anti-ice-protesters-now-must-face-a-judge-too.html
+https://www.nytimes.com/2026/12/02/us/broadview-six-ice-protestors-andrew-boutros.html
 
 **Why Did So Many Democrats Vote Against This Near-Miraculous Piece of Goldilocks Legislation?**\
 `The comfortable passage of the permitting bill may obscure the remarkable Democratic intraparty divide it opened up.`\
