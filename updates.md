@@ -1,3 +1,11 @@
+**What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More**\
+`From ketchup to batteries to insurance, Berkshire Hathaway, Mr. Buffett’s firm, invested in or took over dozens of companies.`\
+https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html
+
+**Democrats Cool to Shutdown Fight Over Defunding the Iran War**\
+`While the party is united around ending the conflict, many Democratic senators appear reluctant to force a government shutdown over a proposal to cut off war funds.`\
+https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html
+
 **The U.A.E. Quits Group Aiming to End Sudan’s War**\
 `The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.`\
 https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html

@@ -1,3 +1,7 @@
+**Trump Calls Schumer, Hinting at Possible Deals in New Congress**\
+`The president called Senator Chuck Schumer following his election as majority leader to talk about potential areas of compromise, including health care and immigration.`\
+https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html
+
 **What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More**\
 `From ketchup to batteries to insurance, Berkshire Hathaway, Mr. Buffett’s firm, invested in or took over dozens of companies.`\
 https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/02/briefing/actually-helpful-career-advice.html
 **A gun ban stemming from the Sandy Hook massacre faces a crucial test.**\
 `(No description)`\
 https://www.nytimes.com/2026/12/02/us/politics/a-gun-ban-stemming-from-the-sandy-hook-massacre-faces-a-crucial-test.html
-
-**Old Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court AR-15 Case**\
-`The justices may look to old bans on especially dangerous weapons in assessing the constitutionality of laws prohibiting AR-15s.`\
-https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
