@@ -1,3 +1,23 @@
+**Life Inside Russia and Ukraine’s ‘Kill Zone’**\
+`All along the 750-mile front line in Ukraine, armies of drones watch, hunt and strike anything that dares to move.`\
+https://www.nytimes.com/2026/12/02/podcasts/the-daily/russia-ukraine-kill-zone-drones.html
+
+**NYT Connections Answers for December 3, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
+https://www.nytimes.com/2026/12/02/crosswords/connections-companion-1271.html
+
+**The Supreme Court Battle Over ‘America’s Rifle,’ and Lawmakers Slam Jensen Huang as ‘Naïve’**\
+`Plus, the “Oracle of Omaha” dies at 96.`\
+https://www.nytimes.com/2026/12/02/podcasts/the-headlines/the-supreme-court-rifle-jensen-huang.html
+
+**NYT Strands Hints for December 3, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
+https://www.nytimes.com/2026/12/02/crosswords/strands-sidekick-1005.html
+
+**Today’s Wordle Hints for December 3, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
+https://www.nytimes.com/2026/12/02/crosswords/wordle-review-1993.html
+
 **How the Supreme Court Could Further Expand Gun Rights**\
 `As two major cases are set to test the bounds of the Second Amendment, Abbie VanSickle, a New York Times reporter, looks at recent Supreme Court opinions that show how the conservative majority has expanded gun rights.`\
 https://www.nytimes.com/video/us/100000011315606/how-the-supreme-court-could-further-expand-gun-rights.html
@@ -173,24 +193,4 @@ https://www.nytimes.com/2026/12/02/style/colorado-aspen-arborglyph-trees.html
 **A.I. Has a Terrorism Problem**\
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/video/opinion/100000011295740/ai-has-a-terrorism-problem.html
-
-**What to Know About the Storm That Pummeled Southern California**\
-`The severe weather set off raging currents that swept through communities across the region. Damage assessments in the worst-hit areas could take days, officials said.`\
-https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html
-
-**Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.**\
-`The billionaire investor, who died on Tuesday at 96, favored long-term holdings in strong brands with loyal customers, like himself.`\
-https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html
-
-**15-Minute Lesson Plan: A.I. Data Centers and the Cost of Computing**\
-`How much power is needed to run the facilities that support the artificial intelligence industry? And what are the implications of requiring so much energy to train A.I. technologies?`\
-https://www.nytimes.com/2026/12/02/learning/15-minute-lesson-plan-ai-data-centers-and-the-cost-of-computing.html
-
-**Why Is Cell Service in the Subway So Bad?**\
-`Nearly two decades after transit officials signed a deal to bring internet and phone service to the New York City subway, dead zones abound, and many riders have complained of slower speeds.`\
-https://www.nytimes.com/2026/12/02/nyregion/nyc-subway-internet-wifi-cell-service.html
-
-**NYT Spelling Bee Answers for December 2, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/02/crosswords/spelling-bee-forum.html
 
