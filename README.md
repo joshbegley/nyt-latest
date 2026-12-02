@@ -1,3 +1,15 @@
+**The Good List: 6 Things to Add Joy to Your Day**\
+`Remember to breathe, home as time capsule and shopping music.`\
+https://www.nytimes.com/2026/12/02/briefing/02-the-good-list-downstate-breathing.html
+
+**Is Your Spotify Wrapped ‘Audio Twin’ Your Soul Mate?**\
+`This year’s Spotify Wrapped matched users with an “audio twin” with similar tastes, no matter where they are in the world.`\
+https://www.nytimes.com/2026/12/02/style/spotify-wrapped-audio-twin.html
+
+**7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles**\
+`The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.`\
+https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html
+
 **Russian Strikes, Including on Opera House, Kill Civilians in Kyiv**\
 `Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.`\
 https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html
@@ -177,18 +189,6 @@ https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html
 **Majority of Americans Favor Banning AR-15-Style Weapons**\
 `Recent polling shows most Americans want stricter gun laws. The Supreme Court will hear arguments on local and state bans on military-style guns.`\
 https://www.nytimes.com/2026/12/02/us/politics/ar-15-popularity-polls.html
-
-**Maceo Parker, Saxophonist for James Brown, P-Funk and Prince, Has Died**\
-`“Maceo! Blow your horn!,” Mr. Brown would say to the soul-funk musician, who also played on era-defining hits by Parliament and others. Mr. Parker was 83.`\
-https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html
-
-**Nick Reiner’s Psychiatrist ‘Failed’ Him Before His Parents’ Killings, Lawyers Say**\
-`In court papers, a civil lawyer for Mr. Reiner, who is accused of killing his parents, took issue with his psychiatric care leading up to the tragedy.`\
-https://www.nytimes.com/2026/12/02/movies/nick-reiner-killings-psychiatrist.html
-
-**How Many AR-15s Are There in the U.S.?**\
-`The estimated number is central to a Supreme Court case and it varies by millions.`\
-https://www.nytimes.com/2026/12/02/us/politics/ar-15-gun-supply-use.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
