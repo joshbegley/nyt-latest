@@ -1,3 +1,19 @@
+**Majority of Americans Favor Banning AR-15-Style Weapons**\
+`Recent polling shows most Americans want stricter gun laws. The Supreme Court will hear arguments on local and state bans on military-style guns.`\
+https://www.nytimes.com/2026/12/02/us/politics/ar-15-popularity-polls.html
+
+**Maceo Parker, Saxophonist for James Brown, P-Funk and Prince, Has Died**\
+`“Maceo! Blow your horn!,” Mr. Brown would say to the soul-funk musician, who also played on era-defining hits Parliament and others. Mr. Parker was 83.`\
+https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html
+
+**Nick Reiner’s Psychiatrist ‘Failed’ Him Before His Parents’ Killings, Lawyers Say**\
+`In court papers, a civil lawyer for Mr. Reiner, who is accused of killing his parents, took issue with his psychiatric care leading up to the tragedy.`\
+https://www.nytimes.com/2026/12/02/movies/nick-reiner-killings-psychiatrist.html
+
+**How Many AR-15s Are There in the U.S.?**\
+`The estimated number is central to a Supreme Court case and it varies by millions.`\
+https://www.nytimes.com/2026/12/02/us/politics/ar-15-gun-supply-use.html
+
 **Ian McKellen Brings Stardust and Self-Reflection to a ‘Lear’ of His Own**\
 `Mixing scenes from Shakespeare’s tragedy with personal reminiscences, the 87-year-old actor commands an intimate, experimental production.`\
 https://www.nytimes.com/2026/12/02/theater/ian-mckellen-lear-yard-theatre-london.html
