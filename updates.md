@@ -1,3 +1,7 @@
+**Ian McKellen Brings Stardust and Self-Reflection to a ‘Lear’ of His Own**\
+`Mixing scenes from Shakespeare’s tragedy with personal reminiscences, the 87-year-old actor commands an intimate, experimental production.`\
+https://www.nytimes.com/2026/12/02/theater/ian-mckellen-lear-yard-theatre-london.html
+
 **Live Updates: Transportation Secretary Testifies Before Senators on Ground Stop**\
 `Sean Duffy, the transportation secretary, is facing questions from a Senate subcommittee overseeing aviation just over two weeks after a problem with a new router halted air travel nationwide.`\
 https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
