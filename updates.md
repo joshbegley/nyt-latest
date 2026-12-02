@@ -1,3 +1,15 @@
+**California Judge Likely to Rule Against Tesla in Racism Case**\
+`A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.`\
+https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html
+
+**Ford Recalls 700,000 Vehicles for a Serious Safety Defect**\
+`A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.`\
+https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
+
+**More Jobs and Fewer Immigrants Are Reshaping the Labor Market**\
+`Opposing forces could be good for some workers, even as they lead to shortages in critical sectors.`\
+https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html
+
 **Encore Episode: What Warren Buffett Understood About Capitalism**\
 `The most successful investor in history is retiring. This is a look back at his career.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html
