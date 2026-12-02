@@ -1,3 +1,11 @@
+**Live Updates: Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
+`Sean Duffy, the transportation secretary, blamed a contractor for the nationwide ground stop last month, but said that the Federal Aviation Administration should have done more to monitor the work.`\
+https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
+
+**Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors**\
+`Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
+https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
+
 **Actually Helpful Career Advice**\
 `My colleague Jodi Kantor has some tips for you.`\
 https://www.nytimes.com/2026/12/02/briefing/actually-helpful-career-advice.html

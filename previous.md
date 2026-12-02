@@ -62,8 +62,8 @@ https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
-**Live Updates: Transportation Secretary Testifies Before Senators on Ground Stop**\
-`Sean Duffy, the transportation secretary, is facing questions from a Senate subcommittee overseeing aviation just over two weeks after a problem with a new router halted air travel nationwide.`\
+**Live Updates: Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
+`Sean Duffy, the transportation secretary, blamed a contractor for the nationwide ground stop last month, but said that the Federal Aviation Administration should have done more to monitor the work.`\
 https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
 
 **Jack Smith to Write Book About His Investigations of Trump as Special Counsel**\
@@ -134,13 +134,13 @@ https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruptio
 `Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
 https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
 
+**Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors**\
+`Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
+https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
+
 **This Should Be Task 1 for Schumer**\
 `It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
 https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
-
-**Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors**\
-`Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
-https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
 
 **How The New York Times Covers Supreme Court Arguments**\
 `A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.`\
