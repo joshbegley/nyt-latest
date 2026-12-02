@@ -1,3 +1,159 @@
+**For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’**\
+`Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
+https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-meeting-woodstock-capitalism.html
+
+**Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
+`One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
+https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
+
+**A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial**\
+`Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
+https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
+
+**Don’t Waste the Promise of the Blue Wave**\
+`It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
+https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
+
+**Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors**\
+`Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
+https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
+
+**How The New York Times Covers Supreme Court Arguments**\
+`A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.`\
+https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html
+
+**Why Boys and Men Are Floundering, According to the Relationship Therapist Terry Real (Encore)**\
+`And what can be done to help them.`\
+https://www.nytimes.com/2026/12/02/podcasts/men-therapy-terry-real-encore.html
+
+**Meet David Kim, the College Student Poking Fun at the Viral Parke Sweatshirts**\
+`David Kim tried to spoof a viral sweatshirt. He ended up creating one.`\
+https://www.nytimes.com/2026/12/02/style/david-kim-parke-sweatshirt.html
+
+**Donate This Holiday Season: Partners in Health Needs Your Help**\
+`In some places, Partners in Health is among the last organizations standing.`\
+https://www.nytimes.com/2026/12/02/opinion/charity-holiday-gift-global-health.html
+
+**U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case**\
+`U.S. Attorney Andrew S. Boutros is due to testify before a federal judge as part of an inquiry into potential prosecutorial misconduct.`\
+https://www.nytimes.com/2026/12/02/us/prosecutor-who-charged-anti-ice-protesters-now-must-face-a-judge-too.html
+
+**Why Did So Many Democrats Vote Against This Near-Miraculous Piece of Goldilocks Legislation?**\
+`The comfortable passage of the permitting bill may obscure the remarkable Democratic intraparty divide it opened up.`\
+https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordability.html
+
+**A Case for Impeaching Trump**\
+`Nvidia is only the latest of President Trump’s arguably impeachable offenses.`\
+https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html
+
+**Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift**\
+`In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.`\
+https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html
+
+**Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles**\
+`A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.`\
+https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html
+
+**Every Nation Has ‘Buried Giants’**\
+`Can the truth rip a society apart? On “The Ezra Klein Show,” Kazuo Ishiguro explores the tension between peace and historical memory, drawing on his novel “The Buried Giant.”`\
+https://www.nytimes.com/video/opinion/100000011314602/every-nation-has-buried-giants.html
+
+**With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant**\
+`Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.`\
+https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html
+
+**Which $725,000 Home Would You Pick?**\
+`This week’s properties are in New Orleans, Oklahoma City and Woolwich, Maine.`\
+https://www.nytimes.com/2026/12/02/realestate/which-725000-home-would-you-pick.html
+
+**Best Movies of 2026**\
+`Our film critics rank their 10 favorites of the year.`\
+https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html
+
+**Silicon Valley’s A.I. Giants Have Become Prize Targets for Spies**\
+`Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.`\
+https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html
+
+**The World’s Largest Wildlife Crossing Is Opening Near Los Angeles**\
+`The project aims to provide safe passage over Highway 101 for mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures.`\
+https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html
+
+**Federal Campaign Watchdog Hobbled as 2028 Race Looms**\
+`The Federal Election Commission, which has not met in 19 months, has a backlog of more than 300 cases. Dozens are likely to be dismissed altogether.`\
+https://www.nytimes.com/2026/12/02/us/politics/federal-election-commission-paralysis.html
+
+**It’s a Gridlock Alert Day. Will You Think Twice About Driving?**\
+`Today is the first of 12 such alert days this month. Experts disagree over whether the designation deters New Yorkers from getting in their cars.`\
+https://www.nytimes.com/2026/12/02/nyregion/gridlock-alert-days-nyc.html
+
+**Book Review: ‘The Man Who Broke Reality,’ by Philip Ball**\
+`A new biography of the Nobelist Niels Bohr captures both his radical contributions to quantum mechanics and his largely conventional life.`\
+https://www.nytimes.com/2026/12/02/books/review/the-man-who-broke-reality-philip-ball.html
+
+**For Sale: A 1769 Observatory Commissioned by King George III**\
+`Eager to view Venus’s orbit, the 18th-century royal had this astronomical observatory built for him. Now it is listed for $23 million, with permission to more than double the footprint.`\
+https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commissioned-by-king-george-iii.html
+
+**The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.**\
+`China’s imports of oil through the strait were higher than before the war. Oil flows to India and South Korea have also bounced back.`\
+https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html
+
+**Does Location-Tracking Hurt Relationships?**\
+`Do you share your location with friends or family? Does it strengthen your bonds or create problems?`\
+https://www.nytimes.com/2026/12/02/learning/does-location-tracking-hurt-relationships.html
+
+**A.I. Has a Terrorism Problem**\
+`The A.I. emergency we aren’t paying enough attention to.`\
+https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html
+
+**The Nazi Photo Album That Shocked the World and Inspired a Play**\
+`Two decades after its discovery, the infamous Höcker album — and the archivist who first studied it — are bringing a tale about history and complicity to Broadway.`\
+https://www.nytimes.com/2026/12/02/theater/nazi-photo-album-that-shocked-world-and-inspired-a-play.html
+
+**Ukraine Women Raped by Russian Soldiers Seek Justice**\
+`Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape. Then she set out to prove it.`\
+https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html
+
+**Fashion That Will Make You Look Like You’re Partying in Paris**\
+`A deep palette of plum, black and red adds intrigue to after-hours dresses, jackets and accessories.`\
+https://www.nytimes.com/2026/12/02/t-magazine/paris-france-party-fashion.html
+
+**The Secret to Harry Hamlin and Lisa Rinna’s Wonderful Life**\
+`The married actors talk about returning to Broadway for a stage adaptation of the Frank Capra classic and why their differences complement each other.`\
+https://www.nytimes.com/2026/12/02/theater/harry-hamlin-lisa-rinna-a-wonderful-life-broadway.html
+
+**A Guide to Holiday Movies Streaming This Season**\
+`From a Swedish sister swap to an all-star gospel blowout in New York City, here are 10 new festive films to stream.`\
+https://www.nytimes.com/2026/12/02/movies/christmas-movies-streaming.html
+
+**The World Has a Fertilizer Crisis. These Farmers Have a Solution.**\
+`A large-scale program in southern India has spared farmers from shortages of fertilizer by using locally available, natural ingredients.`\
+https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html
+
+**She Started Making Art in Middle Age. At 95, She’s Having Her Moment.**\
+`After decades of working in near obscurity, the Italian artist Isabella Ducrot is the subject of a major international retrospective that honors her uncompromising pursuit of beauty.`\
+https://www.nytimes.com/2026/12/02/arts/isabella-ducrot.html
+
+**Book Review: ‘Primeval and Other Times,’ by Olga Tokarczuk**\
+`“Primeval and Other Times,” an early novel by Olga Tokarczuk, is being reissued in a beguiling English translation.`\
+https://www.nytimes.com/2026/12/02/books/review/olga-tokarczuk-primeval-and-other-times.html
+
+**Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson**\
+`The action stars team up for the festive heist comedy “The Man With the Bag.” They discuss the joys and dietary challenges of playing Santa, as well as who is better at singing.`\
+https://www.nytimes.com/2026/12/02/movies/arnold-schwarzenegger-and-alan-ritchson-interview.html
+
+**Word of the Day: dirigible**\
+`This word has appeared in three articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/02/learning/word-of-the-day-dirigible.html
+
+**A New Niche in Romance Publishing: Humans Attracted to Inanimate Objects**\
+`An increasingly popular niche in romance publishing finds human beings attracted to once-inanimate objects.`\
+https://www.nytimes.com/2026/12/02/books/review/sentient-object-romance-chuck-tingle.html
+
+**6 Travel Destinations Where It’s Always Pickleball Season**\
+`Resorts, parks and even a sleep-away-camp-style retreat offer players indoor and outdoor courts, dining options and other amenities, whatever the weather.`\
+https://www.nytimes.com/2026/12/02/travel/pickleball-courts-resorts-parks.html
+
 **Junot Díaz: Still Searching for the Year I Was Born**\
 `So much was missing from the front page on my first day.`\
 https://www.nytimes.com/2026/12/02/opinion/junot-diaz-nyt-175.html
@@ -37,160 +193,4 @@ https://www.nytimes.com/2026/12/02/crosswords/spelling-bee-forum.html
 **A Gift Rug With Trump’s Face on It Floored Jimmy Kimmel**\
 `Kimmel said the personalized gift from the president of Azerbaijan showed he “has obviously been paying attention to how to get Trump to play nice.”`\
 https://www.nytimes.com/2026/12/02/arts/television/jimmy-kimmel-trump-gift-rug.html
-
-**What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?**\
-`The state of Victoria had been a leftist stronghold for decades. Voters’ distrust in major parties, fueled by cost-of-living pressures, delivered a tectonic shift.`\
-https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html
-
-**Bukele Has Outgrown El Salvador**\
-`El Salvador’s leader is expanding his reach.`\
-https://www.nytimes.com/2026/12/02/opinion/bukele-haiti-gangs-el-salvador.html
-
-**The Indiana Trucker Documenting Life as a Wife Under the Taliban**\
-`Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?`\
-https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html
-
-**Warren Buffett, Billionaire Investor and Philanthropist, Dies at 96**\
-`One of the world’s richest men, Warren Buffett earned widespread admiration for his financial wisdom and generous philanthropy.`\
-https://www.nytimes.com/video/us/100000011319677/warren-buffett-dead.html
-
-**As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets**\
-`With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.`\
-https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html
-
-**Quote of the Day: He Survived Prison in Syria, but Scars Hold Him Captive**\
-`Quotation of the Day for Wednesday. December 2, 2026.`\
-https://www.nytimes.com/2026/12/02/pageoneplus/quote-of-the-day-he-survived-prison-in-syria-but-scars-hold-him-captive.html
-
-**Commission Pushes to Create a National Museum on Asian American History**\
-`There’s pressure on Congress to create an Asian American and Pacific Islander museum. But Trump officials are not fans of the Smithsonian’s presentation of history.`\
-https://www.nytimes.com/2026/12/02/us/politics/smithsonian-asian-american-pacific-islander-museum.html
-
-**On This Day, Dec. 2: In 1954, Senate Voted to Censure Sen. McCarthy**\
-`The vote was 67 to 22 to condemn Senator Joseph R. McCarthy, Republican of Wisconsin, for conduct that brought the Senate into “dishonor and disrepute.”`\
-https://www.nytimes.com/2026/12/02/learning/from-the-front-page-the-senate-votes-to-censure-mccarthy-on-dec-2-1954.html
-
-**Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires**\
-`In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.`\
-https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html
-
-**In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain**\
-`Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.`\
-https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html
-
-**NYT Crossword Answers for Dec. 2, 2026**\
-`Vasu Seralathan’s crossword is not what it seems at first blush.`\
-https://www.nytimes.com/2026/12/01/crosswords/daily-puzzle-2026-12-02.html
-
-**People and Pets Are Rescued From Floods as Rain Drenches Southern California**\
-`Multiple people and pets were rescued from rushing waters in Southern California on Tuesday, as a powerful storm lashed the region.`\
-https://www.nytimes.com/video/weather/100000011318216/california-storm-la-floods-rescues.html
-
-**Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack**\
-`A man, an immigrant from China, suffered severe head injuries in the assault in Brooklyn. His cousin said he was in a coma on life support. “He never woke up,” he said.`\
-https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html
-
-**OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion**\
-`A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.`\
-https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html
-
-**Michael Caine Made Every Movie His Own, With ‘Dark Knight,’ ‘Get Carter’ and More**\
-`He knew how to act for the camera, including when and how to hold back, whether the role was a protective butler or a coldblooded killer.`\
-https://www.nytimes.com/2026/12/01/movies/michael-caine-acting-batman-begins-get-carter.html
-
-**Tennessee Will Move Christa Pike From Infirmary Isolation, Lawyers Say**\
-`Lawyers for Ms. Pike, who survived a botched execution for a 1995 murder, said her isolation violated an agreement to allow her interaction with other inmates.`\
-https://www.nytimes.com/2026/12/01/us/christa-pike-tennessee-execution.html
-
-**LA Rain Gives Tourists a Soggy View at Iconic Spots**\
-`The Hollywood Walk of Fame is all but empty. It’s slushy on the Santa Monica Pier. It was not a great day to visit Los Angeles.`\
-https://www.nytimes.com/2026/12/01/weather/los-angeles-tourist-spots-rain.html
-
-**In Praise of Michael Caine’s Sharp Style**\
-`Like his work onscreen, his sartorial style was sharp and seemingly effortless.`\
-https://www.nytimes.com/2026/12/01/style/michael-caine-style-fashion.html
-
-**Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders**\
-`Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.`\
-https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html
-
-**Michael Caine: A Life in Pictures**\
-`Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.`\
-https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html
-
-**Warren Buffett Wanted Most People Investing in Index Funds**\
-`Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn’t mean he wanted you to try to do the same thing.`\
-https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html
-
-**Trump Removes Longtime Sanctions on Azerbaijan**\
-`Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.`\
-https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html
-
-**Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.**\
-`Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.`\
-https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html
-
-**How Every House Member Voted on the Energy Permitting Bill**\
-`The House passed a sweeping bill to overhaul federal permitting reforms and make it easier to build big projects in the United States.`\
-https://www.nytimes.com/interactive/2026/12/01/us/house-permitting-reform.html
-
-**Airport Names Keep Getting Bumped Over Politics, Prestige and the Past**\
-`California’s fifth-busiest airport will no longer be named after John Wayne, whose 1971 comments condoning white supremacy contributed to the change. It’s the latest U.S. airport to become a political flashpoint.`\
-https://www.nytimes.com/2026/12/01/us/airport-name-changes-john-wayne-california.html
-
-**Video Shows Officer Dragging Man From California Market During Raid**\
-`Video captured a masked federal officer dragging a worker out of a California grocery store on Sunday. The officer sprayed people inside the store who tried to prevent the arrest.`\
-https://www.nytimes.com/video/us/politics/100000011319136/video-shows-officer-dragging-man-from-california-market-during-raid.html
-
-**Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100**\
-`A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.`\
-https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html
-
-**Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96**\
-`One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.`\
-https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html
-
-**House Passes Another Epstein Files Bill, Defying G.O.P. Leaders**\
-`It was the second time that rank-and-file Republicans joined Democrats to force action on a measure to compel the Justice Department to release files related to its inquiry into Jeffrey Epstein.`\
-https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html
-
-**Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care**\
-`JD Vance’s speech in Alabama came as he was navigating precarious political terrain after the midterm elections, and weighing whether to run for president.`\
-https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html
-
-**Texas Sheriffs Face Deadline to Sign Agreements With ICE**\
-`At least 215 counties in the state have joined a federal program that lets deputies enforce immigration law.`\
-https://www.nytimes.com/2026/12/01/us/texas-sheriffs-ice-immigration-deadline.html
-
-**House Passes BAAJA Permitting Bill, Sending to Trump to Sign**\
-`The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying. President Trump is expected to sign it.`\
-https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html
-
-**Timeline of the Fight Over a Landmark Church’s Demolition**\
-`Celebrities fought to save West Park Presbyterian Church, a New York City landmark, but the congregation has long argued it cannot afford to restore the dilapidated 140-year-old structure.`\
-https://www.nytimes.com/2026/12/01/nyregion/west-park-church-landmark-timeline.html
-
-**Mamdani’s Plan for New York City’s Streets: 5 Takeaways**\
-`Mayor Zohran Mamdani released a sweeping plan to make the city’s streets safer for pedestrians and cyclists. It could take at least a decade to accomplish.`\
-https://www.nytimes.com/2026/12/01/nyregion/mamdani-nyc-street-safety-plan.html
-
-**Democrats Overwhelmingly Back Schumer as Leader**\
-`Also, an Israeli government without Netanyahu is taking shape. Here’s the latest at the end of Tuesday.`\
-https://www.nytimes.com/2026/12/01/briefing/democrats-elect-schumer-california-rain.html
-
-**Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.**\
-`A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.`\
-https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html
-
-**Two Marathoners Recently Died From This Rare Muscle Condition. What Causes It?**\
-`The runners developed rhabdomyolysis, which can be brought on by intense exercise.`\
-https://www.nytimes.com/2026/12/01/well/move/rhabdomyolysis-runners-causes.html
-
-**Michael Caine, Two-Time Oscar-Winning Actor, Dies at 93**\
-`The British actor Michael Caine, best known for playing a wide range of characters in films such as “Alfie,” “Hannah and Her Sisters” and the “Batman” movies, has died at age 93.`\
-https://www.nytimes.com/video/obituaries/100000011318563/michael-caine-dead.html
-
-**Fires Damage 2 Mosques in South Texas, Prompting Investigations**\
-`The authorities said they were examining fires at both religious buildings, which are 17 miles apart in Edinburg and Weslaco. Anti-Muslim rhetoric surged in Texas during midterm election campaigns.`\
-https://www.nytimes.com/2026/12/01/us/texas-weslaco-edinburg-mosque-fires.html
 

@@ -1,3 +1,15 @@
+**Junot Díaz: Still Searching for the Year I Was Born**\
+`So much was missing from the front page on my first day.`\
+https://www.nytimes.com/2026/12/02/opinion/junot-diaz-nyt-175.html
+
+**She Was Expected to Die as a Toddler. She’s 13 Now.**\
+`Emma Larson was diagnosed with spinal muscular atrophy as a baby. A new drug came in time to save her life, but not early enough for her to be unaffected by the disease.`\
+https://www.nytimes.com/2026/12/02/well/spinraza-sma-spinal-muscular-atrophy.html
+
+**In Search of Colorado’s Arborglyphs, History Hidden in the Aspens**\
+`Century-old markings from shepherds in the San Juan Mountains in Colorado are fading. It’s a race and a treasure hunt to find them before they’re gone.`\
+https://www.nytimes.com/2026/12/02/style/colorado-aspen-arborglyph-trees.html
+
 **A.I. Has a Terrorism Problem**\
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/video/opinion/100000011295740/ai-has-a-terrorism-problem.html
