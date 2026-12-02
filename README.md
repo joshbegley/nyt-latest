@@ -178,15 +178,15 @@ https://www.nytimes.com/2026/12/01/nyregion/juvenile-center-investigation-omari-
 `How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know.`\
 https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html
 
-**Lutnick Refuses to Testify Before Senate Committee Investigating Nvidia**\
-`The commerce secretary was supposed to appear before lawmakers about chip sales to China.`\
+**White House Confirms Lutnick Will Testify, Reversing Earlier Refusal**\
+`The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.`\
 https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
 
 **GTA VI Sounds Like ’80s Mischief**\
 `The track that opens “Grand Theft Auto VI” is a soulful ’80s production by the French electronic duo Justice, featuring the crooning voice of Michael McDonald. Our critic Jon Caramanica discusses how the song, “Starting From Zero” — as well as the game’s greater soundtrack — channels the energy of four decades ago to signal modern mischief.`\
 https://www.nytimes.com/video/podcasts/100000011318814/gta-vi-sounds-like-80s-mischief.html
 
-**Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
-`Ventura County was hard hit by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
+**Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Mud Debris**\
+`Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 

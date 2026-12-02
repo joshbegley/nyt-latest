@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 2, 2026**\
+`Vasu Seralathan’s crossword is not what it seems at first blush.`\
+https://www.nytimes.com/2026/12/01/crosswords/daily-puzzle-2026-12-02.html
+
 **People and Pets Are Rescued From Floods as Rain Drenches Southern California**\
 `Multiple people and pets were rescued from rushing waters in Southern California on Tuesday, as a powerful storm lashed the region.`\
 https://www.nytimes.com/video/weather/100000011318216/california-storm-la-floods-rescues.html
