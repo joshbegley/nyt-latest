@@ -1,3 +1,7 @@
+**Warren Buffett Wanted Most People Investing in Index Funds**\
+`Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn’t mean he wanted you to try to do the same thing.`\
+https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html
+
 **Trump Removes Longtime Sanctions on Azerbaijan**\
 `Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.`\
 https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
 **French ISIS Propagandist Sentenced to 16 Years in Prison**\
 `Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.`\
 https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html
-
-**Immigration Judge Says She Was Fired Over Photograph With Joan Baez**\
-`Federal officials say the judge, Victoria Levin, allowed celebrity to cloud her judgment. She has filed a lawsuit claiming that her First Amendment rights were violated.`\
-https://www.nytimes.com/2026/12/01/us/politics/immigration-judge-joan-baez-retaliation.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
