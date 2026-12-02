@@ -1,3 +1,7 @@
+**Tennessee Will Move Christa Pike From Infirmary Isolation, Lawyers Say**\
+`Lawyers for Ms. Pike, who survived a botched execution for a 1995 murder, said her isolation violated an agreement to allow her interaction with other inmates.`\
+https://www.nytimes.com/2026/12/01/us/christa-pike-tennessee-execution.html
+
 **LA Rain Gives Tourists a Soggy View at Iconic Spots**\
 `The Hollywood Walk of Fame is all but empty. It’s slushy on the Santa Monica Pier. It was not a great day to visit Los Angeles.`\
 https://www.nytimes.com/2026/12/01/weather/los-angeles-tourist-spots-rain.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.h
 **Since ‘Batman Begins,’ Michael Caine Was Christopher Nolan’s Go-To Guy**\
 `He took the role of Alfred in “Batman Begins” and appeared in seven more films by the director.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html
-
-**Jensen Huang’s Return Won’t Solve China’s A.I. Problems**\
-`Nvidia’s chief may be back, but new U.S. chip restrictions put China’s goal of A.I. supremacy further out of reach.`\
-https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
