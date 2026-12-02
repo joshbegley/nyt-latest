@@ -1,3 +1,15 @@
+**U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds**\
+`The shift, though small, could have profound implications for the country’s self-image, economy and global standing if sustained in the years ahead.`\
+https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html
+
+**Tiny Love Stories: ‘He Kissed Me Under the Clock’**\
+`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
+https://www.nytimes.com/2026/12/02/style/tiny-modern-love-stories-he-kissed-me-under-the-clock.html
+
+**Officer and 2 Children Killed in New Jersey Shootings**\
+`The slain officer, Evan Sands, of the Barnegat Police Department in New Jersey was shot while trying to stop a car linked to a man suspected of shooting four people.`\
+https://www.nytimes.com/2026/12/02/nyregion/new-jersey-shootings-officer.html
+
 **California Judge Likely to Rule Against Tesla in Racism Case**\
 `A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.`\
 https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html
