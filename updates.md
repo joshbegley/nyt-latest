@@ -1,3 +1,19 @@
+**As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets**\
+`With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.`\
+https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html
+
+**Quote of the Day: He Survived Prison in Syria, but Scars Hold Him Captive**\
+`Quotation of the Day for Wednesday. December 2, 2026.`\
+https://www.nytimes.com/2026/12/02/pageoneplus/quote-of-the-day-he-survived-prison-in-syria-but-scars-hold-him-captive.html
+
+**Commission Pushes to Create a National Museum on Asian American History**\
+`There’s pressure on Congress to create an Asian American and Pacific Islander museum. But Trump officials are not fans of the Smithsonian’s presentation of history.`\
+https://www.nytimes.com/2026/12/02/us/politics/smithsonian-asian-american-pacific-islander-museum.html
+
+**On This Day, Dec. 2: In 1954, Senate Voted to Censure Sen. McCarthy**\
+`The vote was 67 to 22 to condemn Senator Joseph R. McCarthy, Republican of Wisconsin, for conduct that brought the Senate into “dishonor and disrepute.”`\
+https://www.nytimes.com/2026/12/02/learning/from-the-front-page-the-senate-votes-to-censure-mccarthy-on-dec-2-1954.html
+
 **Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires**\
 `In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.`\
 https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html

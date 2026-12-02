@@ -1,3 +1,19 @@
+**As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets**\
+`With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.`\
+https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html
+
+**Quote of the Day: He Survived Prison in Syria, but Scars Hold Him Captive**\
+`Quotation of the Day for Wednesday. December 2, 2026.`\
+https://www.nytimes.com/2026/12/02/pageoneplus/quote-of-the-day-he-survived-prison-in-syria-but-scars-hold-him-captive.html
+
+**Commission Pushes to Create a National Museum on Asian American History**\
+`There’s pressure on Congress to create an Asian American and Pacific Islander museum. But Trump officials are not fans of the Smithsonian’s presentation of history.`\
+https://www.nytimes.com/2026/12/02/us/politics/smithsonian-asian-american-pacific-islander-museum.html
+
+**On This Day, Dec. 2: In 1954, Senate Voted to Censure Sen. McCarthy**\
+`The vote was 67 to 22 to condemn Senator Joseph R. McCarthy, Republican of Wisconsin, for conduct that brought the Senate into “dishonor and disrepute.”`\
+https://www.nytimes.com/2026/12/02/learning/from-the-front-page-the-senate-votes-to-censure-mccarthy-on-dec-2-1954.html
+
 **Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires**\
 `In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.`\
 https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html
@@ -169,22 +185,6 @@ https://www.nytimes.com/2026/12/01/arts/design/carolyn-roehm-dead.html
 **Media Literacy Lesson Plan: Grand Theft Auto VI**\
 `Are you playing? What do you think? How might these Times analyses of the game’s cultural significance connect to — or push — your thinking?`\
 https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-grand-theft-auto-vi.html
-
-**NYC Inspectors Stop Work at Dozens of Sites Tied to Brooklyn Building Collapse**\
-`The Buildings Department found numerous violations at construction projects across the city, but did not identify any urgent danger to the public, officials said.`\
-https://www.nytimes.com/2026/12/01/nyregion/nyc-inspectors-stop-work-building-collapse.html
-
-**The Bukeleization of the Americas**\
-`Why is the president of El Salvador one of the most popular leaders in the Western Hemisphere?`\
-https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html
-
-**NYC Juvenile Jails Under Investigation After 15-Year-Old’s Death**\
-`Attorney General Letitia James said the inquiry would focus on the detention and health care systems at the city’s two youth jails. Omari Harrell died Saturday at the Brooklyn facility.`\
-https://www.nytimes.com/2026/12/01/nyregion/juvenile-center-investigation-omari-harrell.html
-
-**How Nvidia’s A.I. Chips Were Smuggled Into China**\
-`How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know.`\
-https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html
 
 **Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
