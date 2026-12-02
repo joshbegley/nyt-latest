@@ -1,8 +1,20 @@
+**Russian Strikes, Including on Opera House, Kill Civilians in Kyiv**\
+`Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.`\
+https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html
+
+**Where Chinese A.I. Goes From Here**\
+`As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.`\
+https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html
+
+**Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis**\
+`Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.`\
+https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html
+
 **Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates**\
 `American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.`\
 https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
 
-**E.P.A. Limits States’ Ability to Block Pipelines**\
+**E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act**\
 `The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.`\
 https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
 
@@ -177,10 +189,6 @@ https://www.nytimes.com/2026/12/02/movies/nick-reiner-killings-psychiatrist.html
 **How Many AR-15s Are There in the U.S.?**\
 `The estimated number is central to a Supreme Court case and it varies by millions.`\
 https://www.nytimes.com/2026/12/02/us/politics/ar-15-gun-supply-use.html
-
-**Ian McKellen Brings Stardust and Self-Reflection to a ‘Lear’ of His Own**\
-`Mixing scenes from Shakespeare’s tragedy with personal reminiscences, the 87-year-old actor commands an intimate, experimental production.`\
-https://www.nytimes.com/2026/12/02/theater/ian-mckellen-lear-yard-theatre-london.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\

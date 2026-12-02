@@ -1,3 +1,11 @@
+**Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates**\
+`American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.`\
+https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
+
+**Epstein Files Bill Heads to Trump After Clearing Congress**\
+`Legislation to enforce a transparency law enacted last year after resistance from the Trump administration sailed through both chambers this week after Republicans defied their leaders to force it to the floor.`\
+https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html
+
 **E.P.A. Limits States’ Ability to Block Pipelines**\
 `The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.`\
 https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
