@@ -1,3 +1,11 @@
+**Why Is Cell Service in the Subway So Bad?**\
+`Nearly two decades after transit officials signed a deal to bring internet and phone service to the New York City subway, dead zones abound, and many riders have complained of slower speeds.`\
+https://www.nytimes.com/2026/12/02/nyregion/nyc-subway-internet-wifi-cell-service.html
+
+**NYT Spelling Bee Answers for December 2, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/02/crosswords/spelling-bee-forum.html
+
 **A Gift Rug With Trump’s Face on It Floored Jimmy Kimmel**\
 `Kimmel said the personalized gift from the president of Azerbaijan showed he “has obviously been paying attention to how to get Trump to play nice.”`\
 https://www.nytimes.com/2026/12/02/arts/television/jimmy-kimmel-trump-gift-rug.html
@@ -182,11 +190,7 @@ https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigat
 `The former Vanity Fair editor sold her two-year-old newsletter to the media company for an undisclosed sum. “It was enough to get my attention,” she said in an interview.`\
 https://www.nytimes.com/2026/12/01/business/media/puck-tina-brown-fresh-hell-newsletter.html
 
-**Trump and His Team Have Sided With the Enemy**\
-`The U.S. has supported unsavory leaders in the past, but the sycophancy directed at Vladimir Putin is unique.`\
-https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html
-
-**Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
+**Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 
