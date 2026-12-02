@@ -1,3 +1,7 @@
+**Actually Helpful Career Advice**\
+`My colleague Jodi Kantor has some tips for you.`\
+https://www.nytimes.com/2026/12/02/briefing/actually-helpful-career-advice.html
+
 **Old and Deadly Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court Case**\
 `The justices may look to old bans on especially dangerous weapons in assessing the constitutionality of laws prohibiting AR-15s.`\
 https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html
@@ -130,13 +134,13 @@ https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruptio
 `Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
 https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
 
-**Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors**\
-`Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
-https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
-
 **This Should Be Task 1 for Schumer**\
 `It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
 https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
+
+**Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors**\
+`Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
+https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
 
 **How The New York Times Covers Supreme Court Arguments**\
 `A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.`\
@@ -169,8 +173,4 @@ https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html
 **Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift**\
 `In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.`\
 https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html
-
-**Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles**\
-`A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.`\
-https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html
 

@@ -1,3 +1,7 @@
+**Actually Helpful Career Advice**\
+`My colleague Jodi Kantor has some tips for you.`\
+https://www.nytimes.com/2026/12/02/briefing/actually-helpful-career-advice.html
+
 **Old and Deadly Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court Case**\
 `The justices may look to old bans on especially dangerous weapons in assessing the constitutionality of laws prohibiting AR-15s.`\
 https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html
