@@ -1,3 +1,7 @@
+**OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion**\
+`A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.`\
+https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html
+
 **Michael Caine Made Every Movie His Own, With ‘Dark Knight,’ ‘Get Carter’ and More**\
 `He knew how to act for the camera, including when and how to hold back, whether the role was a protective butler or a coldblooded killer.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-acting-batman-begins-get-carter.html

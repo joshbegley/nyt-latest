@@ -1,3 +1,7 @@
+**OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion**\
+`A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.`\
+https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html
+
 **Michael Caine Made Every Movie His Own, With ‘Dark Knight,’ ‘Get Carter’ and More**\
 `He knew how to act for the camera, including when and how to hold back, whether the role was a protective butler or a coldblooded killer.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-acting-batman-begins-get-carter.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/arts/design/bennett-college-harriet-tubman-pa
 **Kennedy Appoints Former Adviser as Acting F.D.A. Commissioner**\
 `The new acting commissioner of the F.D.A., Dr. Sara Brenner, was previously a senior adviser to Health Secretary Robert F. Kennedy Jr. She is also a devotee of his Make America Healthy Again agenda.`\
 https://www.nytimes.com/video/us/politics/100000011318149/washington-dc-fda-brenner-rfk-trump.html
-
-**Playing the Inside Game, Schumer Returns as Majority Leader**\
-`The veteran of almost 50 years in Congress held off a challenge as his colleagues took a look and voted their own interests, not the demands of activist groups.`\
-https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
