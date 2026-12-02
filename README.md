@@ -1,3 +1,7 @@
+**California Judge Likely to Rule Against Tesla in Racism Case**\
+`A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.`\
+https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html
+
 **Ford Recalls 700,000 Vehicles for a Serious Safety Defect**\
 `A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.`\
 https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
@@ -169,8 +173,4 @@ https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html
 **Life Inside Russia and Ukraine’s ‘Kill Zone’**\
 `All along the 750-mile front line in Ukraine, armies of drones watch, hunt and strike anything that dares to move.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-daily/russia-ukraine-kill-zone-drones.html
-
-**The Supreme Court Battle Over ‘America’s Rifle,’ and Lawmakers Slam Jensen Huang as ‘Naïve’**\
-`Plus, the “Oracle of Omaha” dies at 96.`\
-https://www.nytimes.com/2026/12/02/podcasts/the-headlines/the-supreme-court-rifle-jensen-huang.html
 
