@@ -174,13 +174,13 @@ https://www.nytimes.com/2026/12/02/learning/does-location-tracking-hurt-relation
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html
 
-**The Nazi Photo Album That Shocked the World and Inspired a Play**\
-`Two decades after its discovery, the infamous Höcker album — and the archivist who first studied it — are bringing a tale about history and complicity to Broadway.`\
-https://www.nytimes.com/2026/12/02/theater/nazi-photo-album-that-shocked-world-and-inspired-a-play.html
-
 **Ukraine Women Raped by Russian Soldiers Seek Justice**\
 `Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.`\
 https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html
+
+**The Nazi Photo Album That Shocked the World and Inspired a Play**\
+`Two decades after its discovery, the infamous Höcker album — and the archivist who first studied it — are bringing a tale about history and complicity to Broadway.`\
+https://www.nytimes.com/2026/12/02/theater/nazi-photo-album-that-shocked-world-and-inspired-a-play.html
 
 **Fashion That Will Make You Look Like You’re Partying in Paris**\
 `A deep palette of plum, black and red adds intrigue to after-hours dresses, jackets and accessories.`\

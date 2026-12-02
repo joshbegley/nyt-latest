@@ -1,3 +1,7 @@
+**At a Lunch With Warren Buffett, Lessons about Index Funds**\
+`As a student of value investing at Columbia University, our columnist picked up some wisdom from the Oracle of Omaha.`\
+https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html
+
 **Here’s What Happened to the Semiautomatic Weapons Ban**\
 `From 1994 to 2004, a federal law banned the manufacturing, sale and possession of certain types of semiautomatic rifles.`\
 https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html
@@ -114,13 +118,13 @@ https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordabili
 `Nvidia is only the latest of President Trump’s arguably impeachable offenses.`\
 https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html
 
-**Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles**\
-`A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.`\
-https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html
-
 **Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift**\
 `In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.`\
 https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html
+
+**Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles**\
+`A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.`\
+https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html
 
 **Every Nation Has ‘Buried Giants’**\
 `Can the truth rip a society apart? On “The Ezra Klein Show,” Kazuo Ishiguro explores the tension between peace and historical memory, drawing on his novel “The Buried Giant.”`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/02/t-magazine/paris-france-party-fashion.html
 **The Secret to Harry Hamlin and Lisa Rinna’s Wonderful Life**\
 `The married actors talk about returning to Broadway for a stage adaptation of the Frank Capra classic and why their differences complement each other.`\
 https://www.nytimes.com/2026/12/02/theater/harry-hamlin-lisa-rinna-a-wonderful-life-broadway.html
-
-**A Guide to Holiday Movies Streaming This Season**\
-`From a Swedish sister swap to an all-star gospel blowout in New York City, here are 10 new festive films to stream.`\
-https://www.nytimes.com/2026/12/02/movies/christmas-movies-streaming.html
 
