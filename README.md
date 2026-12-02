@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: A.I. Data Centers and the Cost of Computing**\
+`How much power is needed to run the facilities that support the artificial intelligence industry? And what are the implications of requiring so much energy to train A.I. technologies?`\
+https://www.nytimes.com/2026/12/02/learning/15-minute-lesson-plan-ai-data-centers-and-the-cost-of-computing.html
+
 **Why Is Cell Service in the Subway So Bad?**\
 `Nearly two decades after transit officials signed a deal to bring internet and phone service to the New York City subway, dead zones abound, and many riders have complained of slower speeds.`\
 https://www.nytimes.com/2026/12/02/nyregion/nyc-subway-internet-wifi-cell-service.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/quiz/2026/12/01/movies/michael-caine-quiz.html
 **Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa**\
 `Democrats are seeing an inquiry into why the Army rejected a cleaner alternative to detonating 10,000 pounds of degraded munitions at an Iowa factory.`\
 https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html
-
-**Puck Buys Tina Brown’s Fresh Hell Newsletter**\
-`The former Vanity Fair editor sold her two-year-old newsletter to the media company for an undisclosed sum. “It was enough to get my attention,” she said in an interview.`\
-https://www.nytimes.com/2026/12/01/business/media/puck-tina-brown-fresh-hell-newsletter.html
 
 **Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
