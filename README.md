@@ -1,3 +1,11 @@
+**What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More**\
+`From ketchup to batteries to insurance, Berkshire Hathaway, Mr. Buffett’s firm, invested in or took over dozens of companies.`\
+https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html
+
+**Democrats Cool to Shutdown Fight Over Defunding the Iran War**\
+`While the party is united around ending the conflict, many Democratic senators appear reluctant to force a government shutdown over a proposal to cut off war funds.`\
+https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html
+
 **The U.A.E. Quits Group Aiming to End Sudan’s War**\
 `The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.`\
 https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/2026/12/02/us/politics/a-gun-ban-stemming-from-the-sandy
 **Old Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court AR-15 Case**\
 `The justices may look to old bans on especially dangerous weapons in assessing the constitutionality of laws prohibiting AR-15s.`\
 https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html
-
-**Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends**\
-`Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epstein.`\
-https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html
-
-**After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom**\
-`The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies.`\
-https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\

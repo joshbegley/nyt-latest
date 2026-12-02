@@ -1,3 +1,7 @@
+**The U.A.E. Quits Group Aiming to End Sudan’s War**\
+`The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.`\
+https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html
+
 **The Good List: 6 Things to Add Joy to Your Day**\
 `Remember to breathe, home as time capsule and shopping music.`\
 https://www.nytimes.com/2026/12/02/briefing/02-the-good-list-downstate-breathing.html
@@ -111,7 +115,7 @@ https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
 https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html
 
 **Encore Episode: What Warren Buffett Understood About Capitalism**\
-`The most successful investor in history is retiring. This is a look back at his career.`\
+`This is a look back at the career of the most successful investor in history.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html
 
 **The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary**\
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html
 **After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom**\
 `The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies.`\
 https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html
-
-**Majority of Americans Favor Banning AR-15-Style Weapons**\
-`Recent polling shows most Americans want stricter gun laws. The Supreme Court will hear arguments on local and state bans on military-style guns.`\
-https://www.nytimes.com/2026/12/02/us/politics/ar-15-popularity-polls.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\

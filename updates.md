@@ -1,3 +1,11 @@
+**The U.A.E. Quits Group Aiming to End Sudan’s War**\
+`The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.`\
+https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html
+
+**Encore Episode: What Warren Buffett Understood About Capitalism**\
+`This is a look back at the career of the most successful investor in history.`\
+https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html
+
 **The Good List: 6 Things to Add Joy to Your Day**\
 `Remember to breathe, home as time capsule and shopping music.`\
 https://www.nytimes.com/2026/12/02/briefing/02-the-good-list-downstate-breathing.html
