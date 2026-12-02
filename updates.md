@@ -1,3 +1,7 @@
+**Michael Caine Was the Most Impersonated Voice in the Business**\
+`The British actor had a voice everyone loved to imitate — including Caine himself.`\
+https://www.nytimes.com/2026/12/02/movies/michael-caine-impressions.html
+
 **Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson**\
 `The action stars team up for the festive heist comedy “The Man With the Bag.” They discuss the joys and dietary challenges of playing Santa, as well as who is better at singing.`\
 https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html
