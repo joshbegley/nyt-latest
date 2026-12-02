@@ -1,3 +1,7 @@
+**Hezbollah Supporters Protest Lebanon’s Efforts to Disarm Group**\
+`Supporters of Hezbollah, the Iran-backed militant group, blocked roads and clashed with the police after Lebanon’s cabinet voted to refer an explosives smuggling case to court.`\
+https://www.nytimes.com/video/world/middleeast/100000011320247/hezbollah-lebanon-protest-government.html
+
 **My Wife Died of Cancer. What Should I Do With the Money We Raised for Her Treatment?**\
 `One donor wrote to ask for an accounting of the money now that there would be no more trips.`\
 https://www.nytimes.com/2026/12/02/magazine/wife-cancer-death-fundraising-ethics.html
