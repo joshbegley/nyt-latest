@@ -1,3 +1,11 @@
+**Adrienne Kennedy Has Died. Her Fierce Plays Challenged Audiences.**\
+`Her experimental works carried political overtones and explored issues related to being Black in general and a Black woman in particular. She was 95.`\
+https://www.nytimes.com/2026/12/02/theater/adrienne-kennedy-dead.html
+
+**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
+`In this episode of “The Call,” Natalie Kitroeff calls tech reporter Tripp Mickle at the Nvidia GTC conference in Washington, D.C., where Jensen Huang made a surprise appearance between two days of congressional questioning.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011321722/jensen-huang-makes-surprise-appearance-at-nvidia-conference.html
+
 **Who Cares About Distant Atrocities?**\
 `The Trump administration seems indifferent to mass murder and mass rape in Sudan, now the world’s worst humanitarian crisis.`\
 https://www.nytimes.com/2026/12/02/opinion/sudan-uae-trump.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/video/the-athletic/100000011320713/mlbs-lockout-has-star
 **Hezbollah Supporters Protest Lebanon’s Efforts to Disarm Group**\
 `Supporters of Hezbollah, the Iran-backed militant group, blocked roads and clashed with the police after Lebanon’s cabinet voted to refer an explosives smuggling case to court.`\
 https://www.nytimes.com/video/world/middleeast/100000011320247/hezbollah-lebanon-protest-government.html
-
-**My Wife Died of Cancer. What Should I Do With the Money We Raised for Her Treatment?**\
-`One donor wrote to ask for an accounting of the money now that there would be no more trips.`\
-https://www.nytimes.com/2026/12/02/magazine/wife-cancer-death-fundraising-ethics.html
-
-**Independent Scientists Find No Lead Contamination After Iowa Army Blast**\
-`The findings support earlier E.P.A. claims that the explosion didn’t launch a toxic plume of lead dust downwind over homes and farms, as the Army had initially warned.`\
-https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\

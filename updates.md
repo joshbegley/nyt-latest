@@ -1,3 +1,19 @@
+**Who Cares About Distant Atrocities?**\
+`The Trump administration seems indifferent to mass murder and mass rape in Sudan, now the world’s worst humanitarian crisis.`\
+https://www.nytimes.com/2026/12/02/opinion/sudan-uae-trump.html
+
+**Old-Fashioned Turf War May Decide New York Senate Leadership Battle**\
+`Two candidates to replace Andrea Stewart-Cousins, the Senate majority leader who died last week, are from the Bronx, raising concerns about concentrating too much legislative power in the borough.`\
+https://www.nytimes.com/2026/12/02/nyregion/senate-bronx-brooklyn-stewart-cousins.html
+
+**College Student Makes Thousands of Dollars off ‘Parke’ Sweatshirt Parody**\
+`David Kim, a senior at the University of Georgia, designed sweatshirts with his name on them after noticing students wearing sweatshirts with “Parke” across their chests. To his surprise, his design went viral.`\
+https://www.nytimes.com/video/style/100000011318758/david-kim-parke-sweatshirt.html
+
+**Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis**\
+`Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.`\
+https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html
+
 **Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move**\
 `American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.`\
 https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
