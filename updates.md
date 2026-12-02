@@ -1,3 +1,7 @@
+**Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack**\
+`A man, an immigrant from China, suffered severe head injuries in the assault in Brooklyn. His cousin said he was in a coma on life support. “He never woke up,” he said.`\
+https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html
+
 **Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding

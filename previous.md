@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/01/crosswords/daily-puzzle-2026-12-02.html
 https://www.nytimes.com/video/weather/100000011318216/california-storm-la-floods-rescues.html
 
 **Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack**\
-`A man suffered severe head injuries and was in critical condition following the assault in Brooklyn on the night before Thanksgiving.`\
+`A man, an immigrant from China, suffered severe head injuries in the assault in Brooklyn. His cousin said he was in a coma on life support. “He never woke up,” he said.`\
 https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html
 
 **OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion**\
