@@ -1,3 +1,7 @@
+**Warren Buffett Wanted Most People Investing in Index Funds**\
+`Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn’t mean he wanted you to try to do the same thing.`\
+https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html
+
 **Trump Removes Longtime Sanctions on Azerbaijan**\
 `Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.`\
 https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html
