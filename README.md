@@ -55,7 +55,7 @@ https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html
 https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html
 
 **California Storm’s Rain Totals Set Records in Los Angeles and Beyond**\
-`Many areas set records for the most rainfall on the first day of December. Clearer skies were forecast for Wednesday as the storm moved east and weakened.`\
+`Clearer skies were forecast for Wednesday as the storm moved east and weakened.`\
 https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html
 
 **Swiss 1930s Building Is Lifted and Relocated in Six Hours**\
