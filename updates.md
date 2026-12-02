@@ -1,3 +1,7 @@
+**A Gift Rug With Trump’s Face on It Floored Jimmy Kimmel**\
+`Kimmel said the personalized gift from the president of Azerbaijan showed he “has obviously been paying attention to how to get Trump to play nice.”`\
+https://www.nytimes.com/2026/12/02/arts/television/jimmy-kimmel-trump-gift-rug.html
+
 **What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?**\
 `The state of Victoria had been a leftist stronghold for decades. Voters’ distrust in major parties, fueled by cost-of-living pressures, delivered a tectonic shift.`\
 https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html
