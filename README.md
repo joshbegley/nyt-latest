@@ -1,9 +1,13 @@
+**After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom**\
+`The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies.`\
+https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html
+
 **Majority of Americans Favor Banning AR-15-Style Weapons**\
 `Recent polling shows most Americans want stricter gun laws. The Supreme Court will hear arguments on local and state bans on military-style guns.`\
 https://www.nytimes.com/2026/12/02/us/politics/ar-15-popularity-polls.html
 
 **Maceo Parker, Saxophonist for James Brown, P-Funk and Prince, Has Died**\
-`“Maceo! Blow your horn!,” Mr. Brown would say to the soul-funk musician, who also played on era-defining hits Parliament and others. Mr. Parker was 83.`\
+`“Maceo! Blow your horn!,” Mr. Brown would say to the soul-funk musician, who also played on era-defining hits by Parliament and others. Mr. Parker was 83.`\
 https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html
 
 **Nick Reiner’s Psychiatrist ‘Failed’ Him Before His Parents’ Killings, Lawyers Say**\
@@ -154,13 +158,13 @@ https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordabili
 `Nvidia is only the latest of President Trump’s arguably impeachable offenses.`\
 https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html
 
-**Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles**\
-`A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.`\
-https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html
-
 **Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift**\
 `In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.`\
 https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html
+
+**Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles**\
+`A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.`\
+https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html
 
 **Every Nation Has ‘Buried Giants’**\
 `Can the truth rip a society apart? On “The Ezra Klein Show,” Kazuo Ishiguro explores the tension between peace and historical memory, drawing on his novel “The Buried Giant.”`\
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-t
 **Which $725,000 Home Would You Pick?**\
 `This week’s properties are in New Orleans, Oklahoma City and Woolwich, Maine.`\
 https://www.nytimes.com/2026/12/02/realestate/which-725000-home-would-you-pick.html
-
-**Best Movies of 2026**\
-`Our film critics rank their 10 favorites of the year.`\
-https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html
 
