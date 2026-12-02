@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-s
 https://www.nytimes.com/video/us/100000011321703/jensen-huang-nvidia-gtc-conference.html
 
 **Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
-`Former Maj. Nidal Malik Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009 and sentenced to death.`\
+`Former Maj. Nidal Malik Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009. The American Civil Liberties Union said it plans to appeal to the Supreme Court.`\
 https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
 
 **Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
