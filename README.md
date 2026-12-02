@@ -1,3 +1,11 @@
+**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
+`In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.`\
+https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html
+
+**Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee**\
+`The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.`\
+https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html
+
 **Can You Kill Democracy? Spain’s Government Invites You to Try.**\
 `Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.`\
 https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html
@@ -165,16 +173,4 @@ https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-ha
 **Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
 `One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
 https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
-
-**‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
-`Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
-https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
-
-**Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors**\
-`Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
-https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
-
-**This Should Be Task 1 for Schumer**\
-`It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
-https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
 
