@@ -1,3 +1,7 @@
+**The Aftermath of a Strike in Central Kyiv**\
+`Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the capital Kyiv — an area long considered relatively safe, wreaking havoc on busy streets lined with restaurants and landmark buildings. The attacks on the capital Kyiv and its suburbs killed at least ten and injured dozens, according to Ukrainian officials. Constant Méheut reports from the scene near the opera house downtown.`\
+https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html
+
 **On Trump and Nvidia, Rubio Walks a Delicate Line**\
 `Secretary of State Marco Rubio has been an outspoken critic of China’s government. But he has mostly sidestepped questions about the scandal involving the chipmaker.`\
 https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html
@@ -12,7 +16,7 @@ https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-
 
 **Warren Buffett’s Suits? They Were Made in China.**\
 `He traded in his pricey Italian suits for ones made from Dalian Dayang Trands, even convincing Bill Gates to give the brand a try.`\
-https://www.nytimes.com/2026/12/02/style/warren-buffetts-suits-they-were-made-in-china.html
+https://www.nytimes.com/2026/12/02/style/warren-buffett-suits.html
 
 **Adrienne Kennedy Has Died. Her Fierce Plays Challenged Audiences.**\
 `Her experimental works carried political overtones and explored issues related to being Black in general and a Black woman in particular. She was 95.`\
@@ -22,7 +26,7 @@ https://www.nytimes.com/2026/12/02/theater/adrienne-kennedy-dead.html
 `In this episode of “The Call,” Natalie Kitroeff calls tech reporter Tripp Mickle at the Nvidia GTC conference in Washington, D.C., where Jensen Huang made a surprise appearance between two days of congressional questioning.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011321722/jensen-huang-makes-surprise-appearance-at-nvidia-conference.html
 
-**Who Cares About Distant Atrocities?**\
+**We Can’t Let This Person Run the U.N.**\
 `The Trump administration seems indifferent to mass murder and mass rape in Sudan, now the world’s worst humanitarian crisis.`\
 https://www.nytimes.com/2026/12/02/opinion/sudan-uae-trump.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference
 **Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee**\
 `The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.`\
 https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html
-
-**Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
-`A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
-https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 

@@ -1,3 +1,11 @@
+**On Trump and Nvidia, Rubio Walks a Delicate Line**\
+`Secretary of State Marco Rubio has been an outspoken critic of China’s government. But he has mostly sidestepped questions about the scandal involving the chipmaker.`\
+https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html
+
+**Sean Duffy Blames Contractor for Nationwide Ground Stop**\
+`Transportation Secretary Sean Duffy blamed a contractor for the nationwide ground stop last month that caused thousands of flights to be canceled. Mr. Duffy acknowledged the Federal Aviation Administration could have done more to oversee the work.`\
+https://www.nytimes.com/video/us/politics/100000011321222/sean-duffy-faa-ground-stop.html
+
 **How the Trump Administration’s Plans Could Shake Up School Meals**\
 `If approved, new regulations would direct schools to serve more protein and whole grains and fewer added sugars and fried foods.`\
 https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html
