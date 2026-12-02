@@ -1,3 +1,23 @@
+**Here’s What Happened to the Semiautomatic Weapons Ban**\
+`From 1994 to 2004, a federal law banned the manufacturing, sale and possession of certain types of semiautomatic rifles.`\
+https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html
+
+**Live Updates: Supreme Court Considers Bans on AR-15-Style Rifles**\
+`A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
+https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
+
+**Live Updates: Transportation Secretary to Testify Before Congress on Ground Stop**\
+`Sean Duffy, the transportation secretary, will face questions from senators overseeing aviation just over two weeks after a problem blamed on a router halted air travel nationwide.`\
+https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
+
+**Jack Smith to Write Book About His Investigations of Trump as Special Counsel**\
+`Mr. Smith, the special counsel who twice obtained indictments against President Trump, will also examine the Justice Department’s subsequent push to punish those who pursued Mr. Trump.`\
+https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html
+
+**Can I Make My College Friend Group’s Next Trip Adults-Only?**\
+`A reader asks how to propose a weekend getaway that allows old college buddies to catch up without the distraction of young children.`\
+https://www.nytimes.com/2026/12/02/style/adults-only-no-kids-events.html
+
 **U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case**\
 `U.S. Attorney Andrew S. Boutros is due to testify before a federal judge as part of an inquiry into potential prosecutorial misconduct.`\
 https://www.nytimes.com/2026/12/02/us/broadview-six-ice-protestors-andrew-boutros.html

@@ -1,3 +1,23 @@
+**Here’s What Happened to the Semiautomatic Weapons Ban**\
+`From 1994 to 2004, a federal law banned the manufacturing, sale and possession of certain types of semiautomatic rifles.`\
+https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html
+
+**Live Updates: Supreme Court Considers Bans on AR-15-Style Rifles**\
+`A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
+https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
+
+**Live Updates: Transportation Secretary to Testify Before Congress on Ground Stop**\
+`Sean Duffy, the transportation secretary, will face questions from senators overseeing aviation just over two weeks after a problem blamed on a router halted air travel nationwide.`\
+https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
+
+**Jack Smith to Write Book About His Investigations of Trump as Special Counsel**\
+`Mr. Smith, the special counsel who twice obtained indictments against President Trump, will also examine the Justice Department’s subsequent push to punish those who pursued Mr. Trump.`\
+https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html
+
+**Can I Make My College Friend Group’s Next Trip Adults-Only?**\
+`A reader asks how to propose a weekend getaway that allows old college buddies to catch up without the distraction of young children.`\
+https://www.nytimes.com/2026/12/02/style/adults-only-no-kids-events.html
+
 **A.I. Has a Terrorism Problem**\
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/video/opinion/100000011320379/ai-has-a-terrorism-problem.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/02/movies/christmas-movies-streaming.html
 **The World Has a Fertilizer Crisis. These Farmers Have a Solution.**\
 `A large-scale program in southern India has spared farmers from shortages of fertilizer by using locally available, natural ingredients.`\
 https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html
-
-**She Started Making Art in Middle Age. At 95, She’s Having Her Moment.**\
-`After decades of working in near obscurity, the Italian artist Isabella Ducrot is the subject of a major international retrospective that honors her uncompromising pursuit of beauty.`\
-https://www.nytimes.com/2026/12/02/arts/isabella-ducrot.html
-
-**Book Review: ‘Primeval and Other Times,’ by Olga Tokarczuk**\
-`“Primeval and Other Times,” an early novel by Olga Tokarczuk, is being reissued in a beguiling English translation.`\
-https://www.nytimes.com/2026/12/02/books/review/olga-tokarczuk-primeval-and-other-times.html
-
-**Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson**\
-`The action stars team up for the festive heist comedy “The Man With the Bag.” They discuss the joys and dietary challenges of playing Santa, as well as who is better at singing.`\
-https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html
-
-**Word of the Day: dirigible**\
-`This word has appeared in three articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/02/learning/word-of-the-day-dirigible.html
-
-**A New Niche in Romance Publishing: Humans Attracted to Inanimate Objects**\
-`An increasingly popular niche in romance publishing finds human beings attracted to once-inanimate objects.`\
-https://www.nytimes.com/2026/12/02/books/review/sentient-object-romance-chuck-tingle.html
 
