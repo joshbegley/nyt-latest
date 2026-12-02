@@ -1,3 +1,7 @@
+**Live Updates: Transportation Secretary Testifies Before Senators on Ground Stop**\
+`Sean Duffy, the transportation secretary, is facing questions from a Senate subcommittee overseeing aviation just over two weeks after a problem with a new router halted air travel nationwide.`\
+https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
+
 **If the Supreme Court Rejects Bans on AR-15s, What’s Next for Gun Control?**\
 `The justices have upheld some restrictions on firearms in recent years.`\
 https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html

@@ -26,8 +26,8 @@ https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
-**Live Updates: Transportation Secretary to Testify Before Congress on Ground Stop**\
-`Sean Duffy, the transportation secretary, will face questions from senators overseeing aviation just over two weeks after a problem blamed on a router halted air travel nationwide.`\
+**Live Updates: Transportation Secretary Testifies Before Senators on Ground Stop**\
+`Sean Duffy, the transportation secretary, is facing questions from a Senate subcommittee overseeing aviation just over two weeks after a problem with a new router halted air travel nationwide.`\
 https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
 
 **Jack Smith to Write Book About His Investigations of Trump as Special Counsel**\
@@ -177,12 +177,4 @@ https://www.nytimes.com/2026/12/02/nyregion/gridlock-alert-days-nyc.html
 **Book Review: ‘The Man Who Broke Reality,’ by Philip Ball**\
 `A new biography of the Nobelist Niels Bohr captures both his radical contributions to quantum mechanics and his largely conventional life.`\
 https://www.nytimes.com/2026/12/02/books/review/the-man-who-broke-reality-philip-ball.html
-
-**For Sale: A 1769 Observatory Commissioned by King George III**\
-`Eager to view Venus’s orbit, the 18th-century royal had this astronomical observatory built for him. Now it is listed for $23 million, with permission to more than double the footprint.`\
-https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commissioned-by-king-george-iii.html
-
-**The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.**\
-`China’s imports of oil through the strait were higher than before the war. Oil flows to India and South Korea have also bounced back.`\
-https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html
 
