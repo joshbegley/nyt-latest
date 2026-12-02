@@ -1,4 +1,16 @@
-**At a Lunch With Warren Buffett, Lessons about Index Funds**\
+**Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets**\
+`Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.`\
+https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html
+
+**California Storm’s Rain Totals Set Records in Los Angeles and Beyond**\
+`Many areas set records for the most rainfall on the first day of December. Clearer skies were forecast for Wednesday as the storm moved east and weakened.`\
+https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html
+
+**Swiss 1930s Building Is Lifted and Relocated in Six Hours**\
+`A building from the 1930s was lifted and relocated in about six hours to make space for new construction in Bern, Switzerland.`\
+https://www.nytimes.com/video/world/europe/100000011320311/building-moved-bern-switzerland.html
+
+**At a Lunch With Warren Buffett, Lessons About Index Funds**\
 `As a student of value investing at Columbia University, our columnist picked up some wisdom from the Oracle of Omaha.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html
 
@@ -150,7 +162,7 @@ https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html
 `The project aims to provide safe passage over Highway 101 for mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures.`\
 https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html
 
-**Federal Campaign Watchdog Hobbled as 2028 Race Looms**\
+**Why a Toothless U.S. Agency Could Offer an ‘Open Invitation to Corruption’**\
 `The Federal Election Commission, which has not met in 19 months, has a backlog of more than 300 cases. Dozens are likely to be dismissed altogether.`\
 https://www.nytimes.com/2026/12/02/us/politics/federal-election-commission-paralysis.html
 
@@ -162,13 +174,13 @@ https://www.nytimes.com/2026/12/02/nyregion/gridlock-alert-days-nyc.html
 `A new biography of the Nobelist Niels Bohr captures both his radical contributions to quantum mechanics and his largely conventional life.`\
 https://www.nytimes.com/2026/12/02/books/review/the-man-who-broke-reality-philip-ball.html
 
-**The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.**\
-`China’s imports of oil through the strait were higher than before the war. Oil flows to India and South Korea have also bounced back.`\
-https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html
-
 **For Sale: A 1769 Observatory Commissioned by King George III**\
 `Eager to view Venus’s orbit, the 18th-century royal had this astronomical observatory built for him. Now it is listed for $23 million, with permission to more than double the footprint.`\
 https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commissioned-by-king-george-iii.html
+
+**The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.**\
+`China’s imports of oil through the strait were higher than before the war. Oil flows to India and South Korea have also bounced back.`\
+https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html
 
 **Does Location-Tracking Hurt Relationships?**\
 `Do you share your location with friends or family? Does it strengthen your bonds or create problems?`\
@@ -177,20 +189,4 @@ https://www.nytimes.com/2026/12/02/learning/does-location-tracking-hurt-relation
 **A.I. Has a Terrorism Problem**\
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html
-
-**Ukraine Women Raped by Russian Soldiers Seek Justice**\
-`Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.`\
-https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html
-
-**The Nazi Photo Album That Shocked the World and Inspired a Play**\
-`Two decades after its discovery, the infamous Höcker album — and the archivist who first studied it — are bringing a tale about history and complicity to Broadway.`\
-https://www.nytimes.com/2026/12/02/theater/nazi-photo-album-that-shocked-world-and-inspired-a-play.html
-
-**Fashion That Will Make You Look Like You’re Partying in Paris**\
-`A deep palette of plum, black and red adds intrigue to after-hours dresses, jackets and accessories.`\
-https://www.nytimes.com/2026/12/02/t-magazine/paris-france-party-fashion.html
-
-**The Secret to Harry Hamlin and Lisa Rinna’s Wonderful Life**\
-`The married actors talk about returning to Broadway for a stage adaptation of the Frank Capra classic and why their differences complement each other.`\
-https://www.nytimes.com/2026/12/02/theater/harry-hamlin-lisa-rinna-a-wonderful-life-broadway.html
 

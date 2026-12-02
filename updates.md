@@ -1,3 +1,23 @@
+**Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets**\
+`Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.`\
+https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html
+
+**California Storm’s Rain Totals Set Records in Los Angeles and Beyond**\
+`Many areas set records for the most rainfall on the first day of December. Clearer skies were forecast for Wednesday as the storm moved east and weakened.`\
+https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html
+
+**Swiss 1930s Building Is Lifted and Relocated in Six Hours**\
+`A building from the 1930s was lifted and relocated in about six hours to make space for new construction in Bern, Switzerland.`\
+https://www.nytimes.com/video/world/europe/100000011320311/building-moved-bern-switzerland.html
+
+**At a Lunch With Warren Buffett, Lessons About Index Funds**\
+`As a student of value investing at Columbia University, our columnist picked up some wisdom from the Oracle of Omaha.`\
+https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html
+
+**Why a Toothless U.S. Agency Could Offer an ‘Open Invitation to Corruption’**\
+`The Federal Election Commission, which has not met in 19 months, has a backlog of more than 300 cases. Dozens are likely to be dismissed altogether.`\
+https://www.nytimes.com/2026/12/02/us/politics/federal-election-commission-paralysis.html
+
 **At a Lunch With Warren Buffett, Lessons about Index Funds**\
 `As a student of value investing at Columbia University, our columnist picked up some wisdom from the Oracle of Omaha.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html
