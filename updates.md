@@ -1,3 +1,7 @@
+**U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case**\
+`U.S. Attorney Andrew S. Boutros is due to testify before a federal judge as part of an inquiry into potential prosecutorial misconduct.`\
+https://www.nytimes.com/2026/12/02/us/broadview-six-ice-protestors-andrew-boutros.html
+
 **A.I. Has a Terrorism Problem**\
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/video/opinion/100000011320379/ai-has-a-terrorism-problem.html

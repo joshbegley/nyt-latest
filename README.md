@@ -1,3 +1,11 @@
+**Jack Smith to Write Book About His Investigations of Trump as Special Counsel**\
+`Mr. Smith, the special counsel who twice obtained indictments against President Trump, will also examine the Justice Department’s subsequent push to punish those who pursued Mr. Trump.`\
+https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html
+
+**Can I Make My College Friend Group’s Next Trip Adults-Only?**\
+`A reader asks how to propose a weekend getaway that allows old college buddies to catch up without the distraction of young children.`\
+https://www.nytimes.com/2026/12/02/style/adults-only-no-kids-events.html
+
 **A.I. Has a Terrorism Problem**\
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/video/opinion/100000011320379/ai-has-a-terrorism-problem.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/02/books/review/olga-tokarczuk-primeval-and-othe
 **Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson**\
 `The action stars team up for the festive heist comedy “The Man With the Bag.” They discuss the joys and dietary challenges of playing Santa, as well as who is better at singing.`\
 https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html
-
-**Word of the Day: dirigible**\
-`This word has appeared in three articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/02/learning/word-of-the-day-dirigible.html
-
-**A New Niche in Romance Publishing: Humans Attracted to Inanimate Objects**\
-`An increasingly popular niche in romance publishing finds human beings attracted to once-inanimate objects.`\
-https://www.nytimes.com/2026/12/02/books/review/sentient-object-romance-chuck-tingle.html
 
