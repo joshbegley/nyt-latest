@@ -1,3 +1,7 @@
+**Everyone in Omaha Has a Warren Buffett Story. Many of Them Are True.**\
+`The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.`\
+https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html
+
 **Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect**\
 `A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.`\
 https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
