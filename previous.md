@@ -1,3 +1,7 @@
+**A.I. Has a Terrorism Problem**\
+`The A.I. emergency we aren’t paying enough attention to.`\
+https://www.nytimes.com/video/opinion/100000011295740/ai-has-a-terrorism-problem.html
+
 **What to Know About the Storm That Pummeled Southern California**\
 `The severe weather set off raging currents that swept through communities across the region. Damage assessments in the worst-hit areas could take days, officials said.`\
 https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html
 **Can You Blow the Doors Off This Michael Caine Quiz?**\
 `Test your knowledge of some of his greatest performances.`\
 https://www.nytimes.com/quiz/2026/12/01/movies/michael-caine-quiz.html
-
-**Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa**\
-`Democrats are seeing an inquiry into why the Army rejected a cleaner alternative to detonating 10,000 pounds of degraded munitions at an Iowa factory.`\
-https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html
 

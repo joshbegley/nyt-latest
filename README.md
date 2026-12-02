@@ -1,3 +1,15 @@
+**Junot Díaz: Still Searching for the Year I Was Born**\
+`So much was missing from the front page on my first day.`\
+https://www.nytimes.com/2026/12/02/opinion/junot-diaz-nyt-175.html
+
+**She Was Expected to Die as a Toddler. She’s 13 Now.**\
+`Emma Larson was diagnosed with spinal muscular atrophy as a baby. A new drug came in time to save her life, but not early enough for her to be unaffected by the disease.`\
+https://www.nytimes.com/2026/12/02/well/spinraza-sma-spinal-muscular-atrophy.html
+
+**In Search of Colorado’s Arborglyphs, History Hidden in the Aspens**\
+`Century-old markings from shepherds in the San Juan Mountains in Colorado are fading. It’s a race and a treasure hunt to find them before they’re gone.`\
+https://www.nytimes.com/2026/12/02/style/colorado-aspen-arborglyph-trees.html
+
 **A.I. Has a Terrorism Problem**\
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/video/opinion/100000011295740/ai-has-a-terrorism-problem.html
@@ -181,20 +193,4 @@ https://www.nytimes.com/video/obituaries/100000011318563/michael-caine-dead.html
 **Fires Damage 2 Mosques in South Texas, Prompting Investigations**\
 `The authorities said they were examining fires at both religious buildings, which are 17 miles apart in Edinburg and Weslaco. Anti-Muslim rhetoric surged in Texas during midterm election campaigns.`\
 https://www.nytimes.com/2026/12/01/us/texas-weslaco-edinburg-mosque-fires.html
-
-**Lengthy Outages Hit Insurers Allstate and Prudential**\
-`The companies have not commented on the causes of disruptions affecting online access to pension accounts, life insurance policies and other critical financial systems.`\
-https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html
-
-**ICE Declines to Detain Iowa Father of 4 Featured in Times Article**\
-`Oumar Diallo feared he would be detained at his regular immigration check-in because his wife, who has the same immigration status, was deported in October. His fate is still uncertain.`\
-https://www.nytimes.com/2026/12/01/us/politics/iowa-father-ice.html
-
-**A Netflix Romance Is Caught in the Rivalry Between India and Pakistan**\
-`The Pakistani drama about love and intergenerational trauma is coming out on Dec. 4, but not in India. Pakistan asked Netflix for a retaliatory ban on Indian content.`\
-https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html
-
-**Can You Blow the Doors Off This Michael Caine Quiz?**\
-`Test your knowledge of some of his greatest performances.`\
-https://www.nytimes.com/quiz/2026/12/01/movies/michael-caine-quiz.html
 
