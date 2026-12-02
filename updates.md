@@ -1,5 +1,9 @@
 **For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’**\
 `Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
+https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
+
+**For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’**\
+`Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
 https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-meeting-woodstock-capitalism.html
 
 **Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
