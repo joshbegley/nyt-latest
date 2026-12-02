@@ -1,3 +1,7 @@
+**Live Updates: Majority of Justices Seems Skeptical of Bans on AR-15-Style Guns**\
+`A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
+https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
+
 **Can You Kill Democracy? Spain’s Government Invites You to Try.**\
 `Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.`\
 https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html
