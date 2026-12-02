@@ -114,13 +114,13 @@ https://www.nytimes.com/video/us/100000011315606/how-the-supreme-court-could-fur
 `Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
 https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
 
-**Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
-`One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
-https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
-
 **‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
 `Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
 https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
+
+**Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
+`One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
+https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
 
 **Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors**\
 `Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\

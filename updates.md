@@ -1,3 +1,11 @@
+**After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom**\
+`The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies.`\
+https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html
+
+**Maceo Parker, Saxophonist for James Brown, P-Funk and Prince, Has Died**\
+`“Maceo! Blow your horn!,” Mr. Brown would say to the soul-funk musician, who also played on era-defining hits by Parliament and others. Mr. Parker was 83.`\
+https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html
+
 **Majority of Americans Favor Banning AR-15-Style Weapons**\
 `Recent polling shows most Americans want stricter gun laws. The Supreme Court will hear arguments on local and state bans on military-style guns.`\
 https://www.nytimes.com/2026/12/02/us/politics/ar-15-popularity-polls.html
