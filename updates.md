@@ -1,3 +1,11 @@
+**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
+`In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.`\
+https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html
+
+**Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee**\
+`The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.`\
+https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html
+
 **Live Updates: Majority of Justices Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15

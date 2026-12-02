@@ -1,4 +1,4 @@
-**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
+**Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference**\
 `In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.`\
 https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html
 
@@ -106,7 +106,7 @@ https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
-**Live Updates: Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
+**Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
 `Sean Duffy, the transportation secretary, blamed a contractor for the nationwide ground stop last month, but said that the Federal Aviation Administration should have done more to monitor the work.`\
 https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
 
