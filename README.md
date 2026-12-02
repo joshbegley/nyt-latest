@@ -6,8 +6,8 @@ https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html
 `He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html
 
-**The Most Glaring Contradiction in Jensen Huang’s Testimony**\
-`Lawmakers shared revelations from the Nvidia chief executive’s testimony on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips.`\
+**The Most Glaring Contradiction in Jensen Huang’s TInterview**\
+`Lawmakers shared revelations from the Nvidia chief executive’s interview on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips.`\
 https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html
 
 **Spanish Police Ask to Investigate Pedro Sánchez**\
