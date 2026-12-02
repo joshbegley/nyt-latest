@@ -1,3 +1,7 @@
+**E.P.A. Limits States’ Ability to Block Pipelines**\
+`The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.`\
+https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
+
 **Do Spain’s Elections Signal a Right-Wing Turn in Europe?**\
 `Immigration, income inequality and inflation haven’t had the same influence elsewhere that they’ve had in the E.U.`\
 https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/02/us/politics/ar-15-gun-supply-use.html
 **Ian McKellen Brings Stardust and Self-Reflection to a ‘Lear’ of His Own**\
 `Mixing scenes from Shakespeare’s tragedy with personal reminiscences, the 87-year-old actor commands an intimate, experimental production.`\
 https://www.nytimes.com/2026/12/02/theater/ian-mckellen-lear-yard-theatre-london.html
-
-**If the Supreme Court Rejects Bans on AR-15s, What’s Next for Gun Control?**\
-`The justices have upheld some restrictions on firearms in recent years.`\
-https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
