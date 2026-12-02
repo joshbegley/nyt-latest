@@ -90,7 +90,7 @@ https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-ha
 `One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
 https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
 
-**A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial**\
+**‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
 `Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
 https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
 

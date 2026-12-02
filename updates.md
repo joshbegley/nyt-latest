@@ -1,3 +1,7 @@
+**‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
+`Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
+https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
+
 **Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets**\
 `Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.`\
 https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html
