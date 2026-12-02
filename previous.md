@@ -1,3 +1,15 @@
+**Can You Kill Democracy? Spain’s Government Invites You to Try.**\
+`Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.`\
+https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html
+
+**Congress Clears Another Epstein Files Bill With Unanimous Senate Vote**\
+`Legislation to enforce a transparency law enacted last year after resistance from the Trump administration sailed through both chambers this week after Republicans defied their leaders to force it to the floor.`\
+https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html
+
+**M.L.B.’s Lockout Has Started. What Happens Next?**\
+`After owners and players failed to reach a new collective bargaining agreement, Major League Baseball began its second lockout in five years. The Athletic reporter Evan Drellich explains what’s at stake.`\
+https://www.nytimes.com/video/the-athletic/100000011320713/mlbs-lockout-has-started-what-happens-next.html
+
 **Hezbollah Supporters Protest Lebanon’s Efforts to Disarm Group**\
 `Supporters of Hezbollah, the Iran-backed militant group, blocked roads and clashed with the police after Lebanon’s cabinet voted to refer an explosives smuggling case to court.`\
 https://www.nytimes.com/video/world/middleeast/100000011320247/hezbollah-lebanon-protest-government.html
@@ -150,13 +162,13 @@ https://www.nytimes.com/video/us/100000011315606/how-the-supreme-court-could-fur
 `Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
 https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
 
-**‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
-`Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
-https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
-
 **Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
 `One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
 https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
+
+**‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
+`Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
+https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
 
 **Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors**\
 `Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
@@ -165,16 +177,4 @@ https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
 **This Should Be Task 1 for Schumer**\
 `It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
 https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
-
-**How The New York Times Covers Supreme Court Arguments**\
-`A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.`\
-https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html
-
-**Why Boys and Men Are Floundering, According to the Relationship Therapist Terry Real (Encore)**\
-`And what can be done to help them.`\
-https://www.nytimes.com/2026/12/02/podcasts/men-therapy-terry-real-encore.html
-
-**Meet David Kim, the College Student Poking Fun at the Viral Parke Sweatshirts**\
-`David Kim tried to spoof a viral sweatshirt. He ended up creating one.`\
-https://www.nytimes.com/2026/12/02/style/david-kim-parke-sweatshirt.html
 

@@ -1,3 +1,15 @@
+**Can You Kill Democracy? Spain’s Government Invites You to Try.**\
+`Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.`\
+https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html
+
+**Congress Clears Another Epstein Files Bill With Unanimous Senate Vote**\
+`Legislation to enforce a transparency law enacted last year after resistance from the Trump administration sailed through both chambers this week after Republicans defied their leaders to force it to the floor.`\
+https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html
+
+**M.L.B.’s Lockout Has Started. What Happens Next?**\
+`After owners and players failed to reach a new collective bargaining agreement, Major League Baseball began its second lockout in five years. The Athletic reporter Evan Drellich explains what’s at stake.`\
+https://www.nytimes.com/video/the-athletic/100000011320713/mlbs-lockout-has-started-what-happens-next.html
+
 **Hezbollah Supporters Protest Lebanon’s Efforts to Disarm Group**\
 `Supporters of Hezbollah, the Iran-backed militant group, blocked roads and clashed with the police after Lebanon’s cabinet voted to refer an explosives smuggling case to court.`\
 https://www.nytimes.com/video/world/middleeast/100000011320247/hezbollah-lebanon-protest-government.html
