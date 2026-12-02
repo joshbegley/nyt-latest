@@ -1,3 +1,7 @@
+**What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?**\
+`The state of Victoria had been a leftist stronghold for decades. Voters’ distrust in major parties, fueled by cost-of-living pressures, delivered a tectonic shift.`\
+https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html
+
 **Bukele Has Outgrown El Salvador**\
 `El Salvador’s leader is expanding his reach.`\
 https://www.nytimes.com/2026/12/02/opinion/bukele-haiti-gangs-el-salvador.html
