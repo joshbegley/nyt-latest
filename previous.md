@@ -186,7 +186,7 @@ https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were
 `The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.`\
 https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
 
-**Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Mud Debris**\
+**Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
 https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 

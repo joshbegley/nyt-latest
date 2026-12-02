@@ -1,3 +1,7 @@
+**Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
+`Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain**\
 `Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.`\
 https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html
