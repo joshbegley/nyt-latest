@@ -1,3 +1,7 @@
+**Encore Episode: What Warren Buffett Understood About Capitalism**\
+`The most successful investor in history is retiring. This is a look back at his career.`\
+https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html
+
 **The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary**\
 `A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criticism and debate in Britain.`\
 https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html

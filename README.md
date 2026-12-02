@@ -1,3 +1,11 @@
+**Ford Recalls 700,000 Vehicles for a Serious Safety Defect**\
+`A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.`\
+https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
+
+**More Jobs and Fewer Immigrants Are Reshaping the Labor Market**\
+`Opposing forces could be good for some workers, even as they lead to shortages in critical sectors.`\
+https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html
+
 **Encore Episode: What Warren Buffett Understood About Capitalism**\
 `The most successful investor in history is retiring. This is a look back at his career.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html
@@ -165,12 +173,4 @@ https://www.nytimes.com/2026/12/02/podcasts/the-daily/russia-ukraine-kill-zone-d
 **The Supreme Court Battle Over ‘America’s Rifle,’ and Lawmakers Slam Jensen Huang as ‘Naïve’**\
 `Plus, the “Oracle of Omaha” dies at 96.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-headlines/the-supreme-court-rifle-jensen-huang.html
-
-**NYT Connections Answers for December 3, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
-https://www.nytimes.com/2026/12/02/crosswords/connections-companion-1271.html
-
-**NYT Strands Hints for December 3, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
-https://www.nytimes.com/2026/12/02/crosswords/strands-sidekick-1005.html
 
