@@ -1,3 +1,7 @@
+**Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends**\
+`Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epstein.`\
+https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html
+
 **After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom**\
 `The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies.`\
 https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html
@@ -46,7 +50,7 @@ https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.htm
 `From 1994 to 2004, a federal law banned the manufacturing, sale and possession of certain types of semiautomatic rifles.`\
 https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html
 
-**Live Updates: Supreme Court Considers Bans on AR-15-Style Rifles**\
+**Live Updates: Gun Rights Supporters Press Supreme Court to Reject Bans on AR-15-Style Rifles**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
@@ -114,13 +118,13 @@ https://www.nytimes.com/video/us/100000011315606/how-the-supreme-court-could-fur
 `Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
 https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
 
-**‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
-`Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
-https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
-
 **Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
 `One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
 https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
+
+**‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
+`Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
+https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
 
 **Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors**\
 `Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
@@ -173,8 +177,4 @@ https://www.nytimes.com/video/opinion/100000011314602/every-nation-has-buried-gi
 **With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant**\
 `Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.`\
 https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html
-
-**Which $725,000 Home Would You Pick?**\
-`This week’s properties are in New Orleans, Oklahoma City and Woolwich, Maine.`\
-https://www.nytimes.com/2026/12/02/realestate/which-725000-home-would-you-pick.html
 
