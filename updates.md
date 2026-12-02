@@ -1,3 +1,11 @@
+**My Wife Died of Cancer. What Should I Do With the Money We Raised for Her Treatment?**\
+`One donor wrote to ask for an accounting of the money now that there would be no more trips.`\
+https://www.nytimes.com/2026/12/02/magazine/wife-cancer-death-fundraising-ethics.html
+
+**Officer and 2 Children Killed in New Jersey Shootings**\
+`The slain officer, Evan Sands, of the Barnegat Police Department was shot while trying to stop a car linked to a man suspected of shooting four people.`\
+https://www.nytimes.com/2026/12/02/nyregion/new-jersey-shootings-officer.html
+
 **Independent Scientists Find No Lead Contamination After Iowa Army Blast**\
 `The findings support earlier E.P.A. claims that the explosion didn’t launch a toxic plume of lead dust downwind over homes and farms, as the Army had initially warned.`\
 https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html
