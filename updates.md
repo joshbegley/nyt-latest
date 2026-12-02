@@ -1,3 +1,31 @@
+**The Good List: 6 Things to Add Joy to Your Day**\
+`Remember to breathe, home as time capsule and shopping music.`\
+https://www.nytimes.com/2026/12/02/briefing/02-the-good-list-downstate-breathing.html
+
+**Is Your Spotify Wrapped ‘Audio Twin’ Your Soul Mate?**\
+`This year’s Spotify Wrapped matched users with an “audio twin” with similar tastes, no matter where they are in the world.`\
+https://www.nytimes.com/2026/12/02/style/spotify-wrapped-audio-twin.html
+
+**7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles**\
+`The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.`\
+https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html
+
+**Russian Strikes, Including on Opera House, Kill Civilians in Kyiv**\
+`Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.`\
+https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html
+
+**Where Chinese A.I. Goes From Here**\
+`As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.`\
+https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html
+
+**Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis**\
+`Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.`\
+https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html
+
+**E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act**\
+`The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.`\
+https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
+
 **Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates**\
 `American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.`\
 https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
