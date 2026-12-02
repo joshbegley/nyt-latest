@@ -1,3 +1,7 @@
+**Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.**\
+`The billionaire investor, who died on Tuesday at 96, favored long-term holdings in strong brands with loyal customers, like himself.`\
+https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html
+
 **15-Minute Lesson Plan: A.I. Data Centers and the Cost of Computing**\
 `How much power is needed to run the facilities that support the artificial intelligence industry? And what are the implications of requiring so much energy to train A.I. technologies?`\
 https://www.nytimes.com/2026/12/02/learning/15-minute-lesson-plan-ai-data-centers-and-the-cost-of-computing.html

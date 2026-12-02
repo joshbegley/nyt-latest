@@ -1,3 +1,7 @@
+**What to Know About the Storm That Pummeled Southern California**\
+`The severe weather set off raging currents that swept through communities across the region. Damage assessments in the worst-hit areas could take days, officials said.`\
+https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html
+
 **Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.**\
 `The billionaire investor, who died on Tuesday at 96, favored long-term holdings in strong brands with loyal customers, like himself.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/quiz/2026/12/01/movies/michael-caine-quiz.html
 **Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa**\
 `Democrats are seeing an inquiry into why the Army rejected a cleaner alternative to detonating 10,000 pounds of degraded munitions at an Iowa factory.`\
 https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html
-
-**Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
-`Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
-https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
 
