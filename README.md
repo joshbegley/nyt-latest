@@ -26,8 +26,8 @@ https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
-**Live Updates: Transportation Secretary Testifies Before Congress on Ground Stop**\
-`Sean Duffy, the transportation secretary, is facing questions from senators overseeing aviation just over two weeks after a problem blamed on a router halted air travel nationwide.`\
+**Live Updates: Transportation Secretary Testifies Before Senators on Ground Stop**\
+`Sean Duffy, the transportation secretary, is facing questions from a Senate subcommittee overseeing aviation just over two weeks after a problem with a new router halted air travel nationwide.`\
 https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
 
 **Jack Smith to Write Book About His Investigations of Trump as Special Counsel**\
