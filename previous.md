@@ -1,3 +1,7 @@
+**How Iceland Raced to Save Sailors From a Disaster in Icy Waters**\
+`Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.`\
+https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html
+
 **Gun Fight**\
 `We look at two gun rights cases before the Supreme Court.`\
 https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html
