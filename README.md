@@ -10,13 +10,13 @@ https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html
 `All along the 750-mile front line in Ukraine, armies of drones watch, hunt and strike anything that dares to move.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-daily/russia-ukraine-kill-zone-drones.html
 
-**NYT Connections Answers for December 3, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
-https://www.nytimes.com/2026/12/02/crosswords/connections-companion-1271.html
-
 **The Supreme Court Battle Over ‘America’s Rifle,’ and Lawmakers Slam Jensen Huang as ‘Naïve’**\
 `Plus, the “Oracle of Omaha” dies at 96.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-headlines/the-supreme-court-rifle-jensen-huang.html
+
+**NYT Connections Answers for December 3, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
+https://www.nytimes.com/2026/12/02/crosswords/connections-companion-1271.html
 
 **NYT Strands Hints for December 3, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
