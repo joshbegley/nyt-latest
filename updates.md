@@ -1,3 +1,7 @@
+**Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move**\
+`American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.`\
+https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
+
 **Trump Administration Proposals Could Lead to Broad Changes to American Diets**\
 `Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.`\
 https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html

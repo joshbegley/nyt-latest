@@ -42,7 +42,7 @@ https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html
 `Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.`\
 https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html
 
-**Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates**\
+**Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move**\
 `American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.`\
 https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
 
