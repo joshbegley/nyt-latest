@@ -1,3 +1,7 @@
+**Encore Episode: What Warren Buffett Understood About Capitalism**\
+`The most successful investor in history is retiring. This is a look back at his career.`\
+https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html
+
 **The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary**\
 `A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criticism and debate in Britain.`\
 https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html
@@ -169,8 +173,4 @@ https://www.nytimes.com/2026/12/02/crosswords/connections-companion-1271.html
 **NYT Strands Hints for December 3, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
 https://www.nytimes.com/2026/12/02/crosswords/strands-sidekick-1005.html
-
-**Today’s Wordle Hints for December 3, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
-https://www.nytimes.com/2026/12/02/crosswords/wordle-review-1993.html
 
