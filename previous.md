@@ -1,3 +1,7 @@
+**Bukele Has Outgrown El Salvador**\
+`El Salvador’s leader is expanding his reach.`\
+https://www.nytimes.com/2026/12/02/opinion/bukele-haiti-gangs-el-salvador.html
+
 **The Indiana Trucker Documenting Life as a Wife Under the Taliban**\
 `Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?`\
 https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html
 **Schumer Re-elected as Senate Majority Leader**\
 `Democrats re-elected Senator Chuck Schumer as their party leader over his progressive challenger, Senator Chris Van Hollen of Maryland on Tuesday. Thirty-eight senators voted for Mr. Schumer behind closed doors compared to 12 for Mr. Van Hollen.`\
 https://www.nytimes.com/video/us/politics/100000011317934/schumer-elected-senate-majority-leader.html
-
-**Surprised by Changing Prices? The Morning Wants to Hear.**\
-`Expenses are rising in some unexpected places. Tell us where you’ve noticed it.`\
-https://www.nytimes.com/2026/12/01/briefing/the-morning-expenses-reader-callout.html
 
 **Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\

@@ -1,3 +1,7 @@
+**Bukele Has Outgrown El Salvador**\
+`El Salvador’s leader is expanding his reach.`\
+https://www.nytimes.com/2026/12/02/opinion/bukele-haiti-gangs-el-salvador.html
+
 **The Indiana Trucker Documenting Life as a Wife Under the Taliban**\
 `Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?`\
 https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html
