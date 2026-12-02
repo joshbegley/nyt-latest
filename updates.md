@@ -1,3 +1,7 @@
+**What to Know About the Storm That Pummeled Southern California**\
+`The severe weather set off raging currents that swept through communities across the region. Damage assessments in the worst-hit areas could take days, officials said.`\
+https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html
+
 **Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.**\
 `The billionaire investor, who died on Tuesday at 96, favored long-term holdings in strong brands with loyal customers, like himself.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html
