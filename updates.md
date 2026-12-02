@@ -1,3 +1,7 @@
+**The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary**\
+`A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criticism and debate in Britain.`\
+https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html
+
 **When You Can’t Abide a Relative’s Politics**\
 `When family members disagree over politics in the age of President Trump. Also: The baseball lockout; A.I. the destroyer.`\
 https://www.nytimes.com/2026/12/02/opinion/family-politics.html

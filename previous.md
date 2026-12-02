@@ -1,3 +1,7 @@
+**The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary**\
+`A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criticism and debate in Britain.`\
+https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html
+
 **When You Can’t Abide a Relative’s Politics**\
 `When family members disagree over politics in the age of President Trump. Also: The baseball lockout; A.I. the destroyer.`\
 https://www.nytimes.com/2026/12/02/opinion/family-politics.html
@@ -169,8 +173,4 @@ https://www.nytimes.com/2026/12/02/crosswords/strands-sidekick-1005.html
 **Today’s Wordle Hints for December 3, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
 https://www.nytimes.com/2026/12/02/crosswords/wordle-review-1993.html
-
-**How the Supreme Court Could Further Expand Gun Rights**\
-`As two major cases are set to test the bounds of the Second Amendment, Abbie VanSickle, a New York Times reporter, looks at recent Supreme Court opinions that show how the conservative majority has expanded gun rights.`\
-https://www.nytimes.com/video/us/100000011315606/how-the-supreme-court-could-further-expand-gun-rights.html
 
