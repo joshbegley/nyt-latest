@@ -1,3 +1,11 @@
+**Art Basel Miami Beach’s First-Time Galleries Have High Hopes**\
+`These galleries are showing at Art Basel Miami for the first time. They have high hopes for the art fair constellation’s biggest star.`\
+https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-new-galleries.html
+
+**The Local: Moose hoofing**\
+`Also, Metro Surge impacts add up.`\
+https://www.nytimes.com/2026/12/02/briefing/snowless-winter.html
+
 **Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.**\
 `A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton.`\
 https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html
@@ -6,15 +14,15 @@ https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html
 `He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html
 
-**The Most Glaring Contradiction in Jensen Huang’s Testimony**\
-`Lawmakers shared revelations from the Nvidia chief executive’s testimony on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips.`\
+**The Most Glaring Contradiction in Jensen Huang’s Interview With Congress**\
+`Lawmakers shared revelations from the Nvidia chief executive’s interview on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips.`\
 https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html
 
 **Spanish Police Ask to Investigate Pedro Sánchez**\
 `Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.`\
 https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html
 
-**Everyone in Omaha Has a Warren Buffett Story. Many of Them Are True.**\
+**Omaha Remembers Warren Buffett’s Humble Life and Legacy**\
 `The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.`\
 https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html
 
@@ -165,12 +173,4 @@ https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 **Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
 `Sean Duffy, the transportation secretary, blamed a contractor for the nationwide ground stop last month, but said that the Federal Aviation Administration should have done more to monitor the work.`\
 https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
-
-**Jack Smith to Write Book About His Investigations of Trump as Special Counsel**\
-`Mr. Smith, the special counsel who twice obtained indictments against President Trump, will also examine the Justice Department’s subsequent push to punish those who pursued Mr. Trump.`\
-https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html
-
-**Can I Make My College Friend Group’s Next Trip Adults-Only?**\
-`A reader asks how to propose a weekend getaway that allows old college buddies to catch up without the distraction of young children.`\
-https://www.nytimes.com/2026/12/02/style/adults-only-no-kids-events.html
 

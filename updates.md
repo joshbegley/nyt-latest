@@ -1,3 +1,19 @@
+**Art Basel Miami Beach’s First-Time Galleries Have High Hopes**\
+`These galleries are showing at Art Basel Miami for the first time. They have high hopes for the art fair constellation’s biggest star.`\
+https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-new-galleries.html
+
+**The Local: Moose hoofing**\
+`Also, Metro Surge impacts add up.`\
+https://www.nytimes.com/2026/12/02/briefing/snowless-winter.html
+
+**The Most Glaring Contradiction in Jensen Huang’s Interview With Congress**\
+`Lawmakers shared revelations from the Nvidia chief executive’s interview on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips.`\
+https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html
+
+**Omaha Remembers Warren Buffett’s Humble Life and Legacy**\
+`The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.`\
+https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html
+
 **Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.**\
 `A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton.`\
 https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html
