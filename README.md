@@ -2,7 +2,7 @@
 `Jensen Huang made a surprise appearance at a Nvidia conference amid meetings and testimony on Capitol Hill, where lawmakers have grilled him about President Trump and Alice Huang.`\
 https://www.nytimes.com/video/us/100000011321703/jensen-huang-nvidia-gtc-conference.html
 
-**Appellate Court Overturns Decision to Delay Nidal Hasan’s Execution**\
+**Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
 `Former Maj. Nidal Malik Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009 and sentenced to death.`\
 https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
 
