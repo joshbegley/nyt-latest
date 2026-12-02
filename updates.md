@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: A.I. Data Centers and the Cost of Computing**\
+`How much power is needed to run the facilities that support the artificial intelligence industry? And what are the implications of requiring so much energy to train A.I. technologies?`\
+https://www.nytimes.com/2026/12/02/learning/15-minute-lesson-plan-ai-data-centers-and-the-cost-of-computing.html
+
 **Why Is Cell Service in the Subway So Bad?**\
 `Nearly two decades after transit officials signed a deal to bring internet and phone service to the New York City subway, dead zones abound, and many riders have complained of slower speeds.`\
 https://www.nytimes.com/2026/12/02/nyregion/nyc-subway-internet-wifi-cell-service.html
