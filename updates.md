@@ -1,3 +1,11 @@
+**Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends**\
+`Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epstein.`\
+https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html
+
+**Live Updates: Gun Rights Supporters Press Supreme Court to Reject Bans on AR-15-Style Rifles**\
+`A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
+https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
+
 **After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom**\
 `The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies.`\
 https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html

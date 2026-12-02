@@ -1,3 +1,7 @@
+**Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends**\
+`Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epstein.`\
+https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html
+
 **After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom**\
 `The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies.`\
 https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html
@@ -46,7 +50,7 @@ https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.htm
 `From 1994 to 2004, a federal law banned the manufacturing, sale and possession of certain types of semiautomatic rifles.`\
 https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html
 
-**Live Updates: Supreme Court Considers Bans on AR-15-Style Rifles**\
+**Live Updates: Gun Rights Supporters Press Supreme Court to Reject Bans on AR-15-Style Rifles**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
@@ -173,8 +177,4 @@ https://www.nytimes.com/video/opinion/100000011314602/every-nation-has-buried-gi
 **With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant**\
 `Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.`\
 https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html
-
-**Which $725,000 Home Would You Pick?**\
-`This week’s properties are in New Orleans, Oklahoma City and Woolwich, Maine.`\
-https://www.nytimes.com/2026/12/02/realestate/which-725000-home-would-you-pick.html
 

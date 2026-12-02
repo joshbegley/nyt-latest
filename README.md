@@ -1,3 +1,7 @@
+**Old and Deadly Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court Case**\
+`The justices may look to old bans on especially dangerous weapons in assessing the constitutionality of laws prohibiting AR-15s.`\
+https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html
+
 **Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends**\
 `Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epstein.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifle
 **Every Nation Has ‘Buried Giants’**\
 `Can the truth rip a society apart? On “The Ezra Klein Show,” Kazuo Ishiguro explores the tension between peace and historical memory, drawing on his novel “The Buried Giant.”`\
 https://www.nytimes.com/video/opinion/100000011314602/every-nation-has-buried-giants.html
-
-**With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant**\
-`Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.`\
-https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html
 
