@@ -1,3 +1,11 @@
+**LA Rain Gives Tourists a Soggy View at Iconic Spots**\
+`The Hollywood Walk of Fame is all but empty. It’s slushy on the Santa Monica Pier. It was not a great day to visit Los Angeles.`\
+https://www.nytimes.com/2026/12/01/weather/los-angeles-tourist-spots-rain.html
+
+**In Praise of Michael Caine’s Sharp Style**\
+`Like his work onscreen, his sartorial style was sharp and seemingly effortless.`\
+https://www.nytimes.com/2026/12/01/style/michael-caine-style-fashion.html
+
 **Warren Buffett Remembered as Folksy ‘Oracle’ and Investing Trailblazer**\
 `Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.`\
 https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html
@@ -177,10 +185,6 @@ https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html
 **Jensen Huang’s Return Won’t Solve China’s A.I. Problems**\
 `Nvidia’s chief may be back, but new U.S. chip restrictions put China’s goal of A.I. supremacy further out of reach.`\
 https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html
-
-**Remains of Four Murdered Women Found in a Michigan House Are Identified**\
-`The victims were all reported missing from the Flint area a decade ago. The homeowner died in 2024, the authorities said.`\
-https://www.nytimes.com/2026/12/01/us/flint-michigan-women-remains-found-house.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
