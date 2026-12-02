@@ -1,3 +1,7 @@
+**E.P.A. Limits States’ Ability to Block Pipelines**\
+`The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.`\
+https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
+
 **Do Spain’s Elections Signal a Right-Wing Turn in Europe?**\
 `Immigration, income inequality and inflation haven’t had the same influence elsewhere that they’ve had in the E.U.`\
 https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html

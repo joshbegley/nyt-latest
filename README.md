@@ -1,3 +1,7 @@
+**Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates**\
+`American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.`\
+https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
+
 **E.P.A. Limits States’ Ability to Block Pipelines**\
 `The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.`\
 https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
@@ -110,7 +114,7 @@ https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html
 `Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.`\
 https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html
 
-**Congress Clears Another Epstein Files Bill With Unanimous Senate Vote**\
+**Epstein Files Bill Heads to Trump After Clearing Congress**\
 `Legislation to enforce a transparency law enacted last year after resistance from the Trump administration sailed through both chambers this week after Republicans defied their leaders to force it to the floor.`\
 https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html
 
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/02/theater/ian-mckellen-lear-yard-theatre-london
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
-
-**Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
-`Sean Duffy, the transportation secretary, blamed a contractor for the nationwide ground stop last month, but said that the Federal Aviation Administration should have done more to monitor the work.`\
-https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
 
