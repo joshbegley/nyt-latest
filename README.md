@@ -1,3 +1,7 @@
+**Warren Buffett’s Suits? They Were Made in China.**\
+`He traded in his pricey Italian suits for ones made from Dalian Dayang Trands, even convincing Bill Gates to give the brand a try.`\
+https://www.nytimes.com/2026/12/02/style/warren-buffetts-suits-they-were-made-in-china.html
+
 **Adrienne Kennedy Has Died. Her Fierce Plays Challenged Audiences.**\
 `Her experimental works carried political overtones and explored issues related to being Black in general and a Black woman in particular. She was 95.`\
 https://www.nytimes.com/2026/12/02/theater/adrienne-kennedy-dead.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html
 **M.L.B.’s Lockout Has Started. What Happens Next?**\
 `After owners and players failed to reach a new collective bargaining agreement, Major League Baseball began its second lockout in five years. The Athletic reporter Evan Drellich explains what’s at stake.`\
 https://www.nytimes.com/video/the-athletic/100000011320713/mlbs-lockout-has-started-what-happens-next.html
-
-**Hezbollah Supporters Protest Lebanon’s Efforts to Disarm Group**\
-`Supporters of Hezbollah, the Iran-backed militant group, blocked roads and clashed with the police after Lebanon’s cabinet voted to refer an explosives smuggling case to court.`\
-https://www.nytimes.com/video/world/middleeast/100000011320247/hezbollah-lebanon-protest-government.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
