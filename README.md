@@ -158,8 +158,8 @@ https://www.nytimes.com/2026/12/01/nyregion/juvenile-center-investigation-omari-
 `How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know.`\
 https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html
 
-**Senator Says Lutnick Refusing to Testify On Chip Exports**\
-`The commerce secretary was supposed to testify before lawmakers about chip sales to China in the wake of a scandal involving Nvidia.`\
+**Lutnick Refuses to Testify Before Senate Committee Investigating Nvidia**\
+`The commerce secretary was supposed to appear before lawmakers about chip sales to China.`\
 https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
 
 **GTA VI Sounds Like ’80s Mischief**\
