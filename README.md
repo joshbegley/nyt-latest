@@ -1,3 +1,7 @@
+**What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?**\
+`The state of Victoria had been a leftist stronghold for decades. Voters’ distrust in major parties, fueled by cost-of-living pressures, delivered a tectonic shift.`\
+https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html
+
 **Bukele Has Outgrown El Salvador**\
 `El Salvador’s leader is expanding his reach.`\
 https://www.nytimes.com/2026/12/02/opinion/bukele-haiti-gangs-el-salvador.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-uk
 **John Wayne’s Name Will Be Removed From Orange County Airport Over Racist Comments**\
 `Orange County, Calif., officials voted to remove the name of Mr. Wayne, the famed Western actor, because of racist comments he made in 1971.`\
 https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html
-
-**Schumer Re-elected as Senate Majority Leader**\
-`Democrats re-elected Senator Chuck Schumer as their party leader over his progressive challenger, Senator Chris Van Hollen of Maryland on Tuesday. Thirty-eight senators voted for Mr. Schumer behind closed doors compared to 12 for Mr. Van Hollen.`\
-https://www.nytimes.com/video/us/politics/100000011317934/schumer-elected-senate-majority-leader.html
 
 **Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
