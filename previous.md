@@ -1,3 +1,11 @@
+**A.I. Has a Terrorism Problem**\
+`The A.I. emergency we aren’t paying enough attention to.`\
+https://www.nytimes.com/video/opinion/100000011320379/ai-has-a-terrorism-problem.html
+
+**What Warren Buffett Meant for Business, Markets and More**\
+`Mr. Buffett left behind a legacy centered on investing, capitalism with a conscience and philanthropy.`\
+https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html
+
 **Michael Caine Was the Most Impersonated Voice in the Business**\
 `The British actor had a voice everyone loved to imitate — including Caine himself.`\
 https://www.nytimes.com/2026/12/02/movies/michael-caine-impressions.html
@@ -151,7 +159,7 @@ https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html
 https://www.nytimes.com/2026/12/02/theater/nazi-photo-album-that-shocked-world-and-inspired-a-play.html
 
 **Ukraine Women Raped by Russian Soldiers Seek Justice**\
-`Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape. Then she set out to prove it.`\
+`Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.`\
 https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html
 
 **Fashion That Will Make You Look Like You’re Partying in Paris**\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/02/learning/word-of-the-day-dirigible.html
 **A New Niche in Romance Publishing: Humans Attracted to Inanimate Objects**\
 `An increasingly popular niche in romance publishing finds human beings attracted to once-inanimate objects.`\
 https://www.nytimes.com/2026/12/02/books/review/sentient-object-romance-chuck-tingle.html
-
-**6 Travel Destinations Where It’s Always Pickleball Season**\
-`Resorts, parks and even a sleep-away-camp-style retreat offer players indoor and outdoor courts, dining options and other amenities, whatever the weather.`\
-https://www.nytimes.com/2026/12/02/travel/pickleball-courts-resorts-parks.html
-
-**Junot Díaz: Still Searching for the Year I Was Born**\
-`So much was missing from the front page on my first day.`\
-https://www.nytimes.com/2026/12/02/opinion/junot-diaz-nyt-175.html
 

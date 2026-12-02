@@ -1,3 +1,15 @@
+**A.I. Has a Terrorism Problem**\
+`The A.I. emergency we aren’t paying enough attention to.`\
+https://www.nytimes.com/video/opinion/100000011320379/ai-has-a-terrorism-problem.html
+
+**What Warren Buffett Meant for Business, Markets and More**\
+`Mr. Buffett left behind a legacy centered on investing, capitalism with a conscience and philanthropy.`\
+https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html
+
+**Ukraine Women Raped by Russian Soldiers Seek Justice**\
+`Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.`\
+https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html
+
 **Michael Caine Was the Most Impersonated Voice in the Business**\
 `The British actor had a voice everyone loved to imitate — including Caine himself.`\
 https://www.nytimes.com/2026/12/02/movies/michael-caine-impressions.html
