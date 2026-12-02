@@ -1,3 +1,7 @@
+**Warren Buffett Didn’t Change. That Was Good.**\
+`Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.`\
+https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html
+
 **A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says**\
 `The sale price was more than double what the auction house had expected for the serving bowl, which was sculpted during the 1730s and weighs about 44 pounds.`\
 https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html
 **Encore Episode: What Warren Buffett Understood About Capitalism**\
 `This is a look back at the career of the most successful investor in history.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html
-
-**The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary**\
-`A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criticism and debate in Britain.`\
-https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html
 
