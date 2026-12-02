@@ -1,3 +1,11 @@
+**White House Confirms Lutnick Will Testify, Reversing Earlier Refusal**\
+`The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.`\
+https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
+
+**Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Mud Debris**\
+`Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
+https://www.nytimes.com/live/2026/12/01/weather/la-california-rain-storm-flooding
+
 **NYT Crossword Answers for Dec. 2, 2026**\
 `Vasu Seralathan’s crossword is not what it seems at first blush.`\
 https://www.nytimes.com/2026/12/01/crosswords/daily-puzzle-2026-12-02.html
