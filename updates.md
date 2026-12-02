@@ -1,3 +1,7 @@
+**Michael Caine: A Life in Pictures**\
+`Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html
+
 **Warren Buffett Wanted Most People Investing in Index Funds**\
 `Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn’t mean he wanted you to try to do the same thing.`\
 https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html

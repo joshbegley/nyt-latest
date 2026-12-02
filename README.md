@@ -1,3 +1,7 @@
+**Warren Buffett Remembered as Folksy ‘Oracle’ and Investing Trailblazer**\
+`Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.`\
+https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html
+
 **Michael Caine: A Life in Pictures**\
 `Caine, a six-time Oscar nominee, was known for his prolific output and Cockney accent.`\
 https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-h
 **Remains of Four Murdered Women Found in a Michigan House Are Identified**\
 `The victims were all reported missing from the Flint area a decade ago. The homeowner died in 2024, the authorities said.`\
 https://www.nytimes.com/2026/12/01/us/flint-michigan-women-remains-found-house.html
-
-**Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money**\
-`Also known as 530A accounts, the savings vehicles for children have accumulated a total of $9 billion, according to the Trump administration.`\
-https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
