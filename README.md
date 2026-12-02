@@ -1,3 +1,7 @@
+**Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets**\
+`Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.`\
+https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html
+
 **California Storm’s Rain Totals Set Records in Los Angeles and Beyond**\
 `Many areas set records for the most rainfall on the first day of December. Clearer skies were forecast for Wednesday as the storm moved east and weakened.`\
 https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/02/learning/does-location-tracking-hurt-relation
 **A.I. Has a Terrorism Problem**\
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html
-
-**Ukraine Women Raped by Russian Soldiers Seek Justice**\
-`Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.`\
-https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html
 
