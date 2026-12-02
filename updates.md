@@ -1,3 +1,11 @@
+**Tennessee Will Move Christa Pike From Infirmary Isolation, Lawyers Say**\
+`Lawyers for Ms. Pike, who survived a botched execution for a 1995 murder, said her isolation violated an agreement to allow her interaction with other inmates.`\
+https://www.nytimes.com/2026/12/01/us/christa-pike-tennessee-execution.html
+
+**Lutnick Refuses to Testify Before Senate Committee Investigating Nvidia**\
+`The commerce secretary was supposed to appear before lawmakers about chip sales to China.`\
+https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
+
 **LA Rain Gives Tourists a Soggy View at Iconic Spots**\
 `The Hollywood Walk of Fame is all but empty. It’s slushy on the Santa Monica Pier. It was not a great day to visit Los Angeles.`\
 https://www.nytimes.com/2026/12/01/weather/los-angeles-tourist-spots-rain.html
