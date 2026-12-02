@@ -1,3 +1,7 @@
+**In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain**\
+`Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.`\
+https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html
+
 **White House Confirms Lutnick Will Testify, Reversing Earlier Refusal**\
 `The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.`\
 https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
