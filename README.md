@@ -1,3 +1,7 @@
+**Restaurant Review: Tavern Next Door in New York**\
+`At Tavern Next Door — the sibling to Red Hook Tavern that shares its kitchen and menu — its best to stick to the marquee dish.`\
+https://www.nytimes.com/2026/12/02/dining/restaurant-review-tavern-next-door-nyc.html
+
 **Actually Helpful Career Advice**\
 `My colleague Jodi Kantor has some tips for you.`\
 https://www.nytimes.com/2026/12/02/briefing/actually-helpful-career-advice.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/2026/12/02/briefing/actually-helpful-career-advice.html
 `(No description)`\
 https://www.nytimes.com/2026/12/02/us/politics/a-gun-ban-stemming-from-the-sandy-hook-massacre-faces-a-crucial-test.html
 
-**Old and Deadly Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court Case**\
+**Old Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court AR-15 Case**\
 `The justices may look to old bans on especially dangerous weapons in assessing the constitutionality of laws prohibiting AR-15s.`\
 https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html
 
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordabili
 **Impeachment May Be Inescapable**\
 `Nvidia is only the latest of President Trump’s arguably impeachable offenses.`\
 https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html
-
-**Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift**\
-`In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.`\
-https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html
 
