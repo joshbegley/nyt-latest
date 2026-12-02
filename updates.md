@@ -1,3 +1,11 @@
+**Trump Removes Longtime Sanctions on Azerbaijan**\
+`Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.`\
+https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html
+
+**Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.**\
+`Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.`\
+https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html
+
 **How Every House Member Voted on the Energy Permitting Bill**\
 `The House passed a sweeping bill to overhaul federal permitting reforms and make it easier to build big projects in the United States.`\
 https://www.nytimes.com/interactive/2026/12/01/us/house-permitting-reform.html

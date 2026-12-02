@@ -1,3 +1,11 @@
+**Trump Removes Longtime Sanctions on Azerbaijan**\
+`Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.`\
+https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html
+
+**Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.**\
+`Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.`\
+https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html
+
 **How Every House Member Voted on the Energy Permitting Bill**\
 `The House passed a sweeping bill to overhaul federal permitting reforms and make it easier to build big projects in the United States.`\
 https://www.nytimes.com/interactive/2026/12/01/us/house-permitting-reform.html
@@ -173,14 +181,6 @@ https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html
 **Immigration Judge Says She Was Fired Over Photograph With Joan Baez**\
 `Federal officials say the judge, Victoria Levin, allowed celebrity to cloud her judgment. She has filed a lawsuit claiming that her First Amendment rights were violated.`\
 https://www.nytimes.com/2026/12/01/us/politics/immigration-judge-joan-baez-retaliation.html
-
-**Death Valley Could Shatter Its Annual Rain Total in a Single Day**\
-`One of the driest places in North America, the park usually records only about 2 inches of rain all year.`\
-https://www.nytimes.com/2026/12/01/weather/death-valley-rain.html
-
-**What Turning 40 Sounds Like**\
-`Hear tracks that Bonnie Raitt, Willie Nelson, Beyoncé and more released near their 40th birthdays.`\
-https://www.nytimes.com/2026/12/01/arts/music/amplifier-newsletter-bonnie-raitt-beyonce-40.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
