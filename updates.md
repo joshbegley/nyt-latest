@@ -1,3 +1,11 @@
+**How the Trump Administration’s Plans Could Shake Up School Meals**\
+`If approved, new regulations would direct schools to serve more protein and whole grains and fewer added sugars and fried foods.`\
+https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html
+
+**Warren Buffett’s Suits? They Were Made in China.**\
+`He traded in his pricey Italian suits for ones made from Dalian Dayang Trands, even convincing Bill Gates to give the brand a try.`\
+https://www.nytimes.com/2026/12/02/style/warren-buffetts-suits-they-were-made-in-china.html
+
 **Trump Administration Proposes First Definition for Ultraprocessed Foods**\
 `Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.`\
 https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html
