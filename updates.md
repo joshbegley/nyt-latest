@@ -1,3 +1,7 @@
+**Trump Administration Proposals Could Lead to Broad Changes to American Diets**\
+`Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.`\
+https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html
+
 **Trump Calls Schumer, Hinting at Possible Deals in New Congress**\
 `The president called Senator Chuck Schumer following his election as majority leader to talk about potential areas of compromise, including health care and immigration.`\
 https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html

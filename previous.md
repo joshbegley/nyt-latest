@@ -1,3 +1,7 @@
+**Trump Administration Proposals Could Lead to Broad Changes to American Diets**\
+`Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.`\
+https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html
+
 **Trump Calls Schumer, Hinting at Possible Deals in New Congress**\
 `The president called Senator Chuck Schumer following his election as majority leader to talk about potential areas of compromise, including health care and immigration.`\
 https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/02/dining/restaurant-review-tavern-next-door-nyc
 **Actually Helpful Career Advice**\
 `My colleague Jodi Kantor has some tips for you.`\
 https://www.nytimes.com/2026/12/02/briefing/actually-helpful-career-advice.html
-
-**A gun ban stemming from the Sandy Hook massacre faces a crucial test.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/02/us/politics/a-gun-ban-stemming-from-the-sandy-hook-massacre-faces-a-crucial-test.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
