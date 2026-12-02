@@ -1,3 +1,15 @@
+**Restaurant Review: Tavern Next Door in New York**\
+`At Tavern Next Door — the sibling to Red Hook Tavern that shares its kitchen and menu — its best to stick to the marquee dish.`\
+https://www.nytimes.com/2026/12/02/dining/restaurant-review-tavern-next-door-nyc.html
+
+**A gun ban stemming from the Sandy Hook massacre faces a crucial test.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/02/us/politics/a-gun-ban-stemming-from-the-sandy-hook-massacre-faces-a-crucial-test.html
+
+**Old Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court AR-15 Case**\
+`The justices may look to old bans on especially dangerous weapons in assessing the constitutionality of laws prohibiting AR-15s.`\
+https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html
+
 **Live Updates: Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
 `Sean Duffy, the transportation secretary, blamed a contractor for the nationwide ground stop last month, but said that the Federal Aviation Administration should have done more to monitor the work.`\
 https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
