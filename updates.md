@@ -1,3 +1,11 @@
+**This Should Be Task 1 for Schumer**\
+`It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
+https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
+
+**Impeachment May Be Inescapable**\
+`Nvidia is only the latest of President Trump’s arguably impeachable offenses.`\
+https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html
+
 **How Iceland Raced to Save Sailors From a Disaster in Icy Waters**\
 `Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.`\
 https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html

@@ -10,13 +10,13 @@ https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html
 `All along the 750-mile front line in Ukraine, armies of drones watch, hunt and strike anything that dares to move.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-daily/russia-ukraine-kill-zone-drones.html
 
-**NYT Connections Answers for December 3, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
-https://www.nytimes.com/2026/12/02/crosswords/connections-companion-1271.html
-
 **The Supreme Court Battle Over ‘America’s Rifle,’ and Lawmakers Slam Jensen Huang as ‘Naïve’**\
 `Plus, the “Oracle of Omaha” dies at 96.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-headlines/the-supreme-court-rifle-jensen-huang.html
+
+**NYT Connections Answers for December 3, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
+https://www.nytimes.com/2026/12/02/crosswords/connections-companion-1271.html
 
 **NYT Strands Hints for December 3, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 3, 2026.`\
@@ -42,13 +42,13 @@ https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruptio
 `Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
 https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
 
-**Don’t Waste the Promise of the Blue Wave**\
-`It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
-https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
-
 **Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors**\
 `Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
 https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
+
+**This Should Be Task 1 for Schumer**\
+`It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
+https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
 
 **How The New York Times Covers Supreme Court Arguments**\
 `A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.`\
@@ -74,7 +74,7 @@ https://www.nytimes.com/2026/12/02/us/prosecutor-who-charged-anti-ice-protesters
 `The comfortable passage of the permitting bill may obscure the remarkable Democratic intraparty divide it opened up.`\
 https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordability.html
 
-**A Case for Impeaching Trump**\
+**Impeachment May Be Inescapable**\
 `Nvidia is only the latest of President Trump’s arguably impeachable offenses.`\
 https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html
 
