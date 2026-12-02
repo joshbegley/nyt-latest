@@ -1,3 +1,19 @@
+**When You Can’t Abide a Relative’s Politics**\
+`When family members disagree over politics in the age of President Trump. Also: The baseball lockout; A.I. the destroyer.`\
+https://www.nytimes.com/2026/12/02/opinion/family-politics.html
+
+**Kalshi Blocks Sports Betting by Users Under 21 in New York**\
+`The state became the first to win a concession from the prediction market to limit sports betting for those aged 18 to 20 amid an escalating legal battle.`\
+https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html
+
+**Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference**\
+`In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.`\
+https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html
+
+**Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
+`Sean Duffy, the transportation secretary, blamed a contractor for the nationwide ground stop last month, but said that the Federal Aviation Administration should have done more to monitor the work.`\
+https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
+
 **Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
 `In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.`\
 https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html

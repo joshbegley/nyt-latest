@@ -1,4 +1,12 @@
-**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
+**When You Can’t Abide a Relative’s Politics**\
+`When family members disagree over politics in the age of President Trump. Also: The baseball lockout; A.I. the destroyer.`\
+https://www.nytimes.com/2026/12/02/opinion/family-politics.html
+
+**Kalshi Blocks Sports Betting by Users Under 21 in New York**\
+`The state became the first to win a concession from the prediction market to limit sports betting for those aged 18 to 20 amid an escalating legal battle.`\
+https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html
+
+**Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference**\
 `In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.`\
 https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html
 
@@ -106,7 +114,7 @@ https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
-**Live Updates: Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
+**Transportation Secretary Acknowledges Oversight Fell Short Before Ground Stop**\
 `Sean Duffy, the transportation secretary, blamed a contractor for the nationwide ground stop last month, but said that the Federal Aviation Administration should have done more to monitor the work.`\
 https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy
 
@@ -165,12 +173,4 @@ https://www.nytimes.com/2026/12/02/crosswords/wordle-review-1993.html
 **How the Supreme Court Could Further Expand Gun Rights**\
 `As two major cases are set to test the bounds of the Second Amendment, Abbie VanSickle, a New York Times reporter, looks at recent Supreme Court opinions that show how the conservative majority has expanded gun rights.`\
 https://www.nytimes.com/video/us/100000011315606/how-the-supreme-court-could-further-expand-gun-rights.html
-
-**For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’**\
-`Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
-https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
-
-**Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
-`One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
-https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
 
