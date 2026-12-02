@@ -1,3 +1,7 @@
+**Warren Buffett, Billionaire Investor and Philanthropist, Dies at 96**\
+`One of the world’s richest men, Warren Buffett earned widespread admiration for his financial wisdom and generous philanthropy.`\
+https://www.nytimes.com/video/us/100000011319677/warren-buffett-dead.html
+
 **As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets**\
 `With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.`\
 https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/briefing/the-morning-expenses-reader-callout.
 **Carolyne Roehm Has Died. Her Clothing, and Lifestyle, Defined an Era.**\
 `Her fashion designs provided a style template for the newly minted millionaire class of the Reagan era. She was 75.`\
 https://www.nytimes.com/2026/12/01/arts/design/carolyn-roehm-dead.html
-
-**Media Literacy Lesson Plan: Grand Theft Auto VI**\
-`Are you playing? What do you think? How might these Times analyses of the game’s cultural significance connect to — or push — your thinking?`\
-https://www.nytimes.com/2026/12/01/learning/15-minute-lesson-plan-grand-theft-auto-vi.html
 
 **Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\
