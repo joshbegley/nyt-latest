@@ -1,3 +1,7 @@
+**Silicon Valley’s Spying Problem Goes Beyond Nvidia**\
+`Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.`\
+https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html
+
 **Here’s What Happened to the Semiautomatic Weapons Ban**\
 `From 1994 to 2004, a federal law banned the manufacturing, sale and possession of certain types of semiautomatic rifles.`\
 https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html

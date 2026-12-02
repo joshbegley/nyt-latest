@@ -114,13 +114,13 @@ https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordabili
 `Nvidia is only the latest of President Trump’s arguably impeachable offenses.`\
 https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html
 
-**Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift**\
-`In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.`\
-https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html
-
 **Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles**\
 `A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.`\
 https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html
+
+**Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift**\
+`In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.`\
+https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html
 
 **Every Nation Has ‘Buried Giants’**\
 `Can the truth rip a society apart? On “The Ezra Klein Show,” Kazuo Ishiguro explores the tension between peace and historical memory, drawing on his novel “The Buried Giant.”`\
@@ -138,7 +138,7 @@ https://www.nytimes.com/2026/12/02/realestate/which-725000-home-would-you-pick.h
 `Our film critics rank their 10 favorites of the year.`\
 https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html
 
-**Silicon Valley’s A.I. Giants Have Become Prize Targets for Spies**\
+**Silicon Valley’s Spying Problem Goes Beyond Nvidia**\
 `Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.`\
 https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html
 
@@ -158,13 +158,13 @@ https://www.nytimes.com/2026/12/02/nyregion/gridlock-alert-days-nyc.html
 `A new biography of the Nobelist Niels Bohr captures both his radical contributions to quantum mechanics and his largely conventional life.`\
 https://www.nytimes.com/2026/12/02/books/review/the-man-who-broke-reality-philip-ball.html
 
-**For Sale: A 1769 Observatory Commissioned by King George III**\
-`Eager to view Venus’s orbit, the 18th-century royal had this astronomical observatory built for him. Now it is listed for $23 million, with permission to more than double the footprint.`\
-https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commissioned-by-king-george-iii.html
-
 **The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.**\
 `China’s imports of oil through the strait were higher than before the war. Oil flows to India and South Korea have also bounced back.`\
 https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html
+
+**For Sale: A 1769 Observatory Commissioned by King George III**\
+`Eager to view Venus’s orbit, the 18th-century royal had this astronomical observatory built for him. Now it is listed for $23 million, with permission to more than double the footprint.`\
+https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commissioned-by-king-george-iii.html
 
 **Does Location-Tracking Hurt Relationships?**\
 `Do you share your location with friends or family? Does it strengthen your bonds or create problems?`\
@@ -193,8 +193,4 @@ https://www.nytimes.com/2026/12/02/theater/harry-hamlin-lisa-rinna-a-wonderful-l
 **A Guide to Holiday Movies Streaming This Season**\
 `From a Swedish sister swap to an all-star gospel blowout in New York City, here are 10 new festive films to stream.`\
 https://www.nytimes.com/2026/12/02/movies/christmas-movies-streaming.html
-
-**The World Has a Fertilizer Crisis. These Farmers Have a Solution.**\
-`A large-scale program in southern India has spared farmers from shortages of fertilizer by using locally available, natural ingredients.`\
-https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html
 
