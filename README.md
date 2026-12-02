@@ -1,3 +1,7 @@
+**How the Supreme Court Could Further Expand Gun Rights**\
+`As two major cases are set to test the bounds of the Second Amendment, Abbie VanSickle, a New York Times reporter, looks at recent Supreme Court opinions that show how the conservative majority has expanded gun rights.`\
+https://www.nytimes.com/video/us/100000011315606/how-the-supreme-court-could-further-expand-gun-rights.html
+
 **For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’**\
 `Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
 https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/02/nyregion/nyc-subway-internet-wifi-cell-servic
 **NYT Spelling Bee Answers for December 2, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/02/crosswords/spelling-bee-forum.html
-
-**A Gift Rug With Trump’s Face on It Floored Jimmy Kimmel**\
-`Kimmel said the personalized gift from the president of Azerbaijan showed he “has obviously been paying attention to how to get Trump to play nice.”`\
-https://www.nytimes.com/2026/12/02/arts/television/jimmy-kimmel-trump-gift-rug.html
 
