@@ -1,3 +1,7 @@
+**Do Spain’s Elections Signal a Right-Wing Turn in Europe?**\
+`Immigration, income inequality and inflation haven’t had the same influence elsewhere that they’ve had in the E.U.`\
+https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html
+
 **The Sculptor Ann Agee Pays Homage to a ‘World of Women’**\
 `Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Art Center.`\
 https://www.nytimes.com/2026/12/02/arts/design/ann-agee-sculpture-art-basel-miami-beach.html

@@ -1,3 +1,7 @@
+**Do Spain’s Elections Signal a Right-Wing Turn in Europe?**\
+`Immigration, income inequality and inflation haven’t had the same influence elsewhere that they’ve had in the E.U.`\
+https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html
+
 **The Sculptor Ann Agee Pays Homage to a ‘World of Women’**\
 `Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Art Center.`\
 https://www.nytimes.com/2026/12/02/arts/design/ann-agee-sculpture-art-basel-miami-beach.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/02/theater/ian-mckellen-lear-yard-theatre-london
 **If the Supreme Court Rejects Bans on AR-15s, What’s Next for Gun Control?**\
 `The justices have upheld some restrictions on firearms in recent years.`\
 https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html
-
-**Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets**\
-`Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.`\
-https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
