@@ -1,3 +1,7 @@
+**Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.**\
+`A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton.`\
+https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html
+
 **Warren Buffett Didn’t Need His Name on a Building**\
 `He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html
@@ -169,8 +173,4 @@ https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigati
 **Can I Make My College Friend Group’s Next Trip Adults-Only?**\
 `A reader asks how to propose a weekend getaway that allows old college buddies to catch up without the distraction of young children.`\
 https://www.nytimes.com/2026/12/02/style/adults-only-no-kids-events.html
-
-**A.I. Has a Terrorism Problem**\
-`The A.I. emergency we aren’t paying enough attention to.`\
-https://www.nytimes.com/video/opinion/100000011320379/ai-has-a-terrorism-problem.html
 
