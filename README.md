@@ -1,3 +1,7 @@
+**Everyone in Omaha Has a Warren Buffett Story. Many of Them Are True.**\
+`The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.`\
+https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html
+
 **U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds**\
 `The shift, though small, could have profound implications for the country’s self-image, economy and global standing if sustained in the years ahead.`\
 https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html
@@ -169,8 +173,4 @@ https://www.nytimes.com/2026/12/02/movies/michael-caine-impressions.html
 **Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas**\
 `Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.`\
 https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html
-
-**How Iceland Raced to Save Sailors From a Disaster in Icy Waters**\
-`Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.`\
-https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html
 

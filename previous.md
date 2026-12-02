@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/12/02/style/tiny-modern-love-stories-he-kissed-me-u
 `A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.`\
 https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html
 
-**Ford Recalls 700,000 Vehicles for a Serious Safety Defect**\
+**Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect**\
 `A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.`\
 https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
 

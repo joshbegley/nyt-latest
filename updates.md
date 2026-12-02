@@ -1,3 +1,7 @@
+**Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect**\
+`A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.`\
+https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
+
 **Live Updates: Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
