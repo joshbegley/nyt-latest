@@ -1,3 +1,11 @@
+**Officer, 2 Children Killed in New Jersey Shootings**\
+`The slain officer, Evan Sands, of the Barnegat Police Department was shot while trying to stop a car linked to a man suspected of shooting four people.`\
+https://www.nytimes.com/2026/12/02/nyregion/new-jersey-shootings-officer.html
+
+**California Storm’s Rain Totals Set Records in Los Angeles and Beyond**\
+`Clearer skies were forecast for Wednesday as the storm moved east and weakened.`\
+https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html
+
 **Restaurant Review: Tavern Next Door in New York**\
 `At Tavern Next Door — the sibling to Red Hook Tavern that shares its kitchen and menu — it’s best to stick to the marquee dish.`\
 https://www.nytimes.com/2026/12/02/dining/restaurant-review-tavern-next-door-nyc.html
