@@ -1,3 +1,7 @@
+**If the Supreme Court Rejects Bans on AR-15s, What’s Next for Gun Control?**\
+`The justices have upheld some restrictions on firearms in recent years.`\
+https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html
+
 **Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets**\
 `Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.`\
 https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html
@@ -86,13 +90,13 @@ https://www.nytimes.com/video/us/100000011315606/how-the-supreme-court-could-fur
 `Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
 https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
 
-**Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
-`One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
-https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
-
 **‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
 `Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
 https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
+
+**Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
+`One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
+https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
 
 **Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors**\
 `Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
@@ -181,12 +185,4 @@ https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commis
 **The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.**\
 `China’s imports of oil through the strait were higher than before the war. Oil flows to India and South Korea have also bounced back.`\
 https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html
-
-**Does Location-Tracking Hurt Relationships?**\
-`Do you share your location with friends or family? Does it strengthen your bonds or create problems?`\
-https://www.nytimes.com/2026/12/02/learning/does-location-tracking-hurt-relationships.html
-
-**A.I. Has a Terrorism Problem**\
-`The A.I. emergency we aren’t paying enough attention to.`\
-https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html
 

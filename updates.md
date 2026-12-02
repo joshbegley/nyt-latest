@@ -1,3 +1,7 @@
+**If the Supreme Court Rejects Bans on AR-15s, What’s Next for Gun Control?**\
+`The justices have upheld some restrictions on firearms in recent years.`\
+https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html
+
 **‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
 `Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
 https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
