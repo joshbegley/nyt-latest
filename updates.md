@@ -1,3 +1,11 @@
+**Independent Scientists Find No Lead Contamination After Iowa Army Blast**\
+`The findings support earlier E.P.A. claims that the explosion didn’t launch a toxic plume of lead dust downwind over homes and farms, as the Army had initially warned.`\
+https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html
+
+**Live Updates: Justices Question What Sets AR-15-Style Rifles Apart as They Consider Bans**\
+`A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
+https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
+
 **Officer, 2 Children Killed in New Jersey Shootings**\
 `The slain officer, Evan Sands, of the Barnegat Police Department was shot while trying to stop a car linked to a man suspected of shooting four people.`\
 https://www.nytimes.com/2026/12/02/nyregion/new-jersey-shootings-officer.html

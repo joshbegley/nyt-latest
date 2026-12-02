@@ -1,3 +1,7 @@
+**Independent Scientists Find No Lead Contamination After Iowa Army Blast**\
+`The findings support earlier E.P.A. claims that the explosion didn’t launch a toxic plume of lead dust downwind over homes and farms, as the Army had initially warned.`\
+https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html
+
 **Officer, 2 Children Killed in New Jersey Shootings**\
 `The slain officer, Evan Sands, of the Barnegat Police Department was shot while trying to stop a car linked to a man suspected of shooting four people.`\
 https://www.nytimes.com/2026/12/02/nyregion/new-jersey-shootings-officer.html
@@ -70,7 +74,7 @@ https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.htm
 `From 1994 to 2004, a federal law banned the manufacturing, sale and possession of certain types of semiautomatic rifles.`\
 https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html
 
-**Live Updates: Gun Rights Supporters Press Supreme Court to Reject Bans on AR-15-Style Rifles**\
+**Live Updates: Justices Question What Sets AR-15-Style Rifles Apart as They Consider Bans**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
@@ -138,21 +142,21 @@ https://www.nytimes.com/video/us/100000011315606/how-the-supreme-court-could-fur
 `Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
 https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
 
-**Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
-`One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
-https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
-
 **‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial**\
 `Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.`\
 https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html
 
-**Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors**\
-`Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
-https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
+**Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
+`One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
+https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html
 
 **This Should Be Task 1 for Schumer**\
 `It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
 https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
+
+**Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors**\
+`Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.`\
+https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html
 
 **How The New York Times Covers Supreme Court Arguments**\
 `A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.`\
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/02/opinion/charity-holiday-gift-global-health.ht
 **U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case**\
 `U.S. Attorney Andrew S. Boutros is due to testify before a federal judge as part of an inquiry into potential prosecutorial misconduct.`\
 https://www.nytimes.com/2026/12/02/us/broadview-six-ice-protestors-andrew-boutros.html
-
-**Why Did So Many Democrats Vote Against This Near-Miraculous Piece of Goldilocks Legislation?**\
-`The comfortable passage of the permitting bill may obscure the remarkable Democratic intraparty divide it opened up.`\
-https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordability.html
 
