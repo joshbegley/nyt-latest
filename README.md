@@ -1,3 +1,11 @@
+**On Trump and Nvidia, Rubio Walks a Delicate Line**\
+`Secretary of State Marco Rubio has been an outspoken critic of China’s government. But he has mostly sidestepped questions about the scandal involving the chipmaker.`\
+https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html
+
+**Sean Duffy Blames Contractor for Nationwide Ground Stop**\
+`Transportation Secretary Sean Duffy blamed a contractor for the nationwide ground stop last month that caused thousands of flights to be canceled. Mr. Duffy acknowledged the Federal Aviation Administration could have done more to oversee the work.`\
+https://www.nytimes.com/video/us/politics/100000011321222/sean-duffy-faa-ground-stop.html
+
 **How the Trump Administration’s Plans Could Shake Up School Meals**\
 `If approved, new regulations would direct schools to serve more protein and whole grains and fewer added sugars and fried foods.`\
 https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference
 **Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee**\
 `The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.`\
 https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html
-
-**Can You Kill Democracy? Spain’s Government Invites You to Try.**\
-`Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.`\
-https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html
-
-**Epstein Files Bill Heads to Trump After Clearing Congress**\
-`Legislation to enforce a transparency law enacted last year after resistance from the Trump administration sailed through both chambers this week after Republicans defied their leaders to force it to the floor.`\
-https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html
 
 **Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
