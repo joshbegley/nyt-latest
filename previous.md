@@ -1,3 +1,7 @@
+**Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas**\
+`Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.`\
+https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html
+
 **How Iceland Raced to Save Sailors From a Disaster in Icy Waters**\
 `Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.`\
 https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/02/opinion/junot-diaz-nyt-175.html
 **She Was Expected to Die as a Toddler. She’s 13 Now.**\
 `Emma Larson was diagnosed with spinal muscular atrophy as a baby. A new drug came in time to save her life, but not early enough for her to be unaffected by the disease.`\
 https://www.nytimes.com/2026/12/02/well/spinraza-sma-spinal-muscular-atrophy.html
-
-**In Search of Colorado’s Arborglyphs, History Hidden in the Aspens**\
-`Century-old markings from shepherds in the San Juan Mountains in Colorado are fading. It’s a race and a treasure hunt to find them before they’re gone.`\
-https://www.nytimes.com/2026/12/02/style/colorado-aspen-arborglyph-trees.html
 

@@ -1,3 +1,7 @@
+**Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas**\
+`Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.`\
+https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html
+
 **This Should Be Task 1 for Schumer**\
 `It is a choice between a Democratic majority that can govern and accomplish its goals and one that must explain its failures to a restless electorate.`\
 https://www.nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html
