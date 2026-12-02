@@ -1,3 +1,11 @@
+**Appellate Court Overturns Decision to Delay Nidal Hasan’s Execution**\
+`Former Maj. Nidal Malik Hasan, who killed 13 people at Fort Hood, Texas, in 2009, is scheduled to die by firing squad.`\
+https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
+
+**Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
+`Also, the conflict over the Strait of Hormuz has quietly escalated. Here’s the latest at the end of Wednesday.`\
+https://www.nytimes.com/2026/12/02/briefing/supreme-court-seems-skeptical-of-bans-on-ar-15-style-guns.html
+
 **The Aftermath of a Strike in Central Kyiv**\
 `Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the capital Kyiv — an area long considered relatively safe, wreaking havoc on busy streets lined with restaurants and landmark buildings. The attacks on the capital Kyiv and its suburbs killed at least ten and injured dozens, according to Ukrainian officials. Constant Méheut reports from the scene near the opera house downtown.`\
 https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html
