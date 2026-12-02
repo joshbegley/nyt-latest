@@ -1,3 +1,7 @@
+**Gun Fight**\
+`We look at two gun rights cases before the Supreme Court.`\
+https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html
+
 **Life Inside Russia and Ukraine’s ‘Kill Zone’**\
 `All along the 750-mile front line in Ukraine, armies of drones watch, hunt and strike anything that dares to move.`\
 https://www.nytimes.com/2026/12/02/podcasts/the-daily/russia-ukraine-kill-zone-drones.html
