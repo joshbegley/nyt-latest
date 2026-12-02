@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/02/nyregion/senate-bronx-brooklyn-stewart-cousin
 `David Kim, a senior at the University of Georgia, designed sweatshirts with his name on them after noticing students wearing sweatshirts with “Parke” across their chests. To his surprise, his design went viral.`\
 https://www.nytimes.com/video/style/100000011318758/david-kim-parke-sweatshirt.html
 
-**Trump Administration Proposals Could Lead to Broad Changes to American Diets**\
+**Trump Administration Proposes First Definition for Ultraprocessed Foods**\
 `Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.`\
 https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html
 
