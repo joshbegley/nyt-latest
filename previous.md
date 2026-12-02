@@ -1,3 +1,7 @@
+**Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires**\
+`In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.`\
+https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html
+
 **In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain**\
 `Residents described seeing cars floating down roads. A man, 72, was missing after water and debris crashed through his hillside home.`\
 https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/01/nyregion/juvenile-center-investigation-omari-
 **How Nvidia’s A.I. Chips Were Smuggled Into China**\
 `How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know.`\
 https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html
-
-**White House Confirms Lutnick Will Testify, Reversing Earlier Refusal**\
-`The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.`\
-https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html
 
 **Live Updates: Intense Rain Pummels L.A., Caking Region With Heaps of Muddy Debris**\
 `Ventura County was hard hit by floods and landslides as a powerful storm moved through Southern California. But officials in Los Angeles said the worst of the rain was “behind us.”`\

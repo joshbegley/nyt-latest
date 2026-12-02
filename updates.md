@@ -1,3 +1,7 @@
+**Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires**\
+`In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.`\
+https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html
+
 **Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack**\
 `A man, an immigrant from China, suffered severe head injuries in the assault in Brooklyn. His cousin said he was in a coma on life support. “He never woke up,” he said.`\
 https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html
