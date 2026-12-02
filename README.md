@@ -1,3 +1,7 @@
+**Michael Caine Made Every Movie His Own, With ‘Dark Knight,’ ‘Get Carter’ and More**\
+`He knew how to act for the camera, including when and how to hold back, whether the role was a protective butler or a coldblooded killer.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-acting-batman-begins-get-carter.html
+
 **Tennessee Will Move Christa Pike From Infirmary Isolation, Lawyers Say**\
 `Lawyers for Ms. Pike, who survived a botched execution for a 1995 murder, said her isolation violated an agreement to allow her interaction with other inmates.`\
 https://www.nytimes.com/2026/12/01/us/christa-pike-tennessee-execution.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/video/us/politics/100000011318149/washington-dc-fda-bren
 **Playing the Inside Game, Schumer Returns as Majority Leader**\
 `The veteran of almost 50 years in Congress held off a challenge as his colleagues took a look and voted their own interests, not the demands of activist groups.`\
 https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html
-
-**Since ‘Batman Begins,’ Michael Caine Was Christopher Nolan’s Go-To Guy**\
-`He took the role of Alfred in “Batman Begins” and appeared in seven more films by the director.`\
-https://www.nytimes.com/2026/12/01/movies/michael-caine-christopher-nolan.html
 
 **Live Updates: Rescuers Save People From Raging Currents in Drenching L.A. Rain**\
 `Ventura County was hit hard by floods and landslides as warnings and evacuation orders sprawled across Southern California into San Diego.`\
