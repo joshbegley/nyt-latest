@@ -1,3 +1,7 @@
+**Live Updates: Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
+`A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
+https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
+
 **U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds**\
 `The shift, though small, could have profound implications for the country’s self-image, economy and global standing if sustained in the years ahead.`\
 https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html

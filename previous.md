@@ -138,7 +138,7 @@ https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.htm
 `From 1994 to 2004, a federal law banned the manufacturing, sale and possession of certain types of semiautomatic rifles.`\
 https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html
 
-**Live Updates: Majority of Justices Seems Skeptical of Bans on AR-15-Style Guns**\
+**Live Updates: Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
 `A dozen states have banned the guns owned by millions of Americans, and the justices’ decision could neutralize them and any effort in Congress to revive a ban.`\
 https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15
 
