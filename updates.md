@@ -1,3 +1,7 @@
+**Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson**\
+`The action stars team up for the festive heist comedy “The Man With the Bag.” They discuss the joys and dietary challenges of playing Santa, as well as who is better at singing.`\
+https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html
+
 **Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas**\
 `Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.`\
 https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html

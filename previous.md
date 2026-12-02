@@ -176,7 +176,7 @@ https://www.nytimes.com/2026/12/02/books/review/olga-tokarczuk-primeval-and-othe
 
 **Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson**\
 `The action stars team up for the festive heist comedy “The Man With the Bag.” They discuss the joys and dietary challenges of playing Santa, as well as who is better at singing.`\
-https://www.nytimes.com/2026/12/02/movies/arnold-schwarzenegger-and-alan-ritchson-interview.html
+https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html
 
 **Word of the Day: dirigible**\
 `This word has appeared in three articles on NYTimes.com in the past year. Can you use it in a sentence?`\
