@@ -1,3 +1,7 @@
+**Trump Administration Proposes First Definition for Ultraprocessed Foods**\
+`Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.`\
+https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html
+
 **Adrienne Kennedy Has Died. Her Fierce Plays Challenged Audiences.**\
 `Her experimental works carried political overtones and explored issues related to being Black in general and a Black woman in particular. She was 95.`\
 https://www.nytimes.com/2026/12/02/theater/adrienne-kennedy-dead.html
