@@ -1,3 +1,7 @@
+**The Indiana Trucker Documenting Life as a Wife Under the Taliban**\
+`Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?`\
+https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html
+
 **Warren Buffett, Billionaire Investor and Philanthropist, Dies at 96**\
 `One of the world’s richest men, Warren Buffett earned widespread admiration for his financial wisdom and generous philanthropy.`\
 https://www.nytimes.com/video/us/100000011319677/warren-buffett-dead.html
