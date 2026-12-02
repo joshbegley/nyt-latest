@@ -1,6 +1,6 @@
 **For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’**\
 `Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.`\
-https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-meeting-woodstock-capitalism.html
+https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html
 
 **Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar**\
 `One message cites “resource limitations” in stopping the investigation of a senior Trump adviser, Tom Homan, who was said to have accepted $50,000 in cash from undercover F.B.I. agents.`\
