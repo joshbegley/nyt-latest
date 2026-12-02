@@ -1,3 +1,19 @@
+**Majority of Americans Favor Banning AR-15-Style Weapons**\
+`Recent polling shows most Americans want stricter gun laws. The Supreme Court will hear arguments on local and state bans on military-style guns.`\
+https://www.nytimes.com/2026/12/02/us/politics/ar-15-popularity-polls.html
+
+**Maceo Parker, Saxophonist for James Brown, P-Funk and Prince, Has Died**\
+`“Maceo! Blow your horn!,” Mr. Brown would say to the soul-funk musician, who also played on era-defining hits Parliament and others. Mr. Parker was 83.`\
+https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-dead.html
+
+**Nick Reiner’s Psychiatrist ‘Failed’ Him Before His Parents’ Killings, Lawyers Say**\
+`In court papers, a civil lawyer for Mr. Reiner, who is accused of killing his parents, took issue with his psychiatric care leading up to the tragedy.`\
+https://www.nytimes.com/2026/12/02/movies/nick-reiner-killings-psychiatrist.html
+
+**How Many AR-15s Are There in the U.S.?**\
+`The estimated number is central to a Supreme Court case and it varies by millions.`\
+https://www.nytimes.com/2026/12/02/us/politics/ar-15-gun-supply-use.html
+
 **Ian McKellen Brings Stardust and Self-Reflection to a ‘Lear’ of His Own**\
 `Mixing scenes from Shakespeare’s tragedy with personal reminiscences, the 87-year-old actor commands an intimate, experimental production.`\
 https://www.nytimes.com/2026/12/02/theater/ian-mckellen-lear-yard-theatre-london.html
@@ -138,13 +154,13 @@ https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordabili
 `Nvidia is only the latest of President Trump’s arguably impeachable offenses.`\
 https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html
 
-**Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift**\
-`In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.`\
-https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html
-
 **Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles**\
 `A pair of major Second Amendment cases test the constitutionality of state and local laws, including one from Connecticut passed after the mass shooting at Sandy Hook Elementary School.`\
 https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html
+
+**Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift**\
+`In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.`\
+https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html
 
 **Every Nation Has ‘Buried Giants’**\
 `Can the truth rip a society apart? On “The Ezra Klein Show,” Kazuo Ishiguro explores the tension between peace and historical memory, drawing on his novel “The Buried Giant.”`\
@@ -161,20 +177,4 @@ https://www.nytimes.com/2026/12/02/realestate/which-725000-home-would-you-pick.h
 **Best Movies of 2026**\
 `Our film critics rank their 10 favorites of the year.`\
 https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html
-
-**Silicon Valley’s Spying Problem Goes Beyond Nvidia**\
-`Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.`\
-https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html
-
-**The World’s Largest Wildlife Crossing Is Opening Near Los Angeles**\
-`The project aims to provide safe passage over Highway 101 for mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures.`\
-https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html
-
-**Why a Toothless U.S. Agency Could Offer an ‘Open Invitation to Corruption’**\
-`The Federal Election Commission, which has not met in 19 months, has a backlog of more than 300 cases. Dozens are likely to be dismissed altogether.`\
-https://www.nytimes.com/2026/12/02/us/politics/federal-election-commission-paralysis.html
-
-**It’s a Gridlock Alert Day. Will You Think Twice About Driving?**\
-`Today is the first of 12 such alert days this month. Experts disagree over whether the designation deters New Yorkers from getting in their cars.`\
-https://www.nytimes.com/2026/12/02/nyregion/gridlock-alert-days-nyc.html
 
