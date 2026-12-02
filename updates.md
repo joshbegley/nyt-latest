@@ -1,3 +1,7 @@
+**Michael Caine Made Every Movie His Own, With ‘Dark Knight,’ ‘Get Carter’ and More**\
+`He knew how to act for the camera, including when and how to hold back, whether the role was a protective butler or a coldblooded killer.`\
+https://www.nytimes.com/2026/12/01/movies/michael-caine-acting-batman-begins-get-carter.html
+
 **Tennessee Will Move Christa Pike From Infirmary Isolation, Lawyers Say**\
 `Lawyers for Ms. Pike, who survived a botched execution for a 1995 murder, said her isolation violated an agreement to allow her interaction with other inmates.`\
 https://www.nytimes.com/2026/12/01/us/christa-pike-tennessee-execution.html
