@@ -1,3 +1,7 @@
+**Spanish Police Ask to Investigate Pedro Sánchez**\
+`Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.`\
+https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html
+
 **Everyone in Omaha Has a Warren Buffett Story. Many of Them Are True.**\
 `The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.`\
 https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html
@@ -169,8 +173,4 @@ https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-marke
 **Michael Caine Was the Most Impersonated Voice in the Business**\
 `The British actor had a voice everyone loved to imitate — including Caine himself.`\
 https://www.nytimes.com/2026/12/02/movies/michael-caine-impressions.html
-
-**Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas**\
-`Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.`\
-https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html
 

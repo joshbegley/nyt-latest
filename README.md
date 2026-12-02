@@ -1,3 +1,11 @@
+**Warren Buffett Didn’t Need His Name on a Building**\
+`He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself.`\
+https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html
+
+**The Most Glaring Contradiction in Jensen Huang’s Testimony**\
+`Lawmakers shared revelations from the Nvidia chief executive’s testimony on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips.`\
+https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html
+
 **Spanish Police Ask to Investigate Pedro Sánchez**\
 `Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.`\
 https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html
@@ -165,12 +173,4 @@ https://www.nytimes.com/2026/12/02/style/adults-only-no-kids-events.html
 **A.I. Has a Terrorism Problem**\
 `The A.I. emergency we aren’t paying enough attention to.`\
 https://www.nytimes.com/video/opinion/100000011320379/ai-has-a-terrorism-problem.html
-
-**What Warren Buffett Meant for Business, Markets and More**\
-`Mr. Buffett left behind a legacy centered on investing, capitalism with a conscience and philanthropy.`\
-https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html
-
-**Michael Caine Was the Most Impersonated Voice in the Business**\
-`The British actor had a voice everyone loved to imitate — including Caine himself.`\
-https://www.nytimes.com/2026/12/02/movies/michael-caine-impressions.html
 
