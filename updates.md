@@ -1,3 +1,15 @@
+**NYPD Officer Charged With Drunken Driving After Striking Man**\
+`The officer was driving back from an office holiday party in Manhattan when she crashed her Ford Bronco into a man, prosecutors said.`\
+https://www.nytimes.com/2026/12/03/nyregion/nypd-officer-driving-under-influence-charge.html
+
+**Third Youth Charged with Attempted Murder in Subway Attack**\
+`Wednesday’s arrest was the third in connection with an assault last week that left a Chinese immigrant in critical condition.`\
+https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.html
+
+**Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns**\
+`Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies.`\
+https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html
+
 **NYPD Officer Charged With Vehicular Assault and Driving Under the Influence**\
 `The officer was driving back from an office holiday party in Manhattan when she crashed her Ford Bronco into a man, prosecutors said.`\
 https://www.nytimes.com/2026/12/03/nyregion/nypd-officer-driving-under-influence-charge.html

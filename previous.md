@@ -1,4 +1,4 @@
-**NYPD Officer Charged With Vehicular Assault and Driving Under the Influence**\
+**NYPD Officer Charged With Drunken Driving After Striking Man**\
 `The officer was driving back from an office holiday party in Manhattan when she crashed her Ford Bronco into a man, prosecutors said.`\
 https://www.nytimes.com/2026/12/03/nyregion/nypd-officer-driving-under-influence-charge.html
 
@@ -23,7 +23,7 @@ https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html
 https://www.nytimes.com/2026/12/03/travel/new-passport-agencies.html
 
 **Third Youth Charged with Attempted Murder in Subway Attack**\
-`A 16-year-old girl was arrested on Wednesday in connection with an attack last week that left a Chinese immigrant in critical condition.`\
+`Wednesday’s arrest was the third in connection with an assault last week that left a Chinese immigrant in critical condition.`\
 https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.html
 
 **Huang Says He Had Security Clearance but Did Not Report His Affair**\
@@ -159,7 +159,7 @@ https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html
 
 **Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns**\
-`Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.`\
+`Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies.`\
 https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html
 
 **Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu**\
