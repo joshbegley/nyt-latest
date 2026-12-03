@@ -1,4 +1,8 @@
-**Republicans Unleash on Huang, Deepening a Rift With Trump**\
+**Top State Department Lawyer Abruptly Resigns**\
+`The Senate had confirmed Brock Dahl in June to be the Trump administration’s top international law official.`\
+https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html
+
+**Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump**\
 `The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.`\
 https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html
 
@@ -134,13 +138,13 @@ https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html
 `Corrections that appeared in print on Thursday, Dec. 3, 2026.`\
 https://www.nytimes.com/2026/12/03/pageoneplus/corrections-dec-3-2026.html
 
-**To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
-`The industry has learned exactly the wrong lesson.`\
-https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
-
 **I’m Warren Buffett’s Son. How Much Does One Person Need?**\
 `My dad played by the rules. He knew they were rigged.`\
 https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
+
+**To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
+`The industry has learned exactly the wrong lesson.`\
+https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
 
 **Jensen Huang Faces Senate Grilling in First Public Testimony**\
 `Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks.`\
@@ -177,8 +181,4 @@ https://www.nytimes.com/interactive/2026/12/03/travel/things-to-do-north-lake-ta
 **Jensen Huang’s Insult Vocabulary**\
 `The Jensen Huang saga contains reports of specific — and quite violent — rhetoric in the workplace. Where did it all come from?`\
 https://www.nytimes.com/2026/12/03/style/jensen-huang-nvidia-insults.html
-
-**Day 1 for Terminal 6, and It’s Party Time at J.F.K.**\
-`A flight from Tokyo will be the first to land at the new airline terminal, which features a robotic baggage system and some swanky first-class lounges.`\
-https://www.nytimes.com/2026/12/03/nyregion/day-1-for-terminal-6-and-its-party-time-at-jfk.html
 

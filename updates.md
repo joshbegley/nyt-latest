@@ -1,3 +1,11 @@
+**Top State Department Lawyer Abruptly Resigns**\
+`The Senate had confirmed Brock Dahl in June to be the Trump administration’s top international law official.`\
+https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html
+
+**Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump**\
+`The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.`\
+https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html
+
 **Republicans Unleash on Huang, Deepening a Rift With Trump**\
 `The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.`\
 https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html
