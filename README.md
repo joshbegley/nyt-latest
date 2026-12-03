@@ -1,3 +1,7 @@
+**Warren Buffett Remembered on Wall Street and Beyond**\
+`The investor and philanthropist Warren Buffett, who died on Tuesday, was remembered on Wall Street and in his hometown of Omaha.`\
+https://www.nytimes.com/video/us/100000011322386/warren-buffett-omaha-philanthropy.html
+
 **Regulation of High-Speed E-Bikes Is Expected to Pass in City Council**\
 `The New York City Council, which has introduced nearly two dozen bills targeting electric bikes and scooters, will vote on six of them.`\
 https://www.nytimes.com/2026/12/03/nyregion/nyc-e-bikes-safety-streets-regulations.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.h
 **Where Chinese A.I. Goes From Here**\
 `As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.`\
 https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html
-
-**Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis**\
-`Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.`\
-https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html
 
