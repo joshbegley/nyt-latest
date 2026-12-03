@@ -95,7 +95,7 @@ https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-s
 https://www.nytimes.com/video/us/100000011321703/jensen-huang-nvidia-gtc-conference.html
 
 **Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
-`The new execution date for former Maj. Nidal Malik Hasan came after an appeals court on Wednesday overturned a lower court’s ruling to delay it.`\
+`An appeals court overturned a lower court’s ruling to delay the execution of former Maj. Nidal Malik Hasan. His lawyers appealed the latest decision to the Supreme Court.`\
 https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
 
 **Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\

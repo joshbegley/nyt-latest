@@ -1,3 +1,7 @@
+**Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
+`An appeals court overturned a lower court’s ruling to delay the execution of former Maj. Nidal Malik Hasan. His lawyers appealed the latest decision to the Supreme Court.`\
+https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
+
 **A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says**\
 `The sale price was more than double what the auction house had expected for the serving bowl, which was made in the 1730s and weighs about 44 pounds.`\
 https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html
