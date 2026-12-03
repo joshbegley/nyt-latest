@@ -1,3 +1,7 @@
+**‘Behemoth!’ Review: Pedro Pascal at a Charming, Restless Tempo**\
+`The director Tony Gilroy knows nothing turns on an audience like old-fashioned movie-star sizzle. Here, Pascal is a cellist running to, and from, women.`\
+https://www.nytimes.com/2026/12/03/movies/behemoth-review-pedro-pascal-tony-gilroy.html
+
 **A Bar Exam Tampering Scandal Upends Arkansas’s Legal Profession**\
 `An alleged scheme to manipulate bar exam scores over five years has led to 65 felony counts and upended the legal profession in the state.`\
 https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html
 **Corrections: Dec. 3, 2026**\
 `Corrections that appeared in print on Thursday, Dec. 3, 2026.`\
 https://www.nytimes.com/2026/12/03/pageoneplus/corrections-dec-3-2026.html
-
-**I’m Warren Buffett’s Son. How Much Does One Person Need?**\
-`My dad played by the rules. He knew they were rigged.`\
-https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
 
