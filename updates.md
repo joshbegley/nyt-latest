@@ -1,3 +1,7 @@
+**U.S. Manufacturing Shows Signs of a Rebound Thanks to the A.I. Build-Out**\
+`The growth is concentrated in capital-intensive, high-tech sectors like semiconductors, aerospace and defense.`\
+https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html
+
 **Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook**\
 `European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”`\
 https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html
