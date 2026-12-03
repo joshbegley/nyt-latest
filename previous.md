@@ -190,11 +190,11 @@ https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html
 `A study ranked the best warm-weather cities to spend winters — and spend less money.`\
 https://www.nytimes.com/2026/12/03/realestate/best-snowbird-cities.html
 
-**‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront**\
-`Tribal leaders had seen Senator Martin Heinrich, a New Mexico Democrat, as an ally and a friend, until he helped negotiate bipartisan legislation that they fear will weaken tribal sovereignty.`\
-https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html
-
 **The Details That Make ‘Widow’s Bay’ Great TV**\
 `The New York Times TV critic Caroline Darya Framke discusses the production design from “Widow’s Bay,” one of her top TV shows of the year.`\
 https://www.nytimes.com/video/arts/television/100000011291070/the-details-that-make-widows-bay-great-tv.html
+
+**‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront**\
+`Tribal leaders had seen Senator Martin Heinrich, a New Mexico Democrat, as an ally and a friend, until he helped negotiate bipartisan legislation that they fear will weaken tribal sovereignty.`\
+https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html
 
