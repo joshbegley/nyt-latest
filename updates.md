@@ -1,3 +1,11 @@
+**Maceo Parker: 7 Essential Songs and Where to Stream Them**\
+`The saxophonist’s disciplined work within a horn section and percussive jabs as a soloist made him a sought-after sideman and an often sampled figure in hip-hop.`\
+https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-songs-stream.html
+
+**World’s Largest Wildlife Crossing Opens Near Los Angeles**\
+`The Wallis Annenberg Wildlife Crossing, a nearly 13-acre crossing that passes over Highway 101, opened on Wednesday.`\
+https://www.nytimes.com/video/us/100000011321812/california-wildlife-crossing-opens.html
+
 **The Sculptor Ann Agee Pays Homage to a ‘World of Women’**\
 `Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Arts Center.`\
 https://www.nytimes.com/2026/12/02/arts/design/ann-agee-sculpture-art-basel-miami-beach.html
