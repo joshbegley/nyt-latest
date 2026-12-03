@@ -1,3 +1,11 @@
+**Disease Experts Propose National Criteria for What Counts as a Measles Death**\
+`The push for a uniform standard follows a nasty fight between Health Secretary Robert F. Kennedy Jr. and Pennsylvania over deaths the state had attributed to the disease.`\
+https://www.nytimes.com/2026/12/03/health/definition-measles-death.html
+
+**Live Updates: Jensen Huang Testifies Before Senate Over Fears He Created National Security Threat**\
+`Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **What Teenagers Are Saying About Their Side Hustles**\
 `Students share the creative ways they make money — from refurbishing golf balls to running a Halloween haunted house.`\
 https://www.nytimes.com/2026/12/03/learning/what-teenagers-are-saying-about-their-side-hustles.html

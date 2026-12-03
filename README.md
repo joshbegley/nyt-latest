@@ -1,3 +1,7 @@
+**Republicans Unleash on Huang, Deepening a Rift With Trump**\
+`The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.`\
+https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html
+
 **Disease Experts Propose National Criteria for What Counts as a Measles Death**\
 `The push for a uniform standard follows a nasty fight between Health Secretary Robert F. Kennedy Jr. and Pennsylvania over deaths the state had attributed to the disease.`\
 https://www.nytimes.com/2026/12/03/health/definition-measles-death.html
@@ -130,13 +134,13 @@ https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html
 `Corrections that appeared in print on Thursday, Dec. 3, 2026.`\
 https://www.nytimes.com/2026/12/03/pageoneplus/corrections-dec-3-2026.html
 
-**I’m Warren Buffett’s Son. How Much Does One Person Need?**\
-`My dad played by the rules. He knew they were rigged.`\
-https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
-
 **To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
 `The industry has learned exactly the wrong lesson.`\
 https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
+
+**I’m Warren Buffett’s Son. How Much Does One Person Need?**\
+`My dad played by the rules. He knew they were rigged.`\
+https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
 
 **Jensen Huang Faces Senate Grilling in First Public Testimony**\
 `Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks.`\
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/03/style/jensen-huang-nvidia-insults.html
 **Day 1 for Terminal 6, and It’s Party Time at J.F.K.**\
 `A flight from Tokyo will be the first to land at the new airline terminal, which features a robotic baggage system and some swanky first-class lounges.`\
 https://www.nytimes.com/2026/12/03/nyregion/day-1-for-terminal-6-and-its-party-time-at-jfk.html
-
-**Best New Wine Books of 2026 to Read or Give This Holiday Season**\
-`A world history of wine, the history of a storied California winemaking family and reflections on making wine in Italy and France contribute to a superb year.`\
-https://www.nytimes.com/2026/12/03/dining/drinks/best-wine-books-2026.html
 
