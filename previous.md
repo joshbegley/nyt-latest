@@ -127,7 +127,7 @@ https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
 https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html
 
 **The Sculptor Ann Agee Pays Homage to a ‘World of Women’**\
-`Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Art Center.`\
+`Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Arts Center.`\
 https://www.nytimes.com/2026/12/02/arts/design/ann-agee-sculpture-art-basel-miami-beach.html
 
 **At Art Basel Miami Beach, a Shared Past In North Africa and Latin America Converge**\

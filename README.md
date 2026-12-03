@@ -1,3 +1,11 @@
+**Maceo Parker: 7 Essential Songs and Where to Stream Them**\
+`The saxophonist’s disciplined work within a horn section and percussive jabs as a soloist made him a sought-after sideman and an often sampled figure in hip-hop.`\
+https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-songs-stream.html
+
+**World’s Largest Wildlife Crossing Opens Near Los Angeles**\
+`The Wallis Annenberg Wildlife Crossing, a nearly 13-acre crossing that passes over Highway 101, opened on Wednesday.`\
+https://www.nytimes.com/video/us/100000011321812/california-wildlife-crossing-opens.html
+
 **Southern California Digs Out From Record-Breaking Storm and Heavy Floods**\
 `“I didn’t expect to wake up to beachfront property,” said one homeowner in Ventura County, which took the brunt of this week’s storm.`\
 https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html
 **U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds**\
 `The shift, though small, could have profound implications for the country’s self-image, economy and global standing if sustained in the years ahead.`\
 https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html
-
-**Tiny Love Stories: ‘He Kissed Me Under the Clock’**\
-`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
-https://www.nytimes.com/2026/12/02/style/tiny-modern-love-stories-he-kissed-me-under-the-clock.html
-
-**California Judge Likely to Rule Against Tesla in Racism Case**\
-`A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.`\
-https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html
 

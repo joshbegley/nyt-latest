@@ -1,3 +1,7 @@
+**The Sculptor Ann Agee Pays Homage to a ‘World of Women’**\
+`Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Arts Center.`\
+https://www.nytimes.com/2026/12/02/arts/design/ann-agee-sculpture-art-basel-miami-beach.html
+
 **Southern California Digs Out From Record-Breaking Storm and Heavy Floods**\
 `“I didn’t expect to wake up to beachfront property,” said one homeowner in Ventura County, which took the brunt of this week’s storm.`\
 https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html
