@@ -1,3 +1,7 @@
+**Jensen Huang Says Alice Huang Asked for a Job at Nvidia in 2026**\
+`While testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, C.E.O of Nvidia, said that Alice Huang had asked for a job at Nvidia in 2026.`\
+https://www.nytimes.com/video/us/100000011324107/jensen-huang-nvidia-job-alice-huang.html
+
 **Trump Said Fed Chairman Called Him to Laud Strong Economy**\
 `The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.`\
 https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html
 **Syrian Military Officers Killed in Incident in Saudi Arabia**\
 `The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.`\
 https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html
-
-**Sandra Hüller Takes T’s Culture Quiz**\
-`The actress Sandra Hüller talks about the song that makes her love show tunes and reveals her must-have ingredient in any recipe.`\
-https://www.nytimes.com/video/t-magazine/100000011303268/sandra-huller-takes-ts-culture-quiz.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\

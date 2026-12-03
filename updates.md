@@ -1,3 +1,11 @@
+**Trump Said Fed Chairman Called Him to Laud Strong Economy**\
+`The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.`\
+https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html
+
+**We Analyzed the Opinion Essays You Shared Most This Year. Are You OK?**\
+`The year in Opinion, wrapped.`\
+https://www.nytimes.com/2026/12/03/opinion/spotify-wrapped-nyt.html
+
 **Notable Deaths of 2026**\
 `As the year winds to a close, we’re recalling those we’ve lost who forged consequential lives.`\
 https://www.nytimes.com/interactive/2026/obituaries/notable-deaths.html
