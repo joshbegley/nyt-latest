@@ -1,3 +1,15 @@
+**A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea**\
+`The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.`\
+https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html
+
+**Quote of the Day: Devoted to Finding Art in the Woods of Colorado**\
+`Quotation of the Day for Thursday, December 3, 2026.`\
+https://www.nytimes.com/2026/12/03/pageoneplus/quote-of-the-day-devoted-to-finding-art-in-the-woods-of-colorado.html
+
+**From the Front Page: A Gas Leak in India Kills Thousands on Dec. 3, 1984**\
+`A cloud of toxic gas escaped from a pesticide plant operated by a Union Carbide subsidiary in Bhopal, killing thousands of people in one of the world’s worst industrial disasters.`\
+https://www.nytimes.com/2026/12/03/learning/from-the-front-page-a-gas-leak-in-india-kills-thousands-on-dec-3-1984.html
+
 **Warren Buffett’s Unconventional Approach to Marriage, Before Open Relationships Hit the Mainstream**\
 `The “Oracle of Omaha” seemed to be ahead of his time in unconventional matters of the heart.`\
 https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/02/arts/design/ann-agee-sculpture-art-basel-miam
 **At Art Basel Miami Beach, a Shared Past In North Africa and Latin America Converge**\
 `In Miami Beach, two galleries will bring together two artists with more in common than meets the eye.`\
 https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-tunisia-chile-galleries.html
-
-**How Miami Art Week Handles Art Fair Fatigue**\
-`The amount of art fairs worldwide has swelled, as has the price for galleries to participate. What’s the art world to do?`\
-https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-fairs.html
-
-**At Miami Art Week, a Study of Music and Migration Lands on the Beach**\
-`A monumental work by the multimedia artist Christopher Joshua Benton explores music and migration.`\
-https://www.nytimes.com/2026/12/02/arts/design/miami-art-week-faena-hotel.html
-
-**Catherine Petitgas Has Been the Impetus Behind the Bienal de Yucatán**\
-`Catherine Petitgas has been the impetus behind the Bienal de Yucatán, which made its debut last month.`\
-https://www.nytimes.com/2026/12/02/arts/design/yucatan-merida-catherine-petitgas.html
 

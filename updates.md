@@ -1,3 +1,15 @@
+**A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea**\
+`The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.`\
+https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html
+
+**Quote of the Day: Devoted to Finding Art in the Woods of Colorado**\
+`Quotation of the Day for Thursday, December 3, 2026.`\
+https://www.nytimes.com/2026/12/03/pageoneplus/quote-of-the-day-devoted-to-finding-art-in-the-woods-of-colorado.html
+
+**From the Front Page: A Gas Leak in India Kills Thousands on Dec. 3, 1984**\
+`A cloud of toxic gas escaped from a pesticide plant operated by a Union Carbide subsidiary in Bhopal, killing thousands of people in one of the world’s worst industrial disasters.`\
+https://www.nytimes.com/2026/12/03/learning/from-the-front-page-a-gas-leak-in-india-kills-thousands-on-dec-3-1984.html
+
 **Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
 `The new execution date for former Maj. Nidal Malik Hasan came after an appeals court on Wednesday overturned a lower court’s ruling to delay it.`\
 https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
