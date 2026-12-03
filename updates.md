@@ -1,3 +1,11 @@
+**Filmmaker Describes Capturing Russian Strike on Kyiv Opera House**\
+`Gregory Vepryk, a documentary filmmaker, was recording a rehearsal of the Ukrainian ballet’s Christmas show when a Russian drone struck near the opera house in Kyiv on Wednesday.`\
+https://www.nytimes.com/video/world/europe/100000011323364/filmmaker-russian-strike-kyiv-opera-house.html
+
+**Fertility Doctor Sexually Abused Patients for Years, Lawsuit Says**\
+`The doctor is accused of abusing more than a dozen women in Brooklyn over 20 years, who say he was protected by his relationships in Orthodox Jewish communities.`\
+https://www.nytimes.com/2026/12/03/nyregion/fertility-clinic-sexual-abuse-nyc-lawsuit.html
+
 **Historic Headlines Quiz, Vol. 2**\
 `Can you figure out the missing words from these front-page headlines?`\
 https://www.nytimes.com/quiz/2026/12/03/learning/historic-headlines-quiz-vol-2.html

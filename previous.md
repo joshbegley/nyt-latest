@@ -1,3 +1,11 @@
+**Filmmaker Describes Capturing Russian Strike on Kyiv Opera House**\
+`Gregory Vepryk, a documentary filmmaker, was recording a rehearsal of the Ukrainian ballet’s Christmas show when a Russian drone struck near the opera house in Kyiv on Wednesday.`\
+https://www.nytimes.com/video/world/europe/100000011323364/filmmaker-russian-strike-kyiv-opera-house.html
+
+**Fertility Doctor Sexually Abused Patients for Years, Lawsuit Says**\
+`The doctor is accused of abusing more than a dozen women in Brooklyn over 20 years, who say he was protected by his relationships in Orthodox Jewish communities.`\
+https://www.nytimes.com/2026/12/03/nyregion/fertility-clinic-sexual-abuse-nyc-lawsuit.html
+
 **Historic Headlines Quiz, Vol. 2**\
 `Can you figure out the missing words from these front-page headlines?`\
 https://www.nytimes.com/quiz/2026/12/03/learning/historic-headlines-quiz-vol-2.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html
 **Need a Passport in a Pinch? More Options Are on the Way.**\
 `The first of six new passport agencies is set to open on Dec. 14, part of a yearslong effort to make the approval process faster, easier and more affordable.`\
 https://www.nytimes.com/2026/12/03/travel/new-passport-agencies.html
-
-**Third Youth Charged with Attempted Murder in Subway Attack**\
-`Wednesday’s arrest was the third in connection with an assault last week that left a Chinese immigrant in critical condition.`\
-https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.html
-
-**Huang Says He Had Security Clearance but Did Not Report His Affair**\
-`The Nvidia chief executive’s testimony on Thursday was the first time he had acknowledged having held a security clearance, which a number of technology executives who do work with the government are granted.`\
-https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html
 
