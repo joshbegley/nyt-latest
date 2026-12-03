@@ -1,3 +1,7 @@
+**Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station**\
+`The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.`\
+https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html
+
 **Live Updates: Jensen Huang Testifies Before Senators Who Fear He Created a National Security Threat**\
 `Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
