@@ -1,3 +1,11 @@
+**Video Shows Man Trying to Break Into South Texas Mosque Before Fire**\
+`Authorities were investigating what led to two blazes at mosques on Dec. 1 in Texas’ Rio Grande Valley. Community leaders suspect arson and blame politics.`\
+https://www.nytimes.com/2026/12/03/us/south-texas-mosque-fires-video.html
+
+**Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar**\
+`The legislation was designed to speed construction of all sorts of big energy projects. But a big question is whether the president will still try to thwart renewable energy.`\
+https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html
+
 **What’s Going On in This Picture? | Dec. 7, 2026**\
 `Look closely at this image, stripped of its caption, and join the moderated conversation about what you and other students see.`\
 https://www.nytimes.com/2026/12/03/learning/whats-going-on-in-this-picture-dec-7-2026.html

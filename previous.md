@@ -1,3 +1,7 @@
+**Video Shows Man Trying to Break Into South Texas Mosque Before Fire**\
+`Authorities were investigating what led to two blazes at mosques on Dec. 1 in Texas’ Rio Grande Valley. Community leaders suspect arson and blame politics.`\
+https://www.nytimes.com/2026/12/03/us/south-texas-mosque-fires-video.html
+
 **What’s Going On in This Picture? | Dec. 7, 2026**\
 `Look closely at this image, stripped of its caption, and join the moderated conversation about what you and other students see.`\
 https://www.nytimes.com/2026/12/03/learning/whats-going-on-in-this-picture-dec-7-2026.html
@@ -94,7 +98,7 @@ https://www.nytimes.com/2026/12/03/dining/stew-season-at-last.html
 `Reading recommendations from critics and editors at The New York Times.`\
 https://www.nytimes.com/2026/12/03/books/review/new-recommended-books.html
 
-**Trump to Sign BAAJA Permitting Bill That Could Curb Attacks on Wind and Solar**\
+**Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar**\
 `The legislation was designed to speed construction of all sorts of big energy projects. But a big question is whether the president will still try to thwart renewable energy.`\
 https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html
 
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timel
 **And Now, Melissa Clark’s Classic Potato Latkes**\
 `I’ve been making the same latkes for decades. It’s the toppings where I go a little nuts.`\
 https://www.nytimes.com/2026/12/03/dining/and-now-melissa-clarks-classic-potato-latkes.html
-
-**Adrienne Kennedy: Intimate Truths Refracted in a Hall of Mirrors**\
-`The playwright’s dreamlike, sometimes violent works taught us about the blurry boundary between the autobiographical and the surreal.`\
-https://www.nytimes.com/2026/12/03/theater/adrienne-kennedy-appraisal-dead.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
