@@ -1,3 +1,11 @@
+**Third Youth Charged with Attempted Murder in Subway Attack**\
+`A 16-year-old girl was arrested on Wednesday in connection with an attack last week that left a Chinese immigrant in critical condition.`\
+https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.html
+
+**Huang says he had a security clearance but that he did not report his affair with a Chinese executive.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/03/business/huang-says-he-had-a-security-clearance-but-that-he-did-not-report-his-affair-with-a-chinese-executive.html
+
 **‘Everybody Digs Bill Evans’ Review: Melancholy in a Minor Key**\
 `This moody biopic of the famed jazz pianist, starring Anders Danielsen Lie, focuses more on Evans’ anguished interludes than his transcendent music.`\
 https://www.nytimes.com/2026/12/03/movies/everybody-digs-bill-evans-review.html
