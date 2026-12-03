@@ -1,4 +1,8 @@
 **Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
+`The new execution date for former Maj. Nidal Malik Hasan came after an appeals court on Wednesday overturned a lower court’s ruling to delay it.`\
+https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
+
+**Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
 `Former Maj. Nidal Malik Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009. The Army said Mr. Hasan’s execution had been rescheduled to Saturday.`\
 https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
 
