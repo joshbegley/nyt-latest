@@ -1,3 +1,11 @@
+**Judge Blocks Washington State’s Transgender Sports Ban for Now**\
+`Voters last month approved a ballot measure barring transgender girls from high school sports, but a federal judge stopped the law from taking effect.`\
+https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html
+
+**Trump Pardons Clean Air Act Violators, Drug Offenders**\
+`The president has been using his clemency powers to send political messages, including undermining a bedrock environmental law disdained by Republicans.`\
+https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html
+
 **Russia Pushes Widely Dismissed Tale of French-British Plot**\
 `A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.`\
 https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/03/arts/dance/review-ailey-luther-vandross-jamar
 **Oregon Supreme Court Upholds Limits on Gun Magazine Capacity**\
 `The ruling from the state’s high court came four years after Oregon voters narrowly approved a suite of gun control measures, including the magazine limits.`\
 https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html
-
-**NYPD Officer Charged With Drunken Driving After Striking Man**\
-`The officer was driving back from an office holiday party in Manhattan when she crashed her Ford Bronco into a man, prosecutors said.`\
-https://www.nytimes.com/2026/12/03/nyregion/nypd-officer-driving-under-influence-charge.html
-
-**Trump and Jeffries Talk Health Care and Immigration in Cordial Call**\
-`It was the first time that President Trump had called the top Democrat, who is on track to be speaker in January, since midterm elections that swept his party into power.`\
-https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html
 
