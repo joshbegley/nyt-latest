@@ -1,3 +1,19 @@
+**California’s Attorney General Won’t Defend the State’s Death Penalty Law**\
+`Rob Bonta, the attorney general, said he believes that capital punishment has been applied with racial bias. His move could eventually prevent prosecutors from seeking the death penalty.`\
+https://www.nytimes.com/2026/12/03/us/california-death-penalty-rob-bonta.html
+
+**How Do Octopus and Squid Brains Get So Big?**\
+`Cephalopods build their large, complex nervous systems using new neurons from an organ entirely outside the brain.`\
+https://www.nytimes.com/2026/12/03/science/octopus-big-brain-cephalopod.html
+
+**How Terrorists Are Weaponizing A.I.**\
+`Terrorists are paying A.I. customers just like anyone else. Antonia Juelich, a terrorism researcher at the University of Cambridge, interviewed 27 former Boko Haram militants about how the terrorist organization uses A.I. to upgrade explosives and plan deadly attacks. As Big Tech takes terrorists’ subscription money, it’s clear A.I. labs can’t be trusted to regulate themselves. Fortunately, a fix already exists. Lawmakers just need to know where to look.`\
+https://www.nytimes.com/video/opinion/100000011323292/how-terrorists-are-weaponizing-ai.html
+
+**Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts**\
+`Defense Secretary Pete Hegseth has defended his initial request for $1.5 trillion as a “generational investment.”`\
+https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html
+
 **Judge Reawakens Possible Sanctions Inquiry in Abrego Garcia Case**\
 `The move to revisit the prospect of an investigation into the Justice Department’s actions came as the department has faced similar scrutiny on an array of other legal fronts.`\
 https://www.nytimes.com/2026/12/03/us/abrego-garcia-justice-department.html
@@ -169,14 +185,6 @@ https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html
 **Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption**\
 `The cryptocurrency fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.`\
 https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
-
-**Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical**\
-`An 18-song live show, conceived by the Hallmark star Jonathan Bennett, will debut next year in Florida, with a national tour expected in 2028.`\
-https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html
-
-**‘November 1963’ Review: What if the Mob Helped Oswald?**\
-`John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
-https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\

@@ -1,3 +1,7 @@
+**C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women**\
+`A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.`\
+https://www.nytimes.com/2026/12/03/health/cdc-backs-away-from-warning-on-measles-risks-for-pregnant-women.html
+
 **California’s Attorney General Won’t Defend the State’s Death Penalty Law**\
 `Rob Bonta, the attorney general, said he believes that capital punishment has been applied with racial bias. His move could eventually prevent prosecutors from seeking the death penalty.`\
 https://www.nytimes.com/2026/12/03/us/california-death-penalty-rob-bonta.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.ht
 **Modi Reasserts Grip on Power in India After Months of Struggle**\
 `Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.`\
 https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html
-
-**Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption**\
-`The cryptocurrency fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.`\
-https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
