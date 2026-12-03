@@ -50,8 +50,8 @@ https://www.nytimes.com/2026/12/03/learning/whats-going-on-in-this-graph-dec-9-2
 `Mayor Zohran Mamdani began to tell lawmakers that he supported Senator Shelley Mayer to lead the State Senate, but some Democrats didn’t welcome his involvement.`\
 https://www.nytimes.com/2026/12/03/nyregion/mamdani-senate-majority-leader-mayer.html
 
-**The Year in Opinion, Wrapped**\
-`Are your reading habits as cryptic as your Spotify streams?`\
+**We Analyzed the Opinion Essays You Shared Most This Year. Are You OK?**\
+`The year in Opinion, wrapped.`\
 https://www.nytimes.com/2026/12/03/opinion/spotify-wrapped-nyt.html
 
 **Inside NYT Interviews With Hailey Bieber, Pedro Pascal and More**\
