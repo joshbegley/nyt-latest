@@ -1,3 +1,7 @@
+**Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems**\
+`Bitcoin fell to its lowest level in more than two years, as federal agencies warned that A.I. could threaten the systems that crypto currencies rely on.`\
+https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
+
 **Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical**\
 `An 18-song live show, conceived by the Hallmark star Jonathan Bennett, will debut next year in Florida, with a national tour expected in 2028.`\
 https://www.nytimes.com/2026/12/03/business/media/hallmark-is-turning-its-christmas-show-empire-into-a-stage-musical.html
