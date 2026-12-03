@@ -1,9 +1,17 @@
+**Mississippi Republicans Approve Redrawn State Supreme Court Map**\
+`The new judicial districts, passed months after the U.S. Supreme Court’s weakening of the Voting Rights Act, show the redistricting wars may not be over.`\
+https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html
+
+**A Trash Day on the New York City Subway System**\
+`Several trains’ brakes activated during the morning rush hour, creating a cascade of delays in Manhattan that stretched into the afternoon on Thursday. But why?`\
+https://www.nytimes.com/2026/12/03/nyregion/subway-commutes-delays-debris-nyc-mta.html
+
 **There’s More Than One Way to Smuggle a Story Out of Communist Poland**\
 `Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.`\
 https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html
 
 **Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’**\
-`The book, “Princes of Thieves,” by the journalist Matthew Cole, says Mr. Kushner was given access to bank accounts containing roughly $2 billion when he was heavily involved in Mideast diplomacy.`\
+`The book, “Princes and Thieves,” by the journalist Matthew Cole, says Mr. Kushner was given access to bank accounts containing roughly $2 billion when he was heavily involved in Mideast diplomacy.`\
 https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html
 
 **Get a Job, in This Economy? Here’s How.**\
@@ -177,18 +185,6 @@ https://www.nytimes.com/video/world/middleeast/100000011322728/russia-strikes-uk
 **‘Behemoth!’ Review: Pedro Pascal at a Charming, Restless Tempo**\
 `The director Tony Gilroy knows nothing turns on an audience like old-fashioned movie-star sizzle. Here, Pascal is a cellist running to, and from, women.`\
 https://www.nytimes.com/2026/12/03/movies/behemoth-review-pedro-pascal-tony-gilroy.html
-
-**A Bar Exam Tampering Scandal Upends Arkansas’s Legal Profession**\
-`An alleged scheme to manipulate bar exam scores over five years has led to 65 felony counts and upended the legal profession in the state.`\
-https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html
-
-**Jensen Huang Says He Doesn’t Believe Alice Huang Is a Chinese Spy**\
-`Testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, the C.E.O of Nvidia, said that he doesn’t believe that Alice Huang, a woman whom he had an affair with, is a Chinese spy.`\
-https://www.nytimes.com/video/us/100000011323389/jensen-alice-huang-chinese-spy.html
-
-**What Journalism Mattered Most to You in 2026?**\
-`We want to know the coverage that stood out to you in 2026.`\
-https://www.nytimes.com/2026/12/03/insider/noteworthy-journalism-2026.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\

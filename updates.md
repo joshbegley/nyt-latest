@@ -1,3 +1,11 @@
+**Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing**\
+`In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.`\
+https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html
+
+**Disney Doesn’t Want You to See ‘Song of the South’**\
+`The case for watching ‘Song of the South’`\
+https://www.nytimes.com/2026/12/03/opinion/song-south-disney-movie.html
+
 **There’s More Than One Way to Smuggle a Story Out of Communist Poland**\
 `Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.`\
 https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html
