@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/03/business/media/hallmark-is-turning-its-christ
 `John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
-**Live Updates: Jensen Huang Faces Senate as Lawmakers Raise National Security Worries**\
+**Live Updates: Jensen Huang to Face Senate Soon as Lawmakers Raise National Security Worries**\
 `Lawmakers will press Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
@@ -181,8 +181,4 @@ https://www.nytimes.com/2026/12/03/movies/the-fox-review.html
 **‘Bucks Harbor’ Review: What It Means To Be a Man**\
 `A gorgeous documentary about a Maine community tells a story about fathers and sons, pain and growth, and lobsters.`\
 https://www.nytimes.com/2026/12/03/movies/bucks-harbor-review.html
-
-**Bacon and de Kooning, Together, but Still Strangers**\
-`The Lévy Gorvy Dayan gallery has paired two 20th-century giants who lived on separate continents and represented opposing styles. (But it’s no “Krasner/Pollock.”)`\
-https://www.nytimes.com/2026/12/03/arts/design/bacon-dekooning-levy-gorvy-dayan-gallery-review.html
 
