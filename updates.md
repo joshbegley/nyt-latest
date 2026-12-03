@@ -1,3 +1,15 @@
+**Mississippi Republicans Approve Redrawn State Supreme Court Map**\
+`The new judicial districts, passed months after the U.S. Supreme Court’s weakening of the Voting Rights Act, show the redistricting wars may not be over.`\
+https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html
+
+**A Trash Day on the New York City Subway System**\
+`Several trains’ brakes activated during the morning rush hour, creating a cascade of delays in Manhattan that stretched into the afternoon on Thursday. But why?`\
+https://www.nytimes.com/2026/12/03/nyregion/subway-commutes-delays-debris-nyc-mta.html
+
+**Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’**\
+`The book, “Princes and Thieves,” by the journalist Matthew Cole, says Mr. Kushner was given access to bank accounts containing roughly $2 billion when he was heavily involved in Mideast diplomacy.`\
+https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html
+
 **Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing**\
 `In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.`\
 https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html
