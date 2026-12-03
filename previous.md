@@ -156,7 +156,7 @@ https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.htm
 
 **Huang Says He Had Security Clearance but Did Not Report His Affair**\
 `The Nvidia chief executive’s testimony on Thursday was the first time he had acknowledged having held a security clearance, which a number of technology executives who do work with the government are granted.`\
-https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html
+https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html
 
 **‘Everybody Digs Bill Evans’ Review: Melancholy in a Minor Key**\
 `This moody biopic of the famed jazz pianist, starring Anders Danielsen Lie, focuses more on Evans’ anguished interludes than his transcendent music.`\

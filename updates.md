@@ -1,3 +1,7 @@
+**Huang Says He Had Security Clearance but Did Not Report His Affair**\
+`The Nvidia chief executive’s testimony on Thursday was the first time he had acknowledged having held a security clearance, which a number of technology executives who do work with the government are granted.`\
+https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html
+
 **Get a Job, in This Economy? Here’s How.**\
 `The application process has turned digital and faceless. That makes forging off-line connections even more important.`\
 https://www.nytimes.com/2026/12/03/briefing/how-to-get-a-job-career-tips.html
