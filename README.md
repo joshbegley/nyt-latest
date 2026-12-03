@@ -1,3 +1,7 @@
+**What’s Going On in This Picture? | Dec. 7, 2026**\
+`Look closely at this image, stripped of its caption, and join the moderated conversation about what you and other students see.`\
+https://www.nytimes.com/2026/12/03/learning/whats-going-on-in-this-picture-dec-7-2026.html
+
 **Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns**\
 `Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.`\
 https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/03/dining/and-now-melissa-clarks-classic-potato-
 **Adrienne Kennedy: Intimate Truths Refracted in a Hall of Mirrors**\
 `The playwright’s dreamlike, sometimes violent works taught us about the blurry boundary between the autobiographical and the surreal.`\
 https://www.nytimes.com/2026/12/03/theater/adrienne-kennedy-appraisal-dead.html
-
-**With its Métiers d’Art Show, Chanel Delves Deeper Into ‘Sexy’**\
-`Matthieu Blazy brings some va-va-voom to his Métiers d’Art show.`\
-https://www.nytimes.com/2026/12/03/style/jerry-hall-chanel-metiers-d-art.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
