@@ -1,6 +1,10 @@
+**A Bar Exam Tampering Scandal Upends Arkansas’s Legal Profession**\
+`An alleged scheme to manipulate bar exam scores over five years has led to 65 felony counts and upended the legal profession in the state.`\
+https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html
+
 **Jensen Huang Says He Doesn’t Believe Alice Huang Is a Chinese Spy**\
 `Testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, the C.E.O of Nvidia, said that he doesn’t believe that Alice Huang, a woman whom he had an affair with, is a Chinese spy.`\
-https://www.nytimes.com/video/us/100000011323389/jensen-huang-says-he-doesnt-believe-alice-huang-is-a-chinese-spy.html
+https://www.nytimes.com/video/us/100000011323389/jensen-alice-huang-chinese-spy.html
 
 **What Journalism Mattered Most to You in 2026?**\
 `We want to know the coverage that stood out to you in 2026.`\
@@ -90,8 +94,8 @@ https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.ht
 `Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.`\
 https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html
 
-**Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption**\
-`Bitcoin fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that cryptocurrencies rely on.`\
+**Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption**\
+`The cryptocurrency fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.`\
 https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
 
 **Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical**\
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/03/pageoneplus/corrections-dec-3-2026.html
 **I’m Warren Buffett’s Son. How Much Does One Person Need?**\
 `My dad played by the rules. He knew they were rigged.`\
 https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
-
-**To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
-`The industry has learned exactly the wrong lesson.`\
-https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
 
