@@ -1,3 +1,7 @@
+**Historic Headlines Quiz, Vol. 2**\
+`Can you figure out the missing words from these front-page headlines?`\
+https://www.nytimes.com/quiz/2026/12/03/learning/historic-headlines-quiz-vol-2.html
+
 **Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases**\
 `The Trump administration already significantly weakened the regulation in 2025.`\
 https://www.nytimes.com/2026/12/03/us/justice-dept-seeks-to-revise-rule-shielding-reporters-in-leak-cases.html

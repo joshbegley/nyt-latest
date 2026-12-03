@@ -1,3 +1,7 @@
+**Historic Headlines Quiz, Vol. 2**\
+`Can you figure out the missing words from these front-page headlines?`\
+https://www.nytimes.com/quiz/2026/12/03/learning/historic-headlines-quiz-vol-2.html
+
 **Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases**\
 `The Trump administration already significantly weakened the regulation in 2025.`\
 https://www.nytimes.com/2026/12/03/us/justice-dept-seeks-to-revise-rule-shielding-reporters-in-leak-cases.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.htm
 **Huang Says He Had Security Clearance but Did Not Report His Affair**\
 `The Nvidia chief executive’s testimony on Thursday was the first time he had acknowledged having held a security clearance, which a number of technology executives who do work with the government are granted.`\
 https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html
-
-**‘Everybody Digs Bill Evans’ Review: Melancholy in a Minor Key**\
-`This moody biopic of the famed jazz pianist, starring Anders Danielsen Lie, focuses more on Evans’ anguished interludes than his transcendent music.`\
-https://www.nytimes.com/2026/12/03/movies/everybody-digs-bill-evans-review.html
 
