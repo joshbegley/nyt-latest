@@ -1,3 +1,7 @@
+**Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns**\
+`Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.`\
+https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html
+
 **Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu**\
 `Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.`\
 https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html
