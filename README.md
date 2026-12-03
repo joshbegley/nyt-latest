@@ -1,3 +1,7 @@
+**Israel’s Eisenkot Overcomes Political Snag in Effort to Oust Netanyahu**\
+`Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.`\
+https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennet.html
+
 **Hot War**\
 `We look at what’s going on in the Strait of Hormuz.`\
 https://www.nytimes.com/2026/12/03/briefing/strait-of-hormuz.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/03/realestate/best-snowbird-cities.html
 **The Details That Make ‘Widow’s Bay’ Great TV**\
 `The New York Times TV critic Caroline Darya Framke discusses the production design from “Widow’s Bay,” one of her top TV shows of the year.`\
 https://www.nytimes.com/video/arts/television/100000011291070/the-details-that-make-widows-bay-great-tv.html
-
-**‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront**\
-`Tribal leaders had seen Senator Martin Heinrich, a New Mexico Democrat, as an ally and a friend, until he helped negotiate bipartisan legislation that they fear will weaken tribal sovereignty.`\
-https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html
 
