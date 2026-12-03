@@ -1,3 +1,11 @@
+**You Don’t Promote Free Speech by Stifling It**\
+`Writers who want to create their own free speech group should not support a ban on Israeli free expression.`\
+https://www.nytimes.com/2026/12/03/opinion/pen-boycott-israel-gaza-writers.html
+
+**China Is Rebuilding Its Spy Service for the A.I. Contest**\
+`Once focused on the Communist Party’s political enemies, China’s main spy agency has a new target: Silicon Valley.`\
+https://www.nytimes.com/2026/12/03/opinion/nvidia-spy-scandal-china.html
+
 **A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea**\
 `The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.`\
 https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
 **Do Spain’s Elections Signal a Right-Wing Turn in Europe?**\
 `Immigration, income inequality and inflation haven’t had the same influence elsewhere that they’ve had in the E.U.`\
 https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html
-
-**The Sculptor Ann Agee Pays Homage to a ‘World of Women’**\
-`Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Arts Center.`\
-https://www.nytimes.com/2026/12/02/arts/design/ann-agee-sculpture-art-basel-miami-beach.html
-
-**At Art Basel Miami Beach, a Shared Past In North Africa and Latin America Converge**\
-`In Miami Beach, two galleries will bring together two artists with more in common than meets the eye.`\
-https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-tunisia-chile-galleries.html
 
