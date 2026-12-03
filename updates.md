@@ -1,5 +1,9 @@
 **So Long, Aqueduct**\
 `This week on “METRO,” Sarah Koenig bids farewell — or is it good riddance? — to New York City’s last thoroughbred racetrack.`\
+https://www.nytimes.com/2026/12/03/podcasts/aqueduct-racetrack-horses.html
+
+**So Long, Aqueduct**\
+`This week on “METRO,” Sarah Koenig bids farewell — or is it good riddance? — to New York City’s last thoroughbred racetrack.`\
 https://www.nytimes.com/2026/12/03/podcasts/so-long-aqueduct.html
 
 **Gun Control Advocates Rally as Supreme Court Weighs AR-15-Style Rifle Bans**\

@@ -1,6 +1,6 @@
 **So Long, Aqueduct**\
 `This week on “METRO,” Sarah Koenig bids farewell — or is it good riddance? — to New York City’s last thoroughbred racetrack.`\
-https://www.nytimes.com/2026/12/03/podcasts/so-long-aqueduct.html
+https://www.nytimes.com/2026/12/03/podcasts/aqueduct-racetrack-horses.html
 
 **Gun Control Advocates Rally as Supreme Court Weighs AR-15-Style Rifle Bans**\
 `A majority of the Supreme Court’s justices expressed doubt on Wednesday about the constitutionality of state and local government bans on AR-15-style rifles.`\
