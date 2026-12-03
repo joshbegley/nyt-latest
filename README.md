@@ -1,3 +1,11 @@
+**Live Updates: Jensen Huang to Face Senate Grilling on China and Security**\
+`Mr. Huang, recently reinstated as chief executive of the chipmaker Nvidia, will be questioned by the Senate Banking Committee on his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
+**Round 2 in Washington for Jensen Huang**\
+`The embattled C.E.O. of Nvidia could face another grilling on Capitol Hill on Thursday over questions about chips and national security.`\
+https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html
+
 **Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns**\
 `Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.`\
 https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/03/theater/hanukkah-spectacular-charmz-reindeer-
 **Book Review: ‘The Great Age of Storytelling,’ by Michael Dirda**\
 `At least according to a new book by the Pulitzer Prize-winning critic Michael Dirda.`\
 https://www.nytimes.com/2026/12/03/books/review/michael-dirda-great-age-of-storytelling.html
-
-**Charged Twice for a Rental Car? What One Couple Learned After a $1,000 Mix-Up.**\
-`A couple who spent their 25th anniversary in Las Vegas ended up with about $1,000 in extra charges on their debit card. Was Avis or their bank to blame?`\
-https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html
-
-**Feeling the Chill? Here Are the Best Cities for Snowbirds**\
-`A study ranked the best warm-weather cities to spend winters — and spend less money.`\
-https://www.nytimes.com/2026/12/03/realestate/best-snowbird-cities.html
 
