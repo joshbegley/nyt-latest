@@ -1,3 +1,7 @@
+**C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women**\
+`A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.`\
+https://www.nytimes.com/2026/12/03/health/cdc-backs-away-from-warning-on-measles-risks-for-pregnant-women.html
+
 **California’s Attorney General Won’t Defend the State’s Death Penalty Law**\
 `Rob Bonta, the attorney general, said he believes that capital punishment has been applied with racial bias. His move could eventually prevent prosecutors from seeking the death penalty.`\
 https://www.nytimes.com/2026/12/03/us/california-death-penalty-rob-bonta.html

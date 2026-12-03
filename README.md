@@ -1,6 +1,6 @@
 **C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women**\
 `A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.`\
-https://www.nytimes.com/2026/12/03/health/cdc-backs-away-from-warning-on-measles-risks-for-pregnant-women.html
+https://www.nytimes.com/2026/12/03/health/cdc-measles-pregnant-women.html
 
 **California’s Attorney General Won’t Defend the State’s Death Penalty Law**\
 `Rob Bonta, the attorney general, said he believes that capital punishment has been applied with racial bias. His move could eventually prevent prosecutors from seeking the death penalty.`\
@@ -31,7 +31,7 @@ https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hear
 https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html
 
 **Jensen Huang Grilled About His Relationship With Alice Huang**\
-`Senator John Kennedy, Republican of Louisiana, grilled Jensen Huang, C.E.O of Nvidia, about his relationship with Alice Huang during a Senate Banking Committee hearing on Thursday`\
+`Senator John Kennedy, Republican of Louisiana, grilled Jensen Huang, C.E.O of Nvidia, about his relationship with Alice Huang during a Senate Banking Committee hearing on Thursday.`\
 https://www.nytimes.com/video/us/100000011323882/jensen-huang-john-kennedy-senate-hearing.html
 
 **Supreme Court Views on an Assault Weapons Ban**\
