@@ -1,3 +1,11 @@
+**Warren Buffett’s Unconventional Approach to Marriage, Before Open Relationships Hit the Mainstream**\
+`The “Oracle of Omaha” seemed to be ahead of his time in unconventional matters of the heart.`\
+https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html
+
+**Telegram Alerting Washington to Pearl Harbor Attack Is Recovered 85 Years Later**\
+`The document, tracked down by federal agents, will go on public display starting Thursday at the National Archives Museum in Washington.`\
+https://www.nytimes.com/2026/12/02/us/pearl-harbor-attack-telegram.html
+
 **Justice Dept. Argues Second-Home Tax Violates U.S. Constitution**\
 `The department filed a “statement of interest” in State Supreme Court to support two challenges to the second-home tax that is backed by Mayor Zohran Mamdani and Gov. Kathy Hochul.`\
 https://www.nytimes.com/2026/12/02/nyregion/second-home-tax-mamdani-doj.html

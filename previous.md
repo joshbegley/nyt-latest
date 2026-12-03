@@ -1,3 +1,11 @@
+**Warren Buffett’s Unconventional Approach to Marriage, Before Open Relationships Hit the Mainstream**\
+`The “Oracle of Omaha” seemed to be ahead of his time in unconventional matters of the heart.`\
+https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html
+
+**Telegram Alerting Washington to Pearl Harbor Attack Is Recovered 85 Years Later**\
+`The document, tracked down by federal agents, will go on public display starting Thursday at the National Archives Museum in Washington.`\
+https://www.nytimes.com/2026/12/02/us/pearl-harbor-attack-telegram.html
+
 **Justice Dept. Argues Second-Home Tax Violates U.S. Constitution**\
 `The department filed a “statement of interest” in State Supreme Court to support two challenges to the second-home tax that is backed by Mayor Zohran Mamdani and Gov. Kathy Hochul.`\
 https://www.nytimes.com/2026/12/02/nyregion/second-home-tax-mamdani-doj.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/02/arts/design/miami-art-week-faena-hotel.html
 **Catherine Petitgas Has Been the Impetus Behind the Bienal de Yucatán**\
 `Catherine Petitgas has been the impetus behind the Bienal de Yucatán, which made its debut last month.`\
 https://www.nytimes.com/2026/12/02/arts/design/yucatan-merida-catherine-petitgas.html
-
-**Film Club: ‘A More Neurodiverse Stage’**\
-`A Times culture reporter visits with a theater company for neurodiverse actors. What can we learn from their artistic model?`\
-https://www.nytimes.com/2026/12/02/learning/film-club-a-more-neurodiverse-stage.html
-
-**F.A.A. Oversight Failure Contributed to Ground Stop, Duffy Says**\
-`But the transportation secretary again blamed the contractor L3Harris for the incident, which led to widespread flight delays.`\
-https://www.nytimes.com/2026/12/02/us/politics/faa-ground-stop-duffy-hearing.html
 
