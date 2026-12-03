@@ -1,3 +1,7 @@
+**Justice Dept. Argues Second-Home Tax Violates U.S. Constitution**\
+`The department filed a “statement of interest” in State Supreme Court to support two challenges to the second-home tax that is backed by Mayor Zohran Mamdani and Gov. Kathy Hochul.`\
+https://www.nytimes.com/2026/12/02/nyregion/second-home-tax-mamdani-doj.html
+
 **He Left Guatemala for Opportunity. After the Brooklyn Building Collapse, He Returned to be Buried.**\
 `Edgar Santiago Sapón Gutierrez came from New York to Guatemala, where he toiled at construction sites. Until the day a building collapsed in Brooklyn.`\
 https://www.nytimes.com/interactive/2026/12/02/nyregion/brooklyn-building-collapse-funeral-guatemala.html
