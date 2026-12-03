@@ -1,3 +1,11 @@
+**Third Youth Charged with Attempted Murder in Subway Attack**\
+`A 16-year-old girl was arrested on Wednesday in connection with an attack last week that left a Chinese immigrant in critical condition.`\
+https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.html
+
+**Huang says he had a security clearance but that he did not report his affair with a Chinese executive.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/03/business/huang-says-he-had-a-security-clearance-but-that-he-did-not-report-his-affair-with-a-chinese-executive.html
+
 **‘Everybody Digs Bill Evans’ Review: Melancholy in a Minor Key**\
 `This moody biopic of the famed jazz pianist, starring Anders Danielsen Lie, focuses more on Evans’ anguished interludes than his transcendent music.`\
 https://www.nytimes.com/2026/12/03/movies/everybody-digs-bill-evans-review.html
@@ -173,12 +181,4 @@ https://www.nytimes.com/2026/12/03/opinion/huang-trump-schumer-caine.html
 **Marco Rubio Has Disqualified Himself From the Presidency**\
 `The secretary of state will not save the G.O.P.`\
 https://www.nytimes.com/2026/12/03/opinion/rubio-trump-presidency-ozturk-iran.html
-
-**A Wes Anderson Interior You Can Actually Visit**\
-`Plus: a design destination in Hoboken, herbal teas in Paris — and more recommendations from T Magazine.`\
-https://www.nytimes.com/2026/12/03/t-magazine/wes-anderson-st-moritz-hotel-design.html
-
-**How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker**\
-`Mr. Huang, who is expected to testify in a Senate hearing on Thursday, has made himself the linchpin of the tech industry’s artificial intelligence boom.`\
-https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html
 
