@@ -1,3 +1,11 @@
+**A Tattoo Makes Its Owner Into Both Gallery and Patron**\
+`These art collectors prefer the work that they buy to be portable — very portable.`\
+https://www.nytimes.com/2026/12/02/arts/design/tattoo-art-japan.html
+
+**The Lawyer Turned Collector Who’s Opening Doors for Artists**\
+`Paul David Henderson is known throughout San Francisco as a fervent arts supporter, and owns hundreds of pieces in his personal collection.`\
+https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-paul-henderson.html
+
 **An Informal Sisterhood of Women Is Championing African Art**\
 `Through fairs, residencies, museums and libraries, women are building the infrastructure to ensure that African art is celebrated and studied.`\
 https://www.nytimes.com/2026/12/02/arts/design/art-of-collecting-africa-women.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html
 **Warren Buffett Didn’t Need His Name on a Building**\
 `He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself.`\
 https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html
-
-**The Most Glaring Contradiction in Jensen Huang’s Interview With Congress**\
-`Lawmakers shared revelations from the Nvidia chief executive’s interview on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips.`\
-https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html
-
-**Spanish Police Ask to Investigate Pedro Sánchez**\
-`Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.`\
-https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html
 

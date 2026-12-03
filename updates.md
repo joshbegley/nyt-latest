@@ -1,3 +1,11 @@
+**A Tattoo Makes Its Owner Into Both Gallery and Patron**\
+`These art collectors prefer the work that they buy to be portable — very portable.`\
+https://www.nytimes.com/2026/12/02/arts/design/tattoo-art-japan.html
+
+**The Lawyer Turned Collector Who’s Opening Doors for Artists**\
+`Paul David Henderson is known throughout San Francisco as a fervent arts supporter, and owns hundreds of pieces in his personal collection.`\
+https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-paul-henderson.html
+
 **An Informal Sisterhood of Women Is Championing African Art**\
 `Through fairs, residencies, museums and libraries, women are building the infrastructure to ensure that African art is celebrated and studied.`\
 https://www.nytimes.com/2026/12/02/arts/design/art-of-collecting-africa-women.html

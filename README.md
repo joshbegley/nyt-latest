@@ -1,3 +1,11 @@
+**NYT Crossword Answers for Dec. 03, 2026**\
+`Geoffrey Schorkopf’s puzzle splits it right down the middle.`\
+https://www.nytimes.com/2026/12/02/crosswords/daily-puzzle-2026-12-03.html
+
+**Exhibitions Give Overlooked Women of Art Their Due**\
+`Shows in Oslo and Paris explore the achievements of female artists who often went ignored by museums.`\
+https://www.nytimes.com/2026/12/02/arts/design/women-artists-exhibitions.html
+
 **A Tattoo Makes Its Owner Into Both Gallery and Patron**\
 `These art collectors prefer the work that they buy to be portable — very portable.`\
 https://www.nytimes.com/2026/12/02/arts/design/tattoo-art-japan.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-new-galleri
 **The Local: Moose hoofing**\
 `Also, Metro Surge impacts add up.`\
 https://www.nytimes.com/2026/12/02/briefing/snowless-winter.html
-
-**Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.**\
-`A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton.`\
-https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html
-
-**Warren Buffett Didn’t Need His Name on a Building**\
-`He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself.`\
-https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html
 
