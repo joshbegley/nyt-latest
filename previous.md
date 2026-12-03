@@ -190,7 +190,3 @@ https://www.nytimes.com/2026/12/03/theater/raul-esparza-galileo-broadway.html
 `The growth is concentrated in capital-intensive, high-tech sectors like semiconductors, aerospace and defense.`\
 https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html
 
-**Can a Tradition Be New? Three Holiday Plays Take on the Season.**\
-`Theaters are trying something novel in Baltimore (“Charmz”), Washington (“Hanukkah Spectacular”) and across the U.S. (Thornton Wilder’s “The Long Christmas Dinner”).`\
-https://www.nytimes.com/2026/12/03/theater/hanukkah-spectacular-charmz-reindeer-thornton-wilder.html
-
