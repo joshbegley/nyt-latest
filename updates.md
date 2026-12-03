@@ -1,3 +1,19 @@
+**Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits**\
+`President Trump told The New York Times that Republicans should feel free to investigate Mr. Huang and his company. His remarks come as his embrace of Nvidia’s chief executive becomes a political liability.`\
+https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html
+
+**Where to Eat: And eat and eat**\
+`Plus: The latest restaurant review, a new sushi outpost in N.Y.C. and The Pour.`\
+https://www.nytimes.com/2026/12/03/dining/where-to-eat-and-eat-and-eat.html
+
+**Map: 3.6-Magnitude Earthquake Shakes Southern California**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/03/us/earthquake-southern-california.html
+
+**Prepping Goes Mainstream**\
+`It was once the domain of fringe survivalists. Now, everyday families are keeping emergency stockpiles in case of widespread disruptions.`\
+https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html
+
 **NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook**\
 `The wheel, estimated to be worth more than $40,000, came from a mission that could soon launch to the lunar surface to look for ice.`\
 https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html
