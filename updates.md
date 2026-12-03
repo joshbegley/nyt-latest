@@ -1,3 +1,7 @@
+**Oregon Supreme Court Upholds Limits on Gun Magazine Capacity**\
+`The ruling from state’s high court could end up entangled with the U.S. Supreme Court’s consideration of the legality of AR-15 bans.`\
+https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html
+
 **NYPD Officer Charged With Drunken Driving After Striking Man**\
 `The officer was driving back from an office holiday party in Manhattan when she crashed her Ford Bronco into a man, prosecutors said.`\
 https://www.nytimes.com/2026/12/03/nyregion/nypd-officer-driving-under-influence-charge.html
