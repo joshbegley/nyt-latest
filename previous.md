@@ -1,3 +1,15 @@
+**Jensen Huang Grilled About His Relationship With Alice Huang**\
+`Senator John Kennedy, Republican of Louisiana, grilled Jensen Huang, C.E.O of Nvidia, about his relationship with Alice Huang during a Senate Banking Committee hearing on Thursday`\
+https://www.nytimes.com/video/us/100000011323882/jensen-huang-john-kennedy-senate-hearing.html
+
+**Supreme Court Views on an Assault Weapons Ban**\
+`Readers react after a majority of justices express skeptical views about current restrictions on AR-15-style guns.`\
+https://www.nytimes.com/2026/12/03/opinion/supreme-court-assault-weapons-ban.html
+
+**Review: At Ailey, Both Sides of Luther Vandross’s Book of Love**\
+`Jamar Roberts’s “Power of Love” for Alvin Ailey American Dance Theater is part get on the dance floor, part lonely cry of pain.`\
+https://www.nytimes.com/2026/12/03/arts/dance/review-ailey-luther-vandross-jamar-roberts-power-of-love.html
+
 **Oregon Supreme Court Upholds Limits on Gun Magazine Capacity**\
 `The ruling from state’s high court could end up entangled with the U.S. Supreme Court’s consideration of the legality of AR-15 bans.`\
 https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html
@@ -169,16 +181,4 @@ https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html
 **Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu**\
 `Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.`\
 https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html
-
-**Hot War**\
-`We look at what’s going on in the Strait of Hormuz.`\
-https://www.nytimes.com/2026/12/03/briefing/strait-of-hormuz.html
-
-**Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook**\
-`European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”`\
-https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html
-
-**Strait of Hormuz Strikes Surge, and an Ominous Streak of High Temperatures**\
-`Plus, the best books, movies and TV of the year.`\
-https://www.nytimes.com/2026/12/03/podcasts/the-headlines/attacks-strait-of-hormuz-high-temperatures.html
 
