@@ -1,3 +1,11 @@
+**NYT Crossword Answers for Dec. 03, 2026**\
+`Geoffrey Schorkopf’s puzzle splits it right down the middle.`\
+https://www.nytimes.com/2026/12/02/crosswords/daily-puzzle-2026-12-03.html
+
+**Exhibitions Give Overlooked Women of Art Their Due**\
+`Shows in Oslo and Paris explore the achievements of female artists who often went ignored by museums.`\
+https://www.nytimes.com/2026/12/02/arts/design/women-artists-exhibitions.html
+
 **A Tattoo Makes Its Owner Into Both Gallery and Patron**\
 `These art collectors prefer the work that they buy to be portable — very portable.`\
 https://www.nytimes.com/2026/12/02/arts/design/tattoo-art-japan.html
