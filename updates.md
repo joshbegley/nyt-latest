@@ -1,3 +1,7 @@
+**Kyiv Endures Days of Deadly Russian Strikes**\
+`Russian strikes have killed more than a dozen people in Ukraine’s capital this week, according to officials. The attacks have hit busy areas including a shopping mall and a landmark opera house.`\
+https://www.nytimes.com/video/world/middleeast/100000011322728/russia-strikes-ukraine-kyiv.html
+
 **‘Behemoth!’ Review: Pedro Pascal at a Charming, Restless Tempo**\
 `The director Tony Gilroy knows nothing turns on an audience like old-fashioned movie-star sizzle. Here, Pascal is a cellist running to, and from, women.`\
 https://www.nytimes.com/2026/12/03/movies/behemoth-review-pedro-pascal-tony-gilroy.html
