@@ -1,3 +1,7 @@
+**Inside NYT Interviews With Hailey Bieber, Pedro Pascal and More**\
+`Plus, opening up with Pedro Pascal, going inside the Supreme Court and Reviewing “Pride and Prejudice.”`\
+https://www.nytimes.com/2026/12/03/insider/hailey-bieber-interview-pedro-pascal-scotus.html
+
 **Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home**\
 `His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
 https://www.nytimes.com/2026/12/03/world/americas/winner-of-venezuelas-2024-presidential-vote-edmundo-gonzalez-will-return-home.html
