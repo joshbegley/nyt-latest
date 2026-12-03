@@ -1,3 +1,11 @@
+**An Informal Sisterhood of Women Is Championing African Art**\
+`Through fairs, residencies, museums and libraries, women are building the infrastructure to ensure that African art is celebrated and studied.`\
+https://www.nytimes.com/2026/12/02/arts/design/art-of-collecting-africa-women.html
+
+**Exploring How the French Riviera Influenced Modern Art**\
+`In a popular exhibition, the Royal Academy of Arts in London is showing works by artists who were inspired by the south of France.`\
+https://www.nytimes.com/2026/12/02/arts/design/french-riviera-exhibition-royal-academy.html
+
 **Maceo Parker: 7 Essential Songs and Where to Stream Them**\
 `The saxophonist’s disciplined work within a horn section and percussive jabs as a soloist made him a sought-after sideman and an often sampled figure in hip-hop.`\
 https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-songs-stream.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contr
 **Spanish Police Ask to Investigate Pedro Sánchez**\
 `Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.`\
 https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html
-
-**Omaha Remembers Warren Buffett’s Humble Life and Legacy**\
-`The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.`\
-https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html
-
-**U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds**\
-`The shift, though small, could have profound implications for the country’s self-image, economy and global standing if sustained in the years ahead.`\
-https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html
 
