@@ -1,3 +1,11 @@
+**Regulation of High-Speed E-Bikes Is Expected to Pass in City Council**\
+`The New York City Council, which has introduced nearly two dozen bills targeting electric bikes and scooters, will vote on six of them.`\
+https://www.nytimes.com/2026/12/03/nyregion/nyc-e-bikes-safety-streets-regulations.html
+
+**NYT Spelling Bee Answers for December 3, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/03/crosswords/spelling-bee-forum.html
+
 **Josh Johnson Riffs on Jensen Huang’s ‘Foreign Affairs’**\
 `“The Daily Show” host called Nvidia’s C.E.O. an “A.I. visionary and H.R. nightmare” after his appearance before the House Foreign Affairs Committee.`\
 https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html
 **Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis**\
 `Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.`\
 https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html
-
-**Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move**\
-`American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.`\
-https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
-
-**E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act**\
-`The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.`\
-https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
 

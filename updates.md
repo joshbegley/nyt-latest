@@ -1,3 +1,11 @@
+**Regulation of High-Speed E-Bikes Is Expected to Pass in City Council**\
+`The New York City Council, which has introduced nearly two dozen bills targeting electric bikes and scooters, will vote on six of them.`\
+https://www.nytimes.com/2026/12/03/nyregion/nyc-e-bikes-safety-streets-regulations.html
+
+**NYT Spelling Bee Answers for December 3, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/03/crosswords/spelling-bee-forum.html
+
 **Josh Johnson Riffs on Jensen Huang’s ‘Foreign Affairs’**\
 `“The Daily Show” host called Nvidia’s C.E.O. an “A.I. visionary and H.R. nightmare” after his appearance before the House Foreign Affairs Committee.`\
 https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html
