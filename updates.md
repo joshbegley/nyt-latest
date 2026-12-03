@@ -1,3 +1,11 @@
+**So Long, Aqueduct**\
+`This week on “METRO,” Sarah Koenig bids farewell — or is it good riddance? — to New York City’s last thoroughbred racetrack.`\
+https://www.nytimes.com/2026/12/03/podcasts/so-long-aqueduct.html
+
+**Gun Control Advocates Rally as Supreme Court Weighs AR-15-Style Rifle Bans**\
+`A majority of the Supreme Court’s justices expressed doubt on Wednesday about the constitutionality of state and local government bans on AR-15-style rifles.`\
+https://www.nytimes.com/video/us/100000011322648/supreme-court-ar-15-gun-control.html
+
 **Warren Buffett Remembered on Wall Street and Beyond**\
 `The investor and philanthropist Warren Buffett, who died on Tuesday, was remembered on Wall Street and in his hometown of Omaha.`\
 https://www.nytimes.com/video/us/100000011322386/warren-buffett-omaha-philanthropy.html
