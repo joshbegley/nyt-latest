@@ -1,3 +1,7 @@
+**Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns**\
+`Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.`\
+https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html
+
 **And Now, Melissa Clark’s Classic Potato Latkes**\
 `I’ve been making the same latkes for decades. It’s the toppings where I go a little nuts.`\
 https://www.nytimes.com/2026/12/03/dining/and-now-melissa-clarks-classic-potato-latkes.html
