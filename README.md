@@ -1,3 +1,7 @@
+**The Dodgers Are the Anthropic of Baseball. Can They Be Stopped?**\
+`Reacting to the M.L.B. lockout and the sports world’s looming private-equity blowback.`\
+https://www.nytimes.com/2026/12/03/podcasts/the-dodgers-anthropic-baseball-mlb.html
+
 **So Many Honey Traps, So Little Time**\
 `The hive mind takes many forms.`\
 https://www.nytimes.com/2026/12/03/opinion/huang-trump-schumer-caine.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/03/fashion/jewelry-irregular-pearls.html
 **Should We Be Talking About A.I. Like It’s a Person?**\
 `It’s difficult to avoid anthropomorphizing chatbots. But while human language makes them easier to use, it also makes them more opaque.`\
 https://www.nytimes.com/2026/12/03/magazine/ai-chatbots-human-language.html
-
-**A Silver Pendant Helped a Dublin Artisan Recover from Theft**\
-`Séamus Gill thought he might have to declare bankruptcy after a 2025 robbery, but the small piece he created to keep himself occupied turned things around.`\
-https://www.nytimes.com/2026/12/03/fashion/jewelry-robbery-seamus-gill-dublin.html
 
