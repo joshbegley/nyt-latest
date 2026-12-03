@@ -1,3 +1,7 @@
+**Nvidia C.E.O. Grilled by Senators From Both Parties**\
+`For about three hours, the Nvidia chief executive Jensen Huang was questioned by senators from both parties. He expressed some contrition, but mostly defended his conduct.`\
+https://www.nytimes.com/video/us/politics/100000011322973/nvidia-senate-jensen-huang-trump-china.html
+
 **Senators Excoriate Jensen Huang**\
 `Also, the N.S.A. and tech giants sound a cryptography warning. Here’s the latest at the end of Thursday.`\
 https://www.nytimes.com/2026/12/03/briefing/senate-jensen-huang-hearing.html
