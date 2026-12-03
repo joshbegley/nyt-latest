@@ -1,3 +1,7 @@
+**Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station**\
+`The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.`\
+https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html
+
 **Harry and Meghan Are Denied Taxpayer-Funded Security Once More**\
 `A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.`\
 https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html
 **‘Violent Night 2’ Review: Slay Bells Keep Ringing**\
 `In this action-comedy sequel, David Harbour’s Santa rediscovers the true meaning of Christmas by rescuing a shopping mall from ruthless gangsters.`\
 https://www.nytimes.com/2026/12/03/movies/violent-night-2-review.html
-
-**‘The Gallerist’ Review: Sensing an Opportunity to Cash In**\
-`Natalie Portman stages an accidental death as a work of art in this flimsy satire, which also stars Jenna Ortega and Da’Vine Joy Randolph.`\
-https://www.nytimes.com/2026/12/03/movies/the-gallerist-review.html
 
