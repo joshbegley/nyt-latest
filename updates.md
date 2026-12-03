@@ -1,3 +1,11 @@
+**An Informal Sisterhood of Women Is Championing African Art**\
+`Through fairs, residencies, museums and libraries, women are building the infrastructure to ensure that African art is celebrated and studied.`\
+https://www.nytimes.com/2026/12/02/arts/design/art-of-collecting-africa-women.html
+
+**Exploring How the French Riviera Influenced Modern Art**\
+`In a popular exhibition, the Royal Academy of Arts in London is showing works by artists who were inspired by the south of France.`\
+https://www.nytimes.com/2026/12/02/arts/design/french-riviera-exhibition-royal-academy.html
+
 **Maceo Parker: 7 Essential Songs and Where to Stream Them**\
 `The saxophonist’s disciplined work within a horn section and percussive jabs as a soloist made him a sought-after sideman and an often sampled figure in hip-hop.`\
 https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-songs-stream.html
