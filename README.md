@@ -166,7 +166,7 @@ https://www.nytimes.com/2026/12/03/movies/14th-review-ava-duvernay.html
 `The actor’s last Broadway show flopped 14 years ago. Now he is returning in a new musical that he hopes will “inject some energy back into the art form.”`\
 https://www.nytimes.com/2026/12/03/theater/raul-esparza-galileo-broadway.html
 
-**U.S. Manufacturing Show Signs of a Rebound Thanks to the A.I. Build-Out**\
+**U.S. Manufacturing Shows Signs of a Rebound Thanks to the A.I. Build-Out**\
 `The growth is concentrated in capital-intensive, high-tech sectors like semiconductors, aerospace and defense.`\
 https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html
 
@@ -186,13 +186,13 @@ https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html
 `A study ranked the best warm-weather cities to spend winters — and spend less money.`\
 https://www.nytimes.com/2026/12/03/realestate/best-snowbird-cities.html
 
-**The Details That Make ‘Widow’s Bay’ Great TV**\
-`The New York Times TV critic Caroline Darya Framke discusses the production design from “Widow’s Bay,” one of her top TV shows of the year.`\
-https://www.nytimes.com/video/arts/television/100000011291070/the-details-that-make-widows-bay-great-tv.html
-
 **‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront**\
 `Tribal leaders had seen Senator Martin Heinrich, a New Mexico Democrat, as an ally and a friend, until he helped negotiate bipartisan legislation that they fear will weaken tribal sovereignty.`\
 https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html
+
+**The Details That Make ‘Widow’s Bay’ Great TV**\
+`The New York Times TV critic Caroline Darya Framke discusses the production design from “Widow’s Bay,” one of her top TV shows of the year.`\
+https://www.nytimes.com/video/arts/television/100000011291070/the-details-that-make-widows-bay-great-tv.html
 
 **The Art of Vanishing**\
 `Sandra Hüller, having found herself more in the public eye than ever, knows when to be present and when to recede.`\
