@@ -1,3 +1,7 @@
+**Why ‘Chicken Shop Date’ Made Amelia Dimoldenberg’s Love Life More Complicated**\
+`Watch the full ‘Popcast’ conversation with Amelia Dimoldenberg here. Edited excerpts from the interview are below.`\
+https://www.nytimes.com/video/podcasts/100000011316610/why-chicken-shop-date-made-amelia-dimoldenbergs-love-life-more-complicated.html
+
 **Filmmaker Describes Capturing Russian Strike on Kyiv Opera House**\
 `Gregory Vepryk, a documentary filmmaker, was recording a rehearsal of the Ukrainian ballet’s Christmas show when a Russian drone struck near the opera house in Kyiv on Wednesday.`\
 https://www.nytimes.com/video/world/europe/100000011323364/filmmaker-russian-strike-kyiv-opera-house.html
@@ -74,7 +78,7 @@ https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html
 `Plus: The latest restaurant review, a new sushi outpost in N.Y.C. and The Pour.`\
 https://www.nytimes.com/2026/12/03/dining/where-to-eat-and-eat-and-eat.html
 
-**Map: 3.6-Magnitude Earthquake Shakes Southern California**\
+**Map: 3.8-Magnitude Earthquake Shakes Southern California**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/12/03/us/earthquake-southern-california.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/books/review/new-recommended-books.html
 **Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar**\
 `The legislation was designed to speed construction of all sorts of big energy projects. But a big question is whether the president will still try to thwart renewable energy.`\
 https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html
-
-**Need a Passport in a Pinch? More Options Are on the Way.**\
-`The first of six new passport agencies is set to open on Dec. 14, part of a yearslong effort to make the approval process faster, easier and more affordable.`\
-https://www.nytimes.com/2026/12/03/travel/new-passport-agencies.html
 
