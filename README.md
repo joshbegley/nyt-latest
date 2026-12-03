@@ -54,10 +54,6 @@ https://www.nytimes.com/2026/12/03/t-magazine/wes-anderson-st-moritz-hotel-desig
 `Mr. Huang, who is expected to testify in a Senate hearing on Thursday, has made himself the linchpin of the tech industry’s artificial intelligence boom.`\
 https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html
 
-**here’s a headline**\
-`and a summary`\
-https://www.nytimes.com/video/us/elections/100000011321569/heres-a-headline.html
-
 **School Phone Ban Benefits Extend Well Beyond Test Scores, New Data Shows**\
 `An updated study suggests the bans improve a school’s environment, attendance, teacher retention and student focus.`\
 https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html
