@@ -1,3 +1,7 @@
+**Notable Deaths of 2026**\
+`As the year winds to a close, we’re recalling those we’ve lost who forged consequential lives.`\
+https://www.nytimes.com/interactive/2026/obituaries/notable-deaths.html
+
 **Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits**\
 `President Trump told The New York Times that Republicans should feel free to investigate Mr. Huang and his company. His remarks come as his embrace of Nvidia’s chief executive becomes a political liability.`\
 https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/t-magazine/100000011303268/sandra-huller-takes-ts-
 **‘Pride and Prejudice’ Returns to TV as an Ensemble Comedy**\
 `Netflix’s new Jane Austen adaptation, starring Emma Corrin and Jack Lowden, is a refreshing take on a familiar favorite.`\
 https://www.nytimes.com/2026/12/03/arts/television/pride-and-prejudice-review-netflix.html
-
-**Top State Department Lawyer Abruptly Resigns**\
-`The Senate had confirmed Brock Dahl in June to be the Trump administration’s top international law official.`\
-https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\

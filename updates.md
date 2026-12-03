@@ -1,3 +1,7 @@
+**Notable Deaths of 2026**\
+`As the year winds to a close, we’re recalling those we’ve lost who forged consequential lives.`\
+https://www.nytimes.com/interactive/2026/obituaries/notable-deaths.html
+
 **Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits**\
 `President Trump told The New York Times that Republicans should feel free to investigate Mr. Huang and his company. His remarks come as his embrace of Nvidia’s chief executive becomes a political liability.`\
 https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html
