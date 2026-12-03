@@ -1,3 +1,11 @@
+**Why ‘Chicken Shop Date’ Made Amelia Dimoldenberg’s Love Life More Complicated**\
+`Watch the full ‘Popcast’ conversation with Amelia Dimoldenberg here. Edited excerpts from the interview are below.`\
+https://www.nytimes.com/video/podcasts/100000011316610/why-chicken-shop-date-made-amelia-dimoldenbergs-love-life-more-complicated.html
+
+**Map: 3.8-Magnitude Earthquake Shakes Southern California**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/03/us/earthquake-southern-california.html
+
 **Filmmaker Describes Capturing Russian Strike on Kyiv Opera House**\
 `Gregory Vepryk, a documentary filmmaker, was recording a rehearsal of the Ukrainian ballet’s Christmas show when a Russian drone struck near the opera house in Kyiv on Wednesday.`\
 https://www.nytimes.com/video/world/europe/100000011323364/filmmaker-russian-strike-kyiv-opera-house.html
