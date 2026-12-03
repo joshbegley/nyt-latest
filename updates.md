@@ -1,3 +1,7 @@
+**The Dodgers Are the Anthropic of Baseball. Can They Be Stopped?**\
+`Reacting to the M.L.B. lockout and the sports world’s looming private-equity blowback.`\
+https://www.nytimes.com/2026/12/03/podcasts/the-dodgers-anthropic-baseball-mlb.html
+
 **So Many Honey Traps, So Little Time**\
 `The hive mind takes many forms.`\
 https://www.nytimes.com/2026/12/03/opinion/huang-trump-schumer-caine.html
