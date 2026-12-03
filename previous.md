@@ -1,10 +1,14 @@
+**The Year in Opinion, Wrapped**\
+`Are your reading habits as cryptic as your Spotify streams?`\
+https://www.nytimes.com/2026/12/03/opinion/spotify-wrapped-nyt.html
+
 **Inside NYT Interviews With Hailey Bieber, Pedro Pascal and More**\
-`Plus, opening up with Pedro Pascal, going inside the Supreme Court and Reviewing “Pride and Prejudice.”`\
+`Plus, opening up with Pedro Pascal, going inside the Supreme Court and reviewing “Pride and Prejudice.”`\
 https://www.nytimes.com/2026/12/03/insider/hailey-bieber-interview-pedro-pascal-scotus.html
 
 **Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home**\
 `His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
-https://www.nytimes.com/2026/12/03/world/americas/winner-of-venezuelas-2024-presidential-vote-edmundo-gonzalez-will-return-home.html
+https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html
 
 **C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women**\
 `A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.`\
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-califo
 **Smithsonian Names New Director of African American History Museum**\
 `The Smithsonian appointed Shanita Brackett, its acting director, to fill a prominent vacancy as the Trump administration continues to pressure the larger institution.`\
 https://www.nytimes.com/2026/12/03/arts/design/smithsonian-african-american-history-museum-director-shanita-brackett.html
-
-**Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists.**\
-`His research on monkeys touched off a national debate and catalyzed a new animal rights group, People for the Ethical Treatment of Animals. He was 95.`\
-https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
