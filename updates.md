@@ -1,3 +1,7 @@
+**Trump and Jeffries Talk Health Care and Immigration in Cordial Call**\
+`It was the first time that President Trump had called the top Democrat, who is on track to be speaker in January, since midterm elections that swept his party into power.`\
+https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html
+
 **Stew Season, at Last**\
 `I’m ringing it in with broccoli Cheddar beans, stewed greens and chickpeas, curried lentils with sweet potato and more.`\
 https://www.nytimes.com/2026/12/03/dining/stew-season-at-last.html
