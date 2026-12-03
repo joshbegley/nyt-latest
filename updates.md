@@ -1,3 +1,11 @@
+**You Don’t Promote Free Speech by Stifling It**\
+`Writers who want to create their own free speech group should not support a ban on Israeli free expression.`\
+https://www.nytimes.com/2026/12/03/opinion/pen-boycott-israel-gaza-writers.html
+
+**China Is Rebuilding Its Spy Service for the A.I. Contest**\
+`Once focused on the Communist Party’s political enemies, China’s main spy agency has a new target: Silicon Valley.`\
+https://www.nytimes.com/2026/12/03/opinion/nvidia-spy-scandal-china.html
+
 **A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea**\
 `The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.`\
 https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html

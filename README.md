@@ -87,7 +87,7 @@ https://www.nytimes.com/2026/12/02/us/politics/central-african-republic-migrant-
 https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html
 
 **A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says**\
-`The sale price was more than double what the auction house had expected for the serving bowl, which was sculpted during the 1730s and weighs about 44 pounds.`\
+`The sale price was more than double what the auction house had expected for the serving bowl, which was made in the 1730s and weighs about 44 pounds.`\
 https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html
 
 **Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
