@@ -1,3 +1,7 @@
+**To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies**\
+`Truth Social’s parent company said it had taken out $450 million in loans from Coinbase and Blockchain.com`\
+https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html
+
 **Several U.S. Deportees Injured in Fire at Building in Africa**\
 `The residential building housed about 30 migrants who were expelled to the Central African Republic as part of a Trump administration program that has deported people to countries where they are not from.`\
 https://www.nytimes.com/2026/12/02/us/politics/central-african-republic-migrant-fire.html
