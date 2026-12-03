@@ -1,3 +1,7 @@
+**Israel’s Eisenkot Overcomes Political Snag in Effort to Oust Netanyahu**\
+`Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.`\
+https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennet.html
+
 **Hot War**\
 `We look at what’s going on in the Strait of Hormuz.`\
 https://www.nytimes.com/2026/12/03/briefing/strait-of-hormuz.html
