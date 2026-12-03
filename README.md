@@ -1,3 +1,7 @@
+**Senators Rebuke Nvidia’s Huang in Combative 3-Hour Hearing**\
+`In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.`\
+https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html
+
 **Jensen Huang Says Alice Huang Asked for a Job at Nvidia in 2026**\
 `While testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, C.E.O of Nvidia, said that Alice Huang had asked for a job at Nvidia in 2026.`\
 https://www.nytimes.com/video/us/100000011324107/jensen-huang-nvidia-job-alice-huang.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html
 **Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing**\
 `Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.`\
 https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html
-
-**Syrian Military Officers Killed in Incident in Saudi Arabia**\
-`The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.`\
-https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
