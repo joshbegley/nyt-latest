@@ -1,3 +1,7 @@
+**Live Updates: Jensen Huang Faces Senate as Lawmakers Raise National Security Worries**\
+`Lawmakers will press Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists.**\
 `His research on monkeys touched off a national debate and catalyzed a new animal rights group, People for the Ethical Treatment of Animals. He was 95.`\
 https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.html
