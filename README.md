@@ -1,3 +1,7 @@
+**Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home**\
+`His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
+https://www.nytimes.com/2026/12/03/world/americas/winner-of-venezuelas-2024-presidential-vote-edmundo-gonzalez-will-return-home.html
+
 **C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women**\
 `A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.`\
 https://www.nytimes.com/2026/12/03/health/cdc-measles-pregnant-women.html
