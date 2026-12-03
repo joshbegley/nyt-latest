@@ -54,8 +54,8 @@ https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.ht
 `Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.`\
 https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html
 
-**Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems**\
-`Bitcoin fell to its lowest level in more than two years, as federal agencies warned that A.I. could threaten the systems that crypto currencies rely on.`\
+**Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption**\
+`Bitcoin fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that cryptocurrencies rely on.`\
 https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
 
 **Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical**\
@@ -66,8 +66,8 @@ https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jon
 `John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
-**Live Updates: Jensen Huang Testifies Before Senate Over Fears He Created National Security Threat**\
-`Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+**Live Updates: Senators Assail Jensen Huang Over Affairs and National Security Threats**\
+`Lawmakers from both parties peppered Nvidia’s chief executive with questions over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
 **Round 2 in Washington for Jensen Huang**\
@@ -138,13 +138,13 @@ https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html
 `Corrections that appeared in print on Thursday, Dec. 3, 2026.`\
 https://www.nytimes.com/2026/12/03/pageoneplus/corrections-dec-3-2026.html
 
-**I’m Warren Buffett’s Son. How Much Does One Person Need?**\
-`My dad played by the rules. He knew they were rigged.`\
-https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
-
 **To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
 `The industry has learned exactly the wrong lesson.`\
 https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
+
+**I’m Warren Buffett’s Son. How Much Does One Person Need?**\
+`My dad played by the rules. He knew they were rigged.`\
+https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
 
 **Jensen Huang Faces Senate Grilling in First Public Testimony**\
 `Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks.`\
