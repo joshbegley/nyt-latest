@@ -1,3 +1,23 @@
+**Strait of Hormuz Strikes Surge, and an Ominous Streak of High Temperatures**\
+`Plus, the best books, movies and TV of the year.`\
+https://www.nytimes.com/2026/12/03/podcasts/the-headlines/attacks-strait-of-hormuz-high-temperatures.html
+
+**The Woman at the Center of the Nvidia Spy Saga**\
+`Our reporter explains what we know about Alice Huang, who U.S. officials believe spied on Jensen Huang during their affair.`\
+https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html
+
+**NYT Connections Answers for December 4, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 4, 2026.`\
+https://www.nytimes.com/2026/12/03/crosswords/connections-companion-1272.html
+
+**NYT Strands Hints for December 4, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 4, 2026.`\
+https://www.nytimes.com/2026/12/03/crosswords/strands-sidekick-1006.html
+
+**Today’s Wordle Hints for December 4, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 4, 2026.`\
+https://www.nytimes.com/2026/12/03/crosswords/wordle-review-1994.html
+
 **The Dodgers Are the Anthropic of Baseball. Can They Be Stopped?**\
 `Reacting to the M.L.B. lockout and the sports world’s looming private-equity blowback.`\
 https://www.nytimes.com/2026/12/03/podcasts/the-dodgers-anthropic-baseball-mlb.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/03/t-magazine/winter-holiday-issue-sandra-huller
 **People Are Adding Typos to Their Writing to Seem Less Like AI**\
 `Polished artificial intelligence text is everywhere. Some people are adding errors to their work as a signal of life.`\
 https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html
-
-**The Rural Indian Town With Houses Like Nowhere Else**\
-`A colorful area of Sidhpur, in Gujarat, blends Islamic and Western styles — and is now at risk of vanishing forever.`\
-https://www.nytimes.com/2026/12/03/t-magazine/sidhpur-india-architecture.html
-
-**Sandra Hüller Is Getting Used to the Spotlight**\
-`How the German actress, who has four movies out this year alone, has become an undeniable star.`\
-https://www.nytimes.com/2026/12/03/t-magazine/sandra-huller-rose-fatherland-project-hail-mary.html
-
-**Culture Quiz | Sandra Hüller**\
-`The actress talks about the song that makes her love show tunes and reveals her must-have ingredient for any recipe.`\
-https://www.nytimes.com/video/t-magazine/100000011302895/culture-quiz-sandra-huller.html
-
-**Irregular Pearls Have Their Fans**\
-`While the most expensive pearls are perfectly symmetrical, oddly shaped or colored ones are in demand too.`\
-https://www.nytimes.com/2026/12/03/fashion/jewelry-irregular-pearls.html
-
-**Should We Be Talking About A.I. Like It’s a Person?**\
-`It’s difficult to avoid anthropomorphizing chatbots. But while human language makes them easier to use, it also makes them more opaque.`\
-https://www.nytimes.com/2026/12/03/magazine/ai-chatbots-human-language.html
 
