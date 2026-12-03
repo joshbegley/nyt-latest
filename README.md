@@ -140,7 +140,7 @@ https://www.nytimes.com/2026/12/03/dining/drinks/best-wine-books-2026.html
 
 **The TV Shows the Most Times Readers Want to Watch**\
 `This year, The Times listed the best TV shows of the 21st century. Here are the ones that were saved on the most reader watch lists.`\
-https://www.nytimes.com/2026/12/03/arts/television/the-tv-shows-the-most-times-readers-want-to-watch.html
+https://www.nytimes.com/2026/12/03/arts/television/most-saved-tv-shows-2026.html
 
 **Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)**\
 `“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.`\
