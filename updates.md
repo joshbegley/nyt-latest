@@ -1,3 +1,15 @@
+**Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home**\
+`His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
+https://www.nytimes.com/2026/12/03/world/americas/winner-of-venezuelas-2024-presidential-vote-edmundo-gonzalez-will-return-home.html
+
+**C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women**\
+`A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.`\
+https://www.nytimes.com/2026/12/03/health/cdc-measles-pregnant-women.html
+
+**Jensen Huang Grilled About His Relationship With Alice Huang**\
+`Senator John Kennedy, Republican of Louisiana, grilled Jensen Huang, C.E.O of Nvidia, about his relationship with Alice Huang during a Senate Banking Committee hearing on Thursday.`\
+https://www.nytimes.com/video/us/100000011323882/jensen-huang-john-kennedy-senate-hearing.html
+
 **C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women**\
 `A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.`\
 https://www.nytimes.com/2026/12/03/health/cdc-backs-away-from-warning-on-measles-risks-for-pregnant-women.html
