@@ -1,3 +1,7 @@
+**Republicans Unleash on Huang, Deepening a Rift With Trump**\
+`The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.`\
+https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html
+
 **Disease Experts Propose National Criteria for What Counts as a Measles Death**\
 `The push for a uniform standard follows a nasty fight between Health Secretary Robert F. Kennedy Jr. and Pennsylvania over deaths the state had attributed to the disease.`\
 https://www.nytimes.com/2026/12/03/health/definition-measles-death.html
