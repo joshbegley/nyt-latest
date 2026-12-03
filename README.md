@@ -1,3 +1,7 @@
+**Nvidia C.E.O. Grilled by Senators From Both Parties**\
+`For about three hours, the Nvidia chief executive Jensen Huang was questioned by senators from both parties. He expressed some contrition, but mostly defended his conduct.`\
+https://www.nytimes.com/video/us/politics/100000011322973/nvidia-senate-jensen-huang-trump-china.html
+
 **Senators Excoriate Jensen Huang**\
 `Also, the N.S.A. and tech giants sound a cryptography warning. Here’s the latest at the end of Thursday.`\
 https://www.nytimes.com/2026/12/03/briefing/senate-jensen-huang-hearing.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html
 **Stew Season, at Last**\
 `I’m ringing it in with broccoli Cheddar beans, stewed greens and chickpeas, curried lentils with sweet potato and more.`\
 https://www.nytimes.com/2026/12/03/dining/stew-season-at-last.html
-
-**Books Our Editors Loved This Week**\
-`Reading recommendations from critics and editors at The New York Times.`\
-https://www.nytimes.com/2026/12/03/books/review/new-recommended-books.html
 
