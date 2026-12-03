@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
 **Live Updates: Jensen Huang to Face Senate Grilling on China and Security**\
-`Mr. Huang, recently reinstated as chief executive of the chipmaker Nvidia, will be questioned by the Senate Banking Committee on his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+`Lawmakers will press Mr. Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
 **Round 2 in Washington for Jensen Huang**\
@@ -106,7 +106,7 @@ https://www.nytimes.com/2026/12/03/learning/what-would-you-pick-as-word-of-the-y
 `Indulgence in conspiracy theorizing and the appetite to understand the complexities of real conspiracies have drifted further and further apart.`\
 https://www.nytimes.com/2026/12/03/opinion/jfk-trump-conspiracy-theory.html
 
-**Nvidia Scandal Prompts Focus on How Best to Counter China on A.I.**\
+**How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time**\
 `The debate over how to balance national security, innovation and business opportunity has taken on new urgency as the United States tries to protect its narrow lead over China in artificial intelligence.`\
 https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html
 
