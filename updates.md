@@ -1,3 +1,27 @@
+**What’s Going On in This Picture? | Dec. 7, 2026**\
+`Look closely at this image, stripped of its caption, and join the moderated conversation about what you and other students see.`\
+https://www.nytimes.com/2026/12/03/learning/whats-going-on-in-this-picture-dec-7-2026.html
+
+**Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns**\
+`Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.`\
+https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html
+
+**Disney Shelved ‘Song of the South.’ It’s Actually Quite Good.**\
+`The case for watching ‘Song of the South’`\
+https://www.nytimes.com/2026/12/03/opinion/song-south-disney-movie.html
+
+**What’s Going On in This Graph? | Dec. 9, 2026**\
+`What do you notice about this graph? What do you wonder?`\
+https://www.nytimes.com/2026/12/03/learning/whats-going-on-in-this-graph-dec-9-2026.html
+
+**Mamdani Uses His Influence in NY Senate Majority Leader Race**\
+`Mayor Zohran Mamdani began to tell lawmakers that he supported Senator Shelley Mayer to lead the State Senate, but some Democrats didn’t welcome his involvement.`\
+https://www.nytimes.com/2026/12/03/nyregion/mamdani-senate-majority-leader-mayer.html
+
+**Oregon Supreme Court Upholds Limits on Gun Magazine Capacity**\
+`The ruling from the state’s high court came four years after Oregon voters narrowly approved a suite of gun control measures, including the magazine limits.`\
+https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html
+
 **Mamdani Uses His Influence in NY. Senate Majority Leader Race**\
 `Mayor Zohran Mamdani began to tell lawmakers that he supported Senator Shelley Mayer to lead the State Senate, but some Democrats didn’t welcome his involvement.`\
 https://www.nytimes.com/2026/12/03/nyregion/mamdani-senate-majority-leader-mayer.html
