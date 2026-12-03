@@ -1,3 +1,7 @@
+**Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists.**\
+`His research on monkeys touched off a national debate and catalyzed a new animal rights group, People for the Ethical Treatment of Animals. He was 95.`\
+https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.html
+
 **Modi Reasserts Grip on Power in India After Months of Struggle**\
 `Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.`\
 https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html
@@ -14,7 +18,7 @@ https://www.nytimes.com/2026/12/03/business/media/hallmark-is-turning-its-christ
 `John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
-**Live Updates: Jensen Huang Faces Senate as Lawmakers Raise National Security Worries**\
+**Live Updates: Jensen Huang to Face Senate Soon as Lawmakers Raise National Security Worries**\
 `Lawmakers will press Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
@@ -86,13 +90,13 @@ https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html
 `Corrections that appeared in print on Thursday, Dec. 3, 2026.`\
 https://www.nytimes.com/2026/12/03/pageoneplus/corrections-dec-3-2026.html
 
-**To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
-`The industry has learned exactly the wrong lesson.`\
-https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
-
 **I’m Warren Buffett’s Son. How Much Does One Person Need?**\
 `My dad played by the rules. He knew they were rigged.`\
 https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
+
+**To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
+`The industry has learned exactly the wrong lesson.`\
+https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
 
 **Jensen Huang Faces Senate Grilling in First Public Testimony**\
 `Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks.`\
@@ -177,12 +181,4 @@ https://www.nytimes.com/2026/12/03/movies/the-fox-review.html
 **‘Bucks Harbor’ Review: What It Means To Be a Man**\
 `A gorgeous documentary about a Maine community tells a story about fathers and sons, pain and growth, and lobsters.`\
 https://www.nytimes.com/2026/12/03/movies/bucks-harbor-review.html
-
-**Bacon and de Kooning, Together, but Still Strangers**\
-`The Lévy Gorvy Dayan gallery has paired two 20th-century giants who lived on separate continents and represented opposing styles. (But it’s no “Krasner/Pollock.”)`\
-https://www.nytimes.com/2026/12/03/arts/design/bacon-dekooning-levy-gorvy-dayan-gallery-review.html
-
-**Are Therapists Encouraging Family Estrangement?**\
-`Our Ask the Therapist columnist, Lori Gottlieb, advises a reader whose daughter disowned her and who now wonders whether psychotherapy encourages parental estrangement.`\
-https://www.nytimes.com/2026/12/03/well/mind/estrangement-therapy-boundaries-validation.html
 

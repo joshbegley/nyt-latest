@@ -1,3 +1,11 @@
+**Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists.**\
+`His research on monkeys touched off a national debate and catalyzed a new animal rights group, People for the Ethical Treatment of Animals. He was 95.`\
+https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.html
+
+**Live Updates: Jensen Huang to Face Senate Soon as Lawmakers Raise National Security Worries**\
+`Lawmakers will press Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **The TV Shows the Most Times Readers Want to Watch**\
 `This year, The Times listed the best TV shows of the 21st century. Here are the ones that were saved on the most reader watch lists.`\
 https://www.nytimes.com/2026/12/03/arts/television/most-saved-tv-shows-2026.html
