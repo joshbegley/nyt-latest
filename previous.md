@@ -1,3 +1,7 @@
+**‘Everybody Digs Bill Evans’ Review: Melancholy in a Minor Key**\
+`This moody biopic of the famed jazz pianist, starring Anders Danielsen Lie, focuses more on Evans’ anguished interludes than his transcendent music.`\
+https://www.nytimes.com/2026/12/03/movies/everybody-digs-bill-evans-review.html
+
 **Kyiv Endures Days of Deadly Russian Strikes**\
 `Russian strikes have killed more than a dozen people in Ukraine’s capital this week, according to officials. The attacks have hit busy areas including a shopping mall and a landmark opera house.`\
 https://www.nytimes.com/video/world/middleeast/100000011322728/russia-strikes-ukraine-kyiv.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/03/t-magazine/wes-anderson-st-moritz-hotel-desig
 **How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker**\
 `Mr. Huang, who is expected to testify in a Senate hearing on Thursday, has made himself the linchpin of the tech industry’s artificial intelligence boom.`\
 https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html
-
-**School Phone Ban Benefits Extend Well Beyond Test Scores, New Data Shows**\
-`An updated study suggests the bans improve a school’s environment, attendance, teacher retention and student focus.`\
-https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html
 

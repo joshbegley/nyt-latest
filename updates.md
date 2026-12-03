@@ -1,3 +1,7 @@
+**‘Everybody Digs Bill Evans’ Review: Melancholy in a Minor Key**\
+`This moody biopic of the famed jazz pianist, starring Anders Danielsen Lie, focuses more on Evans’ anguished interludes than his transcendent music.`\
+https://www.nytimes.com/2026/12/03/movies/everybody-digs-bill-evans-review.html
+
 **Kyiv Endures Days of Deadly Russian Strikes**\
 `Russian strikes have killed more than a dozen people in Ukraine’s capital this week, according to officials. The attacks have hit busy areas including a shopping mall and a landmark opera house.`\
 https://www.nytimes.com/video/world/middleeast/100000011322728/russia-strikes-ukraine-kyiv.html
