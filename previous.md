@@ -1,10 +1,26 @@
+**Stew Season, at Last**\
+`I’m ringing it in with broccoli Cheddar beans, stewed greens and chickpeas, curried lentils with sweet potato and more.`\
+https://www.nytimes.com/2026/12/03/dining/stew-season-at-last.html
+
+**Books Our Editors Loved This Week**\
+`Reading recommendations from critics and editors at The New York Times.`\
+https://www.nytimes.com/2026/12/03/books/review/new-recommended-books.html
+
+**Trump to Sign BAAJA Permitting Bill That Could Curb Attacks on Wind and Solar**\
+`The legislation was designed to speed construction of all sorts of big energy projects. But a big question is whether the president will still try to thwart renewable energy.`\
+https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html
+
+**Need a Passport in a Pinch? More Options Are on the Way.**\
+`The first of six new passport agencies is set to open on Dec. 14, part of a yearslong effort to make the approval process faster, easier and more affordable.`\
+https://www.nytimes.com/2026/12/03/travel/new-passport-agencies.html
+
 **Third Youth Charged with Attempted Murder in Subway Attack**\
 `A 16-year-old girl was arrested on Wednesday in connection with an attack last week that left a Chinese immigrant in critical condition.`\
 https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.html
 
-**Huang says he had a security clearance but that he did not report his affair with a Chinese executive.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/03/business/huang-says-he-had-a-security-clearance-but-that-he-did-not-report-his-affair-with-a-chinese-executive.html
+**Huang Says He Had Security Clearance but Did Not Report His Affair**\
+`The Nvidia chief executive’s testimony on Thursday was the first time he had acknowledged having held a security clearance, which a number of technology executives who do work with the government are granted.`\
+https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html
 
 **‘Everybody Digs Bill Evans’ Review: Melancholy in a Minor Key**\
 `This moody biopic of the famed jazz pianist, starring Anders Danielsen Lie, focuses more on Evans’ anguished interludes than his transcendent music.`\
@@ -126,8 +142,8 @@ https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jon
 `John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
-**Live Updates: Senators Assail Jensen Huang Over Affairs and National Security Threats**\
-`Lawmakers from both parties peppered Jensen Huang, Nvidia’s chief executive, with questions over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+**Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
+`Jensen Huang, Nvidia’s chief executive, is undergoing a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
 **Round 2 in Washington for Jensen Huang**\
@@ -165,20 +181,4 @@ https://www.nytimes.com/2026/12/03/crosswords/connections-companion-1272.html
 **NYT Strands Hints for December 4, 2026**\
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 4, 2026.`\
 https://www.nytimes.com/2026/12/03/crosswords/strands-sidekick-1006.html
-
-**Today’s Wordle Hints for December 4, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 4, 2026.`\
-https://www.nytimes.com/2026/12/03/crosswords/wordle-review-1994.html
-
-**The Dodgers Are the Anthropic of Baseball. Can They Be Stopped?**\
-`Reacting to the M.L.B. lockout and the sports world’s looming private-equity blowback.`\
-https://www.nytimes.com/2026/12/03/podcasts/the-dodgers-anthropic-baseball-mlb.html
-
-**So Many Honey Traps, So Little Time**\
-`The hive mind takes many forms.`\
-https://www.nytimes.com/2026/12/03/opinion/huang-trump-schumer-caine.html
-
-**Marco Rubio Has Disqualified Himself From the Presidency**\
-`The secretary of state will not save the G.O.P.`\
-https://www.nytimes.com/2026/12/03/opinion/rubio-trump-presidency-ozturk-iran.html
 
