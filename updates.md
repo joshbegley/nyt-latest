@@ -1,3 +1,11 @@
+**Modi Reasserts Grip on Power in India After Months of Struggle**\
+`Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.`\
+https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html
+
+**Live Updates: Jensen Huang Faces Senate as Lawmakers Raise National Security Worries**\
+`Lawmakers will press Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems**\
 `Bitcoin fell to its lowest level in more than two years, as federal agencies warned that A.I. could threaten the systems that crypto currencies rely on.`\
 https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
