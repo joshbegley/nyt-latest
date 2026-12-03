@@ -1,0 +1,196 @@
+**Warren Buffett Didn’t Change. That Was Good.**\
+`Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.`\
+https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html
+
+**A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says**\
+`The sale price was more than double what the auction house had expected for the serving bowl, which was sculpted during the 1730s and weighs about 44 pounds.`\
+https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html
+
+**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
+`Jensen Huang made a surprise appearance at a Nvidia conference amid meetings and testimony on Capitol Hill, where lawmakers have grilled him about President Trump and Alice Huang.`\
+https://www.nytimes.com/video/us/100000011321703/jensen-huang-nvidia-gtc-conference.html
+
+**Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
+`Former Maj. Nidal Malik Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009. The American Civil Liberties Union said it plans to appeal to the Supreme Court.`\
+https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
+
+**Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
+`Also, the conflict over the Strait of Hormuz has quietly escalated. Here’s the latest at the end of Wednesday.`\
+https://www.nytimes.com/2026/12/02/briefing/supreme-court-seems-skeptical-of-bans-on-ar-15-style-guns.html
+
+**The Aftermath of a Strike in Central Kyiv**\
+`Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the capital Kyiv — an area long considered relatively safe, wreaking havoc on busy streets lined with restaurants and landmark buildings. The attacks on the capital Kyiv and its suburbs killed at least ten and injured dozens, according to Ukrainian officials. Constant Méheut reports from the scene near the opera house downtown.`\
+https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html
+
+**On Trump and Nvidia, Rubio Walks a Delicate Line**\
+`Secretary of State Marco Rubio has been an outspoken critic of China’s government. But he has mostly sidestepped questions about the scandal involving the chipmaker.`\
+https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html
+
+**Sean Duffy Blames Contractor for Nationwide Ground Stop**\
+`Transportation Secretary Sean Duffy blamed a contractor for the nationwide ground stop last month that caused thousands of flights to be canceled. Mr. Duffy acknowledged the Federal Aviation Administration could have done more to oversee the work.`\
+https://www.nytimes.com/video/us/politics/100000011321222/sean-duffy-faa-ground-stop.html
+
+**How the Trump Administration’s Plans Could Shake Up School Meals**\
+`If approved, new regulations would direct schools to serve more protein and whole grains and fewer added sugars and fried foods.`\
+https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html
+
+**Warren Buffett’s Suits? They Were Made in China.**\
+`He traded in his pricey Italian suits for ones made from Dalian Dayang Trands, even convincing Bill Gates to give the brand a try.`\
+https://www.nytimes.com/2026/12/02/style/warren-buffett-suits.html
+
+**Adrienne Kennedy Has Died. Her Fierce Plays Challenged Audiences.**\
+`Her experimental works carried political overtones and explored issues related to being Black in general and a Black woman in particular. She was 95.`\
+https://www.nytimes.com/2026/12/02/theater/adrienne-kennedy-dead.html
+
+**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
+`In this episode of “The Call,” Natalie Kitroeff calls tech reporter Tripp Mickle at the Nvidia GTC conference in Washington, D.C., where Jensen Huang made a surprise appearance between two days of congressional questioning.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011321722/jensen-huang-makes-surprise-appearance-at-nvidia-conference.html
+
+**We Can’t Let This Person Run the U.N.**\
+`The Trump administration seems indifferent to mass murder and mass rape in Sudan, now the world’s worst humanitarian crisis.`\
+https://www.nytimes.com/2026/12/02/opinion/sudan-uae-trump.html
+
+**Old-Fashioned Turf War May Decide New York Senate Leadership Battle**\
+`Two candidates to replace Andrea Stewart-Cousins, the Senate majority leader who died last week, are from the Bronx, raising concerns about concentrating too much legislative power in the borough.`\
+https://www.nytimes.com/2026/12/02/nyregion/senate-bronx-brooklyn-stewart-cousins.html
+
+**College Student Makes Thousands of Dollars off ‘Parke’ Sweatshirt Parody**\
+`David Kim, a senior at the University of Georgia, designed sweatshirts with his name on them after noticing students wearing sweatshirts with “Parke” across their chests. To his surprise, his design went viral.`\
+https://www.nytimes.com/video/style/100000011318758/david-kim-parke-sweatshirt.html
+
+**Trump Administration Proposes First Definition for Ultraprocessed Foods**\
+`Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.`\
+https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html
+
+**Trump Calls Schumer, Hinting at Possible Deals in New Congress**\
+`The president called Senator Chuck Schumer following his election as majority leader to talk about potential areas of compromise, including health care and immigration.`\
+https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html
+
+**What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More**\
+`From ketchup to batteries to insurance, Berkshire Hathaway, Mr. Buffett’s firm, invested in or took over dozens of companies.`\
+https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html
+
+**Democrats Cool to Shutdown Fight Over Defunding the Iran War**\
+`While the party is united around ending the conflict, many Democratic senators appear reluctant to force a government shutdown over a proposal to cut off war funds.`\
+https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html
+
+**The U.A.E. Quits Group Aiming to End Sudan’s War**\
+`The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.`\
+https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html
+
+**The Good List: 6 Things to Add Joy to Your Day**\
+`Remember to breathe, home as time capsule and shopping music.`\
+https://www.nytimes.com/2026/12/02/briefing/02-the-good-list-downstate-breathing.html
+
+**Is Your Spotify Wrapped ‘Audio Twin’ Your Soul Mate?**\
+`This year’s Spotify Wrapped matched users with an “audio twin” with similar tastes, no matter where they are in the world.`\
+https://www.nytimes.com/2026/12/02/style/spotify-wrapped-audio-twin.html
+
+**7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles**\
+`The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.`\
+https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html
+
+**Russian Strikes, Including on Opera House, Kill Civilians in Kyiv**\
+`Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.`\
+https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html
+
+**Where Chinese A.I. Goes From Here**\
+`As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.`\
+https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html
+
+**Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis**\
+`Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.`\
+https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html
+
+**Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move**\
+`American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.`\
+https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
+
+**E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act**\
+`The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.`\
+https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
+
+**Do Spain’s Elections Signal a Right-Wing Turn in Europe?**\
+`Immigration, income inequality and inflation haven’t had the same influence elsewhere that they’ve had in the E.U.`\
+https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html
+
+**The Sculptor Ann Agee Pays Homage to a ‘World of Women’**\
+`Agee is showing her work at Art Basel Miami Beach and in a large-scale exhibition at the John Michael Kohler Art Center.`\
+https://www.nytimes.com/2026/12/02/arts/design/ann-agee-sculpture-art-basel-miami-beach.html
+
+**At Art Basel Miami Beach, a Shared Past In North Africa and Latin America Converge**\
+`In Miami Beach, two galleries will bring together two artists with more in common than meets the eye.`\
+https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-tunisia-chile-galleries.html
+
+**How Miami Art Week Handles Art Fair Fatigue**\
+`The amount of art fairs worldwide has swelled, as has the price for galleries to participate. What’s the art world to do?`\
+https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-fairs.html
+
+**At Miami Art Week, a Study of Music and Migration Lands on the Beach**\
+`A monumental work by the multimedia artist Christopher Joshua Benton explores music and migration.`\
+https://www.nytimes.com/2026/12/02/arts/design/miami-art-week-faena-hotel.html
+
+**Catherine Petitgas Has Been the Impetus Behind the Bienal de Yucatán**\
+`Catherine Petitgas has been the impetus behind the Bienal de Yucatán, which made its debut last month.`\
+https://www.nytimes.com/2026/12/02/arts/design/yucatan-merida-catherine-petitgas.html
+
+**Film Club: ‘A More Neurodiverse Stage’**\
+`A Times culture reporter visits with a theater company for neurodiverse actors. What can we learn from their artistic model?`\
+https://www.nytimes.com/2026/12/02/learning/film-club-a-more-neurodiverse-stage.html
+
+**F.A.A. Oversight Failure Contributed to Ground Stop, Duffy Says**\
+`But the transportation secretary again blamed the contractor L3Harris for the incident, which led to widespread flight delays.`\
+https://www.nytimes.com/2026/12/02/us/politics/faa-ground-stop-duffy-hearing.html
+
+**Art Basel Miami Beach’s First-Time Galleries Have High Hopes**\
+`These galleries are showing at Art Basel Miami for the first time. They have high hopes for the art fair constellation’s biggest star.`\
+https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-beach-new-galleries.html
+
+**The Local: Moose hoofing**\
+`Also, Metro Surge impacts add up.`\
+https://www.nytimes.com/2026/12/02/briefing/snowless-winter.html
+
+**Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.**\
+`A burly German in overalls, he issued collections of rare recordings by artists like Johnny Cash and Dolly Parton.`\
+https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html
+
+**Warren Buffett Didn’t Need His Name on a Building**\
+`He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself.`\
+https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html
+
+**The Most Glaring Contradiction in Jensen Huang’s Interview With Congress**\
+`Lawmakers shared revelations from the Nvidia chief executive’s interview on Tuesday. The most notable was the lack of knowledge he professed about a key customer accused of smuggling its chips.`\
+https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html
+
+**Spanish Police Ask to Investigate Pedro Sánchez**\
+`Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.`\
+https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html
+
+**Omaha Remembers Warren Buffett’s Humble Life and Legacy**\
+`The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.`\
+https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html
+
+**U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds**\
+`The shift, though small, could have profound implications for the country’s self-image, economy and global standing if sustained in the years ahead.`\
+https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html
+
+**Tiny Love Stories: ‘He Kissed Me Under the Clock’**\
+`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
+https://www.nytimes.com/2026/12/02/style/tiny-modern-love-stories-he-kissed-me-under-the-clock.html
+
+**California Judge Likely to Rule Against Tesla in Racism Case**\
+`A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.`\
+https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html
+
+**Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect**\
+`A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.`\
+https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
+
+**More Jobs and Fewer Immigrants Are Reshaping the Labor Market**\
+`Opposing forces could be good for some workers, even as they lead to shortages in critical sectors.`\
+https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html
+
+**Encore Episode: What Warren Buffett Understood About Capitalism**\
+`This is a look back at the career of the most successful investor in history.`\
+https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html
+
