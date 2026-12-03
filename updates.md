@@ -1,3 +1,23 @@
+**A Humbling Moment for Silicon Valley’s Most Powerful Man**\
+`Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.`\
+https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html
+
+**Syrian Military Officers Killed in Incident in Saudi Arabia**\
+`The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.`\
+https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html
+
+**Sandra Hüller Takes T’s Culture Quiz**\
+`The actress Sandra Hüller talks about the song that makes her love show tunes and reveals her must-have ingredient in any recipe.`\
+https://www.nytimes.com/video/t-magazine/100000011303268/sandra-huller-takes-ts-culture-quiz.html
+
+**‘Pride and Prejudice’ Returns to TV as an Ensemble Comedy**\
+`Netflix’s new Jane Austen adaptation, starring Emma Corrin and Jack Lowden, is a refreshing take on a familiar favorite.`\
+https://www.nytimes.com/2026/12/03/arts/television/pride-and-prejudice-review-netflix.html
+
+**Live Updates: Senators Assail Jensen Huang Over Affairs and National Security Threats**\
+`Lawmakers from both parties peppered Jensen Huang, Nvidia’s chief executive, with questions over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption**\
 `Bitcoin fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that cryptocurrencies rely on.`\
 https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
