@@ -1,3 +1,7 @@
+**A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says**\
+`The sale price was more than double what the auction house had expected for the serving bowl, which was made in the 1730s and weighs about 44 pounds.`\
+https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html
+
 **You Don’t Promote Free Speech by Stifling It**\
 `Writers who want to create their own free speech group should not support a ban on Israeli free expression.`\
 https://www.nytimes.com/2026/12/03/opinion/pen-boycott-israel-gaza-writers.html
