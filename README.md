@@ -1,3 +1,7 @@
+**Justice Dept. Argues Second-Home Tax Violates U.S. Constitution**\
+`The department filed a “statement of interest” in State Supreme Court to support two challenges to the second-home tax that is backed by Mayor Zohran Mamdani and Gov. Kathy Hochul.`\
+https://www.nytimes.com/2026/12/02/nyregion/second-home-tax-mamdani-doj.html
+
 **Video of Girl at Woman’s Arrest Sets Off Online Tempest**\
 `The young child cried and hit a deputy who was trying to have the woman’s car towed near Colorado Springs. The El Paso County Sheriff’s Office said the woman had been aggressive.`\
 https://www.nytimes.com/2026/12/02/us/video-colorado-woman-child-arrest-sheriff.html
