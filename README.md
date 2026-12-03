@@ -1,3 +1,7 @@
+**With its Métiers d’Art Show, Chanel Delves Deeper Into ‘Sexy’**\
+`Matthieu Blazy brings some va-va-voom to his Métiers d’Art show.`\
+https://www.nytimes.com/2026/12/03/style/jerry-hall-chanel-metiers-d-art.html
+
 **Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station**\
 `The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.`\
 https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/03/realestate/housing-market-nyc.html
 **The Filmmakers Training Their Lens on Polar Bears and People**\
 `In their new documentary, Gabriela Osio Vanden and Jack Weisman explore the “messy” reality of coexisting with a species that has become a symbol of climate change.`\
 https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html
-
-**‘Violent Night 2’ Review: Slay Bells Keep Ringing**\
-`In this action-comedy sequel, David Harbour’s Santa rediscovers the true meaning of Christmas by rescuing a shopping mall from ruthless gangsters.`\
-https://www.nytimes.com/2026/12/03/movies/violent-night-2-review.html
 
