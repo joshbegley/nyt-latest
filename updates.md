@@ -1,3 +1,7 @@
+**Jensen Huang Says Alice Huang Asked for a Job at Nvidia in 2026**\
+`While testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, C.E.O of Nvidia, said that Alice Huang had asked for a job at Nvidia in 2026.`\
+https://www.nytimes.com/video/us/100000011324107/jensen-huang-nvidia-job-alice-huang.html
+
 **Trump Said Fed Chairman Called Him to Laud Strong Economy**\
 `The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.`\
 https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html
