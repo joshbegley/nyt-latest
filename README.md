@@ -1,3 +1,7 @@
+**Jensen Huang Says He Doesn’t Believe Alice Huang Is a Chinese Spy**\
+`Testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, the C.E.O of Nvidia, said that he doesn’t believe that Alice Huang, a woman whom he had an affair with, is a Chinese spy.`\
+https://www.nytimes.com/video/us/100000011323389/jensen-huang-says-he-doesnt-believe-alice-huang-is-a-chinese-spy.html
+
 **What Journalism Mattered Most to You in 2026?**\
 `We want to know the coverage that stood out to you in 2026.`\
 https://www.nytimes.com/2026/12/03/insider/noteworthy-journalism-2026.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
 **To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
 `The industry has learned exactly the wrong lesson.`\
 https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
-
-**Jensen Huang Faces Senate Grilling in First Public Testimony**\
-`Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks.`\
-https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html
 

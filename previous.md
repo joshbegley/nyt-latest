@@ -1,3 +1,11 @@
+**What Journalism Mattered Most to You in 2026?**\
+`We want to know the coverage that stood out to you in 2026.`\
+https://www.nytimes.com/2026/12/03/insider/noteworthy-journalism-2026.html
+
+**In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure**\
+`At Supreme Court arguments over banning the weapons, she appeared to sketch out a plan to address gun violence.`\
+https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html
+
 **Musical Soul Mates**\
 `We look at Spotify Wrapped.`\
 https://www.nytimes.com/2026/12/03/briefing/musical-soul-mates.html
@@ -142,8 +150,8 @@ https://www.nytimes.com/2026/12/03/podcasts/the-dodgers-anthropic-baseball-mlb.h
 `The hive mind takes many forms.`\
 https://www.nytimes.com/2026/12/03/opinion/huang-trump-schumer-caine.html
 
-**Marco Rubio Will Not Save the G.O.P.**\
-`The secretary of state has disqualified himself from the presidency.`\
+**Marco Rubio Has Disqualified Himself From the Presidency**\
+`The secretary of state will not save the G.O.P.`\
 https://www.nytimes.com/2026/12/03/opinion/rubio-trump-presidency-ozturk-iran.html
 
 **A Wes Anderson Interior You Can Actually Visit**\
@@ -173,12 +181,4 @@ https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.
 **Jensen Huang Faces Senate Grilling in First Public Testimony**\
 `Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks.`\
 https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html
-
-**Could a Supreme Court Case Revive Gun Control as a Political Issue?**\
-`Democrats are not rushing to pass bans of military-style rifles in states where they will assume control next year. How would a prohibition on such bans change the debate?`\
-https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html
-
-**Why Washington Is Split Over Selling A.I. Chips to China**\
-`The Times’s White House and national security correspondent, David Sanger, explains the debate over how to win the A.I. race: Some favor caution in engaging with China, while others argue that making the world reliant on U.S. technology is the best strategy.`\
-https://www.nytimes.com/video/us/100000011318935/why-washington-is-split-over-selling-ai-chips-to-china.html
 

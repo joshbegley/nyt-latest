@@ -1,3 +1,15 @@
+**What Journalism Mattered Most to You in 2026?**\
+`We want to know the coverage that stood out to you in 2026.`\
+https://www.nytimes.com/2026/12/03/insider/noteworthy-journalism-2026.html
+
+**In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure**\
+`At Supreme Court arguments over banning the weapons, she appeared to sketch out a plan to address gun violence.`\
+https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html
+
+**Marco Rubio Has Disqualified Himself From the Presidency**\
+`The secretary of state will not save the G.O.P.`\
+https://www.nytimes.com/2026/12/03/opinion/rubio-trump-presidency-ozturk-iran.html
+
 **Musical Soul Mates**\
 `We look at Spotify Wrapped.`\
 https://www.nytimes.com/2026/12/03/briefing/musical-soul-mates.html
