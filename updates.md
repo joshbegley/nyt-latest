@@ -1,3 +1,11 @@
+**NYPD Officer Charged With Vehicular Assault and Driving Under the Influence**\
+`The officer was driving back from an office holiday party in Manhattan when she crashed her Ford Bronco into a man, prosecutors said.`\
+https://www.nytimes.com/2026/12/03/nyregion/nypd-officer-driving-under-influence-charge.html
+
+**Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
+`Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **Trump and Jeffries Talk Health Care and Immigration in Cordial Call**\
 `It was the first time that President Trump had called the top Democrat, who is on track to be speaker in January, since midterm elections that swept his party into power.`\
 https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html
