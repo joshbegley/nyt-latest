@@ -1,3 +1,7 @@
+**Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook**\
+`European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”`\
+https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html
+
 **Strait of Hormuz Strikes Surge, and an Ominous Streak of High Temperatures**\
 `Plus, the best books, movies and TV of the year.`\
 https://www.nytimes.com/2026/12/03/podcasts/the-headlines/attacks-strait-of-hormuz-high-temperatures.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-refor
 **The Art of Vanishing**\
 `Sandra Hüller, having found herself more in the public eye than ever, knows when to be present and when to recede.`\
 https://www.nytimes.com/2026/12/03/t-magazine/winter-holiday-issue-sandra-huller.html
-
-**People Are Adding Typos to Their Writing to Seem Less Like AI**\
-`Polished artificial intelligence text is everywhere. Some people are adding errors to their work as a signal of life.`\
-https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html
 

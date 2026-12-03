@@ -1,3 +1,7 @@
+**Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook**\
+`European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”`\
+https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html
+
 **Strait of Hormuz Strikes Surge, and an Ominous Streak of High Temperatures**\
 `Plus, the best books, movies and TV of the year.`\
 https://www.nytimes.com/2026/12/03/podcasts/the-headlines/attacks-strait-of-hormuz-high-temperatures.html
