@@ -1,3 +1,11 @@
+**There’s More Than One Way to Smuggle a Story Out of Communist Poland**\
+`Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.`\
+https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html
+
+**Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’**\
+`The book, “Princes of Thieves,” by the journalist Matthew Cole, says Mr. Kushner was given access to bank accounts containing roughly $2 billion when he was heavily involved in Mideast diplomacy.`\
+https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html
+
 **Huang Says He Had Security Clearance but Did Not Report His Affair**\
 `The Nvidia chief executive’s testimony on Thursday was the first time he had acknowledged having held a security clearance, which a number of technology executives who do work with the government are granted.`\
 https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html

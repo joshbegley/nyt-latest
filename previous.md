@@ -1,3 +1,11 @@
+**There’s More Than One Way to Smuggle a Story Out of Communist Poland**\
+`Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.`\
+https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html
+
+**Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’**\
+`The book, “Princes of Thieves,” by the journalist Matthew Cole, says Mr. Kushner was given access to bank accounts containing roughly $2 billion when he was heavily involved in Mideast diplomacy.`\
+https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html
+
 **Get a Job, in This Economy? Here’s How.**\
 `The application process has turned digital and faceless. That makes forging off-line connections even more important.`\
 https://www.nytimes.com/2026/12/03/briefing/how-to-get-a-job-career-tips.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/video/us/100000011323389/jensen-alice-huang-chinese-spy.
 **What Journalism Mattered Most to You in 2026?**\
 `We want to know the coverage that stood out to you in 2026.`\
 https://www.nytimes.com/2026/12/03/insider/noteworthy-journalism-2026.html
-
-**In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure**\
-`At Supreme Court arguments over banning the weapons, she appeared to sketch out a plan to address gun violence.`\
-https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html
-
-**Musical Soul Mates**\
-`We look at Spotify Wrapped.`\
-https://www.nytimes.com/2026/12/03/briefing/musical-soul-mates.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\

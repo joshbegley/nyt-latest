@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/03/briefing/how-to-get-a-job-career-tips.html
 `An expert on the English language’s greatest playwright, Professor Wells wasn’t afraid to make bold claims — like his assertion that Shakespeare was bisexual. He was 96.`\
 https://www.nytimes.com/2026/12/03/books/stanley-wells-dead.html
 
-**Senators Rebuke Nvidia’s Huang in Combative 3-Hour Hearing**\
+**Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing**\
 `In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.`\
 https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html
 
@@ -62,7 +62,7 @@ https://www.nytimes.com/2026/12/03/learning/whats-going-on-in-this-picture-dec-7
 `Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.`\
 https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html
 
-**Disney Shelved ‘Song of the South.’ It’s Actually Quite Good.**\
+**Disney Doesn’t Want You to See ‘Song of the South’**\
 `The case for watching ‘Song of the South’`\
 https://www.nytimes.com/2026/12/03/opinion/song-south-disney-movie.html
 
