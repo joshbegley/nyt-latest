@@ -1,3 +1,7 @@
+**Senators Excoriate Jensen Huang**\
+`Also, the N.S.A. and tech giants sound a cryptography warning. Here’s the latest at the end of Thursday.`\
+https://www.nytimes.com/2026/12/03/briefing/senate-jensen-huang-hearing.html
+
 **Why ‘Chicken Shop Date’ Made Amelia Dimoldenberg’s Love Life More Complicated**\
 `Watch the full ‘Popcast’ conversation with Amelia Dimoldenberg here. Edited excerpts from the interview are below.`\
 https://www.nytimes.com/video/podcasts/100000011316610/why-chicken-shop-date-made-amelia-dimoldenbergs-love-life-more-complicated.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/dining/stew-season-at-last.html
 **Books Our Editors Loved This Week**\
 `Reading recommendations from critics and editors at The New York Times.`\
 https://www.nytimes.com/2026/12/03/books/review/new-recommended-books.html
-
-**Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar**\
-`The legislation was designed to speed construction of all sorts of big energy projects. But a big question is whether the president will still try to thwart renewable energy.`\
-https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html
 
