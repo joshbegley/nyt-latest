@@ -1,3 +1,7 @@
+**Hot War**\
+`We look at what’s going on in the Strait of Hormuz.`\
+https://www.nytimes.com/2026/12/03/briefing/strait-of-hormuz.html
+
 **U.S. Manufacturing Shows Signs of a Rebound Thanks to the A.I. Build-Out**\
 `The growth is concentrated in capital-intensive, high-tech sectors like semiconductors, aerospace and defense.`\
 https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html

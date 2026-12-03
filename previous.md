@@ -1,3 +1,7 @@
+**Hot War**\
+`We look at what’s going on in the Strait of Hormuz.`\
+https://www.nytimes.com/2026/12/03/briefing/strait-of-hormuz.html
+
 **Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook**\
 `European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”`\
 https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-refor
 **The Details That Make ‘Widow’s Bay’ Great TV**\
 `The New York Times TV critic Caroline Darya Framke discusses the production design from “Widow’s Bay,” one of her top TV shows of the year.`\
 https://www.nytimes.com/video/arts/television/100000011291070/the-details-that-make-widows-bay-great-tv.html
-
-**The Art of Vanishing**\
-`Sandra Hüller, having found herself more in the public eye than ever, knows when to be present and when to recede.`\
-https://www.nytimes.com/2026/12/03/t-magazine/winter-holiday-issue-sandra-huller.html
 
