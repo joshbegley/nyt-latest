@@ -1,3 +1,7 @@
+**‘November 1963’ Review: What if the Mob Helped Oswald?**\
+`John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
+https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
+
 **Live Updates: Jensen Huang to Face Senate Grilling on China and Security**\
 `Mr. Huang, recently reinstated as chief executive of the chipmaker Nvidia, will be questioned by the Senate Banking Committee on his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
