@@ -1,3 +1,11 @@
+**Map: 3.6-Magnitude Earthquake Shakes Southern California**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/03/us/earthquake-southern-california.html
+
+**Prepping Goes Mainstream**\
+`It was once the domain of fringe survivalists. Now, everyday families are keeping emergency stockpiles in case of widespread disruptions.`\
+https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html
+
 **NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook**\
 `The wheel, estimated to be worth more than $40,000, came from a mission that could soon launch to the lunar surface to look for ice.`\
 https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.ht
 **Disease Experts Propose National Criteria for What Counts as a Measles Death**\
 `The push for a uniform standard follows a nasty fight between Health Secretary Robert F. Kennedy Jr. and Pennsylvania over deaths the state had attributed to the disease.`\
 https://www.nytimes.com/2026/12/03/health/definition-measles-death.html
-
-**What Teenagers Are Saying About Their Side Hustles**\
-`Students share the creative ways they make money — from refurbishing golf balls to running a Halloween haunted house.`\
-https://www.nytimes.com/2026/12/03/learning/what-teenagers-are-saying-about-their-side-hustles.html
-
-**A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO**\
-`In a matter of weeks, Jensen Huang left and returned to the chip company.`\
-https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
