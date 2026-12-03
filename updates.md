@@ -1,3 +1,7 @@
+**Several U.S. Deportees Injured in Fire at Building in Africa**\
+`The residential building housed about 30 migrants who were expelled to the Central African Republic as part of a Trump administration program that has deported people to countries where they are not from.`\
+https://www.nytimes.com/2026/12/02/us/politics/central-african-republic-migrant-fire.html
+
 **Warren Buffett Didn’t Change. That Was Good.**\
 `Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.`\
 https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html

@@ -1,3 +1,7 @@
+**Several U.S. Deportees Injured in Fire at Building in Africa**\
+`The residential building housed about 30 migrants who were expelled to the Central African Republic as part of a Trump administration program that has deported people to countries where they are not from.`\
+https://www.nytimes.com/2026/12/02/us/politics/central-african-republic-migrant-fire.html
+
 **Warren Buffett Didn’t Change. That Was Good.**\
 `Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.`\
 https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
 **More Jobs and Fewer Immigrants Are Reshaping the Labor Market**\
 `Opposing forces could be good for some workers, even as they lead to shortages in critical sectors.`\
 https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html
-
-**Encore Episode: What Warren Buffett Understood About Capitalism**\
-`This is a look back at the career of the most successful investor in history.`\
-https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html
 
