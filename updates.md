@@ -1,3 +1,7 @@
+**Senators Excoriate Jensen Huang**\
+`Also, the N.S.A. and tech giants sound a cryptography warning. Here’s the latest at the end of Thursday.`\
+https://www.nytimes.com/2026/12/03/briefing/senate-jensen-huang-hearing.html
+
 **Why ‘Chicken Shop Date’ Made Amelia Dimoldenberg’s Love Life More Complicated**\
 `Watch the full ‘Popcast’ conversation with Amelia Dimoldenberg here. Edited excerpts from the interview are below.`\
 https://www.nytimes.com/video/podcasts/100000011316610/why-chicken-shop-date-made-amelia-dimoldenbergs-love-life-more-complicated.html
