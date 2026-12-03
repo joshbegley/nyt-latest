@@ -1,3 +1,7 @@
+**Josh Johnson Riffs on Jensen Huang’s ‘Foreign Affairs’**\
+`“The Daily Show” host called Nvidia’s C.E.O. an “A.I. visionary and H.R. nightmare” after his appearance before the House Foreign Affairs Committee.`\
+https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html
+
 **You Don’t Promote Free Speech by Stifling It**\
 `Writers who want to create their own free speech group should not support a ban on Israeli free expression.`\
 https://www.nytimes.com/2026/12/03/opinion/pen-boycott-israel-gaza-writers.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html
 **E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act**\
 `The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.`\
 https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html
-
-**Do Spain’s Elections Signal a Right-Wing Turn in Europe?**\
-`Immigration, income inequality and inflation haven’t had the same influence elsewhere that they’ve had in the E.U.`\
-https://www.nytimes.com/2026/12/02/opinion/europe-conservative-spain-election.html
 
