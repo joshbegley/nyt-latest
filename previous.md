@@ -1,10 +1,26 @@
+**Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases**\
+`The Trump administration already significantly weakened the regulation in 2025.`\
+https://www.nytimes.com/2026/12/03/us/justice-dept-seeks-to-revise-rule-shielding-reporters-in-leak-cases.html
+
+**Art Gallery Shows to See in December**\
+`This week in Newly Reviewed, Max Lakin covers Fergus Feehily’s knowing, pocket-size pictures and Grace Carney’s fleshy forms.`\
+https://www.nytimes.com/2026/12/03/arts/art-gallery-shows-to-see-in-december.html
+
+**Jensen Huang’s New Jackets**\
+`The chief executive of Nvidia ditched the leather at his congressional hearing. Why?`\
+https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html
+
 **Mississippi Republicans Approve Redrawn State Supreme Court Map**\
 `The new judicial districts, passed months after the U.S. Supreme Court’s weakening of the Voting Rights Act, show the redistricting wars may not be over.`\
 https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html
 
-**A Trash Day on the New York City Subway System**\
+**Subway Service Is Snarled for Hours by Track Debris**\
 `Several trains’ brakes activated during the morning rush hour, creating a cascade of delays in Manhattan that stretched into the afternoon on Thursday. But why?`\
 https://www.nytimes.com/2026/12/03/nyregion/subway-commutes-delays-debris-nyc-mta.html
+
+**Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO**\
+`For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.`\
+https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html
 
 **There’s More Than One Way to Smuggle a Story Out of Communist Poland**\
 `Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.`\
@@ -177,16 +193,4 @@ https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-t
 **‘Everybody Digs Bill Evans’ Review: Melancholy in a Minor Key**\
 `This moody biopic of the famed jazz pianist, starring Anders Danielsen Lie, focuses more on Evans’ anguished interludes than his transcendent music.`\
 https://www.nytimes.com/2026/12/03/movies/everybody-digs-bill-evans-review.html
-
-**Kyiv Endures Days of Deadly Russian Strikes**\
-`Russian strikes have killed more than a dozen people in Ukraine’s capital this week, according to officials. The attacks have hit busy areas including a shopping mall and a landmark opera house.`\
-https://www.nytimes.com/video/world/middleeast/100000011322728/russia-strikes-ukraine-kyiv.html
-
-**‘Behemoth!’ Review: Pedro Pascal at a Charming, Restless Tempo**\
-`The director Tony Gilroy knows nothing turns on an audience like old-fashioned movie-star sizzle. Here, Pascal is a cellist running to, and from, women.`\
-https://www.nytimes.com/2026/12/03/movies/behemoth-review-pedro-pascal-tony-gilroy.html
-
-**Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
-`Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
-https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 

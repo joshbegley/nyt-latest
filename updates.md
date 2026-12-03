@@ -1,3 +1,23 @@
+**Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases**\
+`The Trump administration already significantly weakened the regulation in 2025.`\
+https://www.nytimes.com/2026/12/03/us/justice-dept-seeks-to-revise-rule-shielding-reporters-in-leak-cases.html
+
+**Art Gallery Shows to See in December**\
+`This week in Newly Reviewed, Max Lakin covers Fergus Feehily’s knowing, pocket-size pictures and Grace Carney’s fleshy forms.`\
+https://www.nytimes.com/2026/12/03/arts/art-gallery-shows-to-see-in-december.html
+
+**Jensen Huang’s New Jackets**\
+`The chief executive of Nvidia ditched the leather at his congressional hearing. Why?`\
+https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html
+
+**Subway Service Is Snarled for Hours by Track Debris**\
+`Several trains’ brakes activated during the morning rush hour, creating a cascade of delays in Manhattan that stretched into the afternoon on Thursday. But why?`\
+https://www.nytimes.com/2026/12/03/nyregion/subway-commutes-delays-debris-nyc-mta.html
+
+**Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO**\
+`For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.`\
+https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html
+
 **Mississippi Republicans Approve Redrawn State Supreme Court Map**\
 `The new judicial districts, passed months after the U.S. Supreme Court’s weakening of the Voting Rights Act, show the redistricting wars may not be over.`\
 https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html
