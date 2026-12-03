@@ -1,3 +1,7 @@
+**Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical**\
+`An 18-song live show, conceived by the Hallmark star Jonathan Bennett, will debut next year in Florida, with a national tour expected in 2028.`\
+https://www.nytimes.com/2026/12/03/business/media/hallmark-is-turning-its-christmas-show-empire-into-a-stage-musical.html
+
 **Live Updates: Nvidia Spurs Top Republican to Loudly Break With Trump**\
 `Lawmakers will press Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress

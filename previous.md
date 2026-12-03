@@ -1,3 +1,7 @@
+**Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical**\
+`An 18-song live show, conceived by the Hallmark star Jonathan Bennett, will debut next year in Florida, with a national tour expected in 2028.`\
+https://www.nytimes.com/2026/12/03/business/media/hallmark-is-turning-its-christmas-show-empire-into-a-stage-musical.html
+
 **‘November 1963’ Review: What if the Mob Helped Oswald?**\
 `John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/03/movies/14th-review-ava-duvernay.html
 **Raúl Esparza Thinks ‘Galileo’ Is Worth the Risk**\
 `The actor’s last Broadway show flopped 14 years ago. Now he is returning in a new musical that he hopes will “inject some energy back into the art form.”`\
 https://www.nytimes.com/2026/12/03/theater/raul-esparza-galileo-broadway.html
-
-**U.S. Manufacturing Shows Signs of a Rebound Thanks to the A.I. Build-Out**\
-`The growth is concentrated in capital-intensive, high-tech sectors like semiconductors, aerospace and defense.`\
-https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html
 
