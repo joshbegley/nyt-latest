@@ -1,3 +1,7 @@
+**Warren Buffett’s Idea of Investing**\
+`Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.`\
+https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html
+
 **To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies**\
 `Truth Social’s parent company said it had taken out $450 million in loans from Coinbase and Blockchain.com`\
 https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html
