@@ -1,3 +1,7 @@
+**NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook**\
+`The wheel, estimated to be worth more than $40,000, came from a mission that could soon launch to the lunar surface to look for ice.`\
+https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html
+
 **Video Shows Man Trying to Break Into South Texas Mosque Before Fire**\
 `Authorities were investigating what led to two blazes at mosques on Dec. 1 in Texas’ Rio Grande Valley. Community leaders suspect arson and blame politics.`\
 https://www.nytimes.com/2026/12/03/us/south-texas-mosque-fires-video.html

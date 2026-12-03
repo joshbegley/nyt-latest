@@ -1,3 +1,7 @@
+**NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook**\
+`The wheel, estimated to be worth more than $40,000, came from a mission that could soon launch to the lunar surface to look for ice.`\
+https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html
+
 **Video Shows Man Trying to Break Into South Texas Mosque Before Fire**\
 `Authorities were investigating what led to two blazes at mosques on Dec. 1 in Texas’ Rio Grande Valley. Community leaders suspect arson and blame politics.`\
 https://www.nytimes.com/2026/12/03/us/south-texas-mosque-fires-video.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/03/learning/what-teenagers-are-saying-about-thei
 **A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO**\
 `In a matter of weeks, Jensen Huang left and returned to the chip company.`\
 https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html
-
-**And Now, Melissa Clark’s Classic Potato Latkes**\
-`I’ve been making the same latkes for decades. It’s the toppings where I go a little nuts.`\
-https://www.nytimes.com/2026/12/03/dining/and-now-melissa-clarks-classic-potato-latkes.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
