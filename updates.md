@@ -1,3 +1,7 @@
+**Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu**\
+`Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.`\
+https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html
+
 **To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
 `The industry has learned exactly the wrong lesson.`\
 https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
