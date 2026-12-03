@@ -1,3 +1,15 @@
+**Get a Job, in This Economy? Here’s How.**\
+`The application process has turned digital and faceless. That makes forging off-line connections even more important.`\
+https://www.nytimes.com/2026/12/03/briefing/how-to-get-a-job-career-tips.html
+
+**Stanley Wells Has Died. He Showed Us What Shakespeare Was ‘Really Like.’**\
+`An expert on the English language’s greatest playwright, Professor Wells wasn’t afraid to make bold claims — like his assertion that Shakespeare was bisexual. He was 96.`\
+https://www.nytimes.com/2026/12/03/books/stanley-wells-dead.html
+
+**Senators Rebuke Nvidia’s Huang in Combative 3-Hour Hearing**\
+`In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.`\
+https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html
+
 **Jensen Huang Says Alice Huang Asked for a Job at Nvidia in 2026**\
 `While testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, C.E.O of Nvidia, said that Alice Huang had asked for a job at Nvidia in 2026.`\
 https://www.nytimes.com/video/us/100000011324107/jensen-huang-nvidia-job-alice-huang.html

@@ -1,3 +1,15 @@
+**Get a Job, in This Economy? Here’s How.**\
+`The application process has turned digital and faceless. That makes forging off-line connections even more important.`\
+https://www.nytimes.com/2026/12/03/briefing/how-to-get-a-job-career-tips.html
+
+**Stanley Wells Has Died. He Showed Us What Shakespeare Was ‘Really Like.’**\
+`An expert on the English language’s greatest playwright, Professor Wells wasn’t afraid to make bold claims — like his assertion that Shakespeare was bisexual. He was 96.`\
+https://www.nytimes.com/2026/12/03/books/stanley-wells-dead.html
+
+**Senators Rebuke Nvidia’s Huang in Combative 3-Hour Hearing**\
+`In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.`\
+https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html
+
 **Jensen Huang Says Alice Huang Asked for a Job at Nvidia in 2026**\
 `While testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, C.E.O of Nvidia, said that Alice Huang had asked for a job at Nvidia in 2026.`\
 https://www.nytimes.com/video/us/100000011324107/jensen-huang-nvidia-job-alice-huang.html
@@ -177,18 +189,6 @@ https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html
 **Musical Soul Mates**\
 `We look at Spotify Wrapped.`\
 https://www.nytimes.com/2026/12/03/briefing/musical-soul-mates.html
-
-**Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets**\
-`The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.`\
-https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html
-
-**Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing**\
-`Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.`\
-https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html
-
-**Syrian Military Officers Killed in Incident in Saudi Arabia**\
-`The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.`\
-https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
