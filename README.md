@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/02/us/video-colorado-woman-child-arrest-sheriff.html
 
 **He Left Guatemala for Opportunity. After the Brooklyn Building Collapse, He Returned to be Buried.**\
-`Edgar Santiago Sapón Gutierrez`\
+`Edgar Santiago Sapón Gutierrez came from New York to Guatemala, where he toiled at construction sites. Until the day a building collapsed in Brooklyn.`\
 https://www.nytimes.com/interactive/2026/12/02/nyregion/brooklyn-building-collapse-funeral-guatemala.html
 
 **NYT Crossword Answers for Dec. 03, 2026**\
