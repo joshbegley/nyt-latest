@@ -1,3 +1,7 @@
+**Live Updates: Jensen Huang Testifies Before Senators Who Fear He Created a National Security Threat**\
+`Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **Harry and Meghan Are Denied Taxpayer-Funded Security Once More**\
 `A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.`\
 https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html
