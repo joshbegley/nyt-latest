@@ -186,7 +186,3 @@ https://www.nytimes.com/2026/12/03/well/mind/estrangement-therapy-boundaries-val
 `Idris Elba directs and stars in this decently eerie survival thriller about a crew of astronauts who tumble into the deep sea.`\
 https://www.nytimes.com/2026/12/03/movies/above-the-below-review.html
 
-**‘14th’ Review: Forging a Multiracial Democracy**\
-`Ava DuVernay’s documentary makes a timely argument about the Constitutional amendment that put the “we” in “We the People.”`\
-https://www.nytimes.com/2026/12/03/movies/14th-review-ava-duvernay.html
-
