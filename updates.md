@@ -1,3 +1,7 @@
+**He Left Guatemala for Opportunity. After the Brooklyn Building Collapse, He Returned to be Buried.**\
+`Edgar Santiago Sapón Gutierrez came from New York to Guatemala, where he toiled at construction sites. Until the day a building collapsed in Brooklyn.`\
+https://www.nytimes.com/interactive/2026/12/02/nyregion/brooklyn-building-collapse-funeral-guatemala.html
+
 **Video of Girl at Woman’s Arrest Sets Off Online Tempest**\
 `The young child cried and hit a deputy who was trying to have the woman’s car towed near Colorado Springs. The El Paso County Sheriff’s Office said the woman had been aggressive.`\
 https://www.nytimes.com/2026/12/02/us/video-colorado-woman-child-arrest-sheriff.html
