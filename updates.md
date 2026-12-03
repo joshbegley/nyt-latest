@@ -1,3 +1,7 @@
+**Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases**\
+`The Trump administration already significantly weakened the regulation in 2025.`\
+https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html
+
 **Nvidia C.E.O. Grilled by Senators From Both Parties**\
 `For about three hours, the Nvidia chief executive Jensen Huang was questioned by senators from both parties. He expressed some contrition, but mostly defended his conduct.`\
 https://www.nytimes.com/video/us/politics/100000011322973/nvidia-senate-jensen-huang-trump-china.html

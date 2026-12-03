@@ -1,3 +1,7 @@
+**Russia Pushes Widely Dismissed Tale of French-British Plot**\
+`A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.`\
+https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html
+
 **Nvidia C.E.O. Grilled by Senators From Both Parties**\
 `For about three hours, the Nvidia chief executive Jensen Huang was questioned by senators from both parties. He expressed some contrition, but mostly defended his conduct.`\
 https://www.nytimes.com/video/us/politics/100000011322973/nvidia-senate-jensen-huang-trump-china.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/nyregion/nypd-officer-driving-under-influence
 **Trump and Jeffries Talk Health Care and Immigration in Cordial Call**\
 `It was the first time that President Trump had called the top Democrat, who is on track to be speaker in January, since midterm elections that swept his party into power.`\
 https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html
-
-**Stew Season, at Last**\
-`I’m ringing it in with broccoli Cheddar beans, stewed greens and chickpeas, curried lentils with sweet potato and more.`\
-https://www.nytimes.com/2026/12/03/dining/stew-season-at-last.html
 
