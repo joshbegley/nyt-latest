@@ -1,3 +1,11 @@
+**Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption**\
+`Bitcoin fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that cryptocurrencies rely on.`\
+https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
+
+**Live Updates: Senators Assail Jensen Huang Over Affairs and National Security Threats**\
+`Lawmakers from both parties peppered Nvidia’s chief executive with questions over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **Top State Department Lawyer Abruptly Resigns**\
 `The Senate had confirmed Brock Dahl in June to be the Trump administration’s top international law official.`\
 https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html
