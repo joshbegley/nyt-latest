@@ -1,3 +1,7 @@
+**Warren Buffett Remembered on Wall Street and Beyond**\
+`The investor and philanthropist Warren Buffett, who died on Tuesday, was remembered on Wall Street and in his hometown of Omaha.`\
+https://www.nytimes.com/video/us/100000011322386/warren-buffett-omaha-philanthropy.html
+
 **Regulation of High-Speed E-Bikes Is Expected to Pass in City Council**\
 `The New York City Council, which has introduced nearly two dozen bills targeting electric bikes and scooters, will vote on six of them.`\
 https://www.nytimes.com/2026/12/03/nyregion/nyc-e-bikes-safety-streets-regulations.html
