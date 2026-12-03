@@ -30,8 +30,8 @@ https://www.nytimes.com/2026/12/03/business/media/hallmark-is-turning-its-christ
 `John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
-**Live Updates: Jensen Huang Faces Senate as Lawmakers Raise National Security Worries**\
-`Lawmakers will press Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
+**Live Updates: Jensen Huang Faces Senators Who Fear He Created a National Security Threat**\
+`Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
 **Round 2 in Washington for Jensen Huang**\

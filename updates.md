@@ -1,3 +1,15 @@
+**Harry and Meghan Are Denied Taxpayer-Funded Security Once More**\
+`A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.`\
+https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html
+
+**Trump Administration Urges California Not to Ban Quartz Countertops**\
+`OSHA wrote to suggest that the state improve education and inspections instead of outlawing a product linked to a deadly lung disease.`\
+https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html
+
+**Smithsonian Names New Director of African American History Museum**\
+`The Smithsonian appointed Shanita Brackett, its acting director, to fill a prominent vacancy as the Trump administration continues to pressure the larger institution.`\
+https://www.nytimes.com/2026/12/03/arts/design/smithsonian-african-american-history-museum-director-shanita-brackett.html
+
 **Live Updates: Jensen Huang Faces Senate as Lawmakers Raise National Security Worries**\
 `Lawmakers will press Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress

@@ -1,3 +1,15 @@
+**Harry and Meghan Are Denied Taxpayer-Funded Security Once More**\
+`A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.`\
+https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html
+
+**Trump Administration Urges California Not to Ban Quartz Countertops**\
+`OSHA wrote to suggest that the state improve education and inspections instead of outlawing a product linked to a deadly lung disease.`\
+https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html
+
+**Smithsonian Names New Director of African American History Museum**\
+`The Smithsonian appointed Shanita Brackett, its acting director, to fill a prominent vacancy as the Trump administration continues to pressure the larger institution.`\
+https://www.nytimes.com/2026/12/03/arts/design/smithsonian-african-american-history-museum-director-shanita-brackett.html
+
 **Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists.**\
 `His research on monkeys touched off a national debate and catalyzed a new animal rights group, People for the Ethical Treatment of Animals. He was 95.`\
 https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.html
@@ -169,16 +181,4 @@ https://www.nytimes.com/2026/12/03/movies/violent-night-2-review.html
 **‘The Gallerist’ Review: Sensing an Opportunity to Cash In**\
 `Natalie Portman stages an accidental death as a work of art in this flimsy satire, which also stars Jenna Ortega and Da’Vine Joy Randolph.`\
 https://www.nytimes.com/2026/12/03/movies/the-gallerist-review.html
-
-**‘The Friend’s House Is Here’ Review: A Defiant Love Letter to Tehran**\
-`This quietly revolutionary Iranian drama is a celebration of friendship in a city teeming with creative energy, utility outages and censorship.`\
-https://www.nytimes.com/2026/12/03/movies/the-friends-house-is-here-review.html
-
-**‘The Fox’ Review: Human Foibles**\
-`A deadpan fable featuring Olivia Colman as a puppeteered fox, this under-the-radar comedy is also one of the year’s best.`\
-https://www.nytimes.com/2026/12/03/movies/the-fox-review.html
-
-**‘Bucks Harbor’ Review: What It Means To Be a Man**\
-`A gorgeous documentary about a Maine community tells a story about fathers and sons, pain and growth, and lobsters.`\
-https://www.nytimes.com/2026/12/03/movies/bucks-harbor-review.html
 
