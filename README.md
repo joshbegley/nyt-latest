@@ -1,3 +1,19 @@
+**A Humbling Moment for Silicon Valley’s Most Powerful Man**\
+`Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.`\
+https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html
+
+**Syrian Military Officers Killed in Incident in Saudi Arabia**\
+`The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.`\
+https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html
+
+**Sandra Hüller Takes T’s Culture Quiz**\
+`The actress Sandra Hüller talks about the song that makes her love show tunes and reveals her must-have ingredient in any recipe.`\
+https://www.nytimes.com/video/t-magazine/100000011303268/sandra-huller-takes-ts-culture-quiz.html
+
+**‘Pride and Prejudice’ Returns to TV as an Ensemble Comedy**\
+`Netflix’s new Jane Austen adaptation, starring Emma Corrin and Jack Lowden, is a refreshing take on a familiar favorite.`\
+https://www.nytimes.com/2026/12/03/arts/television/pride-and-prejudice-review-netflix.html
+
 **Top State Department Lawyer Abruptly Resigns**\
 `The Senate had confirmed Brock Dahl in June to be the Trump administration’s top international law official.`\
 https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html
@@ -67,7 +83,7 @@ https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jon
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
 **Live Updates: Senators Assail Jensen Huang Over Affairs and National Security Threats**\
-`Lawmakers from both parties peppered Nvidia’s chief executive with questions over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+`Lawmakers from both parties peppered Jensen Huang, Nvidia’s chief executive, with questions over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
 **Round 2 in Washington for Jensen Huang**\
@@ -138,13 +154,13 @@ https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html
 `Corrections that appeared in print on Thursday, Dec. 3, 2026.`\
 https://www.nytimes.com/2026/12/03/pageoneplus/corrections-dec-3-2026.html
 
-**To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
-`The industry has learned exactly the wrong lesson.`\
-https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
-
 **I’m Warren Buffett’s Son. How Much Does One Person Need?**\
 `My dad played by the rules. He knew they were rigged.`\
 https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
+
+**To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
+`The industry has learned exactly the wrong lesson.`\
+https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
 
 **Jensen Huang Faces Senate Grilling in First Public Testimony**\
 `Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks.`\
@@ -165,20 +181,4 @@ https://www.nytimes.com/2026/12/03/arts/television/best-tv-shows-2026.html
 **What Would You Pick as Word of the Year?**\
 `The Oxford English Dictionary’s publisher picked “slopaganda” as its 2026 Word of the Year. Cambridge Dictionary’s editors chose “human.” What do these selections say about our moment?`\
 https://www.nytimes.com/2026/12/03/learning/what-would-you-pick-as-word-of-the-year.html
-
-**Donald Trump Has Ruined Conspiracy Theories**\
-`Indulgence in conspiracy theorizing and the appetite to understand the complexities of real conspiracies have drifted further and further apart.`\
-https://www.nytimes.com/2026/12/03/opinion/jfk-trump-conspiracy-theory.html
-
-**How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time**\
-`The debate over how to balance national security, innovation and business opportunity has taken on new urgency as the United States tries to protect its narrow lead over China in artificial intelligence.`\
-https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html
-
-**36 Hours in North Lake Tahoe, Calif.: Things to Do and See**\
-`Find snowy adventures, stunning winter landscapes and new restaurants on Lake Tahoe’s more rustic side.`\
-https://www.nytimes.com/interactive/2026/12/03/travel/things-to-do-north-lake-tahoe.html
-
-**Jensen Huang’s Insult Vocabulary**\
-`The Jensen Huang saga contains reports of specific — and quite violent — rhetoric in the workplace. Where did it all come from?`\
-https://www.nytimes.com/2026/12/03/style/jensen-huang-nvidia-insults.html
 
