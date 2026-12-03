@@ -1,3 +1,147 @@
+**‘Above the Below’ Review: The Deepening Dread**\
+`Idris Elba directs and stars in this decently eerie survival thriller about a crew of astronauts who tumble into the deep sea.`\
+https://www.nytimes.com/2026/12/03/movies/above-the-below-review.html
+
+**‘14th’ Review: Forging a Multiracial Democracy**\
+`Ava DuVernay’s documentary makes a timely argument about the Constitutional amendment that put the “we” in “We the People.”`\
+https://www.nytimes.com/2026/12/03/movies/14th-review-ava-duvernay.html
+
+**Raúl Esparza Thinks ‘Galileo’ Is Worth the Risk**\
+`The actor’s last Broadway show flopped 14 years ago. Now he is returning in a new musical that he hopes will “inject some energy back into the art form.”`\
+https://www.nytimes.com/2026/12/03/theater/raul-esparza-galileo-broadway.html
+
+**U.S. Manufacturing Show Signs of a Rebound Thanks to the A.I. Build-Out**\
+`The growth is concentrated in capital-intensive, high-tech sectors like semiconductors, aerospace and defense.`\
+https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html
+
+**Can a Tradition Be New? Three Holiday Plays Take on the Season.**\
+`Theaters are trying something novel in Baltimore (“Charmz”), Washington (“Hanukkah Spectacular”) and across the U.S. (Thornton Wilder’s “The Long Christmas Dinner”).`\
+https://www.nytimes.com/2026/12/03/theater/hanukkah-spectacular-charmz-reindeer-thornton-wilder.html
+
+**Book Review: ‘The Great Age of Storytelling,’ by Michael Dirda**\
+`At least according to a new book by the Pulitzer Prize-winning critic Michael Dirda.`\
+https://www.nytimes.com/2026/12/03/books/review/michael-dirda-great-age-of-storytelling.html
+
+**Charged Twice for a Rental Car? What One Couple Learned After a $1,000 Mix-Up.**\
+`A couple who spent their 25th anniversary in Las Vegas ended up with about $1,000 in extra charges on their debit card. Was Avis or their bank to blame?`\
+https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html
+
+**Feeling the Chill? Here Are the Best Cities for Snowbirds**\
+`A study ranked the best warm-weather cities to spend winters — and spend less money.`\
+https://www.nytimes.com/2026/12/03/realestate/best-snowbird-cities.html
+
+**The Details That Make ‘Widow’s Bay’ Great TV**\
+`The New York Times TV critic Caroline Darya Framke discusses the production design from “Widow’s Bay,” one of her top TV shows of the year.`\
+https://www.nytimes.com/video/arts/television/100000011291070/the-details-that-make-widows-bay-great-tv.html
+
+**‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront**\
+`Tribal leaders had seen Senator Martin Heinrich, a New Mexico Democrat, as an ally and a friend, until he helped negotiate bipartisan legislation that they fear will weaken tribal sovereignty.`\
+https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html
+
+**The Art of Vanishing**\
+`Sandra Hüller, having found herself more in the public eye than ever, knows when to be present and when to recede.`\
+https://www.nytimes.com/2026/12/03/t-magazine/winter-holiday-issue-sandra-huller.html
+
+**People Are Adding Typos to Their Writing to Seem Less Like AI**\
+`Polished artificial intelligence text is everywhere. Some people are adding errors to their work as a signal of life.`\
+https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html
+
+**The Rural Indian Town With Houses Like Nowhere Else**\
+`A colorful area of Sidhpur, in Gujarat, blends Islamic and Western styles — and is now at risk of vanishing forever.`\
+https://www.nytimes.com/2026/12/03/t-magazine/sidhpur-india-architecture.html
+
+**Sandra Hüller Is Getting Used to the Spotlight**\
+`How the German actress, who has four movies out this year alone, has become an undeniable star.`\
+https://www.nytimes.com/2026/12/03/t-magazine/sandra-huller-rose-fatherland-project-hail-mary.html
+
+**Culture Quiz | Sandra Hüller**\
+`The actress talks about the song that makes her love show tunes and reveals her must-have ingredient for any recipe.`\
+https://www.nytimes.com/video/t-magazine/100000011302895/culture-quiz-sandra-huller.html
+
+**Irregular Pearls Have Their Fans**\
+`While the most expensive pearls are perfectly symmetrical, oddly shaped or colored ones are in demand too.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-irregular-pearls.html
+
+**Should We Be Talking About A.I. Like It’s a Person?**\
+`It’s difficult to avoid anthropomorphizing chatbots. But while human language makes them easier to use, it also makes them more opaque.`\
+https://www.nytimes.com/2026/12/03/magazine/ai-chatbots-human-language.html
+
+**A Silver Pendant Helped a Dublin Artisan Recover from Theft**\
+`Séamus Gill thought he might have to declare bankruptcy after a 2025 robbery, but the small piece he created to keep himself occupied turned things around.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-robbery-seamus-gill-dublin.html
+
+**Kilt Pins Are More Than a Way of Keeping Your Tartan Closed**\
+`Designers have been adding new twists to the kilt pin, but silver continues to be a popular metal.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-kilt-pins-scotland.html
+
+**A London Jewelry Designer Favors Silhouette and Texture**\
+`Toby Vernon established his brand, the Ouze, in 2021 to create the kind of pieces that he wanted to wear.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-the-ouze-toby-vernon-london.html
+
+**Nada Ghazal Introduces Echoes, Her First High Jewelry Collection**\
+`Nada Ghazal has introduced her first high jewelry collection, called Echoes.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-nada-ghazal-beirut-lebanon.html
+
+**Ancient Techniques Are the Hallmark of His Jewelry**\
+`Jake Matluck alloys and mills his own gold to produce pieces in much the same manner as the Etruscans.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-jake-matluck.html
+
+**Verdura Introduces a Variation on Its Maltese Cross Cuffs**\
+`Verdura introduces a new jewel in tribute to the meeting that later produced the Maltese Cross Cuffs, one of its best-loved designs.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-verdura-maltese-cross-cuffs-coco-chanel.html
+
+**Bibi van der Velden's Jewelry: Alligators and Gems**\
+`Bibi van der Velden has debuted her first high jewelry collection, featuring her signature gator style.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-bibi-van-der-velden.html
+
+**‘What Would Happen if I Screamed?’ Surviving Marina Abramovic’s Boot Camp**\
+`We were putting our bodies and minds into the hands of a woman most of us had never met. We surrendered our watches and our phones…`\
+https://www.nytimes.com/2026/12/03/arts/design/marina-abramovic-balkan-erotic-epic-art-workshop.html
+
+**Jewelry With Fossils Rather Than Rubies?**\
+`Ancient materials once part of living trees, sea creatures and even dinosaurs are finding their way into contemporary designs.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-fossils-dinosaurs.html
+
+**Word of the Day: salutary**\
+`This word has appeared in 18 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/03/learning/word-of-the-day-salutary.html
+
+**Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training**\
+`Unusual mass orders are a windfall for sellers. But some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.`\
+https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html
+
+**Monograms Show the Power of a Single Letter**\
+`From diamond-studded initials to engraved signet rings, monograms are having a moment, driven by the desire for pieces with personal meaning.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-monograms.html
+
+**This Art Scammer Says His Final Con Was for the F.B.I.**\
+`Leslie Roberts has left his customers, an ex-wife and his children feeling betrayed. Could he find redemption as a government informant?`\
+https://www.nytimes.com/2026/12/03/arts/design/leslie-roberts-warhol-art-fraud.html
+
+**Portuguese Filigree, a Traditional Jewelry, Draws New Attention**\
+`Joalharia do Carmo, which specializes in the traditional jewelry, has opened a Times Square store.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-portuguese-filigree-joalharia-do-carmo.html
+
+**Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.**\
+`Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.`\
+https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html
+
+**Van Cleef & Arpels Celebrates the Butterfly**\
+`Van Cleef & Arpels introduces a fine jewelry collection to honor the colorful insect it has showcased for decades.`\
+https://www.nytimes.com/2026/12/03/fashion/jewelry-van-cleef-and-arpels-butterfly.html
+
+**After a Mass Shooting, Donations Poured In. Who Deserved the Money?**\
+`Local nonprofits got a share of the donations sent to Lewiston, Maine, after a gunman killed 18 people there. When some survivors complained, the community faced a new kind of turmoil.`\
+https://www.nytimes.com/2026/12/03/us/lewiston-maine-mass-shooting-donation-disputes.html
+
+**Best Opposites-Attract Romance Books**\
+`The best-selling author Rosie Danan recommends books full of toe-curling tension and tender connections that seem so wrong, but turn out to be just right.`\
+https://www.nytimes.com/2026/12/03/books/opposites-attract-romance-books.html
+
+**They Downsized Too Much. Would $700,000 Get Enough Space Near Portland, Maine?**\
+`A couple required a home office, a wood shop, room for family and a bigger yard for their dog.`\
+https://www.nytimes.com/quiz/2026/12/03/realestate/03re-hunt-harris.html
+
 **So Long, Aqueduct**\
 `This week on “METRO,” Sarah Koenig bids farewell — or is it good riddance? — to New York City’s last thoroughbred racetrack.`\
 https://www.nytimes.com/2026/12/03/podcasts/aqueduct-racetrack-horses.html
@@ -53,148 +197,4 @@ https://www.nytimes.com/2026/12/02/us/pearl-harbor-attack-telegram.html
 **Justice Dept. Argues Second-Home Tax Violates U.S. Constitution**\
 `The department filed a “statement of interest” in State Supreme Court to support two challenges to the second-home tax that is backed by Mayor Zohran Mamdani and Gov. Kathy Hochul.`\
 https://www.nytimes.com/2026/12/02/nyregion/second-home-tax-mamdani-doj.html
-
-**Video of Girl at Woman’s Arrest Sets Off Online Tempest**\
-`The young child cried and hit a deputy who was trying to have the woman’s car towed near Colorado Springs. The El Paso County Sheriff’s Office said the woman had been aggressive.`\
-https://www.nytimes.com/2026/12/02/us/video-colorado-woman-child-arrest-sheriff.html
-
-**He Left Guatemala for Opportunity. After the Brooklyn Building Collapse, He Returned to be Buried.**\
-`Edgar Santiago Sapón Gutierrez came from New York to Guatemala, where he toiled at construction sites. Until the day a building collapsed in Brooklyn.`\
-https://www.nytimes.com/interactive/2026/12/02/nyregion/brooklyn-building-collapse-funeral-guatemala.html
-
-**NYT Crossword Answers for Dec. 03, 2026**\
-`Geoffrey Schorkopf’s puzzle splits it right down the middle.`\
-https://www.nytimes.com/2026/12/02/crosswords/daily-puzzle-2026-12-03.html
-
-**Exhibitions Give Overlooked Women of Art Their Due**\
-`Shows in Oslo and Paris explore the achievements of female artists who often went ignored by museums.`\
-https://www.nytimes.com/2026/12/02/arts/design/women-artists-exhibitions.html
-
-**A Tattoo Makes Its Owner Into Both Gallery and Patron**\
-`These art collectors prefer the work that they buy to be portable — very portable.`\
-https://www.nytimes.com/2026/12/02/arts/design/tattoo-art-japan.html
-
-**The Lawyer Turned Collector Who’s Opening Doors for Artists**\
-`Paul David Henderson is known throughout San Francisco as a fervent arts supporter, and owns hundreds of pieces in his personal collection.`\
-https://www.nytimes.com/2026/12/02/arts/design/art-basel-miami-paul-henderson.html
-
-**An Informal Sisterhood of Women Is Championing African Art**\
-`Through fairs, residencies, museums and libraries, women are building the infrastructure to ensure that African art is celebrated and studied.`\
-https://www.nytimes.com/2026/12/02/arts/design/art-of-collecting-africa-women.html
-
-**Exploring How the French Riviera Influenced Modern Art**\
-`In a popular exhibition, the Royal Academy of Arts in London is showing works by artists who were inspired by the south of France.`\
-https://www.nytimes.com/2026/12/02/arts/design/french-riviera-exhibition-royal-academy.html
-
-**Maceo Parker: 7 Essential Songs and Where to Stream Them**\
-`The saxophonist’s disciplined work within a horn section and percussive jabs as a soloist made him a sought-after sideman and an often sampled figure in hip-hop.`\
-https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-songs-stream.html
-
-**World’s Largest Wildlife Crossing Opens Near Los Angeles**\
-`The Wallis Annenberg Wildlife Crossing, a nearly 13-acre crossing that passes over Highway 101, opened on Wednesday.`\
-https://www.nytimes.com/video/us/100000011321812/california-wildlife-crossing-opens.html
-
-**Southern California Digs Out From Record-Breaking Storm and Heavy Floods**\
-`“I didn’t expect to wake up to beachfront property,” said one homeowner in Ventura County, which took the brunt of this week’s storm.`\
-https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html
-
-**To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies**\
-`Truth Social’s parent company said it had taken out $450 million in loans from Coinbase and Blockchain.com`\
-https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html
-
-**Several U.S. Deportees Injured in Fire at Building in Africa**\
-`The residential building housed about 30 migrants who were expelled to the Central African Republic as part of a Trump administration program that has deported people to countries where they are not from.`\
-https://www.nytimes.com/2026/12/02/us/politics/central-african-republic-migrant-fire.html
-
-**Warren Buffett’s Idea of Investing**\
-`Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.`\
-https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html
-
-**A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says**\
-`The sale price was more than double what the auction house had expected for the serving bowl, which was made in the 1730s and weighs about 44 pounds.`\
-https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html
-
-**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
-`Jensen Huang made a surprise appearance at a Nvidia conference amid meetings and testimony on Capitol Hill, where lawmakers have grilled him about President Trump and Alice Huang.`\
-https://www.nytimes.com/video/us/100000011321703/jensen-huang-nvidia-gtc-conference.html
-
-**Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
-`An appeals court overturned a lower court’s ruling to delay the execution of former Maj. Nidal Malik Hasan. His lawyers appealed the latest decision to the Supreme Court.`\
-https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
-
-**Supreme Court Seems Skeptical of Bans on AR-15-Style Guns**\
-`Also, the conflict over the Strait of Hormuz has quietly escalated. Here’s the latest at the end of Wednesday.`\
-https://www.nytimes.com/2026/12/02/briefing/supreme-court-seems-skeptical-of-bans-on-ar-15-style-guns.html
-
-**The Aftermath of a Strike in Central Kyiv**\
-`Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the capital Kyiv — an area long considered relatively safe, wreaking havoc on busy streets lined with restaurants and landmark buildings. The attacks on the capital Kyiv and its suburbs killed at least ten and injured dozens, according to Ukrainian officials. Constant Méheut reports from the scene near the opera house downtown.`\
-https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html
-
-**On Trump and Nvidia, Rubio Walks a Delicate Line**\
-`Secretary of State Marco Rubio has been an outspoken critic of China’s government. But he has mostly sidestepped questions about the scandal involving the chipmaker.`\
-https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html
-
-**Sean Duffy Blames Contractor for Nationwide Ground Stop**\
-`Transportation Secretary Sean Duffy blamed a contractor for the nationwide ground stop last month that caused thousands of flights to be canceled. Mr. Duffy acknowledged the Federal Aviation Administration could have done more to oversee the work.`\
-https://www.nytimes.com/video/us/politics/100000011321222/sean-duffy-faa-ground-stop.html
-
-**How the Trump Administration’s Plans Could Shake Up School Meals**\
-`If approved, new regulations would direct schools to serve more protein and whole grains and fewer added sugars and fried foods.`\
-https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html
-
-**Warren Buffett’s Suits? They Were Made in China.**\
-`He traded in his pricey Italian suits for ones made from Dalian Dayang Trands, even convincing Bill Gates to give the brand a try.`\
-https://www.nytimes.com/2026/12/02/style/warren-buffett-suits.html
-
-**Adrienne Kennedy Has Died. Her Fierce Plays Challenged Audiences.**\
-`Her experimental works carried political overtones and explored issues related to being Black in general and a Black woman in particular. She was 95.`\
-https://www.nytimes.com/2026/12/02/theater/adrienne-kennedy-dead.html
-
-**Jensen Huang Makes Surprise Appearance at Nvidia Conference**\
-`In this episode of “The Call,” Natalie Kitroeff calls tech reporter Tripp Mickle at the Nvidia GTC conference in Washington, D.C., where Jensen Huang made a surprise appearance between two days of congressional questioning.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011321722/jensen-huang-makes-surprise-appearance-at-nvidia-conference.html
-
-**We Can’t Let This Person Run the U.N.**\
-`The Trump administration seems indifferent to mass murder and mass rape in Sudan, now the world’s worst humanitarian crisis.`\
-https://www.nytimes.com/2026/12/02/opinion/sudan-uae-trump.html
-
-**Old-Fashioned Turf War May Decide New York Senate Leadership Battle**\
-`Two candidates to replace Andrea Stewart-Cousins, the Senate majority leader who died last week, are from the Bronx, raising concerns about concentrating too much legislative power in the borough.`\
-https://www.nytimes.com/2026/12/02/nyregion/senate-bronx-brooklyn-stewart-cousins.html
-
-**College Student Makes Thousands of Dollars off ‘Parke’ Sweatshirt Parody**\
-`David Kim, a senior at the University of Georgia, designed sweatshirts with his name on them after noticing students wearing sweatshirts with “Parke” across their chests. To his surprise, his design went viral.`\
-https://www.nytimes.com/video/style/100000011318758/david-kim-parke-sweatshirt.html
-
-**Trump Administration Proposes First Definition for Ultraprocessed Foods**\
-`Federal officials released a new definition of ultraprocessed foods that could be used to regulate them, along with a plan to reform school lunches.`\
-https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html
-
-**Trump Calls Schumer, Hinting at Possible Deals in New Congress**\
-`The president called Senator Chuck Schumer following his election as majority leader to talk about potential areas of compromise, including health care and immigration.`\
-https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html
-
-**What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More**\
-`From ketchup to batteries to insurance, Berkshire Hathaway, Mr. Buffett’s firm, invested in or took over dozens of companies.`\
-https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html
-
-**Democrats Cool to Shutdown Fight Over Defunding the Iran War**\
-`While the party is united around ending the conflict, many Democratic senators appear reluctant to force a government shutdown over a proposal to cut off war funds.`\
-https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html
-
-**The U.A.E. Quits Group Aiming to End Sudan’s War**\
-`The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.`\
-https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html
-
-**The Good List: 6 Things to Add Joy to Your Day**\
-`Remember to breathe, home as time capsule and shopping music.`\
-https://www.nytimes.com/2026/12/02/briefing/02-the-good-list-downstate-breathing.html
-
-**Is Your Spotify Wrapped ‘Audio Twin’ Your Soul Mate?**\
-`This year’s Spotify Wrapped matched users with an “audio twin” with similar tastes, no matter where they are in the world.`\
-https://www.nytimes.com/2026/12/02/style/spotify-wrapped-audio-twin.html
-
-**7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles**\
-`The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.`\
-https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html
 
