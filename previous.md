@@ -66,7 +66,7 @@ https://www.nytimes.com/2026/12/03/pageoneplus/corrections-dec-3-2026.html
 `My dad played by the rules. He knew they were rigged.`\
 https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html
 
-**Jensen Huang Just Proved Exactly Why He’s the Wrong Man for the Job**\
+**To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him**\
 `The industry has learned exactly the wrong lesson.`\
 https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html
 
