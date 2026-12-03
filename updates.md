@@ -1,3 +1,7 @@
+**Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
+`Former Maj. Nidal Malik Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009. The Army said Mr. Hasan’s execution had been rescheduled to Saturday.`\
+https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
+
 **Warren Buffett’s Unconventional Approach to Marriage, Before Open Relationships Hit the Mainstream**\
 `The “Oracle of Omaha” seemed to be ahead of his time in unconventional matters of the heart.`\
 https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html
