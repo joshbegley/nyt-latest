@@ -1,3 +1,7 @@
+**Russia Pushes Widely Dismissed Tale of French-British Plot**\
+`A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.`\
+https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html
+
 **Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases**\
 `The Trump administration already significantly weakened the regulation in 2025.`\
 https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html
