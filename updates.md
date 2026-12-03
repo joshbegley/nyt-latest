@@ -1,3 +1,15 @@
+**Judge Reawakens Possible Sanctions Inquiry in Abrego Garcia Case**\
+`The move to revisit the prospect of an investigation into the Justice Department’s actions came as the department has faced similar scrutiny on an array of other legal fronts.`\
+https://www.nytimes.com/2026/12/03/us/abrego-garcia-justice-department.html
+
+**Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony**\
+`The chief executive of Nvidia revealed new details about his relationship with Alice Huang, whom U.S. officials believe to be an asset for Chinese intelligence.`\
+https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html
+
+**Just How Hot Could It Get?**\
+`Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.`\
+https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html
+
 **Oregon Supreme Court Upholds Limits on Gun Magazine Capacity**\
 `The ruling from the state’s high court could end up entangled with the U.S. Supreme Court’s consideration of the legality of AR-15 bans.`\
 https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html

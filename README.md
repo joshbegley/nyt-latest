@@ -1,3 +1,7 @@
+**Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts**\
+`Defense Secretary Pete Hegseth has defending his initial request for $1.5 trillion as a “generational investment.”`\
+https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html
+
 **Judge Reawakens Possible Sanctions Inquiry in Abrego Garcia Case**\
 `The move to revisit the prospect of an investigation into the Justice Department’s actions came as the department has faced similar scrutiny on an array of other legal fronts.`\
 https://www.nytimes.com/2026/12/03/us/abrego-garcia-justice-department.html
