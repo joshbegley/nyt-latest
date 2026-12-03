@@ -1,3 +1,7 @@
+**Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns**\
+`Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.`\
+https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html
+
 **Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu**\
 `Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.`\
 https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html
 **Feeling the Chill? Here Are the Best Cities for Snowbirds**\
 `A study ranked the best warm-weather cities to spend winters — and spend less money.`\
 https://www.nytimes.com/2026/12/03/realestate/best-snowbird-cities.html
-
-**The Details That Make ‘Widow’s Bay’ Great TV**\
-`The New York Times TV critic Caroline Darya Framke discusses the production design from “Widow’s Bay,” one of her top TV shows of the year.`\
-https://www.nytimes.com/video/arts/television/100000011291070/the-details-that-make-widows-bay-great-tv.html
 
