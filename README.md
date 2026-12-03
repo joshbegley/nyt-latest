@@ -1,3 +1,7 @@
+**To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies**\
+`Truth Social’s parent company said it had taken out $450 million in loans from Coinbase and Blockchain.com`\
+https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html
+
 **Several U.S. Deportees Injured in Fire at Building in Africa**\
 `The residential building housed about 30 migrants who were expelled to the Central African Republic as part of a Trump administration program that has deported people to countries where they are not from.`\
 https://www.nytimes.com/2026/12/02/us/politics/central-african-republic-migrant-fire.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html
 **Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect**\
 `A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.`\
 https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
-
-**More Jobs and Fewer Immigrants Are Reshaping the Labor Market**\
-`Opposing forces could be good for some workers, even as they lead to shortages in critical sectors.`\
-https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html
 
