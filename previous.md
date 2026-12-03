@@ -1,3 +1,7 @@
+**Southern California Digs Out From Record-Breaking Storm and Heavy Floods**\
+`“I didn’t expect to wake up to beachfront property,” said one homeowner in Ventura County, which took the brunt of this week’s storm.`\
+https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html
+
 **To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies**\
 `Truth Social’s parent company said it had taken out $450 million in loans from Coinbase and Blockchain.com`\
 https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/02/style/tiny-modern-love-stories-he-kissed-me-u
 **California Judge Likely to Rule Against Tesla in Racism Case**\
 `A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.`\
 https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html
-
-**Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect**\
-`A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.`\
-https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html
 

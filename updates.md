@@ -1,3 +1,7 @@
+**Southern California Digs Out From Record-Breaking Storm and Heavy Floods**\
+`“I didn’t expect to wake up to beachfront property,” said one homeowner in Ventura County, which took the brunt of this week’s storm.`\
+https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html
+
 **Warren Buffett’s Idea of Investing**\
 `Over eight decades on Wall Street, there was no “new Buffett,” no overhaul of strategy or approach.`\
 https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html
