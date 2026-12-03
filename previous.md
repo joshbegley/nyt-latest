@@ -1,4 +1,12 @@
-**A Humbling Moment for Silicon Valley’s Most Powerful Man**\
+**Musical Soul Mates**\
+`We look at Spotify Wrapped.`\
+https://www.nytimes.com/2026/12/03/briefing/musical-soul-mates.html
+
+**Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets**\
+`The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.`\
+https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html
+
+**Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing**\
 `Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.`\
 https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html
 
@@ -30,9 +38,9 @@ https://www.nytimes.com/2026/12/03/health/definition-measles-death.html
 `Students share the creative ways they make money — from refurbishing golf balls to running a Halloween haunted house.`\
 https://www.nytimes.com/2026/12/03/learning/what-teenagers-are-saying-about-their-side-hustles.html
 
-**Catching Up on Nvidia: A Brief Timeline of the Leadership Shake-Up**\
+**A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO**\
 `In a matter of weeks, Jensen Huang left and returned to the chip company.`\
-https://www.nytimes.com/2026/12/03/us/politics/nvidia-ceo-jensen-huang-return-timeline.html
+https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html
 
 **And Now, Melissa Clark’s Classic Potato Latkes**\
 `I’ve been making the same latkes for decades. It’s the toppings where I go a little nuts.`\
@@ -173,12 +181,4 @@ https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-co
 **Why Washington Is Split Over Selling A.I. Chips to China**\
 `The Times’s White House and national security correspondent, David Sanger, explains the debate over how to win the A.I. race: Some favor caution in engaging with China, while others argue that making the world reliant on U.S. technology is the best strategy.`\
 https://www.nytimes.com/video/us/100000011318935/why-washington-is-split-over-selling-ai-chips-to-china.html
-
-**Best TV Shows of 2026**\
-`Our television critics on the best shows of the year.`\
-https://www.nytimes.com/2026/12/03/arts/television/best-tv-shows-2026.html
-
-**What Would You Pick as Word of the Year?**\
-`The Oxford English Dictionary’s publisher picked “slopaganda” as its 2026 Word of the Year. Cambridge Dictionary’s editors chose “human.” What do these selections say about our moment?`\
-https://www.nytimes.com/2026/12/03/learning/what-would-you-pick-as-word-of-the-year.html
 

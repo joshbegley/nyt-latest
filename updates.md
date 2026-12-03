@@ -1,3 +1,19 @@
+**Musical Soul Mates**\
+`We look at Spotify Wrapped.`\
+https://www.nytimes.com/2026/12/03/briefing/musical-soul-mates.html
+
+**Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets**\
+`The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.`\
+https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html
+
+**Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing**\
+`Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.`\
+https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html
+
+**A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO**\
+`In a matter of weeks, Jensen Huang left and returned to the chip company.`\
+https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html
+
 **A Humbling Moment for Silicon Valley’s Most Powerful Man**\
 `Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.`\
 https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html
