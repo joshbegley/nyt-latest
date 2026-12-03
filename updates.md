@@ -1,3 +1,7 @@
+**Josh Johnson Riffs on Jensen Huang’s ‘Foreign Affairs’**\
+`“The Daily Show” host called Nvidia’s C.E.O. an “A.I. visionary and H.R. nightmare” after his appearance before the House Foreign Affairs Committee.`\
+https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html
+
 **Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter**\
 `An appeals court overturned a lower court’s ruling to delay the execution of former Maj. Nidal Malik Hasan. His lawyers appealed the latest decision to the Supreme Court.`\
 https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html
