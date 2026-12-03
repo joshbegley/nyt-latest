@@ -1,3 +1,11 @@
+**So Long, Aqueduct**\
+`This week on “METRO,” Sarah Koenig bids farewell — or is it good riddance? — to New York City’s last thoroughbred racetrack.`\
+https://www.nytimes.com/2026/12/03/podcasts/so-long-aqueduct.html
+
+**Gun Control Advocates Rally as Supreme Court Weighs AR-15-Style Rifle Bans**\
+`A majority of the Supreme Court’s justices expressed doubt on Wednesday about the constitutionality of state and local government bans on AR-15-style rifles.`\
+https://www.nytimes.com/video/us/100000011322648/supreme-court-ar-15-gun-control.html
+
 **Warren Buffett Remembered on Wall Street and Beyond**\
 `The investor and philanthropist Warren Buffett, who died on Tuesday, was remembered on Wall Street and in his hometown of Omaha.`\
 https://www.nytimes.com/video/us/100000011322386/warren-buffett-omaha-philanthropy.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/02/style/spotify-wrapped-audio-twin.html
 **7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles**\
 `The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.`\
 https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html
-
-**Russian Strikes, Including on Opera House, Kill Civilians in Kyiv**\
-`Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.`\
-https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html
-
-**Where Chinese A.I. Goes From Here**\
-`As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.`\
-https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html
 
