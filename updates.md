@@ -1,3 +1,7 @@
+**With its Métiers d’Art Show, Chanel Delves Deeper Into ‘Sexy’**\
+`Matthieu Blazy brings some va-va-voom to his Métiers d’Art show.`\
+https://www.nytimes.com/2026/12/03/style/jerry-hall-chanel-metiers-d-art.html
+
 **Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station**\
 `The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.`\
 https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html
