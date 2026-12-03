@@ -1,4 +1,16 @@
-**Mamdani Uses His Influence in NY. Senate Majority Leader Race**\
+**Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns**\
+`Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.`\
+https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html
+
+**Disney Shelved ‘Song of the South.’ It’s Actually Quite Good.**\
+`The case for watching ‘Song of the South’`\
+https://www.nytimes.com/2026/12/03/opinion/song-south-disney-movie.html
+
+**What’s Going On in This Graph? | Dec. 9, 2026**\
+`What do you notice about this graph? What do you wonder?`\
+https://www.nytimes.com/2026/12/03/learning/whats-going-on-in-this-graph-dec-9-2026.html
+
+**Mamdani Uses His Influence in NY Senate Majority Leader Race**\
 `Mayor Zohran Mamdani began to tell lawmakers that he supported Senator Shelley Mayer to lead the State Senate, but some Democrats didn’t welcome his involvement.`\
 https://www.nytimes.com/2026/12/03/nyregion/mamdani-senate-majority-leader-mayer.html
 
@@ -59,7 +71,7 @@ https://www.nytimes.com/2026/12/03/opinion/supreme-court-assault-weapons-ban.htm
 https://www.nytimes.com/2026/12/03/arts/dance/review-ailey-luther-vandross-jamar-roberts-power-of-love.html
 
 **Oregon Supreme Court Upholds Limits on Gun Magazine Capacity**\
-`The ruling from the state’s high court could end up entangled with the U.S. Supreme Court’s consideration of the legality of AR-15 bans.`\
+`The ruling from the state’s high court came four years after Oregon voters narrowly approved a suite of gun control measures, including the magazine limits.`\
 https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html
 
 **NYPD Officer Charged With Drunken Driving After Striking Man**\
@@ -177,22 +189,6 @@ https://www.nytimes.com/2026/12/03/theater/adrienne-kennedy-appraisal-dead.html
 **With its Métiers d’Art Show, Chanel Delves Deeper Into ‘Sexy’**\
 `Matthieu Blazy brings some va-va-voom to his Métiers d’Art show.`\
 https://www.nytimes.com/2026/12/03/style/jerry-hall-chanel-metiers-d-art.html
-
-**Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station**\
-`The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.`\
-https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html
-
-**Harry and Meghan Are Denied Taxpayer-Funded Security Once More**\
-`A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.`\
-https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html
-
-**Trump Administration Urges California Not to Ban Quartz Countertops**\
-`OSHA wrote to suggest that the state improve education and inspections instead of outlawing a product linked to a deadly lung disease.`\
-https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html
-
-**Smithsonian Names New Director of African American History Museum**\
-`The Smithsonian appointed Shanita Brackett, its acting director, to fill a prominent vacancy as the Trump administration continues to pressure the larger institution.`\
-https://www.nytimes.com/2026/12/03/arts/design/smithsonian-african-american-history-museum-director-shanita-brackett.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
