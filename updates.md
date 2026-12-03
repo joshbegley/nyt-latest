@@ -1,3 +1,15 @@
+**What Teenagers Are Saying About Their Side Hustles**\
+`Students share the creative ways they make money — from refurbishing golf balls to running a Halloween haunted house.`\
+https://www.nytimes.com/2026/12/03/learning/what-teenagers-are-saying-about-their-side-hustles.html
+
+**Catching Up on Nvidia: A Brief Timeline of the Leadership Shake-Up**\
+`In a matter of weeks, Jensen Huang left and returned to the chip company.`\
+https://www.nytimes.com/2026/12/03/us/politics/nvidia-ceo-jensen-huang-return-timeline.html
+
+**Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical**\
+`An 18-song live show, conceived by the Hallmark star Jonathan Bennett, will debut next year in Florida, with a national tour expected in 2028.`\
+https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html
+
 **Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns**\
 `Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.`\
 https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html

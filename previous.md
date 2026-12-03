@@ -1,3 +1,11 @@
+**What Teenagers Are Saying About Their Side Hustles**\
+`Students share the creative ways they make money — from refurbishing golf balls to running a Halloween haunted house.`\
+https://www.nytimes.com/2026/12/03/learning/what-teenagers-are-saying-about-their-side-hustles.html
+
+**Catching Up on Nvidia: A Brief Timeline of the Leadership Shake-Up**\
+`In a matter of weeks, Jensen Huang left and returned to the chip company.`\
+https://www.nytimes.com/2026/12/03/us/politics/nvidia-ceo-jensen-huang-return-timeline.html
+
 **And Now, Melissa Clark’s Classic Potato Latkes**\
 `I’ve been making the same latkes for decades. It’s the toppings where I go a little nuts.`\
 https://www.nytimes.com/2026/12/03/dining/and-now-melissa-clarks-classic-potato-latkes.html
@@ -40,7 +48,7 @@ https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.ht
 
 **Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical**\
 `An 18-song live show, conceived by the Hallmark star Jonathan Bennett, will debut next year in Florida, with a national tour expected in 2028.`\
-https://www.nytimes.com/2026/12/03/business/media/hallmark-is-turning-its-christmas-show-empire-into-a-stage-musical.html
+https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html
 
 **‘November 1963’ Review: What if the Mob Helped Oswald?**\
 `John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
@@ -173,12 +181,4 @@ https://www.nytimes.com/2026/12/03/dining/drinks/best-wine-books-2026.html
 **The TV Shows the Most Times Readers Want to Watch**\
 `This year, The Times listed the best TV shows of the 21st century. Here are the ones that were saved on the most reader watch lists.`\
 https://www.nytimes.com/2026/12/03/arts/television/most-saved-tv-shows-2026.html
-
-**Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)**\
-`“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.`\
-https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html
-
-**Homes for Sale in New York and New Jersey**\
-`This week’s properties are a four-bedroom house in Islip, N.Y., and a three-bedroom house in Ramsey, N.J.`\
-https://www.nytimes.com/2026/12/03/realestate/housing-market-near-nyc.html
 

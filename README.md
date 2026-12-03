@@ -1,3 +1,7 @@
+**Disease Experts Propose National Criteria for What Counts as a Measles Death**\
+`The push for a uniform standard follows a nasty fight between Health Secretary Robert F. Kennedy Jr. and Pennsylvania over deaths the state had attributed to the disease.`\
+https://www.nytimes.com/2026/12/03/health/definition-measles-death.html
+
 **What Teenagers Are Saying About Their Side Hustles**\
 `Students share the creative ways they make money — from refurbishing golf balls to running a Halloween haunted house.`\
 https://www.nytimes.com/2026/12/03/learning/what-teenagers-are-saying-about-their-side-hustles.html
@@ -55,7 +59,7 @@ https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jon
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
 **Live Updates: Jensen Huang Testifies Before Senate Over Fears He Created National Security Threat**\
-`Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+`Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
 **Round 2 in Washington for Jensen Huang**\
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/03/nyregion/day-1-for-terminal-6-and-its-party-t
 **Best New Wine Books of 2026 to Read or Give This Holiday Season**\
 `A world history of wine, the history of a storied California winemaking family and reflections on making wine in Italy and France contribute to a superb year.`\
 https://www.nytimes.com/2026/12/03/dining/drinks/best-wine-books-2026.html
-
-**The TV Shows the Most Times Readers Want to Watch**\
-`This year, The Times listed the best TV shows of the 21st century. Here are the ones that were saved on the most reader watch lists.`\
-https://www.nytimes.com/2026/12/03/arts/television/most-saved-tv-shows-2026.html
 
