@@ -1,3 +1,15 @@
+**And Now, Melissa Clark’s Classic Potato Latkes**\
+`I’ve been making the same latkes for decades. It’s the toppings where I go a little nuts.`\
+https://www.nytimes.com/2026/12/03/dining/and-now-melissa-clarks-classic-potato-latkes.html
+
+**Adrienne Kennedy: Intimate Truths Refracted in a Hall of Mirrors**\
+`The playwright’s dreamlike, sometimes violent works taught us about the blurry boundary between the autobiographical and the surreal.`\
+https://www.nytimes.com/2026/12/03/theater/adrienne-kennedy-appraisal-dead.html
+
+**Live Updates: Jensen Huang Testifies Before Senate Over Fears He Created National Security Threat**\
+`Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **With its Métiers d’Art Show, Chanel Delves Deeper Into ‘Sexy’**\
 `Matthieu Blazy brings some va-va-voom to his Métiers d’Art show.`\
 https://www.nytimes.com/2026/12/03/style/jerry-hall-chanel-metiers-d-art.html

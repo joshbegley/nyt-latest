@@ -1,3 +1,11 @@
+**And Now, Melissa Clark’s Classic Potato Latkes**\
+`I’ve been making the same latkes for decades. It’s the toppings where I go a little nuts.`\
+https://www.nytimes.com/2026/12/03/dining/and-now-melissa-clarks-classic-potato-latkes.html
+
+**Adrienne Kennedy: Intimate Truths Refracted in a Hall of Mirrors**\
+`The playwright’s dreamlike, sometimes violent works taught us about the blurry boundary between the autobiographical and the surreal.`\
+https://www.nytimes.com/2026/12/03/theater/adrienne-kennedy-appraisal-dead.html
+
 **With its Métiers d’Art Show, Chanel Delves Deeper Into ‘Sexy’**\
 `Matthieu Blazy brings some va-va-voom to his Métiers d’Art show.`\
 https://www.nytimes.com/2026/12/03/style/jerry-hall-chanel-metiers-d-art.html
@@ -38,8 +46,8 @@ https://www.nytimes.com/2026/12/03/business/media/hallmark-is-turning-its-christ
 `John Travolta plays a mobster sent to Dallas to ensure Lee Harvey Oswald succeeds in his assassination plot.`\
 https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 
-**Live Updates: Jensen Huang Testifies Before Senators Who Fear He Created a National Security Threat**\
-`Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset. A House panel said that Nvidia’s top lawyer had raised questions about Mr. Huang’s motives.`\
+**Live Updates: Jensen Huang Testifies Before Senate Over Fears He Created National Security Threat**\
+`Lawmakers are pressing Jensen Huang, Nvidia’s chief executive, over his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
 **Round 2 in Washington for Jensen Huang**\
@@ -173,12 +181,4 @@ https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html
 **Homes for Sale in New York and New Jersey**\
 `This week’s properties are a four-bedroom house in Islip, N.Y., and a three-bedroom house in Ramsey, N.J.`\
 https://www.nytimes.com/2026/12/03/realestate/housing-market-near-nyc.html
-
-**Homes for Sale in Manhattan and Brooklyn**\
-`This week’s properties are in the West Village, Gramercy Park and Williamsburg.`\
-https://www.nytimes.com/2026/12/03/realestate/housing-market-nyc.html
-
-**The Filmmakers Training Their Lens on Polar Bears and People**\
-`In their new documentary, Gabriela Osio Vanden and Jack Weisman explore the “messy” reality of coexisting with a species that has become a symbol of climate change.`\
-https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html
 
