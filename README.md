@@ -1,3 +1,7 @@
+**Inside NYT Interviews With Hailey Bieber, Pedro Pascal and More**\
+`Plus, opening up with Pedro Pascal, going inside the Supreme Court and Reviewing “Pride and Prejudice.”`\
+https://www.nytimes.com/2026/12/03/insider/hailey-bieber-interview-pedro-pascal-scotus.html
+
 **Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home**\
 `His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
 https://www.nytimes.com/2026/12/03/world/americas/winner-of-venezuelas-2024-presidential-vote-edmundo-gonzalez-will-return-home.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/03/arts/design/smithsonian-african-american-hist
 **Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists.**\
 `His research on monkeys touched off a national debate and catalyzed a new animal rights group, People for the Ethical Treatment of Animals. He was 95.`\
 https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.html
-
-**Modi Reasserts Grip on Power in India After Months of Struggle**\
-`Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.`\
-https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html
 
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
