@@ -1,3 +1,15 @@
+**A Bar Exam Tampering Scandal Upends Arkansas’s Legal Profession**\
+`An alleged scheme to manipulate bar exam scores over five years has led to 65 felony counts and upended the legal profession in the state.`\
+https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html
+
+**Jensen Huang Says He Doesn’t Believe Alice Huang Is a Chinese Spy**\
+`Testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, the C.E.O of Nvidia, said that he doesn’t believe that Alice Huang, a woman whom he had an affair with, is a Chinese spy.`\
+https://www.nytimes.com/video/us/100000011323389/jensen-alice-huang-chinese-spy.html
+
+**Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption**\
+`The cryptocurrency fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.`\
+https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html
+
 **Jensen Huang Says He Doesn’t Believe Alice Huang Is a Chinese Spy**\
 `Testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, the C.E.O of Nvidia, said that he doesn’t believe that Alice Huang, a woman whom he had an affair with, is a Chinese spy.`\
 https://www.nytimes.com/video/us/100000011323389/jensen-huang-says-he-doesnt-believe-alice-huang-is-a-chinese-spy.html
