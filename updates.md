@@ -1,3 +1,11 @@
+**Video of Girl at Woman’s Arrest Sets Off Online Tempest**\
+`The young child cried and hit a deputy who was trying to have the woman’s car towed near Colorado Springs. The El Paso County Sheriff’s Office said the woman had been aggressive.`\
+https://www.nytimes.com/2026/12/02/us/video-colorado-woman-child-arrest-sheriff.html
+
+**He Left Guatemala for Opportunity. After the Brooklyn Building Collapse, He Returned to be Buried.**\
+`Edgar Santiago Sapón Gutierrez`\
+https://www.nytimes.com/interactive/2026/12/02/nyregion/brooklyn-building-collapse-funeral-guatemala.html
+
 **NYT Crossword Answers for Dec. 03, 2026**\
 `Geoffrey Schorkopf’s puzzle splits it right down the middle.`\
 https://www.nytimes.com/2026/12/02/crosswords/daily-puzzle-2026-12-03.html
