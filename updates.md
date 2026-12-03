@@ -1,3 +1,7 @@
+**Oregon Supreme Court Upholds Limits on Gun Magazine Capacity**\
+`The ruling from the state’s high court could end up entangled with the U.S. Supreme Court’s consideration of the legality of AR-15 bans.`\
+https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html
+
 **Jensen Huang Grilled About His Relationship With Alice Huang**\
 `Senator John Kennedy, Republican of Louisiana, grilled Jensen Huang, C.E.O of Nvidia, about his relationship with Alice Huang during a Senate Banking Committee hearing on Thursday`\
 https://www.nytimes.com/video/us/100000011323882/jensen-huang-john-kennedy-senate-hearing.html

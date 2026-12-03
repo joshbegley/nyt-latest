@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/03/opinion/supreme-court-assault-weapons-ban.htm
 https://www.nytimes.com/2026/12/03/arts/dance/review-ailey-luther-vandross-jamar-roberts-power-of-love.html
 
 **Oregon Supreme Court Upholds Limits on Gun Magazine Capacity**\
-`The ruling from state’s high court could end up entangled with the U.S. Supreme Court’s consideration of the legality of AR-15 bans.`\
+`The ruling from the state’s high court could end up entangled with the U.S. Supreme Court’s consideration of the legality of AR-15 bans.`\
 https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html
 
 **NYPD Officer Charged With Drunken Driving After Striking Man**\

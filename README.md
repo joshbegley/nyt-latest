@@ -1,3 +1,15 @@
+**Judge Reawakens Possible Sanctions Inquiry in Abrego Garcia Case**\
+`The move to revisit the prospect of an investigation into the Justice Department’s actions came as the department has faced similar scrutiny on an array of other legal fronts.`\
+https://www.nytimes.com/2026/12/03/us/abrego-garcia-justice-department.html
+
+**Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony**\
+`The chief executive of Nvidia revealed new details about his relationship with Alice Huang, whom U.S. officials believe to be an asset for Chinese intelligence.`\
+https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html
+
+**Just How Hot Could It Get?**\
+`Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.`\
+https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html
+
 **Jensen Huang Grilled About His Relationship With Alice Huang**\
 `Senator John Kennedy, Republican of Louisiana, grilled Jensen Huang, C.E.O of Nvidia, about his relationship with Alice Huang during a Senate Banking Committee hearing on Thursday`\
 https://www.nytimes.com/video/us/100000011323882/jensen-huang-john-kennedy-senate-hearing.html
@@ -169,16 +181,4 @@ https://www.nytimes.com/2026/12/03/movies/november-1963-review.html
 **Live Updates: In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, underwent a bipartisan pummeling over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
-
-**Round 2 in Washington for Jensen Huang**\
-`The embattled C.E.O. of Nvidia could face another grilling on Capitol Hill on Thursday over questions about chips and national security.`\
-https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html
-
-**Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns**\
-`Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies.`\
-https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html
-
-**Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu**\
-`Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.`\
-https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html
 
