@@ -1,3 +1,7 @@
+**Italy Orders Netflix to Pay Penalty for Film’s Joke About David’s Penis**\
+`A court ruled that “6 Underground” illegally disparaged the Michelangelo sculpture and featured it without permission. Netflix and the producers were ordered to pay more than $450,000.`\
+https://www.nytimes.com/2026/12/04/arts/italy-netflix-movie-david-genitals-joke.html
+
 **Russell Brand Applies to Appeal Rape Conviction and Prison Sentence**\
 `It could be months before a judge decides whether Brand, the onetime comedy and movie star, has grounds to appeal his imprisonment.`\
 https://www.nytimes.com/2026/12/04/arts/russell-brand-appeal.html
