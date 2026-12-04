@@ -1,3 +1,15 @@
+**A Second Child in New York Dies After Contracting Measles**\
+`Until the current outbreak, New York had not had a death from the illness in 30 years.`\
+https://www.nytimes.com/2026/12/04/nyregion/measles-death-ny.html
+
+**King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.**\
+`A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.`\
+https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html
+
+**How a Falling Unemployment Rate Squares With a Drop in Hiring**\
+`Changes in the trajectory of the U.S. population are affecting the shape of the work force.`\
+https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html
+
 **Big Brain**\
 `We look at a new study about cephalopods.`\
 https://www.nytimes.com/2026/12/04/briefing/big-brain.html
