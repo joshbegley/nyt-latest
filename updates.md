@@ -1,3 +1,11 @@
+**TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties**\
+`Social-media creators are turning dry campaign filings into viral content, captivating voters, boosting outsider candidates and irritating incumbents.`\
+https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html
+
+**Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports**\
+`Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.`\
+https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html
+
 **Judge Orders Release of Princeton Ph.D. Student Detained by ICE**\
 `Eva Yi Xie, a Chinese-born researcher, was detained at an airport on her way home to New Jersey from a neuroscience conference last month.`\
 https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html
