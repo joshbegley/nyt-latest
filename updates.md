@@ -1,3 +1,11 @@
+**Jensen Huang’s Testimony Reveals Blind Spot on China**\
+`The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
+https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
+
+**Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan**\
+`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.`\
+https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html
+
 **Democrats Keep Schumer and Jeffries, Showing the Clout of the Center**\
 `The overwhelming victories by the two established leaders demonstrated that while the party’s loudest voices are on the far left, its base of power in Congress remains in the middle.`\
 https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html
