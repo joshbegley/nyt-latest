@@ -1,3 +1,7 @@
+**Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks**\
+`A planning commission with numerous Trump allies voted to advance two of his Washington construction projects, a golf course and the site of a planned sculpture garden.`\
+https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html
+
 **NYT Crossword Answers for Dec. 04, 2026**\
 `Scott Earl opens our solving weekend.`\
 https://www.nytimes.com/2026/12/03/crosswords/daily-puzzle-2026-12-04.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/health/cdc-measles-pregnant-women.html
 **California’s Attorney General Won’t Defend the State’s Death Penalty Law**\
 `Rob Bonta, the attorney general, said he believes that capital punishment has been applied with racial bias. His move could eventually prevent prosecutors from seeking the death penalty.`\
 https://www.nytimes.com/2026/12/03/us/california-death-penalty-rob-bonta.html
-
-**How Do Octopus and Squid Brains Get So Big?**\
-`Cephalopods build their large, complex nervous systems using new neurons from an organ entirely outside the brain.`\
-https://www.nytimes.com/2026/12/03/science/octopus-big-brain-cephalopod.html
 
