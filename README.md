@@ -74,8 +74,8 @@ https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html
 `Plus, the Friday news quiz.`\
 https://www.nytimes.com/2026/12/04/podcasts/the-headlines/huang-hearing-nsa-warning-ai-safety.html
 
-**Live Updates: Checking on the Strength of the Job Market**\
-`Hiring and unemployment data for November will show whether a pickup in job growth this year has persisted.`\
+**Live Updates: Live Updates: U.S. Hiring Stalls**\
+`Jobs fell by 6,000 in November but the unemployment rate ticked down to 4 percent.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
 
 **Solid Labor Market Gives Fed Flexibility to Focus on Inflation**\
