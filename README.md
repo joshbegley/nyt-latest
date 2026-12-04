@@ -146,7 +146,7 @@ https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.h
 `The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.`\
 https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html
 
-**Shelley Mayer Is Poised to Be NY’s Next Senate Majority Leader**\
+**Shelley Mayer Is Chosen as NY’s Next Senate Majority Leader**\
 `Democrats met on Friday to confirm their choice of Ms. Mayer, 73, to succeed Andrea Stewart-Cousins, who died unexpectedly last week.`\
 https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html
 
