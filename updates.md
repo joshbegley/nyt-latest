@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 04, 2026**\
+`Scott Earl opens our solving weekend.`\
+https://www.nytimes.com/2026/12/03/crosswords/daily-puzzle-2026-12-04.html
+
 **Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home**\
 `His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
 https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html
