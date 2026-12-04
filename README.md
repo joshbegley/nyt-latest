@@ -1,3 +1,7 @@
+**Three North Carolina Men Charged With Abusing, Killing 35 Bears**\
+`A father and his two sons cut and hit the bears before killing them, at times recording their actions, the authorities said.`\
+https://www.nytimes.com/2026/12/03/us/bear-torture-nc-asheville-indictment.html
+
 **Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses**\
 `The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.`\
 https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/insider/hailey-bieber-interview-pedro-pascal-
 **Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home**\
 `His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
 https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html
-
-**C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women**\
-`A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.`\
-https://www.nytimes.com/2026/12/03/health/cdc-measles-pregnant-women.html
 
