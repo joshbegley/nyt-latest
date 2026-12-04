@@ -1,3 +1,15 @@
+**NYT Connections Answers for December 5, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
+https://www.nytimes.com/2026/12/04/crosswords/connections-companion-1273.html
+
+**Today’s Wordle Hints for December 5, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
+https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html
+
+**Huang in the Hot Seat, and a New N.S.A. Warning About A.I. Dangers**\
+`Plus, the Friday news quiz.`\
+https://www.nytimes.com/2026/12/04/podcasts/the-headlines/huang-hearing-nsa-warning-ai-safety.html
+
 **Live Updates: Checking on the Strength of the Job Market**\
 `Hiring and unemployment data for November will show whether a pickup in job growth this year has persisted.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
