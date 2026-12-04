@@ -1,3 +1,7 @@
+**Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses**\
+`The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.`\
+https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html
+
 **Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks**\
 `A planning commission with numerous Trump allies voted to advance two of his Washington construction projects, a golf course and the site of a planned sculpture garden.`\
 https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-ret
 **C.D.C. Backs Away from Warning on Measles Risks for Pregnant Women**\
 `A planned alert about infections in pregnant women, which are on the rise, will now include just one paragraph on the topic.`\
 https://www.nytimes.com/2026/12/03/health/cdc-measles-pregnant-women.html
-
-**California’s Attorney General Won’t Defend the State’s Death Penalty Law**\
-`Rob Bonta, the attorney general, said he believes that capital punishment has been applied with racial bias. His move could eventually prevent prosecutors from seeking the death penalty.`\
-https://www.nytimes.com/2026/12/03/us/california-death-penalty-rob-bonta.html
 
