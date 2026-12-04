@@ -1,3 +1,7 @@
+**Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home**\
+`His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
+https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html
+
 **The Key Moment in Jensen Huang’s Senate Testimony**\
 `The Nvidia C.E.O. seemed particularly unnerved in one telling moment.`\
 https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html

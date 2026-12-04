@@ -174,7 +174,7 @@ https://www.nytimes.com/2026/12/03/opinion/spotify-wrapped-nyt.html
 `Plus, opening up with Pedro Pascal, going inside the Supreme Court and reviewing “Pride and Prejudice.”`\
 https://www.nytimes.com/2026/12/03/insider/hailey-bieber-interview-pedro-pascal-scotus.html
 
-**Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home**\
+**Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home**\
 `His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
 https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html
 
