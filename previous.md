@@ -1,3 +1,7 @@
+**Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang**\
+`Jensen Huang had considered joining President Trump on Friday, but his plans changed following his grueling testimony on Capitol Hill.`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html
+
 **Jazz Singer Billie Holiday Receives Posthumous Pardon**\
 `The singer, whose real name was Eleanora Fagan, was the latest of several deceased legends to whom Mr. Trump granted clemency in recent months.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html
@@ -142,7 +146,7 @@ https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.h
 `The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.`\
 https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html
 
-**Shelley Mayer Is Poised to Be NY’s Next Senate Majority Leader**\
+**Shelley Mayer Is Chosen as NY’s Next Senate Majority Leader**\
 `Democrats met on Friday to confirm their choice of Ms. Mayer, 73, to succeed Andrea Stewart-Cousins, who died unexpectedly last week.`\
 https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html
 
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditch
 **Big Brain**\
 `We look at a new study about cephalopods.`\
 https://www.nytimes.com/2026/12/04/briefing/big-brain.html
-
-**Chicken and Mushroom Rice, Never Not Nice**\
-`And more of the week’s top recipes.`\
-https://www.nytimes.com/2026/12/04/dining/chicken-and-mushroom-rice-never-not-nice.html
 
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\

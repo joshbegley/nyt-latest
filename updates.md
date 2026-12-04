@@ -1,3 +1,11 @@
+**Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang**\
+`Jensen Huang had considered joining President Trump on Friday, but his plans changed following his grueling testimony on Capitol Hill.`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html
+
+**Shelley Mayer Is Chosen as NY’s Next Senate Majority Leader**\
+`Democrats met on Friday to confirm their choice of Ms. Mayer, 73, to succeed Andrea Stewart-Cousins, who died unexpectedly last week.`\
+https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html
+
 **Jazz Singer Billie Holiday Receives Posthumous Pardon**\
 `The singer, whose real name was Eleanora Fagan, was the latest of several deceased legends to whom Mr. Trump granted clemency in recent months.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html
