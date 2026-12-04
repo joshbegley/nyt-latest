@@ -1,3 +1,7 @@
+**After 210 Days, Denver Finally Gets a Little Snow**\
+`A light dusting fell on Friday, the area’s first snow of the season. More is expected this weekend.`\
+https://www.nytimes.com/2026/12/04/weather/colorado-denver-snow-el-nino.html
+
 **ICE Agent Shoots a Man in San Antonio, the Police Say**\
 `There was little information about the violence, which left the victim lying in a parking lot as law enforcement officers treated him.`\
 https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html

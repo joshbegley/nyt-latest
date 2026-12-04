@@ -1,3 +1,7 @@
+**ICE Agent Shoots a Man in San Antonio, the Police Say**\
+`There was little information about the violence, which left the victim lying in a parking lot as law enforcement officers treated him.`\
+https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html
+
 **Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang**\
 `Jensen Huang had considered joining President Trump on Friday, but his plans changed following his grueling testimony on Capitol Hill.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html

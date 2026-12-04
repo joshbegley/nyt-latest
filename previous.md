@@ -1,3 +1,7 @@
+**ICE Agent Shoots a Man in San Antonio, the Police Say**\
+`There was little information about the violence, which left the victim lying in a parking lot as law enforcement officers treated him.`\
+https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html
+
 **Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang**\
 `Jensen Huang had considered joining President Trump on Friday, but his plans changed following his grueling testimony on Capitol Hill.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/04/nyregion/measles-death-ny.html
 **King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.**\
 `A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.`\
 https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html
-
-**Big Brain**\
-`We look at a new study about cephalopods.`\
-https://www.nytimes.com/2026/12/04/briefing/big-brain.html
 
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
