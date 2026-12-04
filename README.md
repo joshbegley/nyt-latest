@@ -26,7 +26,7 @@ https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html
 `Democrats will choose Ms. Mayer to succeed Andrea Stewart-Cousins, who died unexpectedly last week, according to several people familiar with the plans.`\
 https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html
 
-**American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\
+**At the American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\
 `The American Museum of Natural History’s annual gala has become an unofficial holiday party for the show’s comedians.`\
 https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html
 

@@ -1,3 +1,7 @@
+**Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week**\
+`Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.`\
+https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html
+
 **Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
 `A small plane dropped papers over the Cuban capital calling for the fall of the government, just as the Trump administration has sought to topple the country's leadership.`\
 https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
@@ -28,7 +32,7 @@ https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html
 
 **Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan**\
 `The center says shuttering the center’s dated main building is the most efficient way to make necessary repairs. The court had asked for evidence the decision was fully calculated.`\
-https://www.nytimes.com/2026/12/04/arts/judge-allows-closure-of-kennedy-center-for-trumps-renovation-plan.html
+https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html
 
 **Flashback: Your Weekly History Quiz, Dec. 5, 2026**\
 `Can you sort 8 historical events?`\
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/04/crosswords/strands-sidekick-1007.html
 **NYT Connections Answers for December 5, 2026**\
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
 https://www.nytimes.com/2026/12/04/crosswords/connections-companion-1273.html
-
-**Today’s Wordle Hints for December 5, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
-https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html
 
 **Live Updates: U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\

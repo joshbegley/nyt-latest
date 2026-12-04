@@ -1,3 +1,11 @@
+**Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week**\
+`Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.`\
+https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html
+
+**Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan**\
+`The center says shuttering the center’s dated main building is the most efficient way to make necessary repairs. The court had asked for evidence the decision was fully calculated.`\
+https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html
+
 **Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
 `A small plane dropped papers over the Cuban capital calling for the fall of the government, just as the Trump administration has sought to topple the country's leadership.`\
 https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
