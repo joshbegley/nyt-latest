@@ -1,3 +1,15 @@
+**Small Plane Drops Revolutionary Pamphlets Over Havana**\
+`A pilot dropped leaflets over the Cuban capital on Friday, calling for the overthrow of the island’s government as part of what he called “Operation Meat Stick.” The papers mention future plans for dropping beef jerky and other items to aid Cubans during the humanitarian crisis.`\
+https://www.nytimes.com/video/world/americas/100000011326960/cuba-plane-operation-meat-stick.html
+
+**Chris Adrian, Writer and Doctor Attuned to Others’ Pain, Has Died at 56**\
+`He used elements of fantasy and magical realism to explore the very real human experiences of death, pain and loss.`\
+https://www.nytimes.com/2026/12/04/science/chris-adrian-dead.html
+
+**Looming Execution of Fort Hood Shooter Reverberates in U.S.S. Cole Terror Trial**\
+`A Navy officer was excused from a jury at Guantánamo Bay after saying a canceled Pentagon plan to livestream the execution hardened his opposition to capital punishment.`\
+https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html
+
 **‘A Powder Keg’: New Mexico Orders Urgent Nuclear Cleanup at Los Alamos**\
 `The order escalates a long-running fight about waste stored at the site and follows last week’s crisis in Iowa over weapons material stored there.`\
 https://www.nytimes.com/2026/12/04/climate/new-mexico-los-alamos-radioactive-waste-barrels.html
@@ -19,15 +31,15 @@ https://www.nytimes.com/2026/12/04/briefing/supreme-court-fort-hood-execution.ht
 https://www.nytimes.com/2026/12/04/weather/colorado-denver-snow-el-nino.html
 
 **ICE Agent Shoots a Man in San Antonio, the Police Say**\
-`There was little information about the violence, which left the victim lying in a parking lot as law enforcement officers treated him.`\
+`The city’s mayor condemned the shooting, saying “Our country deserves better than this.” It was the latest in a series of violent encounters involving federal agents in Texas.`\
 https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html
 
 **Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang**\
 `Jensen Huang had considered joining President Trump on Friday, but his plans changed following his grueling testimony on Capitol Hill.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html
 
-**Jazz Singer Billie Holiday Receives Posthumous Pardon**\
-`The singer, whose real name was Eleanora Fagan, was the latest of several deceased legends to whom Mr. Trump granted clemency in recent months.`\
+**Billie Holiday Receives Posthumous Pardon From Trump**\
+`The jazz singer was the most famous of a number of drug offenders to whom Mr. Trump granted clemency this week. He also pardoned people convicted of fraud.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html
 
 **GameStop’s Game Informer Auction Hits eBay’s $100 Million Limit**\
@@ -170,20 +182,8 @@ https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.h
 `The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.`\
 https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html
 
-**Shelley Mayer Is Chosen as NY’s Next Senate Majority Leader**\
-`Democrats met on Friday to confirm their choice of Ms. Mayer, 73, to succeed Andrea Stewart-Cousins, who died unexpectedly last week.`\
-https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html
-
-**At the American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\
-`The American Museum of Natural History’s annual gala has become an unofficial holiday party for the show’s comedians.`\
-https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html
-
-**Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan**\
-`The center says shuttering the center’s main building is the best way to make necessary repairs. The president suggested they would not begin until his efforts were recognized.`\
-https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html
-
 **Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
-`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay comes as its chief, Jensen Huang, faces tough questions from Congress about the diversion of his company’s technology to China.`\
+`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay came as the company said it was still investigating its chief, Jensen Huang, who has faced tough questions from Congress about the diversion of his company’s technology to China.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **U.S. Hiring Stalls**\
