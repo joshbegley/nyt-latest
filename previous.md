@@ -7,7 +7,7 @@ https://www.nytimes.com/2026/12/03/us/washington-correction-deputy-fired-reckles
 https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html
 
 **The Key Moment in Jensen Huang’s Senate Testimony**\
-`The Nvidia C.E.O. seemed unnerved by one particular question.`\
+`The Nvidia C.E.O. seemed particularly unnerved in one telling moment.`\
 https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html
 
 **Hundreds of Animals Found Dead at Flooded Southern California Ranch**\

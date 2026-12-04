@@ -1,3 +1,7 @@
+**The Key Moment in Jensen Huang’s Senate Testimony**\
+`The Nvidia C.E.O. seemed particularly unnerved in one telling moment.`\
+https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html
+
 **Newly Graduated Washington State Deputy Charged With Reckless Driving**\
 `Hours after graduating, the man was still in uniform as a corrections deputy in Thurston County, Wash., when he was spotted speeding into oncoming traffic.`\
 https://www.nytimes.com/2026/12/03/us/washington-correction-deputy-fired-reckless-driving.html
