@@ -1,3 +1,7 @@
+**What Was the Best Advice You Received in 2026?**\
+`Share some wisdom with your fellow Morning readers.`\
+https://www.nytimes.com/2026/12/04/briefing/what-was-the-best-advice-you-received-in-2026.html
+
 **Live Updates: U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
