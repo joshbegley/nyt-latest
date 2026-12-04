@@ -1,3 +1,11 @@
+**Can A.I. Help You Get a Second Date?**\
+`“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”`\
+https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html
+
+**Can A.I. Help You Get a Second Date?**\
+`Max Read talks with Kashmir Hill about her new reporting on a man using A.I. in novel ways to help him find love. Plus, Max and Kashmir are joined by Erin Griffith and Cory Weinberg to break down the week’s tech news.`\
+https://www.nytimes.com/video/podcasts/100000011324511/can-ai-help-you-get-a-second-date.html
+
 **The N.F.L.’s Biggest Disasters**\
 `Plus, an M.L.B. lockout explainer.`\
 https://www.nytimes.com/2026/12/04/podcasts/the-nfls-biggest-disasters.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/04/books/review/the-ruiners-ellena-savage.html
 **A.I. Hurt the Rental Market. So He Used It to Find an Apartment**\
 `The A.I. industry sent San Francisco rents soaring. This writer used A.I. agents to help him solve a problem the industry created.`\
 https://www.nytimes.com/2026/12/04/realestate/ai-hurt-the-rental-market-so-he-used-it-to-find-an-apartment.html
-
-**Don’t Count Out ‘Bloomies’**\
-`Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.`\
-https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html
-
-**Word of the Day: revenue**\
-`This word has appeared in 2,558 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/04/learning/word-of-the-day-revenue.html
 

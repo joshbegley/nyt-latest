@@ -1,3 +1,11 @@
+**Can A.I. Help You Get a Second Date?**\
+`“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”`\
+https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html
+
+**Can A.I. Help You Get a Second Date?**\
+`Max Read talks with Kashmir Hill about her new reporting on a man using A.I. in novel ways to help him find love. Plus, Max and Kashmir are joined by Erin Griffith and Cory Weinberg to break down the week’s tech news.`\
+https://www.nytimes.com/video/podcasts/100000011324511/can-ai-help-you-get-a-second-date.html
+
 **The N.F.L.’s Biggest Disasters**\
 `Plus, an M.L.B. lockout explainer.`\
 https://www.nytimes.com/2026/12/04/podcasts/the-nfls-biggest-disasters.html
