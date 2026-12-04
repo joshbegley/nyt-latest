@@ -51,7 +51,7 @@ https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html
 https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html
 
 **Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
-`A small plane dropped papers over the Cuban capital calling for the fall of the government, just as the Trump administration has sought to topple the country's leadership.`\
+`A  small plane dropped papers over the Cuban capital, calling for the fall of the government. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans in the humanitarian crisis.`\
 https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
 
 **The Key Moment of Jensen Huang’s Hearing**\
