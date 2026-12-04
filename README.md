@@ -1,3 +1,67 @@
+**Nvidia’s Future Is One of Unrelenting Scrutiny**\
+`Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.`\
+https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html
+
+**Lillordag: the Nordic ritual that can brighten your week**\
+`No, it’s not hygge.`\
+https://www.nytimes.com/2026/12/04/well/nl-lillordag-nordic-tradition.html
+
+**Warren Buffett Was Right. Warren Buffett Was Wrong.**\
+`He laid out an optimistic, if imperfect, vision for shared sacrifice.`\
+https://www.nytimes.com/2026/12/04/opinion/warren-buffett-tax-the-rich.html
+
+**Why Is Israel Holding This Student Without Charges?**\
+`The Netanyahu government is attacking Arab political participation.`\
+https://www.nytimes.com/2026/12/04/opinion/israel-arrest-mahdi-tounsi.html
+
+**Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms**\
+`New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.`\
+https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html
+
+**The Real Reason Tom Cruise and ‘Digger’ Are Getting an Oscar Campaign**\
+`The film was considered a major flop, but Hollywood heavyweights have turned out to support it.`\
+https://www.nytimes.com/2026/12/04/movies/tom-cruise-digger-oscar.html
+
+**How to Help Hundreds of Billions of Animals**\
+`Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
+https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html
+
+**A Tragic Death Raises Questions About Gene Therapy for Brain Diseases**\
+`The failure showcases why the blood-brain barrier continues to confound us. Doctors aren’t sure what to try next.`\
+https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html
+
+**8 New Movies Our Critics Are Talking About This Week**\
+`Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
+https://www.nytimes.com/2026/12/04/movies/new-movies-this-week-critics.html
+
+**Donate This Holiday Season: Elevated Access Needs Your Help**\
+`Elevated Access has helped thousands of people in need.`\
+https://www.nytimes.com/2026/12/04/opinion/charity-holiday-gift-elevated-access.html
+
+**How Far Does a New Rockettes Dance Swing From the Norm?**\
+`After the departure of the Rockettes’ director, a spotlight fell on a new routine in the “Christmas Spectacular.” Our critic checked it out.`\
+https://www.nytimes.com/2026/12/04/arts/dance/rockettes-ring-christmas-spectacular.html
+
+**El Niño Drives Peru’s Anchovies Out of Reach**\
+`El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.`\
+https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html
+
+**Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
+`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
+https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
+
+**How New York’s Rent Freeze Has Impacted Apartment Hunters**\
+`There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
+https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
+
+**Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
+`The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
+https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html
+
+**Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?**\
+`An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.`\
+https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html
+
 **A Really Big Diamond That Dazzles**\
 `A 1,098-carat diamond is on display at Christie’s. It will later be cut into smaller but still very large diamonds, which will be sold at auction.`\
 https://www.nytimes.com/2026/12/04/nyregion/diamond-christies-botswana.html
@@ -133,68 +197,4 @@ https://www.nytimes.com/2026/12/04/nyregion/j-max-bond-new-york-architect.html
 **NYT Spelling Bee Answers for December 4, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/04/crosswords/spelling-bee-forum.html
-
-**Mamdani’s Affordability Agenda Faces Threat From Economic Headwinds**\
-`Wall Street’s volatility, especially over the future of A.I., is one of several factors that may pose significant obstacles as New York City considers its next budget.`\
-https://www.nytimes.com/2026/12/04/nyregion/mamdani-nyc-budget-ai.html
-
-**Ronny Chieng Cheers Jensen Huang for Repping the Culture**\
-`“I haven’t seen this many people pile on an Asian man since Bruce Lee,” Chieng said on “The Daily Show.”`\
-https://www.nytimes.com/2026/12/04/arts/television/late-night-jensen-huang-affair.html
-
-**ICE Arrests Canadian Man Who Rafted Down L.A. River During Storm**\
-`Jacob Hillhouse, a content creator, drew the ire of the local authorities after filming himself on an inflatable raft during the storm that pummeled Southern California this week.`\
-https://www.nytimes.com/2026/12/04/us/la-river-rafter-storm-ice.html
-
-**Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.**\
-`Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.`\
-https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html
-
-**Quote of the Day: Southern California, Bathed in Blue Skies, Digs Out From Deluge**\
-`Quotation of the Day for Friday, December 4, 2026.`\
-https://www.nytimes.com/2026/12/04/pageoneplus/quote-of-the-day-southern-california-bathed-in-blue-skies-digs-out-from-deluge.html
-
-**Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.**\
-`Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.`\
-https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html
-
-**A Guarded Family Group Chat Admits One More Member**\
-`When Joshua Lieberman proposed to Elana Gross in March, she gained entrée to his family — and their daily communications.`\
-https://www.nytimes.com/2026/12/04/style/elana-gross-joshua-lieberman-wedding.html
-
-**Love Was in the Air, or Rather, an Airport Terminal**\
-`Laura Castro and Oscar Rios met nearly nine years ago during a flight delay in Mexico City. Both were heading to Europe to study.`\
-https://www.nytimes.com/2026/12/04/style/laura-castro-oscar-rios-wedding.html
-
-**Inside Bozoma Saint John and Keely Watson’s Beverly Hills Wedding**\
-`Bozoma Saint John, a cast member of “The Real Housewives of Beverly Hills,” and Keely Watson held a 500-person wedding at — where else? — the Beverly Hilton.`\
-https://www.nytimes.com/2026/12/04/style/bozoma-saint-john-keely-watson-wedding-married.html
-
-**She Was Young Enough to Be My Daughter**\
-`I wanted her. Was our age difference the reason I couldn’t have her?`\
-https://www.nytimes.com/2026/12/04/style/modern-love-she-was-young-enough-to-be-my-daughter.html
-
-**Two Doctors Bond in the Hospital Trenches**\
-`MJ Kramer and Brian Sou, both New York transplants, met at the start of their residencies in Boston over six years ago.`\
-https://www.nytimes.com/2026/12/04/style/mj-kramer-brian-sou-wedding.html
-
-**From the Front Page: Wilson Sails for Peace Conference on Dec. 4, 1918**\
-`The first U.S. president to visit Europe while in office, Woodrow Wilson made the nine-day journey to attend World War I peace talks.`\
-https://www.nytimes.com/2026/12/04/learning/from-the-front-page-wilson-sails-for-peace-conference-on-dec-4-1918.html
-
-**Trump Says Federal Reserve Chairman Phoned Him Ahead of Jobs Report**\
-`The president said the Federal Reserve chairman was lauding the economy to him, ahead of an expected jobs report this week.`\
-https://www.nytimes.com/video/us/politics/100000011325032/trump-federal-reserve-economy-jobs.html
-
-**Three North Carolina Men Charged With Abusing, Killing 35 Bears**\
-`A father and his two sons cut and hit the bears before killing them, at times recording their actions, the authorities said.`\
-https://www.nytimes.com/2026/12/03/us/bear-torture-nc-asheville-indictment.html
-
-**Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses**\
-`The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.`\
-https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html
-
-**Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks**\
-`A planning commission with numerous Trump allies voted to advance two of his Washington construction projects, a golf course and the site of a planned sculpture garden.`\
-https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html
 

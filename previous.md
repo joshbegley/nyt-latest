@@ -1,3 +1,115 @@
+**A Really Big Diamond That Dazzles**\
+`A 1,098-carat diamond is on display at Christie’s. It will later be cut into smaller but still very large diamonds, which will be sold at auction.`\
+https://www.nytimes.com/2026/12/04/nyregion/diamond-christies-botswana.html
+
+**‘Only Murders in the Building’ Goes to London**\
+`Season 6 of the mystery comedy usually called “Only Murders in the Building” heads to London, with familiar British faces and a playful approach to cultural conflict.`\
+https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html
+
+**Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband**\
+`A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.`\
+https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html
+
+**He Was Unsteady on His Feet. Finally a Scan Revealed Why.**\
+`The man’s strange symptoms put him at risk for serious falls.`\
+https://www.nytimes.com/2026/12/04/well/spinal-stenosis-cerebellar-ataxia-balance-problems.html
+
+**‘P-Valley’ Creator on Making a ‘Masterpiece out of the Mud’**\
+`The groundbreaking drama is back for its final season, the last chapter in “a beautiful love letter” to the Black American South, said the creator, Katori Hall.`\
+https://www.nytimes.com/2026/12/04/arts/television/p-valley-final-season.html
+
+**How Amelia Dimoldenberg Reinvented the Celebrity Interview, and Why She’s Quitting**\
+`The host and creator of the YouTube series that helped redefine the modern celebrity interview talks about ending the show after 12 years.`\
+https://www.nytimes.com/2026/12/04/arts/television/amelia-dimoldenberg-popcast-interview.html
+
+**The Tragic Last Stop in a Bus Driver’s Joyful Life**\
+`Bruce Rodriguez, a bus driver in Los Angeles County, was the cornerstone of his family.`\
+https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html
+
+**‘A Fox Under a Pink Moon’: A Young Artist Seeks a Way Out of Iran**\
+`Soraya Akhlaghi, working with the director Mehrdad Oskouei, records her hopes for the future even as she’s caught in a terrible present.`\
+https://www.nytimes.com/2026/12/04/movies/a-fox-under-a-pink-moon-review.html
+
+**Scams, Lawsuits and Data Centers: The Man Married to Alice Huang**\
+`Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.`\
+https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html
+
+**Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?**\
+`The latest Apple Watch and a new Amazon bracelet use A.I. software to overhear and recap everyday chitchat. In our tests, it unnerved people around us.`\
+https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html
+
+**The Real Way A.I. Is Going to Ruin Our Lives**\
+`Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.`\
+https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html
+
+**She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.**\
+`The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.`\
+https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html
+
+**How to Get Your Ski Gear to the Mountain**\
+`Tips on transporting your equipment, whether you’re traveling by car or plane, or using a shipping service.`\
+https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html
+
+**At Top Restaurants, Snails Are Going Fast**\
+`Plus: an alpine hotel, a moon phase watch and more from T’s cultural compendium.`\
+https://www.nytimes.com/2026/12/04/t-magazine/snails-escargot-restaurants.html
+
+**A Diamond Necklace Meant to Be Worn on Any Occasion**\
+`This sautoir and choker from the brand Messika is architectural yet unfussy.`\
+https://www.nytimes.com/2026/12/04/t-magazine/messika-jewelry-sautoir-choker.html
+
+**‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.**\
+`A handful of firms, including one led by former New York governor Andrew Cuomo, have recently begun trading “tokens” or digitally cloned versions of shares of U.S. stocks.`\
+https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html
+
+**10 Best Video Games of 2026: G.T.A. 6 and More**\
+`Many of the year’s standout games, including G.T.A. VI and Big Walk, are deeply concerned with relationships and what it means to find connection.`\
+https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html
+
+**What France’s Current Political Moment Shares With Its Fascist Past**\
+`In the rising popularity of Marine Le Pen, some see echoes of Vichy.`\
+https://www.nytimes.com/2026/12/04/magazine/vichy-france-national-rally.html
+
+**Book Review: ‘The Ruiners,’ by Ellena Savage**\
+`A 29-year-old anarchist orphan spends her inheritance on a would-be Mediterranean idyll.`\
+https://www.nytimes.com/2026/12/04/books/review/the-ruiners-ellena-savage.html
+
+**A.I. Hurt the Rental Market. So He Used It to Find an Apartment**\
+`The A.I. industry sent San Francisco rents soaring. This writer used A.I. agents to help him solve a problem the industry created.`\
+https://www.nytimes.com/2026/12/04/realestate/ai-hurt-the-rental-market-so-he-used-it-to-find-an-apartment.html
+
+**Don’t Count Out ‘Bloomies’**\
+`Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.`\
+https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html
+
+**Word of the Day: revenue**\
+`This word has appeared in 2,558 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/04/learning/word-of-the-day-revenue.html
+
+**How Do You Decide When to Tell Someone a Hard Truth and When to Hold Back?**\
+`Do you ever stop yourself from giving honest advice out of worry for how someone might react? How do you handle receiving difficult feedback yourself?`\
+https://www.nytimes.com/2026/12/04/learning/how-do-you-decide-when-to-tell-someone-a-hard-truth-and-when-to-hold-back.html
+
+**Scientists Revive ‘Lost’ Glass Recipe From China’s Forbidden City**\
+`The fiery-hued material will be on display at the Corning Museum of Glass.`\
+https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html
+
+**Pick Your Favorite French Chateau for Under $600,000**\
+`A four-bedroom castle, a 14th-century fortified house and a seven-bedroom former priory.`\
+https://www.nytimes.com/2026/12/04/realestate/homes-for-sale-france.html
+
+**The Best Mystery Books of 2026**\
+`Our columnist on the books that wowed her this year.`\
+https://www.nytimes.com/2026/12/04/books/review/best-mystery-and-crime-novels-2026.html
+
+**The New York Times News Quiz, December 4, 2026**\
+`Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
+https://www.nytimes.com/quiz/2026/12/04/briefing/weekly-news-quiz.html
+
+**Can We Snitch on a Loud Gum Chewer?**\
+`A ruling on a workplace dispute.`\
+https://www.nytimes.com/quiz/2026/12/04/magazine/gum-chewing-office-hodgman-quiz.html
+
 **How to Help Hundreds of Billions of Animals**\
 `Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
 https://www.nytimes.com/video/opinion/100000011322260/how-to-help-hundreds-of-billions-of-animals.html
@@ -85,116 +197,4 @@ https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-
 **Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks**\
 `A planning commission with numerous Trump allies voted to advance two of his Washington construction projects, a golf course and the site of a planned sculpture garden.`\
 https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html
-
-**NYT Crossword Answers for Dec. 04, 2026**\
-`Scott Earl opens our solving weekend.`\
-https://www.nytimes.com/2026/12/03/crosswords/daily-puzzle-2026-12-04.html
-
-**Newly Graduated Washington State Deputy Charged With Reckless Driving**\
-`Hours after graduating, the man was still in uniform as a corrections deputy in Thurston County, Wash., when he was spotted speeding into oncoming traffic.`\
-https://www.nytimes.com/2026/12/03/us/washington-correction-deputy-fired-reckless-driving.html
-
-**Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount**\
-`Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.`\
-https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html
-
-**The Key Moment in Jensen Huang’s Senate Testimony**\
-`The Nvidia C.E.O. seemed particularly unnerved in one telling moment.`\
-https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html
-
-**Hundreds of Animals Found Dead at Flooded Southern California Ranch**\
-`The ranch, in a suburb of Ventura County, was inundated by floodwaters on Tuesday when a nearby levee breached, local officials said.`\
-https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html
-
-**In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives**\
-`Ukraine’s pre-eminent opera house has kept up performances throughout the war. Then a Russian drone strike damaged the building and killed an 80-year-old orchestra member.`\
-https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html
-
-**After U.S. Arrests Russian Journalist, Moscow Warns of Payback**\
-`The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”`\
-https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html
-
-**Court Ruling Could Lead to Pause on Military Ban on Trans Members**\
-`A federal judge said that a lawsuit challenging the ban could be pursued as a class action. That could extend protections to thousands of other transgender troops.`\
-https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html
-
-**Democrats’ 2028 Presidential Primary Has a Wild-Card State**\
-`It’s small, cold and famously protective of its first-in-the-nation status.`\
-https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html
-
-**Judge Blocks Washington State’s Transgender Sports Ban for Now**\
-`Voters last month approved a ballot measure barring transgender girls from high school sports, but a judge stopped the law from taking effect.`\
-https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html
-
-**Trump Pardons Clean Air Act Violators, Drug Offenders**\
-`The president has been using his clemency powers to send political messages, including undermining a bedrock environmental law disdained by Republicans.`\
-https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html
-
-**Russia Pushes Widely Dismissed Tale of French-British Plot**\
-`A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.`\
-https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html
-
-**Nvidia C.E.O. Grilled by Senators From Both Parties**\
-`For about three hours, the Nvidia chief executive Jensen Huang was questioned by senators from both parties. He expressed some contrition, but mostly defended his conduct.`\
-https://www.nytimes.com/video/us/politics/100000011322973/nvidia-senate-jensen-huang-trump-china.html
-
-**Senators Excoriate Jensen Huang**\
-`Also, the N.S.A. and tech giants sound a cryptography warning. Here’s the latest at the end of Thursday.`\
-https://www.nytimes.com/2026/12/03/briefing/senate-jensen-huang-hearing.html
-
-**Why ‘Chicken Shop Date’ Made Amelia Dimoldenberg’s Love Life More Complicated**\
-`Watch the full ‘Popcast’ conversation with Amelia Dimoldenberg here. Edited excerpts from the interview are below.`\
-https://www.nytimes.com/video/podcasts/100000011316610/why-chicken-shop-date-made-amelia-dimoldenbergs-love-life-more-complicated.html
-
-**Filmmaker Describes Capturing Russian Strike on Kyiv Opera House**\
-`Gregory Vepryk, a documentary filmmaker, was recording a rehearsal of the Ukrainian ballet’s Christmas show when a Russian drone struck near the opera house in Kyiv on Wednesday.`\
-https://www.nytimes.com/video/world/europe/100000011323364/filmmaker-russian-strike-kyiv-opera-house.html
-
-**Fertility Doctor Sexually Abused Patients for Years, Lawsuit Says**\
-`The doctor is accused of abusing more than a dozen women in Brooklyn over 20 years, who say he was protected by his relationships in Orthodox Jewish communities.`\
-https://www.nytimes.com/2026/12/03/nyregion/fertility-clinic-sexual-abuse-nyc-lawsuit.html
-
-**Historic Headlines Quiz, Vol. 2**\
-`Can you figure out the missing words from these front-page headlines?`\
-https://www.nytimes.com/quiz/2026/12/03/learning/historic-headlines-quiz-vol-2.html
-
-**Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases**\
-`The Trump administration already significantly weakened the regulation in 2025.`\
-https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html
-
-**Art Gallery Shows to See in December**\
-`This week in Newly Reviewed, Max Lakin covers Fergus Feehily’s knowing, pocket-size pictures and Grace Carney’s fleshy forms.`\
-https://www.nytimes.com/2026/12/03/arts/art-gallery-shows-to-see-in-december.html
-
-**Jensen Huang’s New Jackets**\
-`The chief executive of Nvidia ditched the leather at his congressional hearing. Why?`\
-https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html
-
-**Mississippi Republicans Approve Redrawn State Supreme Court Map**\
-`The new judicial districts, passed months after the U.S. Supreme Court’s weakening of the Voting Rights Act, show the redistricting wars may not be over.`\
-https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html
-
-**Subway Service Is Snarled for Hours by Track Debris**\
-`Several trains’ brakes activated during the morning rush hour, creating a cascade of delays in Manhattan that stretched into the afternoon on Thursday. But why?`\
-https://www.nytimes.com/2026/12/03/nyregion/subway-commutes-delays-debris-nyc-mta.html
-
-**Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO**\
-`For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.`\
-https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html
-
-**There’s More Than One Way to Smuggle a Story Out of Communist Poland**\
-`Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.`\
-https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html
-
-**Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’**\
-`The book, “Princes and Thieves,” by the journalist Matthew Cole, says Mr. Kushner was given access to bank accounts containing roughly $2 billion when he was heavily involved in Mideast diplomacy.`\
-https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html
-
-**Get a Job, in This Economy? Here’s How.**\
-`The application process has turned digital and faceless. That makes forging off-line connections even more important.`\
-https://www.nytimes.com/2026/12/03/briefing/how-to-get-a-job-career-tips.html
-
-**Stanley Wells Has Died. He Showed Us What Shakespeare Was ‘Really Like.’**\
-`An expert on the English language’s greatest playwright, Professor Wells wasn’t afraid to make bold claims — like his assertion that Shakespeare was bisexual. He was 96.`\
-https://www.nytimes.com/2026/12/03/books/stanley-wells-dead.html
 

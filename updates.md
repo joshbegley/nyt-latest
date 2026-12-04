@@ -1,3 +1,115 @@
+**A Really Big Diamond That Dazzles**\
+`A 1,098-carat diamond is on display at Christie’s. It will later be cut into smaller but still very large diamonds, which will be sold at auction.`\
+https://www.nytimes.com/2026/12/04/nyregion/diamond-christies-botswana.html
+
+**‘Only Murders in the Building’ Goes to London**\
+`Season 6 of the mystery comedy usually called “Only Murders in the Building” heads to London, with familiar British faces and a playful approach to cultural conflict.`\
+https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html
+
+**Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband**\
+`A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.`\
+https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html
+
+**He Was Unsteady on His Feet. Finally a Scan Revealed Why.**\
+`The man’s strange symptoms put him at risk for serious falls.`\
+https://www.nytimes.com/2026/12/04/well/spinal-stenosis-cerebellar-ataxia-balance-problems.html
+
+**‘P-Valley’ Creator on Making a ‘Masterpiece out of the Mud’**\
+`The groundbreaking drama is back for its final season, the last chapter in “a beautiful love letter” to the Black American South, said the creator, Katori Hall.`\
+https://www.nytimes.com/2026/12/04/arts/television/p-valley-final-season.html
+
+**How Amelia Dimoldenberg Reinvented the Celebrity Interview, and Why She’s Quitting**\
+`The host and creator of the YouTube series that helped redefine the modern celebrity interview talks about ending the show after 12 years.`\
+https://www.nytimes.com/2026/12/04/arts/television/amelia-dimoldenberg-popcast-interview.html
+
+**The Tragic Last Stop in a Bus Driver’s Joyful Life**\
+`Bruce Rodriguez, a bus driver in Los Angeles County, was the cornerstone of his family.`\
+https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html
+
+**‘A Fox Under a Pink Moon’: A Young Artist Seeks a Way Out of Iran**\
+`Soraya Akhlaghi, working with the director Mehrdad Oskouei, records her hopes for the future even as she’s caught in a terrible present.`\
+https://www.nytimes.com/2026/12/04/movies/a-fox-under-a-pink-moon-review.html
+
+**Scams, Lawsuits and Data Centers: The Man Married to Alice Huang**\
+`Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.`\
+https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html
+
+**Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?**\
+`The latest Apple Watch and a new Amazon bracelet use A.I. software to overhear and recap everyday chitchat. In our tests, it unnerved people around us.`\
+https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html
+
+**The Real Way A.I. Is Going to Ruin Our Lives**\
+`Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.`\
+https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html
+
+**She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.**\
+`The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.`\
+https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html
+
+**How to Get Your Ski Gear to the Mountain**\
+`Tips on transporting your equipment, whether you’re traveling by car or plane, or using a shipping service.`\
+https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html
+
+**At Top Restaurants, Snails Are Going Fast**\
+`Plus: an alpine hotel, a moon phase watch and more from T’s cultural compendium.`\
+https://www.nytimes.com/2026/12/04/t-magazine/snails-escargot-restaurants.html
+
+**A Diamond Necklace Meant to Be Worn on Any Occasion**\
+`This sautoir and choker from the brand Messika is architectural yet unfussy.`\
+https://www.nytimes.com/2026/12/04/t-magazine/messika-jewelry-sautoir-choker.html
+
+**‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.**\
+`A handful of firms, including one led by former New York governor Andrew Cuomo, have recently begun trading “tokens” or digitally cloned versions of shares of U.S. stocks.`\
+https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html
+
+**10 Best Video Games of 2026: G.T.A. 6 and More**\
+`Many of the year’s standout games, including G.T.A. VI and Big Walk, are deeply concerned with relationships and what it means to find connection.`\
+https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html
+
+**What France’s Current Political Moment Shares With Its Fascist Past**\
+`In the rising popularity of Marine Le Pen, some see echoes of Vichy.`\
+https://www.nytimes.com/2026/12/04/magazine/vichy-france-national-rally.html
+
+**Book Review: ‘The Ruiners,’ by Ellena Savage**\
+`A 29-year-old anarchist orphan spends her inheritance on a would-be Mediterranean idyll.`\
+https://www.nytimes.com/2026/12/04/books/review/the-ruiners-ellena-savage.html
+
+**A.I. Hurt the Rental Market. So He Used It to Find an Apartment**\
+`The A.I. industry sent San Francisco rents soaring. This writer used A.I. agents to help him solve a problem the industry created.`\
+https://www.nytimes.com/2026/12/04/realestate/ai-hurt-the-rental-market-so-he-used-it-to-find-an-apartment.html
+
+**Don’t Count Out ‘Bloomies’**\
+`Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.`\
+https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html
+
+**Word of the Day: revenue**\
+`This word has appeared in 2,558 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/04/learning/word-of-the-day-revenue.html
+
+**How Do You Decide When to Tell Someone a Hard Truth and When to Hold Back?**\
+`Do you ever stop yourself from giving honest advice out of worry for how someone might react? How do you handle receiving difficult feedback yourself?`\
+https://www.nytimes.com/2026/12/04/learning/how-do-you-decide-when-to-tell-someone-a-hard-truth-and-when-to-hold-back.html
+
+**Scientists Revive ‘Lost’ Glass Recipe From China’s Forbidden City**\
+`The fiery-hued material will be on display at the Corning Museum of Glass.`\
+https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html
+
+**Pick Your Favorite French Chateau for Under $600,000**\
+`A four-bedroom castle, a 14th-century fortified house and a seven-bedroom former priory.`\
+https://www.nytimes.com/2026/12/04/realestate/homes-for-sale-france.html
+
+**The Best Mystery Books of 2026**\
+`Our columnist on the books that wowed her this year.`\
+https://www.nytimes.com/2026/12/04/books/review/best-mystery-and-crime-novels-2026.html
+
+**The New York Times News Quiz, December 4, 2026**\
+`Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
+https://www.nytimes.com/quiz/2026/12/04/briefing/weekly-news-quiz.html
+
+**Can We Snitch on a Loud Gum Chewer?**\
+`A ruling on a workplace dispute.`\
+https://www.nytimes.com/quiz/2026/12/04/magazine/gum-chewing-office-hodgman-quiz.html
+
 **How to Help Hundreds of Billions of Animals**\
 `Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
 https://www.nytimes.com/video/opinion/100000011322260/how-to-help-hundreds-of-billions-of-animals.html
