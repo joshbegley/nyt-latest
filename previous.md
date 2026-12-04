@@ -1,3 +1,7 @@
+**The Interrogation of Jensen Huang**\
+`Readers react to the dramatic congressional testimony by the Nvidia chief executive. Also: A time for A.I. pacts.`\
+https://www.nytimes.com/2026/12/04/opinion/jensen-huang-nvidia.html
+
 **Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China**\
 `The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
 https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
@@ -169,10 +173,6 @@ https://www.nytimes.com/2026/12/04/arts/russell-brand-appeal.html
 **Congress Isn’t Done With Jensen Huang**\
 `Lawmakers may haul Nvidia’s chief executive back for more questions about what he and the company knew about its chips being smuggled into China.`\
 https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html
-
-**‘The Headlines’ News Quiz: Dec. 4, 2026**\
-`Following the news? Tracy Mumford has some questions for you.`\
-https://www.nytimes.com/2026/12/04/podcasts/the-headlines/the-headlines-news-quiz-dec-4-2026.html
 
 **U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\

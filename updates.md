@@ -1,3 +1,7 @@
+**The Interrogation of Jensen Huang**\
+`Readers react to the dramatic congressional testimony by the Nvidia chief executive. Also: A time for A.I. pacts.`\
+https://www.nytimes.com/2026/12/04/opinion/jensen-huang-nvidia.html
+
 **Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
 `A  small plane dropped papers over the Cuban capital, calling for the fall of the government. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans in the humanitarian crisis.`\
 https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
