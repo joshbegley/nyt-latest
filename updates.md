@@ -1,3 +1,15 @@
+**What Amelia Dimoldenberg Learned About Love on ‘Chicken Shop Date’**\
+`On ‘Popcast,’ Amelia Dimoldenberg shares why the success of her YouTube show, “Chicken Shop Date,” made her love life more complicated.`\
+https://www.nytimes.com/video/podcasts/100000011316627/what-amelia-dimoldenberg-learned-about-love-on-chicken-shop-date.html
+
+**After 4 Turbulent Years, New York City’s Housing Chief Is Stepping Down**\
+`Lisa Bova-Hiatt, chief executive of the New York City Housing Authority, has overseen an effort to speed up repairs at dilapidated buildings.`\
+https://www.nytimes.com/2026/12/04/nyregion/nycha-stepping-down-lisa-bova-hiatt-nyc.html
+
+**Did Hosting ‘Chicken Shop Date’ Make Finding Love Even Harder?**\
+`On ‘Popcast,’ Amelia Dimoldenberg talks about navigating dating while working on her YouTube show, “Chicken Shop Date” — and why, with the show ending, she’s ready to find real love.`\
+https://www.nytimes.com/video/podcasts/100000011316614/did-hosting-chicken-shop-date-make-finding-love-even-harder.html
+
 **Shelley Mayer Is Poised to Be NY’s Next Senate Majority Leader**\
 `Democrats met on Friday to confirm their choice of Ms. Mayer, 73, to succeed Andrea Stewart-Cousins, who died unexpectedly last week.`\
 https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html

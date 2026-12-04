@@ -1,3 +1,11 @@
+**What Amelia Dimoldenberg Learned About Love on ‘Chicken Shop Date’**\
+`On ‘Popcast,’ Amelia Dimoldenberg shares why the success of her YouTube show, “Chicken Shop Date,” made her love life more complicated.`\
+https://www.nytimes.com/video/podcasts/100000011316627/what-amelia-dimoldenberg-learned-about-love-on-chicken-shop-date.html
+
+**After 4 Turbulent Years, New York City’s Housing Chief Is Stepping Down**\
+`Lisa Bova-Hiatt, chief executive of the New York City Housing Authority, has overseen an effort to speed up repairs at dilapidated buildings.`\
+https://www.nytimes.com/2026/12/04/nyregion/nycha-stepping-down-lisa-bova-hiatt-nyc.html
+
 **F1: Lewis Hamilton and Charles Leclerc Are Battlers, but Sometimes They Fight Each Other**\
 `They collided recently in a race and have clashed repeatedly. The team boss said the situation had become unmanageable.`\
 https://www.nytimes.com/2026/12/04/sports/f1-lewis-hamilton-charles-leclerc-ferrari.html
@@ -19,7 +27,7 @@ https://www.nytimes.com/video/world/asia/100000011326386/vietnam-motorcyclist-tr
 https://www.nytimes.com/video/opinion/100000011326355/the-ai-debt-pile-explained.html
 
 **Did Hosting ‘Chicken Shop Date’ Make Finding Love Even Harder?**\
-`On ‘Popcast’ Amelia Dimoldenberg talks about navigating dating while working on “Chicken Shop Date” — and why, with the show ending, she’s ready to find real love.`\
+`On ‘Popcast,’ Amelia Dimoldenberg talks about navigating dating while working on her YouTube show, “Chicken Shop Date” — and why, with the show ending, she’s ready to find real love.`\
 https://www.nytimes.com/video/podcasts/100000011316614/did-hosting-chicken-shop-date-make-finding-love-even-harder.html
 
 **Jensen Huang’s Testimony Reveals Blind Spot on China**\
@@ -165,10 +173,6 @@ https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-m
 **Judge Orders Release of Princeton Ph.D. Student Detained by ICE**\
 `Eva Yi Xie, a Chinese-born researcher, was detained at an airport on her way home to New Jersey from a neuroscience conference last month.`\
 https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html
-
-**Style Detective: Tracking Down Grace Kelly’s Bracelet From “Rear Window”**\
-`On the hunt for a bracelet worn by Grace Kelly in “Rear Window.”`\
-https://www.nytimes.com/2026/12/04/t-magazine/grace-kelly-rear-window-jewelry-bracelet.html
 
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
