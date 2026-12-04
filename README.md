@@ -1,3 +1,7 @@
+**TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties**\
+`Social-media creators are turning dry campaign filings into viral content, captivating voters, boosting outsider candidates and irritating incumbents.`\
+https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html
+
 **Judge Orders Release of Princeton Ph.D. Student Detained by ICE**\
 `Eva Yi Xie, a Chinese-born researcher, was detained at an airport on her way home to New Jersey from a neuroscience conference last month.`\
 https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html
@@ -66,7 +70,7 @@ https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html
 `The authorities said that the situation was under control.`\
 https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html
 
-**Attacks on Black Sea Shipping Threaten Global Food Supplies**\
+**Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports**\
 `Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.`\
 https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html
 
@@ -174,25 +178,17 @@ https://www.nytimes.com/2026/12/04/arts/dance/rockettes-ring-christmas-spectacul
 `El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.`\
 https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html
 
-**How New York’s Rent Freeze Has Impacted Apartment Hunters**\
-`There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
-https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
-
 **Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.**\
 `The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
 https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
 
+**How New York’s Rent Freeze Has Impacted Apartment Hunters**\
+`There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
+https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
+
 **Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
 `The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
 https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html
-
-**Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?**\
-`An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.`\
-https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html
-
-**A Really Big Diamond That Dazzles**\
-`A 1,098-carat diamond is on display at Christie’s. It will later be cut into smaller but still very large diamonds, which will be sold at auction.`\
-https://www.nytimes.com/2026/12/04/nyregion/diamond-christies-botswana.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
