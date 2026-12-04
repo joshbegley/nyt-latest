@@ -1,3 +1,7 @@
+**On the Grill**\
+`Senators from both parties pummeled Jensen Huang of Nvidia.`\
+https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html
+
 **Fire at a Top Russian Nuclear Weapons Center Kills 5, Officials Say**\
 `The authorities said that the situation was under control.`\
 https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.
 **10 Best Video Games of 2026: G.T.A. 6 and More**\
 `Many of the year’s standout games, including G.T.A. VI and Big Walk, are deeply concerned with relationships and what it means to find connection.`\
 https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html
-
-**What France’s Current Political Moment Shares With Its Fascist Past**\
-`In the rising popularity of Marine Le Pen, some see echoes of Vichy.`\
-https://www.nytimes.com/2026/12/04/magazine/vichy-france-national-rally.html
 

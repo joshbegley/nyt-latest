@@ -1,3 +1,7 @@
+**Fire at a Top Russian Nuclear Weapons Center Kills 5, Officials Say**\
+`The authorities said that the situation was under control.`\
+https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html
+
 **Attacks on Black Sea Shipping Threaten Global Food Supplies**\
 `Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.`\
 https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html
