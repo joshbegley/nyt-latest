@@ -1,3 +1,7 @@
+**Judge Blocks Washington State’s Transgender Sports Ban for Now**\
+`Voters last month approved a ballot measure barring transgender girls from high school sports, but a judge stopped the law from taking effect.`\
+https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html
+
 **Hundreds of Animals Found Dead at Flooded Southern California Ranch**\
 `The ranch, in a suburb of Ventura County, was inundated by in floodwaters on Tuesday when a nearby levee breached, local officials said.`\
 https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html
