@@ -1,3 +1,11 @@
+**After 210 Days, Denver Finally Gets a Little Snow**\
+`A light dusting fell on Friday, the area’s first snow of the season. More is expected this weekend.`\
+https://www.nytimes.com/2026/12/04/weather/colorado-denver-snow-el-nino.html
+
+**Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
+`The company said in a filing that it had identified “material weaknesses in its internal control over financial reporting.” The highly unusual delay comes as the Nvidia chief, Jensen Huang, faces tough questions from Congress about the diversion of his company’s technology to China.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
 **ICE Agent Shoots a Man in San Antonio, the Police Say**\
 `There was little information about the violence, which left the victim lying in a parking lot as law enforcement officers treated him.`\
 https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html

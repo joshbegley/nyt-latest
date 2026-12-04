@@ -1,3 +1,7 @@
+**After 210 Days, Denver Finally Gets a Little Snow**\
+`A light dusting fell on Friday, the area’s first snow of the season. More is expected this weekend.`\
+https://www.nytimes.com/2026/12/04/weather/colorado-denver-snow-el-nino.html
+
 **ICE Agent Shoots a Man in San Antonio, the Police Say**\
 `There was little information about the violence, which left the victim lying in a parking lot as law enforcement officers treated him.`\
 https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html
@@ -178,8 +182,8 @@ https://www.nytimes.com/2026/12/04/nyregion/measles-death-ny.html
 `A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.`\
 https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html
 
-**Live Updates: Congress Presses for More Hearings on Nvidia**\
-`President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
+**Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
+`The company said in a filing that it had identified “material weaknesses in its internal control over financial reporting.” The highly unusual delay comes as the Nvidia chief, Jensen Huang, faces tough questions from Congress about the diversion of his company’s technology to China.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **U.S. Hiring Stalls**\
