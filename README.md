@@ -1,3 +1,7 @@
+**Flashback: Your Weekly History Quiz, Dec. 5, 2026**\
+`Can you sort 8 historical events?`\
+https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html
+
 **Stock Market Today: Stocks Drop on Weak Jobs Data and Tech Sector Worries**\
 `The S&P 500 was dragged down by technology companies.`\
 https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/04/opinion/israel-arrest-mahdi-tounsi.html
 **Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms**\
 `New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.`\
 https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html
-
-**The Real Reason Tom Cruise and ‘Digger’ Are Getting an Oscar Campaign**\
-`The film was considered a major flop, but Hollywood heavyweights have turned out to support it.`\
-https://www.nytimes.com/2026/12/04/movies/tom-cruise-digger-oscar.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
