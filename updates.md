@@ -1,3 +1,15 @@
+**He Wasn’t a Famous Name, but His Buildings Helped Shape Today’s New York**\
+`J. Max Bond Jr. took an egalitarian approach to design. A new biography calls him “The People’s Architect.”`\
+https://www.nytimes.com/2026/12/04/nyregion/j-max-bond-new-york-architect.html
+
+**NYT Spelling Bee Answers for December 4, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/04/crosswords/spelling-bee-forum.html
+
+**Mamdani’s Affordability Agenda Faces Threat From Economic Headwinds**\
+`Wall Street’s volatility, especially over the future of A.I., is one of several factors that may pose significant obstacles as New York City considers its next budget.`\
+https://www.nytimes.com/2026/12/04/nyregion/mamdani-nyc-budget-ai.html
+
 **Ronny Chieng Cheers Jensen Huang for Repping the Culture**\
 `“I haven’t seen this many people pile on an Asian man since Bruce Lee,” Chieng said on “The Daily Show.”`\
 https://www.nytimes.com/2026/12/04/arts/television/late-night-jensen-huang-affair.html
