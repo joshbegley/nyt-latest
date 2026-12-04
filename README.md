@@ -1,3 +1,7 @@
+**‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript**\
+`A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?`\
+https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html
+
 **On the Grill**\
 `Senators from both parties pummeled Jensen Huang of Nvidia.`\
 https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/t-magazine/messika-jewelry-sautoir-choker.htm
 **‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.**\
 `A handful of firms, including one led by former New York governor Andrew Cuomo, have recently begun trading “tokens” or digitally cloned versions of shares of U.S. stocks.`\
 https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html
-
-**10 Best Video Games of 2026: G.T.A. 6 and More**\
-`Many of the year’s standout games, including G.T.A. VI and Big Walk, are deeply concerned with relationships and what it means to find connection.`\
-https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html
 
