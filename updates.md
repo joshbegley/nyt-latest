@@ -1,3 +1,7 @@
+**Hundreds of Animals Found Dead at Flooded Southern California Ranch**\
+`The ranch, in a suburb of Ventura County, was inundated by in floodwaters on Tuesday when a nearby levee breached, local officials said.`\
+https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html
+
 **In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives**\
 `Ukraine’s pre-eminent opera house has kept up performances throughout the war. Then a Russian drone strike damaged the building and killed an 80-year-old orchestra member.`\
 https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html
