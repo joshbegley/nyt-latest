@@ -1,3 +1,7 @@
+**Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
+`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay comes as its chief, Jensen Huang, faces tough questions from Congress about the diversion of his company’s technology to China.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
 **Trump Administration Vows to Save John Wayne’s Name in Airport Standoff**\
 `President Trump blasted as “cancel culture” a vote by Orange County leaders to remove the film star’s name from the California airport.`\
 https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html
