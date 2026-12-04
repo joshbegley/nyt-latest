@@ -1,3 +1,7 @@
+**Trump’s Former National Security Adviser Sentenced to 6 Months in Prison**\
+`John R. Bolton, a former national security adviser during President Trump’s first term, was sentenced to six months in prison for mishandling classified information.`\
+https://www.nytimes.com/video/us/politics/100000011326612/trump-john-bolton-sentence.html
+
 **Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder**\
 `The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.`\
 https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/video/opinion/100000011322272/the-story-behind-todays-ch
 **This Law Opens Up a Huge Opportunity for Democrats**\
 `There are things for everyone to love and to dislike in the new permitting reform law.`\
 https://www.nytimes.com/2026/12/04/opinion/democrats-infrastructure-permitting-law.html
-
-**Five Horror Movies to Stream Now**\
-`This month brings a calamitous search party, a bizarre love triangle and a Christmastime slasher.`\
-https://www.nytimes.com/2026/12/04/movies/horror-movies-streaming.html
 
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
