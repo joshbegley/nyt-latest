@@ -1,3 +1,7 @@
+**Italy Orders Netflix to Pay Penalty for Film’s Joke About David’s Penis**\
+`A court ruled that “6 Underground” illegally disparaged the Michelangelo sculpture and featured it without permission. Netflix and the producers were ordered to pay more than $450,000.`\
+https://www.nytimes.com/2026/12/04/arts/italy-netflix-movie-david-genitals-joke.html
+
 **Russell Brand Applies to Appeal Rape Conviction and Prison Sentence**\
 `It could be months before a judge decides whether Brand, the onetime comedy and movie star, has grounds to appeal his imprisonment.`\
 https://www.nytimes.com/2026/12/04/arts/russell-brand-appeal.html
@@ -134,13 +138,13 @@ https://www.nytimes.com/2026/12/04/arts/dance/rockettes-ring-christmas-spectacul
 `El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.`\
 https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html
 
-**Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
-`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
-https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
-
 **How New York’s Rent Freeze Has Impacted Apartment Hunters**\
 `There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
 https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
+
+**Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
+`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
+https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
 
 **Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
 `The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-be
 **The Real Way A.I. Is Going to Ruin Our Lives**\
 `Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.`\
 https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html
-
-**She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.**\
-`The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.`\
-https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html
 
