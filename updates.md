@@ -1,3 +1,15 @@
+**Trump Administration Vows to Save John Wayne’s Name in Airport Standoff**\
+`President Trump blasted as “cancel culture” a vote by Orange County leaders to remove the film star’s name from the California airport.`\
+https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html
+
+**Supreme Court Allows Execution of Fort Hood Shooter**\
+`Also, Congress pushes for more Nvidia hearings. Here’s the latest at the end of Friday.`\
+https://www.nytimes.com/2026/12/04/briefing/supreme-court-fort-hood-execution.html
+
+**Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
+`A small plane dropped papers over the Cuban capital, calling for the government to fall. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans.`\
+https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
+
 **After 210 Days, Denver Finally Gets a Little Snow**\
 `A light dusting fell on Friday, the area’s first snow of the season. More is expected this weekend.`\
 https://www.nytimes.com/2026/12/04/weather/colorado-denver-snow-el-nino.html
