@@ -1,3 +1,15 @@
+**Israel Says It Killed Armed Militants in Southern Syria**\
+`The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.`\
+https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html
+
+**How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety**\
+`The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.`\
+https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html
+
+**Shelley Mayer Is Poised to Be NY’s Next Senate Majority Leader**\
+`Democrats will choose Ms. Mayer to succeed Andrea Stewart-Cousins, who died unexpectedly last week, according to several people familiar with the plans.`\
+https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html
+
 **American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\
 `The American Museum of Natural History’s annual gala has become an unofficial holiday party for the show’s comedians.`\
 https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html
@@ -10,8 +22,8 @@ https://www.nytimes.com/2026/12/04/arts/judge-allows-closure-of-kennedy-center-f
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html
 
-**Stock Market Today: Stocks Drop on Weak Jobs Data and Tech Sector Worries**\
-`The S&P 500 was dragged down by technology companies.`\
+**Stock Market Today: Stocks Drop on Weak Tech Sector Worries**\
+`The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.`\
 https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
 
 **A Second Child in New York Dies After Contracting Measles**\
@@ -173,18 +185,6 @@ https://www.nytimes.com/2026/12/04/podcasts/floyd-mayweather-jrs.html
 **Gifts That Seem More Expensive Than They Are**\
 `Our expert shares smart, affordable strategies to find presents that will delight anyone.`\
 https://www.nytimes.com/2026/12/04/podcasts/gift-guide-expensive.html
-
-**Nvidia’s Future Is One of Unrelenting Scrutiny**\
-`Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.`\
-https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html
-
-**This Nordic Ritual Can Brighten Your Week**\
-`No, it’s not hygge.`\
-https://www.nytimes.com/2026/12/04/well/lillordag-nordic-ritual-tradition.html
-
-**Warren Buffett Was Right. Warren Buffett Was Wrong.**\
-`He laid out an optimistic, if imperfect, vision for shared sacrifice.`\
-https://www.nytimes.com/2026/12/04/opinion/warren-buffett-tax-the-rich.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
