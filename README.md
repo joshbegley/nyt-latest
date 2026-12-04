@@ -1,3 +1,11 @@
+**Following the Money of Floyd Mayweather Jr.’s Comeback**\
+`Investigating secret deals, shady characters and connections to Israel.`\
+https://www.nytimes.com/2026/12/04/podcasts/floyd-mayweather-jrs.html
+
+**Gifts That Seem More Expensive Than They Are**\
+`Our expert shares smart, affordable strategies to find presents that will delight anyone.`\
+https://www.nytimes.com/2026/12/04/podcasts/gift-guide-expensive.html
+
 **Nvidia’s Future Is One of Unrelenting Scrutiny**\
 `Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.`\
 https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html
@@ -46,13 +54,13 @@ https://www.nytimes.com/2026/12/04/arts/dance/rockettes-ring-christmas-spectacul
 `El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.`\
 https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html
 
-**Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
-`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
-https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
-
 **How New York’s Rent Freeze Has Impacted Apartment Hunters**\
 `There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
 https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
+
+**Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
+`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
+https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
 
 **Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
 `The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html
 **15-Minute Lesson Plan: Tips to Help With Executive Functioning**\
 `What helps you get organized?`\
 https://www.nytimes.com/2026/12/04/learning/15-minute-lesson-plan-tips-to-help-with-executive-functioning.html
-
-**He Wasn’t a Famous Name, but His Buildings Helped Shape Today’s New York**\
-`J. Max Bond Jr. took an egalitarian approach to design. A new biography calls him “The People’s Architect.”`\
-https://www.nytimes.com/2026/12/04/nyregion/j-max-bond-new-york-architect.html
-
-**NYT Spelling Bee Answers for December 4, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/04/crosswords/spelling-bee-forum.html
 
