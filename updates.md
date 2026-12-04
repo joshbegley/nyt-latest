@@ -1,3 +1,7 @@
+**The Key Moment in Jensen Huang’s Senate Testimony**\
+`The Nvidia C.E.O. seemed unnerved by one particular question.`\
+https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html
+
 **Judge Blocks Washington State’s Transgender Sports Ban for Now**\
 `Voters last month approved a ballot measure barring transgender girls from high school sports, but a judge stopped the law from taking effect.`\
 https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html
