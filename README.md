@@ -1,3 +1,7 @@
+**Declining Payrolls and Falling Unemployment? Get Used to It.**\
+`Changes in the trajectory of the U.S. population are affecting the shape of the work force.`\
+https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html
+
 **Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest**\
 `President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.`\
 https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html
@@ -42,8 +46,8 @@ https://www.nytimes.com/2026/12/04/podcasts/the-headlines/the-headlines-news-qui
 `“If factory farms were out in Times Square, if they were operating in plain sight, they would not last very long.” On “The Ezra Klein Show,” Lewis Bollard, managing director of the Farm Animal Welfare Fund, explains why secrecy is essential to the factory farming industry’s survival.`\
 https://www.nytimes.com/video/opinion/100000011322263/why-factory-farming-still-exists.html
 
-**‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript**\
-`A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?`\
+**Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks**\
+`A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.`\
 https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html
 
 **On the Grill**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.
 **He Was Unsteady on His Feet. Finally a Scan Revealed Why.**\
 `The man’s strange symptoms put him at risk for serious falls.`\
 https://www.nytimes.com/2026/12/04/well/spinal-stenosis-cerebellar-ataxia-balance-problems.html
-
-**‘P-Valley’ Creator on Making a ‘Masterpiece out of the Mud’**\
-`The groundbreaking drama is back for its final season, the last chapter in “a beautiful love letter” to the Black American South, said the creator, Katori Hall.`\
-https://www.nytimes.com/2026/12/04/arts/television/p-valley-final-season.html
 

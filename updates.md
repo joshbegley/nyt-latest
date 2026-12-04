@@ -1,3 +1,7 @@
+**Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest**\
+`President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.`\
+https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html
+
 **We Outlawed Animal Cruelty. Except Where It’s Most Common.**\
 `Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
 https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html
