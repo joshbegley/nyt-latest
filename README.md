@@ -183,7 +183,7 @@ https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html
 https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
 
 **Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
-`The company said in a filing that it had identified “material weaknesses in its internal control over financial reporting.” The highly unusual delay comes as the Nvidia chief, Jensen Huang, faces tough questions from Congress about the diversion of his company’s technology to China.`\
+`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay comes as its chief, Jensen Huang, faces tough questions from Congress about the diversion of his company’s technology to China.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **U.S. Hiring Stalls**\
