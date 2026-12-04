@@ -1,3 +1,11 @@
+**Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount**\
+`Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.`\
+https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html
+
+**Hundreds of Animals Found Dead at Flooded Southern California Ranch**\
+`The ranch, in a suburb of Ventura County, was inundated by floodwaters on Tuesday when a nearby levee breached, local officials said.`\
+https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html
+
 **The Key Moment in Jensen Huang’s Senate Testimony**\
 `The Nvidia C.E.O. seemed unnerved by one particular question.`\
 https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html
