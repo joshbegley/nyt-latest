@@ -1,3 +1,7 @@
+**Man Pulled From Train Tracks Moments Before Train Hits**\
+`A man in Vietnam who fell off his motorcycle onto train tracks was rescued by a passerby moments before a train hit him. The rescuer later realized he had saved his friend.`\
+https://www.nytimes.com/video/world/asia/100000011326386/vietnam-motorcyclist-train-tracks-friends.html
+
 **The A.I. Debt Pile, Explained**\
 `The A.I. boom is running on debt. And some of the money funding this boom comes from pension funds and insurers — meaning that everyday Americans are exposed to the risks. In this video, the economist Natasha Sarin explains who is financing these data centers, why the risks are growing and whether there’s still time to correct course.`\
 https://www.nytimes.com/video/opinion/100000011326355/the-ai-debt-pile-explained.html
@@ -165,10 +169,6 @@ https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump
 **Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold**\
 `Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html
-
-**Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals**\
-`The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.`\
-https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html
 
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
