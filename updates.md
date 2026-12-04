@@ -1,3 +1,19 @@
+**Israel Says It Killed Armed Militants in Southern Syria**\
+`The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.`\
+https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html
+
+**How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety**\
+`The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.`\
+https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html
+
+**Shelley Mayer Is Poised to Be NY’s Next Senate Majority Leader**\
+`Democrats will choose Ms. Mayer to succeed Andrea Stewart-Cousins, who died unexpectedly last week, according to several people familiar with the plans.`\
+https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html
+
+**Stock Market Today: Stocks Drop on Weak Tech Sector Worries**\
+`The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.`\
+https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
+
 **American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\
 `The American Museum of Natural History’s annual gala has become an unofficial holiday party for the show’s comedians.`\
 https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html

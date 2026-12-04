@@ -1,3 +1,15 @@
+**Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
+`A small plane dropped papers over the Cuban capital calling for the fall of the government, just as the Trump administration has sought to topple the country's leadership.`\
+https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
+
+**The Key Moment of Jensen Huang’s Hearing**\
+`Contradicting his earlier assurances, Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China. Cecilia Kang, who reports on technology and regulatory policy, explains why lawmakers questioned that defense.`\
+https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html
+
+**Talking Love, Lust and the Sweaty Filming of the New ‘Pride and Prejudice’**\
+`At a romance bookstore, Lena Dunham joined the cast of Netflix’s new Austen adaptation to celebrate what they hope is a binge-worthy addition to the canon.`\
+https://www.nytimes.com/2026/12/04/style/pride-and-prejudice-netflix-emma-corrin-jack-lowden.html
+
 **Israel Says It Killed Armed Militants in Southern Syria**\
 `The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.`\
 https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html
@@ -22,7 +34,7 @@ https://www.nytimes.com/2026/12/04/arts/judge-allows-closure-of-kennedy-center-f
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html
 
-**Stock Market Today: Stocks Drop on Weak Tech Sector Worries**\
+**Stock Market Today: Stocks Drop on Tech Sector Worries**\
 `The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.`\
 https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
 
@@ -166,25 +178,9 @@ https://www.nytimes.com/2026/12/04/crosswords/connections-companion-1273.html
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
 https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html
 
-**Huang in the Hot Seat, and a New N.S.A. Warning About A.I. Dangers**\
-`Plus, the Friday news quiz.`\
-https://www.nytimes.com/2026/12/04/podcasts/the-headlines/huang-hearing-nsa-warning-ai-safety.html
-
 **Live Updates: U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
-
-**Despite Lackluster Job Gains, Fed Remains Focused on Inflation**\
-`The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.`\
-https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html
-
-**Following the Money of Floyd Mayweather Jr.’s Comeback**\
-`Investigating secret deals, shady characters and connections to Israel.`\
-https://www.nytimes.com/2026/12/04/podcasts/floyd-mayweather-jrs.html
-
-**Gifts That Seem More Expensive Than They Are**\
-`Our expert shares smart, affordable strategies to find presents that will delight anyone.`\
-https://www.nytimes.com/2026/12/04/podcasts/gift-guide-expensive.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
