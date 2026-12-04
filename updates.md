@@ -1,3 +1,7 @@
+**Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder**\
+`The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.`\
+https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html
+
 **The Local: 4 incredible images from Operation Metro Surge**\
 `Plus, an off-duty police chief was shot and killed in South Minneapolis this morning.`\
 https://www.nytimes.com/2026/12/04/briefing/operation-metro-surge-photography.html
