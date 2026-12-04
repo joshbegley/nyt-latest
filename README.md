@@ -1,4 +1,12 @@
-**Jensen Huang’s Defenders Criticize the Lawmakers Who Grilled Him**\
+**Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China**\
+`The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
+https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
+
+**Democrats Keep Schumer and Jeffries, Showing the Clout of the Center**\
+`The overwhelming victories by the two established leaders demonstrated that while the party’s loudest voices are on the far left, its base of power in Congress remains in the middle.`\
+https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html
+
+**Elon Musk and Other Tech Leaders Defend Jensen Huang After Senate Hearing**\
 `Tech leaders who called the Nvidia chief irreplaceable last month said little about what he admitted under oath and instead took aim at lawmakers.`\
 https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html
 
@@ -9,10 +17,6 @@ https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.htm
 **The Interrogation of Jensen Huang**\
 `Readers react to the dramatic congressional testimony by the Nvidia chief executive. Also: A time for A.I. pacts.`\
 https://www.nytimes.com/2026/12/04/opinion/jensen-huang-nvidia.html
-
-**Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China**\
-`The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
-https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
 
 **Measuring the Death Valley Rain Record Requires a Human With a Ruler**\
 `One of the driest places in North America recorded one of its wettest days ever this week.`\
@@ -169,10 +173,6 @@ https://www.nytimes.com/2026/12/04/briefing/what-was-the-best-advice-you-receive
 **You’re About to Make Your Last Mortgage Payment. Now What?**\
 `You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.`\
 https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html
-
-**Italy Orders Netflix to Pay Penalty for Film’s Joke About David’s Penis**\
-`A court ruled that “6 Underground” illegally disparaged the Michelangelo sculpture and featured it without permission. Netflix and the producers were ordered to pay more than $450,000.`\
-https://www.nytimes.com/2026/12/04/arts/italy-netflix-movie-david-genitals-joke.html
 
 **U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\

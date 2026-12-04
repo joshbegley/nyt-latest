@@ -1,3 +1,11 @@
+**Jensen Huang’s Defenders Criticize the Lawmakers Who Grilled Him**\
+`Tech leaders who called the Nvidia chief irreplaceable last month said little about what he admitted under oath and instead took aim at lawmakers.`\
+https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html
+
+**Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan**\
+`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.`\
+https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html
+
 **The Interrogation of Jensen Huang**\
 `Readers react to the dramatic congressional testimony by the Nvidia chief executive. Also: A time for A.I. pacts.`\
 https://www.nytimes.com/2026/12/04/opinion/jensen-huang-nvidia.html
