@@ -111,7 +111,7 @@ https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.h
 https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html
 
 **Shelley Mayer Is Poised to Be NY’s Next Senate Majority Leader**\
-`Democrats will choose Ms. Mayer to succeed Andrea Stewart-Cousins, who died unexpectedly last week, according to several people familiar with the plans.`\
+`Democrats met on Friday to confirm their choice of Ms. Mayer, 73, to succeed Andrea Stewart-Cousins, who died unexpectedly last week.`\
 https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html
 
 **At the American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\

@@ -1,3 +1,7 @@
+**Shelley Mayer Is Poised to Be NY’s Next Senate Majority Leader**\
+`Democrats met on Friday to confirm their choice of Ms. Mayer, 73, to succeed Andrea Stewart-Cousins, who died unexpectedly last week.`\
+https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer-ny.html
+
 **F1: Lewis Hamilton and Charles Leclerc Are Battlers, but Sometimes They Fight Each Other**\
 `They collided recently in a race and have clashed repeatedly. The team boss said the situation had become unmanageable.`\
 https://www.nytimes.com/2026/12/04/sports/f1-lewis-hamilton-charles-leclerc-ferrari.html
