@@ -1,3 +1,11 @@
+**How to Help Hundreds of Billions of Animals**\
+`Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
+https://www.nytimes.com/video/opinion/100000011322260/how-to-help-hundreds-of-billions-of-animals.html
+
+**Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
+`The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
+https://www.nytimes.com/video/opinion/100000011315456/do-you-know-what-a-neocloud-is-your-retirement-fund-might.html
+
 **Nepal’s Official Death Toll From Summer Floods Rises Past 5,000**\
 `Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.`\
 https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/03/briefing/how-to-get-a-job-career-tips.html
 **Stanley Wells Has Died. He Showed Us What Shakespeare Was ‘Really Like.’**\
 `An expert on the English language’s greatest playwright, Professor Wells wasn’t afraid to make bold claims — like his assertion that Shakespeare was bisexual. He was 96.`\
 https://www.nytimes.com/2026/12/03/books/stanley-wells-dead.html
-
-**Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing**\
-`In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.`\
-https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html
-
-**Jensen Huang Says Alice Huang Asked for a Job at Nvidia in 2026**\
-`While testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, C.E.O of Nvidia, said that Alice Huang had asked for a job at Nvidia in 2026.`\
-https://www.nytimes.com/video/us/100000011324107/jensen-huang-nvidia-job-alice-huang.html
 
