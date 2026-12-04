@@ -1,3 +1,7 @@
+**Hundreds of Animals Found Dead at Flooded Southern California Ranch**\
+`The ranch, in a suburb of Ventura County, was inundated by in floodwaters on Tuesday when a nearby levee breached, local officials said.`\
+https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html
+
 **In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives**\
 `Ukraine’s pre-eminent opera house has kept up performances throughout the war. Then a Russian drone strike damaged the building and killed an 80-year-old orchestra member.`\
 https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/us/abrego-garcia-justice-department.html
 **Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony**\
 `The chief executive of Nvidia revealed new details about his relationship with Alice Huang, whom U.S. officials believe to be an asset for Chinese intelligence.`\
 https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html
-
-**Just How Hot Could It Get?**\
-`Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.`\
-https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html
 
