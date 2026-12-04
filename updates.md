@@ -1,3 +1,7 @@
+**At the American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\
+`The American Museum of Natural History’s annual gala has become an unofficial holiday party for the show’s comedians.`\
+https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html
+
 **Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week**\
 `Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.`\
 https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html
