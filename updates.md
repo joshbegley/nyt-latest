@@ -1,3 +1,7 @@
+**Live Updates: Congress Presses for More Hearings on Nvidia**\
+`President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
 **Three Writers Debate Ultraprocessed Food**\
 `The Trump administration proposed a new definition for ultraprocessed foods.`\
 https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html

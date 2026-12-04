@@ -114,8 +114,8 @@ https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html
 `The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.`\
 https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html
 
-**Live Updates: Trump Defends Huang After Brutal Senate Hearing**\
-`President Trump said he saw “nothing criminal” in the testimony of the Nvidia chairman Jensen Huang, who struggled to answer questions this week about the possible diversion of his company’s technology to China.`\
+**Live Updates: Congress Presses for More Hearings on Nvidia**\
+`President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **What Was the Best Advice You Received in 2026?**\
