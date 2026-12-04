@@ -1,3 +1,11 @@
+**The Local: 4 incredible images from Operation Metro Surge**\
+`Plus, an off-duty police chief was shot and killed in South Minneapolis this morning.`\
+https://www.nytimes.com/2026/12/04/briefing/operation-metro-surge-photography.html
+
+**N.Y.C. Public Housing Chief Is Stepping Down After 4 Turbulent Years**\
+`Lisa Bova-Hiatt, chief executive of the New York City Housing Authority, has overseen an effort to speed up repairs at dilapidated buildings.`\
+https://www.nytimes.com/2026/12/04/nyregion/nycha-stepping-down-lisa-bova-hiatt-nyc.html
+
 **What Amelia Dimoldenberg Learned About Love on ‘Chicken Shop Date’**\
 `On “Popcast,” Amelia Dimoldenberg shares why the success of her YouTube show, “Chicken Shop Date,” made her love life more complicated.`\
 https://www.nytimes.com/video/podcasts/100000011316627/what-amelia-dimoldenberg-learned-about-love-on-chicken-shop-date.html
