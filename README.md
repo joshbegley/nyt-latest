@@ -1,3 +1,7 @@
+**Jazz Singer Billie Holiday Receives Posthumous Pardon**\
+`The singer, whose real name was Eleanora Fagan, was the latest of several deceased legends to whom Mr. Trump granted clemency in recent months.`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html
+
 **GameStop’s Game Informer Auction Hits eBay’s $100 Million Limit**\
 `A beloved video game archive is caught in a feud between GameStop and eBay, the company it tried to buy for $55 billion.`\
 https://www.nytimes.com/2026/12/04/us/gamestop-ebay-game-informer-auction-vault.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/04/briefing/big-brain.html
 **Chicken and Mushroom Rice, Never Not Nice**\
 `And more of the week’s top recipes.`\
 https://www.nytimes.com/2026/12/04/dining/chicken-and-mushroom-rice-never-not-nice.html
-
-**The Story Behind Today’s Chickens**\
-`Chickens used to be scrawny backyard animals, until a government co-sponsored contest and agricultural businesses turbocharged their genetics. Lewis Bollard, managing director of the Farm Animal Welfare Fund, explains the origin of the modern chicken on “The Ezra Klein Show.”`\
-https://www.nytimes.com/video/opinion/100000011322272/the-story-behind-todays-chickens.html
 
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
