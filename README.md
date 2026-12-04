@@ -19,7 +19,7 @@ https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-act
 https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html
 
 **Judge Blocks Washington State’s Transgender Sports Ban for Now**\
-`Voters last month approved a ballot measure barring transgender girls from high school sports, but a federal judge stopped the law from taking effect.`\
+`Voters last month approved a ballot measure barring transgender girls from high school sports, but a judge stopped the law from taking effect.`\
 https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html
 
 **Trump Pardons Clean Air Act Violators, Drug Offenders**\
