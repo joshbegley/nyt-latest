@@ -1,3 +1,11 @@
+**Live Updates: Checking on the Strength of the Job Market**\
+`Hiring and unemployment data for November will show whether a pickup in job growth this year has persisted.`\
+https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
+
+**Solid Labor Market Gives Fed Flexibility to Focus on Inflation**\
+`The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.`\
+https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html
+
 **Following the Money of Floyd Mayweather Jr.’s Comeback**\
 `Investigating secret deals, shady characters and connections to Israel.`\
 https://www.nytimes.com/2026/12/04/podcasts/floyd-mayweather-jrs.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/opinion/100000011322260/how-to-help-hundreds-of-bi
 **Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
 `The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
 https://www.nytimes.com/video/opinion/100000011315456/do-you-know-what-a-neocloud-is-your-retirement-fund-might.html
-
-**Nepal’s Official Death Toll From Summer Floods Rises Past 5,000**\
-`Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.`\
-https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html
-
-**15-Minute Lesson Plan: Tips to Help With Executive Functioning**\
-`What helps you get organized?`\
-https://www.nytimes.com/2026/12/04/learning/15-minute-lesson-plan-tips-to-help-with-executive-functioning.html
 

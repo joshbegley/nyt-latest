@@ -1,3 +1,11 @@
+**Live Updates: Checking on the Strength of the Job Market**\
+`Hiring and unemployment data for November will show whether a pickup in job growth this year has persisted.`\
+https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
+
+**Solid Labor Market Gives Fed Flexibility to Focus on Inflation**\
+`The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.`\
+https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html
+
 **Following the Money of Floyd Mayweather Jr.’s Comeback**\
 `Investigating secret deals, shady characters and connections to Israel.`\
 https://www.nytimes.com/2026/12/04/podcasts/floyd-mayweather-jrs.html
