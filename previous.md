@@ -1,3 +1,11 @@
+**He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend**\
+`Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.`\
+https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html
+
+**Salmon Numbers Are Rebounding After Klamath Dam Removal Project, Study Shows**\
+`According to a recent study, migrating salmon numbers in the Klamath River system have significantly recovered after the U.S.’s largest dam removal project, surprising researchers. The final portions of the dams were removed in 2024 in part to help expand habitat for the fish.`\
+https://www.nytimes.com/video/climate/100000011288868/klamath-river-dam-removal-salmon.html
+
 **John Bolton Is Sentenced to 6 Months for Mishandling Classified Information**\
 `The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.`\
 https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html
@@ -165,14 +173,6 @@ https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html
 **Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports**\
 `Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.`\
 https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html
-
-**Can A.I. Help You Get a Second Date?**\
-`“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”`\
-https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html
-
-**Can A.I. Help You Get a Second Date?**\
-`Max Read talks with Kashmir Hill about her new reporting on a man using A.I. in novel ways to help him find love. Plus, Max and Kashmir are joined by Erin Griffith and Cory Weinberg to break down the week’s tech news.`\
-https://www.nytimes.com/video/podcasts/100000011324511/can-ai-help-you-get-a-second-date.html
 
 **U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\

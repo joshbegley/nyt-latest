@@ -1,3 +1,11 @@
+**He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend**\
+`Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.`\
+https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html
+
+**Salmon Numbers Are Rebounding After Klamath Dam Removal Project, Study Shows**\
+`According to a recent study, migrating salmon numbers in the Klamath River system have significantly recovered after the U.S.’s largest dam removal project, surprising researchers. The final portions of the dams were removed in 2024 in part to help expand habitat for the fish.`\
+https://www.nytimes.com/video/climate/100000011288868/klamath-river-dam-removal-salmon.html
+
 **John Bolton Is Sentenced to 6 Months for Mishandling Classified Information**\
 `The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.`\
 https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html
