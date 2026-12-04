@@ -1,3 +1,11 @@
+**After U.S. Arrests Russian Journalist, Moscow Warns of Payback**\
+`The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”`\
+https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html
+
+**Court Ruling Could Lead to Pause on Military Ban on Trans Members**\
+`A federal judge said that a lawsuit challenging the ban could be pursued as a class action. That could extend protections to thousands of other transgender troops.`\
+https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html
+
 **Democrats’ 2028 Presidential Primary Has a Wild-Card State**\
 `It’s small, cold and famously protective of its first-in-the-nation status.`\
 https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html

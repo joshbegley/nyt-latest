@@ -1,3 +1,11 @@
+**After U.S. Arrests Russian Journalist, Moscow Warns of Payback**\
+`The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”`\
+https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html
+
+**Court Ruling Could Lead to Pause on Military Ban on Trans Members**\
+`A federal judge said that a lawsuit challenging the ban could be pursued as a class action. That could extend protections to thousands of other transgender troops.`\
+https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html
+
 **Democrats’ 2028 Presidential Primary Has a Wild-Card State**\
 `It’s small, cold and famously protective of its first-in-the-nation status.`\
 https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html
 **Jensen Huang Grilled About His Relationship With Alice Huang**\
 `Senator John Kennedy, Republican of Louisiana, grilled Jensen Huang, C.E.O of Nvidia, about his relationship with Alice Huang during a Senate Banking Committee hearing on Thursday.`\
 https://www.nytimes.com/video/us/100000011323882/jensen-huang-john-kennedy-senate-hearing.html
-
-**Supreme Court Views on an Assault Weapons Ban**\
-`Readers react after a majority of justices express skeptical views about current restrictions on AR-15-style guns.`\
-https://www.nytimes.com/2026/12/03/opinion/supreme-court-assault-weapons-ban.html
-
-**Review: At Ailey, Both Sides of Luther Vandross’s Book of Love**\
-`Jamar Roberts’s “Power of Love” for Alvin Ailey American Dance Theater is part get on the dance floor, part lonely cry of pain.`\
-https://www.nytimes.com/2026/12/03/arts/dance/review-ailey-luther-vandross-jamar-roberts-power-of-love.html
 
