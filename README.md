@@ -1,3 +1,7 @@
+**Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies**\
+`Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.`\
+https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html
+
 **Scientists Recreate a Qing Dynasty Glass Recipe**\
 `Scientists at the Corning Museum of Glass have revived a glass recipe from Beijing’s Forbidden City.`\
 https://www.nytimes.com/video/science/earth/100000011325712/qing-dynasty-glass-recipe.html
@@ -165,10 +169,6 @@ https://www.nytimes.com/2026/12/04/t-magazine/grace-kelly-rear-window-jewelry-br
 **How a Falling Unemployment Rate Squares With a Drop in Hiring**\
 `Changes in the trajectory of the U.S. population are affecting the shape of the work force.`\
 https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html
-
-**Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest**\
-`President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.`\
-https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html
 
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China. The president is speaking at a chip plant in Arizona.`\

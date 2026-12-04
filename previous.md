@@ -1,3 +1,7 @@
+**Scientists Recreate a Qing Dynasty Glass Recipe**\
+`Scientists at the Corning Museum of Glass have revived a glass recipe from Beijing’s Forbidden City.`\
+https://www.nytimes.com/video/science/earth/100000011325712/qing-dynasty-glass-recipe.html
+
 **Man Pulled From Train Tracks Moments Before Train Hits**\
 `A man in Vietnam who fell off his motorcycle onto train tracks was rescued by a passerby moments before a train hit him. The rescuer later realized he had saved his friend.`\
 https://www.nytimes.com/video/world/asia/100000011326386/vietnam-motorcyclist-train-tracks-friends.html
@@ -166,12 +170,8 @@ https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-si
 `President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.`\
 https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html
 
-**Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold**\
-`Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.`\
-https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html
-
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
-`President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
+`President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China. The president is speaking at a chip plant in Arizona.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **U.S. Hiring Stalls**\
