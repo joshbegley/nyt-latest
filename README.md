@@ -1,3 +1,7 @@
+**Ronny Chieng Cheers Jensen Huang for Repping the Culture**\
+`“I haven’t seen this many people pile on an Asian man since Bruce Lee,” Chieng said on “The Daily Show.”`\
+https://www.nytimes.com/2026/12/04/arts/television/late-night-jensen-huang-affair.html
+
 **ICE Arrests Canadian Man Who Rafted Down L.A. River During Storm**\
 `Jacob Hillhouse, a content creator, drew the ire of the local authorities after filming himself on an inflatable raft during the storm that pummeled Southern California this week.`\
 https://www.nytimes.com/2026/12/04/us/la-river-rafter-storm-ice.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/03/dining/where-to-eat-and-eat-and-eat.html
 **Map: 3.8-Magnitude Earthquake Shakes Southern California**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/12/03/us/earthquake-southern-california.html
-
-**Prepping Goes Mainstream**\
-`It was once the domain of fringe survivalists. Now, everyday families are keeping emergency stockpiles in case of widespread disruptions.`\
-https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html
 
