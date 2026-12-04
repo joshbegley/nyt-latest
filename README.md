@@ -1,9 +1,13 @@
+**Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount**\
+`Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.`\
+https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html
+
 **The Key Moment in Jensen Huang’s Senate Testimony**\
 `The Nvidia C.E.O. seemed unnerved by one particular question.`\
 https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html
 
 **Hundreds of Animals Found Dead at Flooded Southern California Ranch**\
-`The ranch, in a suburb of Ventura County, was inundated by in floodwaters on Tuesday when a nearby levee breached, local officials said.`\
+`The ranch, in a suburb of Ventura County, was inundated by floodwaters on Tuesday when a nearby levee breached, local officials said.`\
 https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html
 
 **In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/opinion/100000011323292/how-terrorists-are-weaponi
 **Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts**\
 `Defense Secretary Pete Hegseth has defended his initial request for $1.5 trillion as a “generational investment.”`\
 https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html
-
-**Judge Reawakens Possible Sanctions Inquiry in Abrego Garcia Case**\
-`The move to revisit the prospect of an investigation into the Justice Department’s actions came as the department has faced similar scrutiny on an array of other legal fronts.`\
-https://www.nytimes.com/2026/12/03/us/abrego-garcia-justice-department.html
 
