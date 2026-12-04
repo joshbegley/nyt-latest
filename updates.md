@@ -1,3 +1,7 @@
+**Flashback: Your Weekly History Quiz, Dec. 5, 2026**\
+`Can you sort 8 historical events?`\
+https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html
+
 **Stock Market Today: Stocks Drop on Weak Jobs Data and Tech Sector Worries**\
 `The S&P 500 was dragged down by technology companies.`\
 https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
