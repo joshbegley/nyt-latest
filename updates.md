@@ -1,3 +1,11 @@
+**Declining Payrolls and Falling Unemployment? Get Used to It.**\
+`Changes in the trajectory of the U.S. population are affecting the shape of the work force.`\
+https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html
+
+**Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks**\
+`A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.`\
+https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html
+
 **Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest**\
 `President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.`\
 https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html
