@@ -1,3 +1,7 @@
+**Jazz Singer Billie Holiday Receives Posthumous Pardon**\
+`The singer, whose real name was Eleanora Fagan, was the latest of several deceased legends to whom Mr. Trump granted clemency in recent months.`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html
+
 **GameStop’s Game Informer Auction Hits eBay’s $100 Million Limit**\
 `A beloved video game archive is caught in a feud between GameStop and eBay, the company it tried to buy for $55 billion.`\
 https://www.nytimes.com/2026/12/04/us/gamestop-ebay-game-informer-auction-vault.html
