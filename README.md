@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/04/nyregion/church-sweden-coffee-shop-guilty-plea.html
 
 **What Amelia Dimoldenberg Learned About Love on ‘Chicken Shop Date’**\
-`On ‘Popcast,’ Amelia Dimoldenberg shares why the success of her YouTube show, “Chicken Shop Date,” made her love life more complicated.`\
+`On “Popcast,” Amelia Dimoldenberg shares why the success of her YouTube show, “Chicken Shop Date,” made her love life more complicated.`\
 https://www.nytimes.com/video/podcasts/100000011316627/what-amelia-dimoldenberg-learned-about-love-on-chicken-shop-date.html
 
 **After 4 Turbulent Years, New York City’s Housing Chief Is Stepping Down**\
@@ -31,7 +31,7 @@ https://www.nytimes.com/video/world/asia/100000011326386/vietnam-motorcyclist-tr
 https://www.nytimes.com/video/opinion/100000011326355/the-ai-debt-pile-explained.html
 
 **Did Hosting ‘Chicken Shop Date’ Make Finding Love Even Harder?**\
-`On ‘Popcast,’ Amelia Dimoldenberg talks about navigating dating while working on her YouTube show, “Chicken Shop Date” — and why, with the show ending, she’s ready to find real love.`\
+`On “Popcast,” Amelia Dimoldenberg talks about navigating dating while working on her YouTube show, “Chicken Shop Date” — and why, with the show ending, she’s ready to find real love.`\
 https://www.nytimes.com/video/podcasts/100000011316614/did-hosting-chicken-shop-date-make-finding-love-even-harder.html
 
 **Jensen Huang’s Testimony Reveals Blind Spot on China**\

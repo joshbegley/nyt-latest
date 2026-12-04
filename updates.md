@@ -1,3 +1,7 @@
+**Ex-Baker Pleads Guilty to Stealing $3.8 Million From Church of Sweden**\
+`Olof Olsson, who worked at the church’s popular Manhattan cafe, had been accused of using the money to pay for food, utility bills and failed business ventures.`\
+https://www.nytimes.com/2026/12/04/nyregion/church-sweden-coffee-shop-guilty-plea.html
+
 **What Amelia Dimoldenberg Learned About Love on ‘Chicken Shop Date’**\
 `On ‘Popcast,’ Amelia Dimoldenberg shares why the success of her YouTube show, “Chicken Shop Date,” made her love life more complicated.`\
 https://www.nytimes.com/video/podcasts/100000011316627/what-amelia-dimoldenberg-learned-about-love-on-chicken-shop-date.html
