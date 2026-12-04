@@ -1,3 +1,15 @@
+**NYT Connections Answers for December 5, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
+https://www.nytimes.com/2026/12/04/crosswords/connections-companion-1273.html
+
+**Today’s Wordle Hints for December 5, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
+https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html
+
+**Huang in the Hot Seat, and a New N.S.A. Warning About A.I. Dangers**\
+`Plus, the Friday news quiz.`\
+https://www.nytimes.com/2026/12/04/podcasts/the-headlines/huang-hearing-nsa-warning-ai-safety.html
+
 **Live Updates: Checking on the Strength of the Job Market**\
 `Hiring and unemployment data for November will show whether a pickup in job growth this year has persisted.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/04/books/review/best-mystery-and-crime-novels-20
 **The New York Times News Quiz, December 4, 2026**\
 `Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
 https://www.nytimes.com/quiz/2026/12/04/briefing/weekly-news-quiz.html
-
-**Can We Snitch on a Loud Gum Chewer?**\
-`A ruling on a workplace dispute.`\
-https://www.nytimes.com/quiz/2026/12/04/magazine/gum-chewing-office-hodgman-quiz.html
-
-**How to Help Hundreds of Billions of Animals**\
-`Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
-https://www.nytimes.com/video/opinion/100000011322260/how-to-help-hundreds-of-billions-of-animals.html
-
-**Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
-`The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
-https://www.nytimes.com/video/opinion/100000011315456/do-you-know-what-a-neocloud-is-your-retirement-fund-might.html
 
