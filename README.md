@@ -1,3 +1,7 @@
+**GameStop’s Game Informer Auction Hits eBay’s $100 Million Limit**\
+`A beloved video game archive is caught in a feud between GameStop and eBay, the company it tried to buy for $55 billion.`\
+https://www.nytimes.com/2026/12/04/us/gamestop-ebay-game-informer-auction-vault.html
+
 **Trump’s Former National Security Adviser Sentenced to 6 Months in Prison**\
 `John R. Bolton, a former national security adviser during President Trump’s first term, was sentenced to six months in prison for mishandling classified information.`\
 https://www.nytimes.com/video/us/politics/100000011326612/trump-john-bolton-sentence.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/04/dining/chicken-and-mushroom-rice-never-not-ni
 **The Story Behind Today’s Chickens**\
 `Chickens used to be scrawny backyard animals, until a government co-sponsored contest and agricultural businesses turbocharged their genetics. Lewis Bollard, managing director of the Farm Animal Welfare Fund, explains the origin of the modern chicken on “The Ezra Klein Show.”`\
 https://www.nytimes.com/video/opinion/100000011322272/the-story-behind-todays-chickens.html
-
-**This Law Opens Up a Huge Opportunity for Democrats**\
-`There are things for everyone to love and to dislike in the new permitting reform law.`\
-https://www.nytimes.com/2026/12/04/opinion/democrats-infrastructure-permitting-law.html
 
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
