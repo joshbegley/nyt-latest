@@ -1,3 +1,7 @@
+**ICE Arrests Canadian Man Who Rafted Down L.A. River During Storm**\
+`Jacob Hillhouse, a content creator, drew the ire of the local authorities after filming himself on an inflatable raft during the storm that pummeled Southern California this week.`\
+https://www.nytimes.com/2026/12/04/us/la-river-rafter-storm-ice.html
+
 **Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.**\
 `Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.`\
 https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html
