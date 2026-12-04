@@ -1,3 +1,7 @@
+**Why Factory Farming Still Exists**\
+`“If factory farms were out in Times Square, if they were operating in plain sight, they would not last very long.” On “The Ezra Klein Show,” Lewis Bollard, managing director of the Farm Animal Welfare Fund, explains why secrecy is essential to the factory farming industry’s survival.`\
+https://www.nytimes.com/video/opinion/100000011322263/why-factory-farming-still-exists.html
+
 **‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript**\
 `A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?`\
 https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/t-magazine/snails-escargot-restaurants.html
 **A Diamond Necklace Meant to Be Worn on Any Occasion**\
 `This sautoir and choker from the brand Messika is architectural yet unfussy.`\
 https://www.nytimes.com/2026/12/04/t-magazine/messika-jewelry-sautoir-choker.html
-
-**‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.**\
-`A handful of firms, including one led by former New York governor Andrew Cuomo, have recently begun trading “tokens” or digitally cloned versions of shares of U.S. stocks.`\
-https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html
 
