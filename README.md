@@ -1,3 +1,15 @@
+**Three Writers Debate Ultraprocessed Food**\
+`The Trump administration proposed a new definition for ultraprocessed foods.`\
+https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html
+
+**Christine Lagarde Lands a New Job Running the Davos Forum**\
+`The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.`\
+https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html
+
+**Holey Hell**\
+`How to beat the moths at their game.`\
+https://www.nytimes.com/2026/12/04/style/moth-holes-sweater-care.html
+
 **Congress Pushes for More Hearings on Nvidia and Chip Smuggling**\
 `Lawmakers in both parties want to deepen their inquiry into the chip giant after hearings with Jensen Huang left them with myriad questions.`\
 https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html
@@ -161,18 +173,6 @@ https://www.nytimes.com/video/podcasts/100000011324511/can-ai-help-you-get-a-sec
 **The N.F.L.’s Biggest Disasters**\
 `Plus, an M.L.B. lockout explainer.`\
 https://www.nytimes.com/2026/12/04/podcasts/the-nfls-biggest-disasters.html
-
-**Senator Kennedy’s Standoff With Jensen Huang**\
-`Tripp Mickle, a technology reporter for the Times, joined Natalie Kitroeff on “The Daily” to talk about Nvidia C.E.O. Jensen Huang’s Senate testimony, and Senator John Kennedy’s skepticism over Huang’s description of his relationship with a suspected Chinese asset.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011325143/senator-kennedys-standoff-with-jensen-huang.html
-
-**What’s Next for Jensen Huang and Nvidia**\
-`Tripp Mickle, a technology reporter for the Times, is part of the team who broke the investigation into Nvidia and C.E.O. Jensen Huang. He joins “The Daily” host Natalie Kitroeff to explain why the scrutiny surrounding Huang and his company is far from over.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011325106/whats-next-for-jensen-huang-and-nvidia.html
-
-**The Public Interrogation of Jensen Huang**\
-`Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.`\
-https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html
 
 **U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
