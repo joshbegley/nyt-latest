@@ -1,3 +1,7 @@
+**Did Hosting ‘Chicken Shop Date’ Make Finding Love Even Harder?**\
+`On ‘Popcast’ Amelia Dimoldenberg talks about navigating dating while working on “Chicken Shop Date” — and why, with the show ending, she’s ready to find real love.`\
+https://www.nytimes.com/video/podcasts/100000011316614/did-hosting-chicken-shop-date-make-finding-love-even-harder.html
+
 **Jensen Huang’s Testimony Reveals Blind Spot on China**\
 `The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
 https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html

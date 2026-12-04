@@ -1,3 +1,7 @@
+**Did Hosting ‘Chicken Shop Date’ Make Finding Love Even Harder?**\
+`On ‘Popcast’ Amelia Dimoldenberg talks about navigating dating while working on “Chicken Shop Date” — and why, with the show ending, she’s ready to find real love.`\
+https://www.nytimes.com/video/podcasts/100000011316614/did-hosting-chicken-shop-date-make-finding-love-even-harder.html
+
 **Jensen Huang’s Testimony Reveals Blind Spot on China**\
 `The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
 https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
@@ -169,10 +173,6 @@ https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 **What Was the Best Advice You Received in 2026?**\
 `Share some wisdom with your fellow Morning readers.`\
 https://www.nytimes.com/2026/12/04/briefing/what-was-the-best-advice-you-received-in-2026.html
-
-**You’re About to Make Your Last Mortgage Payment. Now What?**\
-`You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.`\
-https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html
 
 **U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
