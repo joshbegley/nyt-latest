@@ -79,7 +79,7 @@ https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html
 https://www.nytimes.com/2026/12/04/podcasts/the-headlines/huang-hearing-nsa-warning-ai-safety.html
 
 **Live Updates: U.S. Hiring Stalls**\
-`Jobs fell by 6,000 in November as the labor market appeared to lose some steam. The unemployment rate, however, ticked down to 4 percent.`\
+`Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
 
 **Despite Lackluster Job Gains, Fed Remains Focused on Inflation**\
@@ -142,13 +142,13 @@ https://www.nytimes.com/2026/12/04/arts/dance/rockettes-ring-christmas-spectacul
 `El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.`\
 https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html
 
-**Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
-`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
-https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
-
 **How New York’s Rent Freeze Has Impacted Apartment Hunters**\
 `There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
 https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
+
+**Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
+`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
+https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
 
 **Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
 `The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\

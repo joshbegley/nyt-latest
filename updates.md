@@ -1,3 +1,7 @@
+**Live Updates: U.S. Hiring Stalls**\
+`Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
+https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
+
 **You’re About to Make Your Last Mortgage Payment. Now What?**\
 `You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.`\
 https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html
