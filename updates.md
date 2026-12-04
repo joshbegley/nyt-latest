@@ -1,3 +1,11 @@
+**Gaia Telescope May Have Found the Debated Planet Proxima c**\
+`In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for the contested world next door Proxima c.`\
+https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html
+
+**New York Sues ICE to Halt ‘Tent-Like’ Detention Center Near Buffalo**\
+`The lawsuit, filed by Attorney General Letitia James, cites Western New York’s harsh winters and accuses federal officials of withholding information about the facility.`\
+https://www.nytimes.com/2026/12/04/nyregion/ice-detention-center-buffalo-ny.html
+
 **He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend**\
 `Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.`\
 https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html

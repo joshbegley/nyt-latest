@@ -1,3 +1,11 @@
+**Gaia Telescope May Have Found the Debated Planet Proxima c**\
+`In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for the contested world next door Proxima c.`\
+https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html
+
+**New York Sues ICE to Halt ‘Tent-Like’ Detention Center Near Buffalo**\
+`The lawsuit, filed by Attorney General Letitia James, cites Western New York’s harsh winters and accuses federal officials of withholding information about the facility.`\
+https://www.nytimes.com/2026/12/04/nyregion/ice-detention-center-buffalo-ny.html
+
 **He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend**\
 `Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.`\
 https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html
@@ -165,14 +173,6 @@ https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinforma
 **On the Grill**\
 `Senators from both parties pummeled Jensen Huang of Nvidia.`\
 https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html
-
-**Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say**\
-`The authorities said that the situation was under control.`\
-https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html
-
-**Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports**\
-`Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.`\
-https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html
 
 **U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
