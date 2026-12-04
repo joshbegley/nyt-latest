@@ -1,4 +1,4 @@
-**Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China**\
+**Jensen Huang’s Testimony Reveals Blind Spot on China**\
 `The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
 https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
 
@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centri
 https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html
 
 **Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan**\
-`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity to challenge his conviction and death sentence in the federal courts.`\
+`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.`\
 https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html
 
 **The Interrogation of Jensen Huang**\
