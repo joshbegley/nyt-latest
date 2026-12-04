@@ -1,3 +1,7 @@
+**‘A Powder Keg’: New Mexico Orders Urgent Nuclear Cleanup at Los Alamos**\
+`The order escalates a long-running fight about waste stored at the site and follows last week’s crisis in Iowa over weapons material stored there.`\
+https://www.nytimes.com/2026/12/04/climate/new-mexico-los-alamos-radioactive-waste-barrels.html
+
 **Huang’s Security Clearance Was Revoked After His Resignation From Nvidia**\
 `The detail about Jensen Huang’s security clearance sheds light on his access to government information.`\
 https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html
 **Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan**\
 `The center says shuttering the center’s main building is the best way to make necessary repairs. The president suggested they would not begin until his efforts were recognized.`\
 https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html
-
-**Flashback: Your Weekly History Quiz, Dec. 5, 2026**\
-`Can you sort 8 historical events?`\
-https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html
 
 **Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
 `This is the first time Nvidia acknowledged weak oversight. The highly unusual delay comes as its chief, Jensen Huang, faces tough questions from Congress about the diversion of his company’s technology to China.`\
