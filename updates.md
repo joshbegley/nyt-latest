@@ -1,3 +1,15 @@
+**Style Detective: Tracking Down Grace Kelly’s Bracelet From “Rear Window”**\
+`On the hunt for a bracelet worn by Grace Kelly in “Rear Window.”`\
+https://www.nytimes.com/2026/12/04/t-magazine/grace-kelly-rear-window-jewelry-bracelet.html
+
+**Live Updates: Trump Defends Huang After Brutal Senate Hearing**\
+`President Trump said he saw “nothing criminal” in the testimony of the Nvidia chairman Jensen Huang, who faced questions this week about the possible diversion of his company’s technology to China.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
+**Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.**\
+`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
+https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
+
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress

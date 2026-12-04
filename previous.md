@@ -1,3 +1,7 @@
+**Style Detective: Tracking Down Grace Kelly’s Bracelet From “Rear Window”**\
+`On the hunt for a bracelet worn by Grace Kelly in “Rear Window.”`\
+https://www.nytimes.com/2026/12/04/t-magazine/grace-kelly-rear-window-jewelry-bracelet.html
+
 **Declining Payrolls and Falling Unemployment? Get Used to It.**\
 `Changes in the trajectory of the U.S. population are affecting the shape of the work force.`\
 https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html
@@ -15,7 +19,7 @@ https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html
 https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html
 
 **Live Updates: Trump Defends Huang After Brutal Senate Hearing**\
-`President Trump said he would defer to Congress on its investigation of the Nvidia chairman Jensen Huang, who faced withering questions from senators of both parties over his affair with a woman U.S. intelligence has called a Chinese spy.`\
+`President Trump said he saw “nothing criminal” in the testimony of the Nvidia chairman Jensen Huang, who faced questions this week about the possible diversion of his company’s technology to China.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **What Was the Best Advice You Received in 2026?**\
@@ -170,7 +174,7 @@ https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html
 `There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
 https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
 
-**Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
+**Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.**\
 `The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
 https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
 
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/04/nyregion/diamond-christies-botswana.html
 **‘Only Murders in the Building’ Goes to London**\
 `Season 6 of the mystery comedy usually called “Only Murders in the Building” heads to London, with familiar British faces and a playful approach to cultural conflict.`\
 https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html
-
-**Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband**\
-`A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.`\
-https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\

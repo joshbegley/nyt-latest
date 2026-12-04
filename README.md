@@ -1,3 +1,7 @@
+**Judge Orders Release of Princeton Ph.D. Student Detained by ICE**\
+`Eva Yi Xie, a Chinese-born researcher, was detained at an airport on her way home to New Jersey from a neuroscience conference last month.`\
+https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html
+
 **Style Detective: Tracking Down Grace Kelly’s Bracelet From “Rear Window”**\
 `On the hunt for a bracelet worn by Grace Kelly in “Rear Window.”`\
 https://www.nytimes.com/2026/12/04/t-magazine/grace-kelly-rear-window-jewelry-bracelet.html
@@ -19,7 +23,7 @@ https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html
 https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html
 
 **Live Updates: Trump Defends Huang After Brutal Senate Hearing**\
-`President Trump said he saw “nothing criminal” in the testimony of the Nvidia chairman Jensen Huang, who faced questions this week about the possible diversion of his company’s technology to China.`\
+`President Trump said he saw “nothing criminal” in the testimony of the Nvidia chairman Jensen Huang, who struggled to answer questions this week about the possible diversion of his company’s technology to China.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **What Was the Best Advice You Received in 2026?**\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html
 **A Really Big Diamond That Dazzles**\
 `A 1,098-carat diamond is on display at Christie’s. It will later be cut into smaller but still very large diamonds, which will be sold at auction.`\
 https://www.nytimes.com/2026/12/04/nyregion/diamond-christies-botswana.html
-
-**‘Only Murders in the Building’ Goes to London**\
-`Season 6 of the mystery comedy usually called “Only Murders in the Building” heads to London, with familiar British faces and a playful approach to cultural conflict.`\
-https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
