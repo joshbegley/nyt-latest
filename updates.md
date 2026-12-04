@@ -1,3 +1,11 @@
+**Judge Orders Release of Princeton Ph.D. Student Detained by ICE**\
+`Eva Yi Xie, a Chinese-born researcher, was detained at an airport on her way home to New Jersey from a neuroscience conference last month.`\
+https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html
+
+**Live Updates: Trump Defends Huang After Brutal Senate Hearing**\
+`President Trump said he saw “nothing criminal” in the testimony of the Nvidia chairman Jensen Huang, who struggled to answer questions this week about the possible diversion of his company’s technology to China.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
 **Style Detective: Tracking Down Grace Kelly’s Bracelet From “Rear Window”**\
 `On the hunt for a bracelet worn by Grace Kelly in “Rear Window.”`\
 https://www.nytimes.com/2026/12/04/t-magazine/grace-kelly-rear-window-jewelry-bracelet.html
