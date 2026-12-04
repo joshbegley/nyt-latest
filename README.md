@@ -166,13 +166,13 @@ https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.htm
 `The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
 https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
 
-**Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
-`The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
-https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html
-
 **Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?**\
 `An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.`\
 https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html
+
+**Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
+`The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
+https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html
 
 **A Really Big Diamond That Dazzles**\
 `A 1,098-carat diamond is on display at Christie’s. It will later be cut into smaller but still very large diamonds, which will be sold at auction.`\
