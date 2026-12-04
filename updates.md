@@ -1,3 +1,7 @@
+**The A.I. Debt Pile, Explained**\
+`The A.I. boom is running on debt. And some of the money funding this boom comes from pension funds and insurers — meaning that everyday Americans are exposed to the risks. In this video, the economist Natasha Sarin explains who is financing these data centers, why the risks are growing and whether there’s still time to correct course.`\
+https://www.nytimes.com/video/opinion/100000011326355/the-ai-debt-pile-explained.html
+
 **Did Hosting ‘Chicken Shop Date’ Make Finding Love Even Harder?**\
 `On ‘Popcast’ Amelia Dimoldenberg talks about navigating dating while working on “Chicken Shop Date” — and why, with the show ending, she’s ready to find real love.`\
 https://www.nytimes.com/video/podcasts/100000011316614/did-hosting-chicken-shop-date-make-finding-love-even-harder.html
