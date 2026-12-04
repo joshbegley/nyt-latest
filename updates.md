@@ -1,3 +1,7 @@
+**GameStop’s Game Informer Auction Hits eBay’s $100 Million Limit**\
+`A beloved video game archive is caught in a feud between GameStop and eBay, the company it tried to buy for $55 billion.`\
+https://www.nytimes.com/2026/12/04/us/gamestop-ebay-game-informer-auction-vault.html
+
 **Trump’s Former National Security Adviser Sentenced to 6 Months in Prison**\
 `John R. Bolton, a former national security adviser during President Trump’s first term, was sentenced to six months in prison for mishandling classified information.`\
 https://www.nytimes.com/video/us/politics/100000011326612/trump-john-bolton-sentence.html
