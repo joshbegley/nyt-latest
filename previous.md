@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: Tips to Help With Executive Functioning**\
+`What helps you get organized?`\
+https://www.nytimes.com/2026/12/04/learning/15-minute-lesson-plan-tips-to-help-with-executive-functioning.html
+
 **He Wasn’t a Famous Name, but His Buildings Helped Shape Today’s New York**\
 `J. Max Bond Jr. took an egalitarian approach to design. A new biography calls him “The People’s Architect.”`\
 https://www.nytimes.com/2026/12/04/nyregion/j-max-bond-new-york-architect.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/us/100000011324107/jensen-huang-nvidia-job-alice-h
 **Trump Said Fed Chairman Called Him to Laud Strong Economy**\
 `The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.`\
 https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html
-
-**Notable Deaths of 2026**\
-`As the year winds to a close, we’re recalling those we’ve lost who forged consequential lives.`\
-https://www.nytimes.com/interactive/2026/obituaries/notable-deaths.html
 

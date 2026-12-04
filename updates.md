@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: Tips to Help With Executive Functioning**\
+`What helps you get organized?`\
+https://www.nytimes.com/2026/12/04/learning/15-minute-lesson-plan-tips-to-help-with-executive-functioning.html
+
 **He Wasn’t a Famous Name, but His Buildings Helped Shape Today’s New York**\
 `J. Max Bond Jr. took an egalitarian approach to design. A new biography calls him “The People’s Architect.”`\
 https://www.nytimes.com/2026/12/04/nyregion/j-max-bond-new-york-architect.html
