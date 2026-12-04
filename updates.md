@@ -1,3 +1,11 @@
+**Congress Pushes for More Hearings on Nvidia and Chip Smuggling**\
+`Lawmakers in both parties want to deepen their inquiry into the chip giant after hearings with Jensen Huang left them with myriad questions.`\
+https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html
+
+**U.S. Hiring Stalls**\
+`Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
+https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
+
 **At the American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\
 `The American Museum of Natural History’s annual gala has become an unofficial holiday party for the show’s comedians.`\
 https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html

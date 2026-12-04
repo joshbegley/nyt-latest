@@ -1,3 +1,7 @@
+**Congress Pushes for More Hearings on Nvidia and Chip Smuggling**\
+`Lawmakers in both parties want to deepen their inquiry into the chip giant after hearings with Jensen Huang left them with myriad questions.`\
+https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html
+
 **Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week**\
 `Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.`\
 https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html
@@ -170,15 +174,7 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011325106/whats-next-for-
 `Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.`\
 https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html
 
-**NYT Strands Hints for December 5, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
-https://www.nytimes.com/2026/12/04/crosswords/strands-sidekick-1007.html
-
-**NYT Connections Answers for December 5, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
-https://www.nytimes.com/2026/12/04/crosswords/connections-companion-1273.html
-
-**Live Updates: U.S. Hiring Stalls**\
+**U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
 
