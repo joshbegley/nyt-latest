@@ -1,3 +1,7 @@
+**Trump Administration Vows to Save John Wayne’s Name in Airport Standoff**\
+`President Trump blasted as “cancel culture” a vote by Orange County leaders to remove the film star’s name from the California airport.`\
+https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html
+
 **Supreme Court Allows Execution of Fort Hood Shooter**\
 `Also, Congress pushes for more Nvidia hearings. Here’s the latest at the end of Friday.`\
 https://www.nytimes.com/2026/12/04/briefing/supreme-court-fort-hood-execution.html
@@ -139,7 +143,7 @@ https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html
 https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html
 
 **Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
-`A  small plane dropped papers over the Cuban capital, calling for the fall of the government. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans in the humanitarian crisis.`\
+`A small plane dropped papers over the Cuban capital, calling for the government to fall. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans.`\
 https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
 
 **The Key Moment of Jensen Huang’s Hearing**\
@@ -177,10 +181,6 @@ https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html
 **Stock Market Today: Stocks Drop on Tech Sector Worries**\
 `The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.`\
 https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
-
-**A Second Child in New York Dies After Contracting Measles**\
-`Until the current outbreak, New York had not had a death from the illness in 30 years.`\
-https://www.nytimes.com/2026/12/04/nyregion/measles-death-ny.html
 
 **Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
 `The company said in a filing that it had identified “material weaknesses in its internal control over financial reporting.” The highly unusual delay comes as the Nvidia chief, Jensen Huang, faces tough questions from Congress about the diversion of his company’s technology to China.`\
