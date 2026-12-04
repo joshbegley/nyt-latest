@@ -79,7 +79,7 @@ https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html
 https://www.nytimes.com/2026/12/04/podcasts/the-headlines/huang-hearing-nsa-warning-ai-safety.html
 
 **Live Updates: U.S. Hiring Stalls**\
-`Jobs fell by 6,000 in November as the labor market appeared to lose some steam. The unemployment rate, however, ticked down to 4 percent.`\
+`Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
 
 **Despite Lackluster Job Gains, Fed Remains Focused on Inflation**\
