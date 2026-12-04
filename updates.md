@@ -1,3 +1,7 @@
+**In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives**\
+`Ukraine’s pre-eminent opera house has kept up performances throughout the war. Then a Russian drone strike damaged the building and killed an 80-year-old orchestra member.`\
+https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html
+
 **After U.S. Arrests Russian Journalist, Moscow Warns of Payback**\
 `The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”`\
 https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html

@@ -1,3 +1,7 @@
+**In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives**\
+`Ukraine’s pre-eminent opera house has kept up performances throughout the war. Then a Russian drone strike damaged the building and killed an 80-year-old orchestra member.`\
+https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html
+
 **After U.S. Arrests Russian Journalist, Moscow Warns of Payback**\
 `The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”`\
 https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hear
 **Just How Hot Could It Get?**\
 `Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.`\
 https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html
-
-**Jensen Huang Grilled About His Relationship With Alice Huang**\
-`Senator John Kennedy, Republican of Louisiana, grilled Jensen Huang, C.E.O of Nvidia, about his relationship with Alice Huang during a Senate Banking Committee hearing on Thursday.`\
-https://www.nytimes.com/video/us/100000011323882/jensen-huang-john-kennedy-senate-hearing.html
 
