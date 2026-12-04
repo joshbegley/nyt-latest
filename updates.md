@@ -1,3 +1,7 @@
+**Democrats’ 2028 Presidential Primary Has a Wild-Card State**\
+`It’s small, cold and famously protective of its first-in-the-nation status.`\
+https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html
+
 **Judge Blocks Washington State’s Transgender Sports Ban for Now**\
 `Voters last month approved a ballot measure barring transgender girls from high school sports, but a federal judge stopped the law from taking effect.`\
 https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html

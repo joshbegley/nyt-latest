@@ -1,3 +1,7 @@
+**Democrats’ 2028 Presidential Primary Has a Wild-Card State**\
+`It’s small, cold and famously protective of its first-in-the-nation status.`\
+https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html
+
 **Judge Blocks Washington State’s Transgender Sports Ban for Now**\
 `Voters last month approved a ballot measure barring transgender girls from high school sports, but a federal judge stopped the law from taking effect.`\
 https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/opinion/supreme-court-assault-weapons-ban.htm
 **Review: At Ailey, Both Sides of Luther Vandross’s Book of Love**\
 `Jamar Roberts’s “Power of Love” for Alvin Ailey American Dance Theater is part get on the dance floor, part lonely cry of pain.`\
 https://www.nytimes.com/2026/12/03/arts/dance/review-ailey-luther-vandross-jamar-roberts-power-of-love.html
-
-**Oregon Supreme Court Upholds Limits on Gun Magazine Capacity**\
-`The ruling from the state’s high court came four years after Oregon voters narrowly approved a suite of gun control measures, including the magazine limits.`\
-https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html
 
