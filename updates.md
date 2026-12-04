@@ -1,3 +1,7 @@
+**John Bolton Is Sentenced to 6 Months for Mishandling Classified Information**\
+`The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.`\
+https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html
+
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump

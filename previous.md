@@ -1,3 +1,7 @@
+**John Bolton Is Sentenced to 6 Months for Mishandling Classified Information**\
+`The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.`\
+https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html
+
 **Three Writers Debate Ultraprocessed Food**\
 `The Trump administration proposed a new definition for ultraprocessed foods.`\
 https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html
@@ -169,10 +173,6 @@ https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html
 **Can A.I. Help You Get a Second Date?**\
 `Max Read talks with Kashmir Hill about her new reporting on a man using A.I. in novel ways to help him find love. Plus, Max and Kashmir are joined by Erin Griffith and Cory Weinberg to break down the week’s tech news.`\
 https://www.nytimes.com/video/podcasts/100000011324511/can-ai-help-you-get-a-second-date.html
-
-**The N.F.L.’s Biggest Disasters**\
-`Plus, an M.L.B. lockout explainer.`\
-https://www.nytimes.com/2026/12/04/podcasts/the-nfls-biggest-disasters.html
 
 **U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
