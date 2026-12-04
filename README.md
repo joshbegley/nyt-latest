@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centri
 https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html
 
 **Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan**\
-`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.`\
+`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity to challenge his conviction and death sentence in the federal courts.`\
 https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html
 
 **The Interrogation of Jensen Huang**\
@@ -95,7 +95,7 @@ https://www.nytimes.com/2026/12/04/nyregion/senate-majority-leader-shelley-mayer
 https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html
 
 **Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan**\
-`The center says shuttering the center’s dated main building is the most efficient way to make necessary repairs. The court had asked for evidence the decision was fully calculated.`\
+`The center says shuttering the center’s main building is the best way to make necessary repairs. The president suggested they would not begin until his efforts were recognized.`\
 https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html
 
 **Flashback: Your Weekly History Quiz, Dec. 5, 2026**\
