@@ -1,3 +1,7 @@
+**Trump Says Federal Reserve Chairman Phoned Him Ahead of Jobs Report**\
+`The president said the Federal Reserve chairman was lauding the economy to him, ahead of an expected jobs report this week.`\
+https://www.nytimes.com/video/us/politics/100000011325032/trump-federal-reserve-economy-jobs.html
+
 **Three North Carolina Men Charged With Abusing, Killing 35 Bears**\
 `A father and his two sons cut and hit the bears before killing them, at times recording their actions, the authorities said.`\
 https://www.nytimes.com/2026/12/03/us/bear-torture-nc-asheville-indictment.html
