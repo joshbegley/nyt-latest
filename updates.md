@@ -1,3 +1,7 @@
+**Live Updates: Live Updates: U.S. Hiring Stalls**\
+`Jobs fell by 6,000 in November but the unemployment rate ticked down to 4 percent.`\
+https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
+
 **Italy Orders Netflix to Pay Penalty for Film’s Joke About David’s Penis**\
 `A court ruled that “6 Underground” illegally disparaged the Michelangelo sculpture and featured it without permission. Netflix and the producers were ordered to pay more than $450,000.`\
 https://www.nytimes.com/2026/12/04/arts/italy-netflix-movie-david-genitals-joke.html
