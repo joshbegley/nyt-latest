@@ -1,3 +1,7 @@
+**You’re About to Make Your Last Mortgage Payment. Now What?**\
+`You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.`\
+https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html
+
 **Italy Orders Netflix to Pay Penalty for Film’s Joke About David’s Penis**\
 `A court ruled that “6 Underground” illegally disparaged the Michelangelo sculpture and featured it without permission. Netflix and the producers were ordered to pay more than $450,000.`\
 https://www.nytimes.com/2026/12/04/arts/italy-netflix-movie-david-genitals-joke.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html
 **Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?**\
 `The latest Apple Watch and a new Amazon bracelet use A.I. software to overhear and recap everyday chitchat. In our tests, it unnerved people around us.`\
 https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html
-
-**The Real Way A.I. Is Going to Ruin Our Lives**\
-`Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.`\
-https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html
 

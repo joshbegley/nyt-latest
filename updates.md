@@ -1,3 +1,7 @@
+**Despite Lackluster Job Gains, Fed Remains Focused on Inflation**\
+`The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.`\
+https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html
+
 **Live Updates: U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November as the labor market appeared to lose some steam. The unemployment rate, however, ticked down to 4 percent.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
