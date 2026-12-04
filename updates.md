@@ -1,3 +1,7 @@
+**Despite Lackluster Job Gains, Fed Remains Focused on Inflation**\
+`The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.`\
+https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html
+
 **Live Updates: Trump Defends Huang After Brutal Senate Hearing**\
 `President Trump said he would defer to Congress on its investigation of the Nvidia chairman Jensen Huang, who faced withering questions from senators of both parties over his affair with a woman U.S. intelligence has called a Chinese spy.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump

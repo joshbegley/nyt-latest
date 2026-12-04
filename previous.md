@@ -92,7 +92,7 @@ https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
 
 **Despite Lackluster Job Gains, Fed Remains Focused on Inflation**\
 `The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.`\
-https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html
+https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html
 
 **Following the Money of Floyd Mayweather Jr.’s Comeback**\
 `Investigating secret deals, shady characters and connections to Israel.`\
