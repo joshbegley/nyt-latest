@@ -1,3 +1,11 @@
+**Following the Money of Floyd Mayweather Jr.’s Comeback**\
+`Investigating secret deals, shady characters and connections to Israel.`\
+https://www.nytimes.com/2026/12/04/podcasts/floyd-mayweather-jrs.html
+
+**Gifts That Seem More Expensive Than They Are**\
+`Our expert shares smart, affordable strategies to find presents that will delight anyone.`\
+https://www.nytimes.com/2026/12/04/podcasts/gift-guide-expensive.html
+
 **Nvidia’s Future Is One of Unrelenting Scrutiny**\
 `Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.`\
 https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html
