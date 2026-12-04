@@ -1,3 +1,7 @@
+**Nepal’s Official Death Toll From Summer Floods Rises Past 5,000**\
+`Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.`\
+https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html
+
 **15-Minute Lesson Plan: Tips to Help With Executive Functioning**\
 `What helps you get organized?`\
 https://www.nytimes.com/2026/12/04/learning/15-minute-lesson-plan-tips-to-help-with-executive-functioning.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing
 **Jensen Huang Says Alice Huang Asked for a Job at Nvidia in 2026**\
 `While testifying in front of the Senate Banking Committee on Thursday, Jensen Huang, C.E.O of Nvidia, said that Alice Huang had asked for a job at Nvidia in 2026.`\
 https://www.nytimes.com/video/us/100000011324107/jensen-huang-nvidia-job-alice-huang.html
-
-**Trump Said Fed Chairman Called Him to Laud Strong Economy**\
-`The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.`\
-https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html
 

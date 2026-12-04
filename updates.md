@@ -1,3 +1,7 @@
+**Nepal’s Official Death Toll From Summer Floods Rises Past 5,000**\
+`Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.`\
+https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html
+
 **15-Minute Lesson Plan: Tips to Help With Executive Functioning**\
 `What helps you get organized?`\
 https://www.nytimes.com/2026/12/04/learning/15-minute-lesson-plan-tips-to-help-with-executive-functioning.html
