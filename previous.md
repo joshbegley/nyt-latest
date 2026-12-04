@@ -74,11 +74,11 @@ https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html
 `Plus, the Friday news quiz.`\
 https://www.nytimes.com/2026/12/04/podcasts/the-headlines/huang-hearing-nsa-warning-ai-safety.html
 
-**Live Updates: Live Updates: U.S. Hiring Stalls**\
-`Jobs fell by 6,000 in November but the unemployment rate ticked down to 4 percent.`\
+**Live Updates: U.S. Hiring Stalls**\
+`Jobs fell by 6,000 in November as the labor market appeared to lose some steam. The unemployment rate, however, ticked down to 4 percent.`\
 https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
 
-**Solid Labor Market Gives Fed Flexibility to Focus on Inflation**\
+**Fed Expected to Keep its Focus on Inflation**\
 `The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.`\
 https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html
 
