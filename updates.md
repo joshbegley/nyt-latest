@@ -1,3 +1,11 @@
+**American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\
+`The American Museum of Natural History’s annual gala has become an unofficial holiday party for the show’s comedians.`\
+https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html
+
+**Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan**\
+`The center says shuttering the center’s dated main building is the most efficient way to make necessary repairs. The court had asked for evidence the decision was fully calculated.`\
+https://www.nytimes.com/2026/12/04/arts/judge-allows-closure-of-kennedy-center-for-trumps-renovation-plan.html
+
 **Flashback: Your Weekly History Quiz, Dec. 5, 2026**\
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html

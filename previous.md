@@ -1,3 +1,11 @@
+**American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast**\
+`The American Museum of Natural History’s annual gala has become an unofficial holiday party for the show’s comedians.`\
+https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html
+
+**Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan**\
+`The center says shuttering the center’s dated main building is the most efficient way to make necessary repairs. The court had asked for evidence the decision was fully calculated.`\
+https://www.nytimes.com/2026/12/04/arts/judge-allows-closure-of-kennedy-center-for-trumps-renovation-plan.html
+
 **Flashback: Your Weekly History Quiz, Dec. 5, 2026**\
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html
@@ -177,14 +185,6 @@ https://www.nytimes.com/2026/12/04/well/lillordag-nordic-ritual-tradition.html
 **Warren Buffett Was Right. Warren Buffett Was Wrong.**\
 `He laid out an optimistic, if imperfect, vision for shared sacrifice.`\
 https://www.nytimes.com/2026/12/04/opinion/warren-buffett-tax-the-rich.html
-
-**Why Is Israel Holding This Student Without Charges?**\
-`The Netanyahu government is attacking Arab political participation.`\
-https://www.nytimes.com/2026/12/04/opinion/israel-arrest-mahdi-tounsi.html
-
-**Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms**\
-`New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.`\
-https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
