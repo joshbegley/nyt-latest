@@ -1,3 +1,23 @@
+**Big Brain**\
+`We look at a new study about cephalopods.`\
+https://www.nytimes.com/2026/12/04/briefing/big-brain.html
+
+**Chicken and Mushroom Rice, Never Not Nice**\
+`And more of the week’s top recipes.`\
+https://www.nytimes.com/2026/12/04/dining/chicken-and-mushroom-rice-never-not-nice.html
+
+**The Story Behind Today’s Chickens**\
+`Chickens used to be scrawny backyard animals, until a government co-sponsored contest and agricultural businesses turbocharged their genetics. Lewis Bollard, managing director of the Farm Animal Welfare Fund, explains the origin of the modern chicken on “The Ezra Klein Show.”`\
+https://www.nytimes.com/video/opinion/100000011322272/the-story-behind-todays-chickens.html
+
+**This Law Opens Up a Huge Opportunity for Democrats**\
+`There are things for everyone to love and to dislike in the new permitting reform law.`\
+https://www.nytimes.com/2026/12/04/opinion/democrats-infrastructure-permitting-law.html
+
+**Five Horror Movies to Stream Now**\
+`This month brings a calamitous search party, a bizarre love triangle and a Christmastime slasher.`\
+https://www.nytimes.com/2026/12/04/movies/horror-movies-streaming.html
+
 **TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties**\
 `Social-media creators are turning dry campaign filings into viral content, captivating voters, boosting outsider candidates and irritating incumbents.`\
 https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html
@@ -169,26 +189,6 @@ https://www.nytimes.com/2026/12/04/movies/new-movies-this-week-critics.html
 **Donate This Holiday Season: Elevated Access Needs Your Help**\
 `Elevated Access has helped thousands of people in need.`\
 https://www.nytimes.com/2026/12/04/opinion/charity-holiday-gift-elevated-access.html
-
-**How Far Does a New Rockettes Dance Swing From the Norm?**\
-`After the departure of the Rockettes’ director, a spotlight fell on a new routine in the “Christmas Spectacular.” Our critic checked it out.`\
-https://www.nytimes.com/2026/12/04/arts/dance/rockettes-ring-christmas-spectacular.html
-
-**El Niño Drives Peru’s Anchovies Out of Reach**\
-`El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.`\
-https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html
-
-**How New York’s Rent Freeze Has Impacted Apartment Hunters**\
-`There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
-https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
-
-**Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.**\
-`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
-https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
-
-**Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
-`The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
-https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\

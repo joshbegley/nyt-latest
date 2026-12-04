@@ -1,3 +1,23 @@
+**Big Brain**\
+`We look at a new study about cephalopods.`\
+https://www.nytimes.com/2026/12/04/briefing/big-brain.html
+
+**Chicken and Mushroom Rice, Never Not Nice**\
+`And more of the week’s top recipes.`\
+https://www.nytimes.com/2026/12/04/dining/chicken-and-mushroom-rice-never-not-nice.html
+
+**The Story Behind Today’s Chickens**\
+`Chickens used to be scrawny backyard animals, until a government co-sponsored contest and agricultural businesses turbocharged their genetics. Lewis Bollard, managing director of the Farm Animal Welfare Fund, explains the origin of the modern chicken on “The Ezra Klein Show.”`\
+https://www.nytimes.com/video/opinion/100000011322272/the-story-behind-todays-chickens.html
+
+**This Law Opens Up a Huge Opportunity for Democrats**\
+`There are things for everyone to love and to dislike in the new permitting reform law.`\
+https://www.nytimes.com/2026/12/04/opinion/democrats-infrastructure-permitting-law.html
+
+**Five Horror Movies to Stream Now**\
+`This month brings a calamitous search party, a bizarre love triangle and a Christmastime slasher.`\
+https://www.nytimes.com/2026/12/04/movies/horror-movies-streaming.html
+
 **TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties**\
 `Social-media creators are turning dry campaign filings into viral content, captivating voters, boosting outsider candidates and irritating incumbents.`\
 https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html
