@@ -1,3 +1,15 @@
+**Three Writers Debate Ultraprocessed Food**\
+`The Trump administration proposed a new definition for ultraprocessed foods.`\
+https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html
+
+**Christine Lagarde Lands a New Job Running the Davos Forum**\
+`The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.`\
+https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html
+
+**Holey Hell**\
+`How to beat the moths at their game.`\
+https://www.nytimes.com/2026/12/04/style/moth-holes-sweater-care.html
+
 **Congress Pushes for More Hearings on Nvidia and Chip Smuggling**\
 `Lawmakers in both parties want to deepen their inquiry into the chip giant after hearings with Jensen Huang left them with myriad questions.`\
 https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html
