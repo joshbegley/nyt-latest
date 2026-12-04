@@ -1,3 +1,7 @@
+**Trump’s Former National Security Adviser Sentenced to 6 Months in Prison**\
+`John R. Bolton, a former national security adviser during President Trump’s first term, was sentenced to six months in prison for mishandling classified information.`\
+https://www.nytimes.com/video/us/politics/100000011326612/trump-john-bolton-sentence.html
+
 **Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder**\
 `The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.`\
 https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html
