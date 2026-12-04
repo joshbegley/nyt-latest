@@ -1,3 +1,15 @@
+**Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China**\
+`The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
+https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
+
+**Measuring the Death Valley Rain Record Requires a Human With a Ruler**\
+`One of the driest places in North America recorded one of its wettest days ever this week.`\
+https://www.nytimes.com/2026/12/04/weather/death-valley-rain-record.html
+
+**New York City to Pay $4.5 Million to Woman Arrested in Husband’s Death**\
+`The nurse was detained for seven months at Rikers Island in connection with the man’s death from a stab wound. The charges were later dismissed.`\
+https://www.nytimes.com/2026/12/04/nyregion/rikers-settlement.html
+
 **Gaia Telescope May Have Found the Debated Planet Proxima c**\
 `In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for the contested world next door Proxima c.`\
 https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html
