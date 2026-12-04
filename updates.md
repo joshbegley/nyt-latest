@@ -1,3 +1,7 @@
+**Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say**\
+`The authorities said that the situation was under control.`\
+https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html
+
 **‘The Headlines’ News Quiz: Dec. 4, 2026**\
 `Following the news? Tracy Mumford has some questions for you.`\
 https://www.nytimes.com/2026/12/04/podcasts/the-headlines/the-headlines-news-quiz-dec-4-2026.html
