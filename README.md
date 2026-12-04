@@ -1,3 +1,7 @@
+**What Was the Best Advice You Received in 2026?**\
+`Share some wisdom with your fellow Morning readers.`\
+https://www.nytimes.com/2026/12/04/briefing/what-was-the-best-advice-you-received-in-2026.html
+
 **You’re About to Make Your Last Mortgage Payment. Now What?**\
 `You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.`\
 https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/movies/a-fox-under-a-pink-moon-review.html
 **Scams, Lawsuits and Data Centers: The Man Married to Alice Huang**\
 `Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.`\
 https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html
-
-**Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?**\
-`The latest Apple Watch and a new Amazon bracelet use A.I. software to overhear and recap everyday chitchat. In our tests, it unnerved people around us.`\
-https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html
 
