@@ -1,3 +1,7 @@
+**King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.**\
+`A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.`\
+https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html
+
 **Big Brain**\
 `We look at a new study about cephalopods.`\
 https://www.nytimes.com/2026/12/04/briefing/big-brain.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html
 **A Tragic Death Raises Questions About Gene Therapy for Brain Diseases**\
 `The failure showcases why the blood-brain barrier continues to confound us. Doctors aren’t sure what to try next.`\
 https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html
-
-**8 New Movies Our Critics Are Talking About This Week**\
-`Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
-https://www.nytimes.com/2026/12/04/movies/new-movies-this-week-critics.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\

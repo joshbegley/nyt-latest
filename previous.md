@@ -186,10 +186,6 @@ https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
 https://www.nytimes.com/2026/12/04/movies/new-movies-this-week-critics.html
 
-**Donate This Holiday Season: Elevated Access Needs Your Help**\
-`Elevated Access has helped thousands of people in need.`\
-https://www.nytimes.com/2026/12/04/opinion/charity-holiday-gift-elevated-access.html
-
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
 https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
