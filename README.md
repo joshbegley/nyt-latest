@@ -1,3 +1,7 @@
+**Trump Says Federal Reserve Chairman Phoned Him Ahead of Jobs Report**\
+`The president said the Federal Reserve chairman was lauding the economy to him, ahead of an expected jobs report this week.`\
+https://www.nytimes.com/video/us/politics/100000011325032/trump-federal-reserve-economy-jobs.html
+
 **Three North Carolina Men Charged With Abusing, Killing 35 Bears**\
 `A father and his two sons cut and hit the bears before killing them, at times recording their actions, the authorities said.`\
 https://www.nytimes.com/2026/12/03/us/bear-torture-nc-asheville-indictment.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/opinion/spotify-wrapped-nyt.html
 **Inside NYT Interviews With Hailey Bieber, Pedro Pascal and More**\
 `Plus, opening up with Pedro Pascal, going inside the Supreme Court and reviewing “Pride and Prejudice.”`\
 https://www.nytimes.com/2026/12/03/insider/hailey-bieber-interview-pedro-pascal-scotus.html
-
-**Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home**\
-`His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.`\
-https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html
 
