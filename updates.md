@@ -1,3 +1,19 @@
+**Democrats Keep Schumer and Jeffries, Showing the Clout of the Center**\
+`The overwhelming victories by the two established leaders demonstrated that while the party’s loudest voices are on the far left, its base of power in Congress remains in the middle.`\
+https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html
+
+**Elon Musk and Other Tech Leaders Defend Jensen Huang After Senate Hearing**\
+`Tech leaders who called the Nvidia chief irreplaceable last month said little about what he admitted under oath and instead took aim at lawmakers.`\
+https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html
+
+**Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan**\
+`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity to challenge his conviction and death sentence in the federal courts.`\
+https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html
+
+**Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan**\
+`The center says shuttering the center’s main building is the best way to make necessary repairs. The president suggested they would not begin until his efforts were recognized.`\
+https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html
+
 **Jensen Huang’s Defenders Criticize the Lawmakers Who Grilled Him**\
 `Tech leaders who called the Nvidia chief irreplaceable last month said little about what he admitted under oath and instead took aim at lawmakers.`\
 https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html
