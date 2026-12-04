@@ -1,3 +1,11 @@
+**Russell Brand Applies to Appeal Rape Conviction and Prison Sentence**\
+`It could be months before a judge decides whether Brand, the onetime comedy and movie star, has grounds to appeal his imprisonment.`\
+https://www.nytimes.com/2026/12/04/arts/russell-brand-appeal.html
+
+**Congress Isn’t Done With Jensen Huang**\
+`Lawmakers may haul Nvidia’s chief executive back for more questions about what he and the company knew about its chips being smuggled into China.`\
+https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html
+
 **‘The Headlines’ News Quiz: Dec. 4, 2026**\
 `Following the news? Tracy Mumford has some questions for you.`\
 https://www.nytimes.com/2026/12/04/podcasts/the-headlines/the-headlines-news-quiz-dec-4-2026.html
@@ -126,13 +134,13 @@ https://www.nytimes.com/2026/12/04/arts/dance/rockettes-ring-christmas-spectacul
 `El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.`\
 https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html
 
-**How New York’s Rent Freeze Has Impacted Apartment Hunters**\
-`There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
-https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
-
 **Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
 `The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
 https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
+
+**How New York’s Rent Freeze Has Impacted Apartment Hunters**\
+`There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
+https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
 
 **Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
 `The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-dest
 **She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.**\
 `The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.`\
 https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html
-
-**How to Get Your Ski Gear to the Mountain**\
-`Tips on transporting your equipment, whether you’re traveling by car or plane, or using a shipping service.`\
-https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html
-
-**At Top Restaurants, Snails Are Going Fast**\
-`Plus: an alpine hotel, a moon phase watch and more from T’s cultural compendium.`\
-https://www.nytimes.com/2026/12/04/t-magazine/snails-escargot-restaurants.html
 
