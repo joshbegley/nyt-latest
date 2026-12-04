@@ -1,3 +1,7 @@
+**F1: Lewis Hamilton and Charles Leclerc Are Battlers, but Sometimes They Fight Each Other**\
+`They collided recently in a race and have clashed repeatedly. The team boss said the situation had become unmanageable.`\
+https://www.nytimes.com/2026/12/04/sports/f1-lewis-hamilton-charles-leclerc-ferrari.html
+
 **Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies**\
 `Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.`\
 https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html
@@ -166,12 +170,8 @@ https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.htm
 `On the hunt for a bracelet worn by Grace Kelly in “Rear Window.”`\
 https://www.nytimes.com/2026/12/04/t-magazine/grace-kelly-rear-window-jewelry-bracelet.html
 
-**How a Falling Unemployment Rate Squares With a Drop in Hiring**\
-`Changes in the trajectory of the U.S. population are affecting the shape of the work force.`\
-https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html
-
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
-`President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China. The president is speaking at a chip plant in Arizona.`\
+`President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **U.S. Hiring Stalls**\
