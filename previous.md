@@ -1,3 +1,7 @@
+**Live Updates: Trump Defends Huang After Brutal Senate Hearing**\
+`President Trump said he would defer to Congress on its investigation of the Nvidia chairman Jensen Huang, who faced withering questions from senators of both parties over his affair with a woman U.S. intelligence has called a Chinese spy.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
 **What Was the Best Advice You Received in 2026?**\
 `Share some wisdom with your fellow Morning readers.`\
 https://www.nytimes.com/2026/12/04/briefing/what-was-the-best-advice-you-received-in-2026.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.ht
 **‘A Fox Under a Pink Moon’: A Young Artist Seeks a Way Out of Iran**\
 `Soraya Akhlaghi, working with the director Mehrdad Oskouei, records her hopes for the future even as she’s caught in a terrible present.`\
 https://www.nytimes.com/2026/12/04/movies/a-fox-under-a-pink-moon-review.html
-
-**Scams, Lawsuits and Data Centers: The Man Married to Alice Huang**\
-`Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.`\
-https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html
 

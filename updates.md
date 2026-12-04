@@ -1,3 +1,7 @@
+**Live Updates: Trump Defends Huang After Brutal Senate Hearing**\
+`President Trump said he would defer to Congress on its investigation of the Nvidia chairman Jensen Huang, who faced withering questions from senators of both parties over his affair with a woman U.S. intelligence has called a Chinese spy.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
 **What Was the Best Advice You Received in 2026?**\
 `Share some wisdom with your fellow Morning readers.`\
 https://www.nytimes.com/2026/12/04/briefing/what-was-the-best-advice-you-received-in-2026.html
