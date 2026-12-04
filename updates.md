@@ -1,3 +1,39 @@
+**Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.**\
+`Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.`\
+https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html
+
+**Quote of the Day: Southern California, Bathed in Blue Skies, Digs Out From Deluge**\
+`Quotation of the Day for Friday, December 4, 2026.`\
+https://www.nytimes.com/2026/12/04/pageoneplus/quote-of-the-day-southern-california-bathed-in-blue-skies-digs-out-from-deluge.html
+
+**Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.**\
+`Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.`\
+https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html
+
+**A Guarded Family Group Chat Admits One More Member**\
+`When Joshua Lieberman proposed to Elana Gross in March, she gained entrée to his family — and their daily communications.`\
+https://www.nytimes.com/2026/12/04/style/elana-gross-joshua-lieberman-wedding.html
+
+**Love Was in the Air, or Rather, an Airport Terminal**\
+`Laura Castro and Oscar Rios met nearly nine years ago during a flight delay in Mexico City. Both were heading to Europe to study.`\
+https://www.nytimes.com/2026/12/04/style/laura-castro-oscar-rios-wedding.html
+
+**Inside Bozoma Saint John and Keely Watson’s Beverly Hills Wedding**\
+`Bozoma Saint John, a cast member of “The Real Housewives of Beverly Hills,” and Keely Watson held a 500-person wedding at — where else? — the Beverly Hilton.`\
+https://www.nytimes.com/2026/12/04/style/bozoma-saint-john-keely-watson-wedding-married.html
+
+**She Was Young Enough to Be My Daughter**\
+`I wanted her. Was our age difference the reason I couldn’t have her?`\
+https://www.nytimes.com/2026/12/04/style/modern-love-she-was-young-enough-to-be-my-daughter.html
+
+**Two Doctors Bond in the Hospital Trenches**\
+`MJ Kramer and Brian Sou, both New York transplants, met at the start of their residencies in Boston over six years ago.`\
+https://www.nytimes.com/2026/12/04/style/mj-kramer-brian-sou-wedding.html
+
+**From the Front Page: Wilson Sails for Peace Conference on Dec. 4, 1918**\
+`The first U.S. president to visit Europe while in office, Woodrow Wilson made the nine-day journey to attend World War I peace talks.`\
+https://www.nytimes.com/2026/12/04/learning/from-the-front-page-wilson-sails-for-peace-conference-on-dec-4-1918.html
+
 **Trump Says Federal Reserve Chairman Phoned Him Ahead of Jobs Report**\
 `The president said the Federal Reserve chairman was lauding the economy to him, ahead of an expected jobs report this week.`\
 https://www.nytimes.com/video/us/politics/100000011325032/trump-federal-reserve-economy-jobs.html
