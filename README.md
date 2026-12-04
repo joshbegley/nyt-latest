@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinforma
 `Senators from both parties pummeled Jensen Huang of Nvidia.`\
 https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html
 
-**Fire at a Top Russian Nuclear Weapons Center Kills 5, Officials Say**\
+**Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say**\
 `The authorities said that the situation was under control.`\
 https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html
 
