@@ -1,3 +1,7 @@
+**Attacks on Black Sea Shipping Threaten Global Food Supplies**\
+`Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.`\
+https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html
+
 **Can A.I. Help You Get a Second Date?**\
 `“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”`\
 https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html

@@ -1,3 +1,7 @@
+**Attacks on Black Sea Shipping Threaten Global Food Supplies**\
+`Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.`\
+https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html
+
 **Can A.I. Help You Get a Second Date?**\
 `“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”`\
 https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/magazine/vichy-france-national-rally.html
 **Book Review: ‘The Ruiners,’ by Ellena Savage**\
 `A 29-year-old anarchist orphan spends her inheritance on a would-be Mediterranean idyll.`\
 https://www.nytimes.com/2026/12/04/books/review/the-ruiners-ellena-savage.html
-
-**A.I. Hurt the Rental Market. So He Used It to Find an Apartment**\
-`The A.I. industry sent San Francisco rents soaring. This writer used A.I. agents to help him solve a problem the industry created.`\
-https://www.nytimes.com/2026/12/04/realestate/ai-hurt-the-rental-market-so-he-used-it-to-find-an-apartment.html
 
