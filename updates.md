@@ -1,3 +1,11 @@
+**Russell Brand Applies to Appeal Rape Conviction and Prison Sentence**\
+`It could be months before a judge decides whether Brand, the onetime comedy and movie star, has grounds to appeal his imprisonment.`\
+https://www.nytimes.com/2026/12/04/arts/russell-brand-appeal.html
+
+**Congress Isn’t Done With Jensen Huang**\
+`Lawmakers may haul Nvidia’s chief executive back for more questions about what he and the company knew about its chips being smuggled into China.`\
+https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html
+
 **Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say**\
 `The authorities said that the situation was under control.`\
 https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html
