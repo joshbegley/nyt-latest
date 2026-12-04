@@ -1,3 +1,7 @@
+**In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
+`Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
+
 **Declining Payrolls and Falling Unemployment? Get Used to It.**\
 `Changes in the trajectory of the U.S. population are affecting the shape of the work force.`\
 https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html

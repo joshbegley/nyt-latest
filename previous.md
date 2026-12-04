@@ -194,7 +194,7 @@ https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-
 `A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.`\
 https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html
 
-**He Was Unsteady on His Feet. Finally a Scan Revealed Why.**\
-`The man’s strange symptoms put him at risk for serious falls.`\
-https://www.nytimes.com/2026/12/04/well/spinal-stenosis-cerebellar-ataxia-balance-problems.html
+**In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
+`Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
+https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 
