@@ -1,3 +1,7 @@
+**Stock Market Today: Stocks Drop on Weak Jobs Data and Tech Sector Worries**\
+`The S&P 500 was dragged down by technology companies.`\
+https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
+
 **A Second Child in New York Dies After Contracting Measles**\
 `Until the current outbreak, New York had not had a death from the illness in 30 years.`\
 https://www.nytimes.com/2026/12/04/nyregion/measles-death-ny.html
