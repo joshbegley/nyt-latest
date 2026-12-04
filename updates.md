@@ -1,3 +1,67 @@
+**Nvidia’s Future Is One of Unrelenting Scrutiny**\
+`Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.`\
+https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html
+
+**Lillordag: the Nordic ritual that can brighten your week**\
+`No, it’s not hygge.`\
+https://www.nytimes.com/2026/12/04/well/nl-lillordag-nordic-tradition.html
+
+**Warren Buffett Was Right. Warren Buffett Was Wrong.**\
+`He laid out an optimistic, if imperfect, vision for shared sacrifice.`\
+https://www.nytimes.com/2026/12/04/opinion/warren-buffett-tax-the-rich.html
+
+**Why Is Israel Holding This Student Without Charges?**\
+`The Netanyahu government is attacking Arab political participation.`\
+https://www.nytimes.com/2026/12/04/opinion/israel-arrest-mahdi-tounsi.html
+
+**Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms**\
+`New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.`\
+https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html
+
+**The Real Reason Tom Cruise and ‘Digger’ Are Getting an Oscar Campaign**\
+`The film was considered a major flop, but Hollywood heavyweights have turned out to support it.`\
+https://www.nytimes.com/2026/12/04/movies/tom-cruise-digger-oscar.html
+
+**How to Help Hundreds of Billions of Animals**\
+`Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
+https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html
+
+**A Tragic Death Raises Questions About Gene Therapy for Brain Diseases**\
+`The failure showcases why the blood-brain barrier continues to confound us. Doctors aren’t sure what to try next.`\
+https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html
+
+**8 New Movies Our Critics Are Talking About This Week**\
+`Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
+https://www.nytimes.com/2026/12/04/movies/new-movies-this-week-critics.html
+
+**Donate This Holiday Season: Elevated Access Needs Your Help**\
+`Elevated Access has helped thousands of people in need.`\
+https://www.nytimes.com/2026/12/04/opinion/charity-holiday-gift-elevated-access.html
+
+**How Far Does a New Rockettes Dance Swing From the Norm?**\
+`After the departure of the Rockettes’ director, a spotlight fell on a new routine in the “Christmas Spectacular.” Our critic checked it out.`\
+https://www.nytimes.com/2026/12/04/arts/dance/rockettes-ring-christmas-spectacular.html
+
+**El Niño Drives Peru’s Anchovies Out of Reach**\
+`El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.`\
+https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html
+
+**Are Tech Stocks a Bargain or Are They Heading for Trouble?**\
+`The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
+https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
+
+**How New York’s Rent Freeze Has Impacted Apartment Hunters**\
+`There are few greater triumphs for a New Yorker than scoring a rent-stabilized unit. Since the city’s rent freeze took effect, the competition has only become more fierce.`\
+https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html
+
+**Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
+`The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
+https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html
+
+**Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?**\
+`An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.`\
+https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html
+
 **A Really Big Diamond That Dazzles**\
 `A 1,098-carat diamond is on display at Christie’s. It will later be cut into smaller but still very large diamonds, which will be sold at auction.`\
 https://www.nytimes.com/2026/12/04/nyregion/diamond-christies-botswana.html
