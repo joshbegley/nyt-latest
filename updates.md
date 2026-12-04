@@ -1,3 +1,7 @@
+**You’re About to Make Your Last Mortgage Payment. Now What?**\
+`You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.`\
+https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html
+
 **Despite Lackluster Job Gains, Fed Remains Focused on Inflation**\
 `The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.`\
 https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html
