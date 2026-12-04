@@ -1,3 +1,7 @@
+**Stock Market Today: Stocks Drop on Weak Jobs Data and Tech Sector Worries**\
+`The S&P 500 was dragged down by technology companies.`\
+https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
+
 **A Second Child in New York Dies After Contracting Measles**\
 `Until the current outbreak, New York had not had a death from the illness in 30 years.`\
 https://www.nytimes.com/2026/12/04/nyregion/measles-death-ny.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html
 **The Real Reason Tom Cruise and ‘Digger’ Are Getting an Oscar Campaign**\
 `The film was considered a major flop, but Hollywood heavyweights have turned out to support it.`\
 https://www.nytimes.com/2026/12/04/movies/tom-cruise-digger-oscar.html
-
-**We Outlawed Animal Cruelty. Except Where It’s Most Common.**\
-`Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
-https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
