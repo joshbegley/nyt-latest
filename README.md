@@ -1,3 +1,7 @@
+**The Local: 4 incredible images from Operation Metro Surge**\
+`Plus, an off-duty police chief was shot and killed in South Minneapolis this morning.`\
+https://www.nytimes.com/2026/12/04/briefing/operation-metro-surge-photography.html
+
 **Ex-Baker Pleads Guilty to Stealing $3.8 Million From Church of Sweden**\
 `Olof Olsson, who worked at the church’s popular Manhattan cafe, had been accused of using the money to pay for food, utility bills and failed business ventures.`\
 https://www.nytimes.com/2026/12/04/nyregion/church-sweden-coffee-shop-guilty-plea.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/2026/12/04/nyregion/church-sweden-coffee-shop-guilty-ple
 `On “Popcast,” Amelia Dimoldenberg shares why the success of her YouTube show, “Chicken Shop Date,” made her love life more complicated.`\
 https://www.nytimes.com/video/podcasts/100000011316627/what-amelia-dimoldenberg-learned-about-love-on-chicken-shop-date.html
 
-**After 4 Turbulent Years, New York City’s Housing Chief Is Stepping Down**\
+**N.Y.C. Public Housing Chief Is Stepping Down After 4 Turbulent Years**\
 `Lisa Bova-Hiatt, chief executive of the New York City Housing Authority, has overseen an effort to speed up repairs at dilapidated buildings.`\
 https://www.nytimes.com/2026/12/04/nyregion/nycha-stepping-down-lisa-bova-hiatt-nyc.html
 
@@ -169,10 +173,6 @@ https://www.nytimes.com/2026/12/04/opinion/democrats-infrastructure-permitting-l
 **Five Horror Movies to Stream Now**\
 `This month brings a calamitous search party, a bizarre love triangle and a Christmastime slasher.`\
 https://www.nytimes.com/2026/12/04/movies/horror-movies-streaming.html
-
-**TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties**\
-`Social-media creators are turning dry campaign filings into viral content, captivating voters, boosting outsider candidates and irritating incumbents.`\
-https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html
 
 **Live Updates: Congress Presses for More Hearings on Nvidia**\
 `President Trump defended the Nvidia chief, Jensen Huang, after he faced aggressive questioning from lawmakers about the possible diversion of his company’s technology to China.`\
