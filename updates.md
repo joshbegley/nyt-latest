@@ -1,3 +1,7 @@
+**Three North Carolina Men Charged With Abusing, Killing 35 Bears**\
+`A father and his two sons cut and hit the bears before killing them, at times recording their actions, the authorities said.`\
+https://www.nytimes.com/2026/12/03/us/bear-torture-nc-asheville-indictment.html
+
 **Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses**\
 `The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.`\
 https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html
