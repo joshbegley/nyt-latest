@@ -1,3 +1,11 @@
+**Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold**\
+`Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html
+
+**Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals**\
+`The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.`\
+https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html
+
 **Live Updates: Trump Defends Huang After Brutal Senate Hearing**\
 `President Trump said he would defer to Congress on its investigation of the Nvidia chairman Jensen Huang, who faced withering questions from senators of both parties over his affair with a woman U.S. intelligence has called a Chinese spy.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
@@ -106,9 +114,9 @@ https://www.nytimes.com/2026/12/04/podcasts/gift-guide-expensive.html
 `Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.`\
 https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html
 
-**Lillordag: the Nordic ritual that can brighten your week**\
+**This Nordic Ritual Can Brighten Your Week**\
 `No, it’s not hygge.`\
-https://www.nytimes.com/2026/12/04/well/nl-lillordag-nordic-tradition.html
+https://www.nytimes.com/2026/12/04/well/lillordag-nordic-ritual-tradition.html
 
 **Warren Buffett Was Right. Warren Buffett Was Wrong.**\
 `He laid out an optimistic, if imperfect, vision for shared sacrifice.`\
@@ -158,13 +166,13 @@ https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.htm
 `The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
 https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
 
-**Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
-`The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
-https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html
-
 **Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?**\
 `An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.`\
 https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html
+
+**Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
+`The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
+https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html
 
 **A Really Big Diamond That Dazzles**\
 `A 1,098-carat diamond is on display at Christie’s. It will later be cut into smaller but still very large diamonds, which will be sold at auction.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/04/arts/television/p-valley-final-season.html
 **How Amelia Dimoldenberg Reinvented the Celebrity Interview, and Why She’s Quitting**\
 `The host and creator of the YouTube series that helped redefine the modern celebrity interview talks about ending the show after 12 years.`\
 https://www.nytimes.com/2026/12/04/arts/television/amelia-dimoldenberg-popcast-interview.html
-
-**The Tragic Last Stop in a Bus Driver’s Joyful Life**\
-`Bruce Rodriguez, a bus driver in Los Angeles County, was the cornerstone of his family.`\
-https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html
-
-**‘A Fox Under a Pink Moon’: A Young Artist Seeks a Way Out of Iran**\
-`Soraya Akhlaghi, working with the director Mehrdad Oskouei, records her hopes for the future even as she’s caught in a terrible present.`\
-https://www.nytimes.com/2026/12/04/movies/a-fox-under-a-pink-moon-review.html
 

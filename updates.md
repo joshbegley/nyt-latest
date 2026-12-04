@@ -1,3 +1,15 @@
+**Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold**\
+`Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html
+
+**Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals**\
+`The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.`\
+https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html
+
+**This Nordic Ritual Can Brighten Your Week**\
+`No, it’s not hygge.`\
+https://www.nytimes.com/2026/12/04/well/lillordag-nordic-ritual-tradition.html
+
 **Despite Lackluster Job Gains, Fed Remains Focused on Inflation**\
 `The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.`\
 https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html
