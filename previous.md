@@ -1,3 +1,7 @@
+**Newly Graduated Washington State Deputy Charged With Reckless Driving**\
+`Hours after graduating, the man was still in uniform as a corrections deputy in Thurston County, Wash., when he was spotted speeding into oncoming traffic.`\
+https://www.nytimes.com/2026/12/03/us/washington-correction-deputy-fired-reckless-driving.html
+
 **Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount**\
 `Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.`\
 https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/03/science/octopus-big-brain-cephalopod.html
 **How Terrorists Are Weaponizing A.I.**\
 `Terrorists are paying A.I. customers just like anyone else. Antonia Juelich, a terrorism researcher at the University of Cambridge, interviewed 27 former Boko Haram militants about how the terrorist organization uses A.I. to upgrade explosives and plan deadly attacks. As Big Tech takes terrorists’ subscription money, it’s clear A.I. labs can’t be trusted to regulate themselves. Fortunately, a fix already exists. Lawmakers just need to know where to look.`\
 https://www.nytimes.com/video/opinion/100000011323292/how-terrorists-are-weaponizing-ai.html
-
-**Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts**\
-`Defense Secretary Pete Hegseth has defended his initial request for $1.5 trillion as a “generational investment.”`\
-https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html
 

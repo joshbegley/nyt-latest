@@ -1,3 +1,7 @@
+**Newly Graduated Washington State Deputy Charged With Reckless Driving**\
+`Hours after graduating, the man was still in uniform as a corrections deputy in Thurston County, Wash., when he was spotted speeding into oncoming traffic.`\
+https://www.nytimes.com/2026/12/03/us/washington-correction-deputy-fired-reckless-driving.html
+
 **Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount**\
 `Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.`\
 https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html
