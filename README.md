@@ -1,3 +1,7 @@
+**Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China**\
+`The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
+https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
+
 **Measuring the Death Valley Rain Record Requires a Human With a Ruler**\
 `One of the driest places in North America recorded one of its wettest days ever this week.`\
 https://www.nytimes.com/2026/12/04/weather/death-valley-rain-record.html
@@ -169,10 +173,6 @@ https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testi
 **‘The Headlines’ News Quiz: Dec. 4, 2026**\
 `Following the news? Tracy Mumford has some questions for you.`\
 https://www.nytimes.com/2026/12/04/podcasts/the-headlines/the-headlines-news-quiz-dec-4-2026.html
-
-**Why Factory Farming Still Exists**\
-`“If factory farms were out in Times Square, if they were operating in plain sight, they would not last very long.” On “The Ezra Klein Show,” Lewis Bollard, managing director of the Farm Animal Welfare Fund, explains why secrecy is essential to the factory farming industry’s survival.`\
-https://www.nytimes.com/video/opinion/100000011322263/why-factory-farming-still-exists.html
 
 **U.S. Hiring Stalls**\
 `Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
