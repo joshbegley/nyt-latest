@@ -1,3 +1,7 @@
+**We Outlawed Animal Cruelty. Except Where It’s Most Common.**\
+`Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
+https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html
+
 **Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold**\
 `Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html

@@ -134,7 +134,7 @@ https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html
 `The film was considered a major flop, but Hollywood heavyweights have turned out to support it.`\
 https://www.nytimes.com/2026/12/04/movies/tom-cruise-digger-oscar.html
 
-**How to Help Hundreds of Billions of Animals**\
+**We Outlawed Animal Cruelty. Except Where It’s Most Common.**\
 `Most of us are disturbed by the way factory farms treat livestock. Lewis Bollard at Coefficient Giving explains what we can do about it.`\
 https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html
 
@@ -166,13 +166,13 @@ https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.htm
 `The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.`\
 https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html
 
-**Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?**\
-`An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.`\
-https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html
-
 **Do You Know What a Neocloud Is? Your Retirement Fund Might.**\
 `The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.`\
 https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html
+
+**Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?**\
+`An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.`\
+https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html
 
 **A Really Big Diamond That Dazzles**\
 `A 1,098-carat diamond is on display at Christie’s. It will later be cut into smaller but still very large diamonds, which will be sold at auction.`\

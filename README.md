@@ -1,3 +1,7 @@
+**Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest**\
+`President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.`\
+https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html
+
 **Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold**\
 `Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/well/spinal-stenosis-cerebellar-ataxia-balanc
 **‘P-Valley’ Creator on Making a ‘Masterpiece out of the Mud’**\
 `The groundbreaking drama is back for its final season, the last chapter in “a beautiful love letter” to the Black American South, said the creator, Katori Hall.`\
 https://www.nytimes.com/2026/12/04/arts/television/p-valley-final-season.html
-
-**How Amelia Dimoldenberg Reinvented the Celebrity Interview, and Why She’s Quitting**\
-`The host and creator of the YouTube series that helped redefine the modern celebrity interview talks about ending the show after 12 years.`\
-https://www.nytimes.com/2026/12/04/arts/television/amelia-dimoldenberg-popcast-interview.html
 
