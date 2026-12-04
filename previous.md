@@ -1,3 +1,23 @@
+**The N.F.L.’s Biggest Disasters**\
+`Plus, an M.L.B. lockout explainer.`\
+https://www.nytimes.com/2026/12/04/podcasts/the-nfls-biggest-disasters.html
+
+**Senator Kennedy’s Standoff With Jensen Huang**\
+`Tripp Mickle, a technology reporter for the Times, joined Natalie Kitroeff on “The Daily” to talk about Nvidia C.E.O. Jensen Huang’s Senate testimony, and Senator John Kennedy’s skepticism over Huang’s description of his relationship with a suspected Chinese asset.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011325143/senator-kennedys-standoff-with-jensen-huang.html
+
+**What’s Next for Jensen Huang and Nvidia**\
+`Tripp Mickle, a technology reporter for the Times, is part of the team who broke the investigation into Nvidia and C.E.O. Jensen Huang. He joins “The Daily” host Natalie Kitroeff to explain why the scrutiny surrounding Huang and his company is far from over.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011325106/whats-next-for-jensen-huang-and-nvidia.html
+
+**The Public Interrogation of Jensen Huang**\
+`Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.`\
+https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html
+
+**NYT Strands Hints for December 5, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
+https://www.nytimes.com/2026/12/04/crosswords/strands-sidekick-1007.html
+
 **NYT Connections Answers for December 5, 2026**\
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
 https://www.nytimes.com/2026/12/04/crosswords/connections-companion-1273.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html
 **Word of the Day: revenue**\
 `This word has appeared in 2,558 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/04/learning/word-of-the-day-revenue.html
-
-**How Do You Decide When to Tell Someone a Hard Truth and When to Hold Back?**\
-`Do you ever stop yourself from giving honest advice out of worry for how someone might react? How do you handle receiving difficult feedback yourself?`\
-https://www.nytimes.com/2026/12/04/learning/how-do-you-decide-when-to-tell-someone-a-hard-truth-and-when-to-hold-back.html
-
-**Scientists Revive ‘Lost’ Glass Recipe From China’s Forbidden City**\
-`The fiery-hued material will be on display at the Corning Museum of Glass.`\
-https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html
-
-**Pick Your Favorite French Chateau for Under $600,000**\
-`A four-bedroom castle, a 14th-century fortified house and a seven-bedroom former priory.`\
-https://www.nytimes.com/2026/12/04/realestate/homes-for-sale-france.html
-
-**The Best Mystery Books of 2026**\
-`Our columnist on the books that wowed her this year.`\
-https://www.nytimes.com/2026/12/04/books/review/best-mystery-and-crime-novels-2026.html
-
-**The New York Times News Quiz, December 4, 2026**\
-`Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
-https://www.nytimes.com/quiz/2026/12/04/briefing/weekly-news-quiz.html
 

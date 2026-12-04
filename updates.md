@@ -1,3 +1,23 @@
+**The N.F.L.’s Biggest Disasters**\
+`Plus, an M.L.B. lockout explainer.`\
+https://www.nytimes.com/2026/12/04/podcasts/the-nfls-biggest-disasters.html
+
+**Senator Kennedy’s Standoff With Jensen Huang**\
+`Tripp Mickle, a technology reporter for the Times, joined Natalie Kitroeff on “The Daily” to talk about Nvidia C.E.O. Jensen Huang’s Senate testimony, and Senator John Kennedy’s skepticism over Huang’s description of his relationship with a suspected Chinese asset.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011325143/senator-kennedys-standoff-with-jensen-huang.html
+
+**What’s Next for Jensen Huang and Nvidia**\
+`Tripp Mickle, a technology reporter for the Times, is part of the team who broke the investigation into Nvidia and C.E.O. Jensen Huang. He joins “The Daily” host Natalie Kitroeff to explain why the scrutiny surrounding Huang and his company is far from over.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011325106/whats-next-for-jensen-huang-and-nvidia.html
+
+**The Public Interrogation of Jensen Huang**\
+`Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.`\
+https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html
+
+**NYT Strands Hints for December 5, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
+https://www.nytimes.com/2026/12/04/crosswords/strands-sidekick-1007.html
+
 **NYT Connections Answers for December 5, 2026**\
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 5, 2026.`\
 https://www.nytimes.com/2026/12/04/crosswords/connections-companion-1273.html
