@@ -1,3 +1,7 @@
+**Huang’s Security Clearance Was Revoked After His Resignation From Nvidia**\
+`The detail about Jensen Huang’s security clearance sheds light on his access to government information.`\
+https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html
+
 **Trump Administration Vows to Save John Wayne’s Name in Airport Standoff**\
 `President Trump blasted as “cancel culture” a vote by Orange County leaders to remove the film star’s name from the California airport.`\
 https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowe
 **Flashback: Your Weekly History Quiz, Dec. 5, 2026**\
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html
-
-**Stock Market Today: Stocks Drop on Tech Sector Worries**\
-`The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.`\
-https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html
 
 **Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
 `This is the first time Nvidia acknowledged weak oversight. The highly unusual delay comes as its chief, Jensen Huang, faces tough questions from Congress about the diversion of his company’s technology to China.`\
