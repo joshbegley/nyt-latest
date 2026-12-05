@@ -1,3 +1,7 @@
+**Fort Hood Shooting Survivors and Families of Victims Brace for Execution**\
+`Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for a 2009 mass killing. Some survivors and families of the slain plan to watch, while others just want to move on.`\
+https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html
+
 **Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War**\
 `Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/04/nyregion/ice-detention-center-buffalo-ny.html
 **He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend**\
 `Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.`\
 https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html
-
-**Salmon Numbers Are Rebounding After Klamath Dam Removal Project, Study Shows**\
-`According to a recent study, migrating salmon numbers in the Klamath River system have significantly recovered after the U.S.’s largest dam removal project, surprising researchers. The final portions of the dams were removed in 2024 in part to help expand habitat for the fish.`\
-https://www.nytimes.com/video/climate/100000011288868/klamath-river-dam-removal-salmon.html
 

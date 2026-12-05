@@ -1,4 +1,12 @@
-**Fort Hood Shooting Survivors and Families of Victims Brace for Execution**\
+**Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China**\
+`In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.`\
+https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html
+
+**Chi McBride, a Versatile Actor Across Film and Television, Dies at 65**\
+`McBride had a star turn in “Hawaii Five-0” and appeared in numerous popular TV shows across his decades-long career in Hollywood.`\
+https://www.nytimes.com/2026/12/04/us/chi-mcbride-dead.html
+
+**Fort Hood Attack Survivors and Families of Victims Brace for Killer’s Execution**\
 `Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for a 2009 mass killing. Some survivors and families of the slain plan to watch, while others just want to move on.`\
 https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html
 
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/04/nyregion/rikers-settlement.html
 **Gaia Telescope May Have Found the Debated Planet Proxima c**\
 `In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for Proxima c, the contested world next door.`\
 https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html
-
-**New York Sues ICE to Halt ‘Tent-Like’ Detention Center Near Buffalo**\
-`The lawsuit, filed by Attorney General Letitia James, cites Western New York’s harsh winters and accuses federal officials of withholding information about the facility.`\
-https://www.nytimes.com/2026/12/04/nyregion/ice-detention-center-buffalo-ny.html
-
-**He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend**\
-`Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.`\
-https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html
 
