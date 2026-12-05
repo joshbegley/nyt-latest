@@ -1,3 +1,7 @@
+**U.S. Military Is Investigating Friendly Fire in F-16 Downing**\
+`Investigators are examining several possible causes for the strike in the Strait of Hormuz on Friday, officials said. A leading theory is that another U.S. aircraft was involved.`\
+https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html
+
 **Protesters Call for Change After Latest ICE Shooting in Texas**\
 `An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.`\
 https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/podcasts/100000011323739/jesse-eisenberg-the-debut
 **Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post**\
 `The congresswoman, defying calls for generational change, wants a final opportunity to chair a key House committee.`\
 https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html
-
-**New Caps on Some Private Medicare Plans Shut Out Older Americans**\
-`People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.`\
-https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html
 
