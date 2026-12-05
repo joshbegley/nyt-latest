@@ -1,3 +1,7 @@
+**Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say**\
+`Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.`\
+https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html
+
 **Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz**\
 `The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said.`\
 https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html
@@ -131,7 +135,7 @@ https://www.nytimes.com/2026/12/04/weather/death-valley-rain-record.html
 https://www.nytimes.com/2026/12/04/nyregion/rikers-settlement.html
 
 **Gaia Telescope May Have Found the Debated Planet Proxima c**\
-`In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for the contested world next door Proxima c.`\
+`In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for Proxima c, the contested world next door.`\
 https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html
 
 **New York Sues ICE to Halt ‘Tent-Like’ Detention Center Near Buffalo**\
@@ -183,12 +187,8 @@ https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jens
 https://www.nytimes.com/2026/12/04/style/pride-and-prejudice-netflix-emma-corrin-jack-lowden.html
 
 **Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
-`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay came as the company said it was still investigating its chief, Jensen Huang, whose closed-door House testimony was released and then quickly deleted.`\
+`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay came as the company said it was still investigating its chief, Jensen Huang, whose closed-door House testimony was released and then appeared to be quickly deleted.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
-
-**U.S. Hiring Stalls**\
-`Jobs fell by 6,000 in November and wage growth slowed. Since many workers are leaving the labor force, the unemployment rate ticked down to 4 percent.`\
-https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
 `Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\

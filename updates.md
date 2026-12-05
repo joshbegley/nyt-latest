@@ -1,3 +1,15 @@
+**Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say**\
+`Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.`\
+https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html
+
+**Gaia Telescope May Have Found the Debated Planet Proxima c**\
+`In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for Proxima c, the contested world next door.`\
+https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html
+
+**Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
+`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay came as the company said it was still investigating its chief, Jensen Huang, whose closed-door House testimony was released and then appeared to be quickly deleted.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
 **Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz**\
 `The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said.`\
 https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html
