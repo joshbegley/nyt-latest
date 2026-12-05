@@ -1,3 +1,7 @@
+**U.S. Military Is Investigating Friendly Fire in F-16 Downing**\
+`Investigators are examining several possible causes for the strike in the Strait of Hormuz on Friday, officials said. A leading theory is that another U.S. aircraft was involved.`\
+https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html
+
 **Protesters Call for Change After Latest ICE Shooting in Texas**\
 `An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.`\
 https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html
