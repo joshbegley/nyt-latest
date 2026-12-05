@@ -1,3 +1,7 @@
+**Annual Review**\
+`It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?`\
+https://www.nytimes.com/2026/12/05/briefing/annual-review.html
+
 **My Ailing Mother Is Against Antidepressants. Can We Slip Them to Her Anyway?**\
 `She is very depressed and the medicines could give her some relief in her final days.`\
 https://www.nytimes.com/2026/12/05/magazine/mother-antidepressants-medicine-ethics.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/05/learning/from-the-front-page-prohibition-ends
 **Trump Chooses Michael Waltz to Be White House Press Secretary**\
 `Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html
-
-**Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China**\
-`In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.`\
-https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html
 
