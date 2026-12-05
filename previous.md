@@ -1,3 +1,7 @@
+**Ericka Lomick Barred From Texas House Over Felony Conviction**\
+`The Democrat, Ericka Lomick, won a State House seat despite questions about her eligibility. The Texas secretary of state said she cannot serve.`\
+https://www.nytimes.com/2026/12/04/us/ericka-lomick-texas-house-felony-conviction.html
+
 **Read Jensen Huang’s Closed-Door Testimony to the House**\
 `Read the transcript of Jensen Huang’s closed-door testimony that was released by the House.`\
 https://www.nytimes.com/interactive/2026/12/04/us/04jensen-huang-nvidia-live-transcript.html
@@ -63,7 +67,7 @@ https://www.nytimes.com/2026/12/04/briefing/supreme-court-fort-hood-execution.ht
 https://www.nytimes.com/2026/12/04/weather/colorado-denver-snow-el-nino.html
 
 **ICE Agent Shoots a Man in San Antonio, the Police Say**\
-`The city’s mayor condemned the shooting, saying “Our country deserves better than this.” It was the latest in a series of violent encounters involving federal agents in Texas.`\
+`A witness and the city’s mayor suggested the man, who was in stable condition, was shot in the back while fleeing. It was the latest in a series of violent encounters involving federal agents in Texas.`\
 https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html
 
 **Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang**\
@@ -139,7 +143,7 @@ https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centri
 https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html
 
 **Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan**\
-`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.`\
+`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity to challenge his conviction and death sentence in the federal courts.`\
 https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html
 
 **The Interrogation of Jensen Huang**\
