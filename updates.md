@@ -1,3 +1,7 @@
+**Protesters Call for Change After Latest ICE Shooting in Texas**\
+`An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.`\
+https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html
+
 **ICE Agent Shoots Man in San Antonio, Police Say**\
 `A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting that the man had been shot in the back while fleeing. The man was in stable condition, an official said.`\
 https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
