@@ -1,3 +1,7 @@
+**Man Dies A Week After Subway Attack, Family Says**\
+`The man, Liang Jiecai, 42, had been attacked by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.`\
+https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html
+
 **Justice Dept. Ends Review of Mississippi Sheriff’s Office Accused of Torture**\
 `The civil rights investigation into the department with a self-described Goon Squad of deputies had been one of the few that continued under the Trump administration.`\
 https://www.nytimes.com/2026/12/04/us/justice-dept-ends-review-of-mississippi-sheriffs-office-accused-of-torture.html
