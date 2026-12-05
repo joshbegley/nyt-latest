@@ -1,3 +1,7 @@
+**Justice Dept. Ends Review of Mississippi Sheriff’s Office Accused of Torture**\
+`The civil rights investigation into the department with a self-described Goon Squad of deputies had been one of the few that continued under the Trump administration.`\
+https://www.nytimes.com/2026/12/04/us/justice-dept-ends-review-of-mississippi-sheriffs-office-accused-of-torture.html
+
 **Ericka Lomick Barred From Texas House Over Felony Conviction**\
 `The Democrat, Ericka Lomick, won a State House seat despite questions about her eligibility. The Texas secretary of state said she cannot serve.`\
 https://www.nytimes.com/2026/12/04/us/ericka-lomick-texas-house-felony-conviction.html
