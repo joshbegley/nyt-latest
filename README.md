@@ -1,3 +1,7 @@
+**Some of the Best Audiobooks of the Year**\
+`Lauren Christensen, a New York Times Book Review editor, listened to hundreds of hours of audiobooks to find the best releases suited to the form. Some of the finest this year included authors debuting as narrators and rich ensemble casts.`\
+https://www.nytimes.com/video/books/review/100000011131944/some-of-the-best-audiobooks-of-the-year.html
+
 **Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony**\
 `The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.`\
 https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html
 **Scientists Recreate a Qing Dynasty Glass Recipe**\
 `Scientists at the Corning Museum of Glass have revived a glass recipe from Beijing’s Forbidden City.`\
 https://www.nytimes.com/video/science/earth/100000011325712/qing-dynasty-glass-recipe.html
-
-**Man Pulled From Train Tracks Moments Before Train Hits**\
-`A man in Vietnam who fell off his motorcycle onto train tracks was rescued by a passerby moments before a train hit him. The rescuer later realized he had saved his friend.`\
-https://www.nytimes.com/video/world/asia/100000011326386/vietnam-motorcyclist-train-tracks-friends.html
 
