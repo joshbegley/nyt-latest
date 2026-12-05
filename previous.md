@@ -1,3 +1,19 @@
+**F1: Audi Put Up a Fight, but Knows it Has to Close the Gap**\
+`For the team’s first season it performed respectably, scoring 29 points as a midfield contender`\
+https://www.nytimes.com/2026/12/04/sports/audi-f1-competition-status.html
+
+**Man Charged in Shooting of Indiana Cleaning Woman Pleads Guilty**\
+`The shooting of the woman, an immigrant from Guatemala, could have challenged Indiana’s “stand your ground” laws had the case gone to court.`\
+https://www.nytimes.com/2026/12/04/us/guilty-plea-indiana-cleaning-woman.html
+
+**Is It Wrong to Secretly Record Your Dates?**\
+`The Times’s tech reporter Kashmir Hill spoke on the “Hard Fork” podcast about her subject Kyle, who used A.I. to give feedback on his dates.`\
+https://www.nytimes.com/video/podcasts/100000011327356/is-it-wrong-to-secretly-record-your-dates.html
+
+**Is Everyone Using an A.I. Dating Coach?**\
+`On the “Hard Fork” podcast, the Times’s tech reporter Kashmir Hill described how Kyle, the subject of her story, tried quantifying his dating skills. With the help of Claude, an A.I. chatbot, Kyle scored the performance of his dates in pursuit of improving them.`\
+https://www.nytimes.com/video/podcasts/100000011327353/is-everyone-using-an-ai-dating-coach.html
+
 **Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say**\
 `Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.`\
 https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html
@@ -173,24 +189,4 @@ https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html
 **Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week**\
 `Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.`\
 https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html
-
-**Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
-`A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.`\
-https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
-
-**The Key Moment of Jensen Huang’s Hearing**\
-`Contradicting his earlier assurances, Jensen Huang blamed a complicated supply chain for Nvidia chips being smuggled to China. Cecilia Kang, who reports on technology and regulatory policy, explains why lawmakers questioned that defense.`\
-https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html
-
-**Talking Love, Lust and the Sweaty Filming of the New ‘Pride and Prejudice’**\
-`At a romance bookstore, Lena Dunham joined the cast of Netflix’s new Austen adaptation to celebrate what they hope is a binge-worthy addition to the canon.`\
-https://www.nytimes.com/2026/12/04/style/pride-and-prejudice-netflix-emma-corrin-jack-lowden.html
-
-**Live Updates: House Releases Transcript of Nvidia Chief’s Closed-Door Testimony**\
-`Lawmakers on Friday shared Jensen Huang’s interview with the House Foreign Affairs Committee, which lasted 11 hours. Times reporters are reading through it.`\
-https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
-
-**In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\
-`Jensen Huang, Nvidia’s chief executive, faced intense questioning from senators of both parties over chips being diverted to China and his affair with a woman whom U.S. intelligence identified as a Chinese asset.`\
-https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress
 

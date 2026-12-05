@@ -1,3 +1,19 @@
+**F1: Audi Put Up a Fight, but Knows it Has to Close the Gap**\
+`For the team’s first season it performed respectably, scoring 29 points as a midfield contender`\
+https://www.nytimes.com/2026/12/04/sports/audi-f1-competition-status.html
+
+**Man Charged in Shooting of Indiana Cleaning Woman Pleads Guilty**\
+`The shooting of the woman, an immigrant from Guatemala, could have challenged Indiana’s “stand your ground” laws had the case gone to court.`\
+https://www.nytimes.com/2026/12/04/us/guilty-plea-indiana-cleaning-woman.html
+
+**Is It Wrong to Secretly Record Your Dates?**\
+`The Times’s tech reporter Kashmir Hill spoke on the “Hard Fork” podcast about her subject Kyle, who used A.I. to give feedback on his dates.`\
+https://www.nytimes.com/video/podcasts/100000011327356/is-it-wrong-to-secretly-record-your-dates.html
+
+**Is Everyone Using an A.I. Dating Coach?**\
+`On the “Hard Fork” podcast, the Times’s tech reporter Kashmir Hill described how Kyle, the subject of her story, tried quantifying his dating skills. With the help of Claude, an A.I. chatbot, Kyle scored the performance of his dates in pursuit of improving them.`\
+https://www.nytimes.com/video/podcasts/100000011327353/is-everyone-using-an-ai-dating-coach.html
+
 **Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
 `A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.`\
 https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
