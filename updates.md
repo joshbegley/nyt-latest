@@ -1,3 +1,23 @@
+**Sudan’s War Looms Over the Race to Lead the United Nations**\
+`Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.`\
+https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html
+
+**Quote of the Day: Pets Find Paradise of ‘Catios’ and Puppy Pools**\
+`Quotation of the Day for Saturday, December 5, 2026.`\
+https://www.nytimes.com/2026/12/05/pageoneplus/quote-of-the-day-pets-find-paradise-of-catios-and-puppy-pools.html
+
+**Banished in a Genocide, With Food as One of the Last Links to Home**\
+`For Rohingya living in refugee camps, displacement threatens their culinary traditions. But still they cook.`\
+https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html
+
+**U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous**\
+`Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.`\
+https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html
+
+**From the Front Page: Prohibition Ends on Dec. 5, 1933**\
+`Utah became the 36th state to ratify the 21st Amendment, ending national Prohibition. President Franklin D. Roosevelt formally announced the repeal in a proclamation.`\
+https://www.nytimes.com/2026/12/05/learning/from-the-front-page-prohibition-ends-on-dec-5-1933.html
+
 **Trump Chooses Michael Waltz to Be White House Press Secretary**\
 `Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html

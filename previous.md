@@ -1,3 +1,23 @@
+**Sudan’s War Looms Over the Race to Lead the United Nations**\
+`Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.`\
+https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html
+
+**Quote of the Day: Pets Find Paradise of ‘Catios’ and Puppy Pools**\
+`Quotation of the Day for Saturday, December 5, 2026.`\
+https://www.nytimes.com/2026/12/05/pageoneplus/quote-of-the-day-pets-find-paradise-of-catios-and-puppy-pools.html
+
+**Banished in a Genocide, With Food as One of the Last Links to Home**\
+`For Rohingya living in refugee camps, displacement threatens their culinary traditions. But still they cook.`\
+https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html
+
+**U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous**\
+`Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.`\
+https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html
+
+**From the Front Page: Prohibition Ends on Dec. 5, 1933**\
+`Utah became the 36th state to ratify the 21st Amendment, ending national Prohibition. President Franklin D. Roosevelt formally announced the repeal in a proclamation.`\
+https://www.nytimes.com/2026/12/05/learning/from-the-front-page-prohibition-ends-on-dec-5-1933.html
+
 **Trump Chooses Michael Waltz to Be White House Press Secretary**\
 `Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.`\
 https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html
@@ -173,24 +193,4 @@ https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.htm
 **Democrats Keep Schumer and Jeffries, Showing the Clout of the Center**\
 `The overwhelming victories by the two established leaders demonstrated that while the party’s loudest voices are on the far left, its base of power in Congress remains in the middle.`\
 https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html
-
-**Elon Musk and Other Tech Leaders Defend Jensen Huang After Senate Hearing**\
-`Tech leaders who called the Nvidia chief irreplaceable last month said little about what he admitted under oath and instead took aim at lawmakers.`\
-https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html
-
-**Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan**\
-`Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity to challenge his conviction and death sentence in the federal courts.`\
-https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html
-
-**The Interrogation of Jensen Huang**\
-`Readers react to the dramatic congressional testimony by the Nvidia chief executive. Also: A time for A.I. pacts.`\
-https://www.nytimes.com/2026/12/04/opinion/jensen-huang-nvidia.html
-
-**Measuring the Death Valley Rain Record Requires a Human With a Ruler**\
-`One of the driest places in North America recorded one of its wettest days ever this week.`\
-https://www.nytimes.com/2026/12/04/weather/death-valley-rain-record.html
-
-**New York City to Pay $4.5 Million to Woman Arrested in Husband’s Death**\
-`The nurse was detained for seven months at Rikers Island in connection with the man’s death from a stab wound. The charges were later dismissed.`\
-https://www.nytimes.com/2026/12/04/nyregion/rikers-settlement.html
 
