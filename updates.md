@@ -1,3 +1,11 @@
+**He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame**\
+`A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.`\
+https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html
+
+**Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad**\
+`Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.`\
+https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html
+
 **After Months of Delay, Smithsonian Submits Board Replacements to Congress**\
 `The board governing the Smithsonian Institution has had several vacancies since the spring, but the incoming Democratic Congress seems to have shifted the landscape.`\
 https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html
