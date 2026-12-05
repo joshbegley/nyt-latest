@@ -1,3 +1,7 @@
+**A Drug Conviction Haunted Billie Holiday. Trump Just Erased It.**\
+`The jazz singer was at the peak of her career when federal agents found heroin in her hotel room in 1947. “It looks like I’m finished,” she said.`\
+https://www.nytimes.com/2026/12/04/arts/music/trump-billie-holiday-pardon.html
+
 **Man Dies A Week After Subway Attack, Family Says**\
 `The man, Liang Jiecai, 42, had been attacked by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.`\
 https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html
