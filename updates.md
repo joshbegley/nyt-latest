@@ -1,3 +1,7 @@
+**Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions**\
+`A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.`\
+https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html
+
 **Live Updates: House Releases Transcript of Nvidia Chief’s Closed-Door Testimony**\
 `Lawmakers on Friday shared Jensen Huang’s interview with the House Foreign Affairs Committee, which lasted 11 hours. Times reporters are reading through it.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
