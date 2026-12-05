@@ -1,3 +1,7 @@
+**Fort Hood Shooter Is Executed by Firing Squad**\
+`Nidal Malik Hasan, a former Army major, was executed by a firing squad on Saturday at Fort Hood, the same Texas military base where he killed 13 people and injured 32 others in 2009.`\
+https://www.nytimes.com/video/us/100000011327722/execution-nidal-hasan-fort-hood.html
+
 **ICE Agent Shoots Man in San Antonio, the Police Say**\
 `A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting he was shot in the back while fleeing. The man was in stable condition, an official said.`\
 https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/pageoneplus/corrections-dec-5-2026.html
 **Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’**\
 `Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online.`\
 https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html
-
-**My Co-op Leaves Mail on My Doormat. How Can I Protect My Privacy?**\
-`If you can’t convince the building to switch to individual mailboxes, a post office box may be the next best solution.`\
-https://www.nytimes.com/2026/12/05/realestate/co-op-mail-hand-delivery-privacy-concerns.html
 
