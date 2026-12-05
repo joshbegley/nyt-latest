@@ -1,3 +1,7 @@
+**Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing**\
+`In a sentencing filing, Luigi Mangione’s lawyers said he was driven to kill a UnitedHealthcare chief executive after crippling pain and his struggles with navigating the health care system.`\
+https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html
+
 **Mangione Asks for 25-Year Sentence and Says He Is ‘Not a Hero’**\
 `In a sentencing filing, Luigi Mangione’s lawyers said he was driven to kill a UnitedHealthcare chief executive after crippling pain and his struggles with navigating the health care system.`\
 https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html
