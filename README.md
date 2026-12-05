@@ -1,3 +1,7 @@
+**Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War**\
+`Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html
+
 **‘Wow. Just Wow.’**\
 `Katie Hoody’s run of brilliant themeless puzzles keeps on keeping on.`\
 https://www.nytimes.com/2026/12/04/crosswords/daily-puzzle-2026-12-05.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-
 **Salmon Numbers Are Rebounding After Klamath Dam Removal Project, Study Shows**\
 `According to a recent study, migrating salmon numbers in the Klamath River system have significantly recovered after the U.S.’s largest dam removal project, surprising researchers. The final portions of the dams were removed in 2024 in part to help expand habitat for the fish.`\
 https://www.nytimes.com/video/climate/100000011288868/klamath-river-dam-removal-salmon.html
-
-**John Bolton Is Sentenced to 6 Months for Mishandling Classified Information**\
-`The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.`\
-https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html
 
