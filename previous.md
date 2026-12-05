@@ -1,3 +1,7 @@
+**M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.**\
+`Team owners have different incentives.`\
+https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html
+
 **The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.**\
 `A White House that will sabotage a government abroad may well subvert democracy at home.`\
 https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/05/travel/montserrat-caribbean.html
 **The Best Audiobooks of 2026**\
 `Author-narrated memoirs, ensemble-cast productions, dizzying adventures into a sci-fi universe and a true-crime underworld: This year’s standout listening is transporting in more ways than one.`\
 https://www.nytimes.com/2026/12/05/books/review/best-audiobooks-2026.html
-
-**Some of the Best Audiobooks of the Year**\
-`Lauren Christensen, a New York Times Book Review editor, listened to hundreds of hours of audiobooks to find the best releases suited to the form. Some of the finest this year included authors debuting as narrators and rich ensemble casts.`\
-https://www.nytimes.com/video/books/review/100000011131944/some-of-the-best-audiobooks-of-the-year.html
 

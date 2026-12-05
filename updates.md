@@ -1,3 +1,7 @@
+**M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.**\
+`Team owners have different incentives.`\
+https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html
+
 **The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.**\
 `A White House that will sabotage a government abroad may well subvert democracy at home.`\
 https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html
