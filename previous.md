@@ -99,7 +99,7 @@ https://www.nytimes.com/video/podcasts/100000011327356/is-it-wrong-to-secretly-r
 https://www.nytimes.com/video/podcasts/100000011327353/is-everyone-using-an-ai-dating-coach.html
 
 **Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say**\
-`Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.`\
+`Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.`\
 https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html
 
 **Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz**\

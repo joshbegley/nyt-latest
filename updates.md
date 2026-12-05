@@ -1,3 +1,7 @@
+**Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say**\
+`Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.`\
+https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html
+
 **Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony**\
 `The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.`\
 https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html
