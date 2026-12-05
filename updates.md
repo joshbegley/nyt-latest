@@ -1,3 +1,23 @@
+**My Ailing Mother Is Against Antidepressants. Can We Slip Them to Her Anyway?**\
+`She is very depressed and the medicines could give her some relief in her final days.`\
+https://www.nytimes.com/2026/12/05/magazine/mother-antidepressants-medicine-ethics.html
+
+**Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs**\
+`Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.`\
+https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html
+
+**NYT Connections Answers for December 6, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/05/crosswords/connections-companion-1274.html
+
+**Today’s Wordle HInts for December 6, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/05/crosswords/wordle-review-1996.html
+
+**NYT Strands Hints for December 6, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/05/crosswords/strands-sidekick-1008.html
+
 **Jesse Eisenberg Is Trying to Be Good, but Fame Keeps Getting in the Way**\
 `The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.`\
 https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html

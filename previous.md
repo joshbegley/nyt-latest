@@ -1,3 +1,23 @@
+**My Ailing Mother Is Against Antidepressants. Can We Slip Them to Her Anyway?**\
+`She is very depressed and the medicines could give her some relief in her final days.`\
+https://www.nytimes.com/2026/12/05/magazine/mother-antidepressants-medicine-ethics.html
+
+**Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs**\
+`Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.`\
+https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html
+
+**NYT Connections Answers for December 6, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/05/crosswords/connections-companion-1274.html
+
+**Today’s Wordle HInts for December 6, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/05/crosswords/wordle-review-1996.html
+
+**NYT Strands Hints for December 6, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/05/crosswords/strands-sidekick-1008.html
+
 **Jesse Eisenberg Is Trying to Be Good, but Fame Keeps Getting in the Way**\
 `The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.`\
 https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-p
 **Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China**\
 `In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.`\
 https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html
-
-**Chi McBride, a Versatile Actor Across Film and Television, Dies at 65**\
-`McBride had a star turn in “Hawaii Five-0” and appeared in numerous popular TV shows across his decades-long career in Hollywood.`\
-https://www.nytimes.com/2026/12/04/us/chi-mcbride-dead.html
-
-**Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families**\
-`Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for the 2009 mass shooting. Some survivors and families of the slain plan to watch, while others just want to move on.`\
-https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html
-
-**Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War**\
-`Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”`\
-https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html
-
-**‘Wow. Just Wow.’**\
-`Katie Hoody’s run of brilliant themeless puzzles keeps on keeping on.`\
-https://www.nytimes.com/2026/12/04/crosswords/daily-puzzle-2026-12-05.html
-
-**A Drug Conviction Haunted Billie Holiday. Trump Just Erased It.**\
-`The jazz singer was at the peak of her career when federal agents found heroin in her hotel room in 1947. “It looks like I’m finished,” she said.`\
-https://www.nytimes.com/2026/12/04/arts/music/trump-billie-holiday-pardon.html
 
