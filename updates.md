@@ -1,3 +1,7 @@
+**After Months of Delay, Smithsonian Submits Board Replacements to Congress**\
+`The White House could reject the slate of candidates, though the incoming Democratic Congress appears to have shifted the political landscape.`\
+https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html
+
 **Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad**\
 `A firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.`\
 https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html

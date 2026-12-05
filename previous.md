@@ -1,3 +1,7 @@
+**After Months of Delay, Smithsonian Submits Board Replacements to Congress**\
+`The White House could reject the slate of candidates, though the incoming Democratic Congress appears to have shifted the political landscape.`\
+https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html
+
 **A Danish Feast With Christmas Ornaments and Handmade Brooms**\
 `Outside of Copenhagen, three design aficionados hosted a preview of a holiday market showcasing Japanese arts and crafts.`\
 https://www.nytimes.com/2026/12/05/t-magazine/danish-feast-japanese-christmas-market.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html
 **The Americans Who Are Giving Up on Polarized Politics**\
 `A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.`\
 https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html
-
-**Book Review: ‘Notorious,’ by Hayley Nolan**\
-`In “Notorious,” Hayley Nolan tells the story of an unlikely disrupter and the fall of Anne Boleyn.`\
-https://www.nytimes.com/2026/12/05/books/review/notorious-anne-boleyn-and-the-great-tudor-hoax-hayley-nolan.html
 
