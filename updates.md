@@ -1,3 +1,7 @@
+**ICE Agent Shoots Man in San Antonio, Police Say**\
+`A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting that the man had been shot in the back while fleeing. The man was in stable condition, an official said.`\
+https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
+
 **The Political Weight of Being Mayor Mamdani: Some People Notice Everything**\
 `A recreational sports injury. A mustache. A change in his physique. Zohran Mamdani, New York City’s youthful mayor, dabbles in the rites of early middle age.`\
 https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html
