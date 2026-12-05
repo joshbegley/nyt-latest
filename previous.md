@@ -1,3 +1,7 @@
+**Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival**\
+`Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.`\
+https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html
+
 **Trump Appoints Michael Waltz as White House Press Secretary**\
 `President Trump announced on Friday that Michael Waltz, the U.S. ambassador to the United Nations and the president’s former national security adviser, would be the next White House press secretary.`\
 https://www.nytimes.com/video/us/politics/100000011327565/trump-michael-waltz-press-secretary.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/05/movies/milo-ventimiglia-a-dogs-perfect-christ
 **Trump Golf Course Case Takes Toxic Turn in Judge Reyes’s Inbox**\
 `What began as a dispute over a D.C. golf course has become a magnet for bitter and belligerent letters to the judge handling it.`\
 https://www.nytimes.com/2026/12/05/us/politics/judge-reyes-threats-golf-course-trump.html
-
-**How a Wedding Coordinator Can Take the Stress Out of a D.I.Y. Wedding**\
-`More couples are taking the creative reins for their weddings, but turning to coordinators to handle the less glamorous tasks.`\
-https://www.nytimes.com/2026/12/05/style/diy-wedding-coordinators.html
 

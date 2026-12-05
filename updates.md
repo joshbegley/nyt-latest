@@ -1,3 +1,7 @@
+**Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival**\
+`Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.`\
+https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html
+
 **Trump Appoints Michael Waltz as White House Press Secretary**\
 `President Trump announced on Friday that Michael Waltz, the U.S. ambassador to the United Nations and the president’s former national security adviser, would be the next White House press secretary.`\
 https://www.nytimes.com/video/us/politics/100000011327565/trump-michael-waltz-press-secretary.html
