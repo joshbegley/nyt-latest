@@ -1,3 +1,7 @@
+**Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War**\
+`Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html
+
 **‘Wow. Just Wow.’**\
 `Katie Hoody’s run of brilliant themeless puzzles keeps on keeping on.`\
 https://www.nytimes.com/2026/12/04/crosswords/daily-puzzle-2026-12-05.html
