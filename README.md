@@ -1,3 +1,7 @@
+**Trump Appoints Michael Waltz as White House Press Secretary**\
+`President Trump announced on Friday that Michael Waltz, the U.S. ambassador to the United Nations and the president’s former national security adviser, would be the next White House press secretary.`\
+https://www.nytimes.com/video/us/politics/100000011327565/trump-michael-waltz-press-secretary.html
+
 **Skydance Has a New Co-C.E.O. Some Call Him the Terminator.**\
 `When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.`\
 https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/05/us/politics/judge-reyes-threats-golf-course-t
 **How a Wedding Coordinator Can Take the Stress Out of a D.I.Y. Wedding**\
 `More couples are taking the creative reins for their weddings, but turning to coordinators to handle the less glamorous tasks.`\
 https://www.nytimes.com/2026/12/05/style/diy-wedding-coordinators.html
-
-**Montserrat, the Caribbean Island Where Paradise Grows From the Ashes**\
-`A volcanic eruption has made two-thirds of the Caribbean island uninhabitable. With a diminished population and no flashy development, its beauty endures.`\
-https://www.nytimes.com/2026/12/05/travel/montserrat-caribbean.html
 
