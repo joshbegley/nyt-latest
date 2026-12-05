@@ -1,3 +1,7 @@
+**Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook**\
+`Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.`\
+https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html
+
 **He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame**\
 `A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.`\
 https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html

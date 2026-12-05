@@ -119,7 +119,7 @@ https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
 https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
 
 **Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook**\
-`Legacy environmental organizations lobbied furiously against a bipartisan law to fast-track energy projects, only to see longtime allies fall away.`\
+`Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.`\
 https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html
 
 **Fact-Checking Trump’s Statements on A.I.**\
