@@ -1,3 +1,7 @@
+**ICE Agent Shoots Man in San Antonio, the Police Say**\
+`A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting he was shot in the back while fleeing. The man was in stable condition, an official said.`\
+https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
+
 **He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame**\
 `A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.`\
 https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html
 **My Co-op Leaves Mail on My Doormat. How Can I Protect My Privacy?**\
 `If you can’t convince the building to switch to individual mailboxes, a post office box may be the next best solution.`\
 https://www.nytimes.com/2026/12/05/realestate/co-op-mail-hand-delivery-privacy-concerns.html
-
-**Maira Kalman Brings High Art to the Gift Shop**\
-`The artist’s pop-up shop at the Shaker Outpost in upstate New York gels with the lived-in whimsy of her new paintings, books and films.`\
-https://www.nytimes.com/2026/12/05/arts/maira-kalman-brings-high-art-to-the-general-store.html
 

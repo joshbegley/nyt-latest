@@ -1,3 +1,7 @@
+**ICE Agent Shoots Man in San Antonio, the Police Say**\
+`A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting he was shot in the back while fleeing. The man was in stable condition, an official said.`\
+https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
+
 **Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook**\
 `Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.`\
 https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html
