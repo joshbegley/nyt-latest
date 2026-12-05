@@ -10,8 +10,8 @@ https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealth
 `Nidal Malik Hasan, a former Army major, was executed by a firing squad on Saturday at Fort Hood, the same Texas military base where he killed 13 people and injured 32 others in 2009.`\
 https://www.nytimes.com/video/us/100000011327722/execution-nidal-hasan-fort-hood.html
 
-**ICE Agent Shoots Man in San Antonio, the Police Say**\
-`A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting he was shot in the back while fleeing. The man was in stable condition, an official said.`\
+**ICE Agent Shoots Man in San Antonio, Police Say**\
+`A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting that the man had been shot in the back while fleeing. The man was in stable condition, an official said.`\
 https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
 
 **He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame**\
