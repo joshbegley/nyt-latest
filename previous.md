@@ -107,7 +107,7 @@ https://www.nytimes.com/2026/12/05/crosswords/strands-sidekick-1008.html
 https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
 
 **Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad**\
-`A firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.`\
+`The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.`\
 https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
 
 **Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook**\
@@ -190,7 +190,7 @@ https://www.nytimes.com/2026/12/05/arts/maira-kalman-brings-high-art-to-the-gene
 `An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.`\
 https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html
 
-**He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.**\
-`Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.`\
-https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html
+**The Americans Who Are Giving Up on Polarized Politics**\
+`A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.`\
+https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html
 

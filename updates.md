@@ -1,3 +1,11 @@
+**Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad**\
+`The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.`\
+https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
+
+**The Americans Who Are Giving Up on Polarized Politics**\
+`A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.`\
+https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html
+
 **How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing**\
 `Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.`\
 https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html
