@@ -1,3 +1,15 @@
+**A New York City Artist Who Has Outlived His Critics**\
+`Peter Passuntino, at 90, is still painting after more than half a century of ups and downs in Manhattan’s art world.`\
+https://www.nytimes.com/2026/12/05/nyregion/nyc-artist-painter-manhattan.html
+
+**How an ‘Insecure’ and ‘Snowfall’ Actress Is Making Brooklyn Her Home**\
+`Gail Bean is often flying from coast to coast for work, but she has one constant: channeling her inner Serena Williams on the court.`\
+https://www.nytimes.com/interactive/2026/12/05/nyregion/routine-gail-bean.html
+
+**NYT Spelling Bee Answers for December 5, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/05/crosswords/spelling-bee-forum.html
+
 **Sympathy and Indignation in China After Huang’s Grilling in Congress**\
 `Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.`\
 https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html
