@@ -1,3 +1,7 @@
+**Trump Appoints Michael Waltz as White House Press Secretary**\
+`President Trump announced on Friday that Michael Waltz, the U.S. ambassador to the United Nations and the president’s former national security adviser, would be the next White House press secretary.`\
+https://www.nytimes.com/video/us/politics/100000011327565/trump-michael-waltz-press-secretary.html
+
 **Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.**\
 `The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.`\
 https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
