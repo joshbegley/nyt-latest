@@ -1,3 +1,7 @@
+**Sympathy and Indignation in China After Huang’s Grilling in Congress**\
+`Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.`\
+https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html
+
 **Sudan’s War Looms Over the Race to Lead the United Nations**\
 `Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.`\
 https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html
