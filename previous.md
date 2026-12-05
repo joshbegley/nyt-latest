@@ -1,3 +1,7 @@
+**A Danish Feast With Christmas Ornaments and Handmade Brooms**\
+`Outside of Copenhagen, three design aficionados hosted a preview of a holiday market showcasing Japanese arts and crafts.`\
+https://www.nytimes.com/2026/12/05/t-magazine/danish-feast-japanese-christmas-market.html
+
 **Jim Crow’s Favorite Rule**\
 `Does the filibuster really protect vulnerable minorities?`\
 https://www.nytimes.com/2026/12/05/opinion/filibuster-senate-majority-minority.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/05/books/review/notorious-anne-boleyn-and-the-gr
 **Why Is Telehealth Still in Limbo?**\
 `Federal policies on virtual medical care aren’t permanent, which can leave some users in the lurch.`\
 https://www.nytimes.com/2026/12/05/well/telehealth-state-laws.html
-
-**In Paris, a Home That Doubles as a Shrine to Donald Judd**\
-`In the jewelry designer Gaia Repossi’s 17th-century apartment, the Minimalist artist’s spirit is alive and well.`\
-https://www.nytimes.com/2026/12/05/t-magazine/gaia-repossi-paris-home.html
 

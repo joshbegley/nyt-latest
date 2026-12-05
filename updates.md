@@ -1,3 +1,7 @@
+**A Danish Feast With Christmas Ornaments and Handmade Brooms**\
+`Outside of Copenhagen, three design aficionados hosted a preview of a holiday market showcasing Japanese arts and crafts.`\
+https://www.nytimes.com/2026/12/05/t-magazine/danish-feast-japanese-christmas-market.html
+
 **Military’s Firing Squad Follows a Contentious Period of Executions in U.S.**\
 `The botched execution of Christa Pike has renewed the focus on capital punishment across the country.`\
 https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html
