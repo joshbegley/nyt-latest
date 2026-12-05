@@ -1,3 +1,7 @@
+**Nvidia Lays Out Internal Failures in Communications and Controls**\
+`In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.`\
+https://www.nytimes.com/2026/12/04/technology/nvidia-lays-out-internal-failures-in-communications-and-controls.html
+
 **Small Plane Drops Revolutionary Pamphlets Over Havana**\
 `A pilot dropped leaflets over the Cuban capital on Friday, calling for the overthrow of the island’s government as part of what he called “Operation Meat Stick.” The papers mention future plans for dropping beef jerky and other items to aid Cubans during the humanitarian crisis.`\
 https://www.nytimes.com/video/world/americas/100000011326960/cuba-plane-operation-meat-stick.html

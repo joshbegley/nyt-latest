@@ -1,3 +1,7 @@
+**Nvidia Lays Out Internal Failures in Communications and Controls**\
+`In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.`\
+https://www.nytimes.com/2026/12/04/technology/nvidia-lays-out-internal-failures-in-communications-and-controls.html
+
 **Small Plane Drops Revolutionary Pamphlets Over Havana**\
 `A pilot dropped leaflets over the Cuban capital on Friday, calling for the overthrow of the island’s government as part of what he called “Operation Meat Stick.” The papers mention future plans for dropping beef jerky and other items to aid Cubans during the humanitarian crisis.`\
 https://www.nytimes.com/video/world/americas/100000011326960/cuba-plane-operation-meat-stick.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/04/style/pride-and-prejudice-netflix-emma-corrin
 **Israel Says It Killed Armed Militants in Southern Syria**\
 `The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.`\
 https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html
-
-**How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety**\
-`The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.`\
-https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html
 
 **Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
 `This is the first time Nvidia acknowledged weak oversight. The highly unusual delay came as the company said it was still investigating its chief, Jensen Huang, who has faced tough questions from Congress about the diversion of his company’s technology to China.`\
