@@ -1,3 +1,7 @@
+**Military’s Firing Squad Follows a Contentious Period of Executions in U.S.**\
+`The botched execution of Christa Pike has renewed the focus on capital punishment across the country.`\
+https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html
+
 **Jim Crow’s Favorite Rule**\
 `Does the filibuster really protect vulnerable minorities?`\
 https://www.nytimes.com/2026/12/05/opinion/filibuster-senate-majority-minority.html
