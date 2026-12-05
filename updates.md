@@ -1,3 +1,7 @@
+**Susan Russo, Who Challenged Her Firing Over the Pledge of Allegiance, Has Died**\
+`She was dismissed from her job as an art teacher in 1970 then successfully sued her school district for violating her First Amendment rights.`\
+https://www.nytimes.com/2026/12/05/us/susan-russo-dead.html
+
 **U.S. Military Is Investigating Friendly Fire in F-16 Downing**\
 `Investigators are examining several possible causes for the strike in the Strait of Hormuz on Friday, officials said. A leading theory is that another U.S. aircraft was involved.`\
 https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html
