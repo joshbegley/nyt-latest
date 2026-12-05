@@ -6,8 +6,8 @@ https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.ht
 `McBride had a star turn in “Hawaii Five-0” and appeared in numerous popular TV shows across his decades-long career in Hollywood.`\
 https://www.nytimes.com/2026/12/04/us/chi-mcbride-dead.html
 
-**Fort Hood Attack Survivors and Families of Victims Brace for Killer’s Execution**\
-`Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for a 2009 mass killing. Some survivors and families of the slain plan to watch, while others just want to move on.`\
+**Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families**\
+`Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for the 2009 mass shooting. Some survivors and families of the slain plan to watch, while others just want to move on.`\
 https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html
 
 **Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War**\
