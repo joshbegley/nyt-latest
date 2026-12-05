@@ -1,3 +1,11 @@
+**Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says**\
+`“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.`\
+https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html
+
+**Did Jensen Huang Help Washington Find Its Backbone?**\
+`This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
+https://www.nytimes.com/video/opinion/100000011324010/did-jensen-huang-help-washington-find-its-backbone.html
+
 **Annual Review**\
 `It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?`\
 https://www.nytimes.com/2026/12/05/briefing/annual-review.html

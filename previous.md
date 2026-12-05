@@ -1,3 +1,11 @@
+**Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says**\
+`“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.`\
+https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html
+
+**Did Jensen Huang Help Washington Find Its Backbone?**\
+`This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
+https://www.nytimes.com/video/opinion/100000011324010/did-jensen-huang-help-washington-find-its-backbone.html
+
 **Annual Review**\
 `It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?`\
 https://www.nytimes.com/2026/12/05/briefing/annual-review.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.htm
 **U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous**\
 `Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.`\
 https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html
-
-**From the Front Page: Prohibition Ends on Dec. 5, 1933**\
-`Utah became the 36th state to ratify the 21st Amendment, ending national Prohibition. President Franklin D. Roosevelt formally announced the repeal in a proclamation.`\
-https://www.nytimes.com/2026/12/05/learning/from-the-front-page-prohibition-ends-on-dec-5-1933.html
-
-**Trump Chooses Michael Waltz to Be White House Press Secretary**\
-`Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.`\
-https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html
 
