@@ -1,3 +1,15 @@
+**A New York City Artist Who Has Outlived His Critics**\
+`Peter Passuntino, at 90, is still painting after more than half a century of ups and downs in Manhattan’s art world.`\
+https://www.nytimes.com/2026/12/05/nyregion/nyc-artist-painter-manhattan.html
+
+**How an ‘Insecure’ and ‘Snowfall’ Actress Is Making Brooklyn Her Home**\
+`Gail Bean is often flying from coast to coast for work, but she has one constant: channeling her inner Serena Williams on the court.`\
+https://www.nytimes.com/interactive/2026/12/05/nyregion/routine-gail-bean.html
+
+**NYT Spelling Bee Answers for December 5, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/05/crosswords/spelling-bee-forum.html
+
 **Sympathy and Indignation in China After Huang’s Grilling in Congress**\
 `Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.`\
 https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html
@@ -181,16 +193,4 @@ https://www.nytimes.com/video/science/earth/100000011325712/qing-dynasty-glass-r
 **Man Pulled From Train Tracks Moments Before Train Hits**\
 `A man in Vietnam who fell off his motorcycle onto train tracks was rescued by a passerby moments before a train hit him. The rescuer later realized he had saved his friend.`\
 https://www.nytimes.com/video/world/asia/100000011326386/vietnam-motorcyclist-train-tracks-friends.html
-
-**The A.I. Debt Pile, Explained**\
-`The A.I. boom is running on debt. And some of the money funding this boom comes from pension funds and insurers — meaning that everyday Americans are exposed to the risks. In this video, the economist Natasha Sarin explains who is financing these data centers, why the risks are growing and whether there’s still time to correct course.`\
-https://www.nytimes.com/video/opinion/100000011326355/the-ai-debt-pile-explained.html
-
-**Did Hosting ‘Chicken Shop Date’ Make Finding Love Even Harder?**\
-`On “Popcast,” Amelia Dimoldenberg talks about navigating dating while working on her YouTube show, “Chicken Shop Date” — and why, with the show ending, she’s ready to find real love.`\
-https://www.nytimes.com/video/podcasts/100000011316614/did-hosting-chicken-shop-date-make-finding-love-even-harder.html
-
-**Jensen Huang’s Testimony Reveals Blind Spot on China**\
-`The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
-https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
 
