@@ -1,3 +1,7 @@
+**Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families**\
+`Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for the 2009 mass shooting. Some survivors and families of the slain plan to watch, while others just want to move on.`\
+https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html
+
 **Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China**\
 `In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.`\
 https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html
