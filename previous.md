@@ -1,3 +1,7 @@
+**The Political Weight of Being Mayor Mamdani: Some People Notice Everything**\
+`A recreational sports injury. A mustache. A change in his physique. Zohran Mamdani, New York City’s youthful mayor, dabbles in the rites of early middle age.`\
+https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html
+
 **Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing**\
 `In a sentencing filing, Luigi Mangione’s lawyers said he was driven to kill a UnitedHealthcare chief executive after crippling pain and his struggles with navigating the health care system.`\
 https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.h
 **G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum**\
 `The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.`\
 https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html
-
-**Corrections: Dec. 5, 2026**\
-`Corrections that appeared in print on Saturday, Dec. 5, 2026.`\
-https://www.nytimes.com/2026/12/05/pageoneplus/corrections-dec-5-2026.html
 

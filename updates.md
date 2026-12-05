@@ -1,3 +1,7 @@
+**The Political Weight of Being Mayor Mamdani: Some People Notice Everything**\
+`A recreational sports injury. A mustache. A change in his physique. Zohran Mamdani, New York City’s youthful mayor, dabbles in the rites of early middle age.`\
+https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html
+
 **Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing**\
 `In a sentencing filing, Luigi Mangione’s lawyers said he was driven to kill a UnitedHealthcare chief executive after crippling pain and his struggles with navigating the health care system.`\
 https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html
