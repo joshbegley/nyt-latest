@@ -107,7 +107,7 @@ https://www.nytimes.com/2026/12/05/crosswords/strands-sidekick-1008.html
 https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
 
 **Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad**\
-`A firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.`\
+`The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.`\
 https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
 
 **Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook**\
