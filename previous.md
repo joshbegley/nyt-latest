@@ -186,8 +186,8 @@ https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jens
 `At a romance bookstore, Lena Dunham joined the cast of Netflix’s new Austen adaptation to celebrate what they hope is a binge-worthy addition to the canon.`\
 https://www.nytimes.com/2026/12/04/style/pride-and-prejudice-netflix-emma-corrin-jack-lowden.html
 
-**Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
-`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay came as the company said it was still investigating its chief, Jensen Huang, whose closed-door House testimony was released and then appeared to be quickly deleted.`\
+**Live Updates: House Releases Transcript of Nvidia Chief’s Closed-Door Testimony**\
+`Lawmakers on Friday shared Jensen Huang’s interview with the House Foreign Affairs Committee, which lasted 11 hours. Times reporters are reading through it.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats**\

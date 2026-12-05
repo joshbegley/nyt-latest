@@ -1,3 +1,7 @@
+**Live Updates: House Releases Transcript of Nvidia Chief’s Closed-Door Testimony**\
+`Lawmakers on Friday shared Jensen Huang’s interview with the House Foreign Affairs Committee, which lasted 11 hours. Times reporters are reading through it.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
 **Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say**\
 `Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.`\
 https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html
