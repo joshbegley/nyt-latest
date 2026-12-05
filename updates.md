@@ -1,3 +1,7 @@
+**Army Set to Execute Nidal Hasan by Firing Squad**\
+`The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.`\
+https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
+
 **ICE Agent Shoots Man in San Antonio, the Police Say**\
 `A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting he was shot in the back while fleeing. The man was in stable condition, an official said.`\
 https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
