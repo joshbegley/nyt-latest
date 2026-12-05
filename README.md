@@ -1,3 +1,7 @@
+**Protesters Call for Change After Latest ICE Shooting in Texas**\
+`An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.`\
+https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html
+
 **The Political Weight of Being Mayor Mamdani: Some People Notice Everything**\
 `A recreational sports injury. A mustache. A change in his physique. Zohran Mamdani, New York City’s youthful mayor, dabbles in the rites of early middle age.`\
 https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representa
 **New Caps on Some Private Medicare Plans Shut Out Older Americans**\
 `People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.`\
 https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html
-
-**G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum**\
-`The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.`\
-https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html
 
