@@ -1,3 +1,7 @@
+**Skydance Has a New Co-C.E.O. Some Call Him the Terminator.**\
+`When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.`\
+https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html
+
 **Jensen Huang Is Republicans’ Get-Out-of-Trump-Free Card**\
 `This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
 https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html
