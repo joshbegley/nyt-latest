@@ -1,3 +1,7 @@
+**Annual Review**\
+`It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?`\
+https://www.nytimes.com/2026/12/05/briefing/annual-review.html
+
 **My Ailing Mother Is Against Antidepressants. Can We Slip Them to Her Anyway?**\
 `She is very depressed and the medicines could give her some relief in her final days.`\
 https://www.nytimes.com/2026/12/05/magazine/mother-antidepressants-medicine-ethics.html
