@@ -190,7 +190,7 @@ https://www.nytimes.com/2026/12/05/arts/maira-kalman-brings-high-art-to-the-gene
 `An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.`\
 https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html
 
-**He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.**\
-`Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.`\
-https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html
+**The Americans Who Are Giving Up on Polarized Politics**\
+`A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.`\
+https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html
 
