@@ -1,3 +1,39 @@
+**The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.**\
+`A White House that will sabotage a government abroad may well subvert democracy at home.`\
+https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html
+
+**Did Jensen Huang Help Washington Find Its Backbone?**\
+`This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
+https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html
+
+**Jensen Huang, a Weakened Trump and a Suspect Industry**\
+`Jensen Huang, the chief executive of Nvidia, sat through a bipartisan grilling from senators this week. On “The Opinions,” the columnist Carlos Lozada argues that the scandal presents Republicans with a convenient moment to rediscover their oversight powers. “Republicans are looking for a way to distance themselves from Trump, and the timing of this particular scandal therefore kind of works out for them,” he says.`\
+https://www.nytimes.com/video/opinion/100000011324014/jensen-huang-a-weakened-trump-and-a-suspect-industry.html
+
+**The Great Anthropic Freakout Fakeout**\
+`Imminent A.I. apocalypse may not be real, but the profits sure are.`\
+https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html
+
+**Grand Theft Chips**\
+`Congress awakens to critique the merger of Huang & Huang.`\
+https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html
+
+**What Life Isn’t Worth 8 Cents?**\
+`If you could save a life for basically no money, would you?`\
+https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html
+
+**Local Journalism Is in an Alarming Decline. But This Nonprofit Helps Newsrooms Thrive.**\
+`This holiday season, we hope you will consider supporting local news.`\
+https://www.nytimes.com/2026/12/05/opinion/communities-fund-local-journalism-ajp.html
+
+**The Reality of Being Disabled**\
+`Readers respond to Aaron Retica’s essay about the challenges of navigating the world with a disability.`\
+https://www.nytimes.com/2026/12/05/opinion/disability.html
+
+**Cells and the Single Woman**\
+`This was just what the world needed.`\
+https://www.nytimes.com/2026/12/05/opinion/madeline-cash-nyt-175.html
+
 **Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says**\
 `“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.`\
 https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html
@@ -161,40 +197,4 @@ https://www.nytimes.com/2026/12/05/books/review/best-audiobooks-2026.html
 **Some of the Best Audiobooks of the Year**\
 `Lauren Christensen, a New York Times Book Review editor, listened to hundreds of hours of audiobooks to find the best releases suited to the form. Some of the finest this year included authors debuting as narrators and rich ensemble casts.`\
 https://www.nytimes.com/video/books/review/100000011131944/some-of-the-best-audiobooks-of-the-year.html
-
-**Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony**\
-`The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.`\
-https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html
-
-**A New York City Artist Who Has Outlived His Critics**\
-`Peter Passuntino, at 90, is still painting after more than half a century of ups and downs in Manhattan’s art world.`\
-https://www.nytimes.com/2026/12/05/nyregion/nyc-artist-painter-manhattan.html
-
-**How an ‘Insecure’ and ‘Snowfall’ Actress Is Making Brooklyn Her Home**\
-`Gail Bean is often flying from coast to coast for work, but she has one constant: channeling her inner Serena Williams on the court.`\
-https://www.nytimes.com/interactive/2026/12/05/nyregion/routine-gail-bean.html
-
-**NYT Spelling Bee Answers for December 5, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/05/crosswords/spelling-bee-forum.html
-
-**Sympathy and Indignation in China After Huang’s Grilling in Congress**\
-`Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.`\
-https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html
-
-**Sudan’s War Looms Over the Race to Lead the United Nations**\
-`Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.`\
-https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html
-
-**Quote of the Day: Pets Find Paradise of ‘Catios’ and Puppy Pools**\
-`Quotation of the Day for Saturday, December 5, 2026.`\
-https://www.nytimes.com/2026/12/05/pageoneplus/quote-of-the-day-pets-find-paradise-of-catios-and-puppy-pools.html
-
-**Banished in a Genocide, With Food as One of the Last Links to Home**\
-`For Rohingya living in refugee camps, displacement threatens their culinary traditions. But still they cook.`\
-https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html
-
-**U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous**\
-`Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.`\
-https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html
 

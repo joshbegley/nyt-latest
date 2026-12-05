@@ -1,3 +1,39 @@
+**The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.**\
+`A White House that will sabotage a government abroad may well subvert democracy at home.`\
+https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html
+
+**Did Jensen Huang Help Washington Find Its Backbone?**\
+`This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
+https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html
+
+**Jensen Huang, a Weakened Trump and a Suspect Industry**\
+`Jensen Huang, the chief executive of Nvidia, sat through a bipartisan grilling from senators this week. On “The Opinions,” the columnist Carlos Lozada argues that the scandal presents Republicans with a convenient moment to rediscover their oversight powers. “Republicans are looking for a way to distance themselves from Trump, and the timing of this particular scandal therefore kind of works out for them,” he says.`\
+https://www.nytimes.com/video/opinion/100000011324014/jensen-huang-a-weakened-trump-and-a-suspect-industry.html
+
+**The Great Anthropic Freakout Fakeout**\
+`Imminent A.I. apocalypse may not be real, but the profits sure are.`\
+https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html
+
+**Grand Theft Chips**\
+`Congress awakens to critique the merger of Huang & Huang.`\
+https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html
+
+**What Life Isn’t Worth 8 Cents?**\
+`If you could save a life for basically no money, would you?`\
+https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html
+
+**Local Journalism Is in an Alarming Decline. But This Nonprofit Helps Newsrooms Thrive.**\
+`This holiday season, we hope you will consider supporting local news.`\
+https://www.nytimes.com/2026/12/05/opinion/communities-fund-local-journalism-ajp.html
+
+**The Reality of Being Disabled**\
+`Readers respond to Aaron Retica’s essay about the challenges of navigating the world with a disability.`\
+https://www.nytimes.com/2026/12/05/opinion/disability.html
+
+**Cells and the Single Woman**\
+`This was just what the world needed.`\
+https://www.nytimes.com/2026/12/05/opinion/madeline-cash-nyt-175.html
+
 **Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says**\
 `“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.`\
 https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html
