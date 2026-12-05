@@ -1,3 +1,7 @@
+**After Months of Delay, Smithsonian Submits Board Replacements to Congress**\
+`The board governing the Smithsonian Institution has had several vacancies since the spring, but the incoming Democratic Congress seems to have shifted the landscape.`\
+https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html
+
 **He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.**\
 `Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.`\
 https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html
