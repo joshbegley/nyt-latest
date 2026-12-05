@@ -1,3 +1,7 @@
+**Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients**\
+`In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.`\
+https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html
+
 **Stage Names**\
 `Michael Lieberman brings down the house with this magnificent Sunday solve.`\
 https://www.nytimes.com/2026/12/05/crosswords/daily-puzzle-2026-12-06.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/podcasts/100000011323780/jesse-eisenberg-kidney-uk
 **Jesse Eisenberg’s Complicated Feelings About His Jewish Identity**\
 `On “The Interview,” Jesse Eisenberg talked about growing up Jewish in New Jersey, and how he thinks about his ancestors and assimilation.`\
 https://www.nytimes.com/video/podcasts/100000011323778/jesse-eisenberg-jewish-identity.html
-
-**Krillion, the Trivia Game Gen Z Loves**\
-`An online game that prioritizes obscure answers is captivating teenagers — and sparking debates about A.I. in gaming.`\
-https://www.nytimes.com/2026/12/05/style/krillion-trivia-gen-z.html
 
