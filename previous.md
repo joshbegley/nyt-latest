@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html
 `A White House that will sabotage a government abroad may well subvert democracy at home.`\
 https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html
 
-**Did Jensen Huang Help Washington Find Its Backbone?**\
+**Jensen Huang Is Republicans’ Get-Out-of-Trump-Free Card**\
 `This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
 https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html
 
@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html
 `Jensen Huang, the chief executive of Nvidia, sat through a bipartisan grilling from senators this week. On “The Opinions,” the columnist Carlos Lozada argues that the scandal presents Republicans with a convenient moment to rediscover their oversight powers. “Republicans are looking for a way to distance themselves from Trump, and the timing of this particular scandal therefore kind of works out for them,” he says.`\
 https://www.nytimes.com/video/opinion/100000011324014/jensen-huang-a-weakened-trump-and-a-suspect-industry.html
 
-**The Great Anthropic Freakout Fakeout**\
+**The Fake A.I. Freakout We Fall for Every Time**\
 `Imminent A.I. apocalypse may not be real, but the profits sure are.`\
 https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html
 

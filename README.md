@@ -1,3 +1,7 @@
+**Skydance Has a New Co-C.E.O. Some Call Him the Terminator.**\
+`When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.`\
+https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html
+
 **M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.**\
 `Team owners have different incentives.`\
 https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/05/style/diy-wedding-coordinators.html
 **Montserrat, the Caribbean Island Where Paradise Grows From the Ashes**\
 `A volcanic eruption has made two-thirds of the Caribbean island uninhabitable. With a diminished population and no flashy development, its beauty endures.`\
 https://www.nytimes.com/2026/12/05/travel/montserrat-caribbean.html
-
-**The Best Audiobooks of 2026**\
-`Author-narrated memoirs, ensemble-cast productions, dizzying adventures into a sci-fi universe and a true-crime underworld: This year’s standout listening is transporting in more ways than one.`\
-https://www.nytimes.com/2026/12/05/books/review/best-audiobooks-2026.html
 

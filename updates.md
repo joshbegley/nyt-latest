@@ -1,3 +1,11 @@
+**Jensen Huang Is Republicans’ Get-Out-of-Trump-Free Card**\
+`This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
+https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html
+
+**The Fake A.I. Freakout We Fall for Every Time**\
+`Imminent A.I. apocalypse may not be real, but the profits sure are.`\
+https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html
+
 **M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.**\
 `Team owners have different incentives.`\
 https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html
