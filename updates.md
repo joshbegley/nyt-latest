@@ -1,3 +1,11 @@
+**Mangione Asks for 25-Year Sentence and Says He Is ‘Not a Hero’**\
+`In a sentencing filing, Luigi Mangione’s lawyers said he was driven to kill a UnitedHealthcare chief executive after crippling pain and his struggles with navigating the health care system.`\
+https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html
+
+**Fort Hood Shooter Is Executed by Firing Squad**\
+`Nidal Malik Hasan, a former Army major, was executed by a firing squad on Saturday at Fort Hood, the same Texas military base where he killed 13 people and injured 32 others in 2009.`\
+https://www.nytimes.com/video/us/100000011327722/execution-nidal-hasan-fort-hood.html
+
 **Army Set to Execute Nidal Hasan by Firing Squad**\
 `The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.`\
 https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
