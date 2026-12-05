@@ -1,3 +1,11 @@
+**He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame**\
+`A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.`\
+https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html
+
+**Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad**\
+`Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.`\
+https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html
+
 **How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing**\
 `Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.`\
 https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/05/realestate/co-op-mail-hand-delivery-privacy-c
 **Maira Kalman Brings High Art to the Gift Shop**\
 `The artist’s pop-up shop at the Shaker Outpost in upstate New York gels with the lived-in whimsy of her new paintings, books and films.`\
 https://www.nytimes.com/2026/12/05/arts/maira-kalman-brings-high-art-to-the-general-store.html
-
-**Why Gambia’s Unique Marble Voting System Faces an Uncertain Future**\
-`An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.`\
-https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html
-
-**He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.**\
-`Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.`\
-https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html
 
