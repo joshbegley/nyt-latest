@@ -1,3 +1,7 @@
+**Read Jensen Huang’s Closed-Door Testimony to the House**\
+`Read the transcript of Jensen Huang’s closed-door testimony that was released by the House.`\
+https://www.nytimes.com/interactive/2026/12/04/us/04jensen-huang-nvidia-live-transcript.html
+
 **F1: Audi Put Up a Fight, but Knows it Has to Close the Gap**\
 `For the team’s first season it performed respectably, scoring 29 points as a midfield contender`\
 https://www.nytimes.com/2026/12/04/sports/audi-f1-competition-status.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/04/style/moth-holes-sweater-care.html
 **Congress Pushes for More Hearings on Nvidia and Chip Smuggling**\
 `Lawmakers in both parties want to deepen their inquiry into the chip giant after hearings with Jensen Huang left them with myriad questions.`\
 https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html
-
-**Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week**\
-`Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.`\
-https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html
 

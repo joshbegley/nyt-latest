@@ -1,3 +1,7 @@
+**Read Jensen Huang’s Closed-Door Testimony to the House**\
+`Read the transcript of Jensen Huang’s closed-door testimony that was released by the House.`\
+https://www.nytimes.com/interactive/2026/12/04/us/04jensen-huang-nvidia-live-transcript.html
+
 **F1: Audi Put Up a Fight, but Knows it Has to Close the Gap**\
 `For the team’s first season it performed respectably, scoring 29 points as a midfield contender`\
 https://www.nytimes.com/2026/12/04/sports/audi-f1-competition-status.html
