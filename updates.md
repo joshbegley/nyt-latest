@@ -1,3 +1,7 @@
+**Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad**\
+`A firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.`\
+https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
+
 **A Danish Feast With Christmas Ornaments and Handmade Brooms**\
 `Outside of Copenhagen, three design aficionados hosted a preview of a holiday market showcasing Japanese arts and crafts.`\
 https://www.nytimes.com/2026/12/05/t-magazine/danish-feast-japanese-christmas-market.html
