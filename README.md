@@ -1,3 +1,7 @@
+**Sympathy and Indignation in China After Huang’s Grilling in Congress**\
+`Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.`\
+https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html
+
 **Sudan’s War Looms Over the Race to Lead the United Nations**\
 `Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.`\
 https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/podcasts/100000011316614/did-hosting-chicken-shop-
 **Jensen Huang’s Testimony Reveals Blind Spot on China**\
 `The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.`\
 https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html
-
-**Democrats Keep Schumer and Jeffries, Showing the Clout of the Center**\
-`The overwhelming victories by the two established leaders demonstrated that while the party’s loudest voices are on the far left, its base of power in Congress remains in the middle.`\
-https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html
 
