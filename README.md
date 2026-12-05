@@ -1,3 +1,7 @@
+**Trump Chooses Michael Waltz to Be White House Press Secretary**\
+`Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html
+
 **Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China**\
 `In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.`\
 https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/04/weather/death-valley-rain-record.html
 **New York City to Pay $4.5 Million to Woman Arrested in Husband’s Death**\
 `The nurse was detained for seven months at Rikers Island in connection with the man’s death from a stab wound. The charges were later dismissed.`\
 https://www.nytimes.com/2026/12/04/nyregion/rikers-settlement.html
-
-**Gaia Telescope May Have Found the Debated Planet Proxima c**\
-`In newly released data from the deactivated Gaia spacecraft, astronomers think they’ve found evidence for Proxima c, the contested world next door.`\
-https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html
 
