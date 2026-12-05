@@ -74,7 +74,7 @@ https://www.nytimes.com/2026/12/05/crosswords/wordle-review-1996.html
 `Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
 https://www.nytimes.com/2026/12/05/crosswords/strands-sidekick-1008.html
 
-**Jesse Eisenberg Is Trying to Be Good, but Fame Keeps Getting in the Way**\
+**Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.**\
 `The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.`\
 https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
 
@@ -162,13 +162,13 @@ https://www.nytimes.com/2026/12/05/arts/maira-kalman-brings-high-art-to-the-gene
 `An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.`\
 https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html
 
-**He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.**\
-`Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.`\
-https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html
-
 **The Americans Who Are Giving Up on Polarized Politics**\
 `A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.`\
 https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html
+
+**He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.**\
+`Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.`\
+https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html
 
 **Book Review: ‘Notorious,’ by Hayley Nolan**\
 `In “Notorious,” Hayley Nolan tells the story of an unlikely disrupter and the fall of Anne Boleyn.`\

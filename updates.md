@@ -1,3 +1,7 @@
+**Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.**\
+`The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.`\
+https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
+
 **Skydance Has a New Co-C.E.O. Some Call Him the Terminator.**\
 `When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.`\
 https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html
