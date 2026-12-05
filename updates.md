@@ -1,3 +1,7 @@
+**He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.**\
+`Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.`\
+https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html
+
 **Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad**\
 `The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.`\
 https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html

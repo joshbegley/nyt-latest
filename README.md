@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html
 
 **After Months of Delay, Smithsonian Submits Board Replacements to Congress**\
-`The White House could reject the slate of candidates, though the incoming Democratic Congress appears to have shifted the political landscape.`\
+`The board governing the Smithsonian Institution has had several vacancies since the spring, but the incoming Democratic Congress seems to have shifted the landscape.`\
 https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html
 
 **A Danish Feast With Christmas Ornaments and Handmade Brooms**\
