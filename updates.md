@@ -1,3 +1,7 @@
+**Trump Chooses Michael Waltz to Be White House Press Secretary**\
+`Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.`\
+https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html
+
 **Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families**\
 `Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for the 2009 mass shooting. Some survivors and families of the slain plan to watch, while others just want to move on.`\
 https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html
