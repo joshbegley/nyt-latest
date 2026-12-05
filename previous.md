@@ -1,3 +1,7 @@
+**How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing**\
+`Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.`\
+https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html
+
 **After Months of Delay, Smithsonian Submits Board Replacements to Congress**\
 `The White House could reject the slate of candidates, though the incoming Democratic Congress appears to have shifted the political landscape.`\
 https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.h
 **He Was With the Beatles Through It All. His Keepsakes Were Almost Lost.**\
 `Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.`\
 https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html
-
-**The Americans Who Are Giving Up on Polarized Politics**\
-`A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.`\
-https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html
 

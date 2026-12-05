@@ -1,3 +1,7 @@
+**How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing**\
+`Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.`\
+https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html
+
 **After Months of Delay, Smithsonian Submits Board Replacements to Congress**\
 `The White House could reject the slate of candidates, though the incoming Democratic Congress appears to have shifted the political landscape.`\
 https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html
