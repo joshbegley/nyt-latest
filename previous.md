@@ -1,3 +1,7 @@
+**Stage Names**\
+`Michael Lieberman brings down the house with this magnificent Sunday solve.`\
+https://www.nytimes.com/2026/12/05/crosswords/daily-puzzle-2026-12-06.html
+
 **Susan Russo, Who Challenged Her Firing Over the Pledge of Allegiance, Has Died**\
 `She was dismissed from her job as an art teacher in 1970 then successfully sued her school district for violating her First Amendment rights.`\
 https://www.nytimes.com/2026/12/05/us/susan-russo-dead.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/podcasts/100000011323778/jesse-eisenberg-jewish-id
 **Krillion, the Trivia Game Gen Z Loves**\
 `An online game that prioritizes obscure answers is captivating teenagers — and sparking debates about A.I. in gaming.`\
 https://www.nytimes.com/2026/12/05/style/krillion-trivia-gen-z.html
-
-**Jesse Eisenberg Is Trying to Be Good, but Fame Keeps Getting in the Way**\
-`The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.`\
-https://www.nytimes.com/video/podcasts/100000011323739/jesse-eisenberg-the-debut-interview.html
 
