@@ -1,3 +1,7 @@
+**Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony**\
+`The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.`\
+https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html
+
 **A New York City Artist Who Has Outlived His Critics**\
 `Peter Passuntino, at 90, is still painting after more than half a century of ups and downs in Manhattan’s art world.`\
 https://www.nytimes.com/2026/12/05/nyregion/nyc-artist-painter-manhattan.html
