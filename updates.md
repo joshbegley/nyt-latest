@@ -1,3 +1,7 @@
+**‘Wow. Just Wow.’**\
+`Katie Hoody’s run of brilliant themeless puzzles keeps on keeping on.`\
+https://www.nytimes.com/2026/12/04/crosswords/daily-puzzle-2026-12-05.html
+
 **A Drug Conviction Haunted Billie Holiday. Trump Just Erased It.**\
 `The jazz singer was at the peak of her career when federal agents found heroin in her hotel room in 1947. “It looks like I’m finished,” she said.`\
 https://www.nytimes.com/2026/12/04/arts/music/trump-billie-holiday-pardon.html
