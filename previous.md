@@ -1,3 +1,7 @@
+**Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz**\
+`The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said.`\
+https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html
+
 **Nvidia Lays Out Internal Failures in Communications and Controls**\
 `In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.`\
 https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html
@@ -178,12 +182,8 @@ https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jens
 `At a romance bookstore, Lena Dunham joined the cast of Netflix’s new Austen adaptation to celebrate what they hope is a binge-worthy addition to the canon.`\
 https://www.nytimes.com/2026/12/04/style/pride-and-prejudice-netflix-emma-corrin-jack-lowden.html
 
-**Israel Says It Killed Armed Militants in Southern Syria**\
-`The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.`\
-https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html
-
 **Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
-`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay came as the company said it was still investigating its chief, Jensen Huang, who has faced tough questions from Congress about the diversion of his company’s technology to China.`\
+`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay came as the company said it was still investigating its chief, Jensen Huang, whose closed-door House testimony was released and then quickly deleted.`\
 https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
 
 **U.S. Hiring Stalls**\

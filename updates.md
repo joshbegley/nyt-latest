@@ -1,3 +1,11 @@
+**Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz**\
+`The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said.`\
+https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html
+
+**Live Updates: Nvidia Misses Deadline to File Quarterly Report**\
+`This is the first time Nvidia acknowledged weak oversight. The highly unusual delay came as the company said it was still investigating its chief, Jensen Huang, whose closed-door House testimony was released and then quickly deleted.`\
+https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump
+
 **Nvidia Lays Out Internal Failures in Communications and Controls**\
 `In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.`\
 https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html
