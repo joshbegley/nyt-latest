@@ -108,7 +108,7 @@ https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html
 
 **Military’s Firing Squad Follows a Contentious Period of Executions in U.S.**\
 `The botched execution of Christa Pike has renewed the focus on capital punishment across the country.`\
-https://www.nytimes.com/2026/12/05/us/militarys-firing-squad-follows-a-contentious-period-of-executions-in-us.html
+https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html
 
 **Ava DuVernay on Tackling 160 Years of History in ’14th’**\
 `Her timely new Netflix documentary delves into the background and ramifications of the amendment. Yet she never intended to be a Constitution nerd.`\

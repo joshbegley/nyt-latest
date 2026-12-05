@@ -1,3 +1,11 @@
+**Jim Crow’s Favorite Rule**\
+`Does the filibuster really protect vulnerable minorities?`\
+https://www.nytimes.com/2026/12/05/opinion/filibuster-senate-majority-minority.html
+
+**No Overcooked Scallops Here**\
+`This recipe for buttery scallops with lemon and herbs will give you perfectly seared scallops with tender — not rubbery — interiors.`\
+https://www.nytimes.com/2026/12/05/dining/no-overcooked-scallops-here.html
+
 **Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival**\
 `Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.`\
 https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html
