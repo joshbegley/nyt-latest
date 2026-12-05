@@ -1,3 +1,11 @@
+**Jim Crow’s Favorite Rule**\
+`Does the filibuster really protect vulnerable minorities?`\
+https://www.nytimes.com/2026/12/05/opinion/filibuster-senate-majority-minority.html
+
+**No Overcooked Scallops Here**\
+`This recipe for buttery scallops with lemon and herbs will give you perfectly seared scallops with tender — not rubbery — interiors.`\
+https://www.nytimes.com/2026/12/05/dining/no-overcooked-scallops-here.html
+
 **Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival**\
 `Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.`\
 https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/05/well/telehealth-state-laws.html
 **In Paris, a Home That Doubles as a Shrine to Donald Judd**\
 `In the jewelry designer Gaia Repossi’s 17th-century apartment, the Minimalist artist’s spirit is alive and well.`\
 https://www.nytimes.com/2026/12/05/t-magazine/gaia-repossi-paris-home.html
-
-**What Milo Ventimiglia Never Leaves Home Without**\
-`The actor is starring in a new Netflix holiday movie, “A Dog’s Perfect Christmas,” and will appear in the upcoming HBO documentary on “Gilmore Girls.”`\
-https://www.nytimes.com/2026/12/05/movies/milo-ventimiglia-a-dogs-perfect-christmas.html
-
-**Trump Golf Course Case Takes Toxic Turn in Judge Reyes’s Inbox**\
-`What began as a dispute over a D.C. golf course has become a magnet for bitter and belligerent letters to the judge handling it.`\
-https://www.nytimes.com/2026/12/05/us/politics/judge-reyes-threats-golf-course-trump.html
 
