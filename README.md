@@ -1,3 +1,7 @@
+**The Revolution Against Death**\
+`The dream of living forever draws eager attendees to a conference in San Diego.`\
+https://www.nytimes.com/video/opinion/100000011182239/the-revolution-against-death.html
+
 **Read the document**\
 `Here’s the report on the August air monitoring tests in Port Neches, Texas.`\
 https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-12426-final.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/us/100000011327722/execution-nidal-hasan-fort-hood
 **ICE Agent Shoots Man in San Antonio, Police Say**\
 `A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting that the man had been shot in the back while fleeing. The man was in stable condition, an official said.`\
 https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
-
-**He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame**\
-`A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.`\
-https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html
 
