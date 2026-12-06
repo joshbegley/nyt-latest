@@ -1,3 +1,11 @@
+**James Russell Has Died. He Created the Technology Behind Compact Discs.**\
+`He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.`\
+https://www.nytimes.com/2026/12/06/science/james-russell-dead.html
+
+**Senator Schumer Says He Will Retire in 2028**\
+`Senator Chuck Schumer, the New York Democrat leader, said he will not seek re-election in 2028, ending a nearly half-century-long congressional career.`\
+https://www.nytimes.com/video/us/politics/100000011328338/chuck-schumer-senate-retirement-2028.html
+
 **A Simple but Luxurious Roast Chicken Recipe From a French Mom**\
 `It’s the brandy that puts it over the top, adding a heady perfume to the rich, caramelized meat.`\
 https://www.nytimes.com/2026/12/06/dining/a-simple-but-luxurious-roast-chicken-recipe-from-a-french-mom.html
@@ -86,7 +94,7 @@ https://www.nytimes.com/video/embedded/opinion/100000011182239/the-revolution-ag
 `Here’s the report on the August air monitoring tests in Port Neches, Texas.`\
 https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-12426-final.html
 
-**Renaming Santiago Peak and San Bernardino Forest a ‘Waste of Time’, Some Californians Say**\
+**Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say**\
 `President Trump announced plans to rename two California landmarks for the actor after local officials voted to remove his name from an airport.`\
 https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
 
@@ -162,13 +170,13 @@ https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tes
 `Several couples and event planners offer some useful tips and important warnings.`\
 https://www.nytimes.com/2026/12/06/style/destination-wedding-tips.html
 
-**Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
-`Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
-https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
-
 **Babylist Expands to Stores and Media to Compete in the Momfluencer Era**\
 `Retailers targeting new and expectant parents have increasingly been producing podcasts and giving influencers space to make social videos.`\
 https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
+
+**Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
+`Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
+https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
 
 **Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants**\
 `The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-ch
 **How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law**\
 `Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.`\
 https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html
-
-**NYT Spelling Bee Answers for December 6, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/06/crosswords/spelling-bee-forum.html
-
-**Man Dies After Brooklyn Subway Attack: What We Know**\
-`Liang Jiecai, a 42-year-old Chinese immigrant, died after an assault by three youths, the youngest of whom is 12.`\
-https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html
 

@@ -1,3 +1,15 @@
+**James Russell Has Died. He Created the Technology Behind Compact Discs.**\
+`He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.`\
+https://www.nytimes.com/2026/12/06/science/james-russell-dead.html
+
+**Senator Schumer Says He Will Retire in 2028**\
+`Senator Chuck Schumer, the New York Democrat leader, said he will not seek re-election in 2028, ending a nearly half-century-long congressional career.`\
+https://www.nytimes.com/video/us/politics/100000011328338/chuck-schumer-senate-retirement-2028.html
+
+**Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say**\
+`President Trump announced plans to rename two California landmarks for the actor after local officials voted to remove his name from an airport.`\
+https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
+
 **Renaming Santiago Peak and San Bernardino Forest a ‘Waste of Time’, Some Californians Say**\
 `President Trump announced plans to rename two California landmarks for the actor after local officials voted to remove his name from an airport.`\
 https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
