@@ -1,3 +1,11 @@
+**Who Is Israel’s New Prime Minister Gadi Eisenkot?**\
+`Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. Mr. Eisenkot will replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
+https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
+
+**Live Updates: Gadi Eisenkot Reaches Deal to Form Government in Israel**\
+`The center-right opposition leader announced a governing coalition after weeks of negotiations. If the deal holds, he would replace Benjamin Netanyahu as prime minister.`\
+https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government
+
 **The South Braces for More Tornadoes After Severe Storms Battered the Region**\
 `More than 13 million people were under a tornado watch in parts of Alabama, Georgia, Louisiana, Mississippi and Tennessee on Sunday, after a tornado struck an Arkansas city.`\
 https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html

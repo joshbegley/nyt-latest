@@ -1,3 +1,11 @@
+**Who Is Israel’s New Prime Minister Gadi Eisenkot?**\
+`Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. Mr. Eisenkot will replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
+https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
+
+**Live Updates: Gadi Eisenkot Reaches Deal to Form Government in Israel**\
+`The center-right opposition leader announced a governing coalition after weeks of negotiations. If the deal holds, he would replace Benjamin Netanyahu as prime minister.`\
+https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government
+
 **The South Braces for More Tornadoes After Severe Storms Battered the Region**\
 `More than 13 million people were under a tornado watch in parts of Alabama, Georgia, Louisiana, Mississippi and Tennessee on Sunday, after a tornado struck an Arkansas city.`\
 https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tes
 **What to Know Before Planning a Destination Wedding**\
 `Several couples and event planners offer some useful tips and important warnings.`\
 https://www.nytimes.com/2026/12/06/style/destination-wedding-tips.html
-
-**Babylist Expands to Stores and Media to Compete in the Momfluencer Era**\
-`Retailers targeting new and expectant parents have increasingly been producing podcasts and giving influencers space to make social videos.`\
-https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
-
-**Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
-`Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
-https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
 
