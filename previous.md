@@ -1,3 +1,7 @@
+**Gadi Eisenkot Says He Is Ready to Form New Government in Israel**\
+`The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.`\
+https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html
+
 **Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested**\
 `Fawn Weaver, who created the label to honor a formerly enslaved distiller for Jack Daniel, is being held in Texas at the F.B.I.’s request.`\
 https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-1242
 **Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say**\
 `President Trump announced plans to rename two California landmarks for John Wayne after local officials voted to remove his name from an airport.`\
 https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
-
-**A Timeline of Chuck Schumer’s Long Political Career**\
-`Senator Chuck Schumer of New York has spent nearly 50 years in Congress, rising to become the top Senate Democrat. Here are some of his career milestones.`\
-https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html
 

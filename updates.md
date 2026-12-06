@@ -1,3 +1,7 @@
+**Gadi Eisenkot Says He Is Ready to Form New Government in Israel**\
+`The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.`\
+https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html
+
 **Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested**\
 `Fawn Weaver, who created the label to honor a formerly enslaved distiller for Jack Daniel, is being held in Texas at the F.B.I.’s request.`\
 https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html
