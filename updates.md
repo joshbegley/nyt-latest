@@ -1,3 +1,7 @@
+**The Revolution Against Death**\
+`The dream of living forever draws eager attendees to a conference in San Diego.`\
+https://www.nytimes.com/video/embedded/opinion/100000011182239/the-revolution-against-death.html
+
 **Inside the Biggest Parties 2026 and What Celebs Wore**\
 `The best looks from 2026’s most exclusive affairs.`\
 https://www.nytimes.com/2026/12/06/style/best-party-fashion-2026.html
