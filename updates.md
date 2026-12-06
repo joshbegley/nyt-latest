@@ -1,3 +1,7 @@
+**The South Braces for More Tornadoes After Severe Storms Battered the Region**\
+`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that struck an Arkansas city and injured dozens.`\
+https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
+
 **Australia Honors Victims of Bondi Beach Shooting One Year Later**\
 `The Bondi Beach community gathered to remember the 16 victims of a terrorist attack last year. Leaders of the Jewish community and Australian government spoke at the event.`\
 https://www.nytimes.com/video/world/australia/100000011328481/bondi-beach-australia-terror-attack.html
