@@ -1,3 +1,11 @@
+**‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz**\
+`The Pentagon also announced that it would no longer label such incidents as “friendly fire.”`\
+https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html
+
+**Senator Chuck Schumer Announces Retirement Plan: What to Know**\
+`Politicians offered praise, while the open Senate seat will be a big target for both parties, as will his Democratic leadership position.`\
+https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html
+
 **U.S. to Buy Delaney Hall Detention Center in Newark, Records Show**\
 `Some politicians fear the purchase of the privately run center from the Geo Group could further hamper scrutiny of the troubled facility.`\
 https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html
