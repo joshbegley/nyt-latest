@@ -1,3 +1,7 @@
+**Senator Schumer Says He Will Retire in 2029**\
+`Senator Chuck Schumer, the New York Democrat leader, said he will not seek re-election in 2028, ending a nearly half-century-long congressional career.`\
+https://www.nytimes.com/video/us/politics/100000011328338/chuck-schumer-senate-retirement-2028.html
+
 **Gadi Eisenkot Says He Is Ready to Form New Government in Israel**\
 `The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.`\
 https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html
