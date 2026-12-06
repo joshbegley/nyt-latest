@@ -1,3 +1,7 @@
+**China Tested a Space-Based Weapon, U.S. Official Says**\
+`Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.`\
+https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html
+
 **Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients**\
 `In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.`\
 https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html

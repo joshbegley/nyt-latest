@@ -1,3 +1,7 @@
+**China Tested a Space-Based Weapon, U.S. Official Says**\
+`Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.`\
+https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html
+
 **Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients**\
 `In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.`\
 https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/podcasts/100000011323785/jesse-eisenberg-interview
 **How Jesse Eisenberg Deals With Guilt and Anxiety**\
 `On “The Interview,” the actor, writer and director Jesse Eisenberg talked about how donating a kidney anonymously and visiting Ukraine gave him some mental clarity.`\
 https://www.nytimes.com/video/podcasts/100000011323780/jesse-eisenberg-kidney-ukraine.html
-
-**Jesse Eisenberg’s Complicated Feelings About His Jewish Identity**\
-`On “The Interview,” Jesse Eisenberg talked about growing up Jewish in New Jersey, and how he thinks about his ancestors and assimilation.`\
-https://www.nytimes.com/video/podcasts/100000011323778/jesse-eisenberg-jewish-identity.html
 
