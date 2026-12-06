@@ -1,3 +1,11 @@
+**La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91**\
+`He and his droning Theater of Eternal Music ensemble emerged from influences that included blues, jazz, cowboy tunes, Mormon hymns and Hindustani music.`\
+https://www.nytimes.com/2026/12/06/arts/music/la-monte-young-dead.html
+
+**Harvard Business School Is Teaching … Spirituality?**\
+`As the moral commitments of chief executives like Jensen Huang face scrutiny, one class hopes future business leaders will cultivate a richer inner life.`\
+https://www.nytimes.com/2026/12/06/briefing/harvard-business-school.html
+
 **Live Updates: Schumer’s Decision to Not Seek Re-election Sets Off Rare Open Race**\
 `The senator’s departure will start a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
