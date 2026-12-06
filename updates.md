@@ -1,3 +1,7 @@
+**Blanche Says There Is No Evidence Nvidia C.E.O. Was National Security Risk**\
+`“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.`\
+https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html
+
 **The Last Thing the Supreme Court Needs Is a Cold War**\
 `It would cause more problems than it solves.`\
 https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html
