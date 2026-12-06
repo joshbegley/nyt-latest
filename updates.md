@@ -1,3 +1,7 @@
+**The South Braces for More Tornadoes After Severe Storms Battered the Region**\
+`More than 13 million people were under a tornado watch in parts of Alabama, Georgia, Louisiana, Mississippi and Tennessee on Sunday, after a tornado struck an Arkansas city.`\
+https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
+
 **For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
 `A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.`\
 https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html
