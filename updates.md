@@ -1,3 +1,11 @@
+**Who Is Gadi Eisenkot?**\
+`Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. The vote would clear the way for him to replace replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
+https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
+
+**Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say**\
+`President Trump announced plans to rename two California landmarks for John Wayne after local officials voted to remove his name from an airport.`\
+https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
+
 **Chuck Schumer Announces Retirement After Recent Criticisms From Democrats**\
 `Senator Chuck Schumer’s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.`\
 https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html
