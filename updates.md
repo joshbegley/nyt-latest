@@ -1,3 +1,7 @@
+**Do Chinese Citizens Have to Tell All to the Communist Party?**\
+`The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.`\
+https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html
+
 **How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law**\
 `Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.`\
 https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html
