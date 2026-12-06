@@ -2,8 +2,8 @@
 `It’s the time of year when holiday baking takes over your kitchen.`\
 https://www.nytimes.com/2026/12/06/briefing/cookie-time.html
 
-**Live Updates: Senator Chuck Schumer Will Not Seek Re-Election in 2028**\
-`His planned departure will end his nearly half-century in Congress and clear the way for a major contest for a rare open Senate seat in New York. He had faced questions about whether he could win another term.`\
+**Live Updates: Democrats React to Schumer Decision Not to Seek Re-Election**\
+`Senator Chuck Schumer’s planned departure will end his nearly half-century in Congress and clear the way for a major contest for a rare open Senate seat in New York.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
 
 **Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms**\
