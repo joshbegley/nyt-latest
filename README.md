@@ -3,11 +3,11 @@
 https://www.nytimes.com/2026/12/06/briefing/cookie-time.html
 
 **Live Updates: Democrats React to Schumer Decision Not to Seek Re-Election**\
-`Senator Chuck Schumer’s planned departure will end his nearly half-century in Congress and clear the way for a major contest for a rare open Senate seat in New York.`\
+`The senator’s departure will open a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
 
-**Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms**\
-`Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government.`\
+**Israel’s Eisenkot Pushes to Form a Government as Deadline Looms**\
+`Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.`\
 https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html
 
 **Court Packing Is a Terrible Idea**\
