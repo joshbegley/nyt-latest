@@ -1,3 +1,39 @@
+**Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms**\
+`Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government.`\
+https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html
+
+**Court Packing Is a Terrible Idea**\
+`It would cause more problems than it solves.`\
+https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html
+
+**The End of the Cybertruck, a Culture War on Wheels**\
+`An obituary for the short-lived electric truck that was loved and loathed with ferocity.`\
+https://www.nytimes.com/2026/12/06/podcasts/the-daily/the-end-of-the-cybertruck-a-culture-war-on-wheels.html
+
+**What Liberals Need Is a Little Sobering Up**\
+`Looking ahead from the wreckage of the neoliberal era.`\
+https://www.nytimes.com/2026/12/06/opinion/midterms-liberal-political-order.html
+
+**Today’s Wordle Hints for December 7, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
+https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html
+
+**A.I. Companies Are Doing Science Experiments. Regulate Them That Way.**\
+`The Food and Drug Administration is the right model for regulating A.I.`\
+https://www.nytimes.com/2026/12/06/opinion/ai-regulation-science-fda.html
+
+**NYT Connections Answers for December 7, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
+https://www.nytimes.com/2026/12/06/crosswords/connections-companion-1275.html
+
+**‘The Revolution Against Death’ by Joshua Oppenheimer**\
+`The dream of living forever draws eager attendees to a conference in San Diego.`\
+https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.html
+
+**NYT Strands Hints for December 7, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
+https://www.nytimes.com/2026/12/06/crosswords/strands-sidekick-1009.html
+
 **The Revolution Against Death**\
 `The dream of living forever draws eager attendees to a conference in San Diego.`\
 https://www.nytimes.com/video/opinion/100000011182239/the-revolution-against-death.html
@@ -161,40 +197,4 @@ https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairm
 **China Tested a Space-Based Weapon, U.S. Official Says**\
 `Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.`\
 https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html
-
-**Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients**\
-`In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.`\
-https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html
-
-**Stage Names**\
-`Michael Lieberman brings down the house with this magnificent Sunday solve.`\
-https://www.nytimes.com/2026/12/05/crosswords/daily-puzzle-2026-12-06.html
-
-**Susan Russo, Who Challenged Her Firing Over the Pledge of Allegiance, Has Died**\
-`She was dismissed from her job as an art teacher in 1970 then successfully sued her school district for violating her First Amendment rights.`\
-https://www.nytimes.com/2026/12/05/us/susan-russo-dead.html
-
-**U.S. Military Is Investigating Friendly Fire in F-16 Downing**\
-`Investigators are examining several possible causes for the strike in the Strait of Hormuz on Friday, officials said. A leading theory is that another U.S. aircraft was involved.`\
-https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html
-
-**Protesters Call for Change After Latest ICE Shooting in Texas**\
-`An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.`\
-https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html
-
-**The Political Weight of Being Mayor Mamdani: Some People Notice Everything**\
-`A recreational sports injury. A mustache. A change in his physique. Zohran Mamdani, New York City’s youthful mayor, dabbles in the rites of early middle age.`\
-https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html
-
-**Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing**\
-`In a sentencing filing, Luigi Mangione’s lawyers said he was driven to kill a UnitedHealthcare chief executive after crippling pain and his struggles with navigating the health care system.`\
-https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html
-
-**Fort Hood Shooter Is Executed by Firing Squad**\
-`Nidal Malik Hasan, a former Army major, was executed by a firing squad on Saturday at Fort Hood, the same Texas military base where he killed 13 people and injured 32 others in 2009.`\
-https://www.nytimes.com/video/us/100000011327722/execution-nidal-hasan-fort-hood.html
-
-**ICE Agent Shoots Man in San Antonio, Police Say**\
-`A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting that the man had been shot in the back while fleeing. The man was in stable condition, an official said.`\
-https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
 
