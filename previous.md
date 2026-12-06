@@ -1,3 +1,35 @@
+**Schumer Will Retire in 2028, Ending a Nearly Half-Century Run**\
+`The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
+https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
+
+**John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’**\
+`The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”`\
+https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html
+
+**Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.**\
+`The chemical industry has pushed the administration to exempt scores of polluters from new regulations.`\
+https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html
+
+**What to Know Before Planning a Destination Wedding**\
+`Several couples and event planners offer some useful tips and important warnings.`\
+https://www.nytimes.com/2026/12/06/style/destination-wedding-tips.html
+
+**Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
+`Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
+https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
+
+**Babylist Expands to Stores and Media to Compete in the Momfluencer Era**\
+`Retailers targeting new and expectant parents have increasingly been producing podcasts and giving influencers space to make social videos.`\
+https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
+
+**Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants**\
+`The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said.`\
+https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html
+
+**Can You Guess the Classic Holiday Movie Home? Take This Quiz.**\
+`Houses dressed up with lights and dusted with snow are fixtures in our favorite holiday films. Guess which ones these homes starred in.`\
+https://www.nytimes.com/quiz/2026/12/06/realestate/holiday-movie-houses-quiz.html
+
 **Large Crowd Marches Across Brooklyn Bridge to Honor Subway Attack Victim**\
 `A large crowd gathered in Brooklyn on Saturday and marched to City Hall to honor Liang Jiecai, a chef who died after being attacked on a subway platform, according to the police.`\
 https://www.nytimes.com/video/nyregion/100000011328255/subway-attack-death-rally.html
@@ -161,36 +193,4 @@ https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html
 **Grand Theft Chips**\
 `Congress awakens to critique the merger of Huang & Huang.`\
 https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html
-
-**What Life Isn’t Worth 8 Cents?**\
-`If you could save a life for basically no money, would you?`\
-https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html
-
-**Local Journalism Is in an Alarming Decline. But This Nonprofit Helps Newsrooms Thrive.**\
-`This holiday season, we hope you will consider supporting local news.`\
-https://www.nytimes.com/2026/12/05/opinion/communities-fund-local-journalism-ajp.html
-
-**The Reality of Being Disabled**\
-`Readers respond to Aaron Retica’s essay about the challenges of navigating the world with a disability.`\
-https://www.nytimes.com/2026/12/05/opinion/disability.html
-
-**Cells and the Single Woman**\
-`This was just what the world needed.`\
-https://www.nytimes.com/2026/12/05/opinion/madeline-cash-nyt-175.html
-
-**Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says**\
-`“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.`\
-https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html
-
-**Did Jensen Huang Help Washington Find Its Backbone?**\
-`This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
-https://www.nytimes.com/video/opinion/100000011324010/did-jensen-huang-help-washington-find-its-backbone.html
-
-**Annual Review**\
-`It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?`\
-https://www.nytimes.com/2026/12/05/briefing/annual-review.html
-
-**My Ailing Mother Is Against Antidepressants. Can We Slip Them to Her Anyway?**\
-`She is very depressed and the medicines could give her some relief in her final days.`\
-https://www.nytimes.com/2026/12/05/magazine/mother-antidepressants-medicine-ethics.html
 
