@@ -1,3 +1,11 @@
+**The Firing Squad Execution of the Fort Hood Killer**\
+`A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.`\
+https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html
+
+**Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election**\
+`A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.`\
+https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html
+
 **China Tested a Space-Based Weapon, U.S. Official Says**\
 `Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.`\
 https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html

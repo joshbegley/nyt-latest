@@ -1,3 +1,11 @@
+**The Firing Squad Execution of the Fort Hood Killer**\
+`A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.`\
+https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html
+
+**Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election**\
+`A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.`\
+https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html
+
 **China Tested a Space-Based Weapon, U.S. Official Says**\
 `Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.`\
 https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/video/podcasts/100000011323795/jesse-eisenberg-julianne-
 **Jesse Eisenberg: ‘I Did a Movie With a Complete Blowhard’**\
 `Can you trust a famous person’s public persona? On “The Interview,” Jesse Eisenberg talked about an experience that suggests you probably can’t.`\
 https://www.nytimes.com/video/podcasts/100000011323792/jesse-eisenberg-i-did-a-movie-with-a-complete-blowhard.html
-
-**How Drugs Help Jesse Eisenberg**\
-`“I have two drug lives,” said the actor, writer and director Jesse Eisenberg. He talked about how and when he uses drugs on “The Interview.”`\
-https://www.nytimes.com/video/podcasts/100000011323785/jesse-eisenberg-interview-drugs.html
-
-**How Jesse Eisenberg Deals With Guilt and Anxiety**\
-`On “The Interview,” the actor, writer and director Jesse Eisenberg talked about how donating a kidney anonymously and visiting Ukraine gave him some mental clarity.`\
-https://www.nytimes.com/video/podcasts/100000011323780/jesse-eisenberg-kidney-ukraine.html
 
