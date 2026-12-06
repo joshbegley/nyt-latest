@@ -1,3 +1,7 @@
+**GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China**\
+`With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”`\
+https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
+
 **Live Updates: Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office**\
 `The senator told The Times that he would not seek re-election in 2028. His departure will open a major contest for his seat and leadership of his party in the Senate.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
