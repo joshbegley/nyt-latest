@@ -1,3 +1,11 @@
+**James Russell Has Died. He Created the Technology Behind Compact Discs.**\
+`He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.`\
+https://www.nytimes.com/2026/12/06/science/james-russell-dead.html
+
+**Senator Schumer Says He Will Retire in 2028**\
+`Senator Chuck Schumer, the New York Democrat leader, said he will not seek re-election in 2028, ending a nearly half-century-long congressional career.`\
+https://www.nytimes.com/video/us/politics/100000011328338/chuck-schumer-senate-retirement-2028.html
+
 **A Simple but Luxurious Roast Chicken Recipe From a French Mom**\
 `It’s the brandy that puts it over the top, adding a heady perfume to the rich, caramelized meat.`\
 https://www.nytimes.com/2026/12/06/dining/a-simple-but-luxurious-roast-chicken-recipe-from-a-french-mom.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-ch
 **How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law**\
 `Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.`\
 https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html
-
-**NYT Spelling Bee Answers for December 6, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/06/crosswords/spelling-bee-forum.html
-
-**Man Dies After Brooklyn Subway Attack: What We Know**\
-`Liang Jiecai, a 42-year-old Chinese immigrant, died after an assault by three youths, the youngest of whom is 12.`\
-https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html
 
