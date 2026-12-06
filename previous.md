@@ -1,3 +1,11 @@
+**How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law**\
+`Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.`\
+https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html
+
+**NYT Spelling Bee Answers for December 6, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/06/crosswords/spelling-bee-forum.html
+
 **Man Dies After Brooklyn Subway Attack: What We Know**\
 `Liang Jiecai, a 42-year-old Chinese immigrant, died after an assault by three youths, the youngest of whom is 12.`\
 https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-qu
 **NYT Connections Answers for December 6, 2026**\
 `Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
 https://www.nytimes.com/2026/12/05/crosswords/connections-companion-1274.html
-
-**Today’s Wordle HInts for December 6, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
-https://www.nytimes.com/2026/12/05/crosswords/wordle-review-1996.html
-
-**NYT Strands Hints for December 6, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
-https://www.nytimes.com/2026/12/05/crosswords/strands-sidekick-1008.html
 

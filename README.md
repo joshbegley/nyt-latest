@@ -1,3 +1,7 @@
+**Do Chinese Citizens Have to Tell All to the Communist Party?**\
+`The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.`\
+https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html
+
 **How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law**\
 `Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.`\
 https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/magazine/mother-antidepressants-medicine-ethi
 **Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs**\
 `Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.`\
 https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html
-
-**NYT Connections Answers for December 6, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
-https://www.nytimes.com/2026/12/05/crosswords/connections-companion-1274.html
 
