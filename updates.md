@@ -1,3 +1,7 @@
+**Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48**\
+`Ms. Barrett also appeared in “Law & Order,” “Chicago P.D.” and “Chicago Fire.”`\
+https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html
+
 **The Firing Squad Execution of the Fort Hood Killer**\
 `A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.`\
 https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html

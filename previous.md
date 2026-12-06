@@ -1,3 +1,7 @@
+**Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48**\
+`Ms. Barrett also appeared in “Law & Order,” “Chicago P.D.” and “Chicago Fire.”`\
+https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html
+
 **The Firing Squad Execution of the Fort Hood Killer**\
 `A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.`\
 https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html
 **Jesse Eisenberg on the Brilliance of Julianne Moore**\
 `In “The Debut,” Julianne Moore stars as a housewife who auditions for a role in a community theater musical. Jesse Eisenberg, who wrote and directed the movie, discussed her performance on “The Interview.”`\
 https://www.nytimes.com/video/podcasts/100000011323795/jesse-eisenberg-julianne-moore.html
-
-**Jesse Eisenberg: ‘I Did a Movie With a Complete Blowhard’**\
-`Can you trust a famous person’s public persona? On “The Interview,” Jesse Eisenberg talked about an experience that suggests you probably can’t.`\
-https://www.nytimes.com/video/podcasts/100000011323792/jesse-eisenberg-i-did-a-movie-with-a-complete-blowhard.html
 
