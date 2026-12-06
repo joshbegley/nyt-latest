@@ -26,7 +26,7 @@ https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-
 `It’s the time of year when holiday baking takes over your kitchen.`\
 https://www.nytimes.com/2026/12/06/briefing/cookie-time.html
 
-**Live Updates: Schumer Decision Not to Seek Re-election Sets Off Rare Open Race**\
+**Live Updates: Schumer’s Decision to Not Seek Re-election Sets Off Rare Open Race**\
 `The senator’s departure will start a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
 
