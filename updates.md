@@ -1,3 +1,7 @@
+**Donate This Holiday Season: Victims of Lead Pollution Need Your Help**\
+`Lead is still poisoning the developing world.`\
+https://www.nytimes.com/2026/12/06/opinion/charity-holiday-gift-lead-poisoining.html
+
 **Quote of the Day: A Push to Change the Grimly Familiar Patterns of American Partisanship**\
 `Quotation of the Day for Sunday, December 6, 2026.`\
 https://www.nytimes.com/2026/12/06/pageoneplus/quote-of-the-day-a-push-to-change-the-grimly-familiar-patterns-of-american-partisanship.html

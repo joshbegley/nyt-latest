@@ -1,3 +1,7 @@
+**Donate This Holiday Season: Victims of Lead Pollution Need Your Help**\
+`Lead is still poisoning the developing world.`\
+https://www.nytimes.com/2026/12/06/opinion/charity-holiday-gift-lead-poisoining.html
+
 **Quote of the Day: A Push to Change the Grimly Familiar Patterns of American Partisanship**\
 `Quotation of the Day for Sunday, December 6, 2026.`\
 https://www.nytimes.com/2026/12/06/pageoneplus/quote-of-the-day-a-push-to-change-the-grimly-familiar-patterns-of-american-partisanship.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/crosswords/strands-sidekick-1008.html
 **Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.**\
 `The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.`\
 https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
-
-**Army Set to Execute Nidal Hasan by Firing Squad**\
-`The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.`\
-https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
 
