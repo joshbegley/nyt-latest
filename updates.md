@@ -1,3 +1,7 @@
+**Live Updates: Schumer Decision Not to Seek Re-election Sets Off Rare Open Race**\
+`The senator’s departure will start a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
+https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
+
 **Live Updates: Schumer Decision Not to Seek Re-Election Sets Off Rare Open Race**\
 `The senator’s departure will start a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
