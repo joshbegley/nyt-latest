@@ -58,7 +58,7 @@ https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
 `Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.`\
 https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html
 
-**Court Packing Is a Terrible Idea**\
+**The Last Thing the Supreme Court Needs Is a Cold War**\
 `It would cause more problems than it solves.`\
 https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html
 

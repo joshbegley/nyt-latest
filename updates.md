@@ -1,3 +1,7 @@
+**The Last Thing the Supreme Court Needs Is a Cold War**\
+`It would cause more problems than it solves.`\
+https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html
+
 **GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China**\
 `With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”`\
 https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
