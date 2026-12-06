@@ -90,7 +90,7 @@ https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
 `He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.`\
 https://www.nytimes.com/2026/12/06/science/james-russell-dead.html
 
-**Senator Schumer Says He Will Retire in 2028**\
+**Senator Schumer Says He Will Retire in 2029**\
 `Senator Chuck Schumer, the New York Democrat leader, said he will not seek re-election in 2028, ending a nearly half-century-long congressional career.`\
 https://www.nytimes.com/video/us/politics/100000011328338/chuck-schumer-senate-retirement-2028.html
 
