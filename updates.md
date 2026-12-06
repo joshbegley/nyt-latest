@@ -1,3 +1,7 @@
+**Large Crowd Marches Across Brooklyn Bridge to Honor Subway Attack Victim**\
+`A large crowd gathered in Brooklyn on Saturday and marched to City Hall to honor Liang Jiecai, a chef who died after being attacked on a subway platform, according to the police.`\
+https://www.nytimes.com/video/nyregion/100000011328255/subway-attack-death-rally.html
+
 **Do Chinese Citizens Have to Tell All to the Communist Party?**\
 `The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.`\
 https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html
