@@ -1,3 +1,7 @@
+**Inside the Biggest Parties 2026 and What Celebs Wore**\
+`The best looks from 2026’s most exclusive affairs.`\
+https://www.nytimes.com/2026/12/06/style/best-party-fashion-2026.html
+
 **A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children**\
 `Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.`\
 https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html
@@ -146,13 +150,13 @@ https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tes
 `Several couples and event planners offer some useful tips and important warnings.`\
 https://www.nytimes.com/2026/12/06/style/destination-wedding-tips.html
 
-**Babylist Expands to Stores and Media to Compete in the Momfluencer Era**\
-`Retailers targeting new and expectant parents have increasingly been producing podcasts and giving influencers space to make social videos.`\
-https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
-
 **Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
 `Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
 https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
+
+**Babylist Expands to Stores and Media to Compete in the Momfluencer Era**\
+`Retailers targeting new and expectant parents have increasingly been producing podcasts and giving influencers space to make social videos.`\
+https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
 
 **Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants**\
 `The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/06/pageoneplus/quote-of-the-day-a-push-to-change
 **My Father’s Rusting Rifle and India’s Lost Love for Guns**\
 `The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.`\
 https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html
-
-**This Bar Cards Those Who Look Underage. Under 55, That Is.**\
-`A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.`\
-https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html
 
