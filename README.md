@@ -1,3 +1,7 @@
+**The South Braces for More Tornadoes After Severe Storms Battered the Region**\
+`More than 13 million people were under a tornado watch in parts of Alabama, Georgia, Louisiana, Mississippi and Tennessee on Sunday, after a tornado struck an Arkansas city.`\
+https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
+
 **For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
 `A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.`\
 https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.h
 **Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
 `Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
 https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
-
-**Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants**\
-`The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said.`\
-https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html
 
