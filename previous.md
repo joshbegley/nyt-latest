@@ -46,7 +46,7 @@ https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criti
 `The Israeli opposition leader Gadi Eisenkot has told the country’s president that he was ready to form a new government. If he succeeds, it would clear the way for him to replace Prime Minister Benjamin Netanyahu as Israel’s leader.`\
 https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
 
-**Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel**\
+**Gadi Eisenkot Says He Is Ready to Form Government in Israel**\
 `After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.`\
 https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government
 
