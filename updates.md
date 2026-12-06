@@ -1,3 +1,67 @@
+**Read the document**\
+`Here’s the report on the August air monitoring tests in Port Neches, Texas.`\
+https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-12426-final.html
+
+**Some Californians Call John Wayne Renaming Fight a ‘Waste of Time’**\
+`President Trump announced plans to rename two California landmarks for the actor after local officials voted to remove his name from an airport.`\
+https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
+
+**A Timeline of Chuck Schumer’s Long Political Career**\
+`Senator Chuck Schumer of New York has spent nearly 50 years in Congress, rising to become the top Senate Democrat. Here are some of his career milestones.`\
+https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html
+
+**My Boss Is Telling Me When to Use My P.T.O.**\
+`Plus: Should I give a grad student my anti-uptalk talk?`\
+https://www.nytimes.com/2026/12/06/business/boss-pto-advice.html
+
+**El Niño Is Weakening a Key Natural Defense Against Warming**\
+`Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.`\
+https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html
+
+**‘In That Moment, I Knew That I Couldn’t Be Right’**\
+`A too-good-to-be-true sale in Hell’s Kitchen, Sunset Park birthdays and more reader tales of New York City in this week’s Metropolitan Diary.`\
+https://www.nytimes.com/2026/12/06/nyregion/metropolitan-diary.html
+
+**Nantucket’s Christmas Stroll Can’t Pass a Sobriety Test**\
+`Influencers, wealthy tourists and abundant alcohol are changing the character of the island and one of its most storied traditions, some locals say.`\
+https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html
+
+**Corrections: Dec. 6, 2026**\
+`Corrections that appeared in print on Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/06/pageoneplus/corrections-dec-6-2026.html
+
+**Like Humans, These Wasps Can Recognize Faces**\
+`Paper wasps have specialized brains cells that help them know each one of their frenemies’ faces.`\
+https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html
+
+**Michael Giles Is Dead. He Provided The Beat For Prog Rock**\
+`His tenure with King Crimson, the pioneering British progressive rock band, was brief but made its mark.`\
+https://www.nytimes.com/2026/12/06/arts/music/michael-giles-dead.html
+
+**Planning for a Retirement They Didn’t Think They’d Live to See**\
+`Medical advances have allowed people with some chronic illnesses, like cystic fibrosis, to extend their lives and consider retiring. Paying for it is a challenge.`\
+https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html
+
+**After Four Messy Years, Kohl’s Finally Picks Up the Clutter**\
+`Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.`\
+https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html
+
+**Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading**\
+`The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.`\
+https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html
+
+**A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget**\
+`Soaring ticket costs. Alarming stadium concession prices. Being a sports fan comes at a high cost.`\
+https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html
+
+**Book Review: ‘The Letters I Never Sent,’ by Davide De Pierro**\
+`In “The Letters I Never Sent,” Davide De Pierro follows a man longing for the love of his life.`\
+https://www.nytimes.com/2026/12/06/books/review/davide-depierro-the-letters-i-never-sent.html
+
+**Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?**\
+`Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.`\
+https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html
+
 **Schumer Will Retire in 2028, Ending a Nearly Half-Century Run**\
 `The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
 https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
