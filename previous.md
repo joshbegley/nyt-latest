@@ -1,4 +1,4 @@
-**Blanche Says There Is No Evidence Nvidia C.E.O. Was National Security Risk**\
+**Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk**\
 `“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.`\
 https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html
 
@@ -178,13 +178,13 @@ https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tes
 `Several couples and event planners offer some useful tips and important warnings.`\
 https://www.nytimes.com/2026/12/06/style/destination-wedding-tips.html
 
-**Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
-`Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
-https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
-
 **Babylist Expands to Stores and Media to Compete in the Momfluencer Era**\
 `Retailers targeting new and expectant parents have increasingly been producing podcasts and giving influencers space to make social videos.`\
 https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
+
+**Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
+`Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
+https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
 
 **Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants**\
 `The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said.`\

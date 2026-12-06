@@ -1,3 +1,7 @@
+**For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
+`A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.`\
+https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html
+
 **Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk**\
 `“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.`\
 https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html
@@ -162,13 +166,13 @@ https://www.nytimes.com/2026/12/06/books/review/davide-depierro-the-letters-i-ne
 `Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.`\
 https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html
 
-**John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’**\
-`The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”`\
-https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html
-
 **Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run**\
 `The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
 https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
+
+**John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’**\
+`The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”`\
+https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html
 
 **Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.**\
 `The chemical industry has pushed the administration to exempt scores of polluters from new regulations.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-m
 **Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants**\
 `The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said.`\
 https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html
-
-**Can You Guess the Classic Holiday Movie Home? Take This Quiz.**\
-`Houses dressed up with lights and dusted with snow are fixtures in our favorite holiday films. Guess which ones these homes starred in.`\
-https://www.nytimes.com/quiz/2026/12/06/realestate/holiday-movie-houses-quiz.html
 
