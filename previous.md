@@ -1,3 +1,11 @@
+**C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence**\
+`John Ratcliffe, the C.I.A. director, said it was good China’s efforts to obtain Nvidia chips had come into public scrutiny now, while the United States still had a lead in A.I. over Beijing.`\
+https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html
+
+**Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood**\
+`Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad. Outside the military base, those who oppose the death penalty protested.`\
+https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html
+
 **Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48**\
 `Ms. Barrett also appeared in “Law & Order,” “Chicago P.D.” and “Chicago Fire.”`\
 https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-ch
 **Ava DuVernay on Tackling 160 Years of History in ’14th’**\
 `Her timely new Netflix documentary delves into the background and ramifications of the amendment. Yet she never intended to be a Constitution nerd.`\
 https://www.nytimes.com/2026/12/05/movies/ava-duvernay-14th-netflix.html
-
-**Uncrustables Announced a Possible Shortage. Cue Panic.**\
-`Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.`\
-https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html
-
-**Jesse Eisenberg on the Brilliance of Julianne Moore**\
-`In “The Debut,” Julianne Moore stars as a housewife who auditions for a role in a community theater musical. Jesse Eisenberg, who wrote and directed the movie, discussed her performance on “The Interview.”`\
-https://www.nytimes.com/video/podcasts/100000011323795/jesse-eisenberg-julianne-moore.html
 

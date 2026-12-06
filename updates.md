@@ -1,3 +1,11 @@
+**C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence**\
+`John Ratcliffe, the C.I.A. director, said it was good China’s efforts to obtain Nvidia chips had come into public scrutiny now, while the United States still had a lead in A.I. over Beijing.`\
+https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html
+
+**Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood**\
+`Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad. Outside the military base, those who oppose the death penalty protested.`\
+https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html
+
 **Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48**\
 `Ms. Barrett also appeared in “Law & Order,” “Chicago P.D.” and “Chicago Fire.”`\
 https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html
