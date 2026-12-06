@@ -1,3 +1,7 @@
+**Tornadoes Strike the South Hours After Severe Storms Battered the Region**\
+`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that severely damaged an Arkansas city and injured dozens.`\
+https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
+
 **‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz**\
 `The Pentagon also announced that it would no longer label such incidents as “friendly fire.”`\
 https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html

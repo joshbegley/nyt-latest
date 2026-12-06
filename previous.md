@@ -50,8 +50,8 @@ https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-e
 `After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.`\
 https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government
 
-**The South Braces for More Tornadoes After Severe Storms Battered the Region**\
-`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that struck an Arkansas city and injured dozens.`\
+**Tornadoes Strike the South Hours After Severe Storms Battered the Region**\
+`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that severely damaged an Arkansas city and injured dozens.`\
 https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
 
 **For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
