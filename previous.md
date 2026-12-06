@@ -1,3 +1,15 @@
+**Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested**\
+`Fawn Weaver, who created the label to honor a formerly enslaved distiller for Jack Daniel, is being held in Texas at the F.B.I.’s request.`\
+https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html
+
+**Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia**\
+`In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.`\
+https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html
+
+**Gadi Eisenkot Says He’s Ready to Form a Government in Israel**\
+`Gadi Eisenkot, the center-right Israeli opposition leader, said on Sunday he was ready to form a new government in Israel.`\
+https://www.nytimes.com/video/world/europe/100000011328781/gadi-eisenkot-israel-government.html
+
 **Trip to the Top**\
 `March into the latest collaboration between Kevin Christian and Andrea Carla Michaels.`\
 https://www.nytimes.com/2026/12/06/crosswords/daily-puzzle-2026-12-07.html
@@ -173,16 +185,4 @@ https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
 **A Timeline of Chuck Schumer’s Long Political Career**\
 `Senator Chuck Schumer of New York has spent nearly 50 years in Congress, rising to become the top Senate Democrat. Here are some of his career milestones.`\
 https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html
-
-**My Boss Is Telling Me When to Use My P.T.O.**\
-`Plus: Should I give a grad student my anti-uptalk talk?`\
-https://www.nytimes.com/2026/12/06/business/boss-pto-advice.html
-
-**El Niño Is Weakening a Key Natural Defense Against Warming**\
-`Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.`\
-https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html
-
-**‘In That Moment, I Knew That I Couldn’t Be Right’**\
-`A too-good-to-be-true sale in Hell’s Kitchen, Sunset Park birthdays and more reader tales of New York City in this week’s Metropolitan Diary.`\
-https://www.nytimes.com/2026/12/06/nyregion/metropolitan-diary.html
 

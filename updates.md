@@ -1,3 +1,15 @@
+**Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested**\
+`Fawn Weaver, who created the label to honor a formerly enslaved distiller for Jack Daniel, is being held in Texas at the F.B.I.’s request.`\
+https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html
+
+**Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia**\
+`In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.`\
+https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html
+
+**Gadi Eisenkot Says He’s Ready to Form a Government in Israel**\
+`Gadi Eisenkot, the center-right Israeli opposition leader, said on Sunday he was ready to form a new government in Israel.`\
+https://www.nytimes.com/video/world/europe/100000011328781/gadi-eisenkot-israel-government.html
+
 **Trip to the Top**\
 `March into the latest collaboration between Kevin Christian and Andrea Carla Michaels.`\
 https://www.nytimes.com/2026/12/06/crosswords/daily-puzzle-2026-12-07.html
