@@ -94,7 +94,7 @@ https://www.nytimes.com/video/embedded/opinion/100000011182239/the-revolution-ag
 `Here’s the report on the August air monitoring tests in Port Neches, Texas.`\
 https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-12426-final.html
 
-**Renaming Santiago Peak and San Bernardino Forest a ‘Waste of Time’, Some Californians Say**\
+**Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say**\
 `President Trump announced plans to rename two California landmarks for the actor after local officials voted to remove his name from an airport.`\
 https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
 
@@ -170,13 +170,13 @@ https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tes
 `Several couples and event planners offer some useful tips and important warnings.`\
 https://www.nytimes.com/2026/12/06/style/destination-wedding-tips.html
 
-**Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
-`Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
-https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
-
 **Babylist Expands to Stores and Media to Compete in the Momfluencer Era**\
 `Retailers targeting new and expectant parents have increasingly been producing podcasts and giving influencers space to make social videos.`\
 https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
+
+**Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
+`Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
+https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
 
 **Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants**\
 `The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said.`\
