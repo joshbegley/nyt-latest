@@ -1,3 +1,7 @@
+**The Revolution Against Death**\
+`The dream of living forever draws eager attendees to a conference in San Diego.`\
+https://www.nytimes.com/video/opinion/100000011182239/the-revolution-against-death.html
+
 **Read the document**\
 `Here’s the report on the August air monitoring tests in Port Neches, Texas.`\
 https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-12426-final.html
