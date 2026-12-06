@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html
 
 **Who Is Gadi Eisenkot?**\
-`Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. The vote would clear the way for him to replace replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
+`Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. The vote would clear the way for him to replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
 https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
 
 **Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel**\
@@ -189,8 +189,4 @@ https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed
 **Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run**\
 `The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
 https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
-
-**Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.**\
-`The chemical industry has pushed the administration to exempt scores of polluters from new regulations.`\
-https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html
 
