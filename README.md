@@ -1,3 +1,11 @@
+**La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91**\
+`He and his droning Theater of Eternal Music ensemble emerged from influences that included blues, jazz, cowboy tunes, Mormon hymns and Hindustani music.`\
+https://www.nytimes.com/2026/12/06/arts/music/la-monte-young-dead.html
+
+**Harvard Business School Is Teaching … Spirituality?**\
+`As the moral commitments of chief executives like Jensen Huang face scrutiny, one class hopes future business leaders will cultivate a richer inner life.`\
+https://www.nytimes.com/2026/12/06/briefing/harvard-business-school.html
+
 **Inside the Biggest Parties 2026 and What Celebs Wore**\
 `The best looks from 2026’s most exclusive affairs.`\
 https://www.nytimes.com/2026/12/06/style/best-party-fashion-2026.html
@@ -134,13 +142,13 @@ https://www.nytimes.com/2026/12/06/books/review/davide-depierro-the-letters-i-ne
 `Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.`\
 https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html
 
-**John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’**\
-`The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”`\
-https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html
-
 **Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run**\
 `The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
 https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
+
+**John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’**\
+`The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”`\
+https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html
 
 **Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.**\
 `The chemical industry has pushed the administration to exempt scores of polluters from new regulations.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.
 **Donate This Holiday Season: Victims of Lead Pollution Need Your Help**\
 `Lead is still poisoning the developing world.`\
 https://www.nytimes.com/2026/12/06/opinion/charity-holiday-gift-lead-poisoining.html
-
-**Quote of the Day: A Push to Change the Grimly Familiar Patterns of American Partisanship**\
-`Quotation of the Day for Sunday, December 6, 2026.`\
-https://www.nytimes.com/2026/12/06/pageoneplus/quote-of-the-day-a-push-to-change-the-grimly-familiar-patterns-of-american-partisanship.html
-
-**My Father’s Rusting Rifle and India’s Lost Love for Guns**\
-`The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.`\
-https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html
 
