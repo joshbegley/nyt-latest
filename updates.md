@@ -1,3 +1,7 @@
+**Inside the Biggest Parties 2026 and What Celebs Wore**\
+`The best looks from 2026’s most exclusive affairs.`\
+https://www.nytimes.com/2026/12/06/style/best-party-fashion-2026.html
+
 **A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children**\
 `Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.`\
 https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html
