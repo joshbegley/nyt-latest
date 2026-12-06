@@ -1,3 +1,7 @@
+**Cookie Time**\
+`It’s the time of year when holiday baking takes over your kitchen.`\
+https://www.nytimes.com/2026/12/06/briefing/cookie-time.html
+
 **Live Updates: Senator Chuck Schumer Will Not Seek Re-Election in 2028**\
 `His planned departure will end his nearly half-century in Congress and clear the way for a major contest for a rare open Senate seat in New York. He had faced questions about whether he could win another term.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html
 **The Firing Squad Execution of the Fort Hood Killer**\
 `A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.`\
 https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html
-
-**Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election**\
-`A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.`\
-https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html
 
