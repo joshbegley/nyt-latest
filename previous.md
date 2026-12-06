@@ -1,3 +1,11 @@
+**Yemen’s Houthis Hit Saudi Skyscraper in Riyadh**\
+`The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.`\
+https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html
+
+**Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?**\
+`Representative Alexandria Ocasio-Cortez could pursue an open Senate seat she would be an early favorite to win, or a more challenging and risky bid for the White House.`\
+https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html
+
 **Breaking Ukraine’s Will**\
 `Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.`\
 https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/06/arts/music/michael-giles-dead.html
 **Planning for a Retirement They Didn’t Think They’d Live to See**\
 `Medical advances have allowed people with some chronic illnesses, like cystic fibrosis, to extend their lives and consider retiring. Paying for it is a challenge.`\
 https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html
-
-**After Four Messy Years, Kohl’s Finally Picks Up the Clutter**\
-`Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.`\
-https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html
-
-**Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading**\
-`The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.`\
-https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html
 

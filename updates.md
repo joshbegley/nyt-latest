@@ -1,3 +1,11 @@
+**Yemen’s Houthis Hit Saudi Skyscraper in Riyadh**\
+`The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.`\
+https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html
+
+**Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?**\
+`Representative Alexandria Ocasio-Cortez could pursue an open Senate seat she would be an early favorite to win, or a more challenging and risky bid for the White House.`\
+https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html
+
 **Breaking Ukraine’s Will**\
 `Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.`\
 https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html
