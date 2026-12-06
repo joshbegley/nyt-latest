@@ -1,3 +1,7 @@
+**Live Updates: Schumer’s Decision to Not Seek Re-election Sets Off Rare Open Race**\
+`The senator’s departure will start a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
+https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
+
 **The Revolution Against Death**\
 `The dream of living forever draws eager attendees to a conference in San Diego.`\
 https://www.nytimes.com/video/embedded/opinion/100000011182239/the-revolution-against-death.html
