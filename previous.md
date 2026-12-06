@@ -1,3 +1,7 @@
+**Live Updates: Senator Chuck Schumer Will Not Seek Re-Election in 2028**\
+`His planned departure will end his nearly half-century in Congress and clear the way for a major contest for a rare open Senate seat in New York. He had faced questions about whether he could win another term.`\
+https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
+
 **Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms**\
 `Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government.`\
 https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html
 **Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election**\
 `A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.`\
 https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html
-
-**China Tested a Space-Based Weapon, U.S. Official Says**\
-`Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.`\
-https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html
 
