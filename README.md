@@ -134,13 +134,13 @@ https://www.nytimes.com/2026/12/06/books/review/davide-depierro-the-letters-i-ne
 `Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.`\
 https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html
 
-**Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run**\
-`The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
-https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
-
 **John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’**\
 `The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”`\
 https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html
+
+**Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run**\
+`The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
+https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
 
 **Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.**\
 `The chemical industry has pushed the administration to exempt scores of polluters from new regulations.`\
