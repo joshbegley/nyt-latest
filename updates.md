@@ -1,3 +1,7 @@
+**Australia Honors Victims of Bondi Beach Shooting One Year Later**\
+`The Bondi Beach community gathered to remember the 16 victims of a terrorist attack last year. Leaders of the Jewish community and Australian government spoke at the event.`\
+https://www.nytimes.com/video/world/australia/100000011328481/bondi-beach-australia-terror-attack.html
+
 **Yemen’s Houthis Hit Saudi Skyscraper in Riyadh**\
 `The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.`\
 https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html

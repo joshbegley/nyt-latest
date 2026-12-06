@@ -39,7 +39,7 @@ https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-e
 https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government
 
 **The South Braces for More Tornadoes After Severe Storms Battered the Region**\
-`More than 13 million people were under a tornado watch in parts of Alabama, Georgia, Louisiana, Mississippi and Tennessee on Sunday, after a tornado struck an Arkansas city.`\
+`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that struck an Arkansas city and injured dozens.`\
 https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
 
 **For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
