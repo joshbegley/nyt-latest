@@ -1,3 +1,7 @@
+**Australia Honors Victims of Bondi Beach Shooting One Year Later**\
+`The Bondi Beach community gathered to remember the 16 victims of a terrorist attack last year. Leaders of the Jewish community and Australian government spoke at the event.`\
+https://www.nytimes.com/video/world/australia/100000011328481/bondi-beach-australia-terror-attack.html
+
 **Yemen’s Houthis Hit Saudi Skyscraper in Riyadh**\
 `The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.`\
 https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html
 **Michael Giles Is Dead. He Provided The Beat For Prog Rock**\
 `His tenure with King Crimson, the pioneering British progressive rock band, was brief but made its mark.`\
 https://www.nytimes.com/2026/12/06/arts/music/michael-giles-dead.html
-
-**Planning for a Retirement They Didn’t Think They’d Live to See**\
-`Medical advances have allowed people with some chronic illnesses, like cystic fibrosis, to extend their lives and consider retiring. Paying for it is a challenge.`\
-https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html
 
