@@ -1,3 +1,7 @@
+**G.O.P. Lawmakers Turn Up Pressure on Lutnick to Answer on China Chip Exports**\
+`With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”`\
+https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
+
 **James Russell Has Died. He Created the Technology Behind Compact Discs.**\
 `He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.`\
 https://www.nytimes.com/2026/12/06/science/james-russell-dead.html

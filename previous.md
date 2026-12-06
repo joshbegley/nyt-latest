@@ -1,3 +1,7 @@
+**G.O.P. Lawmakers Turn Up Pressure on Lutnick to Answer on China Chip Exports**\
+`With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”`\
+https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
+
 **James Russell Has Died. He Created the Technology Behind Compact Discs.**\
 `He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.`\
 https://www.nytimes.com/2026/12/06/science/james-russell-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/nyregion/100000011328255/subway-attack-death-rally
 **Do Chinese Citizens Have to Tell All to the Communist Party?**\
 `The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.`\
 https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html
-
-**How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law**\
-`Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.`\
-https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html
 
