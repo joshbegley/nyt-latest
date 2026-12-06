@@ -1,3 +1,19 @@
+**Creamy Tortellini Soup, Hoisin Garlic Noodles and Sausage-Bean Toasts**\
+`Because — as delightful a thought as it is — one can’t subsist on holiday cookies alone.`\
+https://www.nytimes.com/2026/12/06/dining/creamy-tortellini-soup-hoisin-garlic-noodles-and-sausage-bean-toasts.html
+
+**We’re Sucking All the Fun Out of Jane Austen**\
+`Part of the novelist’s singular genius was combining romance with humor. But in the recent screen adaptations of her work, we get only one or the other.`\
+https://www.nytimes.com/2026/12/06/opinion/pride-and-prejudice-jane-austen.html
+
+**The Silver Lining of a Smaller Global Population**\
+`Readers respond to an Opinion guest essay, “A Three-Part Playbook for the Coming Population Bust.”`\
+https://www.nytimes.com/2026/12/06/opinion/smaller-global-population.html
+
+**On ‘S.N.L.’: Bowen Yang, Kate McKinnon Return, Joining Amanda Seyfried**\
+`Bowen Yang returned to play the Nvidia executive and Kate McKinnon revisited her role as Senator Elizabeth Warren in a “Saturday Night Live” episode hosted by Amanda Seyfried.`\
+https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-amanda-seyfried.html
+
 **Cookie Time**\
 `It’s the time of year when holiday baking takes over your kitchen.`\
 https://www.nytimes.com/2026/12/06/briefing/cookie-time.html
@@ -70,7 +86,7 @@ https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html
 `A too-good-to-be-true sale in Hell’s Kitchen, Sunset Park birthdays and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/06/nyregion/metropolitan-diary.html
 
-**Nantucket’s Christmas Stroll Can’t Pass a Sobriety Test**\
+**Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger**\
 `Influencers, wealthy tourists and abundant alcohol are changing the character of the island and one of its most storied traditions, some locals say.`\
 https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html
 
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-
 **From the Front Page: Slavery Is Abolished on Dec. 6, 1865**\
 `Georgia ratified the 13th Amendment, providing the final state approval needed to abolish slavery and involuntary servitude, except as punishment for a crime, in the U.S.`\
 https://www.nytimes.com/2026/12/06/learning/from-the-front-page-slavery-is-abolished-on-dec-6-1865.html
-
-**C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence**\
-`John Ratcliffe, the C.I.A. director, said it was good China’s efforts to obtain Nvidia chips had come into public scrutiny now, while the United States still had a lead in A.I. over Beijing.`\
-https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html
-
-**Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood**\
-`Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad. Outside the military base, those who oppose the death penalty protested.`\
-https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html
-
-**Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48**\
-`Ms. Barrett also appeared in “Law & Order,” “Chicago P.D.” and “Chicago Fire.”`\
-https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html
-
-**The Firing Squad Execution of the Fort Hood Killer**\
-`A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.`\
-https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html
 

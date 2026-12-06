@@ -1,3 +1,23 @@
+**Creamy Tortellini Soup, Hoisin Garlic Noodles and Sausage-Bean Toasts**\
+`Because — as delightful a thought as it is — one can’t subsist on holiday cookies alone.`\
+https://www.nytimes.com/2026/12/06/dining/creamy-tortellini-soup-hoisin-garlic-noodles-and-sausage-bean-toasts.html
+
+**We’re Sucking All the Fun Out of Jane Austen**\
+`Part of the novelist’s singular genius was combining romance with humor. But in the recent screen adaptations of her work, we get only one or the other.`\
+https://www.nytimes.com/2026/12/06/opinion/pride-and-prejudice-jane-austen.html
+
+**The Silver Lining of a Smaller Global Population**\
+`Readers respond to an Opinion guest essay, “A Three-Part Playbook for the Coming Population Bust.”`\
+https://www.nytimes.com/2026/12/06/opinion/smaller-global-population.html
+
+**On ‘S.N.L.’: Bowen Yang, Kate McKinnon Return, Joining Amanda Seyfried**\
+`Bowen Yang returned to play the Nvidia executive and Kate McKinnon revisited her role as Senator Elizabeth Warren in a “Saturday Night Live” episode hosted by Amanda Seyfried.`\
+https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-amanda-seyfried.html
+
+**Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger**\
+`Influencers, wealthy tourists and abundant alcohol are changing the character of the island and one of its most storied traditions, some locals say.`\
+https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html
+
 **Live Updates: Democrats React to Schumer Decision Not to Seek Re-Election**\
 `The senator’s departure will open a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
