@@ -1,3 +1,7 @@
+**U.S. to Buy Delaney Hall Detention Center in Newark, Records Show**\
+`Some politicians fear the purchase of the privately run center from the Geo Group could further hamper scrutiny of the troubled facility.`\
+https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html
+
 **Australia Honors Victims of Bondi Beach Shooting One Year Later**\
 `The Bondi Beach community gathered to remember the 16 victims of a terrorist attack last year. Leaders of the Jewish community and Australian government spoke at the event.`\
 https://www.nytimes.com/video/world/australia/100000011328481/bondi-beach-australia-terror-attack.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/pageoneplus/corrections-dec-6-2026.html
 **Like Humans, These Wasps Can Recognize Faces**\
 `Paper wasps have specialized brains cells that help them know each one of their frenemies’ faces.`\
 https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html
-
-**Michael Giles Is Dead. He Provided The Beat For Prog Rock**\
-`His tenure with King Crimson, the pioneering British progressive rock band, was brief but made its mark.`\
-https://www.nytimes.com/2026/12/06/arts/music/michael-giles-dead.html
 

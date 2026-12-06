@@ -1,3 +1,7 @@
+**U.S. to Buy Delaney Hall Detention Center in Newark, Records Show**\
+`Some politicians fear the purchase of the privately run center from the Geo Group could further hamper scrutiny of the troubled facility.`\
+https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html
+
 **The South Braces for More Tornadoes After Severe Storms Battered the Region**\
 `An unusual storm system for December stirred up severe weather on Sunday, including a tornado that struck an Arkansas city and injured dozens.`\
 https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
