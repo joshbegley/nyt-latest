@@ -1,3 +1,19 @@
+**Trump Posts Renderings of a Transformed Kennedy Center to Truth Social**\
+`The day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted renderings of the venue wreathed in neoclassical columns.`\
+https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html
+
+**Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge**\
+`Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.`\
+https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html
+
+**Hiker’s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks**\
+`Custer County Search and Rescue said it recovered the hiker’s body in the Sangre de Cristo mountain range on Friday. On Nov. 24, the body of another hiker was recovered.`\
+https://www.nytimes.com/2026/12/06/us/hiker-fall-death-colorado.html
+
+**Who Is Gadi Eisenkot?**\
+`The Israeli opposition leader Gadi Eisenkot has told the country’s president that he was ready to form a new government. If he succeeds, it would clear the way for him to replace Prime Minister Benjamin Netanyahu as Israel’s leader.`\
+https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
+
 **Who Is Gadi Eisenkot?**\
 `Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. The vote would clear the way for him to replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
 https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html

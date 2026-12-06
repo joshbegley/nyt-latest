@@ -1,9 +1,21 @@
+**Trump Posts Renderings of a Transformed Kennedy Center to Truth Social**\
+`The day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted renderings of the venue wreathed in neoclassical columns.`\
+https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html
+
+**Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge**\
+`Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.`\
+https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html
+
+**Hiker’s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks**\
+`Custer County Search and Rescue said it recovered the hiker’s body in the Sangre de Cristo mountain range on Friday. On Nov. 24, the body of another hiker was recovered.`\
+https://www.nytimes.com/2026/12/06/us/hiker-fall-death-colorado.html
+
 **Chuck Schumer Announces Retirement After Recent Criticisms From Democrats**\
 `Senator Chuck Schumer’s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.`\
 https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html
 
 **Who Is Gadi Eisenkot?**\
-`Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. The vote would clear the way for him to replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
+`The Israeli opposition leader Gadi Eisenkot has told the country’s president that he was ready to form a new government. If he succeeds, it would clear the way for him to replace Prime Minister Benjamin Netanyahu as Israel’s leader.`\
 https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
 
 **Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel**\
@@ -173,20 +185,4 @@ https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-tradin
 **A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget**\
 `Soaring ticket costs. Alarming stadium concession prices. Being a sports fan comes at a high cost.`\
 https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html
-
-**Book Review: ‘The Letters I Never Sent,’ by Davide De Pierro**\
-`In “The Letters I Never Sent,” Davide De Pierro follows a man longing for the love of his life.`\
-https://www.nytimes.com/2026/12/06/books/review/davide-depierro-the-letters-i-never-sent.html
-
-**Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?**\
-`Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.`\
-https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html
-
-**John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’**\
-`The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”`\
-https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html
-
-**Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run**\
-`The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
-https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
 
