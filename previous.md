@@ -1,3 +1,7 @@
+**A Simple but Luxurious Roast Chicken Recipe From a French Mom**\
+`It’s the brandy that puts it over the top, adding a heady perfume to the rich, caramelized meat.`\
+https://www.nytimes.com/2026/12/06/dining/a-simple-but-luxurious-roast-chicken-recipe-from-a-french-mom.html
+
 **La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91**\
 `He and his droning Theater of Eternal Music ensemble emerged from influences that included blues, jazz, cowboy tunes, Mormon hymns and Hindustani music.`\
 https://www.nytimes.com/2026/12/06/arts/music/la-monte-young-dead.html
@@ -34,8 +38,8 @@ https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-
 `It’s the time of year when holiday baking takes over your kitchen.`\
 https://www.nytimes.com/2026/12/06/briefing/cookie-time.html
 
-**Live Updates: Schumer’s Decision to Not Seek Re-election Sets Off Rare Open Race**\
-`The senator’s departure will start a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
+**Live Updates: Schumer Addresses Decision Not to Seek Re-election**\
+`The senator told The Times that he would not seek re-election in 2028. His departure will open a major contest for his seat and leadership of his party in the Senate.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
 
 **Israel’s Eisenkot Pushes to Form a Government as Deadline Looms**\
@@ -142,13 +146,13 @@ https://www.nytimes.com/2026/12/06/books/review/davide-depierro-the-letters-i-ne
 `Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.`\
 https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html
 
-**Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run**\
-`The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
-https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
-
 **John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’**\
 `The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”`\
 https://www.nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html
+
+**Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run**\
+`The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
+https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
 
 **Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.**\
 `The chemical industry has pushed the administration to exempt scores of polluters from new regulations.`\
@@ -158,13 +162,13 @@ https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tes
 `Several couples and event planners offer some useful tips and important warnings.`\
 https://www.nytimes.com/2026/12/06/style/destination-wedding-tips.html
 
-**Babylist Expands to Stores and Media to Compete in the Momfluencer Era**\
-`Retailers targeting new and expectant parents have increasingly been producing podcasts and giving influencers space to make social videos.`\
-https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
-
 **Puppets Bring Magic to ‘A Midsummer Night’s Dream’**\
 `Puppets join the cast of “A Midsummer Night’s Dream,” Shakespeare’s comedy about love’s enchantment, in a new show in Washington, D.C. The Times’ chief theater critic, Helen Shaw, looks behind the scenes at a rehearsal.`\
 https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-midsummer-nights-dream.html
+
+**Babylist Expands to Stores and Media to Compete in the Momfluencer Era**\
+`Retailers targeting new and expectant parents have increasingly been producing podcasts and giving influencers space to make social videos.`\
+https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html
 
 **Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants**\
 `The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/06/crosswords/spelling-bee-forum.html
 **Man Dies After Brooklyn Subway Attack: What We Know**\
 `Liang Jiecai, a 42-year-old Chinese immigrant, died after an assault by three youths, the youngest of whom is 12.`\
 https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html
-
-**Donate This Holiday Season: Victims of Lead Pollution Need Your Help**\
-`Lead is still poisoning the developing world.`\
-https://www.nytimes.com/2026/12/06/opinion/charity-holiday-gift-lead-poisoining.html
 

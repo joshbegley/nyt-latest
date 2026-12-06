@@ -1,3 +1,11 @@
+**A Simple but Luxurious Roast Chicken Recipe From a French Mom**\
+`It’s the brandy that puts it over the top, adding a heady perfume to the rich, caramelized meat.`\
+https://www.nytimes.com/2026/12/06/dining/a-simple-but-luxurious-roast-chicken-recipe-from-a-french-mom.html
+
+**Live Updates: Schumer Addresses Decision Not to Seek Re-election**\
+`The senator told The Times that he would not seek re-election in 2028. His departure will open a major contest for his seat and leadership of his party in the Senate.`\
+https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
+
 **La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91**\
 `He and his droning Theater of Eternal Music ensemble emerged from influences that included blues, jazz, cowboy tunes, Mormon hymns and Hindustani music.`\
 https://www.nytimes.com/2026/12/06/arts/music/la-monte-young-dead.html
