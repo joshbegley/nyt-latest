@@ -1,0 +1,196 @@
+**Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients**\
+`In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.`\
+https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html
+
+**Stage Names**\
+`Michael Lieberman brings down the house with this magnificent Sunday solve.`\
+https://www.nytimes.com/2026/12/05/crosswords/daily-puzzle-2026-12-06.html
+
+**Susan Russo, Who Challenged Her Firing Over the Pledge of Allegiance, Has Died**\
+`She was dismissed from her job as an art teacher in 1970 then successfully sued her school district for violating her First Amendment rights.`\
+https://www.nytimes.com/2026/12/05/us/susan-russo-dead.html
+
+**U.S. Military Is Investigating Friendly Fire in F-16 Downing**\
+`Investigators are examining several possible causes for the strike in the Strait of Hormuz on Friday, officials said. A leading theory is that another U.S. aircraft was involved.`\
+https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html
+
+**Protesters Call for Change After Latest ICE Shooting in Texas**\
+`An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.`\
+https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html
+
+**The Political Weight of Being Mayor Mamdani: Some People Notice Everything**\
+`A recreational sports injury. A mustache. A change in his physique. Zohran Mamdani, New York City’s youthful mayor, dabbles in the rites of early middle age.`\
+https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html
+
+**Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing**\
+`In a sentencing filing, Luigi Mangione’s lawyers said he was driven to kill a UnitedHealthcare chief executive after crippling pain and his struggles with navigating the health care system.`\
+https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html
+
+**Fort Hood Shooter Is Executed by Firing Squad**\
+`Nidal Malik Hasan, a former Army major, was executed by a firing squad on Saturday at Fort Hood, the same Texas military base where he killed 13 people and injured 32 others in 2009.`\
+https://www.nytimes.com/video/us/100000011327722/execution-nidal-hasan-fort-hood.html
+
+**ICE Agent Shoots Man in San Antonio, Police Say**\
+`A man was shot by a federal immigration agent in San Antonio on Friday, with a witness suggesting that the man had been shot in the back while fleeing. The man was in stable condition, an official said.`\
+https://www.nytimes.com/video/us/100000011327537/ice-shooting-san-antonio.html
+
+**He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame**\
+`A 36-year-old Missouri man likely died from a tick-induced meat allergy, according to a new journal paper. Experts say the syndrome is spreading.`\
+https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html
+
+**Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad**\
+`Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.`\
+https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html
+
+**How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing**\
+`Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.`\
+https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html
+
+**After Months of Delay, Smithsonian Submits Board Replacements to Congress**\
+`The board governing the Smithsonian Institution has had several vacancies since the spring, but the incoming Democratic Congress seems to have shifted the landscape.`\
+https://www.nytimes.com/2026/12/05/arts/design/smithsonian-institution-trump-board-vacancies.html
+
+**A Danish Feast With Christmas Ornaments and Handmade Brooms**\
+`Outside of Copenhagen, three design aficionados hosted a preview of a holiday market showcasing Japanese arts and crafts.`\
+https://www.nytimes.com/2026/12/05/t-magazine/danish-feast-japanese-christmas-market.html
+
+**Jim Crow’s Favorite Rule**\
+`Does the filibuster really protect vulnerable minorities?`\
+https://www.nytimes.com/2026/12/05/opinion/filibuster-senate-majority-minority.html
+
+**No Overcooked Scallops Here**\
+`This recipe for buttery scallops with lemon and herbs will give you perfectly seared scallops with tender — not rubbery — interiors.`\
+https://www.nytimes.com/2026/12/05/dining/no-overcooked-scallops-here.html
+
+**Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival**\
+`Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.`\
+https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html
+
+**Trump Appoints Michael Waltz as White House Press Secretary**\
+`President Trump announced on Friday that Michael Waltz, the U.S. ambassador to the United Nations and the president’s former national security adviser, would be the next White House press secretary.`\
+https://www.nytimes.com/video/us/politics/100000011327565/trump-michael-waltz-press-secretary.html
+
+**Skydance Has a New Co-C.E.O. Some Call Him the Terminator.**\
+`When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.`\
+https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html
+
+**M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.**\
+`Team owners have different incentives.`\
+https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html
+
+**The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.**\
+`A White House that will sabotage a government abroad may well subvert democracy at home.`\
+https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html
+
+**Jensen Huang Is Republicans’ Get-Out-of-Trump-Free Card**\
+`This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
+https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html
+
+**Jensen Huang, a Weakened Trump and a Suspect Industry**\
+`Jensen Huang, the chief executive of Nvidia, sat through a bipartisan grilling from senators this week. On “The Opinions,” the columnist Carlos Lozada argues that the scandal presents Republicans with a convenient moment to rediscover their oversight powers. “Republicans are looking for a way to distance themselves from Trump, and the timing of this particular scandal therefore kind of works out for them,” he says.`\
+https://www.nytimes.com/video/opinion/100000011324014/jensen-huang-a-weakened-trump-and-a-suspect-industry.html
+
+**The Fake A.I. Freakout We Fall for Every Time**\
+`Imminent A.I. apocalypse may not be real, but the profits sure are.`\
+https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html
+
+**Grand Theft Chips**\
+`Congress awakens to critique the merger of Huang & Huang.`\
+https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html
+
+**What Life Isn’t Worth 8 Cents?**\
+`If you could save a life for basically no money, would you?`\
+https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html
+
+**Local Journalism Is in an Alarming Decline. But This Nonprofit Helps Newsrooms Thrive.**\
+`This holiday season, we hope you will consider supporting local news.`\
+https://www.nytimes.com/2026/12/05/opinion/communities-fund-local-journalism-ajp.html
+
+**The Reality of Being Disabled**\
+`Readers respond to Aaron Retica’s essay about the challenges of navigating the world with a disability.`\
+https://www.nytimes.com/2026/12/05/opinion/disability.html
+
+**Cells and the Single Woman**\
+`This was just what the world needed.`\
+https://www.nytimes.com/2026/12/05/opinion/madeline-cash-nyt-175.html
+
+**Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says**\
+`“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.`\
+https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html
+
+**Did Jensen Huang Help Washington Find Its Backbone?**\
+`This week in politics: the unlikely scandal giving Republicans and Democrats common ground.`\
+https://www.nytimes.com/video/opinion/100000011324010/did-jensen-huang-help-washington-find-its-backbone.html
+
+**Annual Review**\
+`It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?`\
+https://www.nytimes.com/2026/12/05/briefing/annual-review.html
+
+**My Ailing Mother Is Against Antidepressants. Can We Slip Them to Her Anyway?**\
+`She is very depressed and the medicines could give her some relief in her final days.`\
+https://www.nytimes.com/2026/12/05/magazine/mother-antidepressants-medicine-ethics.html
+
+**Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs**\
+`Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.`\
+https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html
+
+**NYT Connections Answers for December 6, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/05/crosswords/connections-companion-1274.html
+
+**Today’s Wordle HInts for December 6, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/05/crosswords/wordle-review-1996.html
+
+**NYT Strands Hints for December 6, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
+https://www.nytimes.com/2026/12/05/crosswords/strands-sidekick-1008.html
+
+**Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.**\
+`The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.`\
+https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
+
+**Army Set to Execute Nidal Hasan by Firing Squad**\
+`The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.`\
+https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html
+
+**Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook**\
+`Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.`\
+https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html
+
+**Fact-Checking Trump’s Statements on A.I.**\
+`The president has overstated the United States’ lead on artificial intelligence globally and enthusiasm for data centers at home.`\
+https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html
+
+**Military’s Firing Squad Follows a Contentious Period of Executions in U.S.**\
+`The botched execution of Christa Pike has renewed the focus on capital punishment across the country.`\
+https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html
+
+**Ava DuVernay on Tackling 160 Years of History in ’14th’**\
+`Her timely new Netflix documentary delves into the background and ramifications of the amendment. Yet she never intended to be a Constitution nerd.`\
+https://www.nytimes.com/2026/12/05/movies/ava-duvernay-14th-netflix.html
+
+**Uncrustables Announced a Possible Shortage. Cue Panic.**\
+`Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.`\
+https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html
+
+**Jesse Eisenberg on the Brilliance of Julianne Moore**\
+`In “The Debut,” Julianne Moore stars as a housewife who auditions for a role in a community theater musical. Jesse Eisenberg, who wrote and directed the movie, discussed her performance on “The Interview.”`\
+https://www.nytimes.com/video/podcasts/100000011323795/jesse-eisenberg-julianne-moore.html
+
+**Jesse Eisenberg: ‘I Did a Movie With a Complete Blowhard’**\
+`Can you trust a famous person’s public persona? On “The Interview,” Jesse Eisenberg talked about an experience that suggests you probably can’t.`\
+https://www.nytimes.com/video/podcasts/100000011323792/jesse-eisenberg-i-did-a-movie-with-a-complete-blowhard.html
+
+**How Drugs Help Jesse Eisenberg**\
+`“I have two drug lives,” said the actor, writer and director Jesse Eisenberg. He talked about how and when he uses drugs on “The Interview.”`\
+https://www.nytimes.com/video/podcasts/100000011323785/jesse-eisenberg-interview-drugs.html
+
+**How Jesse Eisenberg Deals With Guilt and Anxiety**\
+`On “The Interview,” the actor, writer and director Jesse Eisenberg talked about how donating a kidney anonymously and visiting Ukraine gave him some mental clarity.`\
+https://www.nytimes.com/video/podcasts/100000011323780/jesse-eisenberg-kidney-ukraine.html
+
+**Jesse Eisenberg’s Complicated Feelings About His Jewish Identity**\
+`On “The Interview,” Jesse Eisenberg talked about growing up Jewish in New Jersey, and how he thinks about his ancestors and assimilation.`\
+https://www.nytimes.com/video/podcasts/100000011323778/jesse-eisenberg-jewish-identity.html
+
