@@ -1,3 +1,7 @@
+**Breaking Ukraine’s Will**\
+`Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.`\
+https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html
+
 **Trump Posts Renderings of a Transformed Kennedy Center to Truth Social**\
 `A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.`\
 https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executi
 **Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading**\
 `The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.`\
 https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html
-
-**A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget**\
-`Soaring ticket costs. Alarming stadium concession prices. Being a sports fan comes at a high cost.`\
-https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html
 

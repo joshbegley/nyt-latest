@@ -1,3 +1,7 @@
+**Breaking Ukraine’s Will**\
+`Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.`\
+https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html
+
 **Trump Posts Renderings of a Transformed Kennedy Center to Truth Social**\
 `A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.`\
 https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html
