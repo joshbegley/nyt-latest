@@ -1,3 +1,11 @@
+**Live Updates: Schumer Decision Not to Seek Re-Election Sets Off Rare Open Race**\
+`The senator’s departure will start a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
+https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
+
+**Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run**\
+`The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.`\
+https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html
+
 **Creamy Tortellini Soup, Hoisin Garlic Noodles and Sausage-Bean Toasts**\
 `Because — as delightful a thought as it is — one can’t subsist on holiday cookies alone.`\
 https://www.nytimes.com/2026/12/06/dining/creamy-tortellini-soup-hoisin-garlic-noodles-and-sausage-bean-toasts.html
