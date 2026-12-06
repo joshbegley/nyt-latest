@@ -7,7 +7,7 @@ https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-1242
 https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
 
 **A Timeline of Chuck Schumer’s Long Political Career**\
-`A look at the milestones of the lawmaker poised to confront the president’s agenda.`\
+`Senator Chuck Schumer of New York has spent nearly 50 years in Congress, rising to become the top Senate Democrat. Here are some of his career milestones.`\
 https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html
 
 **My Boss Is Telling Me When to Use My P.T.O.**\
