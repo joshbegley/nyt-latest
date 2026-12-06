@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html
 
 **Who Is Gadi Eisenkot?**\
-`Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. Mr. Eisenkot will replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
+`Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. The vote would clear the way for him to replace replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
 https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
 
 **Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel**\
@@ -123,7 +123,7 @@ https://www.nytimes.com/video/embedded/opinion/100000011182239/the-revolution-ag
 https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-12426-final.html
 
 **Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say**\
-`President Trump announced plans to rename two California landmarks for the actor after local officials voted to remove his name from an airport.`\
+`President Trump announced plans to rename two California landmarks for John Wayne after local officials voted to remove his name from an airport.`\
 https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
 
 **A Timeline of Chuck Schumer’s Long Political Career**\
