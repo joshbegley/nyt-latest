@@ -1,3 +1,7 @@
+**Trip to the Top**\
+`March into the latest collaboration between Kevin Christian and Andrea Carla Michaels.`\
+https://www.nytimes.com/2026/12/06/crosswords/daily-puzzle-2026-12-07.html
+
 **Gadi Eisenkot Says He Is Ready to Form Government in Israel**\
 `After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.`\
 https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government

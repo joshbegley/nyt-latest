@@ -1,3 +1,7 @@
+**Trip to the Top**\
+`March into the latest collaboration between Kevin Christian and Andrea Carla Michaels.`\
+https://www.nytimes.com/2026/12/06/crosswords/daily-puzzle-2026-12-07.html
+
 **‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz**\
 `The Pentagon also announced that it would no longer label such incidents as “friendly fire.”`\
 https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html
 **‘In That Moment, I Knew That I Couldn’t Be Right’**\
 `A too-good-to-be-true sale in Hell’s Kitchen, Sunset Park birthdays and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/06/nyregion/metropolitan-diary.html
-
-**Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger**\
-`Influencers, wealthy tourists and abundant alcohol are changing the character of the island and one of its most storied traditions, some locals say.`\
-https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html
 

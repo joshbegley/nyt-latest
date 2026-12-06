@@ -1,3 +1,7 @@
+**Gadi Eisenkot Says He’s Ready to Form a Government in Israel**\
+`Gadi Eisenkot, the center-right Israeli opposition leader, said on Sunday he was ready to form a new government in Israel.`\
+https://www.nytimes.com/video/world/europe/100000011328781/gadi-eisenkot-israel-government.html
+
 **Trip to the Top**\
 `March into the latest collaboration between Kevin Christian and Andrea Carla Michaels.`\
 https://www.nytimes.com/2026/12/06/crosswords/daily-puzzle-2026-12-07.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/business/boss-pto-advice.html
 **El Niño Is Weakening a Key Natural Defense Against Warming**\
 `Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.`\
 https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html
-
-**‘In That Moment, I Knew That I Couldn’t Be Right’**\
-`A too-good-to-be-true sale in Hell’s Kitchen, Sunset Park birthdays and more reader tales of New York City in this week’s Metropolitan Diary.`\
-https://www.nytimes.com/2026/12/06/nyregion/metropolitan-diary.html
 
