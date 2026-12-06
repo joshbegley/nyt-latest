@@ -1,4 +1,8 @@
 **Who Is Gadi Eisenkot?**\
+`Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. The vote would clear the way for him to replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
+https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
+
+**Who Is Gadi Eisenkot?**\
 `Israeli opposition leader Gadi Eisenkot announced that he had reached a deal to form a coalition government. The vote would clear the way for him to replace replace Benjamin Netanyahu, who has led Israel for a total of 19 years since 1996.`\
 https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
 
