@@ -1,3 +1,7 @@
+**A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children**\
+`Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.`\
+https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html
+
 **Creamy Tortellini Soup, Hoisin Garlic Noodles and Sausage-Bean Toasts**\
 `Because — as delightful a thought as it is — one can’t subsist on holiday cookies alone.`\
 https://www.nytimes.com/2026/12/06/dining/creamy-tortellini-soup-hoisin-garlic-noodles-and-sausage-bean-toasts.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html
 **This Bar Cards Those Who Look Underage. Under 55, That Is.**\
 `A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.`\
 https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html
-
-**From the Front Page: Slavery Is Abolished on Dec. 6, 1865**\
-`Georgia ratified the 13th Amendment, providing the final state approval needed to abolish slavery and involuntary servitude, except as punishment for a crime, in the U.S.`\
-https://www.nytimes.com/2026/12/06/learning/from-the-front-page-slavery-is-abolished-on-dec-6-1865.html
 

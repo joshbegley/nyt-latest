@@ -1,3 +1,7 @@
+**A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children**\
+`Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.`\
+https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html
+
 **Live Updates: Schumer Decision Not to Seek Re-election Sets Off Rare Open Race**\
 `The senator’s departure will start a major contest for his seat. Representative Alexandria Ocasio-Cortez, a potential candidate, did not mention her own plans in a statement praising him.`\
 https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
