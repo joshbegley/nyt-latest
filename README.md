@@ -1,3 +1,7 @@
+**Blanche Says There Is No Evidence Nvidia C.E.O. Was National Security Risk**\
+`“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.`\
+https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html
+
 **GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China**\
 `With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”`\
 https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-e
 **Can You Guess the Classic Holiday Movie Home? Take This Quiz.**\
 `Houses dressed up with lights and dusted with snow are fixtures in our favorite holiday films. Guess which ones these homes starred in.`\
 https://www.nytimes.com/quiz/2026/12/06/realestate/holiday-movie-houses-quiz.html
-
-**Large Crowd Marches Across Brooklyn Bridge to Honor Subway Attack Victim**\
-`A large crowd gathered in Brooklyn on Saturday and marched to City Hall to honor Liang Jiecai, a chef who died after being attacked on a subway platform, according to the police.`\
-https://www.nytimes.com/video/nyregion/100000011328255/subway-attack-death-rally.html
 
