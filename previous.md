@@ -1,3 +1,7 @@
+**For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
+`A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.`\
+https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html
+
 **Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk**\
 `“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.`\
 https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/theater/100000011272608/puppets-bring-magic-to-a-m
 **Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants**\
 `The team behind the new comedy can relate to their characters’ deep love of the stage. “Musical theater fits with the way I see the world,” Eisenberg said.`\
 https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html
-
-**Can You Guess the Classic Holiday Movie Home? Take This Quiz.**\
-`Houses dressed up with lights and dusted with snow are fixtures in our favorite holiday films. Guess which ones these homes starred in.`\
-https://www.nytimes.com/quiz/2026/12/06/realestate/holiday-movie-houses-quiz.html
 

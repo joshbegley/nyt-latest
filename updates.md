@@ -1,3 +1,7 @@
+**For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
+`A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.`\
+https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html
+
 **Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk**\
 `“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.`\
 https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html
