@@ -1,3 +1,7 @@
+**Man Dies After Brooklyn Subway Attack: What We Know**\
+`Liang Jiecai, a 42-year-old Chinese immigrant, died after an assault by three youths, the youngest of whom is 12.`\
+https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html
+
 **Donate This Holiday Season: Victims of Lead Pollution Need Your Help**\
 `Lead is still poisoning the developing world.`\
 https://www.nytimes.com/2026/12/06/opinion/charity-holiday-gift-lead-poisoining.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/05/crosswords/wordle-review-1996.html
 **NYT Strands Hints for December 6, 2026**\
 `Scroll down for hints and conversation about the puzzle for Sunday, Dec. 6, 2026.`\
 https://www.nytimes.com/2026/12/05/crosswords/strands-sidekick-1008.html
-
-**Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.**\
-`The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.`\
-https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html
 
