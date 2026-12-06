@@ -1,3 +1,7 @@
+**Renaming Santiago Peak and San Bernardino Forest a ‘Waste of Time’, Some Californians Say**\
+`President Trump announced plans to rename two California landmarks for the actor after local officials voted to remove his name from an airport.`\
+https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
+
 **A Simple but Luxurious Roast Chicken Recipe From a French Mom**\
 `It’s the brandy that puts it over the top, adding a heady perfume to the rich, caramelized meat.`\
 https://www.nytimes.com/2026/12/06/dining/a-simple-but-luxurious-roast-chicken-recipe-from-a-french-mom.html
