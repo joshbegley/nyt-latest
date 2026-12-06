@@ -1,3 +1,19 @@
+**Quote of the Day: A Push to Change the Grimly Familiar Patterns of American Partisanship**\
+`Quotation of the Day for Sunday, December 6, 2026.`\
+https://www.nytimes.com/2026/12/06/pageoneplus/quote-of-the-day-a-push-to-change-the-grimly-familiar-patterns-of-american-partisanship.html
+
+**My Father’s Rusting Rifle and India’s Lost Love for Guns**\
+`The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.`\
+https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html
+
+**This Bar Cards Those Who Look Underage. Under 55, That Is.**\
+`A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.`\
+https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html
+
+**From the Front Page: Slavery Is Abolished on Dec. 6, 1865**\
+`Georgia ratified the 13th Amendment, providing the final state approval needed to abolish slavery and involuntary servitude, except as punishment for a crime, in the U.S.`\
+https://www.nytimes.com/2026/12/06/learning/from-the-front-page-slavery-is-abolished-on-dec-6-1865.html
+
 **C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence**\
 `John Ratcliffe, the C.I.A. director, said it was good China’s efforts to obtain Nvidia chips had come into public scrutiny now, while the United States still had a lead in A.I. over Beijing.`\
 https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html
