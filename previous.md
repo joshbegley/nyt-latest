@@ -1,4 +1,20 @@
-**Trump Threatens to Halt Foreign Aid if the Government Shuts Down**\
+**Hot Honey Baked Sweet Potatoes**\
+`Goat cheese and honey are a tried-and-true dream flavor pairing, but goat-cheese whipped cream and hot honey turn simple baked sweet potatoes into a veritable party.`\
+https://www.nytimes.com/video/dining/100000011330297/hot-honey-baked-sweet-potatoes.html
+
+**Chocolate-Espresso Pie**\
+`This creamy, fluffy dessert, reminiscent of French silk pie, features layers of coffee and chocolate puddings topped with whipped cream, for deep mocha flavor.`\
+https://www.nytimes.com/video/dining/100000011330327/chocolate-espresso-pie.html
+
+**Smashed Chicken Meatballs With Suya and Charred Corn**\
+`The earthy, robust notes of suya spice taste best when paired with a protein seared over high heat. Here, it marinates ground chicken along with fresh chile, ginger and garlic, and seasons a peanut dressing that’s drizzled over the meatballs.`\
+https://www.nytimes.com/video/dining/100000011330299/smashed-chicken-meatballs-with-suya-and-charred-corn.html
+
+**Haley Stevens, Democratic Outcast, Plans to Meet With Trump**\
+`The Michigan representative, who angered her party with a late endorsement of the Republican in her state’s Senate race, said she expected to visit the president this week at the White House.`\
+https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html
+
+**Trump Threatens to Halt Ukraine Aid if Government Shuts Down**\
 `President Trump issued his threat on social media just days before funding is set to expire.`\
 https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html
 
@@ -177,20 +193,4 @@ https://www.nytimes.com/2026/12/07/special-series/eric-ripert-indulgence-glp-1s.
 **How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares**\
 `Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.`\
 https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html
-
-**‘The Odyssey’ Leads Golden Globe Nominations**\
-`Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” received seven nominations each.`\
-https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html
-
-**New York Times Co. to Buy Letterboxd for $330 Million**\
-`The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.`\
-https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html
-
-**Gaming Out the Fates of SpaceX and Tesla**\
-`The two companies ended deal talks amid concerns about valuation and other issues. But is it really the end for a merger?`\
-https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html
-
-**Golden Globes 2027 Nominations: Full List of Nominees**\
-`The movies and TV series competing for the 84th Golden Globes. The ceremony will air on Jan. 10.`\
-https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html
 

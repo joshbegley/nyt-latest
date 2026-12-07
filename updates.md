@@ -1,3 +1,23 @@
+**Hot Honey Baked Sweet Potatoes**\
+`Goat cheese and honey are a tried-and-true dream flavor pairing, but goat-cheese whipped cream and hot honey turn simple baked sweet potatoes into a veritable party.`\
+https://www.nytimes.com/video/dining/100000011330297/hot-honey-baked-sweet-potatoes.html
+
+**Chocolate-Espresso Pie**\
+`This creamy, fluffy dessert, reminiscent of French silk pie, features layers of coffee and chocolate puddings topped with whipped cream, for deep mocha flavor.`\
+https://www.nytimes.com/video/dining/100000011330327/chocolate-espresso-pie.html
+
+**Smashed Chicken Meatballs With Suya and Charred Corn**\
+`The earthy, robust notes of suya spice taste best when paired with a protein seared over high heat. Here, it marinates ground chicken along with fresh chile, ginger and garlic, and seasons a peanut dressing that’s drizzled over the meatballs.`\
+https://www.nytimes.com/video/dining/100000011330299/smashed-chicken-meatballs-with-suya-and-charred-corn.html
+
+**Haley Stevens, Democratic Outcast, Plans to Meet With Trump**\
+`The Michigan representative, who angered her party with a late endorsement of the Republican in her state’s Senate race, said she expected to visit the president this week at the White House.`\
+https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html
+
+**Trump Threatens to Halt Ukraine Aid if Government Shuts Down**\
+`President Trump issued his threat on social media just days before funding is set to expire.`\
+https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html
+
 **Chris Murphy Says in Video He’s Recovering From Stroke**\
 `The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.`\
 https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html

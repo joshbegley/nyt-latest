@@ -54,12 +54,12 @@ https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades
 `Senator Chuck Schumer of New York turned weekend news conferences into part of his political brand, targeting a broad range of hyperlocal issues and consumer complaints.`\
 https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-policies.html
 
-**Live Updates: Nvidia Lawyer Contradicts Huang in Newly Released Testimony**\
-`House lawmakers said testimony by Nvidia’s top lawyer left them with more questions about whether Jensen Huang, the embattled chief executive, had the chipmaker “take improper actions.”`\
+**Nvidia Live Updates: Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
+`House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
 https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang
 
-**Tom Cruise, Emily Blunt and More on How Actors Become Someone Else**\
-`Tom Cruise, Amanda Seyfried and Inde Navarrette on what it takes to transform into someone else.`\
+**The Year’s Best Actors as You’ve Never Seen Them Before**\
+`Tom Cruise, Amanda Seyfried, Inde Navarrette and more on what it takes to transform into someone else.`\
 https://www.nytimes.com/interactive/2026/12/07/magazine/actors-characters-process-tom-cruise-emily-blunt.html
 
 **The Best Movie Performances of 2026: Amanda Seyfried, Inde Navarrette and More**\
@@ -158,7 +158,7 @@ https://www.nytimes.com/2026/12/07/dining/one-pot-cabbage-roll-soup-streamlined-
 `His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.`\
 https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html
 
-**Founder of Troubled Whiskey Company Is Charged With Fraud**\
+**Founder of a Troubled Whiskey Company Is Charged With Fraud**\
 `A federal grand jury indictment and an S.E.C. complaint accuse Fawn Weaver and her husband of defrauding creditors and investors in their Uncle Nearest brand.`\
 https://www.nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html
 
