@@ -1,3 +1,11 @@
+**Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation**\
+`The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.`\
+https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
+
+**The Hottest Destination Wedding of 2027: Stonehenge**\
+`The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year.`\
+https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html
+
 **How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares**\
 `Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.`\
 https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html

@@ -22,12 +22,12 @@ https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html
 `Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.`\
 https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html
 
-**Tesla and SpaceX Abandon Merger Talks**\
+**Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation**\
 `The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.`\
 https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
 
-**The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year**\
-`The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.`\
+**The Hottest Destination Wedding of 2027: Stonehenge**\
+`The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year.`\
 https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html
 
 **The Cost of Living**\
