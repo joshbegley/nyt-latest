@@ -1,3 +1,7 @@
+**New York Times Co. to Buy Letterboxd for $330 Million**\
+`The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.`\
+https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html
+
 **Gaming Out the Fates of SpaceX and Tesla**\
 `The two companies ended deal talks amid concerns about valuation and other issues. But is it really the end for a merger?`\
 https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html
