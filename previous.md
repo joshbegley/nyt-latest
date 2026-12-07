@@ -1,3 +1,7 @@
+**Storm Sweeps the South, Destroying Buildings in Arkansas City**\
+`An unusual storm system swept parts of the South, bringing tornados, severe hail and flash flooding.`\
+https://www.nytimes.com/video/us/100000011329084/tornado-arkansas-weather-storm-south.html
+
 **Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101**\
 `Mr. Begay was one of the last of the Navajo code talkers, who used their native language as an unbreakable code during World War II.`\
 https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/arts/music/la-monte-young-dead.html
 **Harvard Business School Is Teaching … Spirituality?**\
 `As the moral commitments of chief executives like Jensen Huang face scrutiny, one class hopes future business leaders will cultivate a richer inner life.`\
 https://www.nytimes.com/2026/12/06/briefing/harvard-business-school.html
-
-**Inside the Biggest Parties 2026 and What Celebs Wore**\
-`The best looks from 2026’s most exclusive affairs.`\
-https://www.nytimes.com/2026/12/06/style/best-party-fashion-2026.html
 
