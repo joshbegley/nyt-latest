@@ -1,3 +1,23 @@
+**Can You Name the Cities Where These Detectives Solved Their Cases?**\
+`Certain sleuths are closely associated with a specific city or region of the country over multiple books. Try this quiz to see how many you can identify.`\
+https://www.nytimes.com/quiz/2026/12/07/bookreview/literary-crime-scenes.html
+
+**When Acting Means Refusing to Fake It**\
+`In their commitment to a role, actors have tackled skills like figure skating and helicopter flying. The results can include broken bones and Oscar nominations.`\
+https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello.html
+
+**Style Icons**\
+`These are the most stylish people of 2026.`\
+https://www.nytimes.com/2026/12/07/briefing/style-icons.html
+
+**A.T.M. Broken? Flight Canceled? Be Grateful.**\
+`Small economic crises often enable policymakers and investors to avoid bigger disasters.`\
+https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html
+
+**One-Pot Cabbage Roll Soup, Streamlined and Satisfying**\
+`All the heartiness, none of the handiwork.`\
+https://www.nytimes.com/2026/12/07/dining/one-pot-cabbage-roll-soup-streamlined-and-satisfying.html
+
 **Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies**\
 `His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.`\
 https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html
@@ -99,7 +119,7 @@ https://www.nytimes.com/2026/12/07/crosswords/strands-sidekick-1010.html
 https://www.nytimes.com/2026/12/07/crosswords/connections-companion-1276.html
 
 **Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu**\
-`Gadi Eisenkot’s new government must survive a critical vote in Parliament within the next week while facing potential unrest from within his own coalition.`\
+`Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.`\
 https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
 
 **Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.**\
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-a-towering-figure-in-n
 **‘It’s Basically Just Rich People Getting Richer’: 11 Americans on Why They Don’t Always Vote and Why They Did in 2026**\
 `The group discusses the 2026 midterm elections, the economy and the president.`\
 https://www.nytimes.com/interactive/2026/12/07/opinion/midterm-elections-occasional-voters.html
-
-**Ilhan Omar’s Case Is Sealed. Republicans Won’t Stop Talking About It.**\
-`A string of unusually public comments about the investigation of the Minnesota Democrat could imperil a potential prosecution, legal experts say.`\
-https://www.nytimes.com/2026/12/07/us/ilhan-omar-investigation-republicans-comments.html
-
-**How Jason and Lucia’s GTA Romance Is Affecting Real Relationships**\
-`The romance at the center of the game’s newest installment has received mixed reviews, but some couples say it has made them closer.`\
-https://www.nytimes.com/2026/12/07/style/gta-lucia-relationships.html
-
-**After Five Decades, Gram Parsons’s Lost Tapes Found Their Way Home**\
-`Polly Parsons was 5 when her father, the country-rock legend, died. Finding a fabled album long thought lost has connected her to the man she barely knew.`\
-https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html
-
-**How China Exploited a Loophole to Access Nvidia Chips and American Money**\
-`Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.`\
-https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html
-
-**Five Altadena Families Prepare to Return After the Eaton Fire**\
-`It’s been nearly two years since the Eaton fire tore through Southern California. These families describe their experiences with rebuilding, and their complex feelings about moving back.`\
-https://www.nytimes.com/2026/12/07/realestate/altadena-rebuilding-eaton-fire.html
 
