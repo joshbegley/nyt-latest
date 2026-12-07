@@ -1,3 +1,11 @@
+**M.L.B. Pitcher Found Guilty in Sports Betting Case**\
+`Emmanuel Clase of the Cleveland Guardians was convicted of cheating gambling companies by sharing inside information and rigging his pitches.`\
+https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html
+
+**A Debate on the Future of the Filibuster**\
+`Responses to an essay that called for the end of the Senate filibuster. Also: A Council of Elders, including Chuck Schumer; the Holocaust and memory.`\
+https://www.nytimes.com/2026/12/07/opinion/filibuster-senate.html
+
 **Peggy Rathmann Has Died. She Created ‘Good Night, Gorilla.’**\
 `Peggy Rathmann also wrote and illustrated “Officer Buckle and Gloria,” which won the prestigious Caldecott Medal. She was 73.`\
 https://www.nytimes.com/2026/12/07/books/peggy-rathmann-dead.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/07/books/review/where-the-wild-horses-are-amy-al
 **Food Banks Need Protein, Too. Will a Herd of Bison Help?**\
 `As more Americans struggle to feed their families, ranchers are stepping up to donate meat, and even livestock, to local pantries.`\
 https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html
-
-**Institutional Turmoil Means a Very Different Kennedy Center Honors**\
-`Washington’s premier performing arts venue is set to host its annual honors ceremony on Monday night at a sports arena, amid a range of controversies.`\
-https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html
-
-**Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin**\
-`Two potential candidates clashed at a meeting of Democratic governors, underscoring their intensifying rivalry and contrasting political views.`\
-https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presidential-race-democrats.html
 
