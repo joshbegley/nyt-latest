@@ -1,3 +1,23 @@
+**Torture Ruling in Sept. 11 Case Is Overturned**\
+`A military appeals court decision reversed a lower court and found that Ammar al-Baluchi voluntarily confessed to his role in the attacks, reinstating critical government evidence.`\
+https://www.nytimes.com/2026/12/07/us/politics/sept-11-torture-ruling-overturned.html
+
+**Woman Escapes Prison by Swapping Clothes With Her Teen Daughter**\
+`Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility.`\
+https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html
+
+**NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images**\
+`Colorful cosmic clouds, bright stars and distant galaxies are just a few of the telescope’s initial sights.`\
+https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html
+
+**Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades**\
+`After garnering attention last week with what he called “Operation Meat Stick,” the Canadian pilot decided to disappear for a while. He might be planning a new stunt.`\
+https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html
+
+**At Least 8 Charged in ATM Scam Tied to City-Run Youth Jobs Program**\
+`The defendants exploited a technical glitch in payment cards issued to participants in a New York City summer program to steal more than $1 million, prosecutors said.`\
+https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
+
 **Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades**\
 `After garnering attention last week with what he called “Operation Meat Stick,” the Canadian pilot decided to disappear for a while, which worried his followers. He might be planning a new stunt.`\
 https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html
