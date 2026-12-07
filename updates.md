@@ -1,3 +1,11 @@
+**M.L.B. Pitcher Found Guilty in Sports Betting Case**\
+`Emmanuel Clase of the Cleveland Guardians was convicted of cheating gambling companies by sharing inside information and rigging his pitches.`\
+https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html
+
+**A Debate on the Future of the Filibuster**\
+`Responses to an essay that called for the end of the Senate filibuster. Also: The Holocaust and memory; a Council of Elders, including Chuck Schumer.`\
+https://www.nytimes.com/2026/12/07/opinion/filibuster-senate.html
+
 **Peggy Rathmann Has Died. She Created ‘Good Night, Gorilla.’**\
 `Peggy Rathmann also wrote and illustrated “Officer Buckle and Gloria,” which won the prestigious Caldecott Medal. She was 73.`\
 https://www.nytimes.com/2026/12/07/books/peggy-rathmann-dead.html

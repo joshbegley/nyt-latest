@@ -1,3 +1,7 @@
+**At Least 8 Charged in A.T.M. Scam Tied to City-Run Youth Jobs Program**\
+`The defendants exploited a technical glitch in payment cards to steal more than $1 million that they spent on high-end goods, prosecutors said.`\
+https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
+
 **M.L.B. Pitcher Found Guilty in Sports Betting Case**\
 `Emmanuel Clase of the Cleveland Guardians was convicted of cheating gambling companies by sharing inside information and rigging his pitches.`\
 https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html
@@ -170,13 +174,13 @@ https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-tra
 `Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.`\
 https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html
 
-**Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming**\
-`She named Lisa P. Jackson, the former leader of the Environmental Protection Agency, to run a foundation with $3.4 billion to disburse over a decade.`\
-https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html
-
 **How Pedro Pascal and ‘Behemoth!’ Get the Music World Right**\
 `Tony Gilroy’s film depicts music realistically, thanks to a cello boot camp for Pascal, and accurately captures the unglamorous lives of artists.`\
 https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello-music.html
+
+**Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming**\
+`She named Lisa P. Jackson, the former leader of the Environmental Protection Agency, to run a foundation with $3.4 billion to disburse over a decade.`\
+https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html
 
 **Bold Colors and Lacquered Walls in a Manhattan Pied-à-Terre**\
 `A Los Angeles couple wanted to create a feeling of luxury in their Upper East Side second home.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/arts/dance/best-dance-performances-2026.html
 **There May Be a Better Way to Fight Campus Sexual Assault**\
 `A generation of activists tried reforming the laws. Now a new generation is asking: What if the problem is our culture?`\
 https://www.nytimes.com/2026/12/07/magazine/college-campus-sexual-assault.html
-
-**Book Review: ‘Where the Wild Horses Are,’ by Amy Alznauer**\
-`Amy Alznauer’s “Where the Wild Horses Are” follows two estranged young cousins as they teach each other new and deeper meanings of horse sense.`\
-https://www.nytimes.com/2026/12/07/books/review/where-the-wild-horses-are-amy-alznauer.html
 
