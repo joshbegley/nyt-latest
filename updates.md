@@ -1,3 +1,7 @@
+**Why I Ban Phones in My Classroom**\
+`To those declaring school phone bans a policy failure, I say this: Recalibrate your expectations.`\
+https://www.nytimes.com/2026/12/07/opinion/school-phone-bans-test-scores.html
+
 **Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation**\
 `The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.`\
 https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html

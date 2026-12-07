@@ -82,7 +82,7 @@ https://www.nytimes.com/2026/12/07/opinion/religion-democrats-midterms.html
 `What makes a gift meaningful and unforgettable?`\
 https://www.nytimes.com/2026/12/07/learning/whats-the-most-memorable-gift-youve-ever-received.html
 
-**Phone Bans Barely Affect Test Scores. They’re Still a Good Idea.**\
+**Why I Ban Phones in My Classroom**\
 `To those declaring school phone bans a policy failure, I say this: Recalibrate your expectations.`\
 https://www.nytimes.com/2026/12/07/opinion/school-phone-bans-test-scores.html
 
