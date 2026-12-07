@@ -1,3 +1,63 @@
+**Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.**\
+`If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.`\
+https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html
+
+**Chuck Schumer Knew How to Win — and When to Stop**\
+`The incoming Senate majority leader always knew how to read the room.`\
+https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html
+
+**How God Got Involved in Democrats’ Midterm Resurrection**\
+`When Democrats talk about God, it sends a message to voters.`\
+https://www.nytimes.com/2026/12/07/opinion/religion-democrats-midterms.html
+
+**What’s the Most Memorable Gift You’ve Ever Received?**\
+`What makes a gift meaningful and unforgettable?`\
+https://www.nytimes.com/2026/12/07/learning/whats-the-most-memorable-gift-youve-ever-received.html
+
+**Phone Bans Barely Affect Test Scores. They’re Still a Good Idea.**\
+`To those declaring school phone bans a policy failure, I say this: Recalibrate your expectations.`\
+https://www.nytimes.com/2026/12/07/opinion/school-phone-bans-test-scores.html
+
+**Supreme Court Hears Case on Parental Rights and Care for Trans Minors**\
+`A group of parents object to Washington State’s family notification policies for runaway children seeking gender-transition treatments.`\
+https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html
+
+**As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace**\
+`Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.`\
+https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html
+
+**How Pedro Pascal and ‘Behemoth!’ Get the Music World Right**\
+`Tony Gilroy’s film depicts music realistically, thanks to a cello boot camp for Pascal, and accurately captures the unglamorous lives of artists.`\
+https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello-music.html
+
+**Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming**\
+`She named Lisa P. Jackson, the former leader of the Environmental Protection Agency, to run a foundation with $3.4 billion to disburse over a decade.`\
+https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html
+
+**Bold Colors and Lacquered Walls in a Manhattan Pied-à-Terre**\
+`A Los Angeles couple wanted to create a feeling of luxury in their Upper East Side second home.`\
+https://www.nytimes.com/2026/12/07/realestate/manhattan-pied-a-terre-claire-vinson-philip-williams.html
+
+**Tiler Peck, Alysa Liu, More Led the Best Dance Performances of 2026**\
+`Artistry led the way in a year with a fresh voice in ballet choreography, vivid work by established dance makers and an exuberant figure-skating Olympian.`\
+https://www.nytimes.com/2026/12/07/arts/dance/best-dance-performances-2026.html
+
+**There May Be a Better Way to Fight Campus Sexual Assault**\
+`A generation of activists tried reforming the laws. Now a new generation is asking: What if the problem is our culture?`\
+https://www.nytimes.com/2026/12/07/magazine/college-campus-sexual-assault.html
+
+**Book Review: ‘Where the Wild Horses Are,’ by Amy Alznauer**\
+`Amy Alznauer’s “Where the Wild Horses Are” follows two estranged young cousins as they teach each other new and deeper meanings of horse sense.`\
+https://www.nytimes.com/2026/12/07/books/review/where-the-wild-horses-are-amy-alznauer.html
+
+**Food Banks Need Protein, Too. Will a Herd of Bison Help?**\
+`As more Americans struggle to feed their families, ranchers are stepping up to donate meat, and even livestock, to local pantries.`\
+https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html
+
+**Institutional Turmoil Means a Very Different Kennedy Center Honors**\
+`Washington’s premier performing arts venue is set to host its annual honors ceremony on Monday night at a sports arena, amid a range of controversies.`\
+https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html
+
 **Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin**\
 `Two potential candidates clashed at a meeting of Democratic governors, underscoring their intensifying rivalry and contrasting political views.`\
 https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presidential-race-democrats.html
