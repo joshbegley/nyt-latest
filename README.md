@@ -1,3 +1,7 @@
+**Hochul Seeks to Raise Taxes on Big Companies and the Rich for Child Care**\
+`Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.`\
+https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html
+
 **‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds**\
 `The study, based on evaluations commissioned to support litigation against the policy,  is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
 https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/opinion/kevin-warsh-fed-interest-rates.html
 **Book Review: ‘William Howard Taft,’ by Walter Stahr**\
 `In “William Howard Taft,” Walter Stahr shows how one of the least remembered American leaders reshaped the United States government.`\
 https://www.nytimes.com/2026/12/07/books/review/william-howard-taft-walter-stahr.html
-
-**Word of the Day: inundate**\
-`This word has appeared in 212 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/07/learning/word-of-the-day-inundate.html
 
