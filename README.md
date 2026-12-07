@@ -1,3 +1,7 @@
+**Nvidia Lawyer Contradicts Jensen Huang in Testimony**\
+`Also, NASA’s new telescope delivers its jaw-dropping first images. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/12/07/briefing/nvidia-lawyer-contradicts-jensen-huang.html
+
 **Israelis React to Eisenkot’s Pledge to Form a Government**\
 `Gadi Eisenkot’s pledge to form a new government in Israel was greeted with mixed reactions. While some Israelis said they were supportive of change, others are concerned about the strength of Mr. Eisenkot’s government.`\
 https://www.nytimes.com/video/world/middleeast/100000011330041/eisenkot-knesset-israel-elections-reactions.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/style/dior-dublin-prefall.html
 **A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million**\
 `The new fund-raising round valued A24, which also made the highly profitable horror movie “Backrooms,” at about $5 billion.`\
 https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html
-
-**Notre-Dame Cathedral’s Stained-Glass Windows Are Unveiled**\
-`President Emmanuel Macron of France on Monday attended the unveiling of six contemporary stained-glass windows installed at Notre-Dame Cathedral. The artworks replace the 19th-century windows that were destroyed in a 2019 fire.`\
-https://www.nytimes.com/video/world/europe/100000011329369/notre-dame-cathedral-stained-glass-windows.html
 
