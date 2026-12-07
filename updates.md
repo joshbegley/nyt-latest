@@ -1,3 +1,83 @@
+**Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin**\
+`Two potential candidates clashed at a meeting of Democratic governors, underscoring their intensifying rivalry and contrasting political views.`\
+https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presidential-race-democrats.html
+
+**Is Congress Becoming Chic?**\
+`A reader is struck by Washington, D.C.’s changing style.`\
+https://www.nytimes.com/2026/12/07/style/is-congress-becoming-chic.html
+
+**Chuck Schumer, a Towering Figure in New York Politics**\
+`“If it’s happening in New York, I know everything,” Senator Chuck Schumer once said. He has been a player in politics for decades and will retire at the pinnacle of his power in 2029.`\
+https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-a-towering-figure-in-new-york-politics.html
+
+**‘It’s Basically Just Rich People Getting Richer’: 11 Americans on Why They Don’t Always Vote and Why They Did in 2026**\
+`The group discusses the 2026 midterm elections, the economy and the president.`\
+https://www.nytimes.com/interactive/2026/12/07/opinion/midterm-elections-occasional-voters.html
+
+**Ilhan Omar’s Case Is Sealed. But Republicans Won’t Stop Dishing About It.**\
+`A string of unusually public comments about the investigation of the Minnesota Democrat could imperil a potential prosecution, legal experts say.`\
+https://www.nytimes.com/2026/12/07/us/ilhan-omar-investigation-republicans-comments.html
+
+**How Jason and Lucia’s GTA Romance Is Affecting Real Relationships**\
+`The romance at the center of the game’s newest installment has received mixed reviews, but some couples say it has made them closer.`\
+https://www.nytimes.com/2026/12/07/style/gta-lucia-relationships.html
+
+**After Five Decades, Gram Parsons’s Lost Tapes Found Their Way Home**\
+`Polly Parsons was 5 when her father, the country-rock legend, died. Finding a fabled album long thought lost has connected her to the man she barely knew.`\
+https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html
+
+**Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China**\
+`Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.`\
+https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html
+
+**Five Altadena Families Prepare to Return After the Eaton Fire**\
+`It’s been nearly two years since the Eaton fire tore through Southern California. These families describe their experiences with rebuilding, and their complex feelings about moving back.`\
+https://www.nytimes.com/2026/12/07/realestate/altadena-rebuilding-eaton-fire.html
+
+**Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline**\
+`Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don’t become mental scars.`\
+https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html
+
+**In the City of Silversmiths, an Young Artisan Keeps Tradition Alive**\
+`In Ioannina, Greece, the craft is as old as the city itself, but recent decades of boom and bust have left it vulnerable to a new set of existential threats.`\
+https://www.nytimes.com/2026/12/07/arts/in-the-city-of-silversmiths-a-younger-artisan-keeps-tradition-alive.html
+
+**Can A.I. Help Houses Go Up Faster?**\
+`Government inefficiency is a culprit in the slow process of home building. Now companies are trying to sell A.I. solutions to clear bureaucratic sludge.`\
+https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html
+
+**What on Earth Is Kevin Warsh Talking About?**\
+`Fed Chairs have often been elliptical, but not quite like this.`\
+https://www.nytimes.com/2026/12/07/opinion/kevin-warsh-fed-interest-rates.html
+
+**Book Review: ‘William Howard Taft,’ by Walter Stahr**\
+`In “William Howard Taft,” Walter Stahr shows how one of the least remembered American leaders reshaped the United States government.`\
+https://www.nytimes.com/2026/12/07/books/review/william-howard-taft-walter-stahr.html
+
+**Word of the Day: inundate**\
+`This word has appeared in 212 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/07/learning/word-of-the-day-inundate.html
+
+**These Classic Cars Also Have a Secret Weapon**\
+`Vintage vehicles are getting new lives with electric motors, and an industry is bubbling up to help determined D.I.Y.-ers wrench on the conversions themselves.`\
+https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html
+
+**Is There Life Beyond Earth?**\
+`Probably, but keep your hopes in check. Here’s a guide to what to expect, and not expect, from it.`\
+https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html
+
+**5 Amazing Ski Trains, From the Alps to the Alaska Backcountry**\
+`Kick back and relax, or join a rolling party, on trains to the French and Austrian Alps, Japan’s snow country and the Alaskan wilderness.`\
+https://www.nytimes.com/2026/12/07/travel/ski-train-alps-japan-alaska.html
+
+**The Best Thriller Books of 2026**\
+`They include a devious tale of murder set in an underground cave, a classic espionage novel and the follow-up to “Big Little Lies.”`\
+https://www.nytimes.com/2026/12/07/books/review/best-thriller-books-2026.html
+
+**The Deadly Business of Fishing in Yemen**\
+`Since Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip to sea has become a gamble for fishermen in the port city of Aden. Even if they return without being shot at, there’s no guarantee anyone can afford their catch.`\
+https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html
+
 **15-Minute Lesson Plan: The O.G. Rom-Com**\
 `What are the classic ingredients of a romantic comedy? How is “Much Ado About Nothing” the “source and still the greatest compendium of the tropes that define the genre”?`\
 https://www.nytimes.com/2026/12/07/learning/15-minute-lesson-plan-the-og-rom-com.html

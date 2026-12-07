@@ -1,3 +1,63 @@
+**Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.**\
+`If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.`\
+https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html
+
+**Chuck Schumer Knew How to Win — and When to Stop**\
+`The incoming Senate majority leader always knew how to read the room.`\
+https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html
+
+**How God Got Involved in Democrats’ Midterm Resurrection**\
+`When Democrats talk about God, it sends a message to voters.`\
+https://www.nytimes.com/2026/12/07/opinion/religion-democrats-midterms.html
+
+**What’s the Most Memorable Gift You’ve Ever Received?**\
+`What makes a gift meaningful and unforgettable?`\
+https://www.nytimes.com/2026/12/07/learning/whats-the-most-memorable-gift-youve-ever-received.html
+
+**Phone Bans Barely Affect Test Scores. They’re Still a Good Idea.**\
+`To those declaring school phone bans a policy failure, I say this: Recalibrate your expectations.`\
+https://www.nytimes.com/2026/12/07/opinion/school-phone-bans-test-scores.html
+
+**Supreme Court Hears Case on Parental Rights and Care for Trans Minors**\
+`A group of parents object to Washington State’s family notification policies for runaway children seeking gender-transition treatments.`\
+https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html
+
+**As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace**\
+`Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.`\
+https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html
+
+**How Pedro Pascal and ‘Behemoth!’ Get the Music World Right**\
+`Tony Gilroy’s film depicts music realistically, thanks to a cello boot camp for Pascal, and accurately captures the unglamorous lives of artists.`\
+https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello-music.html
+
+**Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming**\
+`She named Lisa P. Jackson, the former leader of the Environmental Protection Agency, to run a foundation with $3.4 billion to disburse over a decade.`\
+https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html
+
+**Bold Colors and Lacquered Walls in a Manhattan Pied-à-Terre**\
+`A Los Angeles couple wanted to create a feeling of luxury in their Upper East Side second home.`\
+https://www.nytimes.com/2026/12/07/realestate/manhattan-pied-a-terre-claire-vinson-philip-williams.html
+
+**Tiler Peck, Alysa Liu, More Led the Best Dance Performances of 2026**\
+`Artistry led the way in a year with a fresh voice in ballet choreography, vivid work by established dance makers and an exuberant figure-skating Olympian.`\
+https://www.nytimes.com/2026/12/07/arts/dance/best-dance-performances-2026.html
+
+**There May Be a Better Way to Fight Campus Sexual Assault**\
+`A generation of activists tried reforming the laws. Now a new generation is asking: What if the problem is our culture?`\
+https://www.nytimes.com/2026/12/07/magazine/college-campus-sexual-assault.html
+
+**Book Review: ‘Where the Wild Horses Are,’ by Amy Alznauer**\
+`Amy Alznauer’s “Where the Wild Horses Are” follows two estranged young cousins as they teach each other new and deeper meanings of horse sense.`\
+https://www.nytimes.com/2026/12/07/books/review/where-the-wild-horses-are-amy-alznauer.html
+
+**Food Banks Need Protein, Too. Will a Herd of Bison Help?**\
+`As more Americans struggle to feed their families, ranchers are stepping up to donate meat, and even livestock, to local pantries.`\
+https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html
+
+**Institutional Turmoil Means a Very Different Kennedy Center Honors**\
+`Washington’s premier performing arts venue is set to host its annual honors ceremony on Monday night at a sports arena, amid a range of controversies.`\
+https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html
+
 **Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin**\
 `Two potential candidates clashed at a meeting of Democratic governors, underscoring their intensifying rivalry and contrasting political views.`\
 https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presidential-race-democrats.html
@@ -133,64 +193,4 @@ https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-t
 **India’s Quota for Women in Parliament to Test History of Inequality**\
 `A new law promises women a third of seats in Parliament, but longstanding gender discrimination and sexual violence are bigger challenges.`\
 https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html
-
-**From the Front Page: Japan Attacks Pearl Harbor on Dec. 7, 1941**\
-`Japanese warplanes attacked the U.S. Pacific Fleet at Pearl Harbor, an assault that led to America’s entry into World War II.`\
-https://www.nytimes.com/2026/12/07/learning/from-the-front-page-japan-attacks-pearl-harbor-on-dec-7-1941.html
-
-**‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?**\
-`A rock musical that experiments with Raúl Esparza, layering the burdens of nonstop rock star over his mantles of mathematician, theoretician and astronomer.`\
-https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html
-
-**One of England’s Biggest Conductors Brings Shostakovich to La Scala**\
-`Alexander Soddy returns to Milan in January to open its symphony concert schedule, hot on the heels of a Wagnerian triumph.`\
-https://www.nytimes.com/2026/12/06/arts/music/la-scala-soddy.html
-
-**As an Opera Composer, Giuseppe Verdi Reflects Italy’s History**\
-`A new production of “Otello” at La Scala will mark the 71st time that the theater’s season opens with a score by Giuseppe Verdi.`\
-https://www.nytimes.com/2026/12/06/arts/music/la-scala-verdi-prima.html
-
-**Myung-whun Chung, La Scala’s New Conductor, Is Moving With Passion**\
-`Myung-whun Chung begins his tenure as the music director for one of the world’s greatest opera houses.`\
-https://www.nytimes.com/2026/12/06/arts/music/la-scala-chung-new-director.html
-
-**For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy**\
-`Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.`\
-https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html
-
-**Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.**\
-`Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.`\
-https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html
-
-**Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears**\
-`Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.`\
-https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html
-
-**Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover**\
-`The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.`\
-https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html
-
-**10-Minute Challenge: A Tiny Hunt, and Something Higher**\
-`We’d like you to look at one piece of art for 10 minutes, uninterrupted.`\
-https://www.nytimes.com/interactive/2026/12/06/upshot/10-minute-challenge-racim.html
-
-**Roscoe’s House of Chicken ’n Waffles Closes All Locations**\
-`The chain, visited by presidents and musicians, was a beacon of Black culture and a go-to for soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.`\
-https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html
-
-**Gadi Eisenkot Says He Is Ready to Form New Government in Israel**\
-`The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.`\
-https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html
-
-**Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested**\
-`Fawn Weaver, who created the label to honor a formerly enslaved distiller for Jack Daniel, is being held in Texas at the F.B.I.’s request.`\
-https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html
-
-**Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia**\
-`In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.`\
-https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html
-
-**Gadi Eisenkot Says He’s Ready to Form a Government in Israel**\
-`Gadi Eisenkot, the center-right Israeli opposition leader, said on Sunday he was ready to form a new government in Israel.`\
-https://www.nytimes.com/video/world/europe/100000011328781/gadi-eisenkot-israel-government.html
 
