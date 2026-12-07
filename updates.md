@@ -1,0 +1,188 @@
+**Gadi Eisenkot Says He Is Ready to Form New Government in Israel**\
+`The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.`\
+https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html
+
+**Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested**\
+`Fawn Weaver, who created the label to honor a formerly enslaved distiller for Jack Daniel, is being held in Texas at the F.B.I.’s request.`\
+https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html
+
+**Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia**\
+`In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.`\
+https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html
+
+**Gadi Eisenkot Says He’s Ready to Form a Government in Israel**\
+`Gadi Eisenkot, the center-right Israeli opposition leader, said on Sunday he was ready to form a new government in Israel.`\
+https://www.nytimes.com/video/world/europe/100000011328781/gadi-eisenkot-israel-government.html
+
+**Trip to the Top**\
+`March into the latest collaboration between Kevin Christian and Andrea Carla Michaels.`\
+https://www.nytimes.com/2026/12/06/crosswords/daily-puzzle-2026-12-07.html
+
+**‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz**\
+`The Pentagon also announced that it would no longer label such incidents as “friendly fire.”`\
+https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html
+
+**Senator Chuck Schumer Announces Retirement Plan: What to Know**\
+`Politicians offered praise, while the open Senate seat will be a big target for both parties, as will his Democratic leadership position.`\
+https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html
+
+**U.S. to Buy Delaney Hall Detention Center in Newark, Records Show**\
+`Some politicians fear the purchase of the privately run center from the Geo Group could further hamper scrutiny of the troubled facility.`\
+https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html
+
+**Australia Honors Victims of Bondi Beach Shooting One Year Later**\
+`The Bondi Beach community gathered to remember the 16 victims of a terrorist attack last year. Leaders of the Jewish community and Australian government spoke at the event.`\
+https://www.nytimes.com/video/world/australia/100000011328481/bondi-beach-australia-terror-attack.html
+
+**Yemen’s Houthis Hit Saudi Skyscraper in Riyadh**\
+`The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.`\
+https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html
+
+**Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?**\
+`Representative Alexandria Ocasio-Cortez could pursue an open Senate seat she would be an early favorite to win, or a more challenging and risky bid for the White House.`\
+https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html
+
+**Breaking Ukraine’s Will**\
+`Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.`\
+https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html
+
+**Trump Posts Renderings of a Transformed Kennedy Center to Truth Social**\
+`A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.`\
+https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html
+
+**Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge**\
+`Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.`\
+https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html
+
+**Hiker’s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks**\
+`Custer County Search and Rescue said it recovered the hiker’s body in the Sangre de Cristo mountain range on Friday. On Nov. 24, the body of another hiker was recovered.`\
+https://www.nytimes.com/2026/12/06/us/hiker-fall-death-colorado.html
+
+**Chuck Schumer Announces Retirement After Recent Criticisms From Democrats**\
+`Senator Chuck Schumer’s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.`\
+https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html
+
+**Who Is Gadi Eisenkot?**\
+`The Israeli opposition leader Gadi Eisenkot has told the country’s president that he was ready to form a new government. If he succeeds, it would clear the way for him to replace Prime Minister Benjamin Netanyahu as Israel’s leader.`\
+https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
+
+**Gadi Eisenkot Says He Is Ready to Form Government in Israel**\
+`After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.`\
+https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government
+
+**Tornadoes Strike the South Hours After Severe Storms Battered the Region**\
+`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that severely damaged an Arkansas city and injured dozens.`\
+https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
+
+**For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
+`A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.`\
+https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html
+
+**Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk**\
+`“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.`\
+https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html
+
+**GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China**\
+`With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”`\
+https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
+
+**James Russell Has Died. He Created the Technology Behind Compact Discs.**\
+`He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.`\
+https://www.nytimes.com/2026/12/06/science/james-russell-dead.html
+
+**Senator Schumer Says He Will Retire in 2029**\
+`Senator Chuck Schumer, the New York Democrat leader, said he will not seek re-election in 2028, ending a nearly half-century-long congressional career.`\
+https://www.nytimes.com/video/us/politics/100000011328338/chuck-schumer-senate-retirement-2028.html
+
+**A Simple but Luxurious Roast Chicken Recipe From a French Mom**\
+`It’s the brandy that puts it over the top, adding a heady perfume to the rich, caramelized meat.`\
+https://www.nytimes.com/2026/12/06/dining/a-simple-but-luxurious-roast-chicken-recipe-from-a-french-mom.html
+
+**La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91**\
+`He and his droning Theater of Eternal Music ensemble emerged from influences that included blues, jazz, cowboy tunes, Mormon hymns and Hindustani music.`\
+https://www.nytimes.com/2026/12/06/arts/music/la-monte-young-dead.html
+
+**Harvard Business School Is Teaching … Spirituality?**\
+`As the moral commitments of chief executives like Jensen Huang face scrutiny, one class hopes future business leaders will cultivate a richer inner life.`\
+https://www.nytimes.com/2026/12/06/briefing/harvard-business-school.html
+
+**Inside the Biggest Parties 2026 and What Celebs Wore**\
+`The best looks from 2026’s most exclusive affairs.`\
+https://www.nytimes.com/2026/12/06/style/best-party-fashion-2026.html
+
+**A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children**\
+`Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.`\
+https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html
+
+**Creamy Tortellini Soup, Hoisin Garlic Noodles and Sausage-Bean Toasts**\
+`Because — as delightful a thought as it is — one can’t subsist on holiday cookies alone.`\
+https://www.nytimes.com/2026/12/06/dining/creamy-tortellini-soup-hoisin-garlic-noodles-and-sausage-bean-toasts.html
+
+**We’re Sucking All the Fun Out of Jane Austen**\
+`Part of the novelist’s singular genius was combining romance with humor. But in the recent screen adaptations of her work, we get only one or the other.`\
+https://www.nytimes.com/2026/12/06/opinion/pride-and-prejudice-jane-austen.html
+
+**The Silver Lining of a Smaller Global Population**\
+`Readers respond to an Opinion guest essay, “A Three-Part Playbook for the Coming Population Bust.”`\
+https://www.nytimes.com/2026/12/06/opinion/smaller-global-population.html
+
+**On ‘S.N.L.’: Bowen Yang, Kate McKinnon Return, Joining Amanda Seyfried**\
+`Bowen Yang returned to play the Nvidia executive and Kate McKinnon revisited her role as Senator Elizabeth Warren in a “Saturday Night Live” episode hosted by Amanda Seyfried.`\
+https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-amanda-seyfried.html
+
+**Cookie Time**\
+`It’s the time of year when holiday baking takes over your kitchen.`\
+https://www.nytimes.com/2026/12/06/briefing/cookie-time.html
+
+**Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office**\
+`The senator told The Times that he would not seek re-election in 2028. His departure will open a major contest for his seat and leadership of his party in the Senate.`\
+https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring
+
+**Israel’s Eisenkot Pushes to Form a Government as Deadline Looms**\
+`Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.`\
+https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html
+
+**The Last Thing the Supreme Court Needs Is a Cold War**\
+`It would cause more problems than it solves.`\
+https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html
+
+**The End of the Cybertruck, a Culture War on Wheels**\
+`An obituary for the short-lived electric truck that was loved and loathed with ferocity.`\
+https://www.nytimes.com/2026/12/06/podcasts/the-daily/the-end-of-the-cybertruck-a-culture-war-on-wheels.html
+
+**What Liberals Need Is a Little Sobering Up**\
+`Looking ahead from the wreckage of the neoliberal era.`\
+https://www.nytimes.com/2026/12/06/opinion/midterms-liberal-political-order.html
+
+**Today’s Wordle Hints for December 7, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
+https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html
+
+**A.I. Companies Are Doing Science Experiments. Regulate Them That Way.**\
+`The Food and Drug Administration is the right model for regulating A.I.`\
+https://www.nytimes.com/2026/12/06/opinion/ai-regulation-science-fda.html
+
+**NYT Connections Answers for December 7, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
+https://www.nytimes.com/2026/12/06/crosswords/connections-companion-1275.html
+
+**‘The Revolution Against Death’ by Joshua Oppenheimer**\
+`The dream of living forever draws eager attendees to a conference in San Diego.`\
+https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.html
+
+**NYT Strands Hints for December 7, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
+https://www.nytimes.com/2026/12/06/crosswords/strands-sidekick-1009.html
+
+**The Revolution Against Death**\
+`The dream of living forever draws eager attendees to a conference in San Diego.`\
+https://www.nytimes.com/video/embedded/opinion/100000011182239/the-revolution-against-death.html
+
+**Read the document**\
+`Here’s the report on the August air monitoring tests in Port Neches, Texas.`\
+https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-12426-final.html
+
+**Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say**\
+`President Trump announced plans to rename two California landmarks for John Wayne after local officials voted to remove his name from an airport.`\
+https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
+
