@@ -47,7 +47,7 @@ https://www.nytimes.com/2026/12/07/dining/one-pot-cabbage-roll-soup-streamlined-
 https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html
 
 **Founder of Troubled Whiskey Company Is Charged With Fraud**\
-`A federal grand jury indictment accuses Fawn Weaver and her husband, Keith, of defrauding creditors and investors in their Uncle Nearest brand.`\
+`A federal grand jury indictment and an S.E.C. complaint accuse Fawn Weaver and her husband of defrauding creditors and investors in their Uncle Nearest brand.`\
 https://www.nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html
 
 **Dior’s Irish Extravaganza**\
@@ -70,7 +70,7 @@ https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surpris
 `Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.`\
 https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html
 
-**Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds**\
+**‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds**\
 `The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
 https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
 
