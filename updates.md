@@ -1,3 +1,11 @@
+**Teen Faces Second-Degree Murder Charges in NYC Subway Attack on Brooklyn Chef**\
+`The teenager is accused of beating Liang Jiecai on Nov. 25 on a subway platform in Brooklyn. Mr. Liang’s death has sparked demands for improved safety on the city’s subways.`\
+https://www.nytimes.com/2026/12/07/nyregion/subway-attack-chef-brooklyn-murder-charge.html
+
+**Justices Seem Receptive to Parental Rights in Case Over Trans Minors**\
+`A group of parents object to Washington State’s family notification policies for runaway children seeking gender-transition treatments.`\
+https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html
+
 **The Local: Inside St. Paul’s ‘Palazzo del Panettone’**\
 `Also, the Minnesotan named one of the most stylish people of 2026.`\
 https://www.nytimes.com/2026/12/07/briefing/cossetta-alimentari-panettone.html
