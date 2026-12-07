@@ -1,3 +1,11 @@
+**Gaming Out the Fates of SpaceX and Tesla**\
+`The two companies ended deal talks amid concerns about valuation and other issues. But is it really the end for a merger?`\
+https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html
+
+**Golden Globes 2027 Nominations List: Live Updates**\
+`The movies and TV series competing for the 84th Golden Globes. The ceremony will air on Jan. 10.`\
+https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html
+
 **Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower**\
 `Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.`\
 https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html

@@ -1,3 +1,7 @@
+**New York Times Co. to Buy Letterboxd for $330 Million**\
+`The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.`\
+https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html
+
 **Gaming Out the Fates of SpaceX and Tesla**\
 `The two companies ended deal talks amid concerns about valuation and other issues. But is it really the end for a merger?`\
 https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/travel/ski-train-alps-japan-alaska.html
 **The Best Thriller Books of 2026**\
 `They include a devious tale of murder set in an underground cave, a classic espionage novel and the follow-up to “Big Little Lies.”`\
 https://www.nytimes.com/2026/12/07/books/review/best-thriller-books-2026.html
-
-**The Deadly Business of Fishing in Yemen**\
-`Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch.`\
-https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html
 
