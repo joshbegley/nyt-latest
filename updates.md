@@ -1,3 +1,19 @@
+**What Does a Sinking Disco Ball at Miami Art Week Mean?**\
+`Amid luxury pop-ups and V.I.P. parties, one of the most-selfied instillations at the event featured 7,000 mirrors and an open-air dance floor.`\
+https://www.nytimes.com/2026/12/07/style/disco-ball-miami-art-basel.html
+
+**How One Man Uses Claude as His Secret Dating Coach**\
+`How good are large language models at giving dating advice? Kashmir Hill, a New York Times tech reporter, recently spent months following a man who used A.I. in novel ways to help him find love.`\
+https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html
+
+**Live Updates: Nvidia Lawyer’s Testimony Left Lawmakers With ‘More Questions’**\
+`House lawmakers said they were left wanting to know more about the conduct of Jensen Huang, Nvidia’s embattled chief executive, after an interview with the chipmaker’s general counsel last week.`\
+https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang
+
+**Chris Murphy Says in Video Says He’s Recovering From Stroke**\
+`The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.`\
+https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html
+
 **Read the Full Transcript**\
 `House lawmakers have released a transcript of testimony by Nvidia’s top lawyer, Tim Teter, at a closed-door hearing that aimed to reveal the inner workings of the chipmaker under scrutiny over threats to national security.`\
 https://www.nytimes.com/interactive/2026/12/07/technology/teter-transcript.html
