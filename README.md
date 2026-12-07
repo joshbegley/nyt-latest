@@ -1,3 +1,7 @@
+**Live Updates: Nvidia Lawyer’s Testimony Is Released**\
+`Tim Teter, the chipmaker’s general counsel, had testified to two House committees behind closed doors about Nvidia and its embattled chief executive, Jensen Huang.`\
+https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang
+
 **Tom Cruise, Emily Blunt and More on How Actors Become Someone Else**\
 `Tom Cruise, Amanda Seyfried and Inde Navarrette on what it takes to transform into someone else.`\
 https://www.nytimes.com/interactive/2026/12/07/magazine/actors-characters-process-tom-cruise-emily-blunt.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/crosswords/wordle-review-1998.html
 **NYT Strands Hints for December 8, 2026**\
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
 https://www.nytimes.com/2026/12/07/crosswords/strands-sidekick-1010.html
-
-**NYT Connections Answers for December 8, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
-https://www.nytimes.com/2026/12/07/crosswords/connections-companion-1276.html
 
