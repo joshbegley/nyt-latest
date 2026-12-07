@@ -1,3 +1,79 @@
+**Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin**\
+`Two potential candidates clashed at a meeting of Democratic governors, underscoring their intensifying rivalry and contrasting political views.`\
+https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presidential-race-democrats.html
+
+**Is Congress Becoming Chic?**\
+`A reader is struck by Washington, D.C.’s changing style.`\
+https://www.nytimes.com/2026/12/07/style/is-congress-becoming-chic.html
+
+**Chuck Schumer, a Towering Figure in New York Politics**\
+`“If it’s happening in New York, I know everything,” Senator Chuck Schumer once said. He has been a player in politics for decades and will retire at the pinnacle of his power in 2029.`\
+https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-a-towering-figure-in-new-york-politics.html
+
+**‘It’s Basically Just Rich People Getting Richer’: 11 Americans on Why They Don’t Always Vote and Why They Did in 2026**\
+`The group discusses the 2026 midterm elections, the economy and the president.`\
+https://www.nytimes.com/interactive/2026/12/07/opinion/midterm-elections-occasional-voters.html
+
+**Ilhan Omar’s Case Is Sealed. But Republicans Won’t Stop Dishing About It.**\
+`A string of unusually public comments about the investigation of the Minnesota Democrat could imperil a potential prosecution, legal experts say.`\
+https://www.nytimes.com/2026/12/07/us/ilhan-omar-investigation-republicans-comments.html
+
+**How Jason and Lucia’s GTA Romance Is Affecting Real Relationships**\
+`The romance at the center of the game’s newest installment has received mixed reviews, but some couples say it has made them closer.`\
+https://www.nytimes.com/2026/12/07/style/gta-lucia-relationships.html
+
+**After Five Decades, Gram Parsons’s Lost Tapes Found Their Way Home**\
+`Polly Parsons was 5 when her father, the country-rock legend, died. Finding a fabled album long thought lost has connected her to the man she barely knew.`\
+https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html
+
+**Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China**\
+`Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.`\
+https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html
+
+**Five Altadena Families Prepare to Return After the Eaton Fire**\
+`It’s been nearly two years since the Eaton fire tore through Southern California. These families describe their experiences with rebuilding, and their complex feelings about moving back.`\
+https://www.nytimes.com/2026/12/07/realestate/altadena-rebuilding-eaton-fire.html
+
+**Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline**\
+`Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don’t become mental scars.`\
+https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html
+
+**In the City of Silversmiths, an Young Artisan Keeps Tradition Alive**\
+`In Ioannina, Greece, the craft is as old as the city itself, but recent decades of boom and bust have left it vulnerable to a new set of existential threats.`\
+https://www.nytimes.com/2026/12/07/arts/in-the-city-of-silversmiths-a-younger-artisan-keeps-tradition-alive.html
+
+**Can A.I. Help Houses Go Up Faster?**\
+`Government inefficiency is a culprit in the slow process of home building. Now companies are trying to sell A.I. solutions to clear bureaucratic sludge.`\
+https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html
+
+**What on Earth Is Kevin Warsh Talking About?**\
+`Fed Chairs have often been elliptical, but not quite like this.`\
+https://www.nytimes.com/2026/12/07/opinion/kevin-warsh-fed-interest-rates.html
+
+**Book Review: ‘William Howard Taft,’ by Walter Stahr**\
+`In “William Howard Taft,” Walter Stahr shows how one of the least remembered American leaders reshaped the United States government.`\
+https://www.nytimes.com/2026/12/07/books/review/william-howard-taft-walter-stahr.html
+
+**Word of the Day: inundate**\
+`This word has appeared in 212 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/07/learning/word-of-the-day-inundate.html
+
+**These Classic Cars Also Have a Secret Weapon**\
+`Vintage vehicles are getting new lives with electric motors, and an industry is bubbling up to help determined D.I.Y.-ers wrench on the conversions themselves.`\
+https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html
+
+**Is There Life Beyond Earth?**\
+`Probably, but keep your hopes in check. Here’s a guide to what to expect, and not expect, from it.`\
+https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html
+
+**5 Amazing Ski Trains, From the Alps to the Alaska Backcountry**\
+`Kick back and relax, or join a rolling party, on trains to the French and Austrian Alps, Japan’s snow country and the Alaskan wilderness.`\
+https://www.nytimes.com/2026/12/07/travel/ski-train-alps-japan-alaska.html
+
+**The Best Thriller Books of 2026**\
+`They include a devious tale of murder set in an underground cave, a classic espionage novel and the follow-up to “Big Little Lies.”`\
+https://www.nytimes.com/2026/12/07/books/review/best-thriller-books-2026.html
+
 **The Deadly Business of Fishing in Yemen**\
 `Since Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip to sea has become a gamble for fishermen in the port city of Aden. Even if they return without being shot at, there’s no guarantee anyone can afford their catch.`\
 https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html
@@ -117,72 +193,4 @@ https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html
 **Gadi Eisenkot Says He’s Ready to Form a Government in Israel**\
 `Gadi Eisenkot, the center-right Israeli opposition leader, said on Sunday he was ready to form a new government in Israel.`\
 https://www.nytimes.com/video/world/europe/100000011328781/gadi-eisenkot-israel-government.html
-
-**Trip to the Top**\
-`March into the latest collaboration between Kevin Christian and Andrea Carla Michaels.`\
-https://www.nytimes.com/2026/12/06/crosswords/daily-puzzle-2026-12-07.html
-
-**‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz**\
-`The Pentagon also announced that it would no longer label such incidents as “friendly fire.”`\
-https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html
-
-**Senator Chuck Schumer Announces Retirement Plan: What to Know**\
-`Politicians offered praise, while the open Senate seat will be a big target for both parties, as will his Democratic leadership position.`\
-https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html
-
-**U.S. to Buy Delaney Hall Detention Center in Newark, Records Show**\
-`Some politicians fear the purchase of the privately run center from the Geo Group could further hamper scrutiny of the troubled facility.`\
-https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html
-
-**Australia Honors Victims of Bondi Beach Shooting One Year Later**\
-`The Bondi Beach community gathered to remember the 16 victims of a terrorist attack last year. Leaders of the Jewish community and Australian government spoke at the event.`\
-https://www.nytimes.com/video/world/australia/100000011328481/bondi-beach-australia-terror-attack.html
-
-**Yemen’s Houthis Hit Saudi Skyscraper in Riyadh**\
-`The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.`\
-https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html
-
-**Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?**\
-`Representative Alexandria Ocasio-Cortez could pursue an open Senate seat she would be an early favorite to win, or a more challenging and risky bid for the White House.`\
-https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html
-
-**Breaking Ukraine’s Will**\
-`Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.`\
-https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html
-
-**Trump Posts Renderings of a Transformed Kennedy Center to Truth Social**\
-`A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.`\
-https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html
-
-**Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge**\
-`Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.`\
-https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html
-
-**Hiker’s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks**\
-`Custer County Search and Rescue said it recovered the hiker’s body in the Sangre de Cristo mountain range on Friday. On Nov. 24, the body of another hiker was recovered.`\
-https://www.nytimes.com/2026/12/06/us/hiker-fall-death-colorado.html
-
-**Chuck Schumer Announces Retirement After Recent Criticisms From Democrats**\
-`Senator Chuck Schumer’s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.`\
-https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html
-
-**Who Is Gadi Eisenkot?**\
-`The Israeli opposition leader Gadi Eisenkot has told the country’s president that he was ready to form a new government. If he succeeds, it would clear the way for him to replace Prime Minister Benjamin Netanyahu as Israel’s leader.`\
-https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-eisenkot-pm.html
-
-**Gadi Eisenkot Says He Is Ready to Form Government in Israel**\
-`After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.`\
-https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government
-
-**Tornadoes Strike the South, Injuring Dozens in an Arkansas City**\
-`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that severely damaged Siloam Springs, Ark., where 45 houses were destroyed, officials said.`\
-https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
-
-**For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
-`A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.`\
-https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html
-
-**Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk**\
-`“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.`\
-https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html
 
