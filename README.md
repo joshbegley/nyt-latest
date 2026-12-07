@@ -1,3 +1,11 @@
+**NYT Crossword Answers for December 8, 2026**\
+`Ella Dershowitz’s puzzle has a seasonally appropriate pun.`\
+https://www.nytimes.com/2026/12/07/crosswords/daily-puzzle-2026-12-08.html
+
+**Trump Team Raised Over $250 Million in His First Year From Secret Donors**\
+`Over a half-billion was raised in 2025 for the Trump political operation, money that he largely spent on his failed midterms campaign.`\
+https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html
+
 **Nvidia Lawyer Contradicts Jensen Huang in Testimony**\
 `Also, NASA’s new telescope delivers its jaw-dropping first images. Here’s the latest at the end of Monday.`\
 https://www.nytimes.com/2026/12/07/briefing/nvidia-lawyer-contradicts-jensen-huang.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-w
 **Founder of a Troubled Whiskey Company Is Charged With Fraud**\
 `A federal grand jury indictment and an S.E.C. complaint accuse Fawn Weaver and her husband of defrauding creditors and investors in their Uncle Nearest brand.`\
 https://www.nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html
-
-**Dior’s Irish Extravaganza**\
-`The designer Jonathan Anderson makes a much-heralded return to the land where he began his career.`\
-https://www.nytimes.com/2026/12/07/style/dior-dublin-prefall.html
-
-**A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million**\
-`The new fund-raising round valued A24, which also made the highly profitable horror movie “Backrooms,” at about $5 billion.`\
-https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html
 
