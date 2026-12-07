@@ -1,3 +1,7 @@
+**Ilhan Omar’s Case Is Sealed. Republicans Won’t Stop Talking About It.**\
+`A string of unusually public comments about the investigation of the Minnesota Democrat could imperil a potential prosecution, legal experts say.`\
+https://www.nytimes.com/2026/12/07/us/ilhan-omar-investigation-republicans-comments.html
+
 **How Trump Has Secretly Funded His D.C. Makeover, and an Unnerving New Tech Trend**\
 `Plus, Senator Alexandria Ocasio-Cortez?`\
 https://www.nytimes.com/2026/12/07/podcasts/the-headlines/trump-dc-makeover-apple-amazon.html
