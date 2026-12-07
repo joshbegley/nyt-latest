@@ -1,3 +1,15 @@
+**Trump Threatens to Halt Foreign Aid if the Government Shuts Down**\
+`President Trump issued his threat on social media just days before funding is set to expire.`\
+https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html
+
+**T. Cullen Davis, Among Richest Men Ever Tried for Murder in U.S., Has Died**\
+`Witnesses said the oil tycoon was the armed intruder at the mansion of his ex-wife the night his 12-year-old stepdaughter was found dead. He has died at 93.`\
+https://www.nytimes.com/2026/12/07/us/t-cullen-davis-dead.html
+
+**Live Updates: Nvidia Lawyer Contradicts Huang in Newly Released Testimony**\
+`House lawmakers said testimony by Nvidia’s top lawyer left them with more questions about whether Jensen Huang, the embattled chief executive, had the chipmaker “take improper actions.”`\
+https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang
+
 **What Does a Sinking Disco Ball at Miami Art Week Mean?**\
 `Amid luxury pop-ups and V.I.P. parties, one of the most-selfied instillations at the event featured 7,000 mirrors and an open-air dance floor.`\
 https://www.nytimes.com/2026/12/07/style/disco-ball-miami-art-basel.html

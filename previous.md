@@ -1,3 +1,11 @@
+**Trump Threatens to Halt Foreign Aid if the Government Shuts Down**\
+`President Trump issued his threat on social media just days before funding is set to expire.`\
+https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html
+
+**T. Cullen Davis, Among Richest Men Ever Tried for Murder in U.S., Has Died**\
+`Witnesses said the oil tycoon was the armed intruder at the mansion of his ex-wife the night his 12-year-old stepdaughter was found dead. He has died at 93.`\
+https://www.nytimes.com/2026/12/07/us/t-cullen-davis-dead.html
+
 **What Does a Sinking Disco Ball at Miami Art Week Mean?**\
 `Amid luxury pop-ups and V.I.P. parties, one of the most-selfied instillations at the event featured 7,000 mirrors and an open-air dance floor.`\
 https://www.nytimes.com/2026/12/07/style/disco-ball-miami-art-basel.html
@@ -30,8 +38,8 @@ https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades
 `Senator Chuck Schumer of New York turned weekend news conferences into part of his political brand, targeting a broad range of hyperlocal issues and consumer complaints.`\
 https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-policies.html
 
-**Live Updates: Nvidia Lawyer’s Testimony Left Lawmakers With ‘More Questions’**\
-`House lawmakers said they were left wanting to know more about the conduct of Jensen Huang, Nvidia’s embattled chief executive, after an interview with the chipmaker’s general counsel last week.`\
+**Live Updates: Nvidia Lawyer Contradicts Huang in Newly Released Testimony**\
+`House lawmakers said testimony by Nvidia’s top lawyer left them with more questions about whether Jensen Huang, the embattled chief executive, had the chipmaker “take improper actions.”`\
 https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang
 
 **Tom Cruise, Emily Blunt and More on How Actors Become Someone Else**\
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.htm
 **Golden Globes 2027 Nominations: Full List of Nominees**\
 `The movies and TV series competing for the 84th Golden Globes. The ceremony will air on Jan. 10.`\
 https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html
-
-**Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower**\
-`Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.`\
-https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html
-
-**Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation**\
-`The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.`\
-https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
 
