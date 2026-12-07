@@ -1,3 +1,7 @@
+**Watch a Chinese Spacecraft Scoop Up Bits of an Asteroid**\
+`China is now the third country after Japan and the United States to boop a space rock and pick up pristine pieces to send to Earth.`\
+https://www.nytimes.com/2026/12/07/science/china-asteroid-sample-tianwen.html
+
 **Takashi Murakami Creates a Watch Brand**\
 `The Japanese artist’s business, called Time Objects, has debuted with a tourbillon.`\
 https://www.nytimes.com/2026/12/07/fashion/watches-takashi-murakami-time-objects.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/briefing/cossetta-alimentari-panettone.html
 **Elizabeth Marshall Thomas Has Died. She Sought to Read Dogs’ Minds.**\
 `Trying to bridge the seemingly infinite gulf between human and canine psychology, she pushed boundaries with her best seller “The Hidden Life of Dogs.”`\
 https://www.nytimes.com/2026/12/07/books/elizabeth-marshall-thomas-dead.html
-
-**At Least 8 Charged in ATM Scam Tied to City-Run Youth Jobs Program**\
-`The defendants exploited a technical glitch in payment cards issued to participants in a New York City summer program to steal more than $1 million, prosecutors said.`\
-https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
 
