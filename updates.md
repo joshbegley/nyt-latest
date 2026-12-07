@@ -1,3 +1,7 @@
+**Cranberry Sauce Spritz**\
+`This festive, fizzy non-alcoholic drink nods to two classic cocktail formats — the spritz and the “smash.”`\
+https://www.nytimes.com/video/dining/100000011330315/cranberry-sauce-spritz.html
+
 **Nvidia Live Updates: Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
 https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang

@@ -1,3 +1,7 @@
+**In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit**\
+`A jury found the fast food chain had illegally rescinded a job offer made to a disabled teenager who used a crutch to walk.`\
+https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html
+
 **Cranberry Sauce Spritz**\
 `This festive, fizzy non-alcoholic drink nods to two classic cocktail formats — the spritz and the “smash.”`\
 https://www.nytimes.com/video/dining/100000011330315/cranberry-sauce-spritz.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child
 **Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds**\
 `The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
 https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
-
-**Eric Ripert: Indulgence in Our GLP-1 Era**\
-`In the age of GLP-1s, dining out can be more indulgent, but less excessive.`\
-https://www.nytimes.com/2026/12/07/special-series/eric-ripert-indulgence-glp-1s.html
 
