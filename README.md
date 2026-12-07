@@ -1,3 +1,23 @@
+**How Trump Has Secretly Funded His D.C. Makeover, and an Unnerving New Tech Trend**\
+`Plus, Senator Alexandria Ocasio-Cortez?`\
+https://www.nytimes.com/2026/12/07/podcasts/the-headlines/trump-dc-makeover-apple-amazon.html
+
+**El Niño Is Here, and It’s Brutal**\
+`The weather phenomenon is having far-reaching impacts on areas as varied as clothing sales and the seafood industry.`\
+https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html
+
+**Today’s Wordle Hints for December 8, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
+https://www.nytimes.com/2026/12/07/crosswords/wordle-review-1998.html
+
+**NYT Strands Hints for December 8, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
+https://www.nytimes.com/2026/12/07/crosswords/strands-sidekick-1010.html
+
+**NYT Connections Answers for December 8, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
+https://www.nytimes.com/2026/12/07/crosswords/connections-companion-1276.html
+
 **Eisenkot Faces Battle to Get Israel’s New Government Over the Line**\
 `Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
 https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
@@ -173,24 +193,4 @@ https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html
 **Democrats Took Full Control of 22 States. Rejoice — and Govern Well.**\
 `For real progress over the next two years, look to state legislatures.`\
 https://www.nytimes.com/2026/12/07/opinion/democrats-control-state-legislatures.html
-
-**‘The Murder of JonBenet Ramsey’ and 6 More Shows to Watch on TV This Week**\
-`A fictionalized version of the infamous crime premieres. And an Ariana Grande tour documentary airs.`\
-https://www.nytimes.com/2026/12/07/arts/television/the-murder-of-jonbenet-ramsey-watch-on-tv-this-week.html
-
-**Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.**\
-`Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.`\
-https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html
-
-**The Americans Who Believe They’ll Find a Better Life in Russia**\
-`Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.`\
-https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html
-
-**The 65 Most Stylish People of 2026**\
-`These actors, musicians, athletes and, yes, even astronauts told a story about how people got dressed this year.`\
-https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html
-
-**British Drone Makers Reach for the Sky and Get Tangled in Red Tape**\
-`Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.`\
-https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html
 
