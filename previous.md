@@ -1,5 +1,9 @@
+**Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower**\
+`Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.`\
+https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html
+
 **Tesla and SpaceX Abandon Merger Talks**\
-`The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to a filing.`\
+`The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.`\
 https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
 
 **The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/learning/15-minute-lesson-plan-the-og-rom-com
 **Gunman in Buffalo Massacre Faces Federal Death Penalty Charges**\
 `Payton Gendron is already serving a life sentence on state charges in the 2022 racist massacre at a Tops grocery store.`\
 https://www.nytimes.com/2026/12/07/nyregion/gunman-buffalo-massacre-death-penalty.html
-
-**How a Family of 5 Lives on $150,700 in Flatbush, Brooklyn**\
-`Olga Whitmoyer, who immigrated from Moscow, has a steady six-figure income, and her family’s finances are supplemented by her husband’s teaching work.`\
-https://www.nytimes.com/interactive/2026/12/07/nyregion/nyc-budgeting-affordability-whitmoyer.html
 

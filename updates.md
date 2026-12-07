@@ -1,3 +1,11 @@
+**Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower**\
+`Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.`\
+https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html
+
+**Tesla and SpaceX Abandon Merger Talks**\
+`The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.`\
+https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
+
 **The Deadly Business of Fishing in Yemen**\
 `Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch.`\
 https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html
