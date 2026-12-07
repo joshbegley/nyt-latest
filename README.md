@@ -1,3 +1,11 @@
+**Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.**\
+`Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.`\
+https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html
+
+**Fatal Beating of Chef on Subway Platform Rekindles Passengers’ Fears**\
+`Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.`\
+https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html
+
 **Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover**\
 `The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.`\
 https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/06/opinion/ai-regulation-science-fda.html
 **NYT Connections Answers for December 7, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
 https://www.nytimes.com/2026/12/06/crosswords/connections-companion-1275.html
-
-**‘The Revolution Against Death’ by Joshua Oppenheimer**\
-`The dream of living forever draws eager attendees to a conference in San Diego.`\
-https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.html
-
-**NYT Strands Hints for December 7, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
-https://www.nytimes.com/2026/12/06/crosswords/strands-sidekick-1009.html
 
