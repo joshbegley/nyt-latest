@@ -1,3 +1,11 @@
+**Amanda Seyfried Is Still Processing ‘You Can See Everything’**\
+`The actor spoke with us about the scene that she kept watching, her approach to playing Elizabeth Holmes and the first time she met Nathan Fielder.`\
+https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html
+
+**Amanda Seyfried on ‘You Can See Everything’**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.” Morris sat down with Seyfried to ask about how she came to perform in the film, its enthusiastic reception and her evolving relationship with Elizabeth Holmes.`\
+https://www.nytimes.com/video/magazine/100000011325727/amanda-seyfried-on-you-can-see-everything.html
+
 **Gov. Andy Beshear of Kentucky Sounds Off on 2028 Presidential Race**\
 `He’s already found himself in the middle of some of the earliest 2028 fights.`\
 https://www.nytimes.com/2026/12/07/us/politics/andy-beshear-kentucky-interview.html
