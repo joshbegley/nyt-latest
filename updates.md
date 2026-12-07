@@ -1,3 +1,7 @@
+**Dozens of Arkansas Lawyers With Altered Bar Scores Will Lose Licenses**\
+`A state court employee was accused of adjusting scores on the bar exam. Now, the state’s Supreme Court plans to suspend the licenses of dozens of lawyers, including the son of one of its members.`\
+https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html
+
 **Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds**\
 `The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
 https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
