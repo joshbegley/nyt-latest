@@ -98,7 +98,7 @@ https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-go
 `If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.`\
 https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html
 
-**Chuck Schumer Won’t Win a Popularity Contest. His Wins Are Far More Important.**\
+**Chuck Schumer’s Real Victory**\
 `The incoming Senate majority leader always knew how to read the room.`\
 https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html
 
