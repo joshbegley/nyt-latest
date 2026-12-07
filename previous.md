@@ -50,7 +50,7 @@ https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surpris
 `Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.`\
 https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html
 
-**‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds**\
+**Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds**\
 `The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
 https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
 
@@ -154,13 +154,13 @@ https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-tra
 `Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.`\
 https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html
 
-**Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming**\
-`She named Lisa P. Jackson, the former leader of the Environmental Protection Agency, to run a foundation with $3.4 billion to disburse over a decade.`\
-https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html
-
 **How Pedro Pascal and ‘Behemoth!’ Get the Music World Right**\
 `Tony Gilroy’s film depicts music realistically, thanks to a cello boot camp for Pascal, and accurately captures the unglamorous lives of artists.`\
 https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello-music.html
+
+**Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming**\
+`She named Lisa P. Jackson, the former leader of the Environmental Protection Agency, to run a foundation with $3.4 billion to disburse over a decade.`\
+https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html
 
 **Bold Colors and Lacquered Walls in a Manhattan Pied-à-Terre**\
 `A Los Angeles couple wanted to create a feeling of luxury in their Upper East Side second home.`\

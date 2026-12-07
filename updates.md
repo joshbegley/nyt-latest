@@ -1,3 +1,7 @@
+**Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds**\
+`The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
+https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
+
 **Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America**\
 `The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.`\
 https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html
