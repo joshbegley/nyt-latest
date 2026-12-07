@@ -1,3 +1,7 @@
+**The Local: Inside St. Paul’s ‘Palazzo del Panettone’**\
+`Also, the Minnesotan named one of the most stylish people of 2026.`\
+https://www.nytimes.com/2026/12/07/briefing/cossetta-alimentari-panettone.html
+
 **Cleveland Guardians Pitcher Emmanuel Clase Found Guilty in Pitch-Rigging Scheme**\
 `Emmanuel Clase was convicted of cheating gambling companies by sharing inside information on Major League Baseball games and rigging his pitches.`\
 https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html
