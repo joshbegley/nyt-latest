@@ -1,3 +1,7 @@
+**Cleveland Guardians Pitcher Emmanuel Clase Found Guilty in Pitch-Rigging Scheme**\
+`Emmanuel Clase was convicted of cheating gambling companies by sharing inside information on Major League Baseball games and rigging his pitches.`\
+https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html
+
 **So Your Flight Got Canceled. Be Grateful.**\
 `Small economic crises often enable policymakers and investors to avoid bigger disasters.`\
 https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html

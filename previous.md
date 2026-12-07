@@ -7,7 +7,7 @@ https://www.nytimes.com/2026/12/07/books/elizabeth-marshall-thomas-dead.html
 https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
 
 **Cleveland Guardians Pitcher Emmanuel Clase Found Guilty in Pitch-Rigging Scheme**\
-`Emmanuel Clase of the Cleveland Guardians was convicted of cheating gambling companies by sharing inside information and rigging his pitches.`\
+`Emmanuel Clase was convicted of cheating gambling companies by sharing inside information on Major League Baseball games and rigging his pitches.`\
 https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html
 
 **A Debate on the Future of the Filibuster**\
