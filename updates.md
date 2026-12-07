@@ -1,3 +1,19 @@
+**The Americans Who Believe They’ll Find a Better Life in Russia**\
+`Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.`\
+https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html
+
+**British Drone Makers Reach for the Sky and Get Tangled in Red Tape**\
+`Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.`\
+https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html
+
+**India’s Quota for Women in Parliament to Test History of Inequality**\
+`A new law promises women a third of seats in Parliament, but longstanding gender discrimination and sexual violence are bigger challenges.`\
+https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html
+
+**From the Front Page: Japan Attacks Pearl Harbor on Dec. 7, 1941**\
+`Japanese warplanes attacked the U.S. Pacific Fleet at Pearl Harbor, an assault that led to America’s entry into World War II.`\
+https://www.nytimes.com/2026/12/07/learning/from-the-front-page-japan-attacks-pearl-harbor-on-dec-7-1941.html
+
 **‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?**\
 `A rock musical that experiments with Raúl Esparza, layering the burdens of nonstop rock star over his mantles of mathematician, theoretician and astronomer.`\
 https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html

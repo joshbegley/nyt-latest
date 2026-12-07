@@ -1,6 +1,14 @@
+**Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.**\
+`Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.`\
+https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html
+
 **The Americans Who Believe They’ll Find a Better Life in Russia**\
 `Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.`\
 https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html
+
+**The 65 Most Stylish People of 2026**\
+`These actors, musicians, athletes and, yes, even astronauts told a story about how people got dressed this year.`\
+https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html
 
 **British Drone Makers Reach for the Sky and Get Tangled in Red Tape**\
 `Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.`\
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/06/dining/creamy-tortellini-soup-hoisin-garlic-n
 **We’re Sucking All the Fun Out of Jane Austen**\
 `Part of the novelist’s singular genius was combining romance with humor. But in the recent screen adaptations of her work, we get only one or the other.`\
 https://www.nytimes.com/2026/12/06/opinion/pride-and-prejudice-jane-austen.html
-
-**The Silver Lining of a Smaller Global Population**\
-`Readers respond to an Opinion guest essay, “A Three-Part Playbook for the Coming Population Bust.”`\
-https://www.nytimes.com/2026/12/06/opinion/smaller-global-population.html
-
-**On ‘S.N.L.’: Bowen Yang, Kate McKinnon Return, Joining Amanda Seyfried**\
-`Bowen Yang returned to play the Nvidia executive and Kate McKinnon revisited her role as Senator Elizabeth Warren in a “Saturday Night Live” episode hosted by Amanda Seyfried.`\
-https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-amanda-seyfried.html
 
