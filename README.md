@@ -67,7 +67,7 @@ https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-
 https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html
 
 **Trump Posts Renderings of a Transformed Kennedy Center to Truth Social**\
-`A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neoclassical columns.`\
+`A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.`\
 https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html
 
 **Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge**\
