@@ -1,3 +1,7 @@
+**‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?**\
+`A rock musical that experiments with Raúl Esparza, layering the burdens of nonstop rock star over his mantles of mathematician, theoretician and astronomer.`\
+https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html
+
 **One of England’s Biggest Conductors Brings Shostakovich to La Scala**\
 `Alexander Soddy returns to Milan in January to open its symphony concert schedule, hot on the heels of a Wagnerian triumph.`\
 https://www.nytimes.com/2026/12/06/arts/music/la-scala-soddy.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-go
 **The Last Thing the Supreme Court Needs Is a Cold War**\
 `It would cause more problems than it solves.`\
 https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html
-
-**The End of the Cybertruck, a Culture War on Wheels**\
-`An obituary for the short-lived electric truck that was loved and loathed with ferocity.`\
-https://www.nytimes.com/2026/12/06/podcasts/the-daily/the-end-of-the-cybertruck-a-culture-war-on-wheels.html
 
