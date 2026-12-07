@@ -1,3 +1,15 @@
+**Tom Cruise, Emily Blunt and More on How Actors Become Someone Else**\
+`Tom Cruise, Amanda Seyfried and Inde Navarrette on what it takes to transform into someone else.`\
+https://www.nytimes.com/interactive/2026/12/07/magazine/actors-characters-process-tom-cruise-emily-blunt.html
+
+**The Best Movie Performances of 2026: Amanda Seyfried, Inde Navarrette and More**\
+`Our critic Wesley Morris nominates this year’s actors for special awards of his own.`\
+https://www.nytimes.com/interactive/2026/12/07/magazine/best-performances-2026-movies.html
+
+**A New Israeli Government?**\
+`Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.`\
+https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html
+
 **Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision**\
 `The deal, which comes after months of negotiations, would stiffen location-broadcasting requirements for pilots, including the military, to address last year’s accident.`\
 https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html
@@ -181,16 +193,4 @@ https://www.nytimes.com/2026/12/07/crosswords/strands-sidekick-1010.html
 **NYT Connections Answers for December 8, 2026**\
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
 https://www.nytimes.com/2026/12/07/crosswords/connections-companion-1276.html
-
-**Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu**\
-`Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.`\
-https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
-
-**Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.**\
-`If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.`\
-https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html
-
-**Chuck Schumer’s Real Victory**\
-`The incoming Senate majority leader always knew how to read the room.`\
-https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html
 
