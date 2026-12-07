@@ -1,3 +1,23 @@
+**How Trump Has Secretly Funded His D.C. Makeover, and an Unnerving New Tech Trend**\
+`Plus, Senator Alexandria Ocasio-Cortez?`\
+https://www.nytimes.com/2026/12/07/podcasts/the-headlines/trump-dc-makeover-apple-amazon.html
+
+**El Niño Is Here, and It’s Brutal**\
+`The weather phenomenon is having far-reaching impacts on areas as varied as clothing sales and the seafood industry.`\
+https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html
+
+**Today’s Wordle Hints for December 8, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
+https://www.nytimes.com/2026/12/07/crosswords/wordle-review-1998.html
+
+**NYT Strands Hints for December 8, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
+https://www.nytimes.com/2026/12/07/crosswords/strands-sidekick-1010.html
+
+**NYT Connections Answers for December 8, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
+https://www.nytimes.com/2026/12/07/crosswords/connections-companion-1276.html
+
 **Eisenkot Faces Battle to Get Israel’s New Government Over the Line**\
 `Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
 https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
