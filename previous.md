@@ -1,3 +1,7 @@
+**‘The Odyssey’ Leads Golden Globe Nominations**\
+`Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” also received multiple nominations.`\
+https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html
+
 **New York Times Co. to Buy Letterboxd for $330 Million**\
 `The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.`\
 https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html
@@ -54,8 +58,8 @@ https://www.nytimes.com/2026/12/07/crosswords/strands-sidekick-1010.html
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
 https://www.nytimes.com/2026/12/07/crosswords/connections-companion-1276.html
 
-**Eisenkot Faces Battle to Get Israel’s New Government Over the Line**\
-`Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
+**Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu**\
+`Gadi Eisenkot’s new government must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
 https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
 
 **Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html
 **5 Amazing Ski Trains, From the Alps to the Alaska Backcountry**\
 `Kick back and relax, or join a rolling party, on trains to the French and Austrian Alps, Japan’s snow country and the Alaskan wilderness.`\
 https://www.nytimes.com/2026/12/07/travel/ski-train-alps-japan-alaska.html
-
-**The Best Thriller Books of 2026**\
-`They include a devious tale of murder set in an underground cave, a classic espionage novel and the follow-up to “Big Little Lies.”`\
-https://www.nytimes.com/2026/12/07/books/review/best-thriller-books-2026.html
 

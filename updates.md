@@ -1,3 +1,11 @@
+**‘The Odyssey’ Leads Golden Globe Nominations**\
+`Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” also received multiple nominations.`\
+https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html
+
+**Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu**\
+`Gadi Eisenkot’s new government must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
+https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
+
 **New York Times Co. to Buy Letterboxd for $330 Million**\
 `The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.`\
 https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html
