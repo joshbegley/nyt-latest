@@ -1,3 +1,11 @@
+**Want to Buy a House? Good Luck With the Private Listings.**\
+`Everyone should have a fair shot at finding the right home.`\
+https://www.nytimes.com/2026/12/07/opinion/real-estate-home-buying.html
+
+**The Future of Prediction Markets**\
+`As these betting platforms roil the culture and make billions of dollars, we may be overlooking their practical uses.`\
+https://www.nytimes.com/2026/12/07/special-series/prediction-market-future-economy.html
+
 **Teen Faces Second-Degree Murder Charges in NYC Subway Attack on Brooklyn Chef**\
 `The teenager is accused of beating Liang Jiecai on Nov. 25 on a subway platform in Brooklyn. Mr. Liang’s death has sparked demands for improved safety on the city’s subways.`\
 https://www.nytimes.com/2026/12/07/nyregion/subway-attack-chef-brooklyn-murder-charge.html
