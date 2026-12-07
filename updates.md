@@ -1,3 +1,7 @@
+**10-Minute Challenge: A Tiny Hunt, and Something Higher**\
+`We’d like you to look at one piece of art for 10 minutes, uninterrupted.`\
+https://www.nytimes.com/interactive/2026/12/06/upshot/10-minute-challenge-racim.html
+
 **Roscoe’s House of Chicken ’n Waffles Closes All Locations**\
 `The chain, visited by presidents and musicians, was a beacon of Black culture and soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.`\
 https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html
