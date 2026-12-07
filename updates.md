@@ -1,3 +1,11 @@
+**A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million**\
+`The new fund-raising round valued A24, which also made the highly profitable horror movie “Backrooms,” at about $5 billion.`\
+https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html
+
+**Notre-Dame Cathedral’s Stained-Glass Windows Are Unveiled**\
+`President Emmanuel Macron of France on Monday attended the unveiling of six contemporary stained-glass windows installed at Notre-Dame Cathedral. The artworks replace the 19th-century windows that were destroyed in a 2019 fire.`\
+https://www.nytimes.com/video/world/europe/100000011329369/notre-dame-cathedral-stained-glass-windows.html
+
 **Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More**\
 `Timothée Chalamet, his cast mates and his director, Denis Villeneuve were overlooked. The surprises included a strong showing by Olivia Wilde.`\
 https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html
