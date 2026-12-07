@@ -1,3 +1,15 @@
+**One of England’s Biggest Conductors Brings Shostakovich to La Scala**\
+`Alexander Soddy returns to Milan in January to open its symphony concert schedule, hot on the heels of a Wagnerian triumph.`\
+https://www.nytimes.com/2026/12/06/arts/music/la-scala-soddy.html
+
+**As an Opera Composer, Giuseppe Verdi Reflects Italy’s History**\
+`A new production of “Otello” at La Scala will mark the 71st time that the theater’s season opens with a score by Giuseppe Verdi.`\
+https://www.nytimes.com/2026/12/06/arts/music/la-scala-verdi-prima.html
+
+**Myung-whun Chung, La Scala’s New Conductor, Is Moving With Passion**\
+`Myung-whun Chung begins his tenure as the music director for one of the world’s greatest opera houses.`\
+https://www.nytimes.com/2026/12/06/arts/music/la-scala-chung-new-director.html
+
 **For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy**\
 `Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.`\
 https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html

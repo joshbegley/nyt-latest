@@ -1,3 +1,15 @@
+**One of England’s Biggest Conductors Brings Shostakovich to La Scala**\
+`Alexander Soddy returns to Milan in January to open its symphony concert schedule, hot on the heels of a Wagnerian triumph.`\
+https://www.nytimes.com/2026/12/06/arts/music/la-scala-soddy.html
+
+**As an Opera Composer, Giuseppe Verdi Reflects Italy’s History**\
+`A new production of “Otello” at La Scala will mark the 71st time that the theater’s season opens with a score by Giuseppe Verdi.`\
+https://www.nytimes.com/2026/12/06/arts/music/la-scala-verdi-prima.html
+
+**Myung-whun Chung, La Scala’s New Conductor, Is Moving With Passion**\
+`Myung-whun Chung begins his tenure as the music director for one of the world’s greatest opera houses.`\
+https://www.nytimes.com/2026/12/06/arts/music/la-scala-chung-new-director.html
+
 **For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy**\
 `Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.`\
 https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html
@@ -173,16 +185,4 @@ https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gors
 **The End of the Cybertruck, a Culture War on Wheels**\
 `An obituary for the short-lived electric truck that was loved and loathed with ferocity.`\
 https://www.nytimes.com/2026/12/06/podcasts/the-daily/the-end-of-the-cybertruck-a-culture-war-on-wheels.html
-
-**What Liberals Need Is a Little Sobering Up**\
-`Looking ahead from the wreckage of the neoliberal era.`\
-https://www.nytimes.com/2026/12/06/opinion/midterms-liberal-political-order.html
-
-**Today’s Wordle Hints for December 7, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
-https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html
-
-**A.I. Companies Are Doing Science Experiments. Regulate Them That Way.**\
-`The Food and Drug Administration is the right model for regulating A.I.`\
-https://www.nytimes.com/2026/12/06/opinion/ai-regulation-science-fda.html
 
