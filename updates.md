@@ -1,3 +1,11 @@
+**Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.**\
+`Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.`\
+https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html
+
+**Fatal Beating of Chef on Subway Platform Rekindles Passengers’ Fears**\
+`Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.`\
+https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html
+
 **Roscoe’s House of Chicken ’n Waffles Closes All Locations**\
 `The chain, visited by presidents and musicians, was a beacon of Black culture and a go-to for soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.`\
 https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html
