@@ -1,3 +1,11 @@
+**Elizabeth Marshall Thomas Has Died. She Sought to Read Dogs’ Minds.**\
+`Trying to bridge the seemingly infinite gulf between human and canine psychology, she pushed boundaries with her best seller “The Hidden Life of Dogs.”`\
+https://www.nytimes.com/2026/12/07/books/elizabeth-marshall-thomas-dead.html
+
+**Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses**\
+`A state court employee was accused of adjusting results on the bar exam. Now, the state’s Supreme Court plans to suspend the licenses of lawyers across the state, including the son of one of its members.`\
+https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html
+
 **Founder of Troubled Whiskey Company Is Charged With Fraud**\
 `A federal grand jury indictment and an S.E.C. complaint accuse Fawn Weaver and her husband of defrauding creditors and investors in their Uncle Nearest brand.`\
 https://www.nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html
