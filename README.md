@@ -1,3 +1,7 @@
+**‘The Odyssey’ Leads Golden Globe Nominations**\
+`Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” also received multiple nominations.`\
+https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html
+
 **New York Times Co. to Buy Letterboxd for $330 Million**\
 `The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.`\
 https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html
 **5 Amazing Ski Trains, From the Alps to the Alaska Backcountry**\
 `Kick back and relax, or join a rolling party, on trains to the French and Austrian Alps, Japan’s snow country and the Alaskan wilderness.`\
 https://www.nytimes.com/2026/12/07/travel/ski-train-alps-japan-alaska.html
-
-**The Best Thriller Books of 2026**\
-`They include a devious tale of murder set in an underground cave, a classic espionage novel and the follow-up to “Big Little Lies.”`\
-https://www.nytimes.com/2026/12/07/books/review/best-thriller-books-2026.html
 
