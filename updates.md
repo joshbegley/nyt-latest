@@ -1,3 +1,11 @@
+**‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds**\
+`The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
+https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
+
+**Chuck Schumer’s Real Victory**\
+`The incoming Senate majority leader always knew how to read the room.`\
+https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html
+
 **Dior’s Irish Extravaganza**\
 `The designer Jonathan Anderson makes a much-heralded return to the land where he began his career.`\
 https://www.nytimes.com/2026/12/07/style/dior-dublin-prefall.html

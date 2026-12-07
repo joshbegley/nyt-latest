@@ -19,7 +19,7 @@ https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surpris
 https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html
 
 **‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds**\
-`The study, based on evaluations commissioned to support litigation against the policy,  is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
+`The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
 https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
 
 **Eric Ripert: Indulgence in Our GLP-1 Era**\
@@ -98,7 +98,7 @@ https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-go
 `If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.`\
 https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html
 
-**Chuck Schumer Won’t Win a Popularity Contest. His Wins Are Far More Important.**\
+**Chuck Schumer’s Real Victory**\
 `The incoming Senate majority leader always knew how to read the room.`\
 https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html
 
