@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: The O.G. Rom-Com**\
+`What are the classic ingredients of a romantic comedy? How is “Much Ado About Nothing” the “source and still the greatest compendium of the tropes that define the genre”?`\
+https://www.nytimes.com/2026/12/07/learning/15-minute-lesson-plan-the-og-rom-com.html
+
 **Gunman in Buffalo Massacre Faces Federal Death Penalty Charges**\
 `Payton Gendron is already serving a life sentence on state charges in the 2022 racist massacre at a Tops grocery store.`\
 https://www.nytimes.com/2026/12/07/nyregion/gunman-buffalo-massacre-death-penalty.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.htm
 **GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China**\
 `With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”`\
 https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
-
-**James Russell Has Died. He Created the Technology Behind Compact Discs.**\
-`He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.`\
-https://www.nytimes.com/2026/12/06/science/james-russell-dead.html
 
