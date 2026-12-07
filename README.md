@@ -1,3 +1,7 @@
+**Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision**\
+`The deal, which comes after months of negotiations, would stiffen location-broadcasting requirements for pilots, including the military, to address last year’s accident.`\
+https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html
+
 **Chris Murphy In Video Says He’s Recovering From Stroke**\
 `The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.`\
 https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential
 **Chuck Schumer’s Real Victory**\
 `The incoming Senate majority leader always knew how to read the room.`\
 https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html
-
-**How God Helped the Democrats**\
-`When Democrats talk about God, it sends a message to voters.`\
-https://www.nytimes.com/2026/12/07/opinion/religion-democrats-midterms.html
 
