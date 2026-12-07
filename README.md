@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html
 
 **A Debate on the Future of the Filibuster**\
-`Responses to an essay that called for the end of the Senate filibuster. Also: A Council of Elders, including Chuck Schumer; the Holocaust and memory.`\
+`Responses to an essay that called for the end of the Senate filibuster. Also: The Holocaust and memory; a Council of Elders, including Chuck Schumer.`\
 https://www.nytimes.com/2026/12/07/opinion/filibuster-senate.html
 
 **Peggy Rathmann Has Died. She Created ‘Good Night, Gorilla.’**\
@@ -193,8 +193,4 @@ https://www.nytimes.com/2026/12/07/magazine/college-campus-sexual-assault.html
 **Book Review: ‘Where the Wild Horses Are,’ by Amy Alznauer**\
 `Amy Alznauer’s “Where the Wild Horses Are” follows two estranged young cousins as they teach each other new and deeper meanings of horse sense.`\
 https://www.nytimes.com/2026/12/07/books/review/where-the-wild-horses-are-amy-alznauer.html
-
-**Food Banks Need Protein, Too. Will a Herd of Bison Help?**\
-`As more Americans struggle to feed their families, ranchers are stepping up to donate meat, and even livestock, to local pantries.`\
-https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html
 
