@@ -58,7 +58,7 @@ https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html
 `The deal, which comes after months of negotiations, would stiffen location-broadcasting requirements for pilots, including the military, to address last year’s accident.`\
 https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html
 
-**Chris Murphy Says in Video Says He’s Recovering From Stroke**\
+**Chris Murphy Says in Video He’s Recovering From Stroke**\
 `The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.`\
 https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html
 
