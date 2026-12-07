@@ -1,3 +1,7 @@
+**The Cost of Living**\
+`We asked readers to tell us about their current expenses.`\
+https://www.nytimes.com/2026/12/07/briefing/the-cost-of-living.html
+
 **History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In**\
 `As Gadi Eisenkot faces a crucial vote in Parliament, the so-called “dirty trick” by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.`\
 https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html
