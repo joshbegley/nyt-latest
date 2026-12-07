@@ -1,3 +1,7 @@
+**The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year**\
+`The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.`\
+https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html
+
 **The Cost of Living**\
 `We asked readers to tell us about their current expenses.`\
 https://www.nytimes.com/2026/12/07/briefing/the-cost-of-living.html

@@ -1,3 +1,7 @@
+**The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year**\
+`The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.`\
+https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html
+
 **The Cost of Living**\
 `We asked readers to tell us about their current expenses.`\
 https://www.nytimes.com/2026/12/07/briefing/the-cost-of-living.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/interactive/2026/12/07/nyregion/nyc-budgeting-affordabil
 **Soldier Made $400,000 From Polymarket Bets Over Maduro’s Capture, U.S. Says**\
 `A U.S. Army Special Forces soldier faces federal charges that he used classified information about Nicolás Maduro’s ouster to make $400,000 from bets on a prediction market.`\
 https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html
-
-**NYT Spelling Bee Answers for December 7, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/07/crosswords/spelling-bee-forum.html
 
