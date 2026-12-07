@@ -1,3 +1,7 @@
+**Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls**\
+`Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia.`\
+https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html
+
 **In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit**\
 `A jury found the fast food chain had illegally rescinded a job offer made to a disabled teenager who used a crutch to walk.`\
 https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surpris
 **Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care**\
 `Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.`\
 https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html
-
-**Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds**\
-`The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
-https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
 
