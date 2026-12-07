@@ -98,7 +98,7 @@ https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-a-towering-figure-in-n
 `The group discusses the 2026 midterm elections, the economy and the president.`\
 https://www.nytimes.com/interactive/2026/12/07/opinion/midterm-elections-occasional-voters.html
 
-**Ilhan Omar’s Case Is Sealed. But Republicans Won’t Stop Dishing About It.**\
+**Ilhan Omar’s Case Is Sealed. Republicans Won’t Stop Talking About It.**\
 `A string of unusually public comments about the investigation of the Minnesota Democrat could imperil a potential prosecution, legal experts say.`\
 https://www.nytimes.com/2026/12/07/us/ilhan-omar-investigation-republicans-comments.html
 
