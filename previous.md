@@ -26,17 +26,13 @@ https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte
 `A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.`\
 https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html
 
-**Mapa: un terremoto de magnitud 3,7 sacude Los Ángeles**\
-`Mira la localización del epicentro del sismo y el área de movimiento.`\
-https://www.nytimes.com/interactive/2026/12/07/espanol/earthquake-los-angeles.html
-
 **A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears**\
 `Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.`\
 https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html
 
 **Map: 3.7-Magnitude Earthquake Shakes Los Angeles**\
 `View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/12/07/world/07wea-quake-tracker-north-pacific-ocean-nythajtf-v2.html
+https://www.nytimes.com/interactive/2026/12/07/us/earthquake-los-angeles.html
 
 **Amanda Seyfried Is Still Processing ‘You Can See Everything’**\
 `The actor spoke with us about the scene that she kept watching, her approach to playing Elizabeth Holmes and the first time she met Nathan Fielder.`\
@@ -193,4 +189,8 @@ https://www.nytimes.com/2026/12/07/briefing/cossetta-alimentari-panettone.html
 **Elizabeth Marshall Thomas Has Died. She Sought to Read Dogs’ Minds.**\
 `Trying to bridge the seemingly infinite gulf between human and canine psychology, she pushed boundaries with her best seller “The Hidden Life of Dogs.”`\
 https://www.nytimes.com/2026/12/07/books/elizabeth-marshall-thomas-dead.html
+
+**At Least 8 Charged in ATM Scam Tied to City-Run Youth Jobs Program**\
+`The defendants exploited a technical glitch in payment cards issued to participants in a New York City summer program to steal more than $1 million, prosecutors said.`\
+https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
 

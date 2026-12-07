@@ -1,3 +1,11 @@
+**Map: 3.7-Magnitude Earthquake Shakes Los Angeles**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/07/us/earthquake-los-angeles.html
+
+**At Least 8 Charged in ATM Scam Tied to City-Run Youth Jobs Program**\
+`The defendants exploited a technical glitch in payment cards issued to participants in a New York City summer program to steal more than $1 million, prosecutors said.`\
+https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
+
 **Takashi Murakami Creates a Watch Brand**\
 `The Japanese artist’s business, called Time Objects, has debuted with a tourbillon.`\
 https://www.nytimes.com/2026/12/07/fashion/watches-takashi-murakami-time-objects.html
