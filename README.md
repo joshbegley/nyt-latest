@@ -1,4 +1,4 @@
-**Man Sentenced to 34 Years for Igniting One of California’s Largest Fires**\
+**Man Gets 34 Years to Life for Starting One of California’s Largest Fires**\
 `The district attorney in Butte County said the man’s “extreme recklessness and prior horrible record demanded the most severe penalty to bring justice to those who lost everything.”`\
 https://www.nytimes.com/2026/12/07/us/california-wildfire-sentencing-ronnie-stout.html
 
