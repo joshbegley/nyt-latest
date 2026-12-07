@@ -1,3 +1,7 @@
+**Notre-Dame Cathedral’s Stained-Glass Windows Are Unveiled**\
+`President Emmanuel Macron of France on Monday attended the unveiling of six contemporary stained-glass windows installed at Notre-Dame Cathedral. The artworks replace the 19th-century windows that were destroyed in a 2019 fire.`\
+https://www.nytimes.com/video/world/europe/100000011329369/notre-dame-cathedral-stained-glass-windows.html
+
 **Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More**\
 `Timothée Chalamet, his cast mates and his director, Denis Villeneuve were overlooked. The surprises included a strong showing by Olivia Wilde.`\
 https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/arts/in-the-city-of-silversmiths-a-younger-ar
 **Can A.I. Help Houses Go Up Faster?**\
 `Government inefficiency is a culprit in the slow process of home building. Now companies are trying to sell A.I. solutions to clear bureaucratic sludge.`\
 https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html
-
-**What on Earth Is Kevin Warsh Talking About?**\
-`Fed Chairs have often been elliptical, but not quite like this.`\
-https://www.nytimes.com/2026/12/07/opinion/kevin-warsh-fed-interest-rates.html
 

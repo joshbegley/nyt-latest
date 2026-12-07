@@ -1,3 +1,11 @@
+**Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More**\
+`Timothée Chalamet, his cast mates and his director, Denis Villeneuve were overlooked. The surprises included a strong showing by Olivia Wilde.`\
+https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html
+
+**Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care**\
+`Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.`\
+https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html
+
 **Hochul Seeks to Raise Taxes on Big Companies and the Rich for Child Care**\
 `Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.`\
 https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html

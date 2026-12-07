@@ -1,4 +1,8 @@
-**Hochul Seeks to Raise Taxes on Big Companies and the Rich for Child Care**\
+**Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More**\
+`Timothée Chalamet, his cast mates and his director, Denis Villeneuve were overlooked. The surprises included a strong showing by Olivia Wilde.`\
+https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html
+
+**Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care**\
 `Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.`\
 https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.htm
 **What on Earth Is Kevin Warsh Talking About?**\
 `Fed Chairs have often been elliptical, but not quite like this.`\
 https://www.nytimes.com/2026/12/07/opinion/kevin-warsh-fed-interest-rates.html
-
-**Book Review: ‘William Howard Taft,’ by Walter Stahr**\
-`In “William Howard Taft,” Walter Stahr shows how one of the least remembered American leaders reshaped the United States government.`\
-https://www.nytimes.com/2026/12/07/books/review/william-howard-taft-walter-stahr.html
 
