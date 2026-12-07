@@ -1,3 +1,7 @@
+**Dior’s Irish Extravaganza**\
+`The designer Jonathan Anderson makes a much-heralded return to the land where he began his career.`\
+https://www.nytimes.com/2026/12/07/style/dior-dublin-prefall.html
+
 **A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million**\
 `The new fund-raising round valued A24, which also made the highly profitable horror movie “Backrooms,” at about $5 billion.`\
 https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html
