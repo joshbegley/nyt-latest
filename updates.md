@@ -1,3 +1,11 @@
+**15-Minute Lesson Plan: The O.G. Rom-Com**\
+`What are the classic ingredients of a romantic comedy? How is “Much Ado About Nothing” the “source and still the greatest compendium of the tropes that define the genre”?`\
+https://www.nytimes.com/2026/12/07/learning/15-minute-lesson-plan-the-og-rom-com.html
+
+**Storm Sweeps the South, Destroying Buildings in an Arkansas City**\
+`An unusual storm system swept parts of the South, bringing tornados, severe hail and flash flooding.`\
+https://www.nytimes.com/video/us/100000011329084/tornado-arkansas-weather-storm-south.html
+
 **Gunman in Buffalo Massacre Faces Federal Death Penalty Charges**\
 `Payton Gendron is already serving a life sentence on state charges in the 2022 racist massacre at a Tops grocery store.`\
 https://www.nytimes.com/2026/12/07/nyregion/gunman-buffalo-massacre-death-penalty.html
