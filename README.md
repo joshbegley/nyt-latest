@@ -1,3 +1,7 @@
+**Elizabeth Marshall Thomas Has Died. She Sought to Read Dogs’ Minds.**\
+`Trying to bridge the seemingly infinite gulf between human and canine psychology, she pushed boundaries with her best seller “The Hidden Life of Dogs.”`\
+https://www.nytimes.com/2026/12/07/books/elizabeth-marshall-thomas-dead.html
+
 **At Least 8 Charged in ATM Scam Tied to City-Run Youth Jobs Program**\
 `The defendants exploited a technical glitch in payment cards to steal more than $1 million that they spent on high-end goods, prosecutors said.`\
 https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/realestate/manhattan-pied-a-terre-claire-vins
 **Tiler Peck, Alysa Liu, More Led the Best Dance Performances of 2026**\
 `Artistry led the way in a year with a fresh voice in ballet choreography, vivid work by established dance makers and an exuberant figure-skating Olympian.`\
 https://www.nytimes.com/2026/12/07/arts/dance/best-dance-performances-2026.html
-
-**There May Be a Better Way to Fight Campus Sexual Assault**\
-`A generation of activists tried reforming the laws. Now a new generation is asking: What if the problem is our culture?`\
-https://www.nytimes.com/2026/12/07/magazine/college-campus-sexual-assault.html
 
