@@ -1,3 +1,15 @@
+**Chris Murphy In Video Says He’s Recovering From Stroke**\
+`The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.`\
+https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html
+
+**W.H.O. Agency Links Smoking Cannabis to Testicular Cancer, Citing Limited Data**\
+`The group also said there was evidence that smoking cannabis could have broader carcinogenic effects, but said more research is needed.`\
+https://www.nytimes.com/2026/12/07/well/smoking-cannabis-cancer-who.html
+
+**Diane Rehm Reveals Plans for a Medically Assisted Death**\
+`The former public radio host, a longtime supporter of laws allowing people to end their lives with a physician’s help, said she received a terminal cancer diagnosis last month.`\
+https://www.nytimes.com/2026/12/07/health/diane-rehm-npr-medically-assisted-death.html
+
 **Map: 3.1-Magnitude Earthquake Shakes Southern California**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html

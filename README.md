@@ -2,8 +2,8 @@
 `The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.`\
 https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html
 
-**W.H.O. Agency Links Smoking Cannabis to Testicular Cancer, Citing Limited Data**\
-`The group also said there was evidence that smoking cannabis could have broader carcinogenic effects, but said more research is needed.`\
+**W.H.O. Agency Links Smoking Cannabis to a Cancer, Citing Limited Data**\
+`Experts said more research is needed on the potential cancer-causing effects of the drug.`\
 https://www.nytimes.com/2026/12/07/well/smoking-cannabis-cancer-who.html
 
 **Diane Rehm Reveals Plans for a Medically Assisted Death**\
