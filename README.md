@@ -38,7 +38,7 @@ https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello.html
 `These are the most stylish people of 2026.`\
 https://www.nytimes.com/2026/12/07/briefing/style-icons.html
 
-**So Your Flight Got Cancelled. Be Grateful.**\
+**So Your Flight Got Canceled. Be Grateful.**\
 `Small economic crises often enable policymakers and investors to avoid bigger disasters.`\
 https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html
 
