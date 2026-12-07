@@ -1,3 +1,7 @@
+**Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears**\
+`Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.`\
+https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html
+
 **Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.**\
 `Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.`\
 https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html
