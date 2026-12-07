@@ -1,5 +1,5 @@
 **‘The Odyssey’ Leads Golden Globe Nominations**\
-`Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” also received multiple nominations.`\
+`Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” received seven nominations each.`\
 https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html
 
 **New York Times Co. to Buy Letterboxd for $330 Million**\
