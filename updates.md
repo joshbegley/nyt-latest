@@ -1,3 +1,15 @@
+**At Least 8 Charged in ATM Scam Tied to City-Run Youth Jobs Program**\
+`The defendants exploited a technical glitch in payment cards to steal more than $1 million that they spent on high-end goods, prosecutors said.`\
+https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
+
+**Cleveland Guardians Pitcher Emmanuel Clase Found Guilty in Pitch-Rigging Scheme**\
+`Emmanuel Clase of the Cleveland Guardians was convicted of cheating gambling companies by sharing inside information and rigging his pitches.`\
+https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html
+
+**So Your Flight Got Cancelled. Be Grateful.**\
+`Small economic crises often enable policymakers and investors to avoid bigger disasters.`\
+https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html
+
 **At Least 8 Charged in A.T.M. Scam Tied to City-Run Youth Jobs Program**\
 `The defendants exploited a technical glitch in payment cards to steal more than $1 million that they spent on high-end goods, prosecutors said.`\
 https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
