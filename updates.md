@@ -1,3 +1,7 @@
+**W.H.O. Agency Links Smoking Cannabis to a Cancer, Citing Limited Data**\
+`Experts said more research is needed on the potential cancer-causing effects of the drug.`\
+https://www.nytimes.com/2026/12/07/well/smoking-cannabis-cancer-who.html
+
 **Chris Murphy In Video Says He’s Recovering From Stroke**\
 `The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.`\
 https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html
