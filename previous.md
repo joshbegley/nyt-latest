@@ -179,7 +179,7 @@ https://www.nytimes.com/2026/12/07/travel/ski-train-alps-japan-alaska.html
 https://www.nytimes.com/2026/12/07/books/review/best-thriller-books-2026.html
 
 **The Deadly Business of Fishing in Yemen**\
-`Since Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip to sea has become a gamble for fishermen in the port city of Aden. Even if they return without being shot at, there’s no guarantee anyone can afford their catch.`\
+`Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch.`\
 https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html
 
 **15-Minute Lesson Plan: The O.G. Rom-Com**\

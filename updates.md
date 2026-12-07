@@ -1,3 +1,7 @@
+**The Deadly Business of Fishing in Yemen**\
+`Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch.`\
+https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html
+
 **Tesla and SpaceX Abandon Merger Talks**\
 `The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to a filing.`\
 https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
