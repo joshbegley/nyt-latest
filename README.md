@@ -22,7 +22,7 @@ https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html
 `Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.`\
 https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html
 
-**Tesla and SpaceX Abandon Merger Talks**\
+**Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation**\
 `The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.`\
 https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
 

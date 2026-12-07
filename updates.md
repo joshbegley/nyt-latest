@@ -1,3 +1,11 @@
+**How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares**\
+`Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.`\
+https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html
+
+**Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu**\
+`Gadi Eisenkot’s new government must survive a critical vote in Parliament within the next week while facing potential unrest from within his own coalition.`\
+https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
+
 **‘The Odyssey’ Leads Golden Globe Nominations**\
 `Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” received seven nominations each.`\
 https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html
