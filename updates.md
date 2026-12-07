@@ -1,3 +1,7 @@
+**Tesla and SpaceX Abandon Merger Talks**\
+`The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to a filing.`\
+https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html
+
 **The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year**\
 `The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.`\
 https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html
