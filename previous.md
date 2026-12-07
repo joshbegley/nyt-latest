@@ -1,3 +1,7 @@
+**Map: 3.1-Magnitude Earthquake Shakes Southern California**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html
+
 **Want to Buy a House? Good Luck With the Private Listings.**\
 `Everyone should have a fair shot at finding the right home.`\
 https://www.nytimes.com/2026/12/07/opinion/real-estate-home-buying.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/opinion/school-phone-bans-test-scores.html
 **Justices Seem Receptive to Parental Rights in Case Over Trans Minors**\
 `A group of parents object to Washington State’s family notification policies for runaway children seeking gender-transition treatments.`\
 https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html
-
-**As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace**\
-`Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.`\
-https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html
 

@@ -1,3 +1,7 @@
+**Map: 3.1-Magnitude Earthquake Shakes Southern California**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html
+
 **Want to Buy a House? Good Luck With the Private Listings.**\
 `Everyone should have a fair shot at finding the right home.`\
 https://www.nytimes.com/2026/12/07/opinion/real-estate-home-buying.html
