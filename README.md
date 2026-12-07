@@ -1,3 +1,7 @@
+**Cranberry Sauce Spritz**\
+`This festive, fizzy non-alcoholic drink nods to two classic cocktail formats — the spritz and the “smash.”`\
+https://www.nytimes.com/video/dining/100000011330315/cranberry-sauce-spritz.html
+
 **Hot Honey Baked Sweet Potatoes**\
 `Goat cheese and honey are a tried-and-true dream flavor pairing, but goat-cheese whipped cream and hot honey turn simple baked sweet potatoes into a veritable party.`\
 https://www.nytimes.com/video/dining/100000011330297/hot-honey-baked-sweet-potatoes.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-tra
 **Eric Ripert: Indulgence in Our GLP-1 Era**\
 `In the age of GLP-1s, dining out can be more indulgent, but less excessive.`\
 https://www.nytimes.com/2026/12/07/special-series/eric-ripert-indulgence-glp-1s.html
-
-**How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares**\
-`Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.`\
-https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html
 
