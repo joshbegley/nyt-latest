@@ -1,3 +1,27 @@
+**Can You Name the Cities Where These Detectives Solved Their Cases?**\
+`Certain sleuths are closely associated with a specific city or region of the country over multiple books. Try this quiz to see how many you can identify.`\
+https://www.nytimes.com/quiz/2026/12/07/bookreview/literary-crime-scenes.html
+
+**When Acting Means Refusing to Fake It**\
+`In their commitment to a role, actors have tackled skills like figure skating and helicopter flying. The results can include broken bones and Oscar nominations.`\
+https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello.html
+
+**Style Icons**\
+`These are the most stylish people of 2026.`\
+https://www.nytimes.com/2026/12/07/briefing/style-icons.html
+
+**A.T.M. Broken? Flight Canceled? Be Grateful.**\
+`Small economic crises often enable policymakers and investors to avoid bigger disasters.`\
+https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html
+
+**One-Pot Cabbage Roll Soup, Streamlined and Satisfying**\
+`All the heartiness, none of the handiwork.`\
+https://www.nytimes.com/2026/12/07/dining/one-pot-cabbage-roll-soup-streamlined-and-satisfying.html
+
+**Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu**\
+`Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.`\
+https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
+
 **Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies**\
 `His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.`\
 https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html
