@@ -1,3 +1,19 @@
+**Gunman in Buffalo Massacre Faces Federal Death Penalty Charges**\
+`Payton Gendron is already serving a life sentence on state charges in the 2022 racist massacre at a Tops grocery store.`\
+https://www.nytimes.com/2026/12/07/nyregion/gunman-buffalo-massacre-death-penalty.html
+
+**How a Family of 5 Lives on $150,700 in Flatbush, Brooklyn**\
+`Olga Whitmoyer, who immigrated from Moscow, has a steady six-figure income, and her family’s finances are supplemented by her husband’s teaching work.`\
+https://www.nytimes.com/interactive/2026/12/07/nyregion/nyc-budgeting-affordability-whitmoyer.html
+
+**Soldier Made $400,000 From Polymarket Bets Over Maduro’s Capture, U.S. Says**\
+`A U.S. Army Special Forces soldier faces federal charges that he used classified information about Nicolás Maduro’s ouster to make $400,000 from bets on a prediction market.`\
+https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html
+
+**NYT Spelling Bee Answers for December 7, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/07/crosswords/spelling-bee-forum.html
+
 **Storm Sweeps the South, Destroying Buildings in Arkansas City**\
 `An unusual storm system swept parts of the South, bringing tornados, severe hail and flash flooding.`\
 https://www.nytimes.com/video/us/100000011329084/tornado-arkansas-weather-storm-south.html
@@ -169,20 +185,4 @@ https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
 **James Russell Has Died. He Created the Technology Behind Compact Discs.**\
 `He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.`\
 https://www.nytimes.com/2026/12/06/science/james-russell-dead.html
-
-**Senator Schumer Says He Will Retire in 2029**\
-`Senator Chuck Schumer, the New York Democrat leader, said he will not seek re-election in 2028, ending a nearly half-century-long congressional career.`\
-https://www.nytimes.com/video/us/politics/100000011328338/chuck-schumer-senate-retirement-2028.html
-
-**A Simple but Luxurious Roast Chicken Recipe From a French Mom**\
-`It’s the brandy that puts it over the top, adding a heady perfume to the rich, caramelized meat.`\
-https://www.nytimes.com/2026/12/06/dining/a-simple-but-luxurious-roast-chicken-recipe-from-a-french-mom.html
-
-**La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91**\
-`He and his droning Theater of Eternal Music ensemble emerged from influences that included blues, jazz, cowboy tunes, Mormon hymns and Hindustani music.`\
-https://www.nytimes.com/2026/12/06/arts/music/la-monte-young-dead.html
-
-**Harvard Business School Is Teaching … Spirituality?**\
-`As the moral commitments of chief executives like Jensen Huang face scrutiny, one class hopes future business leaders will cultivate a richer inner life.`\
-https://www.nytimes.com/2026/12/06/briefing/harvard-business-school.html
 

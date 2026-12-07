@@ -1,3 +1,19 @@
+**Gunman in Buffalo Massacre Faces Federal Death Penalty Charges**\
+`Payton Gendron is already serving a life sentence on state charges in the 2022 racist massacre at a Tops grocery store.`\
+https://www.nytimes.com/2026/12/07/nyregion/gunman-buffalo-massacre-death-penalty.html
+
+**How a Family of 5 Lives on $150,700 in Flatbush, Brooklyn**\
+`Olga Whitmoyer, who immigrated from Moscow, has a steady six-figure income, and her family’s finances are supplemented by her husband’s teaching work.`\
+https://www.nytimes.com/interactive/2026/12/07/nyregion/nyc-budgeting-affordability-whitmoyer.html
+
+**Soldier Made $400,000 From Polymarket Bets Over Maduro’s Capture, U.S. Says**\
+`A U.S. Army Special Forces soldier faces federal charges that he used classified information about Nicolás Maduro’s ouster to make $400,000 from bets on a prediction market.`\
+https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html
+
+**NYT Spelling Bee Answers for December 7, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/07/crosswords/spelling-bee-forum.html
+
 **Storm Sweeps the South, Destroying Buildings in Arkansas City**\
 `An unusual storm system swept parts of the South, bringing tornados, severe hail and flash flooding.`\
 https://www.nytimes.com/video/us/100000011329084/tornado-arkansas-weather-storm-south.html
