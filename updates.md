@@ -1,3 +1,7 @@
+**Roscoe’s House of Chicken ’n Waffles Closes All Locations**\
+`The chain, visited by presidents and musicians, was a beacon of Black culture and a go-to for soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.`\
+https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html
+
 **Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover**\
 `The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.`\
 https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html
