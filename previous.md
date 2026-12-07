@@ -1,10 +1,34 @@
+**Takashi Murakami Creates a Watch Brand**\
+`The Japanese artist’s business, called Time Objects, has debuted with a tourbillon.`\
+https://www.nytimes.com/2026/12/07/fashion/watches-takashi-murakami-time-objects.html
+
+**Read the Tax Filing From the Trump-Allied Nonprofit Securing American Greatness Inc.**\
+`In the first year of his second term, President Trump raised $257 million from secret donors into a nonprofit closely linked to his political operation. The amount was revealed in a new tax filing obtained by The New York Times from the nonprofit, Securing American Greatness Inc.`\
+https://www.nytimes.com/interactive/2026/12/07/us/securing-american-greatness-2025-990.html
+
+**A New Auction House Puts the Emphasis on the Watchmaker**\
+`Marteau & Co pledges 3 percent of a sale price to the maker, an adaptation of an art auction world practice.`\
+https://www.nytimes.com/2026/12/07/fashion/watches-auction-marteau-and-co-geneva.html
+
+**The Watch Brand Buci Paris Marks Time and the Written Word**\
+`Nousseïma Baraket has focused her watch brand, Buci Paris, on what she describes as a personal fascination.`\
+https://www.nytimes.com/2026/12/07/fashion/watches-buci-paris.html
+
+**How Many More Watch Fairs Can There Possibly Be?**\
+`The calendar now is packed with events, as fans enjoy meeting makers and trying on rare timepieces. But brands say it is hard to staff so many`\
+https://www.nytimes.com/2026/12/07/fashion/watch-fairs-switzerland.html
+
+**Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations**\
+`Budget cuts by the Federal Housing Finance Agency’s director, Bill Pulte, have caused a pullback on mortgage fraud investigations, according to the agency’s inspector general.`\
+https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html
+
 **Low Back Pain Hits Women Harder Than Men. But Why?**\
 `A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.`\
 https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html
 
 **Mapa: un terremoto de magnitud 3,7 sacude Los Ángeles**\
 `Mira la localización del epicentro del sismo y el área de movimiento.`\
-https://www.nytimes.com/interactive/2026/12/07/espanol/07wea-terremoto-north-pacific-ocean-nythajtf-v2-es.html
+https://www.nytimes.com/interactive/2026/12/07/espanol/earthquake-los-angeles.html
 
 **A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears**\
 `Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.`\
@@ -169,28 +193,4 @@ https://www.nytimes.com/2026/12/07/briefing/cossetta-alimentari-panettone.html
 **Elizabeth Marshall Thomas Has Died. She Sought to Read Dogs’ Minds.**\
 `Trying to bridge the seemingly infinite gulf between human and canine psychology, she pushed boundaries with her best seller “The Hidden Life of Dogs.”`\
 https://www.nytimes.com/2026/12/07/books/elizabeth-marshall-thomas-dead.html
-
-**At Least 8 Charged in ATM Scam Tied to City-Run Youth Jobs Program**\
-`The defendants exploited a technical glitch in payment cards issued to participants in a New York City summer program to steal more than $1 million, prosecutors said.`\
-https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
-
-**Cleveland Guardians Pitcher Emmanuel Clase Found Guilty in Pitch-Rigging Scheme**\
-`Emmanuel Clase was convicted of cheating gambling companies by sharing inside information on Major League Baseball games and rigging his pitches.`\
-https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html
-
-**A Debate on the Future of the Filibuster**\
-`Responses to an essay that called for the end of the Senate filibuster. Also: The Holocaust and memory; a Council of Elders, including Chuck Schumer.`\
-https://www.nytimes.com/2026/12/07/opinion/filibuster-senate.html
-
-**Peggy Rathmann Has Died. She Created ‘Good Night, Gorilla.’**\
-`Peggy Rathmann also wrote and illustrated “Officer Buckle and Gloria,” which won the prestigious Caldecott Medal. She was 73.`\
-https://www.nytimes.com/2026/12/07/books/peggy-rathmann-dead.html
-
-**Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses**\
-`A state court employee was accused of adjusting results on the bar exam. Now, the state’s Supreme Court plans to suspend the licenses of lawyers across the state, including the son of one of its members.`\
-https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html
-
-**Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America**\
-`The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.`\
-https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html
 

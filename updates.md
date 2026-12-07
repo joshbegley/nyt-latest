@@ -1,3 +1,31 @@
+**Takashi Murakami Creates a Watch Brand**\
+`The Japanese artist’s business, called Time Objects, has debuted with a tourbillon.`\
+https://www.nytimes.com/2026/12/07/fashion/watches-takashi-murakami-time-objects.html
+
+**Read the Tax Filing From the Trump-Allied Nonprofit Securing American Greatness Inc.**\
+`In the first year of his second term, President Trump raised $257 million from secret donors into a nonprofit closely linked to his political operation. The amount was revealed in a new tax filing obtained by The New York Times from the nonprofit, Securing American Greatness Inc.`\
+https://www.nytimes.com/interactive/2026/12/07/us/securing-american-greatness-2025-990.html
+
+**A New Auction House Puts the Emphasis on the Watchmaker**\
+`Marteau & Co pledges 3 percent of a sale price to the maker, an adaptation of an art auction world practice.`\
+https://www.nytimes.com/2026/12/07/fashion/watches-auction-marteau-and-co-geneva.html
+
+**The Watch Brand Buci Paris Marks Time and the Written Word**\
+`Nousseïma Baraket has focused her watch brand, Buci Paris, on what she describes as a personal fascination.`\
+https://www.nytimes.com/2026/12/07/fashion/watches-buci-paris.html
+
+**How Many More Watch Fairs Can There Possibly Be?**\
+`The calendar now is packed with events, as fans enjoy meeting makers and trying on rare timepieces. But brands say it is hard to staff so many`\
+https://www.nytimes.com/2026/12/07/fashion/watch-fairs-switzerland.html
+
+**Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations**\
+`Budget cuts by the Federal Housing Finance Agency’s director, Bill Pulte, have caused a pullback on mortgage fraud investigations, according to the agency’s inspector general.`\
+https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html
+
+**Mapa: un terremoto de magnitud 3,7 sacude Los Ángeles**\
+`Mira la localización del epicentro del sismo y el área de movimiento.`\
+https://www.nytimes.com/interactive/2026/12/07/espanol/earthquake-los-angeles.html
+
 **Low Back Pain Hits Women Harder Than Men. But Why?**\
 `A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.`\
 https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html
