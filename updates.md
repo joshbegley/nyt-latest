@@ -1,3 +1,11 @@
+**Democrats Took Full Control of 22 States. Rejoice — and Govern Well.**\
+`For real progress over the next two years, look to state legislatures.`\
+https://www.nytimes.com/2026/12/07/opinion/democrats-control-state-legislatures.html
+
+**‘The Murder of JonBenet Ramsey’ and 6 More Shows to Watch on TV This Week**\
+`A fictionalized version of the infamous crime premieres. And an Ariana Grande tour documentary airs.`\
+https://www.nytimes.com/2026/12/07/arts/television/the-murder-of-jonbenet-ramsey-watch-on-tv-this-week.html
+
 **Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.**\
 `Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.`\
 https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html

@@ -1,3 +1,11 @@
+**Democrats Took Full Control of 22 States. Rejoice — and Govern Well.**\
+`For real progress over the next two years, look to state legislatures.`\
+https://www.nytimes.com/2026/12/07/opinion/democrats-control-state-legislatures.html
+
+**‘The Murder of JonBenet Ramsey’ and 6 More Shows to Watch on TV This Week**\
+`A fictionalized version of the infamous crime premieres. And an Ariana Grande tour documentary airs.`\
+https://www.nytimes.com/2026/12/07/arts/television/the-murder-of-jonbenet-ramsey-watch-on-tv-this-week.html
+
 **Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.**\
 `Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.`\
 https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/06/style/best-party-fashion-2026.html
 **A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children**\
 `Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.`\
 https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html
-
-**Creamy Tortellini Soup, Hoisin Garlic Noodles and Sausage-Bean Toasts**\
-`Because — as delightful a thought as it is — one can’t subsist on holiday cookies alone.`\
-https://www.nytimes.com/2026/12/06/dining/creamy-tortellini-soup-hoisin-garlic-noodles-and-sausage-bean-toasts.html
-
-**We’re Sucking All the Fun Out of Jane Austen**\
-`Part of the novelist’s singular genius was combining romance with humor. But in the recent screen adaptations of her work, we get only one or the other.`\
-https://www.nytimes.com/2026/12/06/opinion/pride-and-prejudice-jane-austen.html
 
