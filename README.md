@@ -1,3 +1,7 @@
+**Gov. Andy Beshear of Kentucky Sounds Off on 2028 Presidential Race**\
+`He’s already found himself in the middle of some of the earliest 2028 fights.`\
+https://www.nytimes.com/2026/12/07/us/politics/andy-beshear-kentucky-interview.html
+
 **NYT Crossword Answers for December 8, 2026**\
 `Ella Dershowitz’s puzzle has a seasonally appropriate pun.`\
 https://www.nytimes.com/2026/12/07/crosswords/daily-puzzle-2026-12-08.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/dining/one-pot-cabbage-roll-soup-streamlined-
 **Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies**\
 `His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.`\
 https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html
-
-**Founder of a Troubled Whiskey Company Is Charged With Fraud**\
-`A federal grand jury indictment and an S.E.C. complaint accuse Fawn Weaver and her husband of defrauding creditors and investors in their Uncle Nearest brand.`\
-https://www.nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html
 
