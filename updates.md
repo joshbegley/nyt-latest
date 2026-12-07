@@ -1,3 +1,7 @@
+**For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy**\
+`Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.`\
+https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html
+
 **Trump Posts Renderings of a Transformed Kennedy Center to Truth Social**\
 `A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.`\
 https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html

@@ -1,3 +1,7 @@
+**For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy**\
+`Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.`\
+https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html
+
 **Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.**\
 `Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.`\
 https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html
 **A.I. Companies Are Doing Science Experiments. Regulate Them That Way.**\
 `The Food and Drug Administration is the right model for regulating A.I.`\
 https://www.nytimes.com/2026/12/06/opinion/ai-regulation-science-fda.html
-
-**NYT Connections Answers for December 7, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
-https://www.nytimes.com/2026/12/06/crosswords/connections-companion-1275.html
 
