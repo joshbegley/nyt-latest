@@ -1,3 +1,15 @@
+**Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies**\
+`His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.`\
+https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html
+
+**Founder of Troubled Whiskey Company Is Charged With Fraud**\
+`A federal grand jury indictment accuses Fawn Weaver and her husband, Keith, of defrauding creditors and investors in their Uncle Nearest brand.`\
+https://www.nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html
+
+**How China Exploited a Loophole to Access Nvidia Chips and American Money**\
+`Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.`\
+https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html
+
 **‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds**\
 `The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
 https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html

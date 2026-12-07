@@ -1,3 +1,11 @@
+**Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies**\
+`His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.`\
+https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html
+
+**Founder of Troubled Whiskey Company Is Charged With Fraud**\
+`A federal grand jury indictment accuses Fawn Weaver and her husband, Keith, of defrauding creditors and investors in their Uncle Nearest brand.`\
+https://www.nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html
+
 **Dior’s Irish Extravaganza**\
 `The designer Jonathan Anderson makes a much-heralded return to the land where he began his career.`\
 https://www.nytimes.com/2026/12/07/style/dior-dublin-prefall.html
@@ -182,19 +190,11 @@ https://www.nytimes.com/2026/12/07/style/gta-lucia-relationships.html
 `Polly Parsons was 5 when her father, the country-rock legend, died. Finding a fabled album long thought lost has connected her to the man she barely knew.`\
 https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html
 
-**Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China**\
+**How China Exploited a Loophole to Access Nvidia Chips and American Money**\
 `Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.`\
 https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html
 
 **Five Altadena Families Prepare to Return After the Eaton Fire**\
 `It’s been nearly two years since the Eaton fire tore through Southern California. These families describe their experiences with rebuilding, and their complex feelings about moving back.`\
 https://www.nytimes.com/2026/12/07/realestate/altadena-rebuilding-eaton-fire.html
-
-**Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline**\
-`Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don’t become mental scars.`\
-https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html
-
-**In the City of Silversmiths, an Young Artisan Keeps Tradition Alive**\
-`In Ioannina, Greece, the craft is as old as the city itself, but recent decades of boom and bust have left it vulnerable to a new set of existential threats.`\
-https://www.nytimes.com/2026/12/07/arts/in-the-city-of-silversmiths-a-younger-artisan-keeps-tradition-alive.html
 
