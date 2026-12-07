@@ -1,3 +1,19 @@
+**Low Back Pain Hits Women Harder Than Men. But Why?**\
+`A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.`\
+https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html
+
+**Mapa: un terremoto de magnitud 3,7 sacude Los Ángeles**\
+`Mira la localización del epicentro del sismo y el área de movimiento.`\
+https://www.nytimes.com/interactive/2026/12/07/espanol/07wea-terremoto-north-pacific-ocean-nythajtf-v2-es.html
+
+**A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears**\
+`Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.`\
+https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html
+
+**Map: 3.7-Magnitude Earthquake Shakes Los Angeles**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/07/world/07wea-quake-tracker-north-pacific-ocean-nythajtf-v2.html
+
 **Amanda Seyfried Is Still Processing ‘You Can See Everything’**\
 `The actor spoke with us about the scene that she kept watching, her approach to playing Elizabeth Holmes and the first time she met Nathan Fielder.`\
 https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html
@@ -177,20 +193,4 @@ https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering
 **Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America**\
 `The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.`\
 https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html
-
-**Can You Name the Cities Where These Detectives Solved Their Cases?**\
-`Certain sleuths are closely associated with a specific city or region of the country over multiple books. Try this quiz to see how many you can identify.`\
-https://www.nytimes.com/quiz/2026/12/07/bookreview/literary-crime-scenes.html
-
-**When Acting Means Refusing to Fake It**\
-`In their commitment to a role, actors have tackled skills like figure skating and helicopter flying. The results can include broken bones and Oscar nominations.`\
-https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello.html
-
-**Style Icons**\
-`These are the most stylish people of 2026.`\
-https://www.nytimes.com/2026/12/07/briefing/style-icons.html
-
-**So Your Flight Got Canceled. Be Grateful.**\
-`Small economic crises often enable policymakers and investors to avoid bigger disasters.`\
-https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html
 
