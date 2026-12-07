@@ -1,3 +1,7 @@
+**Trump Posts Renderings of a Transformed Kennedy Center to Truth Social**\
+`A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.`\
+https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html
+
 **Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears**\
 `Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.`\
 https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html
