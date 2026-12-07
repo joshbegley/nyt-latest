@@ -1,3 +1,7 @@
+**Golden Globes 2027 Nominations: Full List of Nominees**\
+`The movies and TV series competing for the 84th Golden Globes. The ceremony will air on Jan. 10.`\
+https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html
+
 **‘The Odyssey’ Leads Golden Globe Nominations**\
 `Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” also received multiple nominations.`\
 https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html

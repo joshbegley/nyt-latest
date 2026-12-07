@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-millio
 `The two companies ended deal talks amid concerns about valuation and other issues. But is it really the end for a merger?`\
 https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html
 
-**Golden Globes 2027 Nominations List: Live Updates**\
+**Golden Globes 2027 Nominations: Full List of Nominees**\
 `The movies and TV series competing for the 84th Golden Globes. The ceremony will air on Jan. 10.`\
 https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html
 
