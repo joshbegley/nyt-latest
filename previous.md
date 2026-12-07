@@ -1,3 +1,7 @@
+**Roscoe’s House of Chicken ’n Waffles Closes All Locations**\
+`The chain, visited by presidents and musicians, was a beacon of Black culture and soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.`\
+https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html
+
 **Gadi Eisenkot Says He Is Ready to Form New Government in Israel**\
 `The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.`\
 https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/video/embedded/opinion/100000011182239/the-revolution-ag
 **Read the document**\
 `Here’s the report on the August air monitoring tests in Port Neches, Texas.`\
 https://www.nytimes.com/interactive/2026/12/05/us/eip-ethylene-oxide-report-12426-final.html
-
-**Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say**\
-`President Trump announced plans to rename two California landmarks for John Wayne after local officials voted to remove his name from an airport.`\
-https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html
 

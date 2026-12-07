@@ -1,3 +1,7 @@
+**Roscoe’s House of Chicken ’n Waffles Closes All Locations**\
+`The chain, visited by presidents and musicians, was a beacon of Black culture and soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.`\
+https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html
+
 **Gadi Eisenkot Says He Is Ready to Form New Government in Israel**\
 `The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.`\
 https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html
