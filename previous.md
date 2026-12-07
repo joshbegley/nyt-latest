@@ -1,3 +1,7 @@
+**Peggy Rathmann Has Died. She Created ‘Good Night, Gorilla.’**\
+`Peggy Rathmann also wrote and illustrated “Officer Buckle and Gloria,” which won the prestigious Caldecott Medal. She was 73.`\
+https://www.nytimes.com/2026/12/07/books/peggy-rathmann-dead.html
+
 **Dozens of Arkansas Lawyers With Altered Bar Scores Will Lose Licenses**\
 `A state court employee was accused of adjusting scores on the bar exam. Now, the state’s Supreme Court plans to suspend the licenses of dozens of lawyers, including the son of one of its members.`\
 https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html
 **Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin**\
 `Two potential candidates clashed at a meeting of Democratic governors, underscoring their intensifying rivalry and contrasting political views.`\
 https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presidential-race-democrats.html
-
-**Is Congress Becoming Chic?**\
-`A reader is struck by Washington, D.C.’s changing style.`\
-https://www.nytimes.com/2026/12/07/style/congress-women-dress-panstuit.html
 

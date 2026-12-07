@@ -1,3 +1,7 @@
+**Peggy Rathmann Has Died. She Created ‘Good Night, Gorilla.’**\
+`Peggy Rathmann also wrote and illustrated “Officer Buckle and Gloria,” which won the prestigious Caldecott Medal. She was 73.`\
+https://www.nytimes.com/2026/12/07/books/peggy-rathmann-dead.html
+
 **Dozens of Arkansas Lawyers With Altered Bar Scores Will Lose Licenses**\
 `A state court employee was accused of adjusting scores on the bar exam. Now, the state’s Supreme Court plans to suspend the licenses of dozens of lawyers, including the son of one of its members.`\
 https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html
