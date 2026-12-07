@@ -1,3 +1,11 @@
+**Read the Full Transcript**\
+`House lawmakers have released a transcript of testimony by Nvidia’s top lawyer, Tim Teter, at a closed-door hearing that aimed to reveal the inner workings of the chipmaker under scrutiny over threats to national security.`\
+https://www.nytimes.com/interactive/2026/12/07/technology/teter-transcript.html
+
+**After Years of Supporting Doctor-Assisted Death, Diane Rehm Plans Her Own**\
+`The former public radio host, a longtime advocate for laws allowing people to end their lives with a physician’s help, said she received a terminal cancer diagnosis last month.`\
+https://www.nytimes.com/2026/12/07/health/diane-rehm-npr-medically-assisted-death.html
+
 **Torture Ruling in Sept. 11 Case Is Overturned**\
 `A military appeals court decision reversed a lower court and found that Ammar al-Baluchi voluntarily confessed to his role in the attacks, reinstating critical government evidence.`\
 https://www.nytimes.com/2026/12/07/us/politics/sept-11-torture-ruling-overturned.html
