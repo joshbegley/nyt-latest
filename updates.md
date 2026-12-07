@@ -1,3 +1,19 @@
+**Tom Cruise, Emily Blunt and More on How Actors Become Someone Else**\
+`Tom Cruise, Amanda Seyfried and Inde Navarrette on what it takes to transform into someone else.`\
+https://www.nytimes.com/interactive/2026/12/07/magazine/actors-characters-process-tom-cruise-emily-blunt.html
+
+**The Best Movie Performances of 2026: Amanda Seyfried, Inde Navarrette and More**\
+`Our critic Wesley Morris nominates this year’s actors for special awards of his own.`\
+https://www.nytimes.com/interactive/2026/12/07/magazine/best-performances-2026-movies.html
+
+**A New Israeli Government?**\
+`Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.`\
+https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html
+
+**Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision**\
+`The deal, which comes after months of negotiations, would stiffen location-broadcasting requirements for pilots, including the military, to address last year’s accident.`\
+https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html
+
 **How God Helped the Democrats**\
 `When Democrats talk about God, it sends a message to voters.`\
 https://www.nytimes.com/2026/12/07/opinion/religion-democrats-midterms.html
