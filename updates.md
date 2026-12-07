@@ -1,3 +1,7 @@
+**So Your Flight Got Canceled. Be Grateful.**\
+`Small economic crises often enable policymakers and investors to avoid bigger disasters.`\
+https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html
+
 **Elizabeth Marshall Thomas Has Died. She Sought to Read Dogs’ Minds.**\
 `Trying to bridge the seemingly infinite gulf between human and canine psychology, she pushed boundaries with her best seller “The Hidden Life of Dogs.”`\
 https://www.nytimes.com/2026/12/07/books/elizabeth-marshall-thomas-dead.html
