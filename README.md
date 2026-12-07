@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/07/crosswords/spelling-bee-forum.html
 
-**Storm Sweeps the South, Destroying Buildings in Arkansas City**\
+**Storm Sweeps the South, Destroying Buildings in an Arkansas City**\
 `An unusual storm system swept parts of the South, bringing tornados, severe hail and flash flooding.`\
 https://www.nytimes.com/video/us/100000011329084/tornado-arkansas-weather-storm-south.html
 
