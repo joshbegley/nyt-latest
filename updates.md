@@ -1,3 +1,7 @@
+**Gov. Andy Beshear of Kentucky Sounds Off on 2028 Presidential Race**\
+`He’s already found himself in the middle of some of the earliest 2028 fights.`\
+https://www.nytimes.com/2026/12/07/us/politics/andy-beshear-kentucky-interview.html
+
 **NYT Crossword Answers for December 8, 2026**\
 `Ella Dershowitz’s puzzle has a seasonally appropriate pun.`\
 https://www.nytimes.com/2026/12/07/crosswords/daily-puzzle-2026-12-08.html
