@@ -1,3 +1,7 @@
+**Low Back Pain Hits Women Harder Than Men. But Why?**\
+`A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.`\
+https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html
+
 **Mapa: un terremoto de magnitud 3,7 sacude Los Ángeles**\
 `Mira la localización del epicentro del sismo y el área de movimiento.`\
 https://www.nytimes.com/interactive/2026/12/07/espanol/07wea-terremoto-north-pacific-ocean-nythajtf-v2-es.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering
 **Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America**\
 `The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.`\
 https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html
-
-**Can You Name the Cities Where These Detectives Solved Their Cases?**\
-`Certain sleuths are closely associated with a specific city or region of the country over multiple books. Try this quiz to see how many you can identify.`\
-https://www.nytimes.com/quiz/2026/12/07/bookreview/literary-crime-scenes.html
 
