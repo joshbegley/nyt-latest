@@ -1,3 +1,7 @@
+**Elizabeth Warren Is Back and Ready to Take on Trump and Corporate America**\
+`The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.`\
+https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html
+
 **Can You Name the Cities Where These Detectives Solved Their Cases?**\
 `Certain sleuths are closely associated with a specific city or region of the country over multiple books. Try this quiz to see how many you can identify.`\
 https://www.nytimes.com/quiz/2026/12/07/bookreview/literary-crime-scenes.html

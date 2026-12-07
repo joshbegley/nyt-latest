@@ -1,3 +1,7 @@
+**Elizabeth Warren Is Back and Ready to Take on Trump and Corporate America**\
+`The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.`\
+https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html
+
 **Can You Name the Cities Where These Detectives Solved Their Cases?**\
 `Certain sleuths are closely associated with a specific city or region of the country over multiple books. Try this quiz to see how many you can identify.`\
 https://www.nytimes.com/quiz/2026/12/07/bookreview/literary-crime-scenes.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/07/style/congress-women-dress-panstuit.html
 **Chuck Schumer, a Towering Figure in New York Politics**\
 `“If it’s happening in New York, I know everything,” Senator Chuck Schumer once said. He has been a player in politics for decades and will retire at the pinnacle of his power in 2029.`\
 https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-a-towering-figure-in-new-york-politics.html
-
-**‘It’s Basically Just Rich People Getting Richer’: 11 Americans on Why They Don’t Always Vote and Why They Did in 2026**\
-`The group discusses the 2026 midterm elections, the economy and the president.`\
-https://www.nytimes.com/interactive/2026/12/07/opinion/midterm-elections-occasional-voters.html
 
