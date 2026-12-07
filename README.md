@@ -1,3 +1,7 @@
+**How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares**\
+`Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.`\
+https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html
+
 **‘The Odyssey’ Leads Golden Globe Nominations**\
 `Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” received seven nominations each.`\
 https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html
@@ -59,7 +63,7 @@ https://www.nytimes.com/2026/12/07/crosswords/strands-sidekick-1010.html
 https://www.nytimes.com/2026/12/07/crosswords/connections-companion-1276.html
 
 **Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu**\
-`Gadi Eisenkot’s new government must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
+`Gadi Eisenkot’s new government must survive a critical vote in Parliament within the next week while facing potential unrest from within his own coalition.`\
 https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
 
 **Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html
 **Is There Life Beyond Earth?**\
 `Probably, but keep your hopes in check. Here’s a guide to what to expect, and not expect, from it.`\
 https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html
-
-**5 Amazing Ski Trains, From the Alps to the Alaska Backcountry**\
-`Kick back and relax, or join a rolling party, on trains to the French and Austrian Alps, Japan’s snow country and the Alaskan wilderness.`\
-https://www.nytimes.com/2026/12/07/travel/ski-train-alps-japan-alaska.html
 
