@@ -35,7 +35,7 @@ https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html
 https://www.nytimes.com/2026/12/07/briefing/the-cost-of-living.html
 
 **History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In**\
-`As Gadi Eisenkot faces a crucial vote in Parliament, the so-called “dirty trick” by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.`\
+`As Gadi Eisenkot faces a crucial vote in Parliament, a last-minute betrayal by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.`\
 https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html
 
 **Notre-Dame Cathedral’s Stained-Glass Windows Are Unveiled**\

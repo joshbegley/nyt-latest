@@ -1,3 +1,11 @@
+**‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds**\
+`The study, based on evaluations commissioned to support litigation against the policy,  is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.`\
+https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html
+
+**Eric Ripert: Indulgence in Our GLP-1 Era**\
+`In the age of GLP-1s, dining out can be more indulgent, but less excessive.`\
+https://www.nytimes.com/2026/12/07/special-series/eric-ripert-indulgence-glp-1s.html
+
 **How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares**\
 `Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.`\
 https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html
@@ -70,7 +78,7 @@ https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-go
 `If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.`\
 https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html
 
-**Chuck Schumer Knew How to Win — and When to Stop**\
+**Chuck Schumer Won’t Win a Popularity Contest. His Wins Are Far More Important.**\
 `The incoming Senate majority leader always knew how to read the room.`\
 https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html
 
@@ -132,7 +140,7 @@ https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presi
 
 **Is Congress Becoming Chic?**\
 `A reader is struck by Washington, D.C.’s changing style.`\
-https://www.nytimes.com/2026/12/07/style/is-congress-becoming-chic.html
+https://www.nytimes.com/2026/12/07/style/congress-women-dress-panstuit.html
 
 **Chuck Schumer, a Towering Figure in New York Politics**\
 `“If it’s happening in New York, I know everything,” Senator Chuck Schumer once said. He has been a player in politics for decades and will retire at the pinnacle of his power in 2029.`\
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/07/books/review/william-howard-taft-walter-stahr
 **Word of the Day: inundate**\
 `This word has appeared in 212 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/07/learning/word-of-the-day-inundate.html
-
-**These Classic Cars Also Have a Secret Weapon**\
-`Vintage vehicles are getting new lives with electric motors, and an industry is bubbling up to help determined D.I.Y.-ers wrench on the conversions themselves.`\
-https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html
-
-**Is There Life Beyond Earth?**\
-`Probably, but keep your hopes in check. Here’s a guide to what to expect, and not expect, from it.`\
-https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html
 
