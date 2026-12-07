@@ -1,3 +1,7 @@
+**Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101**\
+`Mr. Begay was one of the last of the Navajo code talkers, who used their native language as an unbreakable code during World War II.`\
+https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html
+
 **Democrats Took Full Control of 22 States. Rejoice — and Govern Well.**\
 `For real progress over the next two years, look to state legislatures.`\
 https://www.nytimes.com/2026/12/07/opinion/democrats-control-state-legislatures.html

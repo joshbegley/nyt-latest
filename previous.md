@@ -1,3 +1,7 @@
+**Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101**\
+`Mr. Begay was one of the last of the Navajo code talkers, who used their native language as an unbreakable code during World War II.`\
+https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html
+
 **Democrats Took Full Control of 22 States. Rejoice — and Govern Well.**\
 `For real progress over the next two years, look to state legislatures.`\
 https://www.nytimes.com/2026/12/07/opinion/democrats-control-state-legislatures.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/briefing/harvard-business-school.html
 **Inside the Biggest Parties 2026 and What Celebs Wore**\
 `The best looks from 2026’s most exclusive affairs.`\
 https://www.nytimes.com/2026/12/06/style/best-party-fashion-2026.html
-
-**A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children**\
-`Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.`\
-https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html
 
