@@ -1,3 +1,11 @@
+**Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.**\
+`Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.`\
+https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html
+
+**The 65 Most Stylish People of 2026**\
+`These actors, musicians, athletes and, yes, even astronauts told a story about how people got dressed this year.`\
+https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html
+
 **The Americans Who Believe They’ll Find a Better Life in Russia**\
 `Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.`\
 https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html
