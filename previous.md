@@ -1,3 +1,7 @@
+**Eisenkot Faces Battle to Get Israel’s New Government Over the Line**\
+`Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
+https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
+
 **Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.**\
 `If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.`\
 https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html
 **British Drone Makers Reach for the Sky and Get Tangled in Red Tape**\
 `Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.`\
 https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html
-
-**India’s Quota for Women in Parliament to Test History of Inequality**\
-`A new law promises women a third of seats in Parliament, but longstanding gender discrimination and sexual violence are bigger challenges.`\
-https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html
 

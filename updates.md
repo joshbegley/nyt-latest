@@ -1,3 +1,7 @@
+**Eisenkot Faces Battle to Get Israel’s New Government Over the Line**\
+`Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
+https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
+
 **Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.**\
 `If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.`\
 https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html
