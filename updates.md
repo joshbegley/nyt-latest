@@ -1,3 +1,15 @@
+**Israelis React to Eisenkot’s Pledge to Form a Government**\
+`Gadi Eisenkot’s pledge to form a new government in Israel was greeted with mixed reactions. While some Israelis said they were supportive of change, others are concerned about the strength of Mr. Eisenkot’s government.`\
+https://www.nytimes.com/video/world/middleeast/100000011330041/eisenkot-knesset-israel-elections-reactions.html
+
+**Man Sentenced for Igniting 2024 Park Fire, One of California’s Largest Blazes**\
+`The district attorney in Butte County said the man’s “extreme recklessness and prior horrible record demanded the most severe penalty to bring justice to those who lost everything.”`\
+https://www.nytimes.com/2026/12/07/us/california-wildfire-sentencing-ronnie-stout.html
+
+**What Does a Sinking Disco Ball at Miami Art Week Mean?**\
+`Amid luxury pop-ups and V.I.P. parties, one of the most-selfied installations at the event featured 7,000 mirrors and an open-air dance floor.`\
+https://www.nytimes.com/2026/12/07/style/disco-ball-miami-art-basel.html
+
 **Man Sentenced to 34 Years for Igniting One of California’s Largest Fires**\
 `The district attorney in Butte County said the man’s “extreme recklessness and prior horrible record demanded the most severe penalty to bring justice to those who lost everything.”`\
 https://www.nytimes.com/2026/12/07/us/california-wildfire-sentencing-ronnie-stout.html
