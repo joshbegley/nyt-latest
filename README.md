@@ -1,3 +1,7 @@
+**The Deadly Business of Fishing in Yemen**\
+`Since Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip to sea has become a gamble for fishermen in the port city of Aden. Even if they return without being shot at, there’s no guarantee anyone can afford their catch.`\
+https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html
+
 **15-Minute Lesson Plan: The O.G. Rom-Com**\
 `What are the classic ingredients of a romantic comedy? How is “Much Ado About Nothing” the “source and still the greatest compendium of the tropes that define the genre”?`\
 https://www.nytimes.com/2026/12/07/learning/15-minute-lesson-plan-the-og-rom-com.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-ove
 **Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk**\
 `“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.`\
 https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html
-
-**GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China**\
-`With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”`\
-https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html
 
