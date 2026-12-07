@@ -1,3 +1,7 @@
+**Man Sentenced to 34 Years for Igniting One of California’s Largest Fires**\
+`The district attorney in Butte County said the man’s “extreme recklessness and prior horrible record demanded the most severe penalty to bring justice to those who lost everything.”`\
+https://www.nytimes.com/2026/12/07/us/california-wildfire-sentencing-ronnie-stout.html
+
 **Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls**\
 `Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia.`\
 https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/world/europe/100000011329369/notre-dame-cathedral-
 **Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More**\
 `Timothée Chalamet, his cast mates and his director, Denis Villeneuve were overlooked. The surprises included a strong showing by Olivia Wilde.`\
 https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html
-
-**Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care**\
-`Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.`\
-https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html
 
