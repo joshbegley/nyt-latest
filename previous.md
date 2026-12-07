@@ -190,7 +190,7 @@ https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential
 `The incoming Senate majority leader always knew how to read the room.`\
 https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html
 
-**How God Got Involved in Democrats’ Midterm Resurrection**\
+**How God Helped the Democrats**\
 `When Democrats talk about God, it sends a message to voters.`\
 https://www.nytimes.com/2026/12/07/opinion/religion-democrats-midterms.html
 

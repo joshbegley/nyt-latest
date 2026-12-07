@@ -1,3 +1,7 @@
+**How God Helped the Democrats**\
+`When Democrats talk about God, it sends a message to voters.`\
+https://www.nytimes.com/2026/12/07/opinion/religion-democrats-midterms.html
+
 **W.H.O. Agency Links Smoking Cannabis to a Cancer, Citing Limited Data**\
 `Experts said more research is needed on the potential cancer-causing effects of the drug.`\
 https://www.nytimes.com/2026/12/07/well/smoking-cannabis-cancer-who.html
