@@ -47,7 +47,7 @@ https://www.nytimes.com/2026/12/07/dining/one-pot-cabbage-roll-soup-streamlined-
 https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html
 
 **Founder of Troubled Whiskey Company Is Charged With Fraud**\
-`A federal grand jury indictment accuses Fawn Weaver and her husband, Keith, of defrauding creditors and investors in their Uncle Nearest brand.`\
+`A federal grand jury indictment and an S.E.C. complaint accuse Fawn Weaver and her husband of defrauding creditors and investors in their Uncle Nearest brand.`\
 https://www.nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html
 
 **Dior’s Irish Extravaganza**\

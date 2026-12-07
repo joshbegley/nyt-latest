@@ -1,3 +1,7 @@
+**Founder of Troubled Whiskey Company Is Charged With Fraud**\
+`A federal grand jury indictment and an S.E.C. complaint accuse Fawn Weaver and her husband of defrauding creditors and investors in their Uncle Nearest brand.`\
+https://www.nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html
+
 **At Least 8 Charged in ATM Scam Tied to City-Run Youth Jobs Program**\
 `The defendants exploited a technical glitch in payment cards to steal more than $1 million that they spent on high-end goods, prosecutors said.`\
 https://www.nytimes.com/2026/12/07/nyregion/atm-card-glitch.html
