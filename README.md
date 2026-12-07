@@ -1,3 +1,7 @@
+**Dozens of Arkansas Lawyers With Altered Bar Scores Will Lose Licenses**\
+`A state court employee was accused of adjusting scores on the bar exam. Now, the state’s Supreme Court plans to suspend the licenses of dozens of lawyers, including the son of one of its members.`\
+https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html
+
 **Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America**\
 `The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.`\
 https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presi
 **Is Congress Becoming Chic?**\
 `A reader is struck by Washington, D.C.’s changing style.`\
 https://www.nytimes.com/2026/12/07/style/congress-women-dress-panstuit.html
-
-**Chuck Schumer, a Towering Figure in New York Politics**\
-`“If it’s happening in New York, I know everything,” Senator Chuck Schumer once said. He has been a player in politics for decades and will retire at the pinnacle of his power in 2029.`\
-https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-a-towering-figure-in-new-york-politics.html
 
