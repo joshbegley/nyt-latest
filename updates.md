@@ -1,3 +1,11 @@
+**Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover**\
+`The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.`\
+https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html
+
+**Tornadoes Strike the South, Injuring Dozens in an Arkansas City**\
+`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that severely damaged Siloam Springs, Ark., where 45 houses were destroyed, officials said.`\
+https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
+
 **10-Minute Challenge: A Tiny Hunt, and Something Higher**\
 `We’d like you to look at one piece of art for 10 minutes, uninterrupted.`\
 https://www.nytimes.com/interactive/2026/12/06/upshot/10-minute-challenge-racim.html

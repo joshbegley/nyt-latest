@@ -1,3 +1,7 @@
+**Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover**\
+`The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.`\
+https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html
+
 **10-Minute Challenge: A Tiny Hunt, and Something Higher**\
 `We’d like you to look at one piece of art for 10 minutes, uninterrupted.`\
 https://www.nytimes.com/interactive/2026/12/06/upshot/10-minute-challenge-racim.html
@@ -78,8 +82,8 @@ https://www.nytimes.com/video/world/middleeast/100000011317961/israel-election-e
 `After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.`\
 https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government
 
-**Tornadoes Strike the South Hours After Severe Storms Battered the Region**\
-`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that severely damaged an Arkansas city and injured dozens.`\
+**Tornadoes Strike the South, Injuring Dozens in an Arkansas City**\
+`An unusual storm system for December stirred up severe weather on Sunday, including a tornado that severely damaged Siloam Springs, Ark., where 45 houses were destroyed, officials said.`\
 https://www.nytimes.com/2026/12/06/weather/tornado-storm-damage-arkansas-oklahoma.html
 
 **For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality**\
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.
 **NYT Strands Hints for December 7, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Dec. 7, 2026.`\
 https://www.nytimes.com/2026/12/06/crosswords/strands-sidekick-1009.html
-
-**The Revolution Against Death**\
-`The dream of living forever draws eager attendees to a conference in San Diego.`\
-https://www.nytimes.com/video/embedded/opinion/100000011182239/the-revolution-against-death.html
 
