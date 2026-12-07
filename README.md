@@ -58,8 +58,8 @@ https://www.nytimes.com/2026/12/07/crosswords/strands-sidekick-1010.html
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 8, 2026.`\
 https://www.nytimes.com/2026/12/07/crosswords/connections-companion-1276.html
 
-**Eisenkot Faces Battle to Get Israel’s New Government Over the Line**\
-`Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
+**Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu**\
+`Gadi Eisenkot’s new government must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.`\
 https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html
 
 **Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.**\
