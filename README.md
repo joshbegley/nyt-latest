@@ -1,3 +1,7 @@
+**The Local: Inside St. Paul’s ‘Palazzo del Panettone’**\
+`Also, the Minnesotan named one of the most stylish people of 2026.`\
+https://www.nytimes.com/2026/12/07/briefing/cossetta-alimentari-panettone.html
+
 **Elizabeth Marshall Thomas Has Died. She Sought to Read Dogs’ Minds.**\
 `Trying to bridge the seemingly infinite gulf between human and canine psychology, she pushed boundaries with her best seller “The Hidden Life of Dogs.”`\
 https://www.nytimes.com/2026/12/07/books/elizabeth-marshall-thomas-dead.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello-music.html
 **Bold Colors and Lacquered Walls in a Manhattan Pied-à-Terre**\
 `A Los Angeles couple wanted to create a feeling of luxury in their Upper East Side second home.`\
 https://www.nytimes.com/2026/12/07/realestate/manhattan-pied-a-terre-claire-vinson-philip-williams.html
-
-**Tiler Peck, Alysa Liu, More Led the Best Dance Performances of 2026**\
-`Artistry led the way in a year with a fresh voice in ballet choreography, vivid work by established dance makers and an exuberant figure-skating Olympian.`\
-https://www.nytimes.com/2026/12/07/arts/dance/best-dance-performances-2026.html
 
