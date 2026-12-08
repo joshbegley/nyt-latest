@@ -1,3 +1,7 @@
+**Alexandria Ocasio-Cortez Will Run for Senate in 2028, Forgoing a Presidential Bid**\
+`The New York congresswoman’s decision came two days after Senator Chuck Schumer said he would retire in 2028, and will have significant implications for her party’s presidential primary race.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-president.html
+
 **What Did Jensen Huang Know, and When?**\
 `Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.`\
 https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/08/arts/music/best-opera-classical-music-2026.ht
 **Can Hormone Therapy Help With All Kinds of Health Conditions?**\
 `Some influencers claim the benefits extend well beyond menopause symptoms. Here’s what the evidence shows for brain, heart and bone health.`\
 https://www.nytimes.com/2026/12/08/well/live/hormone-therapy-menopause-brain-heart-health.html
-
-**Tina Brown’s Secret Society**\
-`For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son.`\
-https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html
 

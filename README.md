@@ -1,4 +1,4 @@
-**Alexandria Ocasio-Cortez Will Run for Senate in 2028, Forgoing a Presidential Bid**\
+**Here’s the latest.**\
 `The New York congresswoman’s decision came two days after Senator Chuck Schumer said he would retire in 2028, and will have significant implications for her party’s presidential primary race.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-president.html
 
