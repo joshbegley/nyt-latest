@@ -1,3 +1,7 @@
+**Executives at Nvidia Customer Were in Contact With China’s Spy Agency**\
+`U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.`\
+https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
+
 **New Musical ‘The Heart’ Will Transplant to Broadway**\
 `“The Heart,” a new musical that wraps up a well-received Off Broadway run this week, will transfer to Broadway in March.`\
 https://www.nytimes.com/2026/12/08/theater/heart-musical-transplant-broadway.html
