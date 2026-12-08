@@ -1,3 +1,7 @@
+**Ocasio-Cortez Says She Will Run for Senate, Not President**\
+`Also, executives at a Nvidia customer were in contact with China’s spy agency. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/08/briefing/ocasio-cortez-senate-bid.html
+
 **Republicans With 2028 Aspirations Splinter Over Nvidia Scandal**\
 `The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.`\
 https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html
@@ -182,15 +186,11 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011332333/what-alexandria
 `An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
 https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
 
-**Ocasio-Cortez Announces Run for Senate in 2028**\
-`Representative Alexandria Ocasio-Cortez said on Tuesday she would run for Senate in 2028, forgoing a presidential bid.`\
-https://www.nytimes.com/video/us/100000011332205/aoc-senate-president.html
-
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
 
-**Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
+**Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
 https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 
