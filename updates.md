@@ -1,3 +1,11 @@
+**U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China**\
+`An indictment of an executive who worked on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.`\
+https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
+**How Tom Cruise Pulled Off This Performance in One Take**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger,” in which he gives a speech that Morris calls “the wildest 11 minutes of Cruise’s acting life.”`\
+https://www.nytimes.com/video/magazine/100000011330249/tom-cruise-on-digger.html
+
 **Book Review: ‘The Complete Stories,’ by Ingeborg Bachmann**\
 `A new book collects the short fiction of the postwar Austrian writer Ingeborg Bachmann.`\
 https://www.nytimes.com/2026/12/08/books/review/ingeborg-bachmann-complete-stories.html

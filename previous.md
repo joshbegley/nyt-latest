@@ -7,7 +7,7 @@ https://www.nytimes.com/2026/12/08/books/review/ingeborg-bachmann-complete-stori
 https://www.nytimes.com/video/podcasts/the-daily/100000011332333/what-alexandria-ocasio-cortezs-senate-run-means-for-2028.html
 
 **U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China**\
-`The indictment is the first new criminal charge since revelations that Nvidia’s chief executive had an affair with an executive suspected by U.S. authorities of being a Chinese intelligence asset.`\
+`An indictment of an executive who worked on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.`\
 https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
 
 **Ocasio-Cortez Announces Run for Senate in 2028**\
@@ -150,7 +150,7 @@ https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germ
 `As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html
 
-**Tom Cruise on ‘Digger’**\
+**How Tom Cruise Pulled Off This Performance in One Take**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger,” in which he gives a speech that Morris calls “the wildest 11 minutes of Cruise’s acting life.”`\
 https://www.nytimes.com/video/magazine/100000011330249/tom-cruise-on-digger.html
 
