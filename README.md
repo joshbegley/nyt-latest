@@ -11,7 +11,7 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011332333/what-alexandria
 https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
 
 **Ocasio-Cortez Announces Run for Senate in 2028**\
-`Representative Alexandria Ocasio-Cortez said on Tuesday she will run for Senate in 2028, forgoing a presidential bid.`\
+`Representative Alexandria Ocasio-Cortez said on Tuesday she would run for Senate in 2028, forgoing a presidential bid.`\
 https://www.nytimes.com/video/us/100000011332205/aoc-senate-president.html
 
 **The Far Right Takes Power in a German State**\
@@ -99,7 +99,7 @@ https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government
 https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html
 
 **Live Updates: Ocasio-Cortez Says She Will Run for Senate in 2028, Forgoing a Presidential Bid**\
-`The New York representative’s decision came two days after Senator Chuck Schumer said he would retire in 2028 and will have significant implications for her party’s presidential primary race.`\
+`The New York representative’s decision came two days after Senator Chuck Schumer said he would retire in 2028 and would have significant implications for the Democratic Party’s presidential primary race.`\
 https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 
 **What Did Jensen Huang Know, and When?**\
