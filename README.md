@@ -1,10 +1,14 @@
-**Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died**\
-`His influence spanned comics, films and streaming series. He was 69.`\
-https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html
-
 **Republicans With 2028 Aspirations Splinter Over Nvidia Scandal**\
 `The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.`\
 https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html
+
+**No Blackface, but Plenty of Outcry at La Scala’s Opening Night**\
+`The opera house stirred debate by abandoning a 139-year-old tradition for Verdi’s “Otello,” even as workers walked out over conditions and regulars protested ticket price increases.`\
+https://www.nytimes.com/2026/12/08/arts/music/la-scala-otello-blackface.html
+
+**Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died**\
+`His influence spanned comics, films and streaming series. He was 69.`\
+https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html
 
 **What to Know About Alexandria Ocasio-Cortez**\
 `Representative Alexandria Ocasio-Cortez says she will run for the U.S. Senate. She has become a prominent progressive leader since joining Congress in 2019.`\
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers
 **Ocasio-Cortez Announces Run for Senate in 2028**\
 `Representative Alexandria Ocasio-Cortez said on Tuesday she would run for Senate in 2028, forgoing a presidential bid.`\
 https://www.nytimes.com/video/us/100000011332205/aoc-senate-president.html
-
-**The Far Right Takes Power in a German State**\
-`The Alternative for Germany party, or AfD, won a vote to formally take power in the small state of Saxony-Anhalt on Tuesday. It is the first time the a far-right party has taken control of a German state since the end of the Nazi era.`\
-https://www.nytimes.com/video/world/europe/100000011331888/germany-election-afd-far-right.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
