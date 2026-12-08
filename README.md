@@ -1,3 +1,7 @@
+**Ocasio-Cortez Announces Run for Senate in 2028**\
+`Representative Alexandria Ocasio-Cortez said on Tuesday she will run for Senate in 2028, forgoing a presidential bid.`\
+https://www.nytimes.com/video/us/100000011332205/aoc-senate-president.html
+
 **The Far Right Takes Power in a German State**\
 `The Alternative for Germany party, or AfD, won a vote to formally take power in the small state of Saxony-Anhalt on Tuesday. It is the first time the a far-right party has taken control of a German state since the end of the Nazi era.`\
 https://www.nytimes.com/video/world/europe/100000011331888/germany-election-afd-far-right.html
@@ -165,8 +169,4 @@ https://www.nytimes.com/2026/12/08/opinion/israel-next-prime-minister-eisenkot.h
 **San Antonio ICE Shooting Tests Texas Democrats on Immigration**\
 `The shooting in San Antonio last week prompted outcry from Democrats and renewed attention to the limits of their ability to make immediate change.`\
 https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html
-
-**Corrections: Dec. 8, 2026**\
-`Corrections that appeared in print on Tuesday, Dec. 8, 2026.`\
-https://www.nytimes.com/2026/12/08/pageoneplus/corrections-dec-8-2026.html
 
