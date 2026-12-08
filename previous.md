@@ -1,3 +1,7 @@
+**Samuel Braslow, Who Investigated the World and Then His Own Cancer, Dies at 33**\
+`An award-winning reporter and photojournalist, he pursued answers about his cancer while planning a wedding with the woman he loved.`\
+https://www.nytimes.com/2026/12/08/us/samuel-braslow-dead.html
+
 **California Open-Carry Ban Upheld by Appeals Court**\
 `The plaintiff said he would appeal the ruling to the Supreme Court.`\
 https://www.nytimes.com/2026/12/08/us/politics/guns-open-carry-california.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html
 **Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104**\
 `On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.`\
 https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html
-
-**Could A.I. Help Struggling American Farmers?**\
-`As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.`\
-https://www.nytimes.com/2026/12/08/technology/ai-farming.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\

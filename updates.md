@@ -1,3 +1,7 @@
+**Samuel Braslow, Who Investigated the World and Then His Own Cancer, Dies at 33**\
+`An award-winning reporter and photojournalist, he pursued answers about his cancer while planning a wedding with the woman he loved.`\
+https://www.nytimes.com/2026/12/08/us/samuel-braslow-dead.html
+
 **California Open-Carry Ban Upheld by Appeals Court**\
 `The plaintiff said he would appeal the ruling to the Supreme Court.`\
 https://www.nytimes.com/2026/12/08/us/politics/guns-open-carry-california.html
