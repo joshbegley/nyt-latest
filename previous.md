@@ -1,6 +1,10 @@
-**Alexandria Ocasio-Cortez Will Run for Senate in 2028, Forgoing a Presidential Bid**\
-`The New York congresswoman’s decision came two days after Senator Chuck Schumer said he would retire in 2028, and will have significant implications for her party’s presidential primary race.`\
-https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-president.html
+**U.S. Trade Deficit Spikes in October, Defying Trump’s Goals**\
+`The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom`\
+https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-spikes-in-october-defying-trumps-goals.html
+
+**Live Updates: Ocasio-Cortez Will Run for Senate in 2028, Forgoing a Presidential Bid**\
+`The New York representative’s decision came two days after Senator Chuck Schumer said he would retire in 2028 and will have significant implications for her party’s presidential primary race.`\
+https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 
 **What Did Jensen Huang Know, and When?**\
 `Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/08/dining/eugene-remm-corner-store-nyc.html
 **Best Classical Music Performances and Albums of 2026**\
 `A one-night-only Yo-Yo Ma performance, a “The Wealth of Nations” oratorio and Mitsuko Uchida’s final recording of Beethoven sonatas were among this year’s highlights.`\
 https://www.nytimes.com/2026/12/08/arts/music/best-opera-classical-music-2026.html
-
-**Can Hormone Therapy Help With All Kinds of Health Conditions?**\
-`Some influencers claim the benefits extend well beyond menopause symptoms. Here’s what the evidence shows for brain, heart and bone health.`\
-https://www.nytimes.com/2026/12/08/well/live/hormone-therapy-menopause-brain-heart-health.html
 

@@ -1,6 +1,6 @@
 **U.S. Trade Deficit Spikes in October, Defying Trump’s Goals**\
 `The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom`\
-https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-spikes-in-october-defying-trumps-goals.html
+https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html
 
 **Live Updates: Ocasio-Cortez Will Run for Senate in 2028, Forgoing a Presidential Bid**\
 `The New York representative’s decision came two days after Senator Chuck Schumer said he would retire in 2028 and will have significant implications for her party’s presidential primary race.`\
