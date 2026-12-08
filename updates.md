@@ -1,3 +1,7 @@
+**NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack**\
+`The Police Department announced that it had assigned an additional 100 troops to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
+https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html
+
 **U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China**\
 `Federal prosecutors singled out Megaspeed in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
 https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
