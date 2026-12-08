@@ -1,3 +1,7 @@
+**Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia**\
+`Democrats warned that the agreement would set a dangerous precedent and undermine decades of efforts to prevent the spread of nuclear weapons.`\
+https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html
+
 **How AOC Decided to Run for Senate Instead of for President**\
 `The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/08/style/950-levis-ysl-jeans.html
 **After Palantir Holiday Party, Pioneer Works Art Venue Faces Backlash**\
 `A series of shows and artists have pulled out of the venue Pioneer Works in protest of a winter-themed party for the A.I. company and defense contractor.`\
 https://www.nytimes.com/2026/12/08/style/palantir-pioneer-works-party.html
-
-**Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing**\
-`Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.`\
-https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\

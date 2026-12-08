@@ -1,3 +1,7 @@
+**How AOC Decided to Run for Senate Instead of for President**\
+`The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html
+
 **AOC Announced a 2028 Senate Run. How Have NY Democrats Responded?**\
 `The New York progressive wasted little time in announcing her big 2028 decision.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/08/style/palantir-pioneer-works-party.html
 **Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing**\
 `Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.`\
 https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html
-
-**Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf**\
-`Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.`\
-https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\

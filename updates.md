@@ -1,3 +1,7 @@
+**How AOC Decided to Run for Senate Instead of for President**\
+`The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html
+
 **AOC Announced a 2028 Senate Run. How Have NY Democrats Responded?**\
 `The New York progressive wasted little time in announcing her big 2028 decision.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html
