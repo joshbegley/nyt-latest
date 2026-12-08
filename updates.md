@@ -1,3 +1,7 @@
+**Layered Apple Loaf Cake**\
+`This apple cake recipe, adapted from a recipe by the Portuguese chef Joana Barrios in her cookbook “Palato Rico, Palato Pobre” offers big results for just a little effort.`\
+https://www.nytimes.com/video/dining/100000011330272/layered-apple-loaf-cake.html
+
 **Tina Brown’s Secret Society**\
 `For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son.`\
 https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html

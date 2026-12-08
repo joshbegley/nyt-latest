@@ -1,3 +1,7 @@
+**Layered Apple Loaf Cake**\
+`This apple cake recipe, adapted from a recipe by the Portuguese chef Joana Barrios in her cookbook “Palato Rico, Palato Pobre” offers big results for just a little effort.`\
+https://www.nytimes.com/video/dining/100000011330272/layered-apple-loaf-cake.html
+
 **The Best Performances**\
 `Who made our critic’s list?`\
 https://www.nytimes.com/2026/12/08/briefing/the-best-performances.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/08/learning/word-of-the-day-volition.html
 **Cough Into This iPad and A.I. Will Tell You if You Have TB**\
 `On a crowded Nigerian street corner, a pop-up lab tests passers-by for tuberculosis, an experiment that could make it cheaper and easier to help people who have the disease.`\
 https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html
-
-**‘Yellowjackets’ and ‘Heated Rivalry’ Star Sophie Nélisse’s 5 Favorite Places in Montreal**\
-`A rising star in Hollywood, the actress reveals where to find doughnuts, vintage bargains or wintertime solace in her hometown.`\
-https://www.nytimes.com/2026/12/08/travel/sophie-nelisse-yellowjackets-heated-rivalry-montreal.html
 
