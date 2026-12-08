@@ -1,3 +1,7 @@
+**The far right could soon take power in Saxony-Anhalt. This is its plan.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/08/world/europe/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan.html
+
 **The Best Performances**\
 `Who made our critic’s list?`\
 https://www.nytimes.com/2026/12/08/briefing/the-best-performances.html
