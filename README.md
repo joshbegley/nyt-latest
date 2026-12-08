@@ -1,3 +1,11 @@
+**Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf**\
+`Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.`\
+https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html
+
+**Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104**\
+`On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.`\
+https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html
+
 **Could A.I. Help Struggling American Farmers?**\
 `As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.`\
 https://www.nytimes.com/2026/12/08/technology/ai-farming.html
@@ -161,12 +169,4 @@ https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germ
 **Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue**\
 `As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html
-
-**How Tom Cruise Pulled Off This Performance in One Take**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger,” in which he gives a speech that Morris calls “the wildest 11 minutes of Cruise’s acting life.”`\
-https://www.nytimes.com/video/magazine/100000011330249/tom-cruise-on-digger.html
-
-**Why Jensen Huang Isn’t Our National Champion**\
-`The former F.T.C. chair Lina Khan on the Nvidia C.E.O., socialism versus capitalism and the state of private equity.`\
-https://www.nytimes.com/2026/12/08/podcasts/why-jensen-huang-isnt-our-national-champion.html
 
