@@ -1,3 +1,7 @@
+**Bronx Subway Stabbing: NYPD Search for Suspect Who Killed Man in Fordham Heights Station**\
+`Michael Brown was stabbed at a subway station on Friday after an argument. Police have yet to arrest anyone in the attack.`\
+https://www.nytimes.com/2026/12/07/nyregion/bronx-subway-stabbing-safety-police-search.html
+
 **Knicks Owner Gave Trump an NBA Championship Ring**\
 `The New York Knicks declined to visit the White House, but on Monday James Dolan presented the president with a championship ring.`\
 https://www.nytimes.com/2026/12/07/nyregion/trump-knicks-championship-ring-dolan.html

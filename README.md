@@ -1,3 +1,15 @@
+**It Was a Quiet Night in an Arkansas Town. Then Came the Tornado.**\
+`After the Sunday storm ravaged one man’s home in Siloam Springs, he had to rely on memory to reach safety. More than 30 people were hurt, and dozens were displaced.`\
+https://www.nytimes.com/2026/12/07/us/siloam-springs-tornado-arkansas.html
+
+**Spasms of Political Violence Test Venezuelan Claims of New Era**\
+`An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass.`\
+https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html
+
+**Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions**\
+`Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.`\
+https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html
+
 **Bronx Subway Stabbing: NYPD Search for Suspect Who Killed Man in Fordham Heights Station**\
 `Michael Brown was stabbed at a subway station on Friday after an argument. Police have yet to arrest anyone in the attack.`\
 https://www.nytimes.com/2026/12/07/nyregion/bronx-subway-stabbing-safety-police-search.html
@@ -181,16 +193,4 @@ https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recov
 **W.H.O. Agency Links Smoking Cannabis to a Cancer, Citing Limited Data**\
 `Experts said more research is needed on the potential cancer-causing effects of the drug.`\
 https://www.nytimes.com/2026/12/07/well/smoking-cannabis-cancer-who.html
-
-**After Years of Supporting Doctor-Assisted Death, Diane Rehm Plans Her Own**\
-`The former public radio host, a longtime advocate for laws allowing people to end their lives with a physician’s help, said she received a terminal cancer diagnosis last month.`\
-https://www.nytimes.com/2026/12/07/health/diane-rehm-npr-medically-assisted-death.html
-
-**Map: 3.1-Magnitude Earthquake Shakes Southern California**\
-`View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html
-
-**Want to Buy a House? Good Luck With the Private Listings.**\
-`Everyone should have a fair shot at finding the right home.`\
-https://www.nytimes.com/2026/12/07/opinion/real-estate-home-buying.html
 
