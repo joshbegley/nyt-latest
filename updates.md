@@ -1,3 +1,11 @@
+**Ocasio-Cortez Says She Will Run for Senate, Not President**\
+`Also, executives at a Nvidia customer were in contact with China’s spy agency. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/08/briefing/ocasio-cortez-senate-bid.html
+
+**Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
+`The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
+https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
+
 **No Blackface, but Plenty of Outcry at La Scala’s Opening Night**\
 `The opera house stirred debate by abandoning a 139-year-old tradition for Verdi’s “Otello,” even as workers walked out over conditions and regulars protested ticket price increases.`\
 https://www.nytimes.com/2026/12/08/arts/music/la-scala-otello-blackface.html
