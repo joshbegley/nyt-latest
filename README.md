@@ -1,3 +1,7 @@
+**Knicks Owner Gave Trump an NBA Championship Ring**\
+`The New York Knicks declined to visit the White House, but on Monday James Dolan presented the president with a championship ring.`\
+https://www.nytimes.com/2026/12/07/nyregion/trump-knicks-championship-ring-dolan.html
+
 **Know How Trump Is Funding His Washington Projects? We Want to Hear From You.**\
 `The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough.`\
 https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/opinion/real-estate-home-buying.html
 **The Future of Prediction Markets**\
 `As these betting platforms roil the culture and make billions of dollars, we may be overlooking their practical uses.`\
 https://www.nytimes.com/2026/12/07/special-series/prediction-market-future-economy.html
-
-**Teen Faces Second-Degree Murder Charges in NYC Subway Attack on Brooklyn Chef**\
-`The teenager is accused of beating Liang Jiecai on Nov. 25 on a subway platform in Brooklyn. Mr. Liang’s death has sparked demands for improved safety on the city’s subways.`\
-https://www.nytimes.com/2026/12/07/nyregion/subway-attack-chef-brooklyn-murder-charge.html
 
