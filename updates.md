@@ -1,3 +1,11 @@
+**Watch This NASA Astronaut Spin a Dreidel in Zero Gravity**\
+`The astronaut Jessica U. Meir commemorated Hanukkah aboard the International Space Station. In the vacuum of space, the top could spin forever.`\
+https://www.nytimes.com/2026/12/08/science/nasa-astronaut-dreidel-zero-gravity-hannukah.html
+
+**A.I. Encryption Alarm Bells**\
+`It hasn’t broken the internet yet, but artificial intelligence is finding new ways to crack the math that keeps your data safe.`\
+https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html
+
 **Powering SpaceXSI’s Data Center Generates Surge in Air Pollution, Satellite Reveals**\
 `The SpaceXSI data center in Tennessee may be the largest in the U.S. by power capacity. Researchers tracked emissions from the turbines used to power it.`\
 https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html
