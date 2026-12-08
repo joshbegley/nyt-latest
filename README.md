@@ -1,3 +1,7 @@
+**The Far Right Takes Power in a German State**\
+`The Alternative for Germany party, or AfD, won a vote to formally take power in the small state of Saxony-Anhalt on Tuesday. It is the first time the a far-right party has taken control of a German state since the end of the Nazi era.`\
+https://www.nytimes.com/video/world/europe/100000011331888/germany-election-afd-far-right.html
+
 **Falling Behind**\
 `The promise of a good life has waned for some college graduates.`\
 https://www.nytimes.com/2026/12/08/briefing/falling-behind.html
@@ -165,8 +169,4 @@ https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.h
 **Corrections: Dec. 8, 2026**\
 `Corrections that appeared in print on Tuesday, Dec. 8, 2026.`\
 https://www.nytimes.com/2026/12/08/pageoneplus/corrections-dec-8-2026.html
-
-**Supreme Court to Hear Challenge to Arizona Voter Registration Laws**\
-`The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.`\
-https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html
 

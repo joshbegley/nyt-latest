@@ -1,3 +1,7 @@
+**Author James Patterson Donates $50 Million to Manhattan University**\
+`The donation, which will go toward a new nursing school and other programs, is the largest in the university’s history.`\
+https://www.nytimes.com/2026/12/08/nyregion/james-patterson-manhattan-university-donation.html
+
 **Falling Behind**\
 `The promise of a good life has waned for some college graduates.`\
 https://www.nytimes.com/2026/12/08/briefing/falling-behind.html
