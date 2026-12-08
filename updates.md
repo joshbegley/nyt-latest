@@ -1,3 +1,23 @@
+**The Secret Money Behind Trump’s D.C. Makeover**\
+`Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.`\
+https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html
+
+**What Happened After Trump Waived Pollution Rules, and New Trump Tower Plans in Vietnam**\
+`Plus, the story behind one of the world’s most famous photos.`\
+https://www.nytimes.com/2026/12/08/podcasts/the-headlines/trump-waived-pollution-rules.html
+
+**Today’s Wordle Hints for December 9, 20206**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
+https://www.nytimes.com/2026/12/08/crosswords/wordle-review-1999.html
+
+**NYT Connections Answers for December 9, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
+https://www.nytimes.com/2026/12/08/crosswords/connections-companion-1277.html
+
+**NYT Strands Hints for December 9, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
+https://www.nytimes.com/2026/12/08/crosswords/strands-sidekick-1011.html
+
 **Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue**\
 `As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html

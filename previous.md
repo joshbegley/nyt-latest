@@ -1,3 +1,23 @@
+**The Secret Money Behind Trump’s D.C. Makeover**\
+`Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.`\
+https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html
+
+**What Happened After Trump Waived Pollution Rules, and New Trump Tower Plans in Vietnam**\
+`Plus, the story behind one of the world’s most famous photos.`\
+https://www.nytimes.com/2026/12/08/podcasts/the-headlines/trump-waived-pollution-rules.html
+
+**Today’s Wordle Hints for December 9, 20206**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
+https://www.nytimes.com/2026/12/08/crosswords/wordle-review-1999.html
+
+**NYT Connections Answers for December 9, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
+https://www.nytimes.com/2026/12/08/crosswords/connections-companion-1277.html
+
+**NYT Strands Hints for December 9, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
+https://www.nytimes.com/2026/12/08/crosswords/strands-sidekick-1011.html
+
 **Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue**\
 `As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html
@@ -173,26 +193,6 @@ https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html
 **Christians Unite Against AI’s Potential Threats to Humanity**\
 `Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.`\
 https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html
-
-**The Real Value of Princess Diana’s Revenge Dress**\
-`Sotheby’s is preparing to auction one of the most storied L.B.D.s in modern times, and it could make history once again.`\
-https://www.nytimes.com/2026/12/08/style/dianas-revenge-dress-auction.html
-
-**After Hochul Proposes Tax Increases, Mamdani Is Ready to Ask for More**\
-`One day after Gov. Kathy Hochul unveiled plans to raise taxes on companies and the wealthy, Mayor Zohran Mamdani is expected to push for income tax increases on the rich.`\
-https://www.nytimes.com/2026/12/08/nyregion/hochul-mamdani-tax-the-rich.html
-
-**15-Minute Lesson Plan: Making Connections at the End of a Semester**\
-`How is what you’re learning in school connected to what’s happening in the world? How can a quick newspaper activity show that?`\
-https://www.nytimes.com/2026/12/08/learning/15-minute-lesson-plan-making-connections-at-the-end-of-a-semester.html
-
-**Kimmel Teases Trump for Leaning Hard on the John Wayne Name**\
-`“I guess the bright side is he finally named something after someone other than him,” Kimmel quipped about the president renaming landmarks for the actor.`\
-https://www.nytimes.com/2026/12/08/arts/television/latenight-jimmy-kimmel-trump-john-wayne.html
-
-**NYT Spelling Bee Answers for December 8, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/08/crosswords/spelling-bee-forum.html
 
 **Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany**\
 `Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.`\
