@@ -1,3 +1,7 @@
+**The Far Right Takes Power in a German State**\
+`The Alternative for Germany party, or AfD, won a vote to formally take power in the small state of Saxony-Anhalt on Tuesday. It is the first time the a far-right party has taken control of a German state since the end of the Nazi era.`\
+https://www.nytimes.com/video/world/europe/100000011331888/germany-election-afd-far-right.html
+
 **Author James Patterson Donates $50 Million to Manhattan University**\
 `The donation, which will go toward a new nursing school and other programs, is the largest in the university’s history.`\
 https://www.nytimes.com/2026/12/08/nyregion/james-patterson-manhattan-university-donation.html
