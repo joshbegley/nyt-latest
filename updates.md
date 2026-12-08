@@ -1,3 +1,7 @@
+**Live Updates: Supreme Court to Consider Arizona’s Voting Law**\
+`Challengers to the state’s law say its voter I.D. rules and ability to purge its voter rolls in the weeks before an election violate federal law.`\
+https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
+
 **Trump’s Latest Kennedy Center Vision? So Many Columns.**\
 `The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.`\
 https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html

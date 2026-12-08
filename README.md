@@ -190,7 +190,3 @@ https://www.nytimes.com/2026/12/08/books/review/best-childrens-books-2026.html
 `Ekaterina Mitchev, 60, sees getting dressed as a game, “like kids playing with dolls.” Her philosophy recently resulted in a bold ensemble with stripes galore.`\
 https://www.nytimes.com/2026/12/08/style/street-style-look-stripes-statement-belt.html
 
-**Democrats Promised to Expand Medicaid. Trump’s Cuts Complicate That.**\
-`Promises by incoming Democratic leaders in Georgia and other states to expand Medicaid could be hampered by reduced federal funding and new work requirements.`\
-https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html
-
