@@ -1,3 +1,15 @@
+**Kenyan High Court Voids Health Deal With U.S.**\
+`The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.`\
+https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html
+
+**11 University Leaders Speak Before City Council on Campus Sexual Assault**\
+`Council members had questions for New York City schools about misconduct reports and student punishments in the wake of the Cornell University controversy.`\
+https://www.nytimes.com/2026/12/08/nyregion/campus-sexual-assault-universities-hearing.html
+
+**AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?**\
+`A recent poll found Alexandria Ocasio-Cortez was viewed more favorably than either of New York’s sitting senators.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html
+
 **Powering SpaceXSI’s Data Center Generates Surge in Air Pollution, Satellite Reveals**\
 `A SpaceXSI data center turned on its power plant. Then a satellite captured a huge plume of pollution.`\
 https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html
@@ -37,6 +49,10 @@ https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communication
 **In 1986, Frank Miller, Alan Moore and Art Spiegelman Changed Comics Forever**\
 `Works by Frank Miller, Alan Moore, Art Spiegelman and more made the year a breakthrough for American comic books, both artistically and commercially.`\
 https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html
+
+**AOC is Running for Senate. Who Could Replace Her in the House?**\
+`Among the names that political insiders believe could run for Representative Alexandria Ocasio-Cortez’s seat are several members of the New York City Council.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-house-replacement-candidates.html
 
 **Why Julianne Moore Was the Best Bad Actor This Year**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Julianne Moore for her role in “The Debut.” Moore plays Mona, a discounted, dissatisfied woman cast in a community theater musical that the show’s director doesn’t want her in. Moore has to find a way to “achieve the impossible.”`\
@@ -170,15 +186,7 @@ https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.ht
 `The Trump administration has used TikTok settlement money to fund President Trump’s D.C. construction projects. The New York Times investigative reporter David Fahrenthold joins “The Daily” to explain how using the money this way fails to address harms to settlement victims and bypasses congressional oversight.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011332265/is-the-white-house-misusing-tiktok-settlement-money.html
 
-**Author James Patterson Donates $50 Million to Manhattan University**\
-`The donation, which will go toward a new nursing school and other programs, is the largest in the university’s history.`\
-https://www.nytimes.com/2026/12/08/nyregion/james-patterson-manhattan-university-donation.html
-
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
-
-**Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
-`The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
-https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 

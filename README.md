@@ -26,7 +26,7 @@ https://www.nytimes.com/2026/12/08/fashion/watches-patek-philippe-thierry-stern-
 `Coercion could not save the British Empire — so why is the United States using its playbook?`\
 https://www.nytimes.com/2026/12/08/special-series/britain-empire-history-us-china.html
 
-**Ocasio-Cortez Made a High-Stakes Decision After Sharing Her Ambivalence With the World**\
+**AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media**\
 `The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.`\
 https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html
 

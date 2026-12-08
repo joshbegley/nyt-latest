@@ -1,3 +1,19 @@
+**Kenyan High Court Voids Health Deal With U.S.**\
+`The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.`\
+https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html
+
+**11 University Leaders Speak Before City Council on Campus Sexual Assault**\
+`Council members had questions for New York City schools about misconduct reports and student punishments in the wake of the Cornell University controversy.`\
+https://www.nytimes.com/2026/12/08/nyregion/campus-sexual-assault-universities-hearing.html
+
+**AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?**\
+`A recent poll found Alexandria Ocasio-Cortez was viewed more favorably than either of New York’s sitting senators.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html
+
+**AOC is Running for Senate. Who Could Replace Her in the House?**\
+`Among the names that political insiders believe could run for Representative Alexandria Ocasio-Cortez’s seat are several members of the New York City Council.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-house-replacement-candidates.html
+
 **Powering SpaceXSI’s Data Center Generates Surge in Air Pollution, Satellite Reveals**\
 `A SpaceXSI data center turned on its power plant. Then a satellite captured a huge plume of pollution.`\
 https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html
