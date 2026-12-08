@@ -1,3 +1,15 @@
+**Trump’s Latest Kennedy Center Vision? So Many Columns.**\
+`The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.`\
+https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html
+
+**Vance Defends Secret Use of Tiktok Settlement on Trump’s Projects**\
+`Vice President JD Vance defended the Trump administration’s use of more than $300 million of settlement money on President Trump’s beautification projects. David Fahrenthold, a New York Times investigative reporter, joins “The Daily” to tell our host Rachel Abrams why that may be unconstitutional.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011332031/vance-defends-secret-use-of-tiktok-settlement-on-trumps-projects.html
+
+**Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue**\
+`As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\
+https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html
+
 **Vance Defends Secret Use of Tiktok Settlement on Trump’s Projects**\
 `Vice President JD Vance defended the Trump administration’s use of more than $300 million of settlement money on President Trump’s beautification projects. David Fahrenthold, a New York Times reporter, joins “The Daily” to tell our host Rachel Abrams why that may be unconstitutional.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011332031/vance-defends-secret-use-of-tiktok-settlement-on-trumps-projects.html
