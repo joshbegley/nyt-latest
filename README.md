@@ -1,3 +1,7 @@
+**One Family’s Story, Reported 2,000 Miles Apart**\
+`A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.`\
+https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html
+
 **John Fraser Returns to the West Village With Ondine**\
 `Maison Fabrice adds more bistro fare for Midtown, a new vodka option in Greenwich Village and more restaurant news.`\
 https://www.nytimes.com/2026/12/08/dining/nyc-restaurant-news.html
@@ -19,7 +23,7 @@ https://www.nytimes.com/2026/12/08/special-series/future-experts-microbiome-dati
 https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html
 
 **NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack**\
-`The Police Department announced that it had assigned an additional 100 troops to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
+`The Police Department announced that it had assigned an additional 100 officers to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
 https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html
 
 **We Solved a $300 Million Mystery**\
@@ -165,8 +169,4 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011332031/vance-defends-s
 **Why Israel’s Emerging Government Appears Fragile**\
 `Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragile math.`\
 https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html
-
-**U.S. Trade Deficit Spikes in October, Defying Trump’s Goals**\
-`The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom`\
-https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html
 
