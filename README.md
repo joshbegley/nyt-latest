@@ -1,3 +1,27 @@
+**Quote of the Day: She Was Expected to Die as a Toddler. Now, She’s a Teenager**\
+`Quotation of the Day for Tuesday, December 8, 2026.`\
+https://www.nytimes.com/2026/12/08/pageoneplus/quote-of-the-day-she-was-expected-to-die-as-a-toddler-now-shes-a-teenager.html
+
+**Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?**\
+`A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.`\
+https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html
+
+**The Far Right Could Take Power in a German State Today: What to Know**\
+`Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.`\
+https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html
+
+**The Women Who Built Japan’s Economy Now Struggle to Get By**\
+`Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.`\
+https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html
+
+**From the Front Page: The United States Enters World War II on Dec. 8, 1941**\
+`President Franklin D. Roosevelt signed Congress’s resolution declaring war on Japan, a day after Japanese forces attacked Pearl Harbor.`\
+https://www.nytimes.com/2026/12/08/learning/from-the-front-page-the-united-states-enters-world-war-ii-on-dec-8-1941.html
+
+**How A.I. Is Transforming Schools in China**\
+`Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.`\
+https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html
+
 **ICE Seeks Custody of Man Arrested in Minnesota Police Chief’s Death**\
 `Federal officials say the man is from Mexico and in the United States illegally. He is being held in jail while local prosecutors weigh possible charges.`\
 https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspect.html
@@ -169,30 +193,6 @@ https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine
 **T. Cullen Davis, Among Richest Men Ever Tried for Murder in U.S., Has Died**\
 `Witnesses said the oil tycoon was the armed intruder at the mansion of his ex-wife the night his 12-year-old stepdaughter was found dead. He has died at 93.`\
 https://www.nytimes.com/2026/12/07/us/t-cullen-davis-dead.html
-
-**What Does a Sinking Disco Ball at Miami Art Week Mean?**\
-`Amid luxury pop-ups and V.I.P. parties, one of the most-selfied installations at the event featured 7,000 mirrors and an open-air dance floor.`\
-https://www.nytimes.com/2026/12/07/style/disco-ball-miami-art-basel.html
-
-**How One Man Uses Claude as His Secret Dating Coach**\
-`How good are large language models at giving dating advice? Kashmir Hill, a New York Times tech reporter, recently spent months following a man who used A.I. in novel ways to help him find love.`\
-https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html
-
-**Read the Full Transcript**\
-`House lawmakers have released a transcript of testimony by Nvidia’s top lawyer, Tim Teter, at a closed-door hearing that aimed to reveal the inner workings of the chipmaker under scrutiny over threats to national security.`\
-https://www.nytimes.com/interactive/2026/12/07/technology/teter-transcript.html
-
-**Torture Ruling in Sept. 11 Case Is Overturned**\
-`A military appeals court decision reversed a lower court and found that Ammar al-Baluchi voluntarily confessed to his role in the attacks, reinstating critical government evidence.`\
-https://www.nytimes.com/2026/12/07/us/politics/sept-11-torture-ruling-overturned.html
-
-**Woman Escapes Prison by Swapping Clothes With Her Teen Daughter**\
-`Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility.`\
-https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html
-
-**NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images**\
-`Colorful cosmic clouds, bright stars and distant galaxies are just a few of the telescope’s initial sights.`\
-https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
