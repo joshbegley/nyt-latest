@@ -1,3 +1,7 @@
+**Tom Cruise on ‘Digger’**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger,” in which he gives a speech that Morris calls “the wildest 11 minutes of Cruise’s acting life.”`\
+https://www.nytimes.com/video/magazine/100000011330249/tom-cruise-on-digger.html
+
 **Why Jensen Huang Isn’t Our National Champion**\
 `The former F.T.C. chair Lina Khan on the Nvidia C.E.O., socialism versus capitalism and the state of private equity.`\
 https://www.nytimes.com/2026/12/08/podcasts/why-jensen-huang-isnt-our-national-champion.html
