@@ -1,3 +1,7 @@
+**Executives at Nvidia Customer Were in Contact With China’s Spy Agency**\
+`U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.`\
+https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
+
 **New Musical ‘The Heart’ Will Transplant to Broadway**\
 `“The Heart,” a new musical that wraps up a well-received Off Broadway run this week, will transfer to Broadway in March.`\
 https://www.nytimes.com/2026/12/08/theater/heart-musical-transplant-broadway.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/08/theater/the-conversation-review-joshua-henry.
 **Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue**\
 `The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.`\
 https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html
-
-**Solar Savings May Vanish for Many Californians Amid New Tax Hit**\
-`A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.`\
-https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html
 

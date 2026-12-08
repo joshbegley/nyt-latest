@@ -1,3 +1,11 @@
+**New Musical ‘The Heart’ Will Transplant to Broadway**\
+`“The Heart,” a new musical that wraps up a well-received Off Broadway run this week, will transfer to Broadway in March.`\
+https://www.nytimes.com/2026/12/08/theater/heart-musical-transplant-broadway.html
+
+**Melania Trump Goes for Gold at the Kennedy Center Honors**\
+`The first lady wore an unexpected shade to the Kennedy Center Honors.`\
+https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html
+
 **Disease Experts Approve National Criteria for Measles Deaths**\
 `The influential group of epidemiologists called on the C.D.C. to adopt the definition and adjust its tally of fatalities from the disease.`\
 https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html

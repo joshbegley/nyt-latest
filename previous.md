@@ -1,3 +1,11 @@
+**New Musical ‘The Heart’ Will Transplant to Broadway**\
+`“The Heart,” a new musical that wraps up a well-received Off Broadway run this week, will transfer to Broadway in March.`\
+https://www.nytimes.com/2026/12/08/theater/heart-musical-transplant-broadway.html
+
+**Melania Trump Goes for Gold at the Kennedy Center Honors**\
+`The first lady wore an unexpected shade to the Kennedy Center Honors.`\
+https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html
+
 **Disease Experts Approve National Criteria for Measles Deaths**\
 `The influential group of epidemiologists called on the C.D.C. to adopt the definition and adjust its tally of fatalities from the disease.`\
 https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-
 **Solar Savings May Vanish for Many Californians Amid New Tax Hit**\
 `A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.`\
 https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html
-
-**Can A.I. Revolutionize Public Health?**\
-`Tuberculosis, which kills more people worldwide than any other infectious disease, is fully preventable, treatable and curable — but it’s hard to diagnose. Stephanie Nolen, our global health reporter, visits Nigeria to see how A.I. tools could help health workers screen more people.`\
-https://www.nytimes.com/video/us/100000011299810/can-ai-revolutionize-public-health.html
-
-**Why China’s Electric Cars Are So Popular in Europe**\
-`Italy tells the story: Fiat is 127 years old, but Leapmotor’s tiny T03, which arrived about 27 months ago, has quickly become the country’s best-selling electric vehicle.`\
-https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html
 
