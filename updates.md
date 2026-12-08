@@ -1,3 +1,7 @@
+**AOC Announced a 2028 Senate Run. How Have NY Democrats Responded?**\
+`The New York progressive wasted little time in announcing her big 2028 decision.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html
+
 **Samuel Braslow, Who Investigated the World and Then His Own Cancer, Dies at 33**\
 `An award-winning reporter and photojournalist, he pursued answers about his cancer while planning a wedding with the woman he loved.`\
 https://www.nytimes.com/2026/12/08/us/samuel-braslow-dead.html
