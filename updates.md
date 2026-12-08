@@ -1,3 +1,19 @@
+**Far-Right Party Takes Power in a German State, a First Since World War II**\
+`The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.`\
+https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html
+
+**Hundreds of Years Ago, a German Writer Predicted Our A.I. Dilemmas**\
+`In the 19th century, the writer E.T.A. Hoffmann prophesied that artificial beings would someday infiltrate the most human of experiences. He was right.`\
+https://www.nytimes.com/2026/12/08/special-series/artificial-intelligence-nelio-biedermann.html
+
+**New Images of Attack Satellite Highlight China’s Rapid Space Advances**\
+`China used the satellite to intercept a ballistic missile as Beijing catches up with the United States.`\
+https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html
+
+**Executives at Megaspeed, an Nvidia Customer, Were in Contact With China’s Spy Agency**\
+`U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.`\
+https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
+
 **House of Singer James Taylor Destroyed by Fire in Massachusetts**\
 `The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.`\
 https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html

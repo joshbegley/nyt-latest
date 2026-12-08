@@ -1,8 +1,20 @@
+**Far-Right Party Takes Power in a German State, a First Since World War II**\
+`The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.`\
+https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html
+
+**Hundreds of Years Ago, a German Writer Predicted Our A.I. Dilemmas**\
+`In the 19th century, the writer E.T.A. Hoffmann prophesied that artificial beings would someday infiltrate the most human of experiences. He was right.`\
+https://www.nytimes.com/2026/12/08/special-series/artificial-intelligence-nelio-biedermann.html
+
+**New Images of Attack Satellite Highlight China’s Rapid Space Advances**\
+`China used the satellite to intercept a ballistic missile as Beijing catches up with the United States.`\
+https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html
+
 **House of Singer James Taylor Destroyed by Fire in Massachusetts**\
 `The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.`\
 https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html
 
-**Executives at Nvidia Customer Were in Contact With China’s Spy Agency**\
+**Executives at Megaspeed, an Nvidia Customer, Were in Contact With China’s Spy Agency**\
 `U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.`\
 https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
 
@@ -169,20 +181,4 @@ https://www.nytimes.com/2026/12/08/realestate/halle-berrys-longtime-home-sells-f
 **Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?**\
 `The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html
-
-**How Big Tech Can Thrive Under Regulations**\
-`Better regulation will force tech companies to give consumers better choices.`\
-https://www.nytimes.com/2026/12/08/opinion/big-tech-regulations-apple.html
-
-**Book Review: ‘The Adventures of Cliff Booth,’ by Quentin Tarantino**\
-`The filmmaker’s new novel returns to the brash characters and pulpy settings of “Once Upon a Time … in Hollywood.”`\
-https://www.nytimes.com/2026/12/08/books/review/adventures-of-cliff-booth-quentin-tarantino.html
-
-**Have You Considered a Gardening Coach?**\
-`Ari Shapiro, the former NPR host, has been working with a garden coach for the past six years. It isn’t just his vegetables that have flourished.`\
-https://www.nytimes.com/2026/12/08/realestate/garden-coaching-ari-shapiro.html
-
-**‘The Conversation’ Review: Joshua Henry Pulls You In**\
-`The Tony Award winner stars opposite Julia Harriman, with whom he created this new soul-pop-R&B musical, an intimate two-hander directed by Kenny Leon.`\
-https://www.nytimes.com/2026/12/08/theater/the-conversation-review-joshua-henry.html
 
