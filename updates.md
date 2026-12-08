@@ -1,3 +1,11 @@
+**The A.I. Emergency Is Here: Break Glass Now**\
+`Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.`\
+https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html
+
+**Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s**\
+`The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments on menus for workplace retirement plans.`\
+https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html
+
 **Ocasio-Cortez Says She Will Run for Senate, Not President**\
 `Also, executives at a Nvidia customer were in contact with China’s spy agency. Here’s the latest at the end of Tuesday.`\
 https://www.nytimes.com/2026/12/08/briefing/ocasio-cortez-senate-bid.html

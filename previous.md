@@ -1,3 +1,11 @@
+**The A.I. Emergency Is Here: Break Glass Now**\
+`Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.`\
+https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html
+
+**Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s**\
+`The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments on menus for workplace retirement plans.`\
+https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html
+
 **Ocasio-Cortez Says She Will Run for Senate, Not President**\
 `Also, executives at a Nvidia customer were in contact with China’s spy agency. Here’s the latest at the end of Tuesday.`\
 https://www.nytimes.com/2026/12/08/briefing/ocasio-cortez-senate-bid.html
@@ -177,14 +185,6 @@ https://www.nytimes.com/2026/12/08/opinion/electoral-college.html
 **Book Review: ‘The Complete Stories,’ by Ingeborg Bachmann**\
 `A new book collects the short fiction of the postwar Austrian writer Ingeborg Bachmann.`\
 https://www.nytimes.com/2026/12/08/books/review/ingeborg-bachmann-complete-stories.html
-
-**What Alexandria Ocasio-Cortez’s Senate Run Means for 2028**\
-`In this episode of “The Call,” Michael Barbaro calls The Times political correspondent Shane Goldmacher to unpack what Representative Alexandra Ocasio Cortez’s decision to run for Senate means for Democrats and the 2028 presidential race.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011332333/what-alexandria-ocasio-cortezs-senate-run-means-for-2028.html
-
-**U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China**\
-`An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
-https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
