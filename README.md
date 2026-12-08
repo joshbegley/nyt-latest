@@ -1,3 +1,7 @@
+**AOC’s Senate Run Could Set Up Pricey New York Democratic Primary**\
+`Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats — or Republicans — go all-out to challenge her?`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html
+
 **Incoming Democrats Flex Their Muscle in Congress, Demanding Changes**\
 `Even before they have been sworn in, newly elected House and Senate Democrats are working to put their stamp on an institution that has long been dominated by seniority.`\
 https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html
@@ -161,8 +165,4 @@ https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.ht
 **Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
 https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
-
-**What Did Jensen Huang Know, and When?**\
-`Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.`\
-https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html
 
