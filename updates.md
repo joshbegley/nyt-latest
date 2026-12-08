@@ -1,3 +1,7 @@
+**Powering SpaceXSI’s Data Center Generates Surge in Air Pollution, Satellite Reveals**\
+`The SpaceXSI data center in Tennessee may be the largest in the U.S. by power capacity. Researchers tracked emissions from the turbines used to power it.`\
+https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html
+
 **AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media**\
 `The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.`\
 https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html

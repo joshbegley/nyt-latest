@@ -1,3 +1,11 @@
+**Watch This NASA Astronaut Spin a Dreidel in Zero Gravity**\
+`The astronaut Jessica U. Meir commemorated Hanukkah aboard the International Space Station. In the vacuum of space, the top could spin forever.`\
+https://www.nytimes.com/2026/12/08/science/nasa-astronaut-dreidel-zero-gravity-hannukah.html
+
+**A.I. Encryption Alarm Bells**\
+`It hasn’t broken the internet yet, but artificial intelligence is finding new ways to crack the math that keeps your data safe.`\
+https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html
+
 **Kenyan High Court Voids Health Deal With U.S.**\
 `The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.`\
 https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html
@@ -181,10 +189,6 @@ https://www.nytimes.com/2026/12/08/well/mind/family-holiday-gatherings-dynamics.
 **K-Pop Group NewJeans to Return as a Duo After Feud With Label**\
 `The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.`\
 https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html
-
-**Is the White House Misusing TikTok Settlement Money?**\
-`The Trump administration has used TikTok settlement money to fund President Trump’s D.C. construction projects. The New York Times investigative reporter David Fahrenthold joins “The Daily” to explain how using the money this way fails to address harms to settlement victims and bypasses congressional oversight.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011332265/is-the-white-house-misusing-tiktok-settlement-money.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
