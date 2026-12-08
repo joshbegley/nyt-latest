@@ -1,3 +1,7 @@
+**Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany**\
+`Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.`\
+https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
+
 **Live Updates: Far-Right Party Loses First Vote to Run Part of Germany**\
 `Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.`\
 https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
