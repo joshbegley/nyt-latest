@@ -194,7 +194,7 @@ https://www.nytimes.com/2026/12/08/travel/sophie-nelisse-yellowjackets-heated-ri
 `Two decades after the film’s release, Cameron Diaz, Kate Winslet, Jude Law and Meyers reflected on their favorite moments.`\
 https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html
 
-**Live Updates: Far-Right Party Could Run Part of Germany for 1st Time Since 1945**\
-`Lawmakers voted for a second time on Tuesday after mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party.`\
+**Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945**\
+`The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.`\
 https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
 
