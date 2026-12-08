@@ -1,3 +1,11 @@
+**In 1986, Frank Miller, Alan Moore and Art Spiegelman Changed Comics Forever**\
+`Works by Frank Miller, Alan Moore, Art Spiegelman and more made the year a breakthrough for American comic books, both artistically and commercially.`\
+https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html
+
+**House of Singer James Taylor Destroyed by Fire in Massachusetts**\
+`The Berkshires home was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.`\
+https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html
+
 **Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
 https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
