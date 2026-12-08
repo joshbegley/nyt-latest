@@ -1,3 +1,11 @@
+**Why Even College-Educated Workers Are Falling Behind**\
+`An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force.`\
+https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html
+
+**Michael Jackson’s ‘Thriller’ Jacket Sells for More Than $13 Million**\
+`An auction in Abu Dhabi also included his famous sequined glove, as Jackson’s supporters look past a legacy that includes allegations of sexually abusing children.`\
+https://www.nytimes.com/2026/12/07/us/michael-jackson-thriller-jacket.html
+
 **Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.**\
 `President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.`\
 https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang
 **The Year’s Best Actors as You’ve Never Seen Them Before**\
 `Tom Cruise, Amanda Seyfried, Inde Navarrette and more on what it takes to transform into someone else.`\
 https://www.nytimes.com/interactive/2026/12/07/magazine/actors-characters-process-tom-cruise-emily-blunt.html
-
-**The Best Movie Performances of 2026: Amanda Seyfried, Inde Navarrette and More**\
-`Our critic Wesley Morris nominates this year’s actors for special awards of his own.`\
-https://www.nytimes.com/interactive/2026/12/07/magazine/best-performances-2026-movies.html
-
-**A New Israeli Government?**\
-`Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.`\
-https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html
 
