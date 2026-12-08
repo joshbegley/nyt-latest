@@ -1,3 +1,7 @@
+**John Fraser Returns to the West Village With Ondine**\
+`Maison Fabrice adds more bistro fare for Midtown, a new vodka option in Greenwich Village and more restaurant news.`\
+https://www.nytimes.com/2026/12/08/dining/nyc-restaurant-news.html
+
 **New York Democrats Start Clearing the Field for Ocasio-Cortez**\
 `The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her candidacy.`\
 https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html

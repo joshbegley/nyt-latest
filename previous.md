@@ -1,3 +1,7 @@
+**John Fraser Returns to the West Village With Ondine**\
+`Maison Fabrice adds more bistro fare for Midtown, a new vodka option in Greenwich Village and more restaurant news.`\
+https://www.nytimes.com/2026/12/08/dining/nyc-restaurant-news.html
+
 **AOC’s Senate Run Could Set Up Pricey New York Democratic Primary**\
 `Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats — or Republicans — go all-out to challenge her?`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html
@@ -165,8 +169,4 @@ https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government
 **U.S. Trade Deficit Spikes in October, Defying Trump’s Goals**\
 `The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom`\
 https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html
-
-**Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
-`The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
-https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 
