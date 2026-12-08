@@ -95,7 +95,7 @@ https://www.nytimes.com/2026/12/08/realestate/squeezing-work-and-life-into-a-sou
 https://www.nytimes.com/2026/12/08/nyregion/transit-museum-codrington-nyc.html
 
 **The Great Capitulation Is Over. The Great Forgetting Has Begun.**\
-`A short memory can be a great convenience.`\
+`A short memory can be surprisingly convenient.`\
 https://www.nytimes.com/2026/12/08/opinion/trump-elites-accountability.html
 
 **What’s Exciting Millions of Grand Theft Auto VI Players? Chores.**\
