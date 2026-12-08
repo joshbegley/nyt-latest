@@ -1,3 +1,7 @@
+**Disease Experts Approve National Criteria for Measles Deaths**\
+`The influential group of epidemiologists called on the C.D.C. to adopt the definition and adjust its tally of fatalities from the disease.`\
+https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html
+
 **Live Updates: Supreme Court to Consider Arizona’s Voting Law**\
 `Challengers to the state’s law say its voter I.D. rules and ability to purge its voter rolls in the weeks before an election violate federal law.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
