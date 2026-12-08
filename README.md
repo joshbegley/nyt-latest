@@ -1,3 +1,7 @@
+**Incoming Democrats Flex Their Muscle in Congress, Demanding Changes**\
+`Even before they have been sworn in, newly elected House and Senate Democrats are working to put their stamp on an institution that has long been dominated by seniority.`\
+https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html
+
 **What Does the Future Hold? 6 Experts Offer Predictions.**\
 `What will we eat? How will we study? What will we wear? Here’s what might be in store for all of us.`\
 https://www.nytimes.com/2026/12/08/special-series/future-experts-microbiome-dating-ai-fashion.html
@@ -59,7 +63,7 @@ https://www.nytimes.com/2026/12/08/books/review/ingeborg-bachmann-complete-stori
 https://www.nytimes.com/video/podcasts/the-daily/100000011332333/what-alexandria-ocasio-cortezs-senate-run-means-for-2028.html
 
 **U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China**\
-`Federal prosecutors singled out Megaspeed in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
+`An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
 https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
 
 **Ocasio-Cortez Announces Run for Senate in 2028**\
@@ -161,8 +165,4 @@ https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 **What Did Jensen Huang Know, and When?**\
 `Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.`\
 https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html
-
-**Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party**\
-`Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.`\
-https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html
 
