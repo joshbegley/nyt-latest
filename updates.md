@@ -1,3 +1,11 @@
+**Know How Trump Is Funding His Washington Projects? We Want to Hear From You.**\
+`The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough.`\
+https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html
+
+**Biden’s Search for a Presidential Library Site May Be Nearing a Conclusion**\
+`Biden’s library foundation has settled on a public library in Delaware as a site after struggling to raise the money needed for a traditional presidential library.`\
+https://www.nytimes.com/2026/12/07/us/politics/biden-presidential-library-wilmington.html
+
 **Watch a Chinese Spacecraft Scoop Up Bits of an Asteroid**\
 `China is now the third country after Japan and the United States to boop a space rock and pick up pristine pieces to send to Earth.`\
 https://www.nytimes.com/2026/12/07/science/china-asteroid-sample-tianwen.html
