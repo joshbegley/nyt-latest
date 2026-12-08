@@ -1,3 +1,19 @@
+**How This Coat Transformed John Turturro into a Pickpocket**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was John Turturro for his role in “The Only Living Pickpocket in New York.” Turturro plays the film’s titular thief, who wears a salt and pepper cashmere coat that acts as his accomplice — and an extension of his state of mind.`\
+https://www.nytimes.com/video/magazine/100000011330323/how-this-coat-transformed-john-turturro-into-a-pickpocket.html
+
+**Trump Celebrates Kennedy Center Honors at Capital One Arena**\
+`After a federal judge ruled to allow the Kennedy Center for the Performing Arts to close for two years for renovation, the center marked its annual Honors ceremony offsite for the first time.`\
+https://www.nytimes.com/video/us/100000011332433/trump-kennedy-center-honors.html
+
+**Songs From the Best Boxed Sets and Reissues of 2026**\
+`Hear unearthed recordings from Bob Dylan, the Talking Heads, Ma Rainey and more.`\
+https://www.nytimes.com/2026/12/08/arts/music/amplifier-newsletter-best-boxed-sets.html
+
+**NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef**\
+`The Police Department announced that it had assigned an additional 100 officers to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
+https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html
+
 **One Family’s Story, Reported 2,000 Miles Apart**\
 `A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.`\
 https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html
