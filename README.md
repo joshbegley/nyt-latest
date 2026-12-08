@@ -7,7 +7,7 @@ https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspec
 https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html
 
 **Australian Arrested on Suspicion of Collecting Information for China**\
-`The police said the 40-year-old man assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.`\
+`The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.`\
 https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html
 
 **Navy Reports 14 Suicides and 124 Attempts on Carriers This Year**\
