@@ -186,7 +186,3 @@ https://www.nytimes.com/video/us/100000011299810/can-ai-revolutionize-public-hea
 `Italy tells the story: Fiat is 127 years old, but Leapmotor’s tiny T03, which arrived about 27 months ago, has quickly become the country’s best-selling electric vehicle.`\
 https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html
 
-**The Best Children’s Books of 2026**\
-`Here are the year’s most notable picture and middle grade books, selected by our children’s books editor.`\
-https://www.nytimes.com/2026/12/08/books/review/best-childrens-books-2026.html
-
