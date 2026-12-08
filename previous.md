@@ -1,3 +1,19 @@
+**Falling Behind**\
+`The promise of a good life has waned for some college graduates.`\
+https://www.nytimes.com/2026/12/08/briefing/falling-behind.html
+
+**Democrats Handed Trump a Gift**\
+`If the Democratic Party hadn’t gone overboard, the Trump presidential campaigns would have been pathetic empty shells.`\
+https://www.nytimes.com/2026/12/08/opinion/trump-election-reelection-democrats.html
+
+**Use This Soup Template for All Your C.S.A. Goodies**\
+`Roast your winter squash (or parsnip or turnip or rutabaga) to caramelize it before blitzing it with canned tomatoes and sautéed garlic.`\
+https://www.nytimes.com/2026/12/08/dining/use-this-soup-template-for-all-your-csa-goodies.html
+
+**How to Handle Holiday Drama**\
+`Experts offer advice on how to handle the guilt trips, intrusive questions and perfectionism that threaten to derail the most wonderful time of the year.`\
+https://www.nytimes.com/2026/12/08/well/mind/holiday-family-dynamics.html
+
 **K-Pop Group NewJeans to Return as a Duo After Feud With Label**\
 `The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.`\
 https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html
@@ -153,24 +169,4 @@ https://www.nytimes.com/2026/12/08/pageoneplus/corrections-dec-8-2026.html
 **Supreme Court to Hear Challenge to Arizona Voter Registration Laws**\
 `The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.`\
 https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html
-
-**Squeezing Work and Life Into a South Street Seaport Storefront**\
-`Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.`\
-https://www.nytimes.com/2026/12/08/realestate/squeezing-work-and-life-into-a-south-street-seaport-storefront.html
-
-**A Museum Chief Makes a Switch From Black History to Transit History**\
-`Raymond Codrington, who heads the Weeksville Heritage Center in Brooklyn, will be the new director of the New York Transit Museum.`\
-https://www.nytimes.com/2026/12/08/nyregion/transit-museum-codrington-nyc.html
-
-**The Great Capitulation Is Over. The Great Forgetting Has Begun.**\
-`A short memory can be surprisingly convenient.`\
-https://www.nytimes.com/2026/12/08/opinion/trump-elites-accountability.html
-
-**What’s Exciting Millions of Grand Theft Auto VI Players? Chores.**\
-`In a game famed for its crimes, players are choosing the mundane.`\
-https://www.nytimes.com/2026/12/08/opinion/grand-theft-auto-chores.html
-
-**When Does a Social Media Stunt Go Too Far?**\
-`Online creators are pushing the limits to earn clicks and win followers. Where is the line between providing entertainment and harming oneself or others?`\
-https://www.nytimes.com/2026/12/08/learning/when-does-a-social-media-stunt-go-too-far.html
 

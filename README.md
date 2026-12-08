@@ -24,7 +24,7 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011332265/is-the-white-ho
 
 **Author James Patterson Donates $50 Million to Manhattan University**\
 `The donation, which will go toward a new nursing school and other programs, is the largest in the university’s history.`\
-https://www.nytimes.com/2026/12/08/nyregion/author-james-patterson-donates-50-million-to-manhattan-university.html
+https://www.nytimes.com/2026/12/08/nyregion/james-patterson-manhattan-university-donation.html
 
 **Far-Right Party Takes Power in a German State, a First Since World War II**\
 `The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.`\

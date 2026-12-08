@@ -1,3 +1,19 @@
+**Falling Behind**\
+`The promise of a good life has waned for some college graduates.`\
+https://www.nytimes.com/2026/12/08/briefing/falling-behind.html
+
+**Democrats Handed Trump a Gift**\
+`If the Democratic Party hadn’t gone overboard, the Trump presidential campaigns would have been pathetic empty shells.`\
+https://www.nytimes.com/2026/12/08/opinion/trump-election-reelection-democrats.html
+
+**Use This Soup Template for All Your C.S.A. Goodies**\
+`Roast your winter squash (or parsnip or turnip or rutabaga) to caramelize it before blitzing it with canned tomatoes and sautéed garlic.`\
+https://www.nytimes.com/2026/12/08/dining/use-this-soup-template-for-all-your-csa-goodies.html
+
+**How to Handle Holiday Drama**\
+`Experts offer advice on how to handle the guilt trips, intrusive questions and perfectionism that threaten to derail the most wonderful time of the year.`\
+https://www.nytimes.com/2026/12/08/well/mind/holiday-family-dynamics.html
+
 **K-Pop Group NewJeans to Return as a Duo After Feud With Label**\
 `The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.`\
 https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html
