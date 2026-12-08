@@ -1,3 +1,7 @@
+**Meta Ends Confidentiality Agreements for Data Center Projects**\
+`Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.`\
+https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html
+
 **U.S. Plans to Oust Canadian Military From Key American-Led Exercises**\
 `Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.`\
 https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html

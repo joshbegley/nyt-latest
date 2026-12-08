@@ -1,3 +1,7 @@
+**Meta Ends Confidentiality Agreements for Data Center Projects**\
+`Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.`\
+https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html
+
 **U.S. Plans to Oust Canadian Military From Key American-Led Exercises**\
 `Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.`\
 https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html
 **Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision**\
 `The deal, which comes after months of negotiations, would stiffen location-broadcasting requirements for pilots, including the military, to address last year’s accident.`\
 https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html
-
-**Chris Murphy Says in Video He’s Recovering From Stroke**\
-`The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.`\
-https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html
 
