@@ -1,3 +1,7 @@
+**Tom Cruise on ‘Digger’**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger,” in which he gives a speech that Morris calls “the wildest 11 minutes of Cruise’s acting life.”`\
+https://www.nytimes.com/video/magazine/100000011330249/tom-cruise-on-digger.html
+
 **Why Jensen Huang Isn’t Our National Champion**\
 `The former F.T.C. chair Lina Khan on the Nvidia C.E.O., socialism versus capitalism and the state of private equity.`\
 https://www.nytimes.com/2026/12/08/podcasts/why-jensen-huang-isnt-our-national-champion.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/08/crosswords/spelling-bee-forum.html
 **Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany**\
 `Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.`\
 https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
-
-**Teenagers Charged With Murder in Subway Killing**\
-`Two teenage boys, ages 17 and 13, were charged with second-degree murder in the killing of Liang Jiecai in New York City.`\
-https://www.nytimes.com/video/us/100000011331612/jacky-cai-liang-nyc-subway-attack-murder-charge.html
 
