@@ -1,3 +1,11 @@
+**How This Coat Transformed John Turturro into a Pickpocket**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was John Turturro for his role in “The Only Living Pickpocket in New York.” Turturro plays the film’s titular thief, who wears a salt and pepper cashmere coat that acts as his accomplice — and an extension of his state of mind.`\
+https://www.nytimes.com/video/magazine/100000011330323/how-this-coat-transformed-john-turturro-into-a-pickpocket.html
+
+**Trump Celebrates Kennedy Center Honors at Capital One Arena**\
+`After a federal judge ruled to allow the Kennedy Center for the Performing Arts to close for two years for renovation, the center marked its annual Honors ceremony offsite for the first time.`\
+https://www.nytimes.com/video/us/100000011332433/trump-kennedy-center-honors.html
+
 **Songs From the Best Boxed Sets and Reissues of 2026**\
 `Hear unearthed recordings from Bob Dylan, the Talking Heads, Ma Rainey and more.`\
 https://www.nytimes.com/2026/12/08/arts/music/amplifier-newsletter-best-boxed-sets.html
@@ -26,7 +34,7 @@ https://www.nytimes.com/2026/12/08/special-series/future-experts-microbiome-dati
 `The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her candidacy.`\
 https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html
 
-**NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack**\
+**NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef**\
 `The Police Department announced that it had assigned an additional 100 officers to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
 https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html
 
@@ -161,12 +169,4 @@ https://www.nytimes.com/2026/12/08/us/politics/heres-the-latest.html
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
-
-**Trump’s Latest Kennedy Center Vision? So Many Columns.**\
-`The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.`\
-https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html
-
-**Vance Defends Secret Use of Tiktok Settlement on Trump’s Projects**\
-`Vice President JD Vance defended the Trump administration’s use of more than $300 million of settlement money on President Trump’s beautification projects. David Fahrenthold, a New York Times investigative reporter, joins “The Daily” to tell our host Rachel Abrams why that may be unconstitutional.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011332031/vance-defends-secret-use-of-tiktok-settlement-on-trumps-projects.html
 
