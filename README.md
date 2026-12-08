@@ -1,3 +1,7 @@
+**Charity Lawson’s Wedding Style**\
+`The former Bachelorette and her husband, Dotun Olubeko, wore three looks for their wedding in Cabo, including classic ivory ensembles and vibrant Nigerian attire.`\
+https://www.nytimes.com/interactive/2026/12/08/style/charity-lawson-wedding-dotun-olubeko.html
+
 **Watch This NASA Astronaut Spin a Dreidel in Zero Gravity**\
 `The astronaut Jessica U. Meir commemorated Hanukkah aboard the International Space Station. In the vacuum of space, the top could spin forever.`\
 https://www.nytimes.com/2026/12/08/science/nasa-astronaut-dreidel-zero-gravity-hannukah.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/dining/use-this-soup-template-for-all-your-cs
 **7 Family Dynamics That Can Ruin a Holiday (and How to Avoid Them)**\
 `Experts offer advice on how to handle the guilt trips, intrusive questions and perfectionism that threaten to derail the most wonderful time of the year.`\
 https://www.nytimes.com/2026/12/08/well/mind/family-holiday-gatherings-dynamics.html
-
-**K-Pop Group NewJeans to Return as a Duo After Feud With Label**\
-`The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.`\
-https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
