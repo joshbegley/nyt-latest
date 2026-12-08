@@ -1,3 +1,7 @@
+**Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
+`The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
+https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
+
 **Why Julianne Moore Was the Best Bad Actor This Year**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Julianne Moore for her role in “The Debut.” Moore plays Mona, a discounted, dissatisfied woman cast in a community theater musical that the show’s director doesn’t want her in. Moore has to find a way to “achieve the impossible.”`\
 https://www.nytimes.com/video/magazine/100000011330239/why-julianne-moore-was-the-best-bad-actor-this-year.html
