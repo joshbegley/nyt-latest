@@ -1,3 +1,11 @@
+**Republicans With 2028 Aspirations Splinter Over Nvidia Scandal**\
+`The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.`\
+https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html
+
+**What to Know About Alexandria Ocasio-Cortez**\
+`Representative Alexandria Ocasio-Cortez says she will run for the U.S. Senate. She has become a prominent progressive leader since joining Congress in 2019.`\
+https://www.nytimes.com/2026/12/08/nyregion/aoc-senate-run-policies.html
+
 **Charity Lawson’s Wedding Style**\
 `The former Bachelorette and her husband, Dotun Olubeko, wore three looks for their wedding in Cabo, including classic ivory ensembles and vibrant Nigerian attire.`\
 https://www.nytimes.com/interactive/2026/12/08/style/charity-lawson-wedding-dotun-olubeko.html
@@ -185,10 +193,6 @@ https://www.nytimes.com/2026/12/08/opinion/trump-election-reelection-democrats.h
 **Use This Soup Template for All Your C.S.A. Goodies**\
 `Roast your winter squash (or parsnip or turnip or rutabaga) to caramelize it before blitzing it with canned tomatoes and sautéed garlic.`\
 https://www.nytimes.com/2026/12/08/dining/use-this-soup-template-for-all-your-csa-goodies.html
-
-**7 Family Dynamics That Can Ruin a Holiday (and How to Avoid Them)**\
-`Experts offer advice on how to handle the guilt trips, intrusive questions and perfectionism that threaten to derail the most wonderful time of the year.`\
-https://www.nytimes.com/2026/12/08/well/mind/family-holiday-gatherings-dynamics.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\

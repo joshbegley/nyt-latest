@@ -186,15 +186,11 @@ https://www.nytimes.com/video/world/europe/100000011331888/germany-election-afd-
 `The promise of a good life has waned for some college graduates.`\
 https://www.nytimes.com/2026/12/08/briefing/falling-behind.html
 
-**Democrats Handed Trump a Gift**\
-`If the Democratic Party hadn’t gone overboard, the Trump presidential campaigns would have been pathetic empty shells.`\
-https://www.nytimes.com/2026/12/08/opinion/trump-election-reelection-democrats.html
-
-**Use This Soup Template for All Your C.S.A. Goodies**\
-`Roast your winter squash (or parsnip or turnip or rutabaga) to caramelize it before blitzing it with canned tomatoes and sautéed garlic.`\
-https://www.nytimes.com/2026/12/08/dining/use-this-soup-template-for-all-your-csa-goodies.html
-
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
+
+**Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
+`The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
+https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 
