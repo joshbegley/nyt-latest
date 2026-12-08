@@ -1,3 +1,11 @@
+**The West Is Rushing to Normalize the New Syria. At What Cost?**\
+`While the West moves to normalize ties with Syria, the lawlessness that was excused in the chaos of the fall of Assad has settled into the country’s new reality.`\
+https://www.nytimes.com/2026/12/08/opinion/syria-assads-west-normalize.html
+
+**Jeanne Pruett, Grand Ole Opry Country Singer Behind ‘Satin Sheets,’ Dies at 91**\
+`Ms. Pruett was also an accomplished songwriter and a member of the Grand Ole Opry for more than five decades.`\
+https://www.nytimes.com/2026/12/08/arts/jeanne-pruett-dead.html
+
 **Jeanne Pruett, Grand Ole Opry Star Behind ‘Satin Sheets,’ Dies at 91**\
 `Ms. Pruett was also an accomplished songwriter and a member of the Grand Ole Opry for more than five decades.`\
 https://www.nytimes.com/2026/12/08/arts/jeanne-pruett-dead.html

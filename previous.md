@@ -1,4 +1,8 @@
-**Jeanne Pruett, Grand Ole Opry Star Behind ‘Satin Sheets,’ Dies at 91**\
+**The West Is Rushing to Normalize the New Syria. At What Cost?**\
+`While the West moves to normalize ties with Syria, the lawlessness that was excused in the chaos of the fall of Assad has settled into the country’s new reality.`\
+https://www.nytimes.com/2026/12/08/opinion/syria-assads-west-normalize.html
+
+**Jeanne Pruett, Grand Ole Opry Country Singer Behind ‘Satin Sheets,’ Dies at 91**\
 `Ms. Pruett was also an accomplished songwriter and a member of the Grand Ole Opry for more than five decades.`\
 https://www.nytimes.com/2026/12/08/arts/jeanne-pruett-dead.html
 
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/dining/100000011330299/smashed-chicken-meatballs-w
 **Haley Stevens, Democratic Outcast, Plans to Meet With Trump**\
 `The Michigan representative, who angered her party with a late endorsement of the Republican in her state’s Senate race, said she expected to visit the president this week at the White House.`\
 https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html
-
-**Trump Threatens to Halt Ukraine Aid if Government Shuts Down**\
-`President Trump issued his threat on social media just days before funding is set to expire.`\
-https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
