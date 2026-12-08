@@ -1,3 +1,11 @@
+**Two Deadly Train Attacks, Two Different Responses From Beijing**\
+`Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.`\
+https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html
+
+**Live Updates: Far-Right Party Makes 2nd Bid to Run Part of Germany**\
+`Lawmakers were set to vote again on Tuesday after mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party.`\
+https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
+
 **The Secret Money Behind Trump’s D.C. Makeover**\
 `Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.`\
 https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html
