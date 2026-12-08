@@ -1,3 +1,7 @@
+**The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.**\
+`St. John’s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.`\
+https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html
+
 **Australian Arrested on Suspicion of Collecting Information for China**\
 `The police said the 40-year-old man assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.`\
 https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.htm
 **Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades**\
 `After garnering attention last week with what he called “Operation Meat Stick,” the Canadian pilot decided to disappear for a while. He might be planning a new stunt.`\
 https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html
-
-**How Chuck Schumer Turned Weekend News Conferences Into His Political Brand**\
-`Senator Chuck Schumer of New York turned weekend news conferences into part of his political brand, targeting a broad range of hyperlocal issues and consumer complaints.`\
-https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-policies.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\

@@ -1,3 +1,7 @@
+**The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.**\
+`St. John’s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.`\
+https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html
+
 **Australian Arrested on Suspicion of Collecting Information for China**\
 `The police said the 40-year-old man assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.`\
 https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html
