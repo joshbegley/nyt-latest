@@ -1,3 +1,7 @@
+**What Does the Future Hold? 6 Experts Offer Predictions.**\
+`What will we eat? How will we study? What will we wear? Here’s what might be in store for all of us.`\
+https://www.nytimes.com/2026/12/08/special-series/future-experts-microbiome-dating-ai-fashion.html
+
 **NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack**\
 `The Police Department announced that it had assigned an additional 100 troops to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
 https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html
@@ -130,7 +134,7 @@ https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.
 `(No description)`\
 https://www.nytimes.com/2026/12/08/us/politics/heres-the-latest.html
 
-**Live Updates: Supreme Court Tangles Over Arizona Voter ID Law**\
+**Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
 
@@ -161,8 +165,4 @@ https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-tete
 **Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party**\
 `Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html
-
-**Layered Apple Loaf Cake**\
-`This apple cake recipe, adapted from a recipe by the Portuguese chef Joana Barrios in her cookbook “Palato Rico, Palato Pobre” offers big results for just a little effort.`\
-https://www.nytimes.com/video/dining/100000011330272/layered-apple-loaf-cake.html
 

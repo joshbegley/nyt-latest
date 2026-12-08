@@ -1,3 +1,11 @@
+**What Does the Future Hold? 6 Experts Offer Predictions.**\
+`What will we eat? How will we study? What will we wear? Here’s what might be in store for all of us.`\
+https://www.nytimes.com/2026/12/08/special-series/future-experts-microbiome-dating-ai-fashion.html
+
+**Supreme Court Tangles Over Arizona Voter ID Law**\
+`The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
+https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
+
 **NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack**\
 `The Police Department announced that it had assigned an additional 100 troops to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
 https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html
