@@ -1,3 +1,27 @@
+**Quote of the Day: She Was Expected to Die as a Toddler. Now, She’s a Teenager**\
+`Quotation of the Day for Tuesday, December 8, 2026.`\
+https://www.nytimes.com/2026/12/08/pageoneplus/quote-of-the-day-she-was-expected-to-die-as-a-toddler-now-shes-a-teenager.html
+
+**Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?**\
+`A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.`\
+https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html
+
+**The Far Right Could Take Power in a German State Today: What to Know**\
+`Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.`\
+https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html
+
+**The Women Who Built Japan’s Economy Now Struggle to Get By**\
+`Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.`\
+https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html
+
+**From the Front Page: The United States Enters World War II on Dec. 8, 1941**\
+`President Franklin D. Roosevelt signed Congress’s resolution declaring war on Japan, a day after Japanese forces attacked Pearl Harbor.`\
+https://www.nytimes.com/2026/12/08/learning/from-the-front-page-the-united-states-enters-world-war-ii-on-dec-8-1941.html
+
+**How A.I. Is Transforming Schools in China**\
+`Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.`\
+https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html
+
 **Australian Arrested on Suspicion of Collecting Information for China**\
 `The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.`\
 https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html
