@@ -1,3 +1,7 @@
+**House of Singer James Taylor Destroyed by Fire in Massachusetts**\
+`The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.`\
+https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html
+
 **Executives at Nvidia Customer Were in Contact With China’s Spy Agency**\
 `U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.`\
 https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/08/realestate/garden-coaching-ari-shapiro.html
 **‘The Conversation’ Review: Joshua Henry Pulls You In**\
 `The Tony Award winner stars opposite Julia Harriman, with whom he created this new soul-pop-R&B musical, an intimate two-hander directed by Kenny Leon.`\
 https://www.nytimes.com/2026/12/08/theater/the-conversation-review-joshua-henry.html
-
-**Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue**\
-`The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.`\
-https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html
 
