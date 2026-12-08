@@ -1,3 +1,15 @@
+**AOC’s Senate Run Could Set Up Pricey New York Democratic Primary**\
+`Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats — or Republicans — go all-out to challenge her?`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html
+
+**Incoming Democrats Flex Their Muscle in Congress, Demanding Changes**\
+`Even before they have been sworn in, newly elected House and Senate Democrats are working to put their stamp on an institution that has long been dominated by seniority.`\
+https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html
+
+**U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China**\
+`An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
+https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
 **What Does the Future Hold? 6 Experts Offer Predictions.**\
 `What will we eat? How will we study? What will we wear? Here’s what might be in store for all of us.`\
 https://www.nytimes.com/2026/12/08/special-series/future-experts-microbiome-dating-ai-fashion.html
