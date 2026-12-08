@@ -1,3 +1,7 @@
+**Republicans With 2028 Aspirations Splinter Over Nvidia Scandal**\
+`The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.`\
+https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html
+
 **What to Know About Alexandria Ocasio-Cortez**\
 `Representative Alexandria Ocasio-Cortez says she will run for the U.S. Senate. She has become a prominent progressive leader since joining Congress in 2019.`\
 https://www.nytimes.com/2026/12/08/nyregion/aoc-senate-run-policies.html
