@@ -1,3 +1,23 @@
+**Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf**\
+`Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.`\
+https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html
+
+**Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104**\
+`On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.`\
+https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html
+
+**Could A.I. Help Struggling American Farmers?**\
+`As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.`\
+https://www.nytimes.com/2026/12/08/technology/ai-farming.html
+
+**Are A.I. Cameras the Future of Farming?**\
+`Eli Tan, a technology reporter for The New York Times, visited a farm in Washington State to see how artificial intelligence is being used to lower costs and increase efficiency.`\
+https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html
+
+**Votes For and Against the Electoral College**\
+`Readers respond to an Opinion guest essay by Jesse Wegman.`\
+https://www.nytimes.com/2026/12/08/opinion/electoral-college.html
+
 **U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China**\
 `An indictment of an executive who worked on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.`\
 https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
