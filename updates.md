@@ -1,3 +1,11 @@
+**Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died**\
+`His influence spanned comics, films and streaming series. He was 69.`\
+https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html
+
+**Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
+`The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
+https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
+
 **Republicans With 2028 Aspirations Splinter Over Nvidia Scandal**\
 `The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.`\
 https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html
