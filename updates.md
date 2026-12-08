@@ -1,3 +1,7 @@
+**ICE Seeks Custody of Man Arrested in Minnesota Police Chief’s Death**\
+`Federal officials say the man is from Mexico and in the United States illegally. He is being held in jail while local prosecutors weigh possible charges.`\
+https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspect.html
+
 **The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.**\
 `St. John’s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.`\
 https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html
