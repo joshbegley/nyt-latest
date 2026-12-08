@@ -1,3 +1,11 @@
+**NYT Spelling Bee Answers for December 8, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/08/crosswords/spelling-bee-forum.html
+
+**Live Updates: Far-Right Party Could Run Part of Germany for 1st Time Since 1945**\
+`Lawmakers in the eastern state of Saxony-Anhalt are expected to pick a premier from the Alternative for Germany party, or AfD, unless mainstream parties unexpectedly block him.`\
+https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
+
 **Teenagers Charged With Murder in Subway Killing**\
 `Two teenage boys, ages 17 and 13, were charged with second-degree murder in the killing of Liang Jiecai in New York City.`\
 https://www.nytimes.com/video/us/100000011331612/jacky-cai-liang-nyc-subway-attack-murder-charge.html
