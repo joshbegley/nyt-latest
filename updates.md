@@ -1,3 +1,7 @@
+**Tina Brown’s Secret Society**\
+`For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son.`\
+https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html
+
 **The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.**\
 `The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.`\
 https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html
