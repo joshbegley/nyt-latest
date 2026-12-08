@@ -1,3 +1,7 @@
+**Australian Arrested on Suspicion of Collecting Information for China**\
+`The police said the 40-year-old man assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.`\
+https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html
+
 **Navy Reports 14 Suicides and 124 Attempts on Carriers This Year**\
 `The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.`\
 https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html
