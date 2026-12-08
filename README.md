@@ -26,6 +26,10 @@ https://www.nytimes.com/2026/12/08/crosswords/connections-companion-1277.html
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
 https://www.nytimes.com/2026/12/08/crosswords/strands-sidekick-1011.html
 
+**The far right could soon take power in Saxony-Anhalt. This is its plan.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/08/world/europe/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan.html
+
 **Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue**\
 `As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html
 **‘Yellowjackets’ and ‘Heated Rivalry’ Star Sophie Nélisse’s 5 Favorite Places in Montreal**\
 `A rising star in Hollywood, the actress reveals where to find doughnuts, vintage bargains or wintertime solace in her hometown.`\
 https://www.nytimes.com/2026/12/08/travel/sophie-nelisse-yellowjackets-heated-rivalry-montreal.html
-
-**Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945**\
-`The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.`\
-https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
 
