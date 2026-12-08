@@ -1,3 +1,7 @@
+**ICE Seeks Custody of Man Arrested in Minnesota Police Chief’s Death**\
+`Federal officials say the man is from Mexico and in the United States illegally. He is being held in jail while local prosecutors weigh possible charges.`\
+https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspect.html
+
 **The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.**\
 `St. John’s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.`\
 https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belg
 **NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images**\
 `Colorful cosmic clouds, bright stars and distant galaxies are just a few of the telescope’s initial sights.`\
 https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html
-
-**Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades**\
-`After garnering attention last week with what he called “Operation Meat Stick,” the Canadian pilot decided to disappear for a while. He might be planning a new stunt.`\
-https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
