@@ -166,8 +166,8 @@ https://www.nytimes.com/2026/12/08/opinion/grand-theft-auto-chores.html
 `Online creators are pushing the limits to earn clicks and win followers. Where is the line between providing entertainment and harming oneself or others?`\
 https://www.nytimes.com/2026/12/08/learning/when-does-a-social-media-stunt-go-too-far.html
 
-**Kid’s Meals Get an Adult Twist: Burgers, Fries and a Side of Merch**\
-`“Home Alone” socks. “Peanuts” and “Frosty” beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with grown-ups.`\
+**A Grown-Up Gift for Yourself This Season: Kids’ Meals With a Side of Merch**\
+`“Home Alone” socks. “Peanuts” and “Frosty” beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with adults.`\
 https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html
 
 **At Alvin Ailey, a Classic Ballet Has Found Its Modern Weight**\

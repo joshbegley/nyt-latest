@@ -1,4 +1,8 @@
 **Live Updates: Supreme Court Considers Arizona’s Voter Registration Law**\
+`Challengers to the state’s law say its voter ID rules and ability to purge its voter rolls in the weeks before an election violate federal law.`\
+https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
+
+**Live Updates: Supreme Court Considers Arizona’s Voter Registration Law**\
 `Challengers to the state’s law say its voter I.D. rules and ability to purge its voter rolls in the weeks before an election violate federal law.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
 
