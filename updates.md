@@ -1,3 +1,7 @@
+**After Palantir Holiday Party, Pioneer Works Art Venue Faces Backlash**\
+`A series of shows and artists have pulled out of the venue Pioneer Works in protest of a winter-themed party for the A.I. company and defense contractor.`\
+https://www.nytimes.com/2026/12/08/style/palantir-pioneer-works-party.html
+
 **Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing**\
 `Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.`\
 https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html

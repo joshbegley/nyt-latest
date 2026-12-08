@@ -1,3 +1,7 @@
+**After Palantir Holiday Party, Pioneer Works Art Venue Faces Backlash**\
+`A series of shows and artists have pulled out of the venue Pioneer Works in protest of a winter-themed party for the A.I. company and defense contractor.`\
+https://www.nytimes.com/2026/12/08/style/palantir-pioneer-works-party.html
+
 **Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing**\
 `Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.`\
 https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html
@@ -161,12 +165,4 @@ https://www.nytimes.com/2026/12/08/crosswords/wordle-review-1999.html
 **NYT Connections Answers for December 9, 2026**\
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
 https://www.nytimes.com/2026/12/08/crosswords/connections-companion-1277.html
-
-**NYT Strands Hints for December 9, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
-https://www.nytimes.com/2026/12/08/crosswords/strands-sidekick-1011.html
-
-**The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.**\
-`The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.`\
-https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html
 
