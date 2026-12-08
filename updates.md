@@ -1,3 +1,7 @@
+**Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.**\
+`President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.`\
+https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html
+
 **Meta Ends Confidentiality Agreements for Data Center Projects**\
 `Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.`\
 https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html
