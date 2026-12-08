@@ -1,3 +1,7 @@
+**Author James Patterson Donates $50 Million to Manhattan University**\
+`The donation, which will go toward a new nursing school and other programs, is the largest in the university’s history.`\
+https://www.nytimes.com/2026/12/08/nyregion/author-james-patterson-donates-50-million-to-manhattan-university.html
+
 **Far-Right Party Takes Power in a German State, a First Since World War II**\
 `The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.`\
 https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html
@@ -14,7 +18,7 @@ https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html
 `The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.`\
 https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html
 
-**Executives at Megaspeed, an Nvidia Customer, Were in Contact With China’s Spy Agency**\
+**Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency**\
 `U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.`\
 https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
 
@@ -173,12 +177,4 @@ https://www.nytimes.com/2026/12/08/arts/dance/william-forsythe-alvin-ailey-in-th
 **In Indonesia, Criticizing the Government Is Getting Dangerous**\
 `In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.`\
 https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html
-
-**Halle Berry’s Longtime Home Sells for $10.5 Million**\
-`Weeks after being listed, the actress’s Hollywood Hills estate sells below the nearly $12 million asking price. Plus, Joe Jonas finds a buyer.`\
-https://www.nytimes.com/2026/12/08/realestate/halle-berrys-longtime-home-sells-for-10-5-million.html
-
-**Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?**\
-`The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field.`\
-https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html
 

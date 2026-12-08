@@ -1,3 +1,11 @@
+**Author James Patterson Donates $50 Million to Manhattan University**\
+`The donation, which will go toward a new nursing school and other programs, is the largest in the university’s history.`\
+https://www.nytimes.com/2026/12/08/nyregion/author-james-patterson-donates-50-million-to-manhattan-university.html
+
+**Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency**\
+`U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.`\
+https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
+
 **Far-Right Party Takes Power in a German State, a First Since World War II**\
 `The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.`\
 https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html
