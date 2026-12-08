@@ -110,6 +110,10 @@ https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-cen
 `The influential group of epidemiologists called on the C.D.C. to adopt the definition and adjust its tally of fatalities from the disease.`\
 https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html
 
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/08/us/politics/heres-the-latest.html
+
 **Live Updates: Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship

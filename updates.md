@@ -1,3 +1,11 @@
+**$950 Jeans?**\
+`It’s hard to justify Saint Laurent’s take on Levi’s 501s.`\
+https://www.nytimes.com/2026/12/08/style/950-levis-ysl-jeans.html
+
+**7 Family Dynamics That Can Ruin a Holiday (and How to Avoid Them)**\
+`Experts offer advice on how to handle the guilt trips, intrusive questions and perfectionism that threaten to derail the most wonderful time of the year.`\
+https://www.nytimes.com/2026/12/08/well/mind/family-holiday-gatherings-dynamics.html
+
 **After Palantir Holiday Party, Pioneer Works Art Venue Faces Backlash**\
 `A series of shows and artists have pulled out of the venue Pioneer Works in protest of a winter-themed party for the A.I. company and defense contractor.`\
 https://www.nytimes.com/2026/12/08/style/palantir-pioneer-works-party.html

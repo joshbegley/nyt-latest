@@ -1,3 +1,7 @@
+**$950 Jeans?**\
+`It’s hard to justify Saint Laurent’s take on Levi’s 501s.`\
+https://www.nytimes.com/2026/12/08/style/950-levis-ysl-jeans.html
+
 **After Palantir Holiday Party, Pioneer Works Art Venue Faces Backlash**\
 `A series of shows and artists have pulled out of the venue Pioneer Works in protest of a winter-themed party for the A.I. company and defense contractor.`\
 https://www.nytimes.com/2026/12/08/style/palantir-pioneer-works-party.html
@@ -58,9 +62,9 @@ https://www.nytimes.com/2026/12/08/opinion/trump-election-reelection-democrats.h
 `Roast your winter squash (or parsnip or turnip or rutabaga) to caramelize it before blitzing it with canned tomatoes and sautéed garlic.`\
 https://www.nytimes.com/2026/12/08/dining/use-this-soup-template-for-all-your-csa-goodies.html
 
-**How to Handle Holiday Drama**\
+**7 Family Dynamics That Can Ruin a Holiday (and How to Avoid Them)**\
 `Experts offer advice on how to handle the guilt trips, intrusive questions and perfectionism that threaten to derail the most wonderful time of the year.`\
-https://www.nytimes.com/2026/12/08/well/mind/holiday-family-dynamics.html
+https://www.nytimes.com/2026/12/08/well/mind/family-holiday-gatherings-dynamics.html
 
 **K-Pop Group NewJeans to Return as a Duo After Feud With Label**\
 `The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.`\
@@ -157,12 +161,4 @@ https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc
 **What Happened After Trump Waived Pollution Rules, and New Trump Tower Plans in Vietnam**\
 `Plus, the story behind one of the world’s most famous photos.`\
 https://www.nytimes.com/2026/12/08/podcasts/the-headlines/trump-waived-pollution-rules.html
-
-**Today’s Wordle Hints for December 9, 20206**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
-https://www.nytimes.com/2026/12/08/crosswords/wordle-review-1999.html
-
-**NYT Connections Answers for December 9, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
-https://www.nytimes.com/2026/12/08/crosswords/connections-companion-1277.html
 
