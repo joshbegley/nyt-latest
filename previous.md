@@ -1,3 +1,15 @@
+**‘The Holiday’ at 20 Years: Cameron Diaz and Nancy Meyers on the Film**\
+`Two decades after the film’s release, Cameron Diaz, Kate Winslet, Jude Law and Meyers reflected on their favorite moments.`\
+https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html
+
+**Christians Unite Against AI’s Potential Threats to Humanity**\
+`Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.`\
+https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html
+
+**The Real Value of Princess Diana’s Revenge Dress**\
+`Sotheby’s is preparing to auction one of the most storied L.B.D.s in modern times, and it could make history once again.`\
+https://www.nytimes.com/2026/12/08/style/dianas-revenge-dress-auction.html
+
 **After Hochul Proposes Tax Increases, Mamdani Is Ready to Ask for More**\
 `One day after Gov. Kathy Hochul unveiled plans to raise taxes on companies and the wealthy, Mayor Zohran Mamdani is expected to push for income tax increases on the rich.`\
 https://www.nytimes.com/2026/12/08/nyregion/hochul-mamdani-tax-the-rich.html
@@ -177,18 +189,6 @@ https://www.nytimes.com/2026/12/07/us/politics/andy-beshear-kentucky-interview.h
 **NYT Crossword Answers for December 8, 2026**\
 `Ella Dershowitz’s puzzle has a seasonally appropriate pun.`\
 https://www.nytimes.com/2026/12/07/crosswords/daily-puzzle-2026-12-08.html
-
-**Trump Team Raised Over $250 Million in His First Year From Secret Donors**\
-`Over a half-billion was raised in 2025 for the Trump political operation, money that he largely spent on his failed midterms campaign.`\
-https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html
-
-**Nvidia Lawyer Contradicts Jensen Huang in Testimony**\
-`Also, NASA’s new telescope delivers its jaw-dropping first images. Here’s the latest at the end of Monday.`\
-https://www.nytimes.com/2026/12/07/briefing/nvidia-lawyer-contradicts-jensen-huang.html
-
-**Israelis React to Eisenkot’s Pledge to Form a Government**\
-`Gadi Eisenkot’s pledge to form a new government in Israel was greeted with mixed reactions. While some Israelis said they were supportive of change, others are concerned about the strength of Mr. Eisenkot’s government.`\
-https://www.nytimes.com/video/world/middleeast/100000011330041/eisenkot-knesset-israel-elections-reactions.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\

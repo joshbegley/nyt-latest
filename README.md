@@ -1,3 +1,159 @@
+**Amanda Seyfried on ‘You Can See Everything’**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.” Morris sat down with Seyfried to ask about how she came to perform in the film, its enthusiastic reception and her evolving relationship with Elizabeth Holmes.`\
+https://www.nytimes.com/video/magazine/100000011330274/amanda-seyfried-on-you-can-see-everything.html
+
+**I Ran the Commerce Department. Howard Lutnick Is Giving China an Edge.**\
+`Export controls don’t work unless you enforce them.`\
+https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html
+
+**Merging Tesla With SpaceX Never Made Sense**\
+`The math behind the proposed merger of SpaceX and Tesla never added up.`\
+https://www.nytimes.com/2026/12/08/opinion/musk-tesla-spacex-merger.html
+
+**We Found the Best Grocery Store Maple Syrup**\
+`Our expert shares how it’s made, what to look for on a label, and which ones he recommends.`\
+https://www.nytimes.com/2026/12/08/us/we-found-the-best-grocery-store-maple-syrup.html
+
+**Advice for Israel’s Next Prime Minister**\
+`Gadi Eisenkot needs to create a culture of shared national purpose.`\
+https://www.nytimes.com/2026/12/08/opinion/israel-next-prime-minister-eisenkot.html
+
+**San Antonio ICE Shooting Tests Texas Democrats on Immigration**\
+`The shooting in San Antonio last week prompted outcry from Democrats and renewed attention to the limits of their ability to make immediate change.`\
+https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html
+
+**Corrections: Dec. 8, 2026**\
+`Corrections that appeared in print on Tuesday, Dec. 8, 2026.`\
+https://www.nytimes.com/2026/12/08/pageoneplus/corrections-dec-8-2026.html
+
+**Supreme Court to Hear Challenge to Arizona Voter Registration Laws**\
+`The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.`\
+https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html
+
+**Squeezing Work and Life Into a South Street Seaport Storefront**\
+`Andre Gomez, an architect, gave lectures on commercial-to-residential conversions. Then he tried it out for his own family.`\
+https://www.nytimes.com/2026/12/08/realestate/squeezing-work-and-life-into-a-south-street-seaport-storefront.html
+
+**A Museum Chief Makes a Switch From Black History to Transit History**\
+`Raymond Codrington, who heads the Weeksville Heritage Center in Brooklyn, will be the new director of the New York Transit Museum.`\
+https://www.nytimes.com/2026/12/08/nyregion/transit-museum-codrington-nyc.html
+
+**The Great Capitulation Is Over. The Great Forgetting Has Begun.**\
+`A short memory can be a great convenience.`\
+https://www.nytimes.com/2026/12/08/opinion/trump-elites-accountability.html
+
+**My Favorite Thing to Do in the New Grand Theft Auto: Chores**\
+`In a game famed for its crimes, players are choosing the mundane.`\
+https://www.nytimes.com/2026/12/08/opinion/grand-theft-auto-chores.html
+
+**When Does a Social Media Stunt Go Too Far?**\
+`Online creators are pushing the limits to earn clicks and win followers. Where is the line between providing entertainment and harming oneself or others?`\
+https://www.nytimes.com/2026/12/08/learning/when-does-a-social-media-stunt-go-too-far.html
+
+**Kid’s Meals Get an Adult Twist: Burgers, Fries and a Side of Merch**\
+`“Home Alone” socks. “Peanuts” and “Frosty” beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with grown-ups.`\
+https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html
+
+**At Alvin Ailey, a Classic Ballet Has Found Its Modern Weight**\
+`William Forsythe is restaging “In the Middle, Somewhat Elevated” for Ailey, the first time a modern company has taken it on, and its first time without pointe shoes.`\
+https://www.nytimes.com/2026/12/08/arts/dance/william-forsythe-alvin-ailey-in-the-middle-somewhat-elevated.html
+
+**In Indonesia, Criticizing the Government Is Getting Dangerous**\
+`In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.`\
+https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html
+
+**Halle Berry’s Longtime Home Sells for $10.5 Million**\
+`Weeks after being listed, the actress’s Hollywood Hills estate sells below the nearly $12 million asking price. Plus, Joe Jonas finds a buyer.`\
+https://www.nytimes.com/2026/12/08/realestate/halle-berrys-longtime-home-sells-for-10-5-million.html
+
+**If Ocasio-Cortez Runs for NY Senate Seat, Who Will Progressives Turn to in 2028?**\
+`With Senator Chuck Schumer’s retirement announcement, the New York representative could become the prohibitive favorite for an open Senate seat. That would leave a void in the left wing of the presidential field.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html
+
+**How Big Tech Can Thrive Under Regulations**\
+`Better regulation will force tech companies to give consumers better choices.`\
+https://www.nytimes.com/2026/12/08/opinion/big-tech-regulations-apple.html
+
+**Book Review: ‘The Adventures of Cliff Booth,’ by Quentin Tarantino**\
+`The filmmaker’s new novel returns to the brash characters and pulpy settings of “Once Upon a Time … in Hollywood.”`\
+https://www.nytimes.com/2026/12/08/books/review/adventures-of-cliff-booth-quentin-tarantino.html
+
+**Have You Considered a Gardening Coach?**\
+`Ari Shapiro, the former NPR host, has been working with a garden coach for the past six years. It isn’t just his vegetables that have flourished.`\
+https://www.nytimes.com/2026/12/08/realestate/garden-coaching-ari-shapiro.html
+
+**‘The Conversation’ Review: Joshua Henry Pulls You In**\
+`The Tony Award winner stars opposite Julia Harriman, with whom he created this new soul-pop-R&B musical, an intimate two-hander directed by Kenny Leon.`\
+https://www.nytimes.com/2026/12/08/theater/the-conversation-review-joshua-henry.html
+
+**Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue**\
+`The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.`\
+https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html
+
+**Solar Savings May Vanish for Many Californians Amid New Tax Hit**\
+`A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.`\
+https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html
+
+**Can A.I. Revolutionize Public Health?**\
+`Tuberculosis, which kills more people worldwide than any other infectious disease, is fully preventable, treatable and curable — but it’s hard to diagnose. Stephanie Nolen, our global health reporter, visits Nigeria to see how A.I. tools could help health workers screen more people.`\
+https://www.nytimes.com/video/us/100000011299810/can-ai-revolutionize-public-health.html
+
+**Why China’s Electric Cars Are So Popular in Europe**\
+`Italy tells the story: Fiat is 127 years old, but Leapmotor’s tiny T03, which arrived about 27 months ago, has quickly become the country’s best-selling electric vehicle.`\
+https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html
+
+**The Best Children’s Books of 2026**\
+`Here are the year’s most notable picture and middle grade books, selected by our children’s books editor.`\
+https://www.nytimes.com/2026/12/08/books/review/best-childrens-books-2026.html
+
+**Street Style Look of the Week: She’s Her Own Paper Doll**\
+`Ekaterina Mitchev, 60, sees getting dressed as a game, “like kids playing with dolls.” Her philosophy recently resulted in a bold ensemble with stripes galore.`\
+https://www.nytimes.com/2026/12/08/style/street-style-look-stripes-statement-belt.html
+
+**Democrats Promised to Expand Medicaid. Trump’s Cuts Complicate That.**\
+`Promises by incoming Democratic leaders in Georgia and other states to expand Medicaid could be hampered by reduced federal funding and new work requirements.`\
+https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html
+
+**Can Personal Color Analysis Help Streamline Your Wardrobe?**\
+`My journey into the world of color analysis, where certain hues and shades are your worst enemy.`\
+https://www.nytimes.com/2026/12/08/magazine/color-analysis-ayahausca.html
+
+**If This Planet Has Life, It May Be Close Enough to Visit**\
+`Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.`\
+https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html
+
+**Book Review: ‘Friends,’ by Aurora Venturini**\
+`The Argentine writer Aurora Venturini examines the rich inner life of an aging artist in this posthumous book.`\
+https://www.nytimes.com/2026/12/08/books/review/aurora-venturini-friends.html
+
+**The Quiet Man Who Runs Corner Store, One of NYC’s Buzziest Restaurants**\
+`Eugene Remm, a self-made Russian immigrant, and his partners have built a small empire and an A-list following by focusing on service and dazzle.`\
+https://www.nytimes.com/2026/12/08/dining/eugene-remm-corner-store-nyc.html
+
+**Best Classical Music Performances and Albums of 2026**\
+`A one-night-only Yo-Yo Ma performance, a “The Wealth of Nations” oratorio and Mitsuko Uchida’s final recording of Beethoven sonatas were among this year’s highlights.`\
+https://www.nytimes.com/2026/12/08/arts/music/best-opera-classical-music-2026.html
+
+**Can Hormone Therapy Help With All Kinds of Health Conditions?**\
+`Some influencers claim the benefits extend well beyond menopause symptoms. Here’s what the evidence shows for brain, heart and bone health.`\
+https://www.nytimes.com/2026/12/08/well/live/hormone-therapy-menopause-brain-heart-health.html
+
+**Tina Brown’s Secret Society**\
+`For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son.`\
+https://www.nytimes.com/2026/12/08/style/tina-browns-secret-society.html
+
+**Word of the Day: volition**\
+`This word has appeared in 28 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/08/learning/word-of-the-day-volition.html
+
+**Cough Into This iPad and A.I. Will Tell You if You Have TB**\
+`On a crowded Nigerian street corner, a pop-up lab tests passers-by for tuberculosis, an experiment that could make it cheaper and easier to help people who have the disease.`\
+https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html
+
+**‘Yellowjackets’ and ‘Heated Rivalry’ Star Sophie Nélisse’s 5 Favorite Places in Montreal**\
+`A rising star in Hollywood, the actress reveals where to find doughnuts, vintage bargains or wintertime solace in her hometown.`\
+https://www.nytimes.com/2026/12/08/travel/sophie-nelisse-yellowjackets-heated-rivalry-montreal.html
+
 **‘The Holiday’ at 20 Years: Cameron Diaz and Nancy Meyers on the Film**\
 `Two decades after the film’s release, Cameron Diaz, Kate Winslet, Jude Law and Meyers reflected on their favorite moments.`\
 https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html
@@ -37,160 +193,4 @@ https://www.nytimes.com/video/us/100000011331612/jacky-cai-liang-nyc-subway-atta
 **The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement**\
 `The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.`\
 https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html
-
-**The West Is Rushing to Normalize the New Syria. At What Cost?**\
-`While the West moves to normalize ties with Syria, the lawlessness that was excused in the chaos of the fall of Assad has settled into the country’s new reality.`\
-https://www.nytimes.com/2026/12/08/opinion/syria-assads-west-normalize.html
-
-**Jeanne Pruett, Grand Ole Opry Country Singer Behind ‘Satin Sheets,’ Dies at 91**\
-`Ms. Pruett was also an accomplished songwriter and a member of the Grand Ole Opry for more than five decades.`\
-https://www.nytimes.com/2026/12/08/arts/jeanne-pruett-dead.html
-
-**Quote of the Day: She Was Expected to Die as a Toddler. Now, She’s a Teenager**\
-`Quotation of the Day for Tuesday, December 8, 2026.`\
-https://www.nytimes.com/2026/12/08/pageoneplus/quote-of-the-day-she-was-expected-to-die-as-a-toddler-now-shes-a-teenager.html
-
-**Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?**\
-`A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.`\
-https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html
-
-**The Far Right Could Take Power in a German State Today: What to Know**\
-`Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.`\
-https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html
-
-**The Women Who Built Japan’s Economy Now Struggle to Get By**\
-`Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.`\
-https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html
-
-**From the Front Page: The United States Enters World War II on Dec. 8, 1941**\
-`President Franklin D. Roosevelt signed Congress’s resolution declaring war on Japan, a day after Japanese forces attacked Pearl Harbor.`\
-https://www.nytimes.com/2026/12/08/learning/from-the-front-page-the-united-states-enters-world-war-ii-on-dec-8-1941.html
-
-**How A.I. Is Transforming Schools in China**\
-`Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.`\
-https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html
-
-**ICE Seeks Custody of Man Arrested in Minnesota Police Chief’s Death**\
-`Federal officials say the man is from Mexico and in the United States illegally. He is being held in jail while local prosecutors weigh possible charges.`\
-https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspect.html
-
-**The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.**\
-`St. John’s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.`\
-https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html
-
-**Australian Arrested on Suspicion of Collecting Information for China**\
-`The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.`\
-https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html
-
-**Navy Reports 14 Suicides and 124 Attempts on Carriers This Year**\
-`The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.`\
-https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html
-
-**Why Even College-Educated Workers Are Falling Behind**\
-`An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force.`\
-https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html
-
-**Michael Jackson’s ‘Thriller’ Jacket Sells for More Than $13 Million**\
-`An auction in Abu Dhabi also included his famous sequined glove, as Jackson’s supporters look past a legacy that includes allegations of sexually abusing children.`\
-https://www.nytimes.com/2026/12/07/us/michael-jackson-thriller-jacket.html
-
-**Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.**\
-`President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.`\
-https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html
-
-**Meta Ends Confidentiality Agreements for Data Center Projects**\
-`Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.`\
-https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html
-
-**U.S. Plans to Oust Canadian Military From Key American-Led Exercises**\
-`Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.`\
-https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html
-
-**It Was a Quiet Night in an Arkansas Town. Then Came the Tornado.**\
-`After the Sunday storm ravaged one man’s home in Siloam Springs, he had to rely on memory to reach safety. More than 30 people were hurt, and dozens were displaced.`\
-https://www.nytimes.com/2026/12/07/us/siloam-springs-tornado-arkansas.html
-
-**Spasms of Political Violence Test Venezuelan Claims of New Era**\
-`An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass.`\
-https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html
-
-**Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions**\
-`Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.`\
-https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html
-
-**Bronx Subway Stabbing: NYPD Search for Suspect Who Killed Man in Fordham Heights Station**\
-`Michael Brown was stabbed at a subway station on Friday after an argument. Police have yet to arrest anyone in the attack.`\
-https://www.nytimes.com/2026/12/07/nyregion/bronx-subway-stabbing-safety-police-search.html
-
-**Knicks Owner Gave Trump an NBA Championship Ring**\
-`The New York Knicks declined to visit the White House, but on Monday James Dolan presented the president with a championship ring.`\
-https://www.nytimes.com/2026/12/07/nyregion/trump-knicks-championship-ring-dolan.html
-
-**Know How Trump Is Funding His Washington Projects? We Want to Hear From You.**\
-`The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough.`\
-https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html
-
-**Biden’s Search for a Presidential Library Site May Be Nearing a Conclusion**\
-`The former president’s library foundation has struggled to raise the money needed for a traditional presidential library. But now it has settled on a public library in Delaware as a site.`\
-https://www.nytimes.com/2026/12/07/us/politics/biden-presidential-library-wilmington.html
-
-**Watch a Chinese Spacecraft Scoop Up Bits of an Asteroid**\
-`China is now the third country after Japan and the United States to boop a space rock and pick up pristine pieces to send to Earth.`\
-https://www.nytimes.com/2026/12/07/science/china-asteroid-sample-tianwen.html
-
-**Takashi Murakami Creates a Watch Brand**\
-`The Japanese artist’s business, called Time Objects, has debuted with a tourbillon.`\
-https://www.nytimes.com/2026/12/07/fashion/watches-takashi-murakami-time-objects.html
-
-**Read the Tax Filing From the Trump-Allied Nonprofit Securing American Greatness Inc.**\
-`In the first year of his second term, President Trump raised $257 million from secret donors into a nonprofit closely linked to his political operation. The amount was revealed in a new tax filing obtained by The New York Times from the nonprofit, Securing American Greatness Inc.`\
-https://www.nytimes.com/interactive/2026/12/07/us/securing-american-greatness-2025-990.html
-
-**A New Auction House Puts the Emphasis on the Watchmaker**\
-`Marteau & Co pledges 3 percent of a sale price to the maker, an adaptation of an art auction world practice.`\
-https://www.nytimes.com/2026/12/07/fashion/watches-auction-marteau-and-co-geneva.html
-
-**The Watch Brand Buci Paris Marks Time and the Written Word**\
-`Nousseïma Baraket has focused her watch brand, Buci Paris, on what she describes as a personal fascination.`\
-https://www.nytimes.com/2026/12/07/fashion/watches-buci-paris.html
-
-**How Many More Watch Fairs Can There Possibly Be?**\
-`The calendar now is packed with events, as fans enjoy meeting makers and trying on rare timepieces. But brands say it is hard to staff so many`\
-https://www.nytimes.com/2026/12/07/fashion/watch-fairs-switzerland.html
-
-**Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations**\
-`Budget cuts by the Federal Housing Finance Agency’s director, Bill Pulte, have caused a pullback on mortgage fraud investigations, according to the agency’s inspector general.`\
-https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html
-
-**Low Back Pain Hits Women Harder Than Men. But Why?**\
-`A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.`\
-https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html
-
-**A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears**\
-`Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.`\
-https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html
-
-**Map: 3.7-Magnitude Earthquake Shakes Los Angeles**\
-`View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/12/07/us/earthquake-los-angeles.html
-
-**Amanda Seyfried Is Still Processing ‘You Can See Everything’**\
-`The actor spoke with us about the scene that she kept watching, her approach to playing Elizabeth Holmes and the first time she met Nathan Fielder.`\
-https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html
-
-**Amanda Seyfried on ‘You Can See Everything’**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.” Morris sat down with Seyfried to ask about how she came to perform in the film, its enthusiastic reception and her evolving relationship with Elizabeth Holmes.`\
-https://www.nytimes.com/video/magazine/100000011325727/amanda-seyfried-on-you-can-see-everything.html
-
-**Gov. Andy Beshear of Kentucky Sounds Off on 2028 Presidential Race**\
-`He’s already found himself in the middle of some of the earliest 2028 fights.`\
-https://www.nytimes.com/2026/12/07/us/politics/andy-beshear-kentucky-interview.html
-
-**NYT Crossword Answers for December 8, 2026**\
-`Ella Dershowitz’s puzzle has a seasonally appropriate pun.`\
-https://www.nytimes.com/2026/12/07/crosswords/daily-puzzle-2026-12-08.html
-
-**Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
-`House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
-https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang
 

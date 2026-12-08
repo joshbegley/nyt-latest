@@ -1,3 +1,15 @@
+**‘The Holiday’ at 20 Years: Cameron Diaz and Nancy Meyers on the Film**\
+`Two decades after the film’s release, Cameron Diaz, Kate Winslet, Jude Law and Meyers reflected on their favorite moments.`\
+https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html
+
+**Christians Unite Against AI’s Potential Threats to Humanity**\
+`Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.`\
+https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html
+
+**The Real Value of Princess Diana’s Revenge Dress**\
+`Sotheby’s is preparing to auction one of the most storied L.B.D.s in modern times, and it could make history once again.`\
+https://www.nytimes.com/2026/12/08/style/dianas-revenge-dress-auction.html
+
 **Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany**\
 `Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.`\
 https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
