@@ -1,3 +1,7 @@
+**Navy Reports 14 Suicides and 124 Attempts on Carriers This Year**\
+`The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.`\
+https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html
+
 **Why Even College-Educated Workers Are Falling Behind**\
 `An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force.`\
 https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html

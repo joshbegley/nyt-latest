@@ -1,3 +1,7 @@
+**Navy Reports 14 Suicides and 124 Attempts on Carriers This Year**\
+`The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.`\
+https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html
+
 **Why Even College-Educated Workers Are Falling Behind**\
 `An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force.`\
 https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/nyregion/chuck-schumer-policies.html
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
 https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang
-
-**The Year’s Best Actors as You’ve Never Seen Them Before**\
-`Tom Cruise, Amanda Seyfried, Inde Navarrette and more on what it takes to transform into someone else.`\
-https://www.nytimes.com/interactive/2026/12/07/magazine/actors-characters-process-tom-cruise-emily-blunt.html
 
