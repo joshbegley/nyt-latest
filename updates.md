@@ -1,3 +1,7 @@
+**A Grown-Up Gift for Yourself This Season: Kids’ Meals With a Side of Merch**\
+`“Home Alone” socks. “Peanuts” and “Frosty” beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with adults.`\
+https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html
+
 **Live Updates: Supreme Court Considers Arizona’s Voter Registration Law**\
 `Challengers to the state’s law say its voter ID rules and ability to purge its voter rolls in the weeks before an election violate federal law.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
