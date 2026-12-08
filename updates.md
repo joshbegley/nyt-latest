@@ -1,3 +1,7 @@
+**Micha Bar-Am Has Died. His Photographs Helped Define Israel.**\
+`His work, including over 20 years with The New York Times, covered his country at peace and war.`\
+https://www.nytimes.com/2026/12/08/obituaries/micha-bar-am-dead.html
+
 **AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists**\
 `The city’s chapter of the Democratic Socialists of America had hoped that Representative Alexandria Ocasio-Cortez would run for president instead of the Senate.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html

@@ -1,3 +1,7 @@
+**California Open-Carry Ban Upheld by Appeals Court**\
+`The plaintiff said he would appeal the ruling to the Supreme Court.`\
+https://www.nytimes.com/2026/12/08/us/politics/guns-open-carry-california.html
+
 **Micha Bar-Am Has Died. His Photographs Helped Define Israel.**\
 `His work, including over 20 years with The New York Times, covered his country at peace and war.`\
 https://www.nytimes.com/2026/12/08/obituaries/micha-bar-am-dead.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html
 **Could A.I. Help Struggling American Farmers?**\
 `As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.`\
 https://www.nytimes.com/2026/12/08/technology/ai-farming.html
-
-**Are A.I. Cameras the Future of Farming?**\
-`Eli Tan, a technology reporter for The New York Times, visited a farm in Washington State to see how artificial intelligence is being used to lower costs and increase efficiency.`\
-https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
