@@ -184,7 +184,7 @@ https://www.nytimes.com/2026/12/08/well/live/hormone-therapy-menopause-brain-hea
 
 **Tina Brown’s Secret Society**\
 `For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son.`\
-https://www.nytimes.com/2026/12/08/style/tina-browns-secret-society.html
+https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html
 
 **Word of the Day: volition**\
 `This word has appeared in 28 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
