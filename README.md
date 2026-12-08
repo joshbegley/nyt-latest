@@ -1,3 +1,11 @@
+**NYT Spelling Bee Answers for December 8, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/08/crosswords/spelling-bee-forum.html
+
+**Live Updates: Far-Right Party Could Run Part of Germany for 1st Time Since 1945**\
+`Lawmakers in the eastern state of Saxony-Anhalt are expected to pick a premier from the Alternative for Germany party, or AfD, unless mainstream parties unexpectedly block him.`\
+https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
+
 **Teenagers Charged With Murder in Subway Killing**\
 `Two teenage boys, ages 17 and 13, were charged with second-degree murder in the killing of Liang Jiecai in New York City.`\
 https://www.nytimes.com/video/us/100000011331612/jacky-cai-liang-nyc-subway-attack-murder-charge.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination
 **Cranberry Sauce Spritz**\
 `This festive, fizzy non-alcoholic drink nods to two classic cocktail formats — the spritz and the “smash.”`\
 https://www.nytimes.com/video/dining/100000011330315/cranberry-sauce-spritz.html
-
-**Hot Honey Baked Sweet Potatoes**\
-`Goat cheese and honey are a tried-and-true dream flavor pairing, but goat-cheese whipped cream and hot honey turn simple baked sweet potatoes into a veritable party.`\
-https://www.nytimes.com/video/dining/100000011330297/hot-honey-baked-sweet-potatoes.html
-
-**Chocolate-Espresso Pie**\
-`This creamy, fluffy dessert, reminiscent of French silk pie, features layers of coffee and chocolate puddings topped with whipped cream, for deep mocha flavor.`\
-https://www.nytimes.com/video/dining/100000011330327/chocolate-espresso-pie.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\

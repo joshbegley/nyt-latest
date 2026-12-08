@@ -1,3 +1,7 @@
+**Teenagers Charged With Murder in Subway Killing**\
+`Two teenage boys, ages 17 and 13, were charged with second-degree murder in the killing of Liang Jiecai in New York City.`\
+https://www.nytimes.com/video/us/100000011331612/jacky-cai-liang-nyc-subway-attack-murder-charge.html
+
 **The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement**\
 `The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.`\
 https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html
