@@ -26,9 +26,9 @@ https://www.nytimes.com/2026/12/08/crosswords/connections-companion-1277.html
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 9, 2026.`\
 https://www.nytimes.com/2026/12/08/crosswords/strands-sidekick-1011.html
 
-**The far right could soon take power in Saxony-Anhalt. This is its plan.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/08/world/europe/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan.html
+**The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.**\
+`The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.`\
+https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html
 
 **Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue**\
 `As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\

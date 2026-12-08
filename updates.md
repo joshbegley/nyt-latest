@@ -1,3 +1,7 @@
+**The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.**\
+`The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.`\
+https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html
+
 **The far right could soon take power in Saxony-Anhalt. This is its plan.**\
 `(No description)`\
 https://www.nytimes.com/2026/12/08/world/europe/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan.html
