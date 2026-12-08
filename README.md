@@ -14,8 +14,8 @@ https://www.nytimes.com/2026/12/08/arts/television/latenight-jimmy-kimmel-trump-
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/08/crosswords/spelling-bee-forum.html
 
-**Live Updates: Far-Right Party Could Run Part of Germany for 1st Time Since 1945**\
-`Lawmakers in the eastern state of Saxony-Anhalt are expected to pick a premier from the Alternative for Germany party, or AfD, unless mainstream parties unexpectedly block him.`\
+**Live Updates: Far-Right Party Loses First Vote to Run Part of Germany**\
+`Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.`\
 https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
 
 **Teenagers Charged With Murder in Subway Killing**\
