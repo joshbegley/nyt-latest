@@ -1,3 +1,7 @@
+**Australian Arrested on Suspicion of Collecting Information for China**\
+`The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.`\
+https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html
+
 **ICE Seeks Custody of Man Arrested in Minnesota Police Chief’s Death**\
 `Federal officials say the man is from Mexico and in the United States illegally. He is being held in jail while local prosecutors weigh possible charges.`\
 https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspect.html
