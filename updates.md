@@ -1,3 +1,7 @@
+**U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China**\
+`Federal prosecutors singled out Megaspeed in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
+https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
 **We Solved a $300 Million Mystery**\
 `The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National Park Service account used to fund President Trump’s favored Washington projects was actually a settlement payment from TikTok.`\
 https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html

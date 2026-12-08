@@ -1,3 +1,7 @@
+**NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack**\
+`The Police Department announced that it had assigned an additional 100 troops to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
+https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html
+
 **We Solved a $300 Million Mystery**\
 `The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National Park Service account used to fund President Trump’s favored Washington projects was actually a settlement payment from TikTok.`\
 https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html
@@ -161,12 +165,4 @@ https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-isra
 **Layered Apple Loaf Cake**\
 `This apple cake recipe, adapted from a recipe by the Portuguese chef Joana Barrios in her cookbook “Palato Rico, Palato Pobre” offers big results for just a little effort.`\
 https://www.nytimes.com/video/dining/100000011330272/layered-apple-loaf-cake.html
-
-**The Best Performances**\
-`Who made our critic’s list?`\
-https://www.nytimes.com/2026/12/08/briefing/the-best-performances.html
-
-**Two Deadly Train Attacks, Two Different Responses From Beijing**\
-`Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.`\
-https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html
 
