@@ -1,3 +1,23 @@
+**Vance Defends Secret Use of Tiktok Settlement on Trump’s Projects**\
+`Vice President JD Vance defended the Trump administration’s use of more than $300 million of settlement money on President Trump’s beautification projects. David Fahrenthold, a New York Times reporter, joins “The Daily” to tell our host Rachel Abrams why that may be unconstitutional.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011332031/vance-defends-secret-use-of-tiktok-settlement-on-trumps-projects.html
+
+**Why Israel’s Emerging Government Appears Fragile**\
+`Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragile math.`\
+https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html
+
+**U.S. Trade Deficit Spikes in October, Defying Trump’s Goals**\
+`The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom`\
+https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html
+
+**Live Updates: Ocasio-Cortez Says She Will Run for Senate in 2028, Forgoing a Presidential Bid**\
+`The New York representative’s decision came two days after Senator Chuck Schumer said he would retire in 2028 and will have significant implications for her party’s presidential primary race.`\
+https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
+
+**Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?**\
+`The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html
+
 **U.S. Trade Deficit Spikes in October, Defying Trump’s Goals**\
 `The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom`\
 https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-spikes-in-october-defying-trumps-goals.html

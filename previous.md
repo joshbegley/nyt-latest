@@ -1,8 +1,16 @@
+**Vance Defends Secret Use of Tiktok Settlement on Trump’s Projects**\
+`Vice President JD Vance defended the Trump administration’s use of more than $300 million of settlement money on President Trump’s beautification projects. David Fahrenthold, a New York Times reporter, joins “The Daily” to tell our host Rachel Abrams why that may be unconstitutional.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011332031/vance-defends-secret-use-of-tiktok-settlement-on-trumps-projects.html
+
+**Why Israel’s Emerging Government Appears Fragile**\
+`Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragile math.`\
+https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html
+
 **U.S. Trade Deficit Spikes in October, Defying Trump’s Goals**\
 `The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom`\
-https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-spikes-in-october-defying-trumps-goals.html
+https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html
 
-**Live Updates: Ocasio-Cortez Will Run for Senate in 2028, Forgoing a Presidential Bid**\
+**Live Updates: Ocasio-Cortez Says She Will Run for Senate in 2028, Forgoing a Presidential Bid**\
 `The New York representative’s decision came two days after Senator Chuck Schumer said he would retire in 2028 and will have significant implications for her party’s presidential primary race.`\
 https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 
@@ -130,8 +138,8 @@ https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html
 `Weeks after being listed, the actress’s Hollywood Hills estate sells below the nearly $12 million asking price. Plus, Joe Jonas finds a buyer.`\
 https://www.nytimes.com/2026/12/08/realestate/halle-berrys-longtime-home-sells-for-10-5-million.html
 
-**If Ocasio-Cortez Runs for NY Senate Seat, Who Will Progressives Turn to in 2028?**\
-`With Senator Chuck Schumer’s retirement announcement, the New York representative could become the prohibitive favorite for an open Senate seat. That would leave a void in the left wing of the presidential field.`\
+**Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?**\
+`The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html
 
 **How Big Tech Can Thrive Under Regulations**\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html
 **Book Review: ‘Friends,’ by Aurora Venturini**\
 `The Argentine writer Aurora Venturini examines the rich inner life of an aging artist in this posthumous book.`\
 https://www.nytimes.com/2026/12/08/books/review/aurora-venturini-friends.html
-
-**The Quiet Man Who Runs Corner Store, One of NYC’s Buzziest Restaurants**\
-`Eugene Remm, a self-made Russian immigrant, and his partners have built a small empire and an A-list following by focusing on service and dazzle.`\
-https://www.nytimes.com/2026/12/08/dining/eugene-remm-corner-store-nyc.html
-
-**Best Classical Music Performances and Albums of 2026**\
-`A one-night-only Yo-Yo Ma performance, a “The Wealth of Nations” oratorio and Mitsuko Uchida’s final recording of Beethoven sonatas were among this year’s highlights.`\
-https://www.nytimes.com/2026/12/08/arts/music/best-opera-classical-music-2026.html
 
