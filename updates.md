@@ -1,3 +1,15 @@
+**Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing**\
+`Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.`\
+https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html
+
+**U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China**\
+`An indictment of an executive accused of working on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.`\
+https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
+**Live Updates: Supreme Court Tangles Over Arizona Voter ID Law**\
+`The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
+https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
+
 **Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
 https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
