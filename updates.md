@@ -1,3 +1,7 @@
+**Live Updates: Supreme Court Considers Arizona’s Voter Registration Law**\
+`Challengers to the state’s law say its voter I.D. rules and ability to purge its voter rolls in the weeks before an election violate federal law.`\
+https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
+
 **Author James Patterson Donates $50 Million to Manhattan University**\
 `The donation, which will go toward a new nursing school and other programs, is the largest in the university’s history.`\
 https://www.nytimes.com/2026/12/08/nyregion/author-james-patterson-donates-50-million-to-manhattan-university.html
