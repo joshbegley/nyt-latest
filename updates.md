@@ -1,3 +1,7 @@
+**Live Updates: Far-Right Party Loses First Vote to Run Part of Germany**\
+`Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.`\
+https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
+
 **After Hochul Proposes Tax Increases, Mamdani Is Ready to Ask for More**\
 `One day after Gov. Kathy Hochul unveiled plans to raise taxes on companies and the wealthy, Mayor Zohran Mamdani is expected to push for income tax increases on the rich.`\
 https://www.nytimes.com/2026/12/08/nyregion/hochul-mamdani-tax-the-rich.html
