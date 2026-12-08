@@ -1,3 +1,7 @@
+**Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.**\
+`President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.`\
+https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html
+
 **Meta Ends Confidentiality Agreements for Data Center Projects**\
 `Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.`\
 https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/interactive/2026/12/07/magazine/best-performances-2026-m
 **A New Israeli Government?**\
 `Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.`\
 https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html
-
-**Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision**\
-`The deal, which comes after months of negotiations, would stiffen location-broadcasting requirements for pilots, including the military, to address last year’s accident.`\
-https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html
 
