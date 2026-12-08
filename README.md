@@ -1,3 +1,11 @@
+**After Hochul Proposes Tax Increases, Mamdani Is Ready to Ask for More**\
+`One day after Gov. Kathy Hochul unveiled plans to raise taxes on companies and the wealthy, Mayor Zohran Mamdani is expected to push for income tax increases on the rich.`\
+https://www.nytimes.com/2026/12/08/nyregion/hochul-mamdani-tax-the-rich.html
+
+**15-Minute Lesson Plan: Making Connections at the End of a Semester**\
+`How is what you’re learning in school connected to what’s happening in the world? How can a quick newspaper activity show that?`\
+https://www.nytimes.com/2026/12/08/learning/15-minute-lesson-plan-making-connections-at-the-end-of-a-semester.html
+
 **Kimmel Teases Trump for Leaning Hard on the John Wayne Name**\
 `“I guess the bright side is he finally named something after someone other than him,” Kimmel quipped about the president renaming landmarks for the actor.`\
 https://www.nytimes.com/2026/12/08/arts/television/latenight-jimmy-kimmel-trump-john-wayne.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/2026/12/07/briefing/nvidia-lawyer-contradicts-jensen-hua
 **Israelis React to Eisenkot’s Pledge to Form a Government**\
 `Gadi Eisenkot’s pledge to form a new government in Israel was greeted with mixed reactions. While some Israelis said they were supportive of change, others are concerned about the strength of Mr. Eisenkot’s government.`\
 https://www.nytimes.com/video/world/middleeast/100000011330041/eisenkot-knesset-israel-elections-reactions.html
-
-**Man Sentenced for Igniting 2024 Park Fire, One of California’s Largest Blazes**\
-`The district attorney in Butte County said the man’s “extreme recklessness and prior horrible record demanded the most severe penalty to bring justice to those who lost everything.”`\
-https://www.nytimes.com/2026/12/07/us/california-wildfire-sentencing-ronnie-stout.html
-
-**Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls**\
-`Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia.`\
-https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
