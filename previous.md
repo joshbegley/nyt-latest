@@ -1,3 +1,11 @@
+**K-Pop Group NewJeans to Return as a Duo After Feud With Label**\
+`The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.`\
+https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html
+
+**Is the White House Misusing TikTok Settlement Money?**\
+`The Trump administration has used TikTok settlement money to fund President Trump’s D.C. construction projects. The New York Times investigative reporter David Fahrenthold joins “The Daily” to explain how using the money this way fails to address harms to settlement victims and bypasses congressional oversight.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011332265/is-the-white-house-misusing-tiktok-settlement-money.html
+
 **Author James Patterson Donates $50 Million to Manhattan University**\
 `The donation, which will go toward a new nursing school and other programs, is the largest in the university’s history.`\
 https://www.nytimes.com/2026/12/08/nyregion/author-james-patterson-donates-50-million-to-manhattan-university.html
@@ -63,7 +71,7 @@ https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html
 
 **Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party**\
-`Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.`\
+`Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html
 
 **Layered Apple Loaf Cake**\
@@ -165,16 +173,4 @@ https://www.nytimes.com/2026/12/08/opinion/grand-theft-auto-chores.html
 **When Does a Social Media Stunt Go Too Far?**\
 `Online creators are pushing the limits to earn clicks and win followers. Where is the line between providing entertainment and harming oneself or others?`\
 https://www.nytimes.com/2026/12/08/learning/when-does-a-social-media-stunt-go-too-far.html
-
-**A Grown-Up Gift for Yourself This Season: Kids’ Meals With a Side of Merch**\
-`“Home Alone” socks. “Peanuts” and “Frosty” beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with adults.`\
-https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html
-
-**At Alvin Ailey, a Classic Ballet Has Found Its Modern Weight**\
-`William Forsythe is restaging “In the Middle, Somewhat Elevated” for Ailey, the first time a modern company has taken it on, and its first time without pointe shoes.`\
-https://www.nytimes.com/2026/12/08/arts/dance/william-forsythe-alvin-ailey-in-the-middle-somewhat-elevated.html
-
-**In Indonesia, Criticizing the Government Is Getting Dangerous**\
-`In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.`\
-https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html
 

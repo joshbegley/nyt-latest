@@ -1,3 +1,15 @@
+**K-Pop Group NewJeans to Return as a Duo After Feud With Label**\
+`The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.`\
+https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html
+
+**Is the White House Misusing TikTok Settlement Money?**\
+`The Trump administration has used TikTok settlement money to fund President Trump’s D.C. construction projects. The New York Times investigative reporter David Fahrenthold joins “The Daily” to explain how using the money this way fails to address harms to settlement victims and bypasses congressional oversight.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011332265/is-the-white-house-misusing-tiktok-settlement-money.html
+
+**Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party**\
+`Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.`\
+https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html
+
 **Live Updates: State Voter ID Law Reaches Supreme Court**\
 `Challengers to Arizona’s law say its voter registration rules and ability to purge its voter rolls in the weeks before an election violate federal law.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
