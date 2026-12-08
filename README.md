@@ -1,3 +1,7 @@
+**Songs From the Best Boxed Sets and Reissues of 2026**\
+`Hear unearthed recordings from Bob Dylan, the Talking Heads, Ma Rainey and more.`\
+https://www.nytimes.com/2026/12/08/arts/music/amplifier-newsletter-best-boxed-sets.html
+
 **One Family’s Story, Reported 2,000 Miles Apart**\
 `A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.`\
 https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html
@@ -165,8 +169,4 @@ https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-t
 **Vance Defends Secret Use of Tiktok Settlement on Trump’s Projects**\
 `Vice President JD Vance defended the Trump administration’s use of more than $300 million of settlement money on President Trump’s beautification projects. David Fahrenthold, a New York Times investigative reporter, joins “The Daily” to tell our host Rachel Abrams why that may be unconstitutional.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011332031/vance-defends-secret-use-of-tiktok-settlement-on-trumps-projects.html
-
-**Why Israel’s Emerging Government Appears Fragile**\
-`Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragile math.`\
-https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html
 

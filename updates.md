@@ -1,3 +1,11 @@
+**One Family’s Story, Reported 2,000 Miles Apart**\
+`A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.`\
+https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html
+
+**NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack**\
+`The Police Department announced that it had assigned an additional 100 officers to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
+https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html
+
 **John Fraser Returns to the West Village With Ondine**\
 `Maison Fabrice adds more bistro fare for Midtown, a new vodka option in Greenwich Village and more restaurant news.`\
 https://www.nytimes.com/2026/12/08/dining/nyc-restaurant-news.html
