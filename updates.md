@@ -1,3 +1,15 @@
+**Sustainable Shopping Tips**\
+`How to buy greener without breaking your budget.`\
+https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html
+
+**Will Solar Watches Replace Quartz? Some Experts Say Yes.**\
+`Will premium solar watches eventually replace conventional quartz timepieces? Some experts say it’s likely.`\
+https://www.nytimes.com/2026/12/08/fashion/watches-solar-movements-citizen.html
+
+**Steven Cheung, Trump’s Communications Director, Will Leave the White House**\
+`Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.`\
+https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html
+
 **In 1986, Frank Miller, Alan Moore and Art Spiegelman Changed Comics Forever**\
 `Works by Frank Miller, Alan Moore, Art Spiegelman and more made the year a breakthrough for American comic books, both artistically and commercially.`\
 https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html

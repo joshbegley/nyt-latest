@@ -1,3 +1,19 @@
+**Patek Philippe Looks to the Future**\
+`Thierry Stern has said his sons eventually will lead the company, ending speculation about a sale.`\
+https://www.nytimes.com/2026/12/08/fashion/watches-patek-philippe-thierry-stern-succession.html
+
+**What the U.S. Can Learn From the British Empire’s Bygone Era**\
+`Coercion could not save the British Empire — so why is the United States using its playbook?`\
+https://www.nytimes.com/2026/12/08/special-series/britain-empire-history-us-china.html
+
+**Ocasio-Cortez Made a High-Stakes Decision After Sharing Her Ambivalence With the World**\
+`The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.`\
+https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html
+
+**Jaeger-LeCoultre’s History Becomes a Video Game**\
+`Jaeger-LeCoultre has created a kind of treasure hunt that also focuses on horological complexities.`\
+https://www.nytimes.com/2026/12/08/fashion/watches-jaeger-lecoultre-video-game.html
+
 **Sustainable Shopping Tips**\
 `How to buy greener without breaking your budget.`\
 https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html
@@ -157,22 +173,6 @@ https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anh
 **Hundreds of Years Ago, a German Writer Predicted Our A.I. Dilemmas**\
 `In the 19th century, the writer E.T.A. Hoffmann prophesied that artificial beings would someday infiltrate the most human of experiences. He was right.`\
 https://www.nytimes.com/2026/12/08/special-series/artificial-intelligence-nelio-biedermann.html
-
-**New Images of Attack Satellite Highlight China’s Rapid Space Advances**\
-`China used the satellite to intercept a ballistic missile as Beijing catches up with the United States.`\
-https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html
-
-**House of Singer James Taylor Destroyed by Fire in Massachusetts**\
-`The Berkshires home was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.`\
-https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html
-
-**Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency**\
-`U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.`\
-https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
-
-**New Musical ‘The Heart’ Will Transplant to Broadway**\
-`“The Heart,” a new musical that wraps up a well-received Off Broadway run this week, will transfer to Broadway in March.`\
-https://www.nytimes.com/2026/12/08/theater/heart-musical-transplant-broadway.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
