@@ -1,3 +1,7 @@
+**AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists**\
+`The city’s chapter of the Democratic Socialists of America had hoped that Representative Alexandria Ocasio-Cortez would run for president instead of the Senate.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html
+
 **Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack**\
 `The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.`\
 https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html
