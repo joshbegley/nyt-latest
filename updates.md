@@ -1,3 +1,7 @@
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/08/us/politics/heres-the-latest.html
+
 **$950 Jeans?**\
 `It’s hard to justify Saint Laurent’s take on Levi’s 501s.`\
 https://www.nytimes.com/2026/12/08/style/950-levis-ysl-jeans.html

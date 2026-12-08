@@ -1,3 +1,15 @@
+**We Solved a $300 Million Mystery**\
+`The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National Park Service account used to fund President Trump’s favored Washington projects was actually a settlement payment from TikTok.`\
+https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html
+
+**‘Saigon’ Review: Feasts of Sorrows, Served 40 Years Apart in France and Vietnam**\
+`Crosscutting between two restaurants (one in 1956 Vietnam, the other 1996 France), Caroline Guiela Nguyen’s play sets in motion both tragedies and romances.`\
+https://www.nytimes.com/2026/12/08/theater/saigon-review-caroline-guiela-nguyen.html
+
+**AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists**\
+`The city’s chapter of the Democratic Socialists of America had been hoping Alexandria Ocasio-Cortez would run for president instead of the Senate.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html
+
 **$950 Jeans?**\
 `It’s hard to justify Saint Laurent’s take on Levi’s 501s.`\
 https://www.nytimes.com/2026/12/08/style/950-levis-ysl-jeans.html
@@ -38,8 +50,8 @@ https://www.nytimes.com/2026/12/08/books/review/ingeborg-bachmann-complete-stori
 `In this episode of “The Call,” Michael Barbaro calls The Times political correspondent Shane Goldmacher to unpack what Representative Alexandra Ocasio Cortez’s decision to run for Senate means for Democrats and the 2028 presidential race.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011332333/what-alexandria-ocasio-cortezs-senate-run-means-for-2028.html
 
-**U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China**\
-`An indictment of an executive accused of working on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.`\
+**U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China**\
+`An executive was said to have worked on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
 https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
 
 **Ocasio-Cortez Announces Run for Senate in 2028**\
@@ -157,12 +169,4 @@ https://www.nytimes.com/2026/12/08/briefing/the-best-performances.html
 **Two Deadly Train Attacks, Two Different Responses From Beijing**\
 `Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.`\
 https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html
-
-**The Secret Money Behind Trump’s D.C. Makeover**\
-`Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.`\
-https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html
-
-**What Happened After Trump Waived Pollution Rules, and New Trump Tower Plans in Vietnam**\
-`Plus, the story behind one of the world’s most famous photos.`\
-https://www.nytimes.com/2026/12/08/podcasts/the-headlines/trump-waived-pollution-rules.html
 
