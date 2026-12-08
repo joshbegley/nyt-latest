@@ -1,3 +1,7 @@
+**Knicks Owner Gave Trump an NBA Championship Ring**\
+`The New York Knicks declined to visit the White House, but on Monday James Dolan presented the president with a championship ring.`\
+https://www.nytimes.com/2026/12/07/nyregion/trump-knicks-championship-ring-dolan.html
+
 **Biden’s Search for a Presidential Library Site May Be Nearing a Conclusion**\
 `The former president’s library foundation has struggled to raise the money needed for a traditional presidential library. But now it has settled on a public library in Delaware as a site.`\
 https://www.nytimes.com/2026/12/07/us/politics/biden-presidential-library-wilmington.html
