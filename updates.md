@@ -1,3 +1,7 @@
+**AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media**\
+`The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.`\
+https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html
+
 **Kenyan High Court Voids Health Deal With U.S.**\
 `The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.`\
 https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html

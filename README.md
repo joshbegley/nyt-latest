@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/08/nyregion/campus-sexual-assault-universities-h
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html
 
 **Powering SpaceXSI’s Data Center Generates Surge in Air Pollution, Satellite Reveals**\
-`A SpaceXSI data center turned on its power plant. Then a satellite captured a huge plume of pollution.`\
+`The SpaceXSI data center in Tennessee may be the largest in the U.S. by power capacity. Researchers tracked emissions from the turbines used to power it.`\
 https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html
 
 **He Hunts for Just the Right Addition to His Watch Collection**\
