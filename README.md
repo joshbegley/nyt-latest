@@ -1,3 +1,7 @@
+**Biden’s Search for a Presidential Library Site May Be Nearing a Conclusion**\
+`Biden’s library foundation has settled on a public library in Delaware as a site after struggling to raise the money needed for a traditional presidential library.`\
+https://www.nytimes.com/2026/12/07/us/politics/biden-presidential-library-wilmington.html
+
 **Watch a Chinese Spacecraft Scoop Up Bits of an Asteroid**\
 `China is now the third country after Japan and the United States to boop a space rock and pick up pristine pieces to send to Earth.`\
 https://www.nytimes.com/2026/12/07/science/china-asteroid-sample-tianwen.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/07/nyregion/subway-attack-chef-brooklyn-murder-c
 **The Local: Inside St. Paul’s ‘Palazzo del Panettone’**\
 `Also, the Minnesotan named one of the most stylish people of 2026.`\
 https://www.nytimes.com/2026/12/07/briefing/cossetta-alimentari-panettone.html
-
-**Elizabeth Marshall Thomas Has Died. She Sought to Read Dogs’ Minds.**\
-`Trying to bridge the seemingly infinite gulf between human and canine psychology, she pushed boundaries with her best seller “The Hidden Life of Dogs.”`\
-https://www.nytimes.com/2026/12/07/books/elizabeth-marshall-thomas-dead.html
 
