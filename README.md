@@ -1,3 +1,7 @@
+**AOC Announced a 2028 Senate Run. How Have NY Democrats Responded?**\
+`The New York progressive wasted little time in announcing her big 2028 decision.`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html
+
 **Samuel Braslow, Who Investigated the World and Then His Own Cancer, Dies at 33**\
 `An award-winning reporter and photojournalist, he pursued answers about his cancer while planning a wedding with the woman he loved.`\
 https://www.nytimes.com/2026/12/08/us/samuel-braslow-dead.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine
 **Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf**\
 `Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.`\
 https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html
-
-**Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104**\
-`On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.`\
-https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
