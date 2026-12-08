@@ -1,3 +1,11 @@
+**What Did Jensen Huang Know, and When?**\
+`Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.`\
+https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html
+
+**Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party**\
+`Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.`\
+https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html
+
 **Layered Apple Loaf Cake**\
 `This apple cake recipe, adapted from a recipe by the Portuguese chef Joana Barrios in her cookbook “Palato Rico, Palato Pobre” offers big results for just a little effort.`\
 https://www.nytimes.com/video/dining/100000011330272/layered-apple-loaf-cake.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/08/well/live/hormone-therapy-menopause-brain-hea
 **Tina Brown’s Secret Society**\
 `For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son.`\
 https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html
-
-**Word of the Day: volition**\
-`This word has appeared in 28 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/08/learning/word-of-the-day-volition.html
-
-**Cough Into This iPad and A.I. Will Tell You if You Have TB**\
-`On a crowded Nigerian street corner, a pop-up lab tests passers-by for tuberculosis, an experiment that could make it cheaper and easier to help people who have the disease.`\
-https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html
 

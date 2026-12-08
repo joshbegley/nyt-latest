@@ -1,3 +1,11 @@
+**What Did Jensen Huang Know, and When?**\
+`Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.`\
+https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html
+
+**Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party**\
+`Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.`\
+https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html
+
 **Layered Apple Loaf Cake**\
 `This apple cake recipe, adapted from a recipe by the Portuguese chef Joana Barrios in her cookbook “Palato Rico, Palato Pobre” offers big results for just a little effort.`\
 https://www.nytimes.com/video/dining/100000011330272/layered-apple-loaf-cake.html
