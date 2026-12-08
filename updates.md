@@ -1,3 +1,19 @@
+**Patek Philippe Looks to the Future**\
+`Thierry Stern has said his sons eventually will lead the company, ending speculation about a sale.`\
+https://www.nytimes.com/2026/12/08/fashion/watches-patek-philippe-thierry-stern-succession.html
+
+**What the U.S. Can Learn From the British Empire’s Bygone Era**\
+`Coercion could not save the British Empire — so why is the United States using its playbook?`\
+https://www.nytimes.com/2026/12/08/special-series/britain-empire-history-us-china.html
+
+**Ocasio-Cortez Made a High-Stakes Decision After Sharing Her Ambivalence With the World**\
+`The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.`\
+https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html
+
+**Jaeger-LeCoultre’s History Becomes a Video Game**\
+`Jaeger-LeCoultre has created a kind of treasure hunt that also focuses on horological complexities.`\
+https://www.nytimes.com/2026/12/08/fashion/watches-jaeger-lecoultre-video-game.html
+
 **Sustainable Shopping Tips**\
 `How to buy greener without breaking your budget.`\
 https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html
