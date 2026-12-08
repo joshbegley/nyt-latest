@@ -1,3 +1,15 @@
+**Book Review: ‘The Complete Stories,’ by Ingeborg Bachmann**\
+`A new book collects the short fiction of the postwar Austrian writer Ingeborg Bachmann.`\
+https://www.nytimes.com/2026/12/08/books/review/ingeborg-bachmann-complete-stories.html
+
+**What Alexandria Ocasio-Cortez’s Senate Run Means for 2028**\
+`In this episode of “The Call,” Michael Barbaro calls The Times political correspondent Shane Goldmacher to unpack what Representative Alexandra Ocasio Cortez’s decision to run for Senate means for Democrats and the 2028 presidential race.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011332333/what-alexandria-ocasio-cortezs-senate-run-means-for-2028.html
+
+**U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China**\
+`The indictment is the first new criminal charge since revelations that Nvidia’s chief executive had an affair with an executive suspected by U.S. authorities of being a Chinese intelligence asset.`\
+https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
 **Ocasio-Cortez Announces Run for Senate in 2028**\
 `Representative Alexandria Ocasio-Cortez said on Tuesday she will run for Senate in 2028, forgoing a presidential bid.`\
 https://www.nytimes.com/video/us/100000011332205/aoc-senate-president.html
@@ -157,16 +169,4 @@ https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html
 **Merging Tesla With SpaceX Never Made Sense**\
 `The math behind the proposed merger of SpaceX and Tesla never added up.`\
 https://www.nytimes.com/2026/12/08/opinion/musk-tesla-spacex-merger.html
-
-**We Found the Best Grocery Store Maple Syrup**\
-`Our expert shares how it’s made, what to look for on a label, and which ones he recommends.`\
-https://www.nytimes.com/2026/12/08/us/we-found-the-best-grocery-store-maple-syrup.html
-
-**Advice for Israel’s Next Prime Minister**\
-`Gadi Eisenkot needs to create a culture of shared national purpose.`\
-https://www.nytimes.com/2026/12/08/opinion/israel-next-prime-minister-eisenkot.html
-
-**San Antonio ICE Shooting Tests Texas Democrats on Immigration**\
-`The shooting in San Antonio last week prompted outcry from Democrats and renewed attention to the limits of their ability to make immediate change.`\
-https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html
 

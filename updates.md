@@ -1,3 +1,7 @@
+**Ocasio-Cortez Announces Run for Senate in 2028**\
+`Representative Alexandria Ocasio-Cortez said on Tuesday she will run for Senate in 2028, forgoing a presidential bid.`\
+https://www.nytimes.com/video/us/100000011332205/aoc-senate-president.html
+
 **AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II**\
 `The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.`\
 https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html
