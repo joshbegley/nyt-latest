@@ -1,3 +1,11 @@
+**Powering SpaceXSI’s Data Center Generates Surge in Air Pollution, Satellite Reveals**\
+`A SpaceXSI data center turned on its power plant. Then a satellite captured a huge plume of pollution.`\
+https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html
+
+**He Hunts for Just the Right Addition to His Watch Collection**\
+`Matthew Dixon, a student in Melbourne, Australia, has spent the past few years looking for watches that attract him.`\
+https://www.nytimes.com/2026/12/08/fashion/watches-audemars-piguet-melbourne-australia.html
+
 **Patek Philippe Looks to the Future**\
 `Thierry Stern has said his sons eventually will lead the company, ending speculation about a sale.`\
 https://www.nytimes.com/2026/12/08/fashion/watches-patek-philippe-thierry-stern-succession.html

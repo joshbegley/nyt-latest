@@ -1,3 +1,11 @@
+**11 University Leaders Speak Before City Council on Campus Sexual Assault**\
+`Council members had questions for New York City schools about misconduct reports and student punishments in the wake of the Cornell University controversy.`\
+https://www.nytimes.com/2026/12/08/nyregion/11-university-leaders-speak-before-city-council-on-campus-sexual-assault.html
+
+**Ocasio-Cortez is popular among Democrats, but unproven statewide.**\
+`A recent poll had Alexandra Ocasio-Cr`\
+https://www.nytimes.com/2026/12/08/us/politics/ocasio-cortez-is-popular-among-democrats-but-unproven-statewide.html
+
 **Powering SpaceXSI’s Data Center Generates Surge in Air Pollution, Satellite Reveals**\
 `A SpaceXSI data center turned on its power plant. Then a satellite captured a huge plume of pollution.`\
 https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html
@@ -37,6 +45,10 @@ https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communication
 **In 1986, Frank Miller, Alan Moore and Art Spiegelman Changed Comics Forever**\
 `Works by Frank Miller, Alan Moore, Art Spiegelman and more made the year a breakthrough for American comic books, both artistically and commercially.`\
 https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html
+
+**AOC is Running for Senate. Who Might Replace Her in the House?**\
+`(No description)`\
+https://www.nytimes.com/2026/12/08/us/politics/aoc-house-replacement-candidates.html
 
 **Why Julianne Moore Was the Best Bad Actor This Year**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Julianne Moore for her role in “The Debut.” Moore plays Mona, a discounted, dissatisfied woman cast in a community theater musical that the show’s director doesn’t want her in. Moore has to find a way to “achieve the impossible.”`\
@@ -177,8 +189,4 @@ https://www.nytimes.com/2026/12/08/nyregion/james-patterson-manhattan-university
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
-
-**Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
-`The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
-https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 

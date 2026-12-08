@@ -1,3 +1,11 @@
+**Powering SpaceXSI’s Data Center Generates Surge in Air Pollution, Satellite Reveals**\
+`A SpaceXSI data center turned on its power plant. Then a satellite captured a huge plume of pollution.`\
+https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html
+
+**He Hunts for Just the Right Addition to His Watch Collection**\
+`Matthew Dixon, a student in Melbourne, Australia, has spent the past few years looking for watches that attract him.`\
+https://www.nytimes.com/2026/12/08/fashion/watches-audemars-piguet-melbourne-australia.html
+
 **Patek Philippe Looks to the Future**\
 `Thierry Stern has said his sons eventually will lead the company, ending speculation about a sale.`\
 https://www.nytimes.com/2026/12/08/fashion/watches-patek-philippe-thierry-stern-succession.html
@@ -165,14 +173,6 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011332265/is-the-white-ho
 **Author James Patterson Donates $50 Million to Manhattan University**\
 `The donation, which will go toward a new nursing school and other programs, is the largest in the university’s history.`\
 https://www.nytimes.com/2026/12/08/nyregion/james-patterson-manhattan-university-donation.html
-
-**AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II**\
-`The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.`\
-https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html
-
-**Hundreds of Years Ago, a German Writer Predicted Our A.I. Dilemmas**\
-`In the 19th century, the writer E.T.A. Hoffmann prophesied that artificial beings would someday infiltrate the most human of experiences. He was right.`\
-https://www.nytimes.com/2026/12/08/special-series/artificial-intelligence-nelio-biedermann.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
