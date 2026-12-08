@@ -1,3 +1,7 @@
+**Live Updates: Supreme Court to Consider Arizona’s Voting Law**\
+`Challengers to the state’s law say its voter I.D. rules and ability to purge its voter rolls in the weeks before an election violate federal law.`\
+https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
+
 **Trump’s Latest Kennedy Center Vision? So Many Columns.**\
 `The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.`\
 https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html
@@ -189,12 +193,4 @@ https://www.nytimes.com/2026/12/08/style/street-style-look-stripes-statement-bel
 **Democrats Promised to Expand Medicaid. Trump’s Cuts Complicate That.**\
 `Promises by incoming Democratic leaders in Georgia and other states to expand Medicaid could be hampered by reduced federal funding and new work requirements.`\
 https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html
-
-**Can Personal Color Analysis Help Streamline Your Wardrobe?**\
-`My journey into the world of color analysis, where certain hues and shades are your worst enemy.`\
-https://www.nytimes.com/2026/12/08/magazine/color-analysis-ayahausca.html
-
-**If This Planet Has Life, It May Be Close Enough to Visit**\
-`Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.`\
-https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html
 
