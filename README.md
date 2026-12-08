@@ -1,3 +1,7 @@
+**Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing**\
+`Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.`\
+https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html
+
 **Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf**\
 `Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.`\
 https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html
@@ -27,7 +31,7 @@ https://www.nytimes.com/2026/12/08/books/review/ingeborg-bachmann-complete-stori
 https://www.nytimes.com/video/podcasts/the-daily/100000011332333/what-alexandria-ocasio-cortezs-senate-run-means-for-2028.html
 
 **U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China**\
-`An indictment of an executive who worked on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.`\
+`An indictment of an executive accused of working on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.`\
 https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
 
 **Ocasio-Cortez Announces Run for Senate in 2028**\
@@ -98,8 +102,8 @@ https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-cen
 `The influential group of epidemiologists called on the C.D.C. to adopt the definition and adjust its tally of fatalities from the disease.`\
 https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html
 
-**Live Updates: State Voter ID Law Reaches Supreme Court**\
-`Challengers to Arizona’s laws say voter registration rules and the ability to purge voter rolls in the weeks before an election violate federal law.`\
+**Live Updates: Supreme Court Tangles Over Arizona Voter ID Law**\
+`The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
 https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
 
 **Trump’s Latest Kennedy Center Vision? So Many Columns.**\
@@ -165,8 +169,4 @@ https://www.nytimes.com/2026/12/08/crosswords/strands-sidekick-1011.html
 **The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.**\
 `The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.`\
 https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html
-
-**Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue**\
-`As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\
-https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html
 

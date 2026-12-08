@@ -1,3 +1,7 @@
+**Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
+`The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
+https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
+
 **Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf**\
 `Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.`\
 https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html

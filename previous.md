@@ -118,8 +118,8 @@ https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government
 `The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom`\
 https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html
 
-**Live Updates: Ocasio-Cortez Says She Will Run for Senate in 2028, Forgoing a Presidential Bid**\
-`The New York representative’s decision came two days after Senator Chuck Schumer said he would retire in 2028 and would have significant implications for the Democratic Party’s presidential primary race.`\
+**Live Updates: Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
+`The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
 https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president
 
 **What Did Jensen Huang Know, and When?**\
