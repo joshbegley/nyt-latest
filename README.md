@@ -1,3 +1,7 @@
+**Why Jensen Huang Isn’t Our National Champion**\
+`The former F.T.C. chair Lina Khan on the Nvidia C.E.O., socialism versus capitalism and the state of private equity.`\
+https://www.nytimes.com/2026/12/08/podcasts/why-jensen-huang-isnt-our-national-champion.html
+
 **Amanda Seyfried on ‘You Can See Everything’**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.” Morris sat down with Seyfried to ask about how she came to perform in the film, its enthusiastic reception and her evolving relationship with Elizabeth Holmes.`\
 https://www.nytimes.com/video/magazine/100000011330274/amanda-seyfried-on-you-can-see-everything.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
 **Teenagers Charged With Murder in Subway Killing**\
 `Two teenage boys, ages 17 and 13, were charged with second-degree murder in the killing of Liang Jiecai in New York City.`\
 https://www.nytimes.com/video/us/100000011331612/jacky-cai-liang-nyc-subway-attack-murder-charge.html
-
-**The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement**\
-`The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.`\
-https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html
 
