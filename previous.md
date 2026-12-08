@@ -38,7 +38,7 @@ https://www.nytimes.com/2026/12/08/podcasts/why-jensen-huang-isnt-our-national-c
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.” Morris sat down with Seyfried to ask about how she came to perform in the film, its enthusiastic reception and her evolving relationship with Elizabeth Holmes.`\
 https://www.nytimes.com/video/magazine/100000011330274/amanda-seyfried-on-you-can-see-everything.html
 
-**I Ran the Commerce Department. Howard Lutnick Is Giving China an Edge.**\
+**Blame Howard Lutnick**\
 `Export controls don’t work unless you enforce them.`\
 https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html
 
@@ -194,7 +194,7 @@ https://www.nytimes.com/2026/12/08/travel/sophie-nelisse-yellowjackets-heated-ri
 `Two decades after the film’s release, Cameron Diaz, Kate Winslet, Jude Law and Meyers reflected on their favorite moments.`\
 https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html
 
-**Live Updates: Far-Right Party Makes 2nd Bid to Run Part of Germany**\
-`Lawmakers were set to vote again on Tuesday after mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party.`\
+**Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945**\
+`The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.`\
 https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
 

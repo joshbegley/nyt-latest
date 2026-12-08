@@ -78,7 +78,7 @@ https://www.nytimes.com/2026/12/08/nyregion/transit-museum-codrington-nyc.html
 `A short memory can be a great convenience.`\
 https://www.nytimes.com/2026/12/08/opinion/trump-elites-accountability.html
 
-**My Favorite Thing to Do in the New Grand Theft Auto: Chores**\
+**What’s Exciting Millions of Grand Theft Auto VI Players? Chores.**\
 `In a game famed for its crimes, players are choosing the mundane.`\
 https://www.nytimes.com/2026/12/08/opinion/grand-theft-auto-chores.html
 

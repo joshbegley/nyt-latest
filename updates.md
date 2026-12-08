@@ -1,3 +1,11 @@
+**Blame Howard Lutnick**\
+`Export controls don’t work unless you enforce them.`\
+https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html
+
+**Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945**\
+`The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.`\
+https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right
+
 **Two Deadly Train Attacks, Two Different Responses From Beijing**\
 `Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.`\
 https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html
