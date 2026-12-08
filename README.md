@@ -1,3 +1,7 @@
+**In 1986, Frank Miller, Alan Moore and Art Spiegelman Changed Comics Forever**\
+`Works by Frank Miller, Alan Moore, Art Spiegelman and more made the year a breakthrough for American comic books, both artistically and commercially.`\
+https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html
+
 **Why Julianne Moore Was the Best Bad Actor This Year**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Julianne Moore for her role in “The Debut.” Moore plays Mona, a discounted, dissatisfied woman cast in a community theater musical that the show’s director doesn’t want her in. Moore has to find a way to “achieve the impossible.”`\
 https://www.nytimes.com/video/magazine/100000011330239/why-julianne-moore-was-the-best-bad-actor-this-year.html
@@ -147,7 +151,7 @@ https://www.nytimes.com/2026/12/08/special-series/artificial-intelligence-nelio-
 https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html
 
 **House of Singer James Taylor Destroyed by Fire in Massachusetts**\
-`The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.`\
+`The Berkshires home was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.`\
 https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html
 
 **Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency**\
