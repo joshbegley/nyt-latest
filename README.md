@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html
 
 **Biden’s Search for a Presidential Library Site May Be Nearing a Conclusion**\
-`Biden’s library foundation has settled on a public library in Delaware as a site after struggling to raise the money needed for a traditional presidential library.`\
+`The former president’s library foundation has struggled to raise the money needed for a traditional presidential library. But now it has settled on a public library in Delaware as a site.`\
 https://www.nytimes.com/2026/12/07/us/politics/biden-presidential-library-wilmington.html
 
 **Watch a Chinese Spacecraft Scoop Up Bits of an Asteroid**\
