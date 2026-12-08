@@ -1,3 +1,7 @@
+**California Open-Carry Ban Upheld by Appeals Court**\
+`The plaintiff said he would appeal the ruling to the Supreme Court.`\
+https://www.nytimes.com/2026/12/08/us/politics/guns-open-carry-california.html
+
 **Micha Bar-Am Has Died. His Photographs Helped Define Israel.**\
 `His work, including over 20 years with The New York Times, covered his country at peace and war.`\
 https://www.nytimes.com/2026/12/08/obituaries/micha-bar-am-dead.html
