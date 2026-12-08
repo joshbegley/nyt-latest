@@ -1,3 +1,7 @@
+**Teenagers Charged With Murder in Subway Killing**\
+`Two teenage boys, ages 17 and 13, were charged with second-degree murder in the killing of Liang Jiecai in New York City.`\
+https://www.nytimes.com/video/us/100000011331612/jacky-cai-liang-nyc-subway-attack-murder-charge.html
+
 **The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement**\
 `The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.`\
 https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/dining/100000011330297/hot-honey-baked-sweet-potat
 **Chocolate-Espresso Pie**\
 `This creamy, fluffy dessert, reminiscent of French silk pie, features layers of coffee and chocolate puddings topped with whipped cream, for deep mocha flavor.`\
 https://www.nytimes.com/video/dining/100000011330327/chocolate-espresso-pie.html
-
-**Smashed Chicken Meatballs With Suya and Charred Corn**\
-`The earthy, robust notes of suya spice taste best when paired with a protein seared over high heat. Here, it marinates ground chicken along with fresh chile, ginger and garlic, and seasons a peanut dressing that’s drizzled over the meatballs.`\
-https://www.nytimes.com/video/dining/100000011330299/smashed-chicken-meatballs-with-suya-and-charred-corn.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
