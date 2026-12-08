@@ -1,3 +1,7 @@
+**Kimmel Teases Trump for Leaning Hard on the John Wayne Name**\
+`“I guess the bright side is he finally named something after someone other than him,” Kimmel quipped about the president renaming landmarks for the actor.`\
+https://www.nytimes.com/2026/12/08/arts/television/latenight-jimmy-kimmel-trump-john-wayne.html
+
 **NYT Spelling Bee Answers for December 8, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/08/crosswords/spelling-bee-forum.html

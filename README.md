@@ -190,10 +190,6 @@ https://www.nytimes.com/2026/12/07/us/california-wildfire-sentencing-ronnie-stou
 `Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia.`\
 https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html
 
-**In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit**\
-`A jury found the fast food chain had illegally rescinded a job offer made to a disabled teenager who used a crutch to walk.`\
-https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html
-
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
 https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang

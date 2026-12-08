@@ -1,3 +1,7 @@
+**Kimmel Teases Trump for Leaning Hard on the John Wayne Name**\
+`“I guess the bright side is he finally named something after someone other than him,” Kimmel quipped about the president renaming landmarks for the actor.`\
+https://www.nytimes.com/2026/12/08/arts/television/latenight-jimmy-kimmel-trump-john-wayne.html
+
 **NYT Spelling Bee Answers for December 8, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/08/crosswords/spelling-bee-forum.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html
 **In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit**\
 `A jury found the fast food chain had illegally rescinded a job offer made to a disabled teenager who used a crutch to walk.`\
 https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html
-
-**Cranberry Sauce Spritz**\
-`This festive, fizzy non-alcoholic drink nods to two classic cocktail formats — the spritz and the “smash.”`\
-https://www.nytimes.com/video/dining/100000011330315/cranberry-sauce-spritz.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
