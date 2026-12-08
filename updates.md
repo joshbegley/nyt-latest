@@ -1,3 +1,15 @@
+**It Was a Quiet Night in an Arkansas Town. Then Came the Tornado.**\
+`After the Sunday storm ravaged one man’s home in Siloam Springs, he had to rely on memory to reach safety. More than 30 people were hurt, and dozens were displaced.`\
+https://www.nytimes.com/2026/12/07/us/siloam-springs-tornado-arkansas.html
+
+**Spasms of Political Violence Test Venezuelan Claims of New Era**\
+`An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass.`\
+https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html
+
+**Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions**\
+`Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.`\
+https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html
+
 **Bronx Subway Stabbing: NYPD Search for Suspect Who Killed Man in Fordham Heights Station**\
 `Michael Brown was stabbed at a subway station on Friday after an argument. Police have yet to arrest anyone in the attack.`\
 https://www.nytimes.com/2026/12/07/nyregion/bronx-subway-stabbing-safety-police-search.html
