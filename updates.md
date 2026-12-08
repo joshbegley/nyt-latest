@@ -1,3 +1,7 @@
+**The Great Capitulation Is Over. The Great Forgetting Has Begun.**\
+`A short memory can be surprisingly convenient.`\
+https://www.nytimes.com/2026/12/08/opinion/trump-elites-accountability.html
+
 **What Did Jensen Huang Know, and When?**\
 `Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.`\
 https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html
