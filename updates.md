@@ -1,3 +1,11 @@
+**After Hochul Proposes Tax Increases, Mamdani Is Ready to Ask for More**\
+`One day after Gov. Kathy Hochul unveiled plans to raise taxes on companies and the wealthy, Mayor Zohran Mamdani is expected to push for income tax increases on the rich.`\
+https://www.nytimes.com/2026/12/08/nyregion/hochul-mamdani-tax-the-rich.html
+
+**15-Minute Lesson Plan: Making Connections at the End of a Semester**\
+`How is what you’re learning in school connected to what’s happening in the world? How can a quick newspaper activity show that?`\
+https://www.nytimes.com/2026/12/08/learning/15-minute-lesson-plan-making-connections-at-the-end-of-a-semester.html
+
 **Kimmel Teases Trump for Leaning Hard on the John Wayne Name**\
 `“I guess the bright side is he finally named something after someone other than him,” Kimmel quipped about the president renaming landmarks for the actor.`\
 https://www.nytimes.com/2026/12/08/arts/television/latenight-jimmy-kimmel-trump-john-wayne.html
