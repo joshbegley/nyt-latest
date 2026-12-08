@@ -1,3 +1,7 @@
+**N.Y. Democrats begin to clear the field for Ocasio-Cortez’s Senate bid.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html
+
 **AOC’s Senate Run Could Set Up Pricey New York Democratic Primary**\
 `Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats — or Republicans — go all-out to challenge her?`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html

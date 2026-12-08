@@ -10,8 +10,8 @@ https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html
 `What will we eat? How will we study? What will we wear? Here’s what might be in store for all of us.`\
 https://www.nytimes.com/2026/12/08/special-series/future-experts-microbiome-dating-ai-fashion.html
 
-**N.Y. Democrats begin to clear the field for Ocasio-Cortez’s Senate bid.**\
-`(No description)`\
+**New York Democrats Start Clearing the Field for Ocasio-Cortez**\
+`The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her candidacy.`\
 https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html
 
 **NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack**\
