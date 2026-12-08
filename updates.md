@@ -1,3 +1,11 @@
+**Why Julianne Moore Was the Best Bad Actor This Year**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Julianne Moore for her role in “The Debut.” Moore plays Mona, a discounted, dissatisfied woman cast in a community theater musical that the show’s director doesn’t want her in. Moore has to find a way to “achieve the impossible.”`\
+https://www.nytimes.com/video/magazine/100000011330239/why-julianne-moore-was-the-best-bad-actor-this-year.html
+
+**U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China**\
+`An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
+https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
+
 **How This Coat Transformed John Turturro into a Pickpocket**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was John Turturro for his role in “The Only Living Pickpocket in New York.” Turturro plays the film’s titular thief, who wears a salt and pepper cashmere coat that acts as his accomplice — and an extension of his state of mind.`\
 https://www.nytimes.com/video/magazine/100000011330323/how-this-coat-transformed-john-turturro-into-a-pickpocket.html

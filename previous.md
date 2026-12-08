@@ -1,3 +1,7 @@
+**Why Julianne Moore Was the Best Bad Actor This Year**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Julianne Moore for her role in “The Debut.” Moore plays Mona, a discounted, dissatisfied woman cast in a community theater musical that the show’s director doesn’t want her in. Moore has to find a way to “achieve the impossible.”`\
+https://www.nytimes.com/video/magazine/100000011330239/why-julianne-moore-was-the-best-bad-actor-this-year.html
+
 **How This Coat Transformed John Turturro into a Pickpocket**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was John Turturro for his role in “The Only Living Pickpocket in New York.” Turturro plays the film’s titular thief, who wears a salt and pepper cashmere coat that acts as his accomplice — and an extension of his state of mind.`\
 https://www.nytimes.com/video/magazine/100000011330323/how-this-coat-transformed-john-turturro-into-a-pickpocket.html
@@ -91,7 +95,7 @@ https://www.nytimes.com/2026/12/08/books/review/ingeborg-bachmann-complete-stori
 https://www.nytimes.com/video/podcasts/the-daily/100000011332333/what-alexandria-ocasio-cortezs-senate-run-means-for-2028.html
 
 **U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China**\
-`An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
+`An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.`\
 https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html
 
 **Ocasio-Cortez Announces Run for Senate in 2028**\
@@ -161,10 +165,6 @@ https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-cen
 **Disease Experts Approve National Criteria for Measles Deaths**\
 `The influential group of epidemiologists called on the C.D.C. to adopt the definition and adjust its tally of fatalities from the disease.`\
 https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html
-
-**Here’s the latest.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/08/us/politics/heres-the-latest.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
