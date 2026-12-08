@@ -1,3 +1,7 @@
+**Jeanne Pruett, Grand Ole Opry Star Behind ‘Satin Sheets,’ Dies at 91**\
+`Ms. Pruett was also an accomplished songwriter and a member of the Grand Ole Opry for more than five decades.`\
+https://www.nytimes.com/2026/12/08/arts/jeanne-pruett-dead.html
+
 **Quote of the Day: She Was Expected to Die as a Toddler. Now, She’s a Teenager**\
 `Quotation of the Day for Tuesday, December 8, 2026.`\
 https://www.nytimes.com/2026/12/08/pageoneplus/quote-of-the-day-she-was-expected-to-die-as-a-toddler-now-shes-a-teenager.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html
 **Trump Threatens to Halt Ukraine Aid if Government Shuts Down**\
 `President Trump issued his threat on social media just days before funding is set to expire.`\
 https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html
-
-**T. Cullen Davis, Among Richest Men Ever Tried for Murder in U.S., Has Died**\
-`Witnesses said the oil tycoon was the armed intruder at the mansion of his ex-wife the night his 12-year-old stepdaughter was found dead. He has died at 93.`\
-https://www.nytimes.com/2026/12/07/us/t-cullen-davis-dead.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\

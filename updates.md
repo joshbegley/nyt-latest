@@ -1,3 +1,7 @@
+**Jeanne Pruett, Grand Ole Opry Star Behind ‘Satin Sheets,’ Dies at 91**\
+`Ms. Pruett was also an accomplished songwriter and a member of the Grand Ole Opry for more than five decades.`\
+https://www.nytimes.com/2026/12/08/arts/jeanne-pruett-dead.html
+
 **Quote of the Day: She Was Expected to Die as a Toddler. Now, She’s a Teenager**\
 `Quotation of the Day for Tuesday, December 8, 2026.`\
 https://www.nytimes.com/2026/12/08/pageoneplus/quote-of-the-day-she-was-expected-to-die-as-a-toddler-now-shes-a-teenager.html
