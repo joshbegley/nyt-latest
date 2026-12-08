@@ -1,3 +1,11 @@
+**U.S. Plans to Oust Canadian Military From Key American-Led Exercises**\
+`Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.`\
+https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html
+
+**Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
+`House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
+https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang
+
 **It Was a Quiet Night in an Arkansas Town. Then Came the Tornado.**\
 `After the Sunday storm ravaged one man’s home in Siloam Springs, he had to rely on memory to reach safety. More than 30 people were hurt, and dozens were displaced.`\
 https://www.nytimes.com/2026/12/07/us/siloam-springs-tornado-arkansas.html
