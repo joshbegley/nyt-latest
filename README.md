@@ -1,5 +1,9 @@
+**Trump’s Latest Kennedy Center Vision? So Many Columns.**\
+`The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.`\
+https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html
+
 **Vance Defends Secret Use of Tiktok Settlement on Trump’s Projects**\
-`Vice President JD Vance defended the Trump administration’s use of more than $300 million of settlement money on President Trump’s beautification projects. David Fahrenthold, a New York Times reporter, joins “The Daily” to tell our host Rachel Abrams why that may be unconstitutional.`\
+`Vice President JD Vance defended the Trump administration’s use of more than $300 million of settlement money on President Trump’s beautification projects. David Fahrenthold, a New York Times investigative reporter, joins “The Daily” to tell our host Rachel Abrams why that may be unconstitutional.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011332031/vance-defends-secret-use-of-tiktok-settlement-on-trumps-projects.html
 
 **Why Israel’s Emerging Government Appears Fragile**\
@@ -59,7 +63,7 @@ https://www.nytimes.com/2026/12/08/crosswords/strands-sidekick-1011.html
 https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html
 
 **Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue**\
-`As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\
+`As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html
 
 **Tom Cruise on ‘Digger’**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/08/magazine/color-analysis-ayahausca.html
 **If This Planet Has Life, It May Be Close Enough to Visit**\
 `Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.`\
 https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html
-
-**Book Review: ‘Friends,’ by Aurora Venturini**\
-`The Argentine writer Aurora Venturini examines the rich inner life of an aging artist in this posthumous book.`\
-https://www.nytimes.com/2026/12/08/books/review/aurora-venturini-friends.html
 
