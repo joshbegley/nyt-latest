@@ -1,3 +1,7 @@
+**Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack**\
+`The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.`\
+https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html
+
 **The A.I. Emergency Is Here: Break Glass Now**\
 `Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.`\
 https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html
@@ -10,7 +14,7 @@ https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html
 `Also, executives at a Nvidia customer were in contact with China’s spy agency. Here’s the latest at the end of Tuesday.`\
 https://www.nytimes.com/2026/12/08/briefing/ocasio-cortez-senate-bid.html
 
-**Republicans With 2028 Aspirations Splinter Over Nvidia Scandal**\
+**JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal**\
 `The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.`\
 https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html
 
@@ -181,10 +185,6 @@ https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html
 **Votes For and Against the Electoral College**\
 `Readers respond to an Opinion guest essay by Jesse Wegman.`\
 https://www.nytimes.com/2026/12/08/opinion/electoral-college.html
-
-**Book Review: ‘The Complete Stories,’ by Ingeborg Bachmann**\
-`A new book collects the short fiction of the postwar Austrian writer Ingeborg Bachmann.`\
-https://www.nytimes.com/2026/12/08/books/review/ingeborg-bachmann-complete-stories.html
 
 **Supreme Court Tangles Over Arizona Voter ID Law**\
 `The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\

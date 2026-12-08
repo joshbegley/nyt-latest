@@ -151,7 +151,7 @@ https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery
 https://www.nytimes.com/2026/12/08/theater/saigon-review-caroline-guiela-nguyen.html
 
 **AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists**\
-`The city’s chapter of the Democratic Socialists of America had been hoping Alexandria Ocasio-Cortez would run for president instead of the Senate.`\
+`The city’s chapter of the Democratic Socialists of America had hoped that Representative Alexandria Ocasio-Cortez would run for president instead of the Senate.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html
 
 **$950 Jeans?**\

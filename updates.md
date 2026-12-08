@@ -1,3 +1,11 @@
+**Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack**\
+`The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.`\
+https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html
+
+**JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal**\
+`The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.`\
+https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html
+
 **The A.I. Emergency Is Here: Break Glass Now**\
 `Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.`\
 https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html
