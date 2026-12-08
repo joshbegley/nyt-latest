@@ -1,3 +1,7 @@
+**The Best Performances**\
+`Who made our critic’s list?`\
+https://www.nytimes.com/2026/12/08/briefing/the-best-performances.html
+
 **Two Deadly Train Attacks, Two Different Responses From Beijing**\
 `Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.`\
 https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html
 **‘Yellowjackets’ and ‘Heated Rivalry’ Star Sophie Nélisse’s 5 Favorite Places in Montreal**\
 `A rising star in Hollywood, the actress reveals where to find doughnuts, vintage bargains or wintertime solace in her hometown.`\
 https://www.nytimes.com/2026/12/08/travel/sophie-nelisse-yellowjackets-heated-rivalry-montreal.html
-
-**‘The Holiday’ at 20 Years: Cameron Diaz and Nancy Meyers on the Film**\
-`Two decades after the film’s release, Cameron Diaz, Kate Winslet, Jude Law and Meyers reflected on their favorite moments.`\
-https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html
 
 **Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945**\
 `The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.`\
