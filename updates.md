@@ -1,3 +1,7 @@
+**What’s Exciting Millions of Grand Theft Auto VI Players? Chores.**\
+`In a game famed for its crimes, players are choosing the mundane.`\
+https://www.nytimes.com/2026/12/08/opinion/grand-theft-auto-chores.html
+
 **Blame Howard Lutnick**\
 `Export controls don’t work unless you enforce them.`\
 https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html
