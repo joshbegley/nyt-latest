@@ -1,3 +1,7 @@
+**Charity Lawson’s Wedding Style**\
+`The former Bachelorette and her husband, Dotun Olubeko, wore three looks for their wedding in Cabo, including classic ivory ensembles and vibrant Nigerian attire.`\
+https://www.nytimes.com/interactive/2026/12/08/style/charity-lawson-wedding-dotun-olubeko.html
+
 **Watch This NASA Astronaut Spin a Dreidel in Zero Gravity**\
 `The astronaut Jessica U. Meir commemorated Hanukkah aboard the International Space Station. In the vacuum of space, the top could spin forever.`\
 https://www.nytimes.com/2026/12/08/science/nasa-astronaut-dreidel-zero-gravity-hannukah.html
