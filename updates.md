@@ -1,3 +1,7 @@
+**The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement**\
+`The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.`\
+https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html
+
 **The West Is Rushing to Normalize the New Syria. At What Cost?**\
 `While the West moves to normalize ties with Syria, the lawlessness that was excused in the chaos of the fall of Assad has settled into the country’s new reality.`\
 https://www.nytimes.com/2026/12/08/opinion/syria-assads-west-normalize.html
