@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html
 `The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.`\
 https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html
 
-**Executives at Nvidia Customer Were in Contact With China’s Spy Agency**\
+**Executives at Megaspeed, an Nvidia Customer, Were in Contact With China’s Spy Agency**\
 `U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.`\
 https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html
 
