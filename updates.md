@@ -1,3 +1,7 @@
+**New York Democrats Start Clearing the Field for Ocasio-Cortez**\
+`The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her candidacy.`\
+https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html
+
 **N.Y. Democrats begin to clear the field for Ocasio-Cortez’s Senate bid.**\
 `(No description)`\
 https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html
