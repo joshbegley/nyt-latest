@@ -1,3 +1,7 @@
+**The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement**\
+`The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.`\
+https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html
+
 **The West Is Rushing to Normalize the New Syria. At What Cost?**\
 `While the West moves to normalize ties with Syria, the lawlessness that was excused in the chaos of the fall of Assad has settled into the country’s new reality.`\
 https://www.nytimes.com/2026/12/08/opinion/syria-assads-west-normalize.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/dining/100000011330327/chocolate-espresso-pie.html
 **Smashed Chicken Meatballs With Suya and Charred Corn**\
 `The earthy, robust notes of suya spice taste best when paired with a protein seared over high heat. Here, it marinates ground chicken along with fresh chile, ginger and garlic, and seasons a peanut dressing that’s drizzled over the meatballs.`\
 https://www.nytimes.com/video/dining/100000011330299/smashed-chicken-meatballs-with-suya-and-charred-corn.html
-
-**Haley Stevens, Democratic Outcast, Plans to Meet With Trump**\
-`The Michigan representative, who angered her party with a late endorsement of the Republican in her state’s Senate race, said she expected to visit the president this week at the White House.`\
-https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html
 
 **Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say**\
 `House lawmakers said testimony by Nvidia’s top lawyer that they released Monday had left them with more questions about the conduct of Jensen Huang, the chip maker’s chief executive.`\
