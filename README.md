@@ -1,3 +1,7 @@
+**Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce**\
+`Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.`\
+https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html
+
 **There Were More Types of Velociraptors Than We Previously Thought**\
 `The turkey-size terrors were much more diverse than previously thought.`\
 https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/09/arts/photography-triennial-after-dark.html
 **Was a van Gogh Sold Under Nazi Duress? A 98-Year-Old Presses His Claim.**\
 `Klaus Kallmann is asking the Musée d’Orsay to return one of its highlights in a test of France’s expanded Holocaust restitution laws.`\
 https://www.nytimes.com/2026/12/09/arts/van-gogh-painting-holocaust-restitution-law-nazis-duress.html
-
-**How Russia’s Oil Outpost in India Is Sending Fuel Back Home**\
-`A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.`\
-https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html
 
