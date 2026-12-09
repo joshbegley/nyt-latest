@@ -1,3 +1,7 @@
+**Alarming Liberal Groups, a Left-Leaning Nonprofit Slides Toward Collapse**\
+`Beyond Impact, which houses dozens of liberal nonprofits, told the organizations that it planned to “wind down,” setting off a quiet frenzy in the Democratic philanthropic world.`\
+https://www.nytimes.com/2026/12/09/us/politics/beyond-impact-democratic-nonprofit-collapse.html
+
 **Nvidia Outlines New Risks to Its Business in Filing**\
 `The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.`\
 https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.ht
 **Map: 3.4-Magnitude Earthquake Shakes the San Francisco Bay Area**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
-
-**As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies**\
-`The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.`\
-https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html
 
