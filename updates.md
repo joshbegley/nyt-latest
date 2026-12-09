@@ -1,3 +1,7 @@
+**Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government**\
+`The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html
+
 **The Missing Epstein Files, and a New Era of Space Warfare**\
 `Plus, the rise of adult Happy Meals.`\
 https://www.nytimes.com/2026/12/09/podcasts/the-headlines/epstein-files-space-warfare.html
