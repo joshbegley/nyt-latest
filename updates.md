@@ -1,3 +1,7 @@
+**Trump Wrote Directly to Fed Officials to Push for Lower Rates**\
+`President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.`\
+https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html
+
 **NYT Crossword Answers for Dec. 9, 2026**\
 `Steve Robinson makes his New York Times debut.`\
 https://www.nytimes.com/2026/12/08/crosswords/daily-puzzle-2026-12-09.html
