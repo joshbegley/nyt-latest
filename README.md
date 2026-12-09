@@ -1,4 +1,8 @@
-**Map: Earthquake Shakes the San Francisco Bay Area**\
+**Princess Diana’s Revenge Dress Sells for XX**\
+`The dress represented a cultural, political and social pivot point.`\
+https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html
+
+**Map: 3.6-Magnitude Earthquake Shakes the San Francisco Bay Area**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
 
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/opinion/supreme-court-packing-trump.html
 **5 Takeaways From Ezra Klein’s Interview With Barack Obama**\
 `The former president shares his advice to incoming Democrats.`\
 https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama-takeaways.html
-
-**Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch**\
-`The central bank is widely expected to raise interest rates again at its final gathering of the year.`\
-https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html
 

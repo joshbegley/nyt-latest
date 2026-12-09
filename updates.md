@@ -1,3 +1,7 @@
+**Map: Earthquake Shakes the San Francisco Bay Area**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
+
 **Map: Earthquake Shakes the North Pacific Ocean**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
