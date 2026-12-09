@@ -1,3 +1,7 @@
+**There Were More Types of Velociraptors Than We Previously Thought**\
+`The turkey-size terrors were much more diverse than previously thought.`\
+https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
+
 **Trump’s Immigration Agenda Dominates the Supreme Court’s Term**\
 `The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims.`\
 https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/09/arts/van-gogh-painting-holocaust-restitution-
 **How Russia’s Oil Outpost in India Is Sending Fuel Back Home**\
 `A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.`\
 https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html
-
-**How We Discovered What’s Missing From the Epstein Files**\
-`Combining specialized A.I. tools and traditional reporting, New York Times reporters found the government withheld documents possibly required to be released under the Epstein Files Transparency Act. Steve Eder, an investigative reporter for The Times, discusses the challenges of proving a negative.`\
-https://www.nytimes.com/video/insider/100000011319575/how-we-discovered-whats-missing-from-the-epstein-files.html
 
