@@ -1,3 +1,7 @@
+**STEM Video Contest: Choose a Question, Ask an Expert**\
+`We invite teenagers to create a video, up to two minutes long, that addresses a STEM- or health-related question and includes an interview with an expert. Contest dates: Jan. 6-Feb. 17, 2027.`\
+https://www.nytimes.com/2026/12/09/learning/stem-video-contest-choose-a-question-ask-an-expert.html
+
 **Police Fatally Shoot Man After He Shot Woman in Queens**\
 `The officers were on patrol in Queens, when they saw the man shooting at the woman on Tuesday night, the police said.`\
 https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
