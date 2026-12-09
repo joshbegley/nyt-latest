@@ -1,3 +1,7 @@
+**Rubio Says U.S. Agencies Have Differences Over Chip Exports and Spy Scandal**\
+`Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.`\
+https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html
+
 **Agriculture Department Opens Investigation Into Two Meatpackers**\
 `Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.`\
 https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html

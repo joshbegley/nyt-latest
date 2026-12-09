@@ -1,3 +1,7 @@
+**Rubio Says U.S. Agencies Have Differences Over Chip Exports and Spy Scandal**\
+`Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.`\
+https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html
+
 **Agriculture Department Opens Investigation Into Two Meatpackers**\
 `Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.`\
 https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/t-magazine/solo-travel-ideas-holiday-season-h
 **52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding**\
 `Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.`\
 https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html
-
-**Sundance Unveils Its First Boulder Lineup**\
-`The selections in Boulder, Colo., include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
-https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
