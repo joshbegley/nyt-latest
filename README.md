@@ -82,7 +82,7 @@ https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.h
 `Princess Diana’s famous “revenge dress” has sold for $5.8 million for a total of $7.2 million, including the buyer’s premium, at an auction in New York. Vanessa Friedman, our chief fashion critic, explains the dress’s impact.`\
 https://www.nytimes.com/video/style/100000011326021/princess-dianas-revenge-dress-sells-for-a-record-amount.html
 
-**Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates**\
+**November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates**\
 `Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.`\
 https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html
 
@@ -181,12 +181,4 @@ https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charg
 **Peter Young, Artist Who Rebelled Against His Early Success, Has Died**\
 `He rapidly attracted attention from top art dealers in the late 1960s and then left New York, fearing the sudden fame that befell him. He was 86.`\
 https://www.nytimes.com/2026/12/09/arts/design/peter-young-dead.html
-
-**What Happens to Migrants After They’re Sent to ‘Third Countries’?**\
-`The deals under which more than 30 nations have agreed to accept U.S. deportees have been shrouded in secrecy, as have the logistics and scale of the effort.`\
-https://www.nytimes.com/2026/12/09/us/politics/what-happens-to-deported-immigrants.html
-
-**Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
-`A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
-https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
 
