@@ -1,3 +1,15 @@
+**Nancy Pelosi Delivers Farewell Speech to House of Representatives**\
+`Representative Nancy Pelosi, the first and only female House speaker, delivered her farewell speech on Tuesday.`\
+https://www.nytimes.com/video/us/politics/100000011334084/nancy-pelosi-farewell-speech.html
+
+**The 1876 Brooklyn Theater Fire Is One of NYC’s Deadliest. Hardly Anyone Knows of It.**\
+`A fire at a packed theater killed nearly 300 people, 103 of them never identified. An amateur historian asks, Why does nobody know about this?`\
+https://www.nytimes.com/2026/12/09/nyregion/brooklyn-theater-fire-1876.html
+
+**NYT Spelling Bee Answers for December 9, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/09/crosswords/spelling-bee-forum.html
+
 **Desi Lydic Celebrates AOC’s Senate Run**\
 `“She could run for Senate, she could run for president, she could leave the big city and meet a cute gingerbread salesman in her hometown who teaches her the meaning of Christmas,” Lydic said.`\
 https://www.nytimes.com/2026/12/09/arts/television/late-night-desi-lydic-aoc-senate.html
@@ -177,18 +189,6 @@ https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art
 **AOC is Running for Senate. Who Could Replace Her in the House?**\
 `Among the names that political insiders believe could run for Representative Alexandria Ocasio-Cortez’s seat are several members of the New York City Council.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-house-replacement-candidates.html
-
-**Why Julianne Moore Was the Best Bad Actor This Year**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Julianne Moore for her role in “The Debut.” Moore plays Mona, a discounted, dissatisfied woman cast in a community theater musical that the show’s director doesn’t want her in. Moore has to find a way to “achieve the impossible.”`\
-https://www.nytimes.com/video/magazine/100000011330239/why-julianne-moore-was-the-best-bad-actor-this-year.html
-
-**How This Coat Transformed John Turturro into a Pickpocket**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was John Turturro for his role in “The Only Living Pickpocket in New York.” Turturro plays the film’s titular thief, who wears a salt and pepper cashmere coat that acts as his accomplice — and an extension of his state of mind.`\
-https://www.nytimes.com/video/magazine/100000011330323/how-this-coat-transformed-john-turturro-into-a-pickpocket.html
-
-**Trump Celebrates Kennedy Center Honors at Capital One Arena**\
-`After a federal judge ruled to allow the Kennedy Center for the Performing Arts to close for two years for renovation, the center marked its annual Honors ceremony offsite for the first time.`\
-https://www.nytimes.com/video/us/100000011332433/trump-kennedy-center-honors.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
