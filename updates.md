@@ -1,3 +1,7 @@
+**The Missing Epstein Files, and a New Era of Space Warfare**\
+`Plus, the rise of adult Happy Meals.`\
+https://www.nytimes.com/2026/12/09/podcasts/the-headlines/epstein-files-space-warfare.html
+
 **Inside the Freakout Over Encryption**\
 `Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm.`\
 https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html

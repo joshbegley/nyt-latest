@@ -1,3 +1,7 @@
+**The Missing Epstein Files, and a New Era of Space Warfare**\
+`Plus, the rise of adult Happy Meals.`\
+https://www.nytimes.com/2026/12/09/podcasts/the-headlines/epstein-files-space-warfare.html
+
 **Inside the Freakout Over Encryption**\
 `Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm.`\
 https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html
 **He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.**\
 `Plans for an Orthodox Jewish prayer service, or minyan, at a suburban Ohio home led to a local dispute that has landed at the Supreme Court.`\
 https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html
-
-**Word of the Day: piecemeal**\
-`This word has appeared in 69 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/09/learning/word-of-the-day-piecemeal.html
 
