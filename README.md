@@ -1,3 +1,7 @@
+**Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government**\
+`The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html
+
 **The Missing Epstein Files, and a New Era of Space Warfare**\
 `Plus, the rise of adult Happy Meals.`\
 https://www.nytimes.com/2026/12/09/podcasts/the-headlines/epstein-files-space-warfare.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/09/well/wellness-spa-clinic-death-risks.html
 **Best Theater of 2026**\
 `Our chief theater critic on this year’s 10 best plays and musicals, on and Off Broadway.`\
 https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html
-
-**He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.**\
-`Plans for an Orthodox Jewish prayer service, or minyan, at a suburban Ohio home led to a local dispute that has landed at the Supreme Court.`\
-https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html
 
