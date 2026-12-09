@@ -186,7 +186,3 @@ https://www.nytimes.com/2026/12/09/arts/julius-paul-posters-collection-museum.ht
 `The former president discusses how Democrats should use their power, what A.I. regulation should look like, and his case for ending the filibuster.`\
 https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html
 
-**This Was the Year A.I. in Documentaries Became (Worryingly) Widespread**\
-`The altered images can be distracting or puzzling but never seem essential. The filmmakers say such tools create deeper connections for the audience. Do they?`\
-https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html
-
