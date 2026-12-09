@@ -1,3 +1,7 @@
+**House Votes to Ban Sales of Chinese Cars in the U.S.**\
+`Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.`\
+https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html
+
 **A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912**\
 `After midnight, The Times received an ominous bulletin. Here’s the story of how the newsroom went to work.`\
 https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html
