@@ -1,3 +1,7 @@
+**The Far-Right AfD’s Win in Germany Rattles Europe**\
+`A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.`\
+https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html
+
 **Trump Insists Putin Wants Peace. Europe Isn’t Buying It.**\
 `European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.`\
 https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html

@@ -1,3 +1,7 @@
+**The Far-Right AfD’s Win in Germany Rattles Europe**\
+`A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.`\
+https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html
+
 **Trump Insists Putin Wants Peace. Europe Isn’t Buying It.**\
 `European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.`\
 https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-d
 **Jaeger-LeCoultre’s History Becomes a Video Game**\
 `Jaeger-LeCoultre has created a kind of treasure hunt that also focuses on horological complexities.`\
 https://www.nytimes.com/2026/12/08/fashion/watches-jaeger-lecoultre-video-game.html
-
-**Sustainable Shopping Tips**\
-`How to buy greener without breaking your budget.`\
-https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
