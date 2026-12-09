@@ -1,3 +1,7 @@
+**Tiny Love Stories: ‘It’s Stupid to Fight So Much and Not Be Married’**\
+`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
+https://www.nytimes.com/2026/12/09/style/tiny-modern-love-stories-stupid-to-fight-so-much-and-not-be-married.html
+
 **Wrongful Death Lawsuit Against D4vd Is Dropped by Victim’s Family**\
 `The family of Celeste Rivas Hernandez, the 14-year-old whom the singer D4vd is accused of murdering, had sought unspecified damages from him, his mother and others.`\
 https://www.nytimes.com/2026/12/09/arts/music/d4vd-celeste-rivas-hernandez-lawsuit-dropped.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/video/us/politics/100000011324112/what-is-somebody-who-i
 **‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options**\
 `The progressive movement has momentum but no obvious front-runner for the next presidential contest after the congresswoman’s decision to run for the Senate.`\
 https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html
-
-**The Supreme Court Can Help Stop Harmful Third-Country Removals**\
-`A case that goes in front of the Supreme Court on Wednesday could unravel a major piece of the harmful policy of third-country removals.`\
-https://www.nytimes.com/2026/12/09/opinion/deportation-supreme-court-third-country.html
 
