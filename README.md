@@ -1,3 +1,7 @@
+**The Good List: 6 Things to Add Delight to Your Day**\
+`Lost things found, tiny detail work and a love letter to the unpopular.`\
+https://www.nytimes.com/2026/12/09/briefing/the-good-list-sharks-sufjan.html
+
 **Is World War III Closer Than We Think?**\
 `Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.`\
 https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/09/arts/design/peter-young-dead.html
 **What Happens to Migrants After They’re Sent to ‘Third Countries’?**\
 `The deals under which more than 30 nations have agreed to accept U.S. deportees have been shrouded in secrecy, as have the logistics and scale of the effort.`\
 https://www.nytimes.com/2026/12/09/us/politics/what-happens-to-deported-immigrants.html
-
-**STEM Video Contest: Choose a Question, Ask an Expert**\
-`We invite teenagers to create a video, up to two minutes long, that addresses a STEM- or health-related question and includes an interview with an expert. Contest dates: Jan. 6-Feb. 17, 2027.`\
-https://www.nytimes.com/2026/12/09/learning/stem-video-contest-choose-a-question-ask-an-expert.html
 
 **Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\

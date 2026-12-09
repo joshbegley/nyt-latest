@@ -1,3 +1,7 @@
+**Is World War III Closer Than We Think?**\
+`Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.`\
+https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html
+
 **Swedish Academic Andreas Malm Was Expelled From France. Why?**\
 `The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him.`\
 https://www.nytimes.com/2026/12/09/opinion/andreas-malm-sweden-france.html

@@ -1,3 +1,7 @@
+**Is World War III Closer Than We Think?**\
+`Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.`\
+https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html
+
 **Swedish Academic Andreas Malm Was Expelled From France. Why?**\
 `The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him.`\
 https://www.nytimes.com/2026/12/09/opinion/andreas-malm-sweden-france.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/09/us/politics/what-happens-to-deported-immigran
 **STEM Video Contest: Choose a Question, Ask an Expert**\
 `We invite teenagers to create a video, up to two minutes long, that addresses a STEM- or health-related question and includes an interview with an expert. Contest dates: Jan. 6-Feb. 17, 2027.`\
 https://www.nytimes.com/2026/12/09/learning/stem-video-contest-choose-a-question-ask-an-expert.html
-
-**Police Fatally Shoot Man After He Shot Woman in Queens**\
-`The officers were on patrol in Jamaica when they saw the man shooting at the woman on Tuesday night, the police said.`\
-https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
 
 **Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
