@@ -1,3 +1,7 @@
+**Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors**\
+`Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”`\
+https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html
+
 **Top Commander Pushed for More Planning in Secret Message Before War**\
 `The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.`\
 https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html
@@ -20,7 +24,7 @@ https://www.nytimes.com/2026/12/09/briefing/supreme-court-deportations-fed-rates
 
 **Patel Stops in Russia for Mystery Visit**\
 `The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.`\
-https://www.nytimes.com/2026/12/09/us/politics/patel-stops-in-russia-for-mystery-visit.html
+https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html
 
 **Trump Orders Review of Pardon Industry He Helped Create**\
 `The president tasked his White House lawyers with determining whether clemency seekers paid for assistance.`\
@@ -115,7 +119,7 @@ https://www.nytimes.com/2026/12/09/style/gingers-brooklyn-lesbian-bar.html
 https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html
 
 **Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack**\
-`Mayor Zohran Mamdani will meet with Asian American leaders on Wednesday after a Chinese immigrant was killed in an assault on the subway.`\
+`Mayor Zohran Mamdani met with Asian American leaders after a Chinese immigrant was killed in an assault on the subway. He told them that his first response to the attack was inadequate.`\
 https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html
 
 **Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.**\
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.htm
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
-
-**My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
-`I’m wondering what obligation I might have to find out how it came to be in my family’s possession.`\
-https://www.nytimes.com/2026/12/09/magazine/grandmothers-ring-history-ethics.html
 
