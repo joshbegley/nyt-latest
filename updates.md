@@ -1,3 +1,15 @@
+**Live Updates: Supreme Court to Consider Trump’s Rapid Deportations to 3rd Countries**\
+`The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
+
+**My Brother Needs Help, but His Wife Is Obsessed With Their Dog. Help!**\
+`A reader worries that her sister-in-law is prioritizing an old and incontinent pet over the care of her disabled husband.`\
+https://www.nytimes.com/2026/12/09/style/caregiving-in-laws.html
+
+**What Can Democrats Do to Make Raising a Family More Affordable?**\
+`Progress on paid leave, child care or the child tax credit seems possible, but some members of both parties wonder if that’s thinking too narrowly.`\
+https://www.nytimes.com/2026/12/09/upshot/family-policies-affordable-democrats.html
+
 **Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu**\
 `Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html
