@@ -1,3 +1,7 @@
+**Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say**\
+`The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.`\
+https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
+
 **Kazuo Ishiguro on a World Without Work**\
 `What would a world without work look like? On “The Ezra Klein Show,” Kazuo Ishiguro and Ezra Klein discuss how capitalism taught us to equate jobs with self-worth, and the challenge of finding meaning outside the system.`\
 https://www.nytimes.com/video/opinion/100000011317550/kazuo-ishiguro-on-a-world-without-work.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/special-series/future-experts-microbiome-dati
 **New York Democrats Start Clearing the Field for Ocasio-Cortez**\
 `The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her candidacy.`\
 https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html
-
-**NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef**\
-`The Police Department announced that it had assigned an additional 100 officers to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.`\
-https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\

@@ -1,3 +1,7 @@
+**Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say**\
+`The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.`\
+https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
+
 **What to Know About Alexandria Ocasio-Cortez and Her 2028 Senate Run**\
 `Representative Alexandria Ocasio-Cortez says she will run for the U.S. Senate. She has become a prominent progressive leader since joining Congress in 2019.`\
 https://www.nytimes.com/2026/12/08/nyregion/aoc-senate-run-policies.html
