@@ -1,3 +1,11 @@
+**A ‘Generational Talent’**\
+`We take a look at Representative Alexandria Ocasio-Cortez.`\
+https://www.nytimes.com/2026/12/09/briefing/alexandria-ocasio-cortez.html
+
+**Iran Shuts Down to Contend With Flu and Energy Crisis**\
+`The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html
+
 **Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government**\
 `The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html

@@ -1,3 +1,11 @@
+**A ‘Generational Talent’**\
+`We take a look at Representative Alexandria Ocasio-Cortez.`\
+https://www.nytimes.com/2026/12/09/briefing/alexandria-ocasio-cortez.html
+
+**Iran Shuts Down to Contend With Flu and Energy Crisis**\
+`The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html
+
 **Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government**\
 `The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/09/arts/music/ahmad-jamal-jazz-music.html
 **How to Shop for Night Stands**\
 `You may need to rethink what you want your night stands to do for you.`\
 https://www.nytimes.com/2026/12/09/realestate/shopping-for-night-stands.html
-
-**Death at the Wellness Clinic**\
-`An incident in the Bronx this summer underscores the potential dangers of under-regulated med spas and wellness centers.`\
-https://www.nytimes.com/2026/12/09/well/wellness-spa-clinic-death-risks.html
-
-**Best Theater of 2026**\
-`Our chief theater critic on this year’s 10 best plays and musicals, on and Off Broadway.`\
-https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html
 
