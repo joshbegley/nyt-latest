@@ -1,3 +1,7 @@
+**VHS-Era Law May Protect Internet Privacy, Supreme Court Rules**\
+`In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.`\
+https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html
+
 **Long Covid Demands Real Scientific Answers**\
 `Attributing the symptoms of this illness and others to anxiety often prevents further diagnoses and effective treatments.`\
 https://www.nytimes.com/2026/12/09/special-series/long-covid-scientific-answers.html
@@ -91,7 +95,7 @@ https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
 **Live Updates: Fed Raises Rates Again and Plans for More**\
-`The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to bring inflation down.`\
+`The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
 
 **My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.htm
 **As Democrats Look to 2028, the Center Left Seems to Dominate Their Field**\
 `Representative Alexandria Ocasio-Cortez’s decision not to run for president means that the party’s most prominent likely candidates all practice a more moderate brand of politics.`\
 https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presidential-race.html
-
-**Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project**\
-`An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.`\
-https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html
 
 **Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
