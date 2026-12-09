@@ -1,3 +1,7 @@
+**Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison**\
+`A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.`\
+https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html
+
 **After Subway Attack, Fear of Violence Renews Among Asian Americans**\
 `The killing of Liang Jiecai has reignited safety concerns among Asians after a rise in hate crimes in New York City during and after the Covid pandemic.`\
 https://www.nytimes.com/2026/12/08/nyregion/subway-attack-fear-asian-americans.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/theater/saigon-review-caroline-guiela-nguyen.
 **AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists**\
 `The city’s chapter of the Democratic Socialists of America had hoped that Representative Alexandria Ocasio-Cortez would run for president instead of the Senate.`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html
-
-**$950 Jeans?**\
-`It’s hard to justify Saint Laurent’s take on Levi’s 501s.`\
-https://www.nytimes.com/2026/12/08/style/950-levis-ysl-jeans.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
