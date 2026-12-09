@@ -1,3 +1,7 @@
+**In Kyiv, It’s Obvious That Putin Is Not Preparing for Peace**\
+`European unity is not a slogan. It is a survival strategy.`\
+https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html
+
 **Quote of the Day: Roadie’s Trove Of Beatle Magic Appears at Last**\
 `Quotation of the Day for Wednesday, December 09, 2026.`\
 https://www.nytimes.com/2026/12/09/pageoneplus/quote-of-the-day-roadies-trove-of-beatle-magic-appears-at-last.html
