@@ -1,3 +1,7 @@
+**James Taylor Was a Joyful Caretaker of His Berkshires Home**\
+`The singer’s home was destroyed by a fire on Monday. He had documented his bucolic life there in photos, videos and on social media over the years.`\
+https://www.nytimes.com/2026/12/09/arts/music/james-taylor-berkshire-house-fire.html
+
 **Colombia’s President Says He Was Targeted in a Drone Attack**\
 `President Abelardo De La Espriella said an explosive drone had targeted his helicopter, killing a person several blocks from the landing pad.`\
 https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/dining/restaurant-review-bar-a-part-nyc.html
 **Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm**\
 `The company announced it would revive its line of microfilm as concern over cyberattacks and data loss have prompted renewed interest in analog records.`\
 https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html
-
-**Happy Meals for Adults**\
-`Adults are ordering fast food meals for the merch this holiday season.`\
-https://www.nytimes.com/2026/12/09/briefing/happy-meals-for-adults.html
 
