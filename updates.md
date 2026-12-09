@@ -1,3 +1,11 @@
+**Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports**\
+`Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.`\
+https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html
+
+**Colombia’s President Says He Was Targeted in a Drone Attack**\
+`President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter, killing a woman blocks from the landing pad.`\
+https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
+
 **Rubio Says U.S. Agencies Have Differences Over Chip Exports and Spy Scandal**\
 `Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.`\
 https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html
