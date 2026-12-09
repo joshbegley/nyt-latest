@@ -20,7 +20,7 @@ https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-su
 
 **Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.**\
 `Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”`\
-https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html
+https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
 
 **House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive**\
 `The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
@@ -79,7 +79,7 @@ https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
 **Live Updates: Fed Raises Rates Again and Plans for More**\
-`The Federal Reserve raised interest rates by a quarter point for the second time this year, and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, is answering questions about the economy.`\
+`The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to bring inflation down.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
 
 **My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
