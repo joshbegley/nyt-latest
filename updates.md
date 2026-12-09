@@ -1,3 +1,7 @@
+**Ex-NBA Player Malik Beasley Pleads Guilty to Rigging Performances in Gambling Case**\
+`Malik Beasley and a former teammate decided how many points he would score in a given game, leading to huge paydays for bettors and help with his own gambling debt, prosecutors said.`\
+https://www.nytimes.com/2026/12/09/nyregion/nba-malik-beasley-guilty-sports-betting.html
+
 **VHS-Era Law May Protect Internet Privacy, Supreme Court Rules**\
 `In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.`\
 https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html

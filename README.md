@@ -1,3 +1,11 @@
+**Swedish Academic Andreas Malm Was Expelled From France. Why?**\
+`The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him.`\
+https://www.nytimes.com/2026/12/09/opinion/andreas-malm-sweden-france.html
+
+**Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress**\
+`Making her farewell rounds on Capitol Hill, the former speaker said Congress had failed to serve as a check on President Trump but could renew its role as Democrats assume power next month.`\
+https://www.nytimes.com/2026/12/09/us/politics/nancy-pelosi-farewell-congress-trump.html
+
 **Ex-NBA Player Malik Beasley Pleads Guilty to Rigging Performances in Gambling Case**\
 `Malik Beasley and a former teammate decided how many points he would score in a given game, leading to huge paydays for bettors and help with his own gambling debt, prosecutors said.`\
 https://www.nytimes.com/2026/12/09/nyregion/nba-malik-beasley-guilty-sports-betting.html
@@ -177,10 +185,6 @@ https://www.nytimes.com/2026/12/09/learning/stem-video-contest-choose-a-question
 **Police Fatally Shoot Man After He Shot Woman in Queens**\
 `The officers were on patrol in Jamaica when they saw the man shooting at the woman on Tuesday night, the police said.`\
 https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
-
-**Boris Cherny: Here’s Where I Think A.I. Is Headed**\
-`Will the technology go the way of dystopian science fiction, or could it usher in the next Renaissance?`\
-https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html
 
 **Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
