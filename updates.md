@@ -1,3 +1,7 @@
+**Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu**\
+`Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html
+
 **15-Minute Lesson Plan: Explaining Why a Topic Matters**\
 `When writing or speaking about an issue or idea in a STEM field, how can you help your audience understand why it is relevant to them?`\
 https://www.nytimes.com/2026/12/09/learning/15-minute-lesson-plan-explaining-why-a-topic-matters.html

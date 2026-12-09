@@ -55,7 +55,7 @@ https://www.nytimes.com/2026/12/09/crosswords/wordle-review-2000.html
 https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html
 
 **Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu**\
-`Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.`\
+`Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html
 
 **Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects**\
