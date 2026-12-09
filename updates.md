@@ -1,3 +1,11 @@
+**Happy Meals for Adults**\
+`Adults are ordering fast food meals for the merch this holiday season.`\
+https://www.nytimes.com/2026/12/09/briefing/happy-meals-for-adults.html
+
+**How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop**\
+`More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.`\
+https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html
+
 **Live Updates: Supreme Court Considers Trump’s Rapid Deportations to 3rd Countries**\
 `The justices pressed the Trump administration about whether deportees should be given a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country

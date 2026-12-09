@@ -1,3 +1,7 @@
+**Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm**\
+`The company announced it would revive its line of microfilm as concern over cyberattacks and data loss have prompted renewed interest in analog records.`\
+https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html
+
 **Happy Meals for Adults**\
 `Adults are ordering fast food meals for the merch this holiday season.`\
 https://www.nytimes.com/2026/12/09/briefing/happy-meals-for-adults.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/insider/trans-teens-health-news-reporting.htm
 **A Week to Remember in New York Politics**\
 `There were big changes for key players as Senator Chuck Schumer announced his retirement and Representative Alexandria Ocasio-Cortez threw her hat in the ring for his seat.`\
 https://www.nytimes.com/2026/12/09/nyregion/a-week-to-remember-in-new-york-politics.html
-
-**Which $1 Million Home Would You Pick?**\
-`This week’s listings are in Denver, Reno, Nev., and Savannah, Ga.`\
-https://www.nytimes.com/2026/12/09/realestate/which-1-million-home-would-you-pick.html
 
