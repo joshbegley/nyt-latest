@@ -1,3 +1,7 @@
+**What to Know About Alexandria Ocasio-Cortez and Her 2028 Senate Run**\
+`Representative Alexandria Ocasio-Cortez says she will run for the U.S. Senate. She has become a prominent progressive leader since joining Congress in 2019.`\
+https://www.nytimes.com/2026/12/08/nyregion/aoc-senate-run-policies.html
+
 **Kazuo Ishiguro on a World Without Work**\
 `What would a world without work look like? On “The Ezra Klein Show,” Kazuo Ishiguro and Ezra Klein discuss how capitalism taught us to equate jobs with self-worth, and the challenge of finding meaning outside the system.`\
 https://www.nytimes.com/video/opinion/100000011317550/kazuo-ishiguro-on-a-world-without-work.html
