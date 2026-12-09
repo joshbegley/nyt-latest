@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: Explaining Why a Topic Matters**\
+`When writing or speaking about an issue or idea in a STEM field, how can you help your audience understand why it is relevant to them?`\
+https://www.nytimes.com/2026/12/09/learning/15-minute-lesson-plan-explaining-why-a-topic-matters.html
+
 **China, Spies and A.I.**\
 `The C.I.A. is reportedly furnishing U.S. companies with classified intelligence on Chinese A.I. rivals amid a race to dominate the technology.`\
 https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html
