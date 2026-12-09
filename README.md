@@ -30,7 +30,7 @@ https://www.nytimes.com/2026/12/08/obituaries/micha-bar-am-dead.html
 `The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.`\
 https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html
 
-**The A.I. Emergency Is Here: Break Glass Now**\
+**Break Glass Now. The A.I. Emergency Is Here.**\
 `Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.`\
 https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html
 
