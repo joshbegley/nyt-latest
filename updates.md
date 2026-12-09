@@ -1,3 +1,23 @@
+**A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide**\
+`The death of Liang Jiecai has raised questions about what justice looks like.`\
+https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html
+
+**Andrew Tate Faces New Charges of Sex With Minor in Britain**\
+`The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.`\
+https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html
+
+**Ginger’s, a Lesbian Bar, Reminded Customers to Buy Drinks. Debate Ensued.**\
+`When Ginger’s, a lesbian dive in Brooklyn, posted a “gentle reminder” on Instagram, it drew the attention of online rubberneckers.`\
+https://www.nytimes.com/2026/12/09/style/gingers-brooklyn-lesbian-bar.html
+
+**Princess Diana’s ‘Revenge Dress’ Sells for a Record Amount**\
+`Princess Diana’s famous “revenge dress” has sold for $5.8 million for a total of $7.2 million, including the buyer’s premium, at an auction in New York. Vanessa Friedman, our chief fashion critic, explains the dress’s impact.`\
+https://www.nytimes.com/video/style/100000011326021/princess-dianas-revenge-dress-sells-for-a-record-amount.html
+
+**Live Updates: Fed Raises Rates Again and Plans for More**\
+`The Federal Reserve raised interest rates by a quarter point for the second time this year, and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, is answering questions about the economy.`\
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
+
 **Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack**\
 `Mayor Zohran Mamdani will meet with Asian American leaders on Wednesday after a Chinese immigrant was killed in an assault on the subway.`\
 https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html
