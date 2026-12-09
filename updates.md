@@ -1,3 +1,7 @@
+**Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison**\
+`A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.`\
+https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html
+
 **After Subway Attack, Fear of Violence Renews Among Asian Americans**\
 `The killing of Liang Jiecai has reignited safety concerns among Asians after a rise in hate crimes in New York City during and after the Covid pandemic.`\
 https://www.nytimes.com/2026/12/08/nyregion/subway-attack-fear-asian-americans.html
