@@ -1,3 +1,7 @@
+**Restaurant Review: Bar à Part in New York**\
+`At Bar à Part in the West Village, the smells and flavors of France fill the cozy room.`\
+https://www.nytimes.com/2026/12/09/dining/restaurant-review-bar-a-part-nyc.html
+
 **Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm**\
 `The company announced it would revive its line of microfilm as concern over cyberattacks and data loss have prompted renewed interest in analog records.`\
 https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html
 **How an NYT Reporter Sought the Trust of Trans Teens and Their Parents**\
 `A look inside efforts by The Times to explore the experiences of parents and teens who felt abandoned and confused over shifting views of gender medicine.`\
 https://www.nytimes.com/2026/12/09/insider/trans-teens-health-news-reporting.html
-
-**A Week to Remember in New York Politics**\
-`There were big changes for key players as Senator Chuck Schumer announced his retirement and Representative Alexandria Ocasio-Cortez threw her hat in the ring for his seat.`\
-https://www.nytimes.com/2026/12/09/nyregion/a-week-to-remember-in-new-york-politics.html
 
