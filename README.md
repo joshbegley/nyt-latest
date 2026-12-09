@@ -1,3 +1,7 @@
+**In Kyiv, It’s Obvious That Putin Is Not Preparing for Peace**\
+`European unity is not a slogan. It is a survival strategy.`\
+https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html
+
 **Quote of the Day: Roadie’s Trove Of Beatle Magic Appears at Last**\
 `Quotation of the Day for Wednesday, December 09, 2026.`\
 https://www.nytimes.com/2026/12/09/pageoneplus/quote-of-the-day-roadies-trove-of-beatle-magic-appears-at-last.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/us/100000011332433/trump-kennedy-center-honors.htm
 **Songs From the Best Boxed Sets and Reissues of 2026**\
 `Hear unearthed recordings from Bob Dylan, the Talking Heads, Ma Rainey and more.`\
 https://www.nytimes.com/2026/12/08/arts/music/amplifier-newsletter-best-boxed-sets.html
-
-**One Family’s Story, Reported 2,000 Miles Apart**\
-`A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.`\
-https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
