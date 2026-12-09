@@ -1,3 +1,7 @@
+**Break Glass Now. The A.I. Emergency Is Here.**\
+`Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.`\
+https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html
+
 **How to Be Single and Happy**\
 `Kris Marsh and Glynnis MacNicol love their single lives. Why is that so hard for people to believe?`\
 https://www.nytimes.com/video/podcasts/100000011333326/how-to-be-single-and-happy.html
