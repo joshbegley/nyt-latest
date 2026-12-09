@@ -1,3 +1,7 @@
+**Obama on Jensen Huang and the U.S.-China Race**\
+`Amid the Jensen Huang drama, policymakers are debating U.S. restrictions on China’s access to advanced chips. On “The Ezra Klein Show,” former President Barack Obama weighs in and shares his perspective on coordinating with the Chinese government.`\
+https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html
+
 **A ‘Generational Talent’**\
 `We take a look at Representative Alexandria Ocasio-Cortez.`\
 https://www.nytimes.com/2026/12/09/briefing/alexandria-ocasio-cortez.html

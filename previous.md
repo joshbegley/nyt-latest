@@ -1,3 +1,7 @@
+**Obama on Jensen Huang and the U.S.-China Race**\
+`Amid the Jensen Huang drama, policymakers are debating U.S. restrictions on China’s access to advanced chips. On “The Ezra Klein Show,” former President Barack Obama weighs in and shares his perspective on coordinating with the Chinese government.`\
+https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html
+
 **A ‘Generational Talent’**\
 `We take a look at Representative Alexandria Ocasio-Cortez.`\
 https://www.nytimes.com/2026/12/09/briefing/alexandria-ocasio-cortez.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/09/obituaries/lee-genud-dead.html
 **5 Minutes That Will Make You Love Ahmad Jamal**\
 `Miles Davis called him one of the pivotal figures in 20th-century music, and his tight arrangements of popular tunes became smash hits. Hear 11 tracks from the pianist’s storied career.`\
 https://www.nytimes.com/2026/12/09/arts/music/ahmad-jamal-jazz-music.html
-
-**How to Shop for Night Stands**\
-`You may need to rethink what you want your night stands to do for you.`\
-https://www.nytimes.com/2026/12/09/realestate/shopping-for-night-stands.html
 
