@@ -1,3 +1,7 @@
+**After Subway Attack, Fear of Violence Renews Among Asian Americans**\
+`The killing of Liang Jiecai has reignited safety concerns among Asians after a rise in hate crimes in New York City during and after the Covid pandemic.`\
+https://www.nytimes.com/2026/12/08/nyregion/subway-attack-fear-asian-americans.html
+
 **How to Be Single and Happy**\
 `Kris Marsh and Glynnis MacNicol love their single lives. Why is that so hard for people to believe?`\
 https://www.nytimes.com/video/podcasts/100000011333326/how-to-be-single-and-happy.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html
 **$950 Jeans?**\
 `It’s hard to justify Saint Laurent’s take on Levi’s 501s.`\
 https://www.nytimes.com/2026/12/08/style/950-levis-ysl-jeans.html
-
-**After Palantir Holiday Party, Pioneer Works Art Venue Faces Backlash**\
-`A series of shows and artists have pulled out of the venue Pioneer Works in protest of a winter-themed party for the A.I. company and defense contractor.`\
-https://www.nytimes.com/2026/12/08/style/palantir-pioneer-works-party.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\

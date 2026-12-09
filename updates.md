@@ -1,3 +1,7 @@
+**After Subway Attack, Fear of Violence Renews Among Asian Americans**\
+`The killing of Liang Jiecai has reignited safety concerns among Asians after a rise in hate crimes in New York City during and after the Covid pandemic.`\
+https://www.nytimes.com/2026/12/08/nyregion/subway-attack-fear-asian-americans.html
+
 **Break Glass Now. The A.I. Emergency Is Here.**\
 `Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.`\
 https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html
