@@ -1,3 +1,7 @@
+**Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say**\
+`The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.`\
+https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
+
 **Lena Dunham Is the Booker Prize’s Latest Hollywood Judge**\
 `Following a long tradition, the prestigious literary prize has selected a book-loving celebrity to serve on its five-member jury. Sarah Jessica Parker served in 2025, and Nigella Lawson in 1998.`\
 https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.html

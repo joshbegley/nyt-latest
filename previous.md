@@ -51,7 +51,7 @@ https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-official
 https://www.nytimes.com/2026/12/08/crosswords/daily-puzzle-2026-12-09.html
 
 **Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say**\
-`The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.`\
+`The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
 
 **Kazuo Ishiguro on a World Without Work**\
