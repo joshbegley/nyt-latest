@@ -1,3 +1,11 @@
+**Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls**\
+`Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.`\
+https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
+
+**The Local: Metro Surge ‘challenge coins’**\
+`Also, a cookie contest that keeps up with the times.`\
+https://www.nytimes.com/2026/12/09/briefing/the-local-metro-surge-challenge-coins.html
+
 **A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide**\
 `The death of Liang Jiecai has raised questions about what justice looks like.`\
 https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html
@@ -20,7 +28,7 @@ https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-su
 
 **Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.**\
 `Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”`\
-https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html
+https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
 
 **House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive**\
 `The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
@@ -79,7 +87,7 @@ https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
 **Live Updates: Fed Raises Rates Again and Plans for More**\
-`The Federal Reserve raised interest rates by a quarter point for the second time this year, and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, is answering questions about the economy.`\
+`The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to bring inflation down.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
 
 **My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
@@ -173,10 +181,6 @@ https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.h
 **Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce**\
 `Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.`\
 https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html
-
-**There Were More Types of Velociraptors Than We Previously Thought**\
-`The turkey-size terrors were much more diverse than previously thought.`\
-https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
 
 **Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\

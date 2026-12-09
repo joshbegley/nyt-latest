@@ -1,3 +1,19 @@
+**Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls**\
+`Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.`\
+https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
+
+**The Local: Metro Surge ‘challenge coins’**\
+`Also, a cookie contest that keeps up with the times.`\
+https://www.nytimes.com/2026/12/09/briefing/the-local-metro-surge-challenge-coins.html
+
+**Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.**\
+`Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”`\
+https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
+
+**Live Updates: Fed Raises Rates Again and Plans for More**\
+`The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to bring inflation down.`\
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
+
 **A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide**\
 `The death of Liang Jiecai has raised questions about what justice looks like.`\
 https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html
