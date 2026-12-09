@@ -1,3 +1,43 @@
+**Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?**\
+`Some of the Democratic Party’s most prominent female leaders have voiced skepticism about women’s electability.`\
+https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html
+
+**What Is Somebody Who Is Deported to a Third Country Entitled To?**\
+`The Supreme Court is hearing a case that will determine the rights people have to due process when being deported to countries that they are not from. Our Supreme Court reporter Abbie VanSickle explains the case.`\
+https://www.nytimes.com/video/us/politics/100000011324112/what-is-somebody-who-is-deported-to-a-third-country-entitled-to.html
+
+**‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options**\
+`The progressive movement has momentum but no obvious front-runner for the next presidential contest after the congresswoman’s decision to run for the Senate.`\
+https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html
+
+**The Supreme Court Can Help Stop Harmful Third-Country Removals**\
+`A case that goes in front of the Supreme Court on Wednesday could unravel a major piece of the harmful policy of third-country removals.`\
+https://www.nytimes.com/2026/12/09/opinion/deportation-supreme-court-third-country.html
+
+**Trump Already Packed the Court. It Can’t End There.**\
+`It is not just rational but necessary to fundamentally reshape the Supreme Court.`\
+https://www.nytimes.com/2026/12/09/opinion/supreme-court-packing-trump.html
+
+**5 Takeaways From Ezra Klein’s Interview With Barack Obama**\
+`The former president shares his advice to incoming Democrats.`\
+https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama-takeaways.html
+
+**What to Watch at the Federal Reserve’s December Meeting**\
+`The central bank is widely expected to raise interest rates again at its final gathering of the year.`\
+https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html
+
+**These Documents Are Missing From the Epstein Files**\
+`A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.`\
+https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html
+
+**How an NYT Reporter Sought the Trust of Trans Teens and Their Parents**\
+`A look inside efforts by The Times to explore the experiences of parents and teens who felt abandoned and confused over shifting views of gender medicine.`\
+https://www.nytimes.com/2026/12/09/insider/trans-teens-health-news-reporting.html
+
+**A Week to Remember in New York Politics**\
+`There were big changes for key players as Senator Chuck Schumer announced his retirement and Representative Alexandria Ocasio-Cortez threw her hat in the ring for his seat.`\
+https://www.nytimes.com/2026/12/09/nyregion/a-week-to-remember-in-new-york-politics.html
+
 **Which $1 Million Home Would You Pick?**\
 `This week’s listings are in Denver, Reno, Nev., and Savannah, Ga.`\
 https://www.nytimes.com/2026/12/09/realestate/which-1-million-home-would-you-pick.html
@@ -157,44 +197,4 @@ https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.htm
 **Far-Right Party’s Win Prompts Protests Across Germany**\
 `The Alternative for Germany, a far-right party, won the premiership of the small state of Saxony-Anhalt, prompting protests across the Germany.`\
 https://www.nytimes.com/video/world/europe/100000011334284/germany-afd-far-right-protests.html
-
-**Cyberattack Takes Australia’s Biggest Supermarket Offline**\
-`Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.`\
-https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html
-
-**Nancy Pelosi Delivers Farewell Speech to House of Representatives**\
-`Representative Nancy Pelosi, the first and only female House speaker, delivered her farewell speech on Tuesday.`\
-https://www.nytimes.com/video/us/politics/100000011334084/nancy-pelosi-farewell-speech.html
-
-**The 1876 Brooklyn Theater Fire Is One of NYC’s Deadliest. Hardly Anyone Knows of It.**\
-`A fire at a packed theater killed nearly 300 people, 103 of them never identified. An amateur historian asks, Why does nobody know about this?`\
-https://www.nytimes.com/2026/12/09/nyregion/brooklyn-theater-fire-1876.html
-
-**NYT Spelling Bee Answers for December 9, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/09/crosswords/spelling-bee-forum.html
-
-**Desi Lydic Celebrates AOC’s Senate Run**\
-`“She could run for Senate, she could run for president, she could leave the big city and meet a cute gingerbread salesman in her hometown who teaches her the meaning of Christmas,” Lydic said.`\
-https://www.nytimes.com/2026/12/09/arts/television/late-night-desi-lydic-aoc-senate.html
-
-**In Kyiv, It’s Obvious That Putin Is Not Preparing for Peace**\
-`European unity is not a slogan. It is a survival strategy.`\
-https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html
-
-**Quote of the Day: Roadie’s Trove Of Beatle Magic Appears at Last**\
-`Quotation of the Day for Wednesday, December 09, 2026.`\
-https://www.nytimes.com/2026/12/09/pageoneplus/quote-of-the-day-roadies-trove-of-beatle-magic-appears-at-last.html
-
-**From the Front Page: The Supreme Court Halts Florida’s Vote Recount on Dec. 9, 2000**\
-`The justices intervened in the disputed U.S. presidential election between George W. Bush and Al Gore. Their ruling three days later ended the recount, effectively securing Bush’s victory.`\
-https://www.nytimes.com/2026/12/09/learning/from-the-front-page-the-supreme-court-halts-floridas-vote-recount-on-dec-9-2000.html
-
-**Plan for Biden Presidential Center Meets Pushback From Wilmington Library**\
-`A day after the mayor of Wilmington, Del., announced that the former president’s library foundation had settled on the city’s public library as a site, that institution’s board expressed opposition.`\
-https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html
-
-**Trump Wrote Directly to Fed Officials to Push for Lower Rates**\
-`President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.`\
-https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html
 
