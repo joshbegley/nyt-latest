@@ -1,3 +1,7 @@
+**Plan for Biden Presidential Center Meets Pushback From Wilmington Library**\
+`A day after the mayor of Wilmington, Del., announced that the former president’s library foundation had settled on the city’s public library as a site, that institution’s board expressed opposition.`\
+https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html
+
 **Trump Wrote Directly to Fed Officials to Push for Lower Rates**\
 `President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.`\
 https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html

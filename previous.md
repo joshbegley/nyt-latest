@@ -1,3 +1,7 @@
+**Plan for Biden Presidential Center Meets Pushback From Wilmington Library**\
+`A day after the mayor of Wilmington, Del., announced that the former president’s library foundation had settled on the city’s public library as a site, that institution’s board expressed opposition.`\
+https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html
+
 **Trump Wrote Directly to Fed Officials to Push for Lower Rates**\
 `President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.`\
 https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/dining/nyc-restaurant-news.html
 **AOC’s Senate Run Could Set Up Pricey New York Democratic Primary**\
 `Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats — or Republicans — go all-out to challenge her?`\
 https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html
-
-**Incoming Democrats Flex Their Muscle in Congress, Demanding Changes**\
-`Even before they have been sworn in, newly elected House and Senate Democrats are working to put their stamp on an institution that has long been dominated by seniority.`\
-https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
