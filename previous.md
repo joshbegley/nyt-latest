@@ -1,3 +1,11 @@
+**Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates**\
+`Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.`\
+https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html
+
+**Should Trump Be Impeached Again?**\
+`Readers respond to a guest essay by Jeffrey Toobin. Also: Nvidia without Jensen Huang; endangered college marching bands.`\
+https://www.nytimes.com/2026/12/09/opinion/trump-impeachment.html
+
 **Houthis Strike Skyscraper in Saudi’s Capital**\
 `At least 13 people were injured after a Houthi strike hit Kingdom Tower in Riyadh, the Saudi authorities said. It was the latest in a string of attacks on Saudi’s capital.`\
 https://www.nytimes.com/video/world/middleeast/100000011334498/saudi-riyadh-houthi-strike-kingdom-tower.html
@@ -173,12 +181,4 @@ https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-b
 **The Missing Epstein Files, and a New Era of Space Warfare**\
 `Plus, the rise of adult Happy Meals.`\
 https://www.nytimes.com/2026/12/09/podcasts/the-headlines/epstein-files-space-warfare.html
-
-**Inside the Freakout Over Encryption**\
-`Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm.`\
-https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html
-
-**NYT Connections Answers for December 10, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
-https://www.nytimes.com/2026/12/09/crosswords/connections-companion-1278.html
 

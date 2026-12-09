@@ -1,3 +1,11 @@
+**Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates**\
+`Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.`\
+https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html
+
+**Should Trump Be Impeached Again?**\
+`Readers respond to a guest essay by Jeffrey Toobin. Also: Nvidia without Jensen Huang; endangered college marching bands.`\
+https://www.nytimes.com/2026/12/09/opinion/trump-impeachment.html
+
 **Princess Diana’s Revenge Dress Sells for $5.8 Million**\
 `The dress set an auction record, a reflection of all it represents.`\
 https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html
