@@ -1,3 +1,11 @@
+**Quote of the Day: Roadie’s Trove Of Beatle Magic Appears at Last**\
+`Quotation of the Day for Wednesday, December 09, 2026.`\
+https://www.nytimes.com/2026/12/09/pageoneplus/quote-of-the-day-roadies-trove-of-beatle-magic-appears-at-last.html
+
+**From the Front Page: The Supreme Court Halts Florida’s Vote Recount on Dec. 9, 2000**\
+`The justices intervened in the disputed U.S. presidential election between George W. Bush and Al Gore. Their ruling three days later ended the recount, effectively securing Bush’s victory.`\
+https://www.nytimes.com/2026/12/09/learning/from-the-front-page-the-supreme-court-halts-floridas-vote-recount-on-dec-9-2000.html
+
 **Plan for Biden Presidential Center Meets Pushback From Wilmington Library**\
 `A day after the mayor of Wilmington, Del., announced that the former president’s library foundation had settled on the city’s public library as a site, that institution’s board expressed opposition.`\
 https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html
