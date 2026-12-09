@@ -1,3 +1,7 @@
+**Alarming Liberal Groups, a Left-Leaning Nonprofit Slides Toward Collapse**\
+`Beyond Impact, which houses dozens of liberal nonprofits, told the organizations that it planned to “wind down,” setting off a quiet frenzy in the Democratic philanthropic world.`\
+https://www.nytimes.com/2026/12/09/us/politics/beyond-impact-democratic-nonprofit-collapse.html
+
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
