@@ -1,3 +1,11 @@
+**Princess Diana’s Revenge Dress Sells for $5.8 Million**\
+`The dress set an auction record, a reflection of all it represents.`\
+https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html
+
+**Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
+`A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
+https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
+
 **Houthis Strike Skyscraper in Saudi’s Capital**\
 `At least 13 people were injured after a Houthi strike hit Kingdom Tower in Riyadh, the Saudi authorities said. It was the latest in a string of attacks on Saudi’s capital.`\
 https://www.nytimes.com/video/world/middleeast/100000011334498/saudi-riyadh-houthi-strike-kingdom-tower.html

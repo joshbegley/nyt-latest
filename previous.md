@@ -47,7 +47,7 @@ https://www.nytimes.com/2026/12/09/arts/music/d4vd-celeste-rivas-hernandez-lawsu
 https://www.nytimes.com/quiz/2026/12/09/learning/00yearendnewsquizln.html
 
 **Princess Diana’s Revenge Dress Sells for $5.8 Million**\
-`The dress represented a cultural, political and social pivot point.`\
+`The dress set an auction record, a reflection of all it represents.`\
 https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html
 
 **Map: 3.6-Magnitude Earthquake Shakes the San Francisco Bay Area**\
@@ -130,7 +130,7 @@ https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme
 `(No description)`\
 https://www.nytimes.com/2026/12/09/us/politics/heres-the-latest.html
 
-**Live Updates: Supreme Court Appears Skeptical of Process for Third-Country Deportations**\
+**Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
 
