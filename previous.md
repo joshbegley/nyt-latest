@@ -1,3 +1,11 @@
+**The Best Hotels for Solo Travelers**\
+`Solo travel is on the rise — especially at this time of year — and resorts and retreats are responding in kind.`\
+https://www.nytimes.com/2026/12/09/t-magazine/solo-travel-ideas-holiday-season-hotels.html
+
+**52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding**\
+`Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.`\
+https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html
+
 **Sundance Unveils Its First Boulder Lineup**\
 `The selections include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
@@ -169,12 +177,4 @@ https://www.nytimes.com/2026/12/09/crosswords/wordle-review-2000.html
 **Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss**\
 `Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html
-
-**Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu**\
-`Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.`\
-https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html
-
-**Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects**\
-`More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.`\
-https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html
 
