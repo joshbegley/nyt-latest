@@ -1,3 +1,11 @@
+**Hezbollah Supporters Block Highways Amid Tensions With Lebanon**\
+`Supporters of Hezbollah, the Iran-backed militia in Lebanon, blocked major roads in the capital, Beirut, and called for a nationwide strike on Wednesday. It was part of a greater effort to pressure the government to pull back efforts to crack down on the armed group.`\
+https://www.nytimes.com/video/world/middleeast/100000011334488/lebanon-hezbollah-strike-protest-roads.html
+
+**Nicky Hilton’s Lobster Salad Controversy Explained**\
+`The heiress and socialite’s comments on a recent podcast sparked a debate about elite rules and etiquette.`\
+https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html
+
 **The Best Hotels for Solo Travelers**\
 `Solo travel is on the rise — especially at this time of year — and resorts and retreats are responding in kind.`\
 https://www.nytimes.com/2026/12/09/t-magazine/solo-travel-ideas-holiday-season-hotels.html
@@ -173,12 +181,4 @@ https://www.nytimes.com/2026/12/09/crosswords/connections-companion-1278.html
 **NYT Strands Hints for December 10, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
 https://www.nytimes.com/2026/12/09/crosswords/strands-sidekick-1012.html
-
-**Today’s Wordle Hints for December 10, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
-https://www.nytimes.com/2026/12/09/crosswords/wordle-review-2000.html
-
-**Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss**\
-`Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.`\
-https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html
 

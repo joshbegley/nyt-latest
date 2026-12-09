@@ -1,3 +1,7 @@
+**Houthis Strike Skyscraper in Saudi’s Capital**\
+`At least 13 people were injured after a Houthi strike hit Kingdom Tower in Riyadh, the Saudi authorities said. It was the latest in a string of attacks on Saudi’s capital.`\
+https://www.nytimes.com/video/world/middleeast/100000011334498/saudi-riyadh-houthi-strike-kingdom-tower.html
+
 **Hezbollah Supporters Block Highways Amid Tensions With Lebanon**\
 `Supporters of Hezbollah, the Iran-backed militia in Lebanon, blocked major roads in the capital, Beirut, and called for a nationwide strike on Wednesday. It was part of a greater effort to pressure the government to pull back efforts to crack down on the armed group.`\
 https://www.nytimes.com/video/world/middleeast/100000011334488/lebanon-hezbollah-strike-protest-roads.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-a
 **NYT Connections Answers for December 10, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
 https://www.nytimes.com/2026/12/09/crosswords/connections-companion-1278.html
-
-**NYT Strands Hints for December 10, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
-https://www.nytimes.com/2026/12/09/crosswords/strands-sidekick-1012.html
 

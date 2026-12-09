@@ -1,3 +1,11 @@
+**Hezbollah Supporters Block Highways Amid Tensions With Lebanon**\
+`Supporters of Hezbollah, the Iran-backed militia in Lebanon, blocked major roads in the capital, Beirut, and called for a nationwide strike on Wednesday. It was part of a greater effort to pressure the government to pull back efforts to crack down on the armed group.`\
+https://www.nytimes.com/video/world/middleeast/100000011334488/lebanon-hezbollah-strike-protest-roads.html
+
+**Nicky Hilton’s Lobster Salad Controversy Explained**\
+`The heiress and socialite’s comments on a recent podcast sparked a debate about elite rules and etiquette.`\
+https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html
+
 **Here’s the latest.**\
 `(No description)`\
 https://www.nytimes.com/2026/12/09/us/politics/heres-the-latest.html
