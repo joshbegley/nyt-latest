@@ -1,3 +1,15 @@
+**A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912**\
+`After midnight, The Times received an ominous bulletin. Here’s the story of how the newsroom went to work.`\
+https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html
+
+**Lawsuit Challenges Extra Testing Time for Disabled Students in Law School**\
+`The suit against the federal government was filed by Defending Education, a group that has helped fuel the Trump administration’s bid to force cultural change in K-12 schools and college.`\
+https://www.nytimes.com/2026/12/09/us/politics/disabled-students-exam-time-trump-lawsuit.html
+
+**Can We Trust Medical Research? Kay Dickersin Resolved to Find Out.**\
+`She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.`\
+https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html
+
 **The Good List: 6 Things to Add Delight to Your Day**\
 `Lost things found, tiny detail work and a love letter to the unpopular.`\
 https://www.nytimes.com/2026/12/09/briefing/the-good-list-sharks-sufjan.html
@@ -62,7 +74,7 @@ https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
 `The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
 https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
 
-**Trump Suspends Funding for California Coastal Commission**\
+**Trump Halts Funding for California Coastal Commission, Escalating a Feud**\
 `The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias.`\
 https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html
 
@@ -146,7 +158,7 @@ https://www.nytimes.com/quiz/2026/12/09/learning/00yearendnewsquizln.html
 `The dress set an auction record, a reflection of all it represents.`\
 https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html
 
-**Map: 3.6-Magnitude Earthquake Shakes the San Francisco Bay Area**\
+**Map: 3.4-Magnitude Earthquake Shakes the San Francisco Bay Area**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
 
@@ -173,16 +185,4 @@ https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html
 **Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal**\
 `The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.`\
 https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html
-
-**Justices Will Weigh Whether Trump Policy Violates Anti-Torture Laws**\
-`A treaty, as codified into U.S. law by Congress, prohibits the government from deporting people to countries where it is “more likely than not” that they will face torture or persecution.`\
-https://www.nytimes.com/2026/12/09/us/politics/justices-will-weigh-whether-trump-policy-violates-anti-torture-laws.html
-
-**Russian Court Sentences American to 10½ Years in Prison on Drug Charge**\
-`The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.`\
-https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html
-
-**Peter Young, Artist Who Rebelled Against His Early Success, Has Died**\
-`He rapidly attracted attention from top art dealers in the late 1960s and then left New York, fearing the sudden fame that befell him. He was 86.`\
-https://www.nytimes.com/2026/12/09/arts/design/peter-young-dead.html
 
