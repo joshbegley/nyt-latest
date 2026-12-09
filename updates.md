@@ -1,3 +1,7 @@
+**Agriculture Department Opens Investigation Into Two Meatpackers**\
+`Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.`\
+https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html
+
 **Columns Begin to Go Up at President Trump’s White House Ballroom**\
 `The site has largely been a pit of mud and rebar. But in recent months, a soaring concrete skeleton has emerged, with columns as one of the latest additions.`\
 https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html
