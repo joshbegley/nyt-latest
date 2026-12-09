@@ -1,3 +1,7 @@
+**Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case**\
+`The decision not to seek testimony from several former F.B.I. agents was the latest stumble by prosecutors in the investigation into the president’s perceived enemies.`\
+https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html
+
 **Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison**\
 `A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.`\
 https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html

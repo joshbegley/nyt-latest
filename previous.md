@@ -1,3 +1,7 @@
+**Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case**\
+`The decision not to seek testimony from several former F.B.I. agents was the latest stumble by prosecutors in the investigation into the president’s perceived enemies.`\
+https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html
+
 **Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison**\
 `A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.`\
 https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery
 **‘Saigon’ Review: Feasts of Sorrows, Served 40 Years Apart in France and Vietnam**\
 `Crosscutting between two restaurants (one in 1956 Vietnam, the other 1996 France), Caroline Guiela Nguyen’s play sets in motion both tragedies and romances.`\
 https://www.nytimes.com/2026/12/08/theater/saigon-review-caroline-guiela-nguyen.html
-
-**AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists**\
-`The city’s chapter of the Democratic Socialists of America had hoped that Representative Alexandria Ocasio-Cortez would run for president instead of the Senate.`\
-https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
