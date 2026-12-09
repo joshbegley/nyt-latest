@@ -1,3 +1,11 @@
+**Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.**\
+`Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”`\
+https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html
+
+**Live Updates: Fed Raises Interest Rates**\
+`The Federal Reserve raised rates by a quarter point on Wednesday. President Trump has insisted that officials at the independent central bank cut borrowing costs.`\
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
+
 **House Passes a Bill to Avert a Shutdown, but a Deal Is Elusive**\
 `The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
 https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
