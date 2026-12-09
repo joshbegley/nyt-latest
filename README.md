@@ -1,3 +1,15 @@
+**A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide**\
+`The death of Liang Jiecai has raised questions about what justice looks like.`\
+https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html
+
+**Andrew Tate Faces New Charges of Sex With Minor in Britain**\
+`The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.`\
+https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html
+
+**Ginger’s, a Lesbian Bar, Reminded Customers to Buy Drinks. Debate Ensued.**\
+`When Ginger’s, a lesbian dive in Brooklyn, posted a “gentle reminder” on Instagram, it drew the attention of online rubberneckers.`\
+https://www.nytimes.com/2026/12/09/style/gingers-brooklyn-lesbian-bar.html
+
 **Obama on Musk, Altman and the Future of A.I.**\
 `Former President Barack Obama says that when he met with Elon Musk in 2015, Musk warned him about a looming fundamental risk: artificial general intelligence. On “The Ezra Klein Show,” Obama shares what he’s heard from Sam Altman and Dario Amodei about A.I. since that warning, whether to pause development and how the technology should be regulated.`\
 https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html
@@ -68,7 +80,7 @@ https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.htm
 
 **Live Updates: Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates by a quarter point for the second time this year, and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, is answering questions about the economy.`\
-https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
 
 **My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
 `I’m wondering what obligation I might have to find out how it came to be in my family’s possession.`\
@@ -166,19 +178,7 @@ https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html
 `The turkey-size terrors were much more diverse than previously thought.`\
 https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
 
-**Trump’s Immigration Agenda Dominates the Supreme Court’s Term**\
-`The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims.`\
-https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
-
-**Here’s the latest.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/09/us/politics/heres-the-latest.html
-
 **Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
-
-**My Brother Needs Help, but His Wife Is Obsessed With Their Dog. Help!**\
-`A reader worries that her sister-in-law is prioritizing an old and incontinent pet over the care of her disabled husband.`\
-https://www.nytimes.com/2026/12/09/style/caregiving-in-laws.html
 
