@@ -74,7 +74,7 @@ https://www.nytimes.com/2026/12/08/arts/music/la-scala-otello-blackface.html
 `His influence spanned comics, films and streaming series. He was 69.`\
 https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html
 
-**What to Know About Alexandria Ocasio-Cortez**\
+**What to Know About Alexandria Ocasio-Cortez and Her 2028 Senate Run**\
 `Representative Alexandria Ocasio-Cortez says she will run for the U.S. Senate. She has become a prominent progressive leader since joining Congress in 2019.`\
 https://www.nytimes.com/2026/12/08/nyregion/aoc-senate-run-policies.html
 

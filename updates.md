@@ -1,3 +1,7 @@
+**Kazuo Ishiguro on a World Without Work**\
+`What would a world without work look like? On “The Ezra Klein Show,” Kazuo Ishiguro and Ezra Klein discuss how capitalism taught us to equate jobs with self-worth, and the challenge of finding meaning outside the system.`\
+https://www.nytimes.com/video/opinion/100000011317550/kazuo-ishiguro-on-a-world-without-work.html
+
 **Ocasio-Cortez on Why She Is Forgoing a Presidential Bid in 2028**\
 `Representative Alexandria Ocasio-Cortez said that she would run for Senate in 2028, following Senator Chuck Schumer’s announcement that he would retire.`\
 https://www.nytimes.com/video/us/politics/100000011333979/aoc-senate-run-2028.html
