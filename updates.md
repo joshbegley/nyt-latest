@@ -1,3 +1,7 @@
+**Nvidia Outlines New Risks to Its Business in Filing**\
+`The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.`\
+https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html
+
 **A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.**\
 `It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.`\
 https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html
