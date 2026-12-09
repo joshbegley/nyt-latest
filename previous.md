@@ -42,7 +42,7 @@ https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.ht
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
 
-**As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Infants**\
+**As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies**\
 `The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.`\
 https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html
 
@@ -115,7 +115,7 @@ https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
 https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
 
 **Live Updates: Supreme Court Appears Skeptical of Process for Third-Country Deportations**\
-`A majority of the justices questioned whether the Trump administration’s deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
+`A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
 
 **My Brother Needs Help, but His Wife Is Obsessed With Their Dog. Help!**\

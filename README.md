@@ -114,6 +114,10 @@ https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
 `The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims.`\
 https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
 
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/09/us/politics/heres-the-latest.html
+
 **Live Updates: Supreme Court Appears Skeptical of Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country

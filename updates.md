@@ -1,3 +1,11 @@
+**As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies**\
+`The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.`\
+https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html
+
+**Live Updates: Supreme Court Appears Skeptical of Process for Third-Country Deportations**\
+`A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
+https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
+
 **The Best Hotels for Solo Travelers**\
 `Solo travel is on the rise — especially at this time of year — and resorts and retreats are responding in kind.`\
 https://www.nytimes.com/2026/12/09/t-magazine/solo-travel-ideas-holiday-season-hotels.html
