@@ -1,3 +1,7 @@
+**Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu**\
+`Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html
+
 **Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects**\
 `More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.`\
 https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatme
 **The Best Historical Fiction Books of 2026**\
 `These novels explore the lives of a medieval English king, a 16th-century Irish pirate queen, a World War II spy and more.`\
 https://www.nytimes.com/2026/12/09/books/review/best-historical-fiction-books-2026.html
-
-**Barack Obama’s Advice to the Incoming Democrats**\
-`The former president discusses how Democrats should use their power, what A.I. regulation should look like, and his case for ending the filibuster.`\
-https://www.nytimes.com/video/opinion/100000011322311/barack-obamas-advice-to-the-incoming-democrats.html
 

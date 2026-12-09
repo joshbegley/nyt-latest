@@ -1,3 +1,7 @@
+**Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu**\
+`Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html
+
 **Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects**\
 `More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.`\
 https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html
