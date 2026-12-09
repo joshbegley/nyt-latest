@@ -1,3 +1,15 @@
+**Police Fatally Shoot Man After He Shot Woman in Queens**\
+`The officers were on patrol in Queens, when they saw the man shooting at the woman on Tuesday night, the police said.`\
+https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
+
+**Boris Cherny: Here’s Where I Think A.I. Is Headed**\
+`Will the technology go the way of dystopian science fiction, or could it usher in the next Renaissance?`\
+https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html
+
+**As Democrats Look to 2028, the Center Left Seems to Dominate Their Field**\
+`Representative Alexandria Ocasio-Cortez’s decision not to run for president means that the party’s most prominent likely candidates all practice a more moderate brand of politics.`\
+https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presidential-race.html
+
 **Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project**\
 `An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.`\
 https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html
@@ -15,7 +27,7 @@ https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
 https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
 
 **Live Updates: Supreme Court to Consider Trump’s Rapid Deportations to 3rd Countries**\
-`The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+`The justices will consider whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
 
 **My Brother Needs Help, but His Wife Is Obsessed With Their Dog. Help!**\
@@ -177,20 +189,4 @@ https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html
 **How to Be Single and Happy**\
 `Kris Marsh and Glynnis MacNicol love their single lives. Why is that so hard for people to believe?`\
 https://www.nytimes.com/2026/12/09/podcasts/how-to-be-single-and-happy.html
-
-**Are You Thinking About Retiring? We Want to Hear From You.**\
-`The New York Times is looking to interview people who are considering retirement about how they are weighing the decision.`\
-https://www.nytimes.com/2026/12/09/business/retirement-submission.html
-
-**‘Hole!’ Review: Hold on to Your Seats**\
-`The theater duo Jake Brasch and Nadja Leonhard-Hooper star in their savvy, lo-fi musical with an unsettlingly funny premise.`\
-https://www.nytimes.com/2026/12/09/theater/hole-review-playwrights-horizons.html
-
-**A Holiday Roast Can Be Expensive. Here’s How to Nail It.**\
-`You don’t need a fancy sous-vide, just a thermometer and some pluck.`\
-https://www.nytimes.com/2026/12/09/dining/holiday-roast-simple-trick-resting-meat.html
-
-**The Many Seductions of Nighttime in New York**\
-`The city after dark still holds myriad mysteries, which a new photography exhibition puts on ample display.`\
-https://www.nytimes.com/2026/12/09/arts/photography-triennial-after-dark.html
 
