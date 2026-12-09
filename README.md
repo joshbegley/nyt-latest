@@ -1,3 +1,19 @@
+**Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects**\
+`More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.`\
+https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html
+
+**Mamdani to Expand Outreach to Homeless People During ‘Code Blue’ Freezes**\
+`Mayor Zohran Mamdani is investing $25 million in canvassers and warming buses and centers. He also plans to revamp the city’s approach to clearing encampments.`\
+https://www.nytimes.com/2026/12/09/nyregion/mamdani-homelessness-cold-weather.html
+
+**Ocasio-Cortez’s Senate Bid Caps Her Arc From Insurgent to Insider**\
+`The former waitress who took down an establishment incumbent and prized her outsider status has found her place in Congress and appears to want to stay there.`\
+https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html
+
+**Ocasio-Cortez Isn’t Running for President. Good.**\
+`The future of progressivism in America was never about one person.`\
+https://www.nytimes.com/2026/12/09/opinion/ocasio-cortez-president-senate.html
+
 **Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?**\
 `Some of the Democratic Party’s most prominent female leaders have voiced skepticism about women’s electability.`\
 https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/09/books/review/best-historical-fiction-books-20
 **Barack Obama’s Advice to the Incoming Democrats**\
 `The former president discusses how Democrats should use their power, what A.I. regulation should look like, and his case for ending the filibuster.`\
 https://www.nytimes.com/video/opinion/100000011322311/barack-obamas-advice-to-the-incoming-democrats.html
-
-**The Far-Right AfD’s Win in Germany Rattles Europe**\
-`A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.`\
-https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html
-
-**Trump Insists Putin Wants Peace. Europe Isn’t Buying It.**\
-`European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.`\
-https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html
-
-**Lena Dunham Is the Booker Prize’s Latest Hollywood Judge**\
-`Following a long tradition, the prestigious literary prize has selected a book-loving celebrity to serve on its five-member jury. Sarah Jessica Parker served in 2025, and Nigella Lawson in 1998.`\
-https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.html
-
-**Far-Right Party’s Win Prompts Protests Across Germany**\
-`The Alternative for Germany, a far-right party, won the premiership of the small state of Saxony-Anhalt, prompting protests across the Germany.`\
-https://www.nytimes.com/video/world/europe/100000011334284/germany-afd-far-right-protests.html
 
