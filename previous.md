@@ -1,3 +1,11 @@
+**China, Spies and A.I.**\
+`The C.I.A. is reportedly furnishing U.S. companies with classified intelligence on Chinese A.I. rivals amid a race to dominate the technology.`\
+https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html
+
+**What Questions Do You Have About How the World Works?**\
+`What issues, innovations or problems in the health, science, technology, engineering or math fields interest you most? A special writing prompt to help inspire you for our STEM video contest.`\
+https://www.nytimes.com/2026/12/09/learning/what-questions-do-you-have-about-how-the-world-works.html
+
 **Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts**\
 `Amca, a two-year-old company that manufactures components in big weapons systems, also raised $960 million.`\
 https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-
 **More Than 190,000 Children Had a Parent Deported in First 18 Months of Trump’s Second Term, Researchers Estimate**\
 `The Brookings Institution also found that about 260,000 children, most of them U.S. citizens, had a parent detained from January 2025 through July 2026.`\
 https://www.nytimes.com/2026/12/09/us/immigration-parents-deported-children-trump.html
-
-**From Stacks of Banned Books, She Built a Sanctuary**\
-`“I want people to be thinking about books as alive,” said Karyn Olivier, whose towering interactive sculpture welcomes visitors at a Philadelphia library.`\
-https://www.nytimes.com/2026/12/09/arts/design/banned-books-philadelphia-library-karyn-olivier.html
-
-**Lee Genud Has Died. She Made Her Move in a Man’s World of Backgammon.**\
-`She jetted around the globe to compete during the game’s glamorous heyday, and became one of few women world champions. She has died at 82.`\
-https://www.nytimes.com/2026/12/09/obituaries/lee-genud-dead.html
 

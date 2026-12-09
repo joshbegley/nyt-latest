@@ -1,3 +1,11 @@
+**China, Spies and A.I.**\
+`The C.I.A. is reportedly furnishing U.S. companies with classified intelligence on Chinese A.I. rivals amid a race to dominate the technology.`\
+https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html
+
+**What Questions Do You Have About How the World Works?**\
+`What issues, innovations or problems in the health, science, technology, engineering or math fields interest you most? A special writing prompt to help inspire you for our STEM video contest.`\
+https://www.nytimes.com/2026/12/09/learning/what-questions-do-you-have-about-how-the-world-works.html
+
 **Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts**\
 `Amca, a two-year-old company that manufactures components in big weapons systems, also raised $960 million.`\
 https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html
