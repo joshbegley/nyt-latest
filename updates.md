@@ -1,3 +1,7 @@
+**Police Fatally Shoot Man After He Shot Woman in Queens**\
+`The officers were on patrol in Jamaica when they saw the man shooting at the woman on Tuesday night, the police said.`\
+https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
+
 **House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive**\
 `The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
 https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html

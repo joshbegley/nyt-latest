@@ -1,3 +1,7 @@
+**Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack**\
+`Mayor Zohran Mamdani will meet with Asian American leaders on Wednesday after a Chinese immigrant was killed in an attack on the subway.`\
+https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html
+
 **Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.**\
 `Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”`\
 https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html
@@ -58,8 +62,8 @@ https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk
 `The selections in Boulder, Colo., include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
-**Live Updates: Fed Raises Interest Rates**\
-`The Federal Reserve raised rates by a quarter point and predicted at least two more increases next year. President Trump has pushed officials at the independent central bank to cut borrowing costs.`\
+**Live Updates: Fed Raises Interest Rates Again and Plans for More**\
+`The Federal Reserve raised rates by a quarter point, noting that inflation remained “elevated.” Officials predicted at least two more increases next year, defying President Trump’s wishes for a cut in borrowing costs.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
 
 **My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/09/style/caregiving-in-laws.html
 **15-Minute Lesson Plan: Explaining Why a Topic Matters**\
 `When writing or speaking about an issue or idea in a STEM field, how can you help your audience understand why it is relevant to them?`\
 https://www.nytimes.com/2026/12/09/learning/15-minute-lesson-plan-explaining-why-a-topic-matters.html
-
-**China, Spies and A.I.**\
-`The C.I.A. is reportedly furnishing U.S. companies with classified intelligence on Chinese A.I. rivals amid a race to dominate the technology.`\
-https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html
 
