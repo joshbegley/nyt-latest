@@ -1,3 +1,19 @@
+**Obama’s Case Against the Filibuster**\
+`“There’s no reason for us to be wedded to this thing,” former President Barack Obama says about the filibuster. On “The Ezra Klein Show,” he makes the case against Congress’s controversial procedural device.`\
+https://www.nytimes.com/video/opinion/100000011322350/obamas-case-against-the-filibuster.html
+
+**How Anthropic’s AI Discovery Ignited a Race to Protect the Internet**\
+`Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.`\
+https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html
+
+**Not Fit to Print: What Steven Cheung’s Attack Dog Style Revealed About the White House**\
+`Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.`\
+https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html
+
+**Sundance Unveils Its First Boulder Lineup**\
+`The selections in Boulder, Colo., include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
+https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
+
 **Princess Diana’s ‘Revenge Dress’ Sells for a Record Amount**\
 `Princess Diana’s famous “revenge dress” has sold for $5.8 million for a total $7.2 million including buyers premium at an auction in New York. Vanessa Friedman, our chief fashion critic, explains why the dress resonates.`\
 https://www.nytimes.com/video/style/100000011326021/princess-dianas-revenge-dress-sells-for-a-record-amount.html
