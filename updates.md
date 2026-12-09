@@ -1,3 +1,7 @@
+**Ocasio-Cortez on Why She Is Forgoing a Presidential Bid in 2028**\
+`Representative Alexandria Ocasio-Cortez said that she would run for Senate in 2028, following Senator Chuck Schumer’s announcement that he would retire.`\
+https://www.nytimes.com/video/us/politics/100000011333979/aoc-senate-run-2028.html
+
 **Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case**\
 `The decision not to seek testimony from several former F.B.I. agents was the latest stumble by prosecutors in the investigation into the president’s perceived enemies.`\
 https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html

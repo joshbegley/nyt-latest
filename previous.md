@@ -1,3 +1,7 @@
+**Ocasio-Cortez on Why She Is Forgoing a Presidential Bid in 2028**\
+`Representative Alexandria Ocasio-Cortez said that she would run for Senate in 2028, following Senator Chuck Schumer’s announcement that he would retire.`\
+https://www.nytimes.com/video/us/politics/100000011333979/aoc-senate-run-2028.html
+
 **Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case**\
 `The decision not to seek testimony from several former F.B.I. agents was the latest stumble by prosecutors in the investigation into the president’s perceived enemies.`\
 https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.htm
 **We Solved a $300 Million Mystery**\
 `The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National Park Service account used to fund President Trump’s favored Washington projects was actually a settlement payment from TikTok.`\
 https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html
-
-**‘Saigon’ Review: Feasts of Sorrows, Served 40 Years Apart in France and Vietnam**\
-`Crosscutting between two restaurants (one in 1956 Vietnam, the other 1996 France), Caroline Guiela Nguyen’s play sets in motion both tragedies and romances.`\
-https://www.nytimes.com/2026/12/08/theater/saigon-review-caroline-guiela-nguyen.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
