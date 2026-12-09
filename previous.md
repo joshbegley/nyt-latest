@@ -1,3 +1,11 @@
+**Map: Earthquake Shakes the North Pacific Ocean**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
+
+**As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Infants**\
+`The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.`\
+https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html
+
 **Restaurant Review: Bar à Part in New York**\
 `At Bar à Part in the West Village, the smells and flavors of France fill the cozy room.`\
 https://www.nytimes.com/2026/12/09/dining/restaurant-review-bar-a-part-nyc.html
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama-takea
 **Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch**\
 `The central bank is widely expected to raise interest rates again at its final gathering of the year.`\
 https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html
-
-**These Documents Are Missing From the Epstein Files**\
-`A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.`\
-https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html
-
-**How an NYT Reporter Sought the Trust of Trans Teens and Their Parents**\
-`A look inside efforts by The Times to explore the experiences of parents and teens who felt abandoned and confused over shifting views of gender medicine.`\
-https://www.nytimes.com/2026/12/09/insider/trans-teens-health-news-reporting.html
 

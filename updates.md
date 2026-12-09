@@ -1,3 +1,11 @@
+**Map: Earthquake Shakes the North Pacific Ocean**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
+
+**As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Infants**\
+`The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.`\
+https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html
+
 **Restaurant Review: Bar à Part in New York**\
 `At Bar à Part in the West Village, the smells and flavors of France fill the cozy room.`\
 https://www.nytimes.com/2026/12/09/dining/restaurant-review-bar-a-part-nyc.html
