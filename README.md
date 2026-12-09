@@ -1,3 +1,7 @@
+**STEM Video Contest: Choose a Question, Ask an Expert**\
+`We invite teenagers to create a video, up to two minutes long, that addresses a STEM- or health-related question and includes an interview with an expert. Contest dates: Jan. 6-Feb. 17, 2027.`\
+https://www.nytimes.com/2026/12/09/learning/stem-video-contest-choose-a-question-ask-an-expert.html
+
 **Police Fatally Shoot Man After He Shot Woman in Queens**\
 `The officers were on patrol in Queens, when they saw the man shooting at the woman on Tuesday night, the police said.`\
 https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html
 **This Was the Year A.I. in Documentaries Became (Worryingly) Widespread**\
 `The altered images can be distracting or puzzling but never seem essential. The filmmakers say such tools create deeper connections for the audience. Do they?`\
 https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html
-
-**How to Be Single and Happy**\
-`Kris Marsh and Glynnis MacNicol love their single lives. Why is that so hard for people to believe?`\
-https://www.nytimes.com/2026/12/09/podcasts/how-to-be-single-and-happy.html
 

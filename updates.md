@@ -1,3 +1,23 @@
+**Police Fatally Shoot Man After He Shot Woman in Queens**\
+`The officers were on patrol in Queens, when they saw the man shooting at the woman on Tuesday night, the police said.`\
+https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
+
+**Boris Cherny: Here’s Where I Think A.I. Is Headed**\
+`Will the technology go the way of dystopian science fiction, or could it usher in the next Renaissance?`\
+https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html
+
+**As Democrats Look to 2028, the Center Left Seems to Dominate Their Field**\
+`Representative Alexandria Ocasio-Cortez’s decision not to run for president means that the party’s most prominent likely candidates all practice a more moderate brand of politics.`\
+https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presidential-race.html
+
+**Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project**\
+`An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.`\
+https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html
+
+**Live Updates: Supreme Court to Consider Trump’s Rapid Deportations to 3rd Countries**\
+`The justices will consider whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
+
 **Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce**\
 `Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.`\
 https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html
