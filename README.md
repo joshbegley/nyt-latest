@@ -1,3 +1,7 @@
+**House Passes a Bill to Avert a Shutdown, but a Deal Is Elusive**\
+`The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
+https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
+
 **Trump Suspends Funding for California Coastal Commission**\
 `The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias.`\
 https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html
 **What Questions Do You Have About How the World Works?**\
 `What issues, innovations or problems in the health, science, technology, engineering or math fields interest you most? A special writing prompt to help inspire you for our STEM video contest.`\
 https://www.nytimes.com/2026/12/09/learning/what-questions-do-you-have-about-how-the-world-works.html
-
-**Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts**\
-`Amca, a two-year-old company that manufactures components in big weapons systems, also raised $960 million.`\
-https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html
 
