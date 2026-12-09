@@ -1,3 +1,7 @@
+**House Votes to Ban Sales of Chinese Cars in the U.S.**\
+`Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.`\
+https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html
+
 **A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912**\
 `After midnight, The Times received an ominous bulletin. Here’s the story of how the newsroom went to work.`\
 https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/briefing/happy-meals-for-adults.html
 **How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop**\
 `More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.`\
 https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html
-
-**Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal**\
-`The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.`\
-https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html
 

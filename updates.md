@@ -1,3 +1,23 @@
+**A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912**\
+`After midnight, The Times received an ominous bulletin. Here’s the story of how the newsroom went to work.`\
+https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html
+
+**Lawsuit Challenges Extra Testing Time for Disabled Students in Law School**\
+`The suit against the federal government was filed by Defending Education, a group that has helped fuel the Trump administration’s bid to force cultural change in K-12 schools and college.`\
+https://www.nytimes.com/2026/12/09/us/politics/disabled-students-exam-time-trump-lawsuit.html
+
+**Can We Trust Medical Research? Kay Dickersin Resolved to Find Out.**\
+`She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.`\
+https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html
+
+**Trump Halts Funding for California Coastal Commission, Escalating a Feud**\
+`The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias.`\
+https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html
+
+**Map: 3.4-Magnitude Earthquake Shakes the San Francisco Bay Area**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
+
 **Here’s the latest.**\
 `(No description)`\
 https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html
