@@ -1,3 +1,15 @@
+**Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors**\
+`Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”`\
+https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html
+
+**Patel Stops in Russia for Mystery Visit**\
+`The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.`\
+https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html
+
+**Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack**\
+`Mayor Zohran Mamdani met with Asian American leaders after a Chinese immigrant was killed in an assault on the subway. He told them that his first response to the attack was inadequate.`\
+https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html
+
 **Top Commander Pushed for More Planning in Secret Message Before War**\
 `The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.`\
 https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html
