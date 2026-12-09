@@ -1,3 +1,7 @@
+**Colombia’s President Says He Was Targeted in a Drone Attack**\
+`President Abelardo De La Espriella said an explosive drone had targeted his helicopter, killing a person several blocks from the landing pad.`\
+https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
+
 **House Votes to Ban Sales of Chinese Cars in the U.S.**\
 `Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.`\
 https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.ht
 **Happy Meals for Adults**\
 `Adults are ordering fast food meals for the merch this holiday season.`\
 https://www.nytimes.com/2026/12/09/briefing/happy-meals-for-adults.html
-
-**How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop**\
-`More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.`\
-https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html
 
