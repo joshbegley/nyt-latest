@@ -1,3 +1,11 @@
+**Quote of the Day: Roadie’s Trove Of Beatle Magic Appears at Last**\
+`Quotation of the Day for Wednesday, December 09, 2026.`\
+https://www.nytimes.com/2026/12/09/pageoneplus/quote-of-the-day-roadies-trove-of-beatle-magic-appears-at-last.html
+
+**From the Front Page: The Supreme Court Halts Florida’s Vote Recount on Dec. 9, 2000**\
+`The justices intervened in the disputed U.S. presidential election between George W. Bush and Al Gore. Their ruling three days later ended the recount, effectively securing Bush’s victory.`\
+https://www.nytimes.com/2026/12/09/learning/from-the-front-page-the-supreme-court-halts-floridas-vote-recount-on-dec-9-2000.html
+
 **Plan for Biden Presidential Center Meets Pushback From Wilmington Library**\
 `A day after the mayor of Wilmington, Del., announced that the former president’s library foundation had settled on the city’s public library as a site, that institution’s board expressed opposition.`\
 https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/2026/12/08/arts/music/amplifier-newsletter-best-boxed-se
 **One Family’s Story, Reported 2,000 Miles Apart**\
 `A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.`\
 https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html
-
-**John Fraser Returns to the West Village With Ondine**\
-`Maison Fabrice adds more bistro fare for Midtown, a new vodka option in Greenwich Village and more restaurant news.`\
-https://www.nytimes.com/2026/12/08/dining/nyc-restaurant-news.html
-
-**AOC’s Senate Run Could Set Up Pricey New York Democratic Primary**\
-`Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats — or Republicans — go all-out to challenge her?`\
-https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
