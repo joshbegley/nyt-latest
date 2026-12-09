@@ -1,3 +1,11 @@
+**Live Updates: Supreme Court to Consider Trump’s Rapid Deportations to 3rd Countries**\
+`The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
+
+**My Brother Needs Help, but His Wife Is Obsessed With Their Dog. Help!**\
+`A reader worries that her sister-in-law is prioritizing an old and incontinent pet over the care of her disabled husband.`\
+https://www.nytimes.com/2026/12/09/style/caregiving-in-laws.html
+
 **15-Minute Lesson Plan: Explaining Why a Topic Matters**\
 `When writing or speaking about an issue or idea in a STEM field, how can you help your audience understand why it is relevant to them?`\
 https://www.nytimes.com/2026/12/09/learning/15-minute-lesson-plan-explaining-why-a-topic-matters.html
@@ -187,14 +195,6 @@ https://www.nytimes.com/video/insider/100000011319575/how-we-discovered-whats-mi
 https://www.nytimes.com/2026/12/09/arts/dance/victor-abreu-new-york-city-ballet-nutcracker.html
 
 **What Can Democrats Do to Make Raising a Family More Affordable?**\
-`Incremental progress on paid leave, child care or the child tax credit seems possible, but some members of both parties wonder if that’s thinking too narrowly.`\
+`Progress on paid leave, child care or the child tax credit seems possible, but some members of both parties wonder if that’s thinking too narrowly.`\
 https://www.nytimes.com/2026/12/09/upshot/family-policies-affordable-democrats.html
-
-**Book Review: ‘The Age of Amateurs,’ by Henry R. Schlesinger**\
-`In “The Age of Amateurs,” Henry R. Schlesinger shows that the story of government intelligence is inexplicably tied up with class.`\
-https://www.nytimes.com/2026/12/09/books/review/henry-r-schlesigner-the-age-of-amateurs.html
-
-**What to Know About Trump’s Third-Country Deportations**\
-`The Supreme Court will weigh the legality of a tactic that is central to the Trump administration’s mass deportation campaign.`\
-https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html
 
