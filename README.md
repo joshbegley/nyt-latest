@@ -135,7 +135,7 @@ https://www.nytimes.com/2026/12/09/us/politics/what-happens-to-deported-immigran
 https://www.nytimes.com/2026/12/09/learning/stem-video-contest-choose-a-question-ask-an-expert.html
 
 **Police Fatally Shoot Man After He Shot Woman in Queens**\
-`The officers were on patrol in Queens when they saw the man shooting at the woman on Tuesday night, the police said.`\
+`The officers were on patrol in Jamaica when they saw the man shooting at the woman on Tuesday night, the police said.`\
 https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
 
 **Boris Cherny: Here’s Where I Think A.I. Is Headed**\

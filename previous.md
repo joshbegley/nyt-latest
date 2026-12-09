@@ -2,7 +2,7 @@
 `Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”`\
 https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html
 
-**House Passes a Bill to Avert a Shutdown, but a Deal Is Elusive**\
+**House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive**\
 `The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
 https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
 
@@ -59,7 +59,7 @@ https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
 **Live Updates: Fed Raises Interest Rates**\
-`The Federal Reserve raised rates by a quarter point on Wednesday. President Trump has insisted that officials at the independent central bank cut borrowing costs.`\
+`The Federal Reserve raised rates by a quarter point and predicted at least two more increases next year. President Trump has pushed officials at the independent central bank to cut borrowing costs.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
 
 **My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
