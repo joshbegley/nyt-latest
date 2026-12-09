@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 9, 2026**\
+`Steve Robinson makes his New York Times debut.`\
+https://www.nytimes.com/2026/12/08/crosswords/daily-puzzle-2026-12-09.html
+
 **Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say**\
 `The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html
 **What Does the Future Hold? 6 Experts Offer Predictions.**\
 `What will we eat? How will we study? What will we wear? Here’s what might be in store for all of us.`\
 https://www.nytimes.com/2026/12/08/special-series/future-experts-microbiome-dating-ai-fashion.html
-
-**New York Democrats Start Clearing the Field for Ocasio-Cortez**\
-`The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her candidacy.`\
-https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
