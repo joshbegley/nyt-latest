@@ -1,3 +1,7 @@
+**Barack Obama’s Advice to the Incoming Democrats**\
+`The former president discusses how Democrats should use their power, what A.I. regulation should look like, and his case for ending the filibuster.`\
+https://www.nytimes.com/video/opinion/100000011322311/barack-obamas-advice-to-the-incoming-democrats.html
+
 **The Far-Right AfD’s Win in Germany Rattles Europe**\
 `A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.`\
 https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html

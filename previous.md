@@ -1,3 +1,7 @@
+**Barack Obama’s Advice to the Incoming Democrats**\
+`The former president discusses how Democrats should use their power, what A.I. regulation should look like, and his case for ending the filibuster.`\
+https://www.nytimes.com/video/opinion/100000011322311/barack-obamas-advice-to-the-incoming-democrats.html
+
 **The Far-Right AfD’s Win in Germany Rattles Europe**\
 `A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.`\
 https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/special-series/britain-empire-history-us-chin
 **AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media**\
 `The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.`\
 https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html
-
-**Jaeger-LeCoultre’s History Becomes a Video Game**\
-`Jaeger-LeCoultre has created a kind of treasure hunt that also focuses on horological complexities.`\
-https://www.nytimes.com/2026/12/08/fashion/watches-jaeger-lecoultre-video-game.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
