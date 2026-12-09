@@ -1,3 +1,11 @@
+**VHS-Era Law May Protect Internet Privacy, Supreme Court Rules**\
+`In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.`\
+https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html
+
+**Live Updates: Fed Raises Rates Again and Plans for More**\
+`The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
+
 **Long Covid Demands Real Scientific Answers**\
 `Attributing the symptoms of this illness and others to anxiety often prevents further diagnoses and effective treatments.`\
 https://www.nytimes.com/2026/12/09/special-series/long-covid-scientific-answers.html

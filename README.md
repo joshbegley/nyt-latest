@@ -1,3 +1,7 @@
+**Ex-NBA Player Malik Beasley Pleads Guilty to Rigging Performances in Gambling Case**\
+`Malik Beasley and a former teammate decided how many points he would score in a given game, leading to huge paydays for bettors and help with his own gambling debt, prosecutors said.`\
+https://www.nytimes.com/2026/12/09/nyregion/nba-malik-beasley-guilty-sports-betting.html
+
 **VHS-Era Law May Protect Internet Privacy, Supreme Court Rules**\
 `In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.`\
 https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
 **Boris Cherny: Here’s Where I Think A.I. Is Headed**\
 `Will the technology go the way of dystopian science fiction, or could it usher in the next Renaissance?`\
 https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html
-
-**As Democrats Look to 2028, the Center Left Seems to Dominate Their Field**\
-`Representative Alexandria Ocasio-Cortez’s decision not to run for president means that the party’s most prominent likely candidates all practice a more moderate brand of politics.`\
-https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presidential-race.html
 
 **Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
