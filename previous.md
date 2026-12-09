@@ -1,3 +1,11 @@
+**Peter Young, Artist Who Rebelled Against His Early Success, Has Died**\
+`He rapidly attracted attention from top art dealers in the late 1960s and then left New York, fearing the sudden fame that befell him. He was 86.`\
+https://www.nytimes.com/2026/12/09/arts/design/peter-young-dead.html
+
+**What Happens to Migrants After They’re Sent to ‘Third Countries’?**\
+`The deals under which more than 30 nations have agreed to accept U.S. deportees have been shrouded in secrecy, as have the logistics and scale of the effort.`\
+https://www.nytimes.com/2026/12/09/us/politics/what-happens-to-deported-immigrants.html
+
 **STEM Video Contest: Choose a Question, Ask an Expert**\
 `We invite teenagers to create a video, up to two minutes long, that addresses a STEM- or health-related question and includes an interview with an expert. Contest dates: Jan. 6-Feb. 17, 2027.`\
 https://www.nytimes.com/2026/12/09/learning/stem-video-contest-choose-a-question-ask-an-expert.html
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/09/opinion/trump-ai-memes-social-media.html
 **The Wide Lens of The Times’s First Black Photographer**\
 `Don Hogan Charles endured racism to capture defining images of both the civil rights era and everyday Black life.`\
 https://www.nytimes.com/2026/12/09/us/nyt-first-black-photographer-don-hogan-charles.html
-
-**Heirs Donate Some 1,200 Posters, Once Seized by the Nazis, to a Museum**\
-`The trove had been taken from Julius Paul, a prominent collector of late-19th and early-20th-century posters.`\
-https://www.nytimes.com/2026/12/09/arts/julius-paul-posters-collection-museum.html
-
-**Barack Obama’s Advice to the Incoming Democrats**\
-`The former president discusses how Democrats should use their power, what A.I. regulation should look like, and his case for ending the filibuster.`\
-https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html
 

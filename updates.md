@@ -1,3 +1,11 @@
+**Peter Young, Artist Who Rebelled Against His Early Success, Has Died**\
+`He rapidly attracted attention from top art dealers in the late 1960s and then left New York, fearing the sudden fame that befell him. He was 86.`\
+https://www.nytimes.com/2026/12/09/arts/design/peter-young-dead.html
+
+**What Happens to Migrants After They’re Sent to ‘Third Countries’?**\
+`The deals under which more than 30 nations have agreed to accept U.S. deportees have been shrouded in secrecy, as have the logistics and scale of the effort.`\
+https://www.nytimes.com/2026/12/09/us/politics/what-happens-to-deported-immigrants.html
+
 **Live Updates: Supreme Court Considers Trump’s Rapid Deportations to 3rd Countries**\
 `The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
