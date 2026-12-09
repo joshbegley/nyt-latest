@@ -1,3 +1,7 @@
+**Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.**\
+`Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”`\
+https://www.nytimes.com/2026/12/09/business/economy/trump-wants-lower-interest-rates-heres-whats-driving-them-higher.html
+
 **House Passes a Bill to Avert a Shutdown, but a Deal Is Elusive**\
 `The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
 https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
@@ -54,8 +58,8 @@ https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk
 `The selections in Boulder, Colo., include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
-**Live Updates: Fed Debates Path to Higher Interest Rates**\
-`The Federal Reserve is expected to raise rates by a quarter point on Wednesday. President Trump has insisted that officials at the independent central bank cut borrowing costs.`\
+**Live Updates: Fed Raises Interest Rates**\
+`The Federal Reserve raised rates by a quarter point on Wednesday. President Trump has insisted that officials at the independent central bank cut borrowing costs.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
 
 **My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/09/learning/15-minute-lesson-plan-explaining-why
 **China, Spies and A.I.**\
 `The C.I.A. is reportedly furnishing U.S. companies with classified intelligence on Chinese A.I. rivals amid a race to dominate the technology.`\
 https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html
-
-**What Questions Do You Have About How the World Works?**\
-`What issues, innovations or problems in the health, science, technology, engineering or math fields interest you most? A special writing prompt to help inspire you for our STEM video contest.`\
-https://www.nytimes.com/2026/12/09/learning/what-questions-do-you-have-about-how-the-world-works.html
 
