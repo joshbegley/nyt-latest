@@ -126,6 +126,10 @@ https://www.nytimes.com/2026/12/09/magazine/grandmothers-ring-history-ethics.htm
 ``\
 https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html
 
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html
+
 **Tiny Love Stories: ‘It’s Stupid to Fight So Much and Not Be Married’**\
 `Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
 https://www.nytimes.com/2026/12/09/style/tiny-modern-love-stories-stupid-to-fight-so-much-and-not-be-married.html

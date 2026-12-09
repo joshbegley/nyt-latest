@@ -1,3 +1,7 @@
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html
+
 **The Good List: 6 Things to Add Delight to Your Day**\
 `Lost things found, tiny detail work and a love letter to the unpopular.`\
 https://www.nytimes.com/2026/12/09/briefing/the-good-list-sharks-sufjan.html
