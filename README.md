@@ -1,3 +1,7 @@
+**Trump Insists Putin Wants Peace. Europe Isn’t Buying It.**\
+`European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.`\
+https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html
+
 **Lena Dunham Is the Booker Prize’s Latest Hollywood Judge**\
 `Following a long tradition, the prestigious literary prize has selected a book-loving celebrity to serve on its five-member jury. Sarah Jessica Parker served in 2025, and Nigella Lawson in 1998.`\
 https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/fashion/watches-jaeger-lecoultre-video-game.h
 **Sustainable Shopping Tips**\
 `How to buy greener without breaking your budget.`\
 https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html
-
-**Will Solar Watches Replace Quartz? Some Experts Say Yes.**\
-`Will premium solar watches eventually replace conventional quartz timepieces? Some experts say it’s likely.`\
-https://www.nytimes.com/2026/12/08/fashion/watches-solar-movements-citizen.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\
