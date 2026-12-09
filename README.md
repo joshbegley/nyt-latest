@@ -1,3 +1,7 @@
+**Long Covid Demands Real Scientific Answers**\
+`Attributing the symptoms of this illness and others to anxiety often prevents further diagnoses and effective treatments.`\
+https://www.nytimes.com/2026/12/09/special-series/long-covid-scientific-answers.html
+
 **Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls**\
 `Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.`\
 https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presiden
 **Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project**\
 `An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.`\
 https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html
-
-**Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce**\
-`Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.`\
-https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html
 
 **Justices Appear Skeptical of Trump’s Process for Third-Country Deportations**\
 `A majority of the justices questioned whether the Trump administration’s rapid deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
