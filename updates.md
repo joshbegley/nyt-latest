@@ -1,3 +1,23 @@
+**Inside the Freakout Over Encryption**\
+`Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm.`\
+https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html
+
+**NYT Connections Answers for December 10, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
+https://www.nytimes.com/2026/12/09/crosswords/connections-companion-1278.html
+
+**NYT Strands Hints for December 10, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
+https://www.nytimes.com/2026/12/09/crosswords/strands-sidekick-1012.html
+
+**Today’s Wordle Hints for December 10, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
+https://www.nytimes.com/2026/12/09/crosswords/wordle-review-2000.html
+
+**Heirs Donate Some 1,200 Posters, Once Seized by the Nazis, to a Museum**\
+`The trove had been taken from Julius Paul, a prominent collector of late-19th and early-20th-century posters.`\
+https://www.nytimes.com/2026/12/09/arts/julius-paul-posters-collection-museum.html
+
 **Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss**\
 `Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html

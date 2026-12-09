@@ -1,3 +1,19 @@
+**Inside the Freakout Over Encryption**\
+`Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm.`\
+https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html
+
+**NYT Connections Answers for December 10, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
+https://www.nytimes.com/2026/12/09/crosswords/connections-companion-1278.html
+
+**NYT Strands Hints for December 10, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
+https://www.nytimes.com/2026/12/09/crosswords/strands-sidekick-1012.html
+
+**Today’s Wordle Hints for December 10, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 10, 2026.`\
+https://www.nytimes.com/2026/12/09/crosswords/wordle-review-2000.html
+
 **Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss**\
 `Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html
@@ -88,7 +104,7 @@ https://www.nytimes.com/2026/12/09/us/nyt-first-black-photographer-don-hogan-cha
 
 **Heirs Donate Some 1,200 Posters, Once Seized by the Nazis, to a Museum**\
 `The trove had been taken from Julius Paul, a prominent collector of late-19th and early-20th-century posters.`\
-https://www.nytimes.com/2026/12/09/arts/heirs-donate-some-1200-posters-once-seized-by-the-nazis-to-a-museum.html
+https://www.nytimes.com/2026/12/09/arts/julius-paul-posters-collection-museum.html
 
 **Barack Obama’s Advice to the Incoming Democrats**\
 `The former president discusses how Democrats should use their power, what A.I. regulation should look like, and his case for ending the filibuster.`\
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html
 **Word of the Day: piecemeal**\
 `This word has appeared in 69 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/09/learning/word-of-the-day-piecemeal.html
-
-**After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement**\
-`Dr. Peter McCann has known that he wanted to be a doctor since childhood. But once he leaves the operating room for the final time, what comes next?`\
-https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html
-
-**Many Orchestras in Smaller American Cities Struggle to Stay Afloat**\
-`In cities across the country, orchestras find themselves in precarious financial positions. How long will patchwork fixes hold?`\
-https://www.nytimes.com/2026/12/09/arts/music/orchestras-us-cities-finances.html
-
-**Village Hopping Along the Shores of Guatemala’s Magical Lake Atitlán**\
-`A three-day trip included a cooking class and visits to colorful towns, each known for a particular craft.`\
-https://www.nytimes.com/2026/12/09/travel/lake-atitlan-guatemala-things-to-do.html
-
-**Families of Trans Children and Teens Adrift Amid Shifting Landscape**\
-`Major pediatric hospitals have halted gender treatments, citing pressure from the Trump administration. Some parents say the clear guidance they once got from doctors feels murkier now.`\
-https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html
 
