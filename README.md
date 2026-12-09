@@ -1,3 +1,11 @@
+**Obama’s Case Against the Filibuster**\
+`“There’s no reason for us to be wedded to this thing,” former President Barack Obama says about the filibuster. On “The Ezra Klein Show,” he makes the case against Congress’s controversial procedural device.`\
+https://www.nytimes.com/video/opinion/100000011322350/obamas-case-against-the-filibuster.html
+
+**How Anthropic’s AI Discovery Ignited a Race to Protect the Internet**\
+`Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.`\
+https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html
+
 **Not Fit to Print: What Steven Cheung’s Attack Dog Style Revealed About the White House**\
 `Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.`\
 https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html
@@ -173,12 +181,4 @@ https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise
 **Obama on Jensen Huang and the U.S.-China Race**\
 `Amid the Jensen Huang drama, policymakers are debating U.S. restrictions on China’s access to advanced chips. On “The Ezra Klein Show,” former President Barack Obama weighs in and shares his perspective on coordinating with the Chinese government.`\
 https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html
-
-**A ‘Generational Talent’**\
-`We take a look at Representative Alexandria Ocasio-Cortez.`\
-https://www.nytimes.com/2026/12/09/briefing/alexandria-ocasio-cortez.html
-
-**Iran Shuts Down to Contend With Flu and Energy Crisis**\
-`The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.`\
-https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html
 
