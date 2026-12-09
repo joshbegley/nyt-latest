@@ -1,3 +1,11 @@
+**The Good List: 6 Things to Add Delight to Your Day**\
+`Lost things found, tiny detail work and a love letter to the unpopular.`\
+https://www.nytimes.com/2026/12/09/briefing/the-good-list-sharks-sufjan.html
+
+**November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates**\
+`Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.`\
+https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html
+
 **Is World War III Closer Than We Think?**\
 `Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.`\
 https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html
