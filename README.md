@@ -30,8 +30,8 @@ https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
 `The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims.`\
 https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
 
-**Live Updates: Supreme Court to Consider Trump’s Rapid Deportations to 3rd Countries**\
-`The justices will consider whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+**Live Updates: Supreme Court Considers Trump’s Rapid Deportations to 3rd Countries**\
+`The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
 
 **My Brother Needs Help, but His Wife Is Obsessed With Their Dog. Help!**\
