@@ -1,3 +1,7 @@
+**Lena Dunham Is the Booker Prize’s Latest Hollywood Judge**\
+`Following a long tradition, the prestigious literary prize has selected a book-loving celebrity to serve on its five-member jury. Sarah Jessica Parker served in 2025, and Nigella Lawson in 1998.`\
+https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.html
+
 **Far-Right Party’s Win Prompts Protests Across Germany**\
 `The Alternative for Germany, a far-right party, won the premiership of the small state of Saxony-Anhalt, prompting protests across the Germany.`\
 https://www.nytimes.com/video/world/europe/100000011334284/germany-afd-far-right-protests.html
