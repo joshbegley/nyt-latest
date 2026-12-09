@@ -1,3 +1,15 @@
+**Nancy Pelosi Delivers Farewell Speech to House of Representatives**\
+`Representative Nancy Pelosi, the first and only female House speaker, delivered her farewell speech on Tuesday.`\
+https://www.nytimes.com/video/us/politics/100000011334084/nancy-pelosi-farewell-speech.html
+
+**The 1876 Brooklyn Theater Fire Is One of NYC’s Deadliest. Hardly Anyone Knows of It.**\
+`A fire at a packed theater killed nearly 300 people, 103 of them never identified. An amateur historian asks, Why does nobody know about this?`\
+https://www.nytimes.com/2026/12/09/nyregion/brooklyn-theater-fire-1876.html
+
+**NYT Spelling Bee Answers for December 9, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/09/crosswords/spelling-bee-forum.html
+
 **Desi Lydic Celebrates AOC’s Senate Run**\
 `“She could run for Senate, she could run for president, she could leave the big city and meet a cute gingerbread salesman in her hometown who teaches her the meaning of Christmas,” Lydic said.`\
 https://www.nytimes.com/2026/12/09/arts/television/late-night-desi-lydic-aoc-senate.html
