@@ -31,7 +31,7 @@ https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.
 https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html
 
 **Princess Diana’s ‘Revenge Dress’ Sells for a Record Amount**\
-`Princess Diana’s famous “revenge dress” has sold for $5.8 million for a total $7.2 million including buyers premium at an auction in New York. Vanessa Friedman, our chief fashion critic, explains why the dress resonates.`\
+`Princess Diana’s famous “revenge dress” has sold for $5.8 million for a total of $7.2 million, including the buyer’s premium, at an auction in New York. Vanessa Friedman, our chief fashion critic, explains the dress’s impact.`\
 https://www.nytimes.com/video/style/100000011326021/princess-dianas-revenge-dress-sells-for-a-record-amount.html
 
 **Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates**\

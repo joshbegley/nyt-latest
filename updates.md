@@ -1,3 +1,15 @@
+**Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack**\
+`Mayor Zohran Mamdani will meet with Asian American leaders on Wednesday after a Chinese immigrant was killed in an assault on the subway.`\
+https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html
+
+**Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House**\
+`Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.`\
+https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html
+
+**Live Updates: Fed Raises Rates Again and Plans for More**\
+`The Federal Reserve raised interest rates by a quarter point for the second time this year, and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, is answering questions about the economy.`\
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
+
 **Obama on Musk, Altman and the Future of A.I.**\
 `Former President Barack Obama says that when he met with Elon Musk in 2015, Musk warned him about a looming fundamental risk: artificial general intelligence. On “The Ezra Klein Show,” Obama shares what he’s heard from Sam Altman and Dario Amodei about A.I. since that warning, whether to pause development and how the technology should be regulated.`\
 https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html
