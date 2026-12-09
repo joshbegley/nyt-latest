@@ -1,3 +1,7 @@
+**Princess Diana’s Revenge Dress Sells for $5.8 Million**\
+`The dress represented a cultural, political and social pivot point.`\
+https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html
+
 **Princess Diana’s Revenge Dress Sells for XX**\
 `The dress represented a cultural, political and social pivot point.`\
 https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html

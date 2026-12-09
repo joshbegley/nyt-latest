@@ -1,3 +1,7 @@
+**Special End-of-Year 2026 News Quiz for Students**\
+`How closely did you pay attention to the events of this year?  See what you remember by taking our special 2026 news quiz.`\
+https://www.nytimes.com/quiz/2026/12/09/learning/00yearendnewsquizln.html
+
 **Princess Diana’s Revenge Dress Sells for $5.8 Million**\
 `The dress represented a cultural, political and social pivot point.`\
 https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/opinion/deportation-supreme-court-third-count
 **Trump Already Packed the Court. It Can’t End There.**\
 `It is not just rational but necessary to fundamentally reshape the Supreme Court.`\
 https://www.nytimes.com/2026/12/09/opinion/supreme-court-packing-trump.html
-
-**5 Takeaways From Ezra Klein’s Interview With Barack Obama**\
-`The former president shares his advice to incoming Democrats.`\
-https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama-takeaways.html
 
