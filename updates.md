@@ -1,3 +1,7 @@
+**Live Updates: Supreme Court Considers Trump’s Rapid Deportations to 3rd Countries**\
+`The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
+
 **Police Fatally Shoot Man After He Shot Woman in Queens**\
 `The officers were on patrol in Queens when they saw the man shooting at the woman on Tuesday night, the police said.`\
 https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
