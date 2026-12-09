@@ -1,3 +1,19 @@
+**Top Commander Pushed for More Planning in Secret Message Before War**\
+`The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.`\
+https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html
+
+**Supreme Court Questions Process for Third-Country Deportations**\
+`The Supreme Court appeared skeptical over the Trump administration’s third-country deportations. The justices also appeared split over how courts can respond.`\
+https://www.nytimes.com/video/us/politics/100000011335082/supreme-court-deportations-3rd-country.html
+
+**Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says**\
+`The federal government’s Office of Special Counsel found that Howard Lutnick, Scott Bessent and Kristi Noem violated the Hatch Act.`\
+https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html
+
+**An Explosion Rocked Its Launchpad. Blue Origin Still Expects a Busy Year Ahead.**\
+`The space company has been hustling to rebuild ahead of planned launches meant to play a crucial role in NASA’s Artemis program.`\
+https://www.nytimes.com/2026/12/09/science/blue-origin-launchpad-rebuild.html
+
 **Justices Question Third-Country Deportation Process**\
 `Also, the Fed raises interest rates. Here’s the latest at the end of Wednesday.`\
 https://www.nytimes.com/2026/12/09/briefing/supreme-court-deportations-fed-rates.html
