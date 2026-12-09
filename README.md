@@ -1,4 +1,4 @@
-**13 Injured in Houthi Attack on Iconic Saudi Skyscraper, Officials Say**\
+**Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say**\
 `The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
 
