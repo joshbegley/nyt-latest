@@ -1,3 +1,11 @@
+**A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.**\
+`It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.`\
+https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html
+
+**James Taylor Was a Joyful Caretaker of His Berkshires Home**\
+`The singer’s home was destroyed by a fire on Monday. He had documented his bucolic life there in photos, videos and on social media over the years.`\
+https://www.nytimes.com/2026/12/09/arts/music/james-taylor-berkshires-house-fire.html
+
 **James Taylor Was a Joyful Caretaker of His Berkshires Home**\
 `The singer’s home was destroyed by a fire on Monday. He had documented his bucolic life there in photos, videos and on social media over the years.`\
 https://www.nytimes.com/2026/12/09/arts/music/james-taylor-berkshire-house-fire.html
