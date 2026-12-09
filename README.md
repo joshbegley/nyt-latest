@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: Explaining Why a Topic Matters**\
+`When writing or speaking about an issue or idea in a STEM field, how can you help your audience understand why it is relevant to them?`\
+https://www.nytimes.com/2026/12/09/learning/15-minute-lesson-plan-explaining-why-a-topic-matters.html
+
 **China, Spies and A.I.**\
 `The C.I.A. is reportedly furnishing U.S. companies with classified intelligence on Chinese A.I. rivals amid a race to dominate the technology.`\
 https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/09/books/review/henry-r-schlesigner-the-age-of-a
 **What to Know About Trump’s Third-Country Deportations**\
 `The Supreme Court will weigh the legality of a tactic that is central to the Trump administration’s mass deportation campaign.`\
 https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html
-
-**More Than 190,000 Children Had a Parent Deported in First 18 Months of Trump’s Second Term, Researchers Estimate**\
-`The Brookings Institution also found that about 260,000 children, most of them U.S. citizens, had a parent detained from January 2025 through July 2026.`\
-https://www.nytimes.com/2026/12/09/us/immigration-parents-deported-children-trump.html
 
