@@ -1,3 +1,7 @@
+**Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal**\
+`The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.`\
+https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html
+
 **Justices Will Weigh Whether Trump Policy Violates Anti-Torture Laws**\
 `A treaty, as codified into U.S. law by Congress, prohibits the government from deporting people to countries where it is “more likely than not” that they will face torture or persecution.`\
 https://www.nytimes.com/2026/12/09/us/politics/justices-will-weigh-whether-trump-policy-violates-anti-torture-laws.html

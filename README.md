@@ -51,7 +51,7 @@ https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
 https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
 
 **Live Updates: Supreme Court Considers Trump’s Rapid Deportations to 3rd Countries**\
-`The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+`The justices pressed the Trump administration about whether deportees should be given a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
 
 **My Brother Needs Help, but His Wife Is Obsessed With Their Dog. Help!**\
@@ -158,7 +158,7 @@ https://www.nytimes.com/2026/12/09/opinion/supreme-court-packing-trump.html
 `The former president shares his advice to incoming Democrats.`\
 https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama-takeaways.html
 
-**What to Watch at the Federal Reserve’s December Meeting**\
+**Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch**\
 `The central bank is widely expected to raise interest rates again at its final gathering of the year.`\
 https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html
 

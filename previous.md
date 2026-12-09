@@ -1,3 +1,7 @@
+**Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal**\
+`The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.`\
+https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html
+
 **Justices Will Weigh Whether Trump Policy Violates Anti-Torture Laws**\
 `A treaty, as codified into U.S. law by Congress, prohibits the government from deporting people to countries where it is “more likely than not” that they will face torture or persecution.`\
 https://www.nytimes.com/2026/12/09/us/politics/justices-will-weigh-whether-trump-policy-violates-anti-torture-laws.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-depor
 **How a Designer Carved Out an Office in His L.A. Living Room**\
 `Roman Alonso’s one-bedroom with views of Griffith Park was missing a dedicated work space. These are the elements that helped pull one together.`\
 https://www.nytimes.com/2026/12/09/realestate/how-a-designer-carved-out-an-office-in-his-la-living-room.html
-
-**Designers Love Unsheared Christmas Trees**\
-`Untamed, unsheared Christmas trees are lighting up the homes of designers and decorators in December. Not everyone is on board.`\
-https://www.nytimes.com/2026/12/09/realestate/unsheared-wild-christmas-tree-style.html
 
