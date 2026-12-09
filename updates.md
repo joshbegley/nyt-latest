@@ -1,3 +1,7 @@
+**Houthis Strike Skyscraper in Saudi’s Capital**\
+`At least 13 people were injured after a Houthi strike hit Kingdom Tower in Riyadh, the Saudi authorities said. It was the latest in a string of attacks on Saudi’s capital.`\
+https://www.nytimes.com/video/world/middleeast/100000011334498/saudi-riyadh-houthi-strike-kingdom-tower.html
+
 **Hezbollah Supporters Block Highways Amid Tensions With Lebanon**\
 `Supporters of Hezbollah, the Iran-backed militia in Lebanon, blocked major roads in the capital, Beirut, and called for a nationwide strike on Wednesday. It was part of a greater effort to pressure the government to pull back efforts to crack down on the armed group.`\
 https://www.nytimes.com/video/world/middleeast/100000011334488/lebanon-hezbollah-strike-protest-roads.html
