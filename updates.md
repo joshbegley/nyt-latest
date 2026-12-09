@@ -1,3 +1,7 @@
+**Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss**\
+`Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html
+
 **Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu**\
 `Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html

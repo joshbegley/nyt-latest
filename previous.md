@@ -1,3 +1,7 @@
+**Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss**\
+`Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html
+
 **Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu**\
 `Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/09/travel/lake-atitlan-guatemala-things-to-do.ht
 **Families of Trans Children and Teens Adrift Amid Shifting Landscape**\
 `Major pediatric hospitals have halted gender treatments, citing pressure from the Trump administration. Some parents say the clear guidance they once got from doctors feels murkier now.`\
 https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html
-
-**The Best Historical Fiction Books of 2026**\
-`These novels explore the lives of a medieval English king, a 16th-century Irish pirate queen, a World War II spy and more.`\
-https://www.nytimes.com/2026/12/09/books/review/best-historical-fiction-books-2026.html
 
