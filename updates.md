@@ -1,3 +1,15 @@
+**Justices Question Third-Country Deportation Process**\
+`Also, the Fed raises interest rates. Here’s the latest at the end of Wednesday.`\
+https://www.nytimes.com/2026/12/09/briefing/supreme-court-deportations-fed-rates.html
+
+**Patel Stops in Russia for Mystery Visit**\
+`The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.`\
+https://www.nytimes.com/2026/12/09/us/politics/patel-stops-in-russia-for-mystery-visit.html
+
+**Trump Orders Review of Pardon Industry He Helped Create**\
+`The president tasked his White House lawyers with determining whether clemency seekers paid for assistance.`\
+https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html
+
 **Alarming Liberal Groups, a Left-Leaning Nonprofit Slides Toward Collapse**\
 `Beyond Impact, which houses dozens of liberal nonprofits, told the organizations that it planned to “wind down,” setting off a quiet frenzy in the Democratic philanthropic world.`\
 https://www.nytimes.com/2026/12/09/us/politics/beyond-impact-democratic-nonprofit-collapse.html

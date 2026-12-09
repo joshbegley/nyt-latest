@@ -1,3 +1,15 @@
+**Justices Question Third-Country Deportation Process**\
+`Also, the Fed raises interest rates. Here’s the latest at the end of Wednesday.`\
+https://www.nytimes.com/2026/12/09/briefing/supreme-court-deportations-fed-rates.html
+
+**Patel Stops in Russia for Mystery Visit**\
+`The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.`\
+https://www.nytimes.com/2026/12/09/us/politics/patel-stops-in-russia-for-mystery-visit.html
+
+**Trump Orders Review of Pardon Industry He Helped Create**\
+`The president tasked his White House lawyers with determining whether clemency seekers paid for assistance.`\
+https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html
+
 **Alarming Liberal Groups, a Left-Leaning Nonprofit Slides Toward Collapse**\
 `Beyond Impact, which houses dozens of liberal nonprofits, told the organizations that it planned to “wind down,” setting off a quiet frenzy in the Democratic philanthropic world.`\
 https://www.nytimes.com/2026/12/09/us/politics/beyond-impact-democratic-nonprofit-collapse.html
@@ -173,16 +185,4 @@ https://www.nytimes.com/2026/12/09/style/tiny-modern-love-stories-stupid-to-figh
 **Wrongful Death Lawsuit Against D4vd Is Dropped by Victim’s Family**\
 `The family of Celeste Rivas Hernandez, the 14-year-old whom the singer D4vd is accused of murdering, had sought unspecified damages from him, his mother and others.`\
 https://www.nytimes.com/2026/12/09/arts/music/d4vd-celeste-rivas-hernandez-lawsuit-dropped.html
-
-**Special End-of-Year 2026 News Quiz for Students**\
-`How closely did you pay attention to the events of this year?  See what you remember by taking our special 2026 news quiz.`\
-https://www.nytimes.com/quiz/2026/12/09/learning/00yearendnewsquizln.html
-
-**Princess Diana’s Revenge Dress Sells for $5.8 Million**\
-`The dress set an auction record, a reflection of all it represents.`\
-https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html
-
-**Map: 3.4-Magnitude Earthquake Shakes the San Francisco Bay Area**\
-`View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html
 
