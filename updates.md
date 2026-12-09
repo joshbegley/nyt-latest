@@ -1,3 +1,7 @@
+**Colombia’s President Says He Was Targeted in a Drone Attack**\
+`President Abelardo De La Espriella said an explosive drone had targeted his helicopter, killing a person several blocks from the landing pad.`\
+https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
+
 **House Votes to Ban Sales of Chinese Cars in the U.S.**\
 `Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.`\
 https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html
