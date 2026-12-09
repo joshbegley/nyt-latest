@@ -1,3 +1,7 @@
+**Cyberattack Takes Australia’s Biggest Supermarket Offline**\
+`Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.`\
+https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html
+
 **Nancy Pelosi Delivers Farewell Speech to House of Representatives**\
 `Representative Nancy Pelosi, the first and only female House speaker, delivered her farewell speech on Tuesday.`\
 https://www.nytimes.com/video/us/politics/100000011334084/nancy-pelosi-farewell-speech.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communication
 **In 1986, Frank Miller, Alan Moore and Art Spiegelman Changed Comics Forever**\
 `Works by Frank Miller, Alan Moore, Art Spiegelman and more made the year a breakthrough for American comic books, both artistically and commercially.`\
 https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html
-
-**AOC is Running for Senate. Who Could Replace Her in the House?**\
-`Among the names that political insiders believe could run for Representative Alexandria Ocasio-Cortez’s seat are several members of the New York City Council.`\
-https://www.nytimes.com/2026/12/08/us/politics/aoc-house-replacement-candidates.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\

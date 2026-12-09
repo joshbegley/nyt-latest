@@ -1,3 +1,7 @@
+**Cyberattack Takes Australia’s Biggest Supermarket Offline**\
+`Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.`\
+https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html
+
 **Nancy Pelosi Delivers Farewell Speech to House of Representatives**\
 `Representative Nancy Pelosi, the first and only female House speaker, delivered her farewell speech on Tuesday.`\
 https://www.nytimes.com/video/us/politics/100000011334084/nancy-pelosi-farewell-speech.html
