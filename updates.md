@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 9, 2026**\
+`Steve Robinson makes his New York Times debut.`\
+https://www.nytimes.com/2026/12/08/crosswords/daily-puzzle-2026-12-09.html
+
 **Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say**\
 `The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.`\
 https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html
