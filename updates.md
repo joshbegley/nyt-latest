@@ -1,3 +1,7 @@
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/09/us/politics/heres-the-latest.html
+
 **As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies**\
 `The recommendation, from the American Academy of Pediatrics, comes as many families prepare to travel and gather for the holiday season.`\
 https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html
