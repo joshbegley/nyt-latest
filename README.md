@@ -3,7 +3,7 @@
 https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html
 
 **Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack**\
-`Mayor Zohran Mamdani will meet with Asian American leaders on Wednesday after a Chinese immigrant was killed in an attack on the subway.`\
+`Mayor Zohran Mamdani will meet with Asian American leaders on Wednesday after a Chinese immigrant was killed in an assault on the subway.`\
 https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html
 
 **Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.**\
@@ -26,7 +26,7 @@ https://www.nytimes.com/video/opinion/100000011322350/obamas-case-against-the-fi
 `Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.`\
 https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html
 
-**Not Fit to Print: What Steven Cheung’s Attack Dog Style Revealed About the White House**\
+**Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House**\
 `Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.`\
 https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html
 
@@ -67,7 +67,7 @@ https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
 **Live Updates: Fed Raises Rates Again and Plans for More**\
-`The Federal Reserve raised interest rates by a quarter point, noting that inflation remained “elevated.” Officials predicted at least two more increases next year, defying President Trump’s wishes for a cut in borrowing costs.`\
+`The Federal Reserve raised interest rates by a quarter point for the second time this year, and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, is answering questions about the economy.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
 
 **My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\

@@ -1,3 +1,15 @@
+**Obama on Musk, Altman and the Future of A.I.**\
+`Former President Barack Obama says that when he met with Elon Musk in 2015, Musk warned him about a looming fundamental risk: artificial general intelligence. On “The Ezra Klein Show,” Obama shares what he’s heard from Sam Altman and Dario Amodei about A.I. since that warning, whether to pause development and how the technology should be regulated.`\
+https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html
+
+**Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack**\
+`Mayor Zohran Mamdani will meet with Asian American leaders on Wednesday after a Chinese immigrant was killed in an attack on the subway.`\
+https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html
+
+**Live Updates: Fed Raises Rates Again and Plans for More**\
+`The Federal Reserve raised interest rates by a quarter point, noting that inflation remained “elevated.” Officials predicted at least two more increases next year, defying President Trump’s wishes for a cut in borrowing costs.`\
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
+
 **Police Fatally Shoot Man After He Shot Woman in Queens**\
 `The officers were on patrol in Jamaica when they saw the man shooting at the woman on Tuesday night, the police said.`\
 https://www.nytimes.com/2026/12/09/nyregion/nypd-fatal-shooting-queens.html
