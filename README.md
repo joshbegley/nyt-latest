@@ -1,3 +1,7 @@
+**Not Fit to Print: What Steven Cheung’s Attack Dog Style Revealed About the White House**\
+`Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.`\
+https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html
+
 **Princess Diana’s ‘Revenge Dress’ Sells for a Record Amount**\
 `Princess Diana’s famous “revenge dress” has sold for $5.8 million for a total $7.2 million including buyers premium at an auction in New York. Vanessa Friedman, our chief fashion critic, explains why the dress resonates.`\
 https://www.nytimes.com/video/style/100000011326021/princess-dianas-revenge-dress-sells-for-a-record-amount.html
@@ -31,7 +35,7 @@ https://www.nytimes.com/2026/12/09/t-magazine/solo-travel-ideas-holiday-season-h
 https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html
 
 **Sundance Unveils Its First Boulder Lineup**\
-`The selections include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
+`The selections in Boulder, Colo., include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
 **Live Updates: Fed Debates Path to Higher Interest Rates**\
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/09/briefing/alexandria-ocasio-cortez.html
 **Iran Shuts Down to Contend With Flu and Energy Crisis**\
 `The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html
-
-**Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government**\
-`The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.`\
-https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html
 

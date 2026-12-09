@@ -1,3 +1,7 @@
+**Princess Diana’s ‘Revenge Dress’ Sells for a Record Amount**\
+`Princess Diana’s famous “revenge dress” has sold for $5.8 million for a total $7.2 million including buyers premium at an auction in New York. Vanessa Friedman, our chief fashion critic, explains why the dress resonates.`\
+https://www.nytimes.com/video/style/100000011326021/princess-dianas-revenge-dress-sells-for-a-record-amount.html
+
 **Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates**\
 `Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.`\
 https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-hol
 **Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government**\
 `The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html
-
-**The Missing Epstein Files, and a New Era of Space Warfare**\
-`Plus, the rise of adult Happy Meals.`\
-https://www.nytimes.com/2026/12/09/podcasts/the-headlines/epstein-files-space-warfare.html
 
