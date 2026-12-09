@@ -1,3 +1,11 @@
+**Columns Begin to Go Up at President Trump’s White House Ballroom**\
+`The site has largely been a pit of mud and rebar. But in recent months, a soaring concrete skeleton has emerged, with columns as one of the latest additions.`\
+https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html
+
+**FBI Director Kash Patel Stops in Russia for a Mystery Visit**\
+`The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.`\
+https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html
+
 **Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors**\
 `Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”`\
 https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html
