@@ -146,7 +146,7 @@ https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk
 `The selections in Boulder, Colo., include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
 https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
 
-**Live Updates: Fed Raises Rates Again and Plans for More**\
+**Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
 https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
 
@@ -158,8 +158,8 @@ https://www.nytimes.com/2026/12/09/magazine/grandmothers-ring-history-ethics.htm
 ``\
 https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html
 
-**Here’s the latest.**\
-`(No description)`\
+**Fed Raises Rates as Officials Signal More Increases Ahead**\
+`The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.`\
 https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html
 
 **Tiny Love Stories: ‘It’s Stupid to Fight So Much and Not Be Married’**\

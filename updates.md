@@ -1,3 +1,11 @@
+**Fed Raises Rates Again and Plans for More**\
+`The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
+
+**Fed Raises Rates as Officials Signal More Increases Ahead**\
+`The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.`\
+https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html
+
 **Nvidia Outlines New Risks to Its Business in Filing**\
 `The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.`\
 https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html
