@@ -1,3 +1,11 @@
+**Justices Will Weigh Whether Trump Policy Violates Anti-Torture Laws**\
+`A treaty, as codified into U.S. law by Congress, prohibits the government from deporting people to countries where it is “more likely than not” that they will face torture or persecution.`\
+https://www.nytimes.com/2026/12/09/us/politics/justices-will-weigh-whether-trump-policy-violates-anti-torture-laws.html
+
+**Russian Court Sentences American to 10½ Years in Prison on Drug Charge**\
+`The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.`\
+https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html
+
 **Peter Young, Artist Who Rebelled Against His Early Success, Has Died**\
 `He rapidly attracted attention from top art dealers in the late 1960s and then left New York, fearing the sudden fame that befell him. He was 86.`\
 https://www.nytimes.com/2026/12/09/arts/design/peter-young-dead.html
