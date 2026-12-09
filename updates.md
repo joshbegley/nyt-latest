@@ -1,3 +1,7 @@
+**Trump’s Immigration Agenda Dominates the Supreme Court’s Term**\
+`The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims.`\
+https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
+
 **Live Updates: Supreme Court to Consider Trump’s Rapid Deportations to 3rd Countries**\
 `The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country

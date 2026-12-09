@@ -1,3 +1,7 @@
+**Trump’s Immigration Agenda Dominates the Supreme Court’s Term**\
+`The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims.`\
+https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
+
 **Live Updates: Supreme Court to Consider Trump’s Rapid Deportations to 3rd Countries**\
 `The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/insider/100000011319575/how-we-discovered-whats-mi
 **Victor Abreu’s Princely Rise at New York City Ballet**\
 `Victor Abreu has taken a singular path to ballet success. A newly minted soloist, he is ready for his next challenge: the Cavalier in “The Nutcracker.”`\
 https://www.nytimes.com/2026/12/09/arts/dance/victor-abreu-new-york-city-ballet-nutcracker.html
-
-**What Can Democrats Do to Make Raising a Family More Affordable?**\
-`Progress on paid leave, child care or the child tax credit seems possible, but some members of both parties wonder if that’s thinking too narrowly.`\
-https://www.nytimes.com/2026/12/09/upshot/family-policies-affordable-democrats.html
 
