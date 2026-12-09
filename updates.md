@@ -1,3 +1,11 @@
+**Restaurant Review: Bar à Part in New York**\
+`At Bar à Part in the West Village, the smells and flavors of France fill the cozy room.`\
+https://www.nytimes.com/2026/12/09/dining/restaurant-review-bar-a-part-nyc.html
+
+**Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm**\
+`The company announced it would revive its line of microfilm as concern over cyberattacks and data loss have prompted renewed interest in analog records.`\
+https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html
+
 **Happy Meals for Adults**\
 `Adults are ordering fast food meals for the merch this holiday season.`\
 https://www.nytimes.com/2026/12/09/briefing/happy-meals-for-adults.html
