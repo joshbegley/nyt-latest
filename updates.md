@@ -1,3 +1,7 @@
+**Long Covid Demands Real Scientific Answers**\
+`Attributing the symptoms of this illness and others to anxiety often prevents further diagnoses and effective treatments.`\
+https://www.nytimes.com/2026/12/09/special-series/long-covid-scientific-answers.html
+
 **Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls**\
 `Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.`\
 https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
