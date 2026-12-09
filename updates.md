@@ -1,3 +1,7 @@
+**Trump Suspends Funding for California Coastal Commission**\
+`The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias.`\
+https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html
+
 **Obama’s Case Against the Filibuster**\
 `“There’s no reason for us to be wedded to this thing,” former President Barack Obama says about the filibuster. On “The Ezra Klein Show,” he makes the case against Congress’s controversial procedural device.`\
 https://www.nytimes.com/video/opinion/100000011322350/obamas-case-against-the-filibuster.html

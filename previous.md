@@ -1,3 +1,7 @@
+**Trump Suspends Funding for California Coastal Commission**\
+`The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias.`\
+https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html
+
 **Obama’s Case Against the Filibuster**\
 `“There’s no reason for us to be wedded to this thing,” former President Barack Obama says about the filibuster. On “The Ezra Klein Show,” he makes the case against Congress’s controversial procedural device.`\
 https://www.nytimes.com/video/opinion/100000011322350/obamas-case-against-the-filibuster.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/09/learning/what-questions-do-you-have-about-how
 **Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts**\
 `Amca, a two-year-old company that manufactures components in big weapons systems, also raised $960 million.`\
 https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html
-
-**Obama on Jensen Huang and the U.S.-China Race**\
-`Amid the Jensen Huang drama, policymakers are debating U.S. restrictions on China’s access to advanced chips. On “The Ezra Klein Show,” former President Barack Obama weighs in and shares his perspective on coordinating with the Chinese government.`\
-https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html
 
