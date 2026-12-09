@@ -1,3 +1,7 @@
+**Special End-of-Year 2026 News Quiz for Students**\
+`How closely did you pay attention to the events of this year?  See what you remember by taking our special 2026 news quiz.`\
+https://www.nytimes.com/quiz/2026/12/09/learning/00yearendnewsquizln.html
+
 **Princess Diana’s Revenge Dress Sells for $5.8 Million**\
 `The dress represented a cultural, political and social pivot point.`\
 https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html
