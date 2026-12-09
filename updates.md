@@ -1,3 +1,23 @@
+**Sundance Unveils Its First Boulder Lineup**\
+`The selections include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
+https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
+
+**Live Updates: Fed Debates Path to Higher Interest Rates**\
+`The Federal Reserve is expected to raise rates by a quarter point on Wednesday. President Trump has insisted that officials at the independent central bank cut borrowing costs.`\
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
+
+**My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
+`I’m wondering what obligation I might have to find out how it came to be in my family’s possession.`\
+https://www.nytimes.com/2026/12/09/magazine/grandmothers-ring-history-ethics.html
+
+**What a Fed rate increase means for credit cards, mortgages and more.**\
+``\
+https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html
+
+**Live Updates: Supreme Court Appears Skeptical of Process for Third-Country Deportations**\
+`A majority of the justices questioned whether the Trump administration’s deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
+https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
+
 **Tiny Love Stories: ‘It’s Stupid to Fight So Much and Not Be Married’**\
 `Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
 https://www.nytimes.com/2026/12/09/style/tiny-modern-love-stories-stupid-to-fight-so-much-and-not-be-married.html

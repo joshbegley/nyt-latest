@@ -1,3 +1,19 @@
+**Sundance Unveils Its First Boulder Lineup**\
+`The selections include documentaries about Julie Andrews and Mayor Mamdani as well as the drama “Turpentine,” with Melissa McCarthy and Connor Storrie.`\
+https://www.nytimes.com/2026/12/09/movies/sundance-film-festival-lineup-2027.html
+
+**Live Updates: Fed Debates Path to Higher Interest Rates**\
+`The Federal Reserve is expected to raise rates by a quarter point on Wednesday. President Trump has insisted that officials at the independent central bank cut borrowing costs.`\
+https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh
+
+**My Grandmother’s Ring May Have Dubious Origins. Can I Still Wear It?**\
+`I’m wondering what obligation I might have to find out how it came to be in my family’s possession.`\
+https://www.nytimes.com/2026/12/09/magazine/grandmothers-ring-history-ethics.html
+
+**What a Fed rate increase means for credit cards, mortgages and more.**\
+``\
+https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html
+
 **Tiny Love Stories: ‘It’s Stupid to Fight So Much and Not Be Married’**\
 `Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
 https://www.nytimes.com/2026/12/09/style/tiny-modern-love-stories-stupid-to-fight-so-much-and-not-be-married.html
@@ -90,8 +106,8 @@ https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
 `The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims.`\
 https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
 
-**Live Updates: Supreme Court Considers Trump’s Rapid Deportations to 3rd Countries**\
-`The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+**Live Updates: Supreme Court Appears Skeptical of Process for Third-Country Deportations**\
+`A majority of the justices questioned whether the Trump administration’s deportations gave migrants enough notice before being sent to third countries, but they wrangled over what courts could do.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
 
 **My Brother Needs Help, but His Wife Is Obsessed With Their Dog. Help!**\
@@ -161,28 +177,4 @@ https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-governm
 **Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects**\
 `More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.`\
 https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html
-
-**Mamdani to Expand Outreach to Homeless People During ‘Code Blue’ Freezes**\
-`Mayor Zohran Mamdani is investing $25 million in canvassers and warming buses and centers. He also plans to revamp the city’s approach to clearing encampments.`\
-https://www.nytimes.com/2026/12/09/nyregion/mamdani-homelessness-cold-weather.html
-
-**Ocasio-Cortez’s Senate Bid Caps Her Arc From Insurgent to Insider**\
-`The former waitress who took down an establishment incumbent and prized her outsider status has found her place in Congress and appears to want to stay there.`\
-https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html
-
-**Ocasio-Cortez Isn’t Running for President. Good.**\
-`The future of progressivism in America was never about one person.`\
-https://www.nytimes.com/2026/12/09/opinion/ocasio-cortez-president-senate.html
-
-**Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?**\
-`Some of the Democratic Party’s most prominent female leaders have voiced skepticism about women’s electability.`\
-https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html
-
-**What Is Somebody Who Is Deported to a Third Country Entitled To?**\
-`The Supreme Court is hearing a case that will determine the rights people have to due process when being deported to countries that they are not from. Our Supreme Court reporter Abbie VanSickle explains the case.`\
-https://www.nytimes.com/video/us/politics/100000011324112/what-is-somebody-who-is-deported-to-a-third-country-entitled-to.html
-
-**‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options**\
-`The progressive movement has momentum but no obvious front-runner for the next presidential contest after the congresswoman’s decision to run for the Senate.`\
-https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html
 
