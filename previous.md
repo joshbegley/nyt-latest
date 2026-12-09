@@ -194,7 +194,3 @@ https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html
 `Combining specialized A.I. tools and traditional reporting, New York Times reporters found the government withheld documents possibly required to be released under the Epstein Files Transparency Act. Steve Eder, an investigative reporter for The Times, discusses the challenges of proving a negative.`\
 https://www.nytimes.com/video/insider/100000011319575/how-we-discovered-whats-missing-from-the-epstein-files.html
 
-**Victor Abreu’s Princely Rise at New York City Ballet**\
-`Victor Abreu has taken a singular path to ballet success. A newly minted soloist, he is ready for his next challenge: the Cavalier in “The Nutcracker.”`\
-https://www.nytimes.com/2026/12/09/arts/dance/victor-abreu-new-york-city-ballet-nutcracker.html
-
