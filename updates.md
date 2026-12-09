@@ -1,3 +1,11 @@
+**Live Updates: Supreme Court Considers Trump’s Rapid Deportations to 3rd Countries**\
+`The justices pressed the Trump administration about whether deportees should be given a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
+
+**Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch**\
+`The central bank is widely expected to raise interest rates again at its final gathering of the year.`\
+https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html
+
 **Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal**\
 `The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.`\
 https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html

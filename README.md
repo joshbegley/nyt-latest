@@ -1,3 +1,11 @@
+**Happy Meals for Adults**\
+`Adults are ordering fast food meals for the merch this holiday season.`\
+https://www.nytimes.com/2026/12/09/briefing/happy-meals-for-adults.html
+
+**How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop**\
+`More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.`\
+https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html
+
 **Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal**\
 `The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.`\
 https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/09/nyregion/a-week-to-remember-in-new-york-polit
 **Which $1 Million Home Would You Pick?**\
 `This week’s listings are in Denver, Reno, Nev., and Savannah, Ga.`\
 https://www.nytimes.com/2026/12/09/realestate/which-1-million-home-would-you-pick.html
-
-**Supreme Court to Hear Challenge to Rapid Third-Country Deportations**\
-`The justices will consider whether the Trump administration must give people a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
-https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html
-
-**How a Designer Carved Out an Office in His L.A. Living Room**\
-`Roman Alonso’s one-bedroom with views of Griffith Park was missing a dedicated work space. These are the elements that helped pull one together.`\
-https://www.nytimes.com/2026/12/09/realestate/how-a-designer-carved-out-an-office-in-his-la-living-room.html
 
