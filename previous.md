@@ -1,3 +1,7 @@
+**Desi Lydic Celebrates AOC’s Senate Run**\
+`“She could run for Senate, she could run for president, she could leave the big city and meet a cute gingerbread salesman in her hometown who teaches her the meaning of Christmas,” Lydic said.`\
+https://www.nytimes.com/2026/12/09/arts/television/late-night-desi-lydic-aoc-senate.html
+
 **In Kyiv, It’s Obvious That Putin Is Not Preparing for Peace**\
 `European unity is not a slogan. It is a survival strategy.`\
 https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/magazine/100000011330323/how-this-coat-transformed
 **Trump Celebrates Kennedy Center Honors at Capital One Arena**\
 `After a federal judge ruled to allow the Kennedy Center for the Performing Arts to close for two years for renovation, the center marked its annual Honors ceremony offsite for the first time.`\
 https://www.nytimes.com/video/us/100000011332433/trump-kennedy-center-honors.html
-
-**Songs From the Best Boxed Sets and Reissues of 2026**\
-`Hear unearthed recordings from Bob Dylan, the Talking Heads, Ma Rainey and more.`\
-https://www.nytimes.com/2026/12/08/arts/music/amplifier-newsletter-best-boxed-sets.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\

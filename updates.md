@@ -1,3 +1,7 @@
+**Desi Lydic Celebrates AOC’s Senate Run**\
+`“She could run for Senate, she could run for president, she could leave the big city and meet a cute gingerbread salesman in her hometown who teaches her the meaning of Christmas,” Lydic said.`\
+https://www.nytimes.com/2026/12/09/arts/television/late-night-desi-lydic-aoc-senate.html
+
 **In Kyiv, It’s Obvious That Putin Is Not Preparing for Peace**\
 `European unity is not a slogan. It is a survival strategy.`\
 https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html
