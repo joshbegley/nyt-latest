@@ -1,3 +1,7 @@
+**Lena Dunham Is the Booker Prize’s Latest Hollywood Judge**\
+`Following a long tradition, the prestigious literary prize has selected a book-loving celebrity to serve on its five-member jury. Sarah Jessica Parker served in 2025, and Nigella Lawson in 1998.`\
+https://www.nytimes.com/2026/12/09/books/lena-dunham-booker-prize-judge-2027.html
+
 **Far-Right Party’s Win Prompts Protests Across Germany**\
 `The Alternative for Germany, a far-right party, won the premiership of the small state of Saxony-Anhalt, prompting protests across the Germany.`\
 https://www.nytimes.com/video/world/europe/100000011334284/germany-afd-far-right-protests.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html
 **Will Solar Watches Replace Quartz? Some Experts Say Yes.**\
 `Will premium solar watches eventually replace conventional quartz timepieces? Some experts say it’s likely.`\
 https://www.nytimes.com/2026/12/08/fashion/watches-solar-movements-citizen.html
-
-**Steven Cheung, Trump’s Communications Director, Will Leave the White House**\
-`Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.`\
-https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\

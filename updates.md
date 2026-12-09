@@ -1,3 +1,7 @@
+**Far-Right Party’s Win Prompts Protests Across Germany**\
+`The Alternative for Germany, a far-right party, won the premiership of the small state of Saxony-Anhalt, prompting protests across the Germany.`\
+https://www.nytimes.com/video/world/europe/100000011334284/germany-afd-far-right-protests.html
+
 **Cyberattack Takes Australia’s Biggest Supermarket Offline**\
 `Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.`\
 https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html
