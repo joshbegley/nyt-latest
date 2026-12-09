@@ -1,3 +1,7 @@
+**How to Be Single and Happy**\
+`Kris Marsh and Glynnis MacNicol love their single lives. Why is that so hard for people to believe?`\
+https://www.nytimes.com/video/podcasts/100000011333326/how-to-be-single-and-happy.html
+
 **Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia**\
 `Democrats warned that the agreement would set a dangerous precedent and undermine decades of efforts to prevent the spread of nuclear weapons.`\
 https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/08/style/950-levis-ysl-jeans.html
 **After Palantir Holiday Party, Pioneer Works Art Venue Faces Backlash**\
 `A series of shows and artists have pulled out of the venue Pioneer Works in protest of a winter-themed party for the A.I. company and defense contractor.`\
 https://www.nytimes.com/2026/12/08/style/palantir-pioneer-works-party.html
-
-**Supreme Court Tangles Over Arizona Voter ID Law**\
-`The justices considered whether federal law prohibits a state’s voter registration rules and efforts to purge voter rolls in the weeks before an election.`\
-https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship
 
 **Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run**\
 `The New York representative’s announcement came two days after Senator Chuck Schumer said he would retire in 2028. It has significant implications for the Democratic Party’s presidential primary race.`\

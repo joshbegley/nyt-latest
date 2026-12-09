@@ -1,3 +1,7 @@
+**How to Be Single and Happy**\
+`Kris Marsh and Glynnis MacNicol love their single lives. Why is that so hard for people to believe?`\
+https://www.nytimes.com/video/podcasts/100000011333326/how-to-be-single-and-happy.html
+
 **Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia**\
 `Democrats warned that the agreement would set a dangerous precedent and undermine decades of efforts to prevent the spread of nuclear weapons.`\
 https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html
