@@ -1,3 +1,19 @@
+**Wrongful Death Lawsuit Against D4vd Is Dropped by Victim’s Family**\
+`The family of Celeste Rivas Hernandez, the 14-year-old whom the singer D4vd is accused of murdering, had sought unspecified damages from him, his mother and others.`\
+https://www.nytimes.com/2026/12/09/arts/music/d4vd-celeste-rivas-hernandez-lawsuit-dropped.html
+
+**Live Updates: Supreme Court Considers Trump’s Rapid Deportations to 3rd Countries**\
+`The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
+
+**Iran Shuts Down to Contend With Flu and Energy Crisis**\
+`The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html
+
+**Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu**\
+`Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.`\
+https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html
+
 **Special End-of-Year 2026 News Quiz for Students**\
 `How closely did you pay attention to the events of this year?  See what you remember by taking our special 2026 news quiz.`\
 https://www.nytimes.com/quiz/2026/12/09/learning/00yearendnewsquizln.html

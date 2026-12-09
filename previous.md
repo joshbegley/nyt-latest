@@ -1,3 +1,7 @@
+**Wrongful Death Lawsuit Against D4vd Is Dropped by Victim’s Family**\
+`The family of Celeste Rivas Hernandez, the 14-year-old whom the singer D4vd is accused of murdering, had sought unspecified damages from him, his mother and others.`\
+https://www.nytimes.com/2026/12/09/arts/music/d4vd-celeste-rivas-hernandez-lawsuit-dropped.html
+
 **Special End-of-Year 2026 News Quiz for Students**\
 `How closely did you pay attention to the events of this year?  See what you remember by taking our special 2026 news quiz.`\
 https://www.nytimes.com/quiz/2026/12/09/learning/00yearendnewsquizln.html
@@ -83,7 +87,7 @@ https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
 https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html
 
 **Live Updates: Supreme Court Considers Trump’s Rapid Deportations to 3rd Countries**\
-`The justices pressed the Trump administration about whether deportees should be given a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
+`The justices will decide whether the Trump administration must give deportees a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.`\
 https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country
 
 **My Brother Needs Help, but His Wife Is Obsessed With Their Dog. Help!**\
@@ -115,7 +119,7 @@ https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-
 https://www.nytimes.com/2026/12/09/briefing/alexandria-ocasio-cortez.html
 
 **Iran Shuts Down to Contend With Flu and Energy Crisis**\
-`The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.`\
+`The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html
 
 **Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government**\
@@ -146,7 +150,7 @@ https://www.nytimes.com/2026/12/09/crosswords/wordle-review-2000.html
 `Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html
 
-**Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu**\
+**Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu**\
 `Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.`\
 https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html
 
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-electio
 **The Supreme Court Can Help Stop Harmful Third-Country Removals**\
 `A case that goes in front of the Supreme Court on Wednesday could unravel a major piece of the harmful policy of third-country removals.`\
 https://www.nytimes.com/2026/12/09/opinion/deportation-supreme-court-third-country.html
-
-**Trump Already Packed the Court. It Can’t End There.**\
-`It is not just rational but necessary to fundamentally reshape the Supreme Court.`\
-https://www.nytimes.com/2026/12/09/opinion/supreme-court-packing-trump.html
 
