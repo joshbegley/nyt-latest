@@ -1,3 +1,11 @@
+**Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce**\
+`Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.`\
+https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html
+
+**There Were More Types of Velociraptors Than We Previously Thought**\
+`The turkey-size terrors were much more diverse than previously thought.`\
+https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html
+
 **Trump’s Immigration Agenda Dominates the Supreme Court’s Term**\
 `The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims.`\
 https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html

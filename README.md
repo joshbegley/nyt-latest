@@ -1,3 +1,7 @@
+**Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project**\
+`An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.`\
+https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html
+
 **Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce**\
 `Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.`\
 https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/09/dining/holiday-roast-simple-trick-resting-mea
 **The Many Seductions of Nighttime in New York**\
 `The city after dark still holds myriad mysteries, which a new photography exhibition puts on ample display.`\
 https://www.nytimes.com/2026/12/09/arts/photography-triennial-after-dark.html
-
-**Was a van Gogh Sold Under Nazi Duress? A 98-Year-Old Presses His Claim.**\
-`Klaus Kallmann is asking the Musée d’Orsay to return one of its highlights in a test of France’s expanded Holocaust restitution laws.`\
-https://www.nytimes.com/2026/12/09/arts/van-gogh-painting-holocaust-restitution-law-nazis-duress.html
 
