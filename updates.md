@@ -1,3 +1,15 @@
+**Tommy Zeigler, Who Spent 50 Years on Death Row, Has Died**\
+`Guilty of a quadruple murder, he was on Florida’s death row longer than any of its 200-plus inmates. He was 81.`\
+https://www.nytimes.com/2026/12/10/us/william-zeigler-dead.html
+
+**Canada Will Create Its First Foreign Spy Agency, Carney Says**\
+`The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
+https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
+
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html
+
 **Rosalía’s Office Hour**\
 `The singer visited our office for a special live performance.`\
 https://www.nytimes.com/2026/12/10/briefing/rosalias-office-hour.html

@@ -1,3 +1,7 @@
+**Nobel Peace Prize Laureate Condemns U.S. Sanctions on I.C.C.**\
+`Accepting this year’s award at a ceremony in Oslo, Navi Pillay said U.S. sanctions on the International Criminal Court undermined efforts to punish human rights crimes.`\
+https://www.nytimes.com/video/world/100000011337046/navi-pillay-nobel-prize-icc-sanctions.html
+
 **Tommy Zeigler, Who Spent 50 Years on Death Row, Has Died**\
 `Guilty of a quadruple murder, he was on Florida’s death row longer than any of its 200-plus inmates. He was 81.`\
 https://www.nytimes.com/2026/12/10/us/william-zeigler-dead.html
@@ -90,8 +94,8 @@ https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
 `The Federal Reserve chairman faces a dilemma as the central bank fights persistent inflation: Can he keep investors and President Trump happy?`\
 https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
 
-**Live Updates: Eisenkot Makes His Case to Israel’s Parliament Before Vote on New Government**\
-`Gadi Eisenkot, the opposition leader, told lawmakers he would “change the direction in which the country is racing” before a vote that would clear the way for him to replace Benjamin Netanyahu, who defended his record as prime minister.`\
+**Israel Live Updates: Netanyahu Attacks Eisenkot’s Coalition Before Vote on New Government**\
+`Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
 **In Limbo**\
@@ -181,8 +185,4 @@ https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
 **What’s on Your ‘Best of 2026’ List?**\
 `Get inspiration from year-end roundups by Times critics and readers. Then, make your own lists of recommendations and reflections for the end of the year.`\
 https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
-
-**‘The Debut’ Review: A Show Can Save a Life**\
-`Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
-https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
 
