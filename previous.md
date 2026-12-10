@@ -1,3 +1,19 @@
+**College Sports Bill Falters in the House, Likely Sealing Its Fate**\
+`A group of House Republicans joined Democrats in blocking debate on the legislation, forcing leaders to try to find another way forward and likely dooming its chances of enactment this year.`\
+https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html
+
+**Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister**\
+`Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”`\
+https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html
+
+**Stream These 5 Movies and Shows Before They Leave Netflix in January**\
+`A Brad Pitt space drama and an Al Pacino mob movie are among the titles leaving for U.S. subscribers next month.`\
+https://www.nytimes.com/2026/12/10/arts/television/netflix-expiring-january.html
+
+**Jennifer Lopez, Oprah Winfrey and More Celebrities Toast Brunello Cucinelli at Chateau Marmont**\
+`Celebrities descended on the Chateau Marmont in Los Angeles to toast Brunello Cucinelli and a night of gentle luxury.`\
+https://www.nytimes.com/2026/12/10/style/brunello-cucinelli-chateau-marmont-dinner.html
+
 **MTA Planning More Trips, Fewer Conductors in Rare Subway Service Change**\
 `To address ridership growth, transit officials this spring will add service to three lines, phase out another and run more trains without a conductor on board.`\
 https://www.nytimes.com/2026/12/10/nyregion/subway-service-conductors-nyc.html
@@ -165,22 +181,6 @@ https://www.nytimes.com/2026/12/10/special-series/big-question-what-is-the-best-
 **Potpies, Shepherd’s Pies, Cottage Pies**\
 `These casseroles are topped with golden puff pastry and creamy potatoes.`\
 https://www.nytimes.com/2026/12/10/dining/potpies-shepherds-pies-cottage-pies.html
-
-**Divided Fed Finalizes Looser Capital Rules for Banks**\
-`Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.`\
-https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html
-
-**What Teenagers Are Saying About the Role of A.I. in Schools**\
-`Students debate whether the technology is a personalized tutor that prepares them for the future or a shortcut that weakens critical thinking and creativity.`\
-https://www.nytimes.com/2026/12/10/learning/what-teenagers-are-saying-about-the-role-of-ai-in-schools.html
-
-**Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.**\
-`The book was a Pulitzer finalist and changed her life. Then she developed a rare neurological disease.`\
-https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html
-
-**How We Report on Trans Teens**\
-`Plus, how we figured out what was missing from the Epstein files.`\
-https://www.nytimes.com/2026/12/10/insider/how-we-report-on-trans-teens.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
