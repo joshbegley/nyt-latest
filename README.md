@@ -1,3 +1,11 @@
+**Rosalía Kicks Off ‘Popcast: Encore’**\
+`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
+https://www.nytimes.com/video/podcasts/100000011338349/rosalia-kicks-off-popcast-encore.html
+
+**Rosalía at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
+`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
+https://www.nytimes.com/video/podcasts/100000011338043/rosalia-at-the-times-boom-un-concierto-sorpresa.html
+
 **James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance**\
 `The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar” franchise.`\
 https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html
@@ -173,14 +181,6 @@ https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportat
 **Lawmaker From Netanyahu’s Party Calls on Him to Resign**\
 `Hours before a new Israeli government took office, Nir Barkat, a Likud lawmaker, urged Mr. Netanyahu to resign so their party could join a unity government.`\
 https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html
-
-**Hunt for an Escaped Tiger Transfixes India**\
-`Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.`\
-https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html
-
-**Houston Schools Consider Resignation of Superintendent Mike Miles**\
-`Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.`\
-https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
