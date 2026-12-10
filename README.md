@@ -1,3 +1,7 @@
+**15-Minute Lesson Plan: Reflecting on 2026**\
+`What were your bests, worsts and firsts of 2026? Here are 11 ideas for looking back at the year that was — in your own life, in your school community and in world news.`\
+https://www.nytimes.com/2026/12/10/learning/15-minute-lesson-plan-reflecting-on-2026.html
+
 **Colombia’s President Says He Was Targeted in Fatal Drone Attack**\
 `President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter.`\
 https://www.nytimes.com/video/world/americas/100000011336552/colombia-president-drone.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/briefing/the-good-list-sharks-sufjan.html
 **Is World War III Closer Than We Think?**\
 `Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.`\
 https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html
-
-**Swedish Academic Andreas Malm Was Expelled From France. Why?**\
-`The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him.`\
-https://www.nytimes.com/2026/12/09/opinion/andreas-malm-sweden-france.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
