@@ -1,3 +1,19 @@
+**Quote of the Day: An A.I. Discovery Sets Off a Sprint to Protect Data**\
+`Quotation of the Day for Thursday, December 10, 2026.`\
+https://www.nytimes.com/2026/12/10/pageoneplus/quote-of-the-day-an-ai-discovery-sets-off-a-sprint-to-protect-data.html
+
+**The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran**\
+`Iran’s medical system was once considered one of the best in the Middle East. But now war with the United States and Israel, sanctions and blockades have left it reeling.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html
+
+**Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands**\
+`Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.`\
+https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html
+
+**From the Front Page: The U.N. Adopts the Universal Declaration of Human Rights on Dec. 10, 1948**\
+`The landmark document set out fundamental rights and freedoms for all people, regardless of race, sex, religion or nationality.`\
+https://www.nytimes.com/2026/12/10/learning/from-the-front-page-the-un-adopts-the-universal-declaration-of-human-rights-on-dec-10-1948.html
+
 **Mamdani and City Council Reach Deal on Bill to Regulate Amazon**\
 `The bill to improve conditions for Amazon delivery workers is a compromise between Mayor Zohran Mamdani and Julie Menin, the Council speaker, who had concerns about job losses.`\
 https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html
@@ -173,22 +189,6 @@ https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.
 **Ginger’s, a Lesbian Bar, Reminded Customers to Buy Drinks. Debate Ensued.**\
 `When Ginger’s, a lesbian dive in Brooklyn, posted a “gentle reminder” on Instagram, it drew the attention of online rubberneckers.`\
 https://www.nytimes.com/2026/12/09/style/gingers-brooklyn-lesbian-bar.html
-
-**Obama on Musk, Altman and the Future of A.I.**\
-`Former President Barack Obama says that when he met with Elon Musk in 2015, Musk warned him about a looming fundamental risk: artificial general intelligence. On “The Ezra Klein Show,” Obama shares what he’s heard from Sam Altman and Dario Amodei about A.I. since that warning, whether to pause development and how the technology should be regulated.`\
-https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html
-
-**Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack**\
-`Mayor Zohran Mamdani met with Asian American leaders after a Chinese immigrant was killed in an assault on the subway. He told them that his first response to the attack was inadequate.`\
-https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html
-
-**Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.**\
-`Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”`\
-https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
-
-**House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive**\
-`The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
-https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\

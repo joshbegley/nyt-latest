@@ -1,3 +1,19 @@
+**Quote of the Day: An A.I. Discovery Sets Off a Sprint to Protect Data**\
+`Quotation of the Day for Thursday, December 10, 2026.`\
+https://www.nytimes.com/2026/12/10/pageoneplus/quote-of-the-day-an-ai-discovery-sets-off-a-sprint-to-protect-data.html
+
+**The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran**\
+`Iran’s medical system was once considered one of the best in the Middle East. But now war with the United States and Israel, sanctions and blockades have left it reeling.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html
+
+**Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands**\
+`Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.`\
+https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html
+
+**From the Front Page: The U.N. Adopts the Universal Declaration of Human Rights on Dec. 10, 1948**\
+`The landmark document set out fundamental rights and freedoms for all people, regardless of race, sex, religion or nationality.`\
+https://www.nytimes.com/2026/12/10/learning/from-the-front-page-the-un-adopts-the-universal-declaration-of-human-rights-on-dec-10-1948.html
+
 **Mamdani and City Council Reach Deal on Bill to Regulate Amazon**\
 `The bill to improve conditions for Amazon delivery workers is a compromise between Mayor Zohran Mamdani and Julie Menin, the Council speaker, who had concerns about job losses.`\
 https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html
