@@ -1,3 +1,7 @@
+**Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery**\
+`Shane Winnings wrote on social media that he was “saddened and ashamed” to confess he had been unfaithful to his wife and had used pornography.`\
+https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html
+
 **Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant**\
 `Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.`\
 https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html

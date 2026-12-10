@@ -1,3 +1,7 @@
+**Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery**\
+`Shane Winnings wrote on social media that he was “saddened and ashamed” to confess he had been unfaithful to his wife and had used pornography.`\
+https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html
+
 **Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant**\
 `Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.`\
 https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/world/middleeast/100000011334498/saudi-riyadh-hout
 **Hezbollah Supporters Block Highways Amid Tensions With Lebanon**\
 `Supporters of Hezbollah, the Iran-backed militia in Lebanon, blocked major roads in the capital, Beirut, and called for a nationwide strike on Wednesday. It was part of a greater effort to pressure the government to pull back efforts to crack down on the armed group.`\
 https://www.nytimes.com/video/world/middleeast/100000011334488/lebanon-hezbollah-strike-protest-roads.html
-
-**Nicky Hilton’s Lobster Salad Controversy Explained**\
-`The heiress and socialite’s comments on a recent podcast sparked a debate about elite rules and etiquette.`\
-https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\

@@ -75,7 +75,7 @@ https://www.nytimes.com/2026/12/09/arts/music/james-taylor-berkshires-house-fire
 https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
 
 **House Votes to Ban Sales of Chinese Cars in the U.S.**\
-`Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.`\
+`Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.`\
 https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html
 
 **A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912**\
