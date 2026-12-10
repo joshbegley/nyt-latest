@@ -1,8 +1,12 @@
+**Nobel Peace Laureate Condemns U.S. Sanctions on International Court**\
+`In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.`\
+https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html
+
 **Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101**\
 `For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.`\
 https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html
 
-**Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
+**Rosalía Performs ‘Lux’ on ‘Popcast: Encore’ at The New York Times**\
 `Popcast welcomed the Spanish superstar to reimagine her Grammy-nominated album “Lux” — in the heart of our office.`\
 https://www.nytimes.com/2026/12/10/arts/music/popcast-rosalia-performance.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/10/movies/zero-ad-the-birth-of-christ-review.htm
 **‘Tender Loving Care’ Review: A Great Mike Leigh Joint**\
 `This might be the filmmaker’s last movie. It’s one of the best of the year.`\
 https://www.nytimes.com/2026/12/10/movies/tender-loving-care-review.html
-
-**‘The Spiral’ Review: Faustian Bargains**\
-`This bizarre Italian drama follows a vain matriarch who seals the fates of her family members by striking deals with a femme fatale devil.`\
-https://www.nytimes.com/2026/12/10/movies/the-spiral-review-italian-movie.html
 
