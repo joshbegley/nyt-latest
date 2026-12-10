@@ -1,3 +1,11 @@
+**Netanyahu Is Out. What Now?**\
+`In this episode of “The Call,” the host Natalie Kitroeff speaks with The Times’s Jerusalem Bureau Chief David Halbfinger following newly elected Prime Minister Gadi Eisenkot’s historic victory over Benjamin Netanyahu.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html
+
+**Israel’s Parliament Votes Netanyahu Out of Power**\
+`Also, Rosalía turned The New York Times office into a stage. Here’s the latest at the end of Thursday.`\
+https://www.nytimes.com/2026/12/10/briefing/israel-prime-minister-inflation.html
+
 **Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers**\
 `The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.`\
 https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html

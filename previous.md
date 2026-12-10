@@ -1,3 +1,11 @@
+**Netanyahu Is Out. What Now?**\
+`In this episode of “The Call,” the host Natalie Kitroeff speaks with The Times’s Jerusalem Bureau Chief David Halbfinger following newly elected Prime Minister Gadi Eisenkot’s historic victory over Benjamin Netanyahu.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html
+
+**Israel’s Parliament Votes Netanyahu Out of Power**\
+`Also, Rosalía turned The New York Times office into a stage. Here’s the latest at the end of Thursday.`\
+https://www.nytimes.com/2026/12/10/briefing/israel-prime-minister-inflation.html
+
 **Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers**\
 `The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.`\
 https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html
@@ -173,14 +181,6 @@ https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parli
 **A Hard Look at the Supreme Court**\
 `Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?`\
 https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html
-
-**‘Rose’ Review: Sandra Hüller Is Cloaked, Captivating and Free**\
-`The actress plays a 17th-century woman who passes as a man, in an eloquent, surprising drama that draws from history and speaks to today.`\
-https://www.nytimes.com/2026/12/10/movies/rose-review-sandra-huller.html
-
-**What Is the Best Idea You Ever Had?**\
-`An entrepreneur, an artist, a writer, a choreographer and a scientist each share their greatest ideas.`\
-https://www.nytimes.com/2026/12/10/special-series/big-question-what-is-the-best-idea-you-ever-had.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

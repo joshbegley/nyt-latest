@@ -1,3 +1,15 @@
+**Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls**\
+`The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.`\
+https://www.nytimes.com/2026/12/10/us/politics/judge-orders-afghan-migrants-release-as-us-push-for-deportation-stalls.html
+
+**Nvidia’s Stock Erases Gains Since Jensen Huang’s Return**\
+`The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.`\
+https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html
+
+**Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term**\
+`A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.`\
+https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html
+
 **Netanyahu Is Out. What Now?**\
 `In this episode of “The Call,” the host Natalie Kitroeff speaks with The Times’s Jerusalem Bureau Chief David Halbfinger following newly elected Prime Minister Gadi Eisenkot’s historic victory over Benjamin Netanyahu.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html
@@ -169,18 +181,6 @@ https://www.nytimes.com/video/podcasts/100000011337505/bad-bunny-talks-coming-ba
 **Gary Orfield Has Died. He Was a Relentless Advocate for School Integration.**\
 `His research factored into Supreme Court cases and shaped desegregation strategies in many major cities. He was 85.`\
 https://www.nytimes.com/2026/12/10/us/gary-orfield-dead.html
-
-**Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds**\
-`Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.`\
-https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html
-
-**Read Gadi Eisenkot’s Speech to Israel’s Parliament**\
-`Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.`\
-https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
-
-**A Hard Look at the Supreme Court**\
-`Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?`\
-https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
