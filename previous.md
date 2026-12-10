@@ -1,3 +1,7 @@
+**Quiz: Guess the Works of Art That Made Times Critics Howl**\
+`Try to name the books, movies, albums, plays and more that provoked these reactions.`\
+https://www.nytimes.com/interactive/2026/12/09/arts/culture-quiz-times-critics.html
+
 **Global Warming Surpassed a Grim Marker in November**\
 `For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.`\
 https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html
 **Obama’s Case Against the Filibuster**\
 `“There’s no reason for us to be wedded to this thing,” former President Barack Obama says about the filibuster. On “The Ezra Klein Show,” he makes the case against Congress’s controversial procedural device.`\
 https://www.nytimes.com/video/opinion/100000011322350/obamas-case-against-the-filibuster.html
-
-**How Anthropic’s AI Discovery Ignited a Race to Protect the Internet**\
-`Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.`\
-https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\

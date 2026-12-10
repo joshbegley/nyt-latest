@@ -1,3 +1,7 @@
+**Quiz: Guess the Works of Art That Made Times Critics Howl**\
+`Try to name the books, movies, albums, plays and more that provoked these reactions.`\
+https://www.nytimes.com/interactive/2026/12/09/arts/culture-quiz-times-critics.html
+
 **Global Warming Surpassed a Grim Marker in November**\
 `For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.`\
 https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html
