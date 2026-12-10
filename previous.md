@@ -1,3 +1,7 @@
+**U.K. Bans Travel Visas for Eritreans Over Deportation Dispute**\
+`The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.`\
+https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
+
 **Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say**\
 `New Zealand aviation safety authorities cited a 2024 flight in which a fire switch probably released by itself, causing an engine shutdown. Airbus said a modification of the switches is underway.`\
 https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
@@ -94,13 +98,13 @@ https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
 `Get inspiration from year-end roundups by Times critics and readers. Then, make your own lists of recommendations and reflections for the end of the year.`\
 https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
 
-**‘The Debut’ Review: A Show Can Save a Life**\
-`Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
-https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
-
 **Tools to Measure the Economy Are Getting an Upgrade**\
 `Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
 https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
+
+**‘The Debut’ Review: A Show Can Save a Life**\
+`Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
+https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
 
 **A Daring New Home for M.I.T.’s Architecture School**\
 `The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/10/movies/george-michael-the-faith-tour-review-i
 **My Life as an NYT Critic: A Tour Through the Culture Archives**\
 `A tour through the culture archives of The New York Times reveals dogged attempts to explain the experience of experiencing art.`\
 https://www.nytimes.com/2026/12/10/arts/nyt-critic-culture-archives.html
-
-**Newly Powerful, State Democrats Collide With Fresh Challenges**\
-`Newly Democratic statehouses could be forced to take up issues that a divided federal government has been unable to tackle, like regulating artificial intelligence and subsidizing health care.`\
-https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html
 

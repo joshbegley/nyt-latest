@@ -1,3 +1,7 @@
+**U.K. Bans Travel Visas for Eritreans Over Deportation Dispute**\
+`The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.`\
+https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
+
 **Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say**\
 `New Zealand aviation safety authorities cited a 2024 flight in which a fire switch probably released by itself, causing an engine shutdown. Airbus said a modification of the switches is underway.`\
 https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
