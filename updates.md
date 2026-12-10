@@ -1,3 +1,11 @@
+**Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
+`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
+https://www.nytimes.com/video/podcasts/100000011337113/rosalia-performs-at-the-times-boom-un-concierto-sorpresa.html
+
+**Europe’s Richest Person Hails From Fast Fashion**\
+`The founder of Zara surpassed luxury titan Bernard Arnault on a list of billionaires. It’s a sign of the times.`\
+https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html
+
 **Live Updates: Inflation Eases Slightly**\
 `The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
 https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november

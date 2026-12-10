@@ -1,3 +1,11 @@
+**Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
+`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
+https://www.nytimes.com/video/podcasts/100000011337113/rosalia-performs-at-the-times-boom-un-concierto-sorpresa.html
+
+**Europe’s Richest Person Hails From Fast Fashion**\
+`The founder of Zara surpassed luxury titan Bernard Arnault on a list of billionaires. It’s a sign of the times.`\
+https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html
+
 **Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates**\
 `Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.`\
 https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html
 **Melodrama Without Pathos: John Legend and Lynn Nottage Take On ‘Imitation of Life’**\
 `This tale of two women, one white and one Black, is adapted from a 1933 novel, with songs by John Legend and a book by the Pulitzer Prize winner Lynn Nottage.`\
 https://www.nytimes.com/2026/12/10/theater/imitation-of-life-review-legend-nottage-warren.html
-
-**‘In Waves’ Review: Skimming the Surface of a Tragic Love Story**\
-`A graphic memoir about a doomed romance between two young surfers becomes a pastel-toned animated film, voiced by Will Sharpe and Stephanie Hsu.`\
-https://www.nytimes.com/2026/12/10/movies/in-waves-review-skimming-the-surface-of-a-tragic-love-story.html
-
-**An Artist Who ‘Doesn’t Do Uplift’ Digs Deep Into His Life and Tests His Fans**\
-`Arthur Jafa’s career retrospective, “I Am Tony,” at the New Museum is a complicated self-portrait. The cumulative effect is intense, even heartbreaking.`\
-https://www.nytimes.com/2026/12/10/arts/design/arthur-jafa-new-museum-abuse.html
 
