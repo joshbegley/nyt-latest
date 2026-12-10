@@ -1,3 +1,11 @@
+**Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101**\
+`For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.`\
+https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html
+
+**Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
+`Popcast welcomed the Spanish superstar to reimagine her Grammy-nominated album “Lux” — in the heart of our office.`\
+https://www.nytimes.com/2026/12/10/arts/music/popcast-rosalia-performance.html
+
 **Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
 `The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
 https://www.nytimes.com/video/podcasts/100000011337113/rosalia-performs-at-the-times-boom-un-concierto-sorpresa.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/10/movies/tender-loving-care-review.html
 **‘The Spiral’ Review: Faustian Bargains**\
 `This bizarre Italian drama follows a vain matriarch who seals the fates of her family members by striking deals with a femme fatale devil.`\
 https://www.nytimes.com/2026/12/10/movies/the-spiral-review-italian-movie.html
-
-**‘Killing Castro’ Review: Plotting Against Fidel**\
-`In this far-fetched drama set in New York, too many people are trying to kill the Cuban leader, in too many ways, at the same time.`\
-https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html
-
-**Melodrama Without Pathos: John Legend and Lynn Nottage Take On ‘Imitation of Life’**\
-`This tale of two women, one white and one Black, is adapted from a 1933 novel, with songs by John Legend and a book by the Pulitzer Prize winner Lynn Nottage.`\
-https://www.nytimes.com/2026/12/10/theater/imitation-of-life-review-legend-nottage-warren.html
 
