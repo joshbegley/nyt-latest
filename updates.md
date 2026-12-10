@@ -1,3 +1,7 @@
+**Granta’s Editor, Thomas Meaney, Is Leaving the Literary Journal**\
+`His abrupt departure, after just three and a half years at the helm, surprised and dismayed writers who worked with him.`\
+https://www.nytimes.com/2026/12/10/style/granta-editor-thomas-meaney.html
+
 **G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties**\
 `A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.`\
 https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html

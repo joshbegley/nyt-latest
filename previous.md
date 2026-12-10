@@ -1,3 +1,7 @@
+**Granta’s Editor, Thomas Meaney, Is Leaving the Literary Journal**\
+`His abrupt departure, after just three and a half years at the helm, surprised and dismayed writers who worked with him.`\
+https://www.nytimes.com/2026/12/10/style/granta-editor-thomas-meaney.html
+
 **G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties**\
 `A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.`\
 https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-state
 **Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say**\
 `Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.`\
 https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html
-
-**Books Our Editors Loved This Week**\
-`Reading recommendations from critics and editors at The New York Times.`\
-https://www.nytimes.com/2026/12/10/books/review/new-recommended-books.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
