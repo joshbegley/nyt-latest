@@ -1,3 +1,11 @@
+**Twin Drone Attacks in Colombia Signal Growing Targeting of Cities**\
+`Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.`\
+https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html
+
+**U.S. Stocks Slide on Inflation Fears and A.I. Pullback**\
+`The S&P 500 fell more than 2 percent on Thursday, putting it on track for its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.`\
+https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html
+
 **Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another**\
 `In remarks to F.B.I. agents, President Trump received an honorary badge, said violent criminals are born that way and brushed off the results of the midterm elections.`\
 https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html
@@ -165,10 +173,6 @@ https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
 **Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say**\
 `New Zealand aviation safety authorities cited a 2024 flight in which a fire switch probably released by itself, causing an engine shutdown. Airbus said a modification of the switches is underway.`\
 https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
-
-**Kevin Warsh’s New Challenge at the Fed**\
-`The Federal Reserve chairman faces a dilemma as the central bank fights persistent inflation: Can he keep investors and President Trump happy?`\
-https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
 
 **Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
 `Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
