@@ -80,7 +80,7 @@ https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.htm
 
 **Read Gadi Eisenkot’s Speech to Israel’s Parliament**\
 `Mr. Eisenkot promised a sharp break from Benjamin Netanyahu’s policies and praised President Trump before he was voted in as prime minister on Thursday.`\
-https://www.nytimes.com/2026/12/10/world/middleeast/read-gadi-eisenkots-speech-to-israels-parliament.html
+https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
 
 **A Hard Look at the Supreme Court**\
 `Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?`\
