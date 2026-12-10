@@ -1,3 +1,7 @@
+**Eric Adams Fined $25,000 for Using His Aide to Manage His Brownstone**\
+`The employee collected rent, cleaned and arranged rat-fighting efforts at Mr. Adams’s building in Bedford-Stuyvesant as she received substantial raises and promotions.`\
+https://www.nytimes.com/2026/12/10/nyregion/eric-adams-fined-aide-conflict-interest.html
+
 **Rosalía Kicks Off ‘Popcast: Encore’**\
 `The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
 https://www.nytimes.com/video/podcasts/100000011338349/rosalia-kicks-off-popcast-encore.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/insider/how-we-report-on-trans-teens.html
 **Second Thoughts on Third-Country Deportations at the Supreme Court?**\
 `Some conservative justices seemed troubled by parts of a program they had let stand for 18 months.`\
 https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html
-
-**Lawmaker From Netanyahu’s Party Calls on Him to Resign**\
-`Hours before a new Israeli government took office, Nir Barkat, a Likud lawmaker, urged Mr. Netanyahu to resign so their party could join a unity government.`\
-https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
