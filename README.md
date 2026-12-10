@@ -87,7 +87,7 @@ https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
 https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
 
 **Live Updates: Eisenkot Makes His Case to Israel’s Parliament Before Vote on New Government**\
-`Gadi Eisenkot, the opposition leader, told lawmakers he would “change the direction in which the country is racing” before a vote that would clear the way for him to replace Benjamin Netanyahu as prime minister.`\
+`Gadi Eisenkot, the opposition leader, told lawmakers he would “change the direction in which the country is racing” before a vote that would clear the way for him to replace Benjamin Netanyahu, who defended his record as prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
 **In Limbo**\
@@ -147,7 +147,7 @@ https://www.nytimes.com/2026/12/10/opinion/jensen-huang-kennedy-trump.html
 https://www.nytimes.com/2026/12/10/opinion/aoc-schumer-afd-germany.html
 
 **Block-Printed Dog Beds With Blankets and Pillows to Match**\
-`Plus: botanical lights, a jeweler’s shop in Mexico City and more  from T Magazine.`\
+`Plus: botanical lights, a jeweler’s shop in Mexico City and more from T Magazine.`\
 https://www.nytimes.com/2026/12/10/t-magazine/block-printed-dog-beds-with-blankets-and-pillows-to-match.html
 
 **Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing**\
