@@ -1,3 +1,11 @@
+**Top Executive of Utility That Started the Eaton Fire to Retire**\
+`Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif.`\
+https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html
+
+**U.S. Will Close 14 Organ Donation Groups for Poor Performance**\
+`The government has warned for years that it would oust poor performers, including groups that had obtained fewer organs and arranged fewer transplants than expected.`\
+https://www.nytimes.com/2026/12/10/health/organ-donation-nonprofits-closing.html
+
 **Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution**\
 `Democrats, who have grown increasingly critical of Israel in recent years, voiced measured optimism about the ascent of Gadi Eisenkot. But some were more circumspect.`\
 https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html
