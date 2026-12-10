@@ -1,3 +1,11 @@
+**Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools**\
+`The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.`\
+https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html
+
+**House Votes to Ban Sales of Chinese Cars in the U.S.**\
+`Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.`\
+https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html
+
 **Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery**\
 `Shane Winnings wrote on social media that he was “saddened and ashamed” to confess he had been unfaithful to his wife and had used pornography.`\
 https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html
