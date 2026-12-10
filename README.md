@@ -122,8 +122,8 @@ https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html
 `With tariffs on kitchen cabinets set to rise to 50 percent, we offer ways to save.`\
 https://www.nytimes.com/2026/12/10/realestate/4000-per-foot-for-kitchen-cabinets-theres-a-better-way.html
 
-**Is Family Just Another Relationship We Can Quit?**\
-`More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
+**We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In.**\
+`Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
 https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html
 
 **Homes for Sale in New York and New Jersey**\
@@ -193,8 +193,4 @@ https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.
 **Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO**\
 `At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.`\
 https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html
-
-**The DoorDash and Instacart Delivery Hustle**\
-`The proposed merger of DoorDash and Instacart has concerned some shoppers and delivery drivers. For others? It’s all about the grind.`\
-https://www.nytimes.com/2026/12/10/business/doordash-instacart-delivery-workers-holidays.html
 
