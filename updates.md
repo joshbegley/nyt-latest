@@ -1,3 +1,11 @@
+**Nobel Peace Prize Laureate Condemns U.S. Sanctions on I.C.C.**\
+`Accepting this year’s award at a ceremony in Oslo, Navi Pillay said U.S. sanctions on the International Criminal Court undermined efforts to punish human rights crimes.`\
+https://www.nytimes.com/video/world/100000011337046/navi-pillay-nobel-prize-icc-sanctions.html
+
+**Israel Live Updates: Netanyahu Attacks Eisenkot’s Coalition Before Vote on New Government**\
+`Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
 **Tommy Zeigler, Who Spent 50 Years on Death Row, Has Died**\
 `Guilty of a quadruple murder, he was on Florida’s death row longer than any of its 200-plus inmates. He was 81.`\
 https://www.nytimes.com/2026/12/10/us/william-zeigler-dead.html
