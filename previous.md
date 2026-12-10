@@ -1,3 +1,27 @@
+**​In a First, South Korea’s Supreme Court Chief Justice Is Impeached**\
+`​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.`\
+https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html
+
+**From Schumer to A.O.C.: The Democrats’ Generational Shift**\
+`The New York congresswoman Alexandria Ocasio-Cortez declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement.`\
+https://www.nytimes.com/2026/12/10/podcasts/the-daily/schumer-aoc-democrats-2028-election.html
+
+**A Top Commander’s Secret Warning on Iran, and How Emissions Surged at Musk’s Data Center**\
+`Plus, the bar that cards anyone under 55.`\
+https://www.nytimes.com/2026/12/10/podcasts/the-headlines/secret-warning-iran-emissions-musk-data-center.html
+
+**NYT Connections Answers for December 11, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
+https://www.nytimes.com/2026/12/10/crosswords/connections-companion-1279.html
+
+**NYT Strands Hints for December 11, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
+https://www.nytimes.com/2026/12/10/crosswords/strands-sidekick-1013.html
+
+**Today’s Wordle Hints for December 11, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
+https://www.nytimes.com/2026/12/10/crosswords/wordle-review-2001.html
+
 **Live Updates: An Update on Inflation’s Path**\
 `The Consumer Price Index for November will measure how shifting energy prices are affecting costs more broadly across the U.S. economy.`\
 https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
@@ -6,7 +30,7 @@ https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
 `The Federal Reserve’s main tool to fight inflation isn’t always as effective as it would like.`\
 https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html
 
-**U.S. Seismologist**\
+**China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says**\
 `Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.`\
 https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html
 
@@ -42,7 +66,7 @@ https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence
 `Corrections that appeared in print on Thursday, Dec. 10, 2026.`\
 https://www.nytimes.com/2026/12/10/pageoneplus/corrections-dec-10-2026.html
 
-**Team Trump Has an Offer American Business Can’t Refuse**\
+**Trump and the Art of a Deal That Makes No Sense**\
 `Do not make the “mistake of thinking that this is a negotiation,” one administration official said.`\
 https://www.nytimes.com/2026/12/10/opinion/trump-rare-earths-ai.html
 
@@ -173,28 +197,4 @@ https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.
 **Can Extremely Online 20-Something Horror Influencers Save Hollywood?**\
 `The success of “Backrooms” and “Obsession” has Hollywood scouring the web for the next low-budget horror hit made for, and by, Gen Z.`\
 https://www.nytimes.com/2026/12/10/magazine/horror-movies-youtube-reddit-directors.html
-
-**Chalant. Whelmed. Gruntled. Why Aren’t These Words?**\
-`“Unpaired words” seem like negative versions of others, but their counterparts aren’t used. That is, until young people revive them.`\
-https://www.nytimes.com/2026/12/10/magazine/chalant-unpaired-words.html
-
-**Best Albums of 2026**\
-`Drake’s vengeance suite, Phoebe Bridgers’s journey through loss and Star Moles’s ode to idle time made our critics’ top 10 lists.`\
-https://www.nytimes.com/2026/12/10/arts/music/best-albums-of-2026.html
-
-**Is Javier Milei Making Argentina Great Again?**\
-`The Argentine president has achieved landmark goals of wiping out the budget deficit and lowering inflation, but his citizens are far from enjoying an economic boom.`\
-https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html
-
-**The Best Book Covers of 2026**\
-`A Book Review art director selects the book jackets that surprised him, delighted him and stayed with him this year.`\
-https://www.nytimes.com/2026/12/10/books/review/the-best-book-covers-of-2026.html
-
-**This Circus Welcomes All Expressions of Joy**\
-`Omnium Circus brings its vision of inclusion and accessibility to the Brooklyn Academy with “I’mPossible Holiday Wonders.”`\
-https://www.nytimes.com/2026/12/10/arts/dance/ominium-circus-accessibility-inclusive-bam.html
-
-**Can Parkinson’s Be Stopped When It First Starts?**\
-`The earliest signs aren’t the ones that define the disease, but odd clues like vivid nightmares. Doctors are now testing whether treating patients at that stage could make a difference.`\
-https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clincial-trial.html
 

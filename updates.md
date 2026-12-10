@@ -1,3 +1,35 @@
+**​In a First, South Korea’s Supreme Court Chief Justice Is Impeached**\
+`​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.`\
+https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html
+
+**From Schumer to A.O.C.: The Democrats’ Generational Shift**\
+`The New York congresswoman Alexandria Ocasio-Cortez declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement.`\
+https://www.nytimes.com/2026/12/10/podcasts/the-daily/schumer-aoc-democrats-2028-election.html
+
+**A Top Commander’s Secret Warning on Iran, and How Emissions Surged at Musk’s Data Center**\
+`Plus, the bar that cards anyone under 55.`\
+https://www.nytimes.com/2026/12/10/podcasts/the-headlines/secret-warning-iran-emissions-musk-data-center.html
+
+**NYT Connections Answers for December 11, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
+https://www.nytimes.com/2026/12/10/crosswords/connections-companion-1279.html
+
+**NYT Strands Hints for December 11, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
+https://www.nytimes.com/2026/12/10/crosswords/strands-sidekick-1013.html
+
+**Today’s Wordle Hints for December 11, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
+https://www.nytimes.com/2026/12/10/crosswords/wordle-review-2001.html
+
+**China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says**\
+`Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.`\
+https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html
+
+**Trump and the Art of a Deal That Makes No Sense**\
+`Do not make the “mistake of thinking that this is a negotiation,” one administration official said.`\
+https://www.nytimes.com/2026/12/10/opinion/trump-rare-earths-ai.html
+
 **Live Updates: An Update on Inflation’s Path**\
 `The Consumer Price Index for November will measure how shifting energy prices are affecting costs more broadly across the U.S. economy.`\
 https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
