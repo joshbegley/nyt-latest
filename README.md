@@ -52,7 +52,7 @@ https://www.nytimes.com/2026/12/10/dining/potpies-shepherds-pies-cottage-pies.ht
 
 **Divided Fed Finalizes Looser Capital Rules for Banks**\
 `Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.`\
-https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html
+https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html
 
 **What Teenagers Are Saying About the Role of A.I. in Schools**\
 `Students debate whether the technology is a personalized tutor that prepares them for the future or a shortcut that weakens critical thinking and creativity.`\
