@@ -54,9 +54,9 @@ https://www.nytimes.com/2026/12/09/us/arkansas-bar-exam-lawyers.html
 `The measure, which would apply to Congress, the president and the Supreme Court justices, has drawn broad support amid a public rebuke of corruption.`\
 https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html
 
-**Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
-`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
-https://www.nytimes.com/video/podcasts/100000011333452/rosalia-performs-at-the-times-boom-un-concierto-sorpresa.html
+**This file was published in error.**\
+`.`\
+https://www.nytimes.com/video/embedded//100000011333452/nyt-video-dec10.html
 
 **Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools**\
 `The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.`\
