@@ -1,3 +1,7 @@
+**‘I Don’t Believe Beauty Is Pain.’ A Cultural Critic on Her Beauty Philosophy**\
+`Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
+https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
+
 **Three Injured After Basement Fire in Former Pfizer Building**\
 `The fire also forced the evacuation of construction workers at the site in Midtown, which had structural issues in July.`\
 https://www.nytimes.com/2026/12/10/nyregion/pfizer-midtown-manhattan-fire-injuries.html
@@ -181,12 +185,4 @@ https://www.nytimes.com/2026/12/10/realestate/housing-market-nyc.html
 **Must-See Items From the NBC Archives: ‘Seinfeld’ Costumes, ‘Friends’ Props and More**\
 `We took a look inside a trove of costumes and props from the network, which is celebrating its 100th anniversary with a primetime special on Thursday.`\
 https://www.nytimes.com/2026/12/10/style/nbc-archives-100th-anniversary.html
-
-**The Most Memorable Wines of 2026**\
-`It was a year of wonderful, easygoing wines, and also of rare bottles that resonated.`\
-https://www.nytimes.com/2026/12/10/dining/drinks/memorable-wines-2026.html
-
-**Trump Won These House Districts in Louisiana by 30 Points. Could Republicans Lose?**\
-`Two runoff elections — the final House races of the year — will take place on Saturday, when thousands of Louisianans will be watching the state’s high school football championships.`\
-https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html
 
