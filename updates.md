@@ -1,3 +1,7 @@
+**Live Updates: Inflation Eases Slightly**\
+`The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
+https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
+
 **Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates**\
 `Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.`\
 https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html

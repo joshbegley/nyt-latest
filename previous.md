@@ -46,8 +46,8 @@ https://www.nytimes.com/2026/12/10/crosswords/strands-sidekick-1013.html
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
 https://www.nytimes.com/2026/12/10/crosswords/wordle-review-2001.html
 
-**Live Updates: Inflation Edges Down**\
-`The Consumer Price Index for November was up 3.7 percent from a year earlier, a somewhat tamer reading, but underlying inflation continued to rise too fast for comfort.`\
+**Live Updates: Inflation Eases Slightly**\
+`The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
 https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
 
 **Do High Interest Rates Actually Bring Down Prices?**\
@@ -189,8 +189,4 @@ https://www.nytimes.com/2026/12/10/movies/in-waves-review-skimming-the-surface-o
 **An Artist Who ‘Doesn’t Do Uplift’ Digs Deep Into His Life and Tests His Fans**\
 `Arthur Jafa’s career retrospective, “I Am Tony,” at the New Museum is a complicated self-portrait. The cumulative effect is intense, even heartbreaking.`\
 https://www.nytimes.com/2026/12/10/arts/design/arthur-jafa-new-museum-abuse.html
-
-**‘George Michael: The Faith Tour’ Review: In Search of Freedom**\
-`The film documents Michael’s 1988 performances in Paris, where his physicality is every bit as captivating as his remarkable breath control.`\
-https://www.nytimes.com/2026/12/10/movies/george-michael-the-faith-tour-review-in-search-of-freedom.html
 
