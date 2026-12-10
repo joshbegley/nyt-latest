@@ -1,3 +1,11 @@
+**Israel’s ‘Evil Government’ Is Gone**\
+`It may have turned a corner by voting out Netanyahu, but things could get ugly.`\
+https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html
+
+**Looking Good, Feeling Great**\
+`A new newsletter about “beauty.”`\
+https://www.nytimes.com/2026/12/10/style/the-beholder-welcome.html
+
 **Ex-UFC Fighters Darrick Minner, Isaac Dulgarian Rigged Matches, Prosecutors Say**\
 `Two fighters, Darrick Minner and Isaac Dulgarian, made deals with gamblers to lose their bouts in exchange for bribes, according to court records.`\
 https://www.nytimes.com/2026/12/10/nyregion/ufc-fight-fixing-darrick-minner-isaac-dulgarian.html
@@ -65,6 +73,10 @@ https://www.nytimes.com/2026/12/10/us/gary-orfield-dead.html
 **Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds**\
 `Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.`\
 https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html
+
+**Read Gadi Eisenkot’s speech to Israel’s Parliament.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/10/world/middleeast/read-gadi-eisenkots-speech-to-israels-parliament.html
 
 **A Hard Look at the Supreme Court**\
 `Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?`\
@@ -170,16 +182,8 @@ https://www.nytimes.com/2026/12/10/books/review/michelle-tea-free-love-polyamory
 `The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
 https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
 
-**‘I Don’t Believe Beauty Is Pain’: A Cultural Critic on Her Beauty Philosophy**\
-`Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
-https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
-
-**Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government**\
-`The coalition partners expected to assume positions in an Eisenkot government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid, Yaakov Asher and Yair Golan.`\
-https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html
-
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
-`Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu, Israel’s longtime prime minister.`\
+`Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
 **Inflation Eases Slightly**\

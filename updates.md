@@ -1,3 +1,7 @@
+**Ex-UFC Fighters Darrick Minner, Isaac Dulgarian Rigged Matches, Prosecutors Say**\
+`Two fighters, Darrick Minner and Isaac Dulgarian, made deals with gamblers to lose their bouts in exchange for bribes, according to court records.`\
+https://www.nytimes.com/2026/12/10/nyregion/ufc-fight-fixing-darrick-minner-isaac-dulgarian.html
+
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu, Israel’s longtime prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
