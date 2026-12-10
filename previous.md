@@ -56,7 +56,7 @@ https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-of
 
 **This file was published in error.**\
 `.`\
-https://www.nytimes.com/video/embedded//100000011333452/nyt-video-dec10.html
+https://www.nytimes.com/video//100000011333452/nyt-video-dec10.html
 
 **Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools**\
 `The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.`\

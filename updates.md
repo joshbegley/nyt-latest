@@ -1,5 +1,9 @@
 **This file was published in error.**\
 `.`\
+https://www.nytimes.com/video//100000011333452/nyt-video-dec10.html
+
+**This file was published in error.**\
+`.`\
 https://www.nytimes.com/video/embedded//100000011333452/nyt-video-dec10.html
 
 **Donate This Holiday Season: Minnesotans Deserve Your Help**\
