@@ -1,3 +1,7 @@
+**Honda Replaces C.E.O. After a Costly Bet on EVs Falters**\
+`Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.`\
+https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html
+
 **Russian Court Extends Japanese Journalist’s Detention for 3 Months**\
 `Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.`\
 https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/briefing/the-local-metro-surge-challenge-coin
 **A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide**\
 `The death of Liang Jiecai has raised questions about what justice looks like.`\
 https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html
-
-**Andrew Tate Faces New Charges of Sex With Minor in Britain**\
-`The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.`\
-https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
