@@ -1,3 +1,7 @@
+**U.S. Seismologist**\
+`Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.`\
+https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html
+
 **Tiger, Phil, Trump and the $7 Billion Saudi Fail**\
 `An autopsy of golf’s year of scandal with the journalist Alan Shipnuck.`\
 https://www.nytimes.com/2026/12/10/podcasts/tiger-woods-phil-mickelson-donald-trump-saudi-liv-golf.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/10/realestate/home-auction-winners.html
 **Katya Braithwaite’s Closet Might Scare a Normal Person**\
 `Katya Braithwaite wears clothes in combinations unlike anything you’ve ever seen.`\
 https://www.nytimes.com/2026/12/10/style/katya-braithwaite-gucci-style.html
-
-**Weddings, Yoga and Sam Rockwell: Cash-Strapped Theaters Try New Tack**\
-`Nonprofit theaters are increasingly opening up their spaces to outsiders in exchange for either rent or a cut of the box office.`\
-https://www.nytimes.com/2026/12/10/theater/theater-venues-rent-space-revenue-la-mama.html
 
