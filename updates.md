@@ -1,3 +1,131 @@
+**Tiger, Phil, Trump and the $7 Billion Saudi Fail**\
+`An autopsy of golf’s year of scandal with the journalist Alan Shipnuck.`\
+https://www.nytimes.com/2026/12/10/podcasts/tiger-woods-phil-mickelson-donald-trump-saudi-liv-golf.html
+
+**More Than 6,000 Newfound Objects Are Cruising Through the Solar System**\
+`The discoveries include an asteroid considered “potentially hazardous” to Earth and an object that could be a comet.`\
+https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html
+
+**No Matter What Trump Says, Jensen Huang Is Not Indispensable**\
+`The day the tech lord fell.`\
+https://www.nytimes.com/2026/12/10/opinion/jensen-huang-kennedy-trump.html
+
+**A.O.C. Makes Her Move**\
+`Decisions, decisions.`\
+https://www.nytimes.com/2026/12/10/opinion/aoc-schumer-afd-germany.html
+
+**Block-Printed Dog Beds With Blankets and Pillows to Match**\
+`Plus: botanical lights, a jeweler’s shop in Mexico City and more  from T Magazine.`\
+https://www.nytimes.com/2026/12/10/t-magazine/block-printed-dog-beds-with-blankets-and-pillows-to-match.html
+
+**Jensen Huang Returns to Capitol Hill for Grilling by House Intelligence Panel**\
+`The embattled Nvidia chief executive will appear before lawmakers for the third time in two weeks. He is expected to discuss classified matters behind closed doors.`\
+https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html
+
+**Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout**\
+`Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to an A.I.-related downturn on workers and communities.`\
+https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html
+
+**Corrections: Dec. 10, 2026**\
+`Corrections that appeared in print on Thursday, Dec. 10, 2026.`\
+https://www.nytimes.com/2026/12/10/pageoneplus/corrections-dec-10-2026.html
+
+**Team Trump Has an Offer American Business Can’t Refuse**\
+`Do not make the “mistake of thinking that this is a negotiation,” one administration official said.`\
+https://www.nytimes.com/2026/12/10/opinion/trump-rare-earths-ai.html
+
+**36 Hours on St. Kitts: Things to Do and See**\
+`With the Caribbean on one side and the Atlantic on the other, this small volcanic island invites visitors to slow down and enjoy its stunning seascapes, friendly locals and fresh seafood.`\
+https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
+
+**What’s on Your ‘Best of 2026’ List?**\
+`Get inspiration from year-end roundups by Times critics and readers. Then, make your own lists of recommendations and reflections for the end of the year.`\
+https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
+
+**Tools to Measure the Economy Are Getting an Upgrade**\
+`Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
+https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
+
+**‘The Debut’ Review: A Show Can Save a Life**\
+`Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
+https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
+
+**A Daring New Home for M.I.T.’s Architecture School**\
+`The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.`\
+https://www.nytimes.com/2026/12/10/arts/design/mit-architecture-school-diller-renfro.html
+
+**Why a Christmas Album Has One Track With No Music**\
+`The musicians who made “Christmas Cards” decided to leave the silence on Track 20 to protect the performer.`\
+https://www.nytimes.com/2026/12/10/nyregion/christmas-album-missing-track.html
+
+**Debate in Massachusetts Town Over a Form to Track Hate Speech Online**\
+`Officials in Concord, Mass., approved a system in which people can report incidents of bias or hate, even ones that break no law. One resident said it was “flatly unconstitutional.”`\
+https://www.nytimes.com/2026/12/10/us/concord-hate-speech-bias-reporting.html
+
+**Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China**\
+`Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.`\
+https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html
+
+**London Remakes Royal Parks for Climate Change**\
+`The idyllic, traditional flower beds found in the royal parks of London are being replaced by desert-hardened plants as the city’s climate becomes warmer.`\
+https://www.nytimes.com/video/world/europe/100000011325488/london-parks-trees-climate-change.html
+
+**Democrats Won Big in Texas. Now Mayors Want Their Power Back.**\
+`As Democrats take the reins of state government, city leaders mostly agree on the need for more local control, but not on how — or whether — they should push for social change.`\
+https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html
+
+**$4,000 Per Foot for Kitchen Cabinets? There’s a Better Way.**\
+`With tariffs on kitchen cabinets set to rise to 50 percent, we offer ways to save.`\
+https://www.nytimes.com/2026/12/10/realestate/4000-per-foot-for-kitchen-cabinets-theres-a-better-way.html
+
+**Is Family Just Another Relationship We Can Quit?**\
+`More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
+https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html
+
+**Homes for Sale in New York and New Jersey**\
+`This week’s properties are a four-bedroom in New Rochelle, N.Y., and a five-bedroom in Cherry Hill, N.J.`\
+https://www.nytimes.com/2026/12/10/realestate/housing-market-near-nyc.html
+
+**Homes for Sale in Manhattan and Queens**\
+`This week’s properties are in the Meatpacking District, Hell’s Kitchen and Flushing.`\
+https://www.nytimes.com/2026/12/10/realestate/housing-market-nyc.html
+
+**Must-See Items From the NBC Archives: ‘Seinfeld’ Costumes, ‘Friends’ Props and More**\
+`We took a look inside a trove of costumes and props from the network, which is celebrating its 100th anniversary with a primetime special on Thursday.`\
+https://www.nytimes.com/2026/12/10/style/nbc-archives-100th-anniversary.html
+
+**The Most Memorable Wines of 2026**\
+`It was a year of wonderful, easygoing wines, and also of rare bottles that resonated.`\
+https://www.nytimes.com/2026/12/10/dining/drinks/memorable-wines-2026.html
+
+**Trump Won These House Districts in Louisiana by 30 Points. Could Republicans Lose?**\
+`Two runoff elections — the final House races of the year — will take place on Saturday, when thousands of Louisianans will be watching the state’s high school football championships.`\
+https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html
+
+**‘Zero A.D.: The Birth of Christ’ Review: O Come, All Ye Faithful**\
+`The film by Alejandro Monteverde (“Sound of Freedom”) revisits the Nativity story, depicting Mary and Joseph as they face the threat of King Herod.`\
+https://www.nytimes.com/2026/12/10/movies/zero-ad-the-birth-of-christ-review.html
+
+**‘Tender Loving Care’ Review: A Great Mike Leigh Joint**\
+`This might be the filmmaker’s last movie. It’s one of the best of the year.`\
+https://www.nytimes.com/2026/12/10/movies/tender-loving-care-review.html
+
+**‘The Spiral’ Review: Faustian Bargains**\
+`This bizarre Italian drama follows a vain matriarch who seals the fates of her family members by striking deals with a femme fatale devil.`\
+https://www.nytimes.com/2026/12/10/movies/the-spiral-review-italian-movie.html
+
+**‘Killing Castro’ Review: Plotting Against Fidel**\
+`In this far-fetched drama set in New York, too many people are trying to kill the Cuban leader, in too many ways, at the same time.`\
+https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html
+
+**Melodrama Without Pathos: John Legend and Lynn Nottage Take On ‘Imitation of Life’**\
+`This tale of two women, one white and one Black, is adapted from a 1933 novel, with songs by John Legend and a book by the Pulitzer Prize winner Lynn Nottage.`\
+https://www.nytimes.com/2026/12/10/theater/imitation-of-life-review-legend-nottage-warren.html
+
+**‘In Waves’ Review: Skimming the Surface of a Tragic Love Story**\
+`A graphic memoir about a doomed romance between two young surfers becomes a pastel-toned animated film, voiced by Will Sharpe and Stephanie Hsu.`\
+https://www.nytimes.com/2026/12/10/movies/in-waves-review-skimming-the-surface-of-a-tragic-love-story.html
+
 **An Artist Who ‘Doesn’t Do Uplift’ Digs Deep Into His Life and Tests His Fans**\
 `Arthur Jafa’s career retrospective, “I Am Tony,” at the New Museum is a complicated self-portrait. The cumulative effect is intense, even heartbreaking.`\
 https://www.nytimes.com/2026/12/10/arts/design/arthur-jafa-new-museum-abuse.html

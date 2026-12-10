@@ -1,3 +1,131 @@
+**Tiger, Phil, Trump and the $7 Billion Saudi Fail**\
+`An autopsy of golf’s year of scandal with the journalist Alan Shipnuck.`\
+https://www.nytimes.com/2026/12/10/podcasts/tiger-woods-phil-mickelson-donald-trump-saudi-liv-golf.html
+
+**More Than 6,000 Newfound Objects Are Cruising Through the Solar System**\
+`The discoveries include an asteroid considered “potentially hazardous” to Earth and an object that could be a comet.`\
+https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html
+
+**No Matter What Trump Says, Jensen Huang Is Not Indispensable**\
+`The day the tech lord fell.`\
+https://www.nytimes.com/2026/12/10/opinion/jensen-huang-kennedy-trump.html
+
+**A.O.C. Makes Her Move**\
+`Decisions, decisions.`\
+https://www.nytimes.com/2026/12/10/opinion/aoc-schumer-afd-germany.html
+
+**Block-Printed Dog Beds With Blankets and Pillows to Match**\
+`Plus: botanical lights, a jeweler’s shop in Mexico City and more  from T Magazine.`\
+https://www.nytimes.com/2026/12/10/t-magazine/block-printed-dog-beds-with-blankets-and-pillows-to-match.html
+
+**Jensen Huang Returns to Capitol Hill for Grilling by House Intelligence Panel**\
+`The embattled Nvidia chief executive will appear before lawmakers for the third time in two weeks. He is expected to discuss classified matters behind closed doors.`\
+https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html
+
+**Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout**\
+`Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to an A.I.-related downturn on workers and communities.`\
+https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html
+
+**Corrections: Dec. 10, 2026**\
+`Corrections that appeared in print on Thursday, Dec. 10, 2026.`\
+https://www.nytimes.com/2026/12/10/pageoneplus/corrections-dec-10-2026.html
+
+**Team Trump Has an Offer American Business Can’t Refuse**\
+`Do not make the “mistake of thinking that this is a negotiation,” one administration official said.`\
+https://www.nytimes.com/2026/12/10/opinion/trump-rare-earths-ai.html
+
+**36 Hours on St. Kitts: Things to Do and See**\
+`With the Caribbean on one side and the Atlantic on the other, this small volcanic island invites visitors to slow down and enjoy its stunning seascapes, friendly locals and fresh seafood.`\
+https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
+
+**What’s on Your ‘Best of 2026’ List?**\
+`Get inspiration from year-end roundups by Times critics and readers. Then, make your own lists of recommendations and reflections for the end of the year.`\
+https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
+
+**Tools to Measure the Economy Are Getting an Upgrade**\
+`Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
+https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
+
+**‘The Debut’ Review: A Show Can Save a Life**\
+`Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
+https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
+
+**A Daring New Home for M.I.T.’s Architecture School**\
+`The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.`\
+https://www.nytimes.com/2026/12/10/arts/design/mit-architecture-school-diller-renfro.html
+
+**Why a Christmas Album Has One Track With No Music**\
+`The musicians who made “Christmas Cards” decided to leave the silence on Track 20 to protect the performer.`\
+https://www.nytimes.com/2026/12/10/nyregion/christmas-album-missing-track.html
+
+**Debate in Massachusetts Town Over a Form to Track Hate Speech Online**\
+`Officials in Concord, Mass., approved a system in which people can report incidents of bias or hate, even ones that break no law. One resident said it was “flatly unconstitutional.”`\
+https://www.nytimes.com/2026/12/10/us/concord-hate-speech-bias-reporting.html
+
+**Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China**\
+`Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.`\
+https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html
+
+**London Remakes Royal Parks for Climate Change**\
+`The idyllic, traditional flower beds found in the royal parks of London are being replaced by desert-hardened plants as the city’s climate becomes warmer.`\
+https://www.nytimes.com/video/world/europe/100000011325488/london-parks-trees-climate-change.html
+
+**Democrats Won Big in Texas. Now Mayors Want Their Power Back.**\
+`As Democrats take the reins of state government, city leaders mostly agree on the need for more local control, but not on how — or whether — they should push for social change.`\
+https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html
+
+**$4,000 Per Foot for Kitchen Cabinets? There’s a Better Way.**\
+`With tariffs on kitchen cabinets set to rise to 50 percent, we offer ways to save.`\
+https://www.nytimes.com/2026/12/10/realestate/4000-per-foot-for-kitchen-cabinets-theres-a-better-way.html
+
+**Is Family Just Another Relationship We Can Quit?**\
+`More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
+https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html
+
+**Homes for Sale in New York and New Jersey**\
+`This week’s properties are a four-bedroom in New Rochelle, N.Y., and a five-bedroom in Cherry Hill, N.J.`\
+https://www.nytimes.com/2026/12/10/realestate/housing-market-near-nyc.html
+
+**Homes for Sale in Manhattan and Queens**\
+`This week’s properties are in the Meatpacking District, Hell’s Kitchen and Flushing.`\
+https://www.nytimes.com/2026/12/10/realestate/housing-market-nyc.html
+
+**Must-See Items From the NBC Archives: ‘Seinfeld’ Costumes, ‘Friends’ Props and More**\
+`We took a look inside a trove of costumes and props from the network, which is celebrating its 100th anniversary with a primetime special on Thursday.`\
+https://www.nytimes.com/2026/12/10/style/nbc-archives-100th-anniversary.html
+
+**The Most Memorable Wines of 2026**\
+`It was a year of wonderful, easygoing wines, and also of rare bottles that resonated.`\
+https://www.nytimes.com/2026/12/10/dining/drinks/memorable-wines-2026.html
+
+**Trump Won These House Districts in Louisiana by 30 Points. Could Republicans Lose?**\
+`Two runoff elections — the final House races of the year — will take place on Saturday, when thousands of Louisianans will be watching the state’s high school football championships.`\
+https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html
+
+**‘Zero A.D.: The Birth of Christ’ Review: O Come, All Ye Faithful**\
+`The film by Alejandro Monteverde (“Sound of Freedom”) revisits the Nativity story, depicting Mary and Joseph as they face the threat of King Herod.`\
+https://www.nytimes.com/2026/12/10/movies/zero-ad-the-birth-of-christ-review.html
+
+**‘Tender Loving Care’ Review: A Great Mike Leigh Joint**\
+`This might be the filmmaker’s last movie. It’s one of the best of the year.`\
+https://www.nytimes.com/2026/12/10/movies/tender-loving-care-review.html
+
+**‘The Spiral’ Review: Faustian Bargains**\
+`This bizarre Italian drama follows a vain matriarch who seals the fates of her family members by striking deals with a femme fatale devil.`\
+https://www.nytimes.com/2026/12/10/movies/the-spiral-review-italian-movie.html
+
+**‘Killing Castro’ Review: Plotting Against Fidel**\
+`In this far-fetched drama set in New York, too many people are trying to kill the Cuban leader, in too many ways, at the same time.`\
+https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html
+
+**Melodrama Without Pathos: John Legend and Lynn Nottage Take On ‘Imitation of Life’**\
+`This tale of two women, one white and one Black, is adapted from a 1933 novel, with songs by John Legend and a book by the Pulitzer Prize winner Lynn Nottage.`\
+https://www.nytimes.com/2026/12/10/theater/imitation-of-life-review-legend-nottage-warren.html
+
+**‘In Waves’ Review: Skimming the Surface of a Tragic Love Story**\
+`A graphic memoir about a doomed romance between two young surfers becomes a pastel-toned animated film, voiced by Will Sharpe and Stephanie Hsu.`\
+https://www.nytimes.com/2026/12/10/movies/in-waves-review-skimming-the-surface-of-a-tragic-love-story.html
+
 **An Artist Who ‘Doesn’t Do Uplift’ Digs Deep Into His Life and Tests His Fans**\
 `Arthur Jafa’s career retrospective, “I Am Tony,” at the New Museum is a complicated self-portrait. The cumulative effect is intense, even heartbreaking.`\
 https://www.nytimes.com/2026/12/10/arts/design/arthur-jafa-new-museum-abuse.html
@@ -69,132 +197,4 @@ https://www.nytimes.com/2026/12/10/style/katya-braithwaite-gucci-style.html
 **Weddings, Yoga and Sam Rockwell: Cash-Strapped Theaters Try New Tack**\
 `Nonprofit theaters are increasingly opening up their spaces to outsiders in exchange for either rent or a cut of the box office.`\
 https://www.nytimes.com/2026/12/10/theater/theater-venues-rent-space-revenue-la-mama.html
-
-**Best Comedy 2026: ‘S.N.L.’ Sister Skit, Ziwe and More**\
-`Ashley Padilla on “S.N.L.,” Chris Fleming’s stand-up special and Ziwe’s celebrity interviews were among the highlights in an upside-down year. We talking transpo?`\
-https://www.nytimes.com/2026/12/10/arts/television/best-comedy-2026.html
-
-**Best Jazz Albums of 2026**\
-`In a year when history was top of mind, these releases found new wonder in the past and imagined twisty and textured paths forward.`\
-https://www.nytimes.com/2026/12/10/arts/music/best-jazz-albums-2026.html
-
-**Word of the Day: overwrought**\
-`This word has appeared in 42 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/10/learning/word-of-the-day-overwrought.html
-
-**The Best Graphic Novels of 2026**\
-`Some came from artists with ongoing gallery exhibitions and some came from superhero publishers. They’re all great.`\
-https://www.nytimes.com/2026/12/10/books/review/the-best-graphic-novels-of-2026.html
-
-**Want to Get More Flexible? Try Weight Lifting.**\
-`Contrary to outdated “musclebound” stereotypes, science now shows that strength training can make you more limber.`\
-https://www.nytimes.com/2026/12/10/well/move/strength-training-improves-flexibility.html
-
-**Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change**\
-`The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.`\
-https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html
-
-**Melissa McCarthy and Clive Owen on Becoming JonBenét Ramsey’s Parents**\
-`A new Netflix mini-series dramatizes the case of JonBenét Ramsey, who was 6 when she was found murdered 30 years ago in her Colorado home.`\
-https://www.nytimes.com/2026/12/10/arts/television/melissa-mccarthy-clive-owen-jonbenet-ramsey-netflix.html
-
-**6 Caribbean Beaches for Active Travelers: Surfing, Diving and More**\
-`These paradisiacal island destinations satisfy the urge to keep moving.`\
-https://www.nytimes.com/2026/12/10/travel/caribbean-beachs-for-sports.html
-
-**5 Classical Music Albums You Can Listen to Right Now**\
-`A conceptual program by David Greilsammer, a JACK Quartet violinist’s solo outing and Nikolai Kapustin’s piano concertos are among our selections.`\
-https://www.nytimes.com/2026/12/10/arts/music/best-classical-music-albums-december-2026.html
-
-**They Left Queens for Nassau County. Would $950,000 Be Enough for a House?**\
-`A couple of first-time homebuyers traded their Forest Hills studio for a house in Valley Stream. But how much house?`\
-https://www.nytimes.com/quiz/2026/12/10/realestate/valley-stream-queens-nassau-county-home-sale.html
-
-**As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference**\
-`President Vladimir V. Putin’s annual news conference is a centerpiece of the Kremlin’s domestic public relations effort.`\
-https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html
-
-**Is Family Just Another Relationship We Can Quit?**\
-`More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
-https://www.nytimes.com/video/opinion/100000011324031/is-family-just-another-relationship-we-can-quit.html
-
-**ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says**\
-`Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused the F.B.I. of exhibiting “extreme negligence” with its cybersecurity.`\
-https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html
-
-**Netanyahu and His Supporters Vow to Fight On as Eisenkot Closes In**\
-`Supporters of Prime Minister Benjamin Netanyahu gathered outside the Parliament building on Wednesday to protest the upcoming vote to form a new government in Israel.`\
-https://www.nytimes.com/video/world/middleeast/100000011336736/israel-netanyahu-eisenkot-protest.html
-
-**15-Minute Lesson Plan: Reflecting on 2026**\
-`What were your bests, worsts and firsts of 2026? Here are 11 ideas for looking back at the year that was — in your own life, in your school community and in world news.`\
-https://www.nytimes.com/2026/12/10/learning/15-minute-lesson-plan-reflecting-on-2026.html
-
-**Colombia’s President Says He Was Targeted in Fatal Drone Attack**\
-`President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter.`\
-https://www.nytimes.com/video/world/americas/100000011336552/colombia-president-drone.html
-
-**Liang Jiecai’s Killing Puts a Spotlight on New York’s Juvenile Justice Laws**\
-`The 13-year-old and the 15-year-old charged in the assault on Mr. Liang will be tried in family court under New York State law.`\
-https://www.nytimes.com/2026/12/10/nyregion/subway-attack-liang-jiecai-family-court.html
-
-**Is a State Trial of Mangione Double Jeopardy? A Judge Will Decide.**\
-`Luigi Mangione’s lawyers say his guilty plea on federal stalking charges addressed the same crime as the state case, where he is accused of second-degree murder.`\
-https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-murder-double-jeopardy.html
-
-**School Enrollment Is Falling in New York City. Charters See an Opening.**\
-`In their push for more resources, charter supporters are citing a new report on funding disparities between district schools and charter schools, which are privately run but publicly funded.`\
-https://www.nytimes.com/2026/12/10/nyregion/nyc-enrollment-declines-charter-schools.html
-
-**NYT Spelling Bee Answers for December 10, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/10/crosswords/spelling-bee-forum.html
-
-**Late Night Takes Interest in Trump’s Unusual Appeal to the Fed**\
-`Ronny Chieng said the president “doesn’t get bogged down in concepts like ‘monetary theory,’ or ‘how the economy works.’”`\
-https://www.nytimes.com/2026/12/10/arts/television/late-night-trump-fed-interest-rates.html
-
-**Donate This Holiday Season: Minnesotans Deserve Your Help**\
-`The bottom-up resistance to the federal immigration crackdown in Minnesota set an example for the country and the world.`\
-https://www.nytimes.com/2026/12/10/opinion/charity-holiday-gift-minnesota-mutual-aid.html
-
-**Honda Replaces C.E.O. After a Costly Bet on EVs Falters**\
-`Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.`\
-https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html
-
-**Russian Court Extends Japanese Journalist’s Detention by 3 Months**\
-`Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.`\
-https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html
-
-**Quote of the Day: An A.I. Discovery Sets Off a Sprint to Protect Data**\
-`Quotation of the Day for Thursday, December 10, 2026.`\
-https://www.nytimes.com/2026/12/10/pageoneplus/quote-of-the-day-an-ai-discovery-sets-off-a-sprint-to-protect-data.html
-
-**The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran**\
-`Iran’s medical system was once considered one of the best in the Middle East. But now war with the United States and Israel, sanctions and blockades have left it reeling.`\
-https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html
-
-**Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands**\
-`Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.`\
-https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html
-
-**From the Front Page: The U.N. Adopts the Universal Declaration of Human Rights on Dec. 10, 1948**\
-`The landmark document set out fundamental rights and freedoms for all people, regardless of race, sex, religion or nationality.`\
-https://www.nytimes.com/2026/12/10/learning/from-the-front-page-the-un-adopts-the-universal-declaration-of-human-rights-on-dec-10-1948.html
-
-**Mamdani and City Council Reach Deal on Bill to Regulate Amazon**\
-`The bill to improve conditions for Amazon delivery workers is a compromise between Mayor Zohran Mamdani and Julie Menin, the Council speaker, who had concerns about job losses.`\
-https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html
-
-**Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime**\
-`“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.`\
-https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html
-
-**Quiz: Guess the Works of Art That Made Times Critics Howl**\
-`Try to name the books, movies, albums, plays and more that provoked these reactions.`\
-https://www.nytimes.com/interactive/2026/12/09/arts/culture-quiz-times-critics.html
-
-**Global Warming Surpassed a Grim Marker in November**\
-`For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.`\
-https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html
 
