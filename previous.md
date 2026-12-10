@@ -1,3 +1,7 @@
+**Netanyahu and His Supporters Vow to Fight On as Eisenkot Closes In**\
+`Supporters of Prime Minister Benjamin Netanyahu gathered outside the Parliament building on Wednesday to protest the upcoming vote to form a new government in Israel.`\
+https://www.nytimes.com/video/world/middleeast/100000011336736/israel-netanyahu-eisenkot-protest.html
+
 **15-Minute Lesson Plan: Reflecting on 2026**\
 `What were your bests, worsts and firsts of 2026? Here are 11 ideas for looking back at the year that was — in your own life, in your school community and in world news.`\
 https://www.nytimes.com/2026/12/10/learning/15-minute-lesson-plan-reflecting-on-2026.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html
 **The Good List: 6 Things to Add Delight to Your Day**\
 `Lost things found, tiny detail work and a love letter to the unpopular.`\
 https://www.nytimes.com/2026/12/09/briefing/the-good-list-sharks-sufjan.html
-
-**Is World War III Closer Than We Think?**\
-`Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.`\
-https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
