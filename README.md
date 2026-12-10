@@ -1,3 +1,7 @@
+**Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.**\
+`The book was a Pulitzer finalist and changed her life. Then she developed a rare neurological disease.`\
+https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html
+
 **How We Report on Trans Teens**\
 `Plus, how we figured out what was missing from the Epstein files.`\
 https://www.nytimes.com/2026/12/10/insider/how-we-report-on-trans-teens.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/10/podcasts/tiger-woods-phil-mickelson-donald-tr
 **More Than 6,000 Newfound Objects Are Cruising Through the Solar System**\
 `The discoveries include an asteroid considered “potentially hazardous” to Earth and an object that could be a comet.`\
 https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html
-
-**No Matter What Trump Says, Jensen Huang Is Not Indispensable**\
-`The day the tech lord fell.`\
-https://www.nytimes.com/2026/12/10/opinion/jensen-huang-kennedy-trump.html
 
