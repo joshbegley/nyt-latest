@@ -1,3 +1,15 @@
+**Rosalía’s Office Hour**\
+`The singer visited our office for a special live performance.`\
+https://www.nytimes.com/2026/12/10/briefing/rosalias-office-hour.html
+
+**Live Updates: Eisenkot Makes His Case to Israel’s Parliament Before Vote on New Government**\
+`Gadi Eisenkot, the opposition leader, told lawmakers he would “change the direction in which the country is racing” before a vote that would clear the way for him to replace Benjamin Netanyahu, who defended his record as prime minister.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
+**Block-Printed Dog Beds With Blankets and Pillows to Match**\
+`Plus: botanical lights, a jeweler’s shop in Mexico City and more from T Magazine.`\
+https://www.nytimes.com/2026/12/10/t-magazine/block-printed-dog-beds-with-blankets-and-pillows-to-match.html
+
 **‘Absolutely Delicious’ Toasted Coconut Rice Salad**\
 `And more of our most popular new recipes of 2026.`\
 https://www.nytimes.com/2026/12/10/dining/absolutely-delicious-toasted-coconut-rice-salad.html
