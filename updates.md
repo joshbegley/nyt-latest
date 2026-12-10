@@ -1,3 +1,7 @@
+**Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.**\
+`Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session.`\
+https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html
+
 **Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports**\
 `Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.`\
 https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html

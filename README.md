@@ -1,3 +1,7 @@
+**Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant**\
+`Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.`\
+https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html
+
 **Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.**\
 `Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session.`\
 https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/world/middleeast/100000011334488/lebanon-hezbollah
 **Nicky Hilton’s Lobster Salad Controversy Explained**\
 `The heiress and socialite’s comments on a recent podcast sparked a debate about elite rules and etiquette.`\
 https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html
-
-**The Best Hotels for Solo Travelers**\
-`Solo travel is on the rise — especially at this time of year — and resorts and retreats are responding in kind.`\
-https://www.nytimes.com/2026/12/09/t-magazine/solo-travel-ideas-holiday-season-hotels.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
