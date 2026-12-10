@@ -1,3 +1,11 @@
+**Global Warming Surpassed a Grim Marker in November**\
+`For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.`\
+https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html
+
+**NYT Crossword Answers for Dec. 10, 2026**\
+`What’s beneath the surface of Sam Acker’s puzzle?`\
+https://www.nytimes.com/2026/12/09/crosswords/daily-puzzle-2026-12-10.html
+
 **Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says**\
 `The federal government’s Office of Special Counsel found that Howard Lutnick, Scott Bessent and Kristi Noem violated the Hatch Act. The White House defended cabinet secretaries’ actions as nothing out of the ordinary.`\
 https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html
