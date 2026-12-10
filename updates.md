@@ -1,3 +1,7 @@
+**Donate This Holiday Season: Minnesotans Deserve Your Help**\
+`The bottom-up resistance to the federal immigration crackdown in Minnesota set an example for the country and the world.`\
+https://www.nytimes.com/2026/12/10/opinion/charity-holiday-gift-minnesota-mutual-aid.html
+
 **Russian Court Extends Japanese Journalist’s Detention by 3 Months**\
 `Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.`\
 https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html
