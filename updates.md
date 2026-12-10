@@ -1,3 +1,7 @@
+**In Limbo**\
+`We look at the status of health care for transgender teens.`\
+https://www.nytimes.com/2026/12/10/briefing/transgender-teens.html
+
 **​In a First, South Korea’s Supreme Court Chief Justice Is Impeached**\
 `​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.`\
 https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html
