@@ -75,7 +75,7 @@ https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays
 https://www.nytimes.com/2026/12/09/arts/music/james-taylor-berkshires-house-fire.html
 
 **Colombia’s President Says He Was Targeted in a Drone Attack**\
-`President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter, killing a woman blocks from the landing pad.`\
+`President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.`\
 https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
 
 **House Votes to Ban Sales of Chinese Cars in the U.S.**\

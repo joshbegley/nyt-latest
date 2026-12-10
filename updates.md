@@ -1,3 +1,7 @@
+**Colombia’s President Says He Was Targeted in a Drone Attack**\
+`President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.`\
+https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
+
 **Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools**\
 `The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.`\
 https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html
