@@ -1,3 +1,7 @@
+**Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu**\
+`Gadi Eisenkot, the opposition leader, signed a coalition deal on Wednesday, clearing the way for Prime Minister Benjamin Netanyahu to be driven from power.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
 **In Limbo**\
 `We look at the status of health care for transgender teens.`\
 https://www.nytimes.com/2026/12/10/briefing/transgender-teens.html
