@@ -1,3 +1,7 @@
+**Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution**\
+`Democrats, who have grown increasingly critical of Israel in recent years, voiced measured optimism about the ascent of Gadi Eisenkot. But some were more circumspect.`\
+https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html
+
 **A Feast for a Crowd, or Just for Two**\
 `Dim sum means a party of 12 is an asset, never a liability.`\
 https://www.nytimes.com/2026/12/10/dining/a-feast-for-a-crowd-or-just-for-two.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/well/mind/post-traumatic-growth.html
 **Met Gala Dress Code and Co-Chairs Announced for 2027**\
 `Audra McDonald, Jacob Elordi and Margot Robbie are among the celebrities heading up the event in May.`\
 https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html
-
-**Maps: Tracking Tropical Cyclone Kaani**\
-`See the likely path and wind arrival times for Kaani`\
-https://www.nytimes.com/interactive/2026/12/10/weather/kaani-map-path-tracker.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

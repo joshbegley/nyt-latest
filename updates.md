@@ -1,3 +1,7 @@
+**A Feast for a Crowd, or Just for Two**\
+`Dim sum means a party of 12 is an asset, never a liability.`\
+https://www.nytimes.com/2026/12/10/dining/a-feast-for-a-crowd-or-just-for-two.html
+
 **The Year’s Best Performances**\
 `Our culture critic hands out his own quirky awards for the year in acting.`\
 https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html
