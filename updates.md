@@ -1,3 +1,7 @@
+**The Year’s Best Performances**\
+`Our culture critic hands out his own quirky awards for the year in acting.`\
+https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html
+
 **Putin Boasts About Nuclear Arsenal During News Conference**\
 `President Vladimir V. Putin boasted about Russia’s large nuclear arsenal and its position in the war with Ukraine during his annual marathon news conference in Moscow on Thursday.`\
 https://www.nytimes.com/video/world/europe/100000011337294/putin-news-conference-ukraine-russia-war.html
