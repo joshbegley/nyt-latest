@@ -39,7 +39,7 @@ https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-
 https://www.nytimes.com/2026/12/10/books/review/michelle-tea-free-love-polyamory.html
 
 **Canada Will Create Its First Foreign Spy Agency, Carney Says**\
-`The move is part of an plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
+`The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
 https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
 
 **‘I Don’t Believe Beauty Is Pain’: A Cultural Critic on Her Beauty Philosophy**\
