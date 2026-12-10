@@ -1,3 +1,7 @@
+**Hunt for an Escaped Tiger Transfixes India**\
+`Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.`\
+https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html
+
 **Houston Schools Consider Resignation of Superintendent Mike Miles**\
 `Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.`\
 https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html
@@ -142,8 +146,8 @@ https://www.nytimes.com/2026/12/10/crosswords/wordle-review-2001.html
 `The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
 https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
 
-**Here’s the latest.**\
-`(No description)`\
+**Inflation Eased in November, but Price Increases Remain Widespread**\
+`The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.`\
 https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html
 
 **Do High Interest Rates Actually Bring Down Prices?**\
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-co
 **Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout**\
 `Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to an A.I.-related downturn on workers and communities.`\
 https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html
-
-**Corrections: Dec. 10, 2026**\
-`Corrections that appeared in print on Thursday, Dec. 10, 2026.`\
-https://www.nytimes.com/2026/12/10/pageoneplus/corrections-dec-10-2026.html
 

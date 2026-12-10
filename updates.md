@@ -1,3 +1,11 @@
+**Houston Schools Consider Resignation of Superintendent Mike Miles**\
+`Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.`\
+https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html
+
+**Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.**\
+`In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.`\
+https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html
+
 **Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
 `Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
