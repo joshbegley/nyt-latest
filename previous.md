@@ -1,3 +1,7 @@
+**House Passes Bill Limiting Stock Trades Across the Government**\
+`The measure, which would apply to Congress, the president and the Supreme Court justices, has drawn broad support amid a public rebuke of corruption.`\
+https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html
+
 **Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
 `The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
 https://www.nytimes.com/video/podcasts/100000011333452/rosalia-performs-at-the-times-boom-un-concierto-sorpresa.html
@@ -34,7 +38,7 @@ https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroo
 `Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”`\
 https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html
 
-**Top Commander Pushed for More Planning in Secret Message Before War**\
+**Before Iran War, Top Commander Pushed for More Planning in Secret Message**\
 `The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.`\
 https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html
 
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/style/100000011326021/princess-dianas-revenge-dres
 **November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates**\
 `Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.`\
 https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html
-
-**Should Trump Be Impeached Again?**\
-`Readers respond to a guest essay by Jeffrey Toobin. Also: Nvidia without Jensen Huang; endangered college marching bands.`\
-https://www.nytimes.com/2026/12/09/opinion/trump-impeachment.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
