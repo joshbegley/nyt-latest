@@ -1,3 +1,11 @@
+**Israel Swears In New Government, Ending Netanyahu’s Rule**\
+`Israel’s Parliament swore in a new government on Thursday, ousting Prime Minister Benjamin Netanyahu. Gadi Eisenkot, the center-right former military chief of staff, became Israel’s new prime minister.`\
+https://www.nytimes.com/video/world/middleeast/100000011338129/israel-eisenkot-government-knesset-vote.html
+
+**Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case**\
+`He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.`\
+https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html
+
 **Granta’s Editor, Thomas Meaney, Is Leaving the Literary Journal**\
 `His abrupt departure, after just three and a half years at the helm, surprised and dismayed writers who worked with him.`\
 https://www.nytimes.com/2026/12/10/style/granta-editor-thomas-meaney.html
@@ -173,14 +181,6 @@ https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-senten
 **What Earth Scientists Are Talking About This Week**\
 `Thousands of researchers convened in San Francisco to ponder all things Earth and climate and space.`\
 https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html
-
-**State Unemployment Benefits Systems Are Hit in Cyberattack**\
-`Some states experienced outages into Thursday, as the federal government opened an investigation.`\
-https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html
-
-**Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say**\
-`Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.`\
-https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
