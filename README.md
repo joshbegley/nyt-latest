@@ -1,3 +1,7 @@
+**Donate This Holiday Season: Minnesotans Deserve Your Help**\
+`The bottom-up resistance to the federal immigration crackdown in Minnesota set an example for the country and the world.`\
+https://www.nytimes.com/2026/12/10/opinion/charity-holiday-gift-minnesota-mutual-aid.html
+
 **Honda Replaces C.E.O. After a Costly Bet on EVs Falters**\
 `Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.`\
 https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.ht
 **The Local: Metro Surge ‘challenge coins’**\
 `Also, a cookie contest that keeps up with the times.`\
 https://www.nytimes.com/2026/12/09/briefing/the-local-metro-surge-challenge-coins.html
-
-**A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide**\
-`The death of Liang Jiecai has raised questions about what justice looks like.`\
-https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\

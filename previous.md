@@ -2,7 +2,7 @@
 `Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.`\
 https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html
 
-**Russian Court Extends Japanese Journalist’s Detention for 3 Months**\
+**Russian Court Extends Japanese Journalist’s Detention by 3 Months**\
 `Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.`\
 https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html
 
