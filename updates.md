@@ -1,3 +1,7 @@
+**We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In.**\
+`Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
+https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html
+
 **Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu**\
 `Gadi Eisenkot, the opposition leader, signed a coalition deal on Wednesday, clearing the way for Prime Minister Benjamin Netanyahu to be driven from power.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
