@@ -171,7 +171,7 @@ https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
 https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
 
 **Trump Halts Funding for California Coastal Commission, Escalating a Feud**\
-`The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias.`\
+`The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias. Gov. Gavin Newsom criticized the move, saying the state “will not back down.”`\
 https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html
 
 **Obama’s Case Against the Filibuster**\
