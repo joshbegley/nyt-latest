@@ -30,7 +30,7 @@ https://www.nytimes.com/2026/12/10/opinion/aoc-schumer-afd-germany.html
 `Plus: botanical lights, a jeweler’s shop in Mexico City and more  from T Magazine.`\
 https://www.nytimes.com/2026/12/10/t-magazine/block-printed-dog-beds-with-blankets-and-pillows-to-match.html
 
-**Jensen Huang Returns to Capitol Hill for Grilling by House Intelligence Panel**\
+**Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing**\
 `The embattled Nvidia chief executive will appear before lawmakers for the third time in two weeks. He is expected to discuss classified matters behind closed doors.`\
 https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html
 
