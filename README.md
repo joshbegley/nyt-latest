@@ -1,3 +1,7 @@
+**Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates**\
+`Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.`\
+https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html
+
 **U.K. Bans Travel Visas for Eritreans Over Deportation Dispute**\
 `The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.`\
 https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
@@ -42,8 +46,8 @@ https://www.nytimes.com/2026/12/10/crosswords/strands-sidekick-1013.html
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
 https://www.nytimes.com/2026/12/10/crosswords/wordle-review-2001.html
 
-**Live Updates: An Update on Inflation’s Path**\
-`The Consumer Price Index for November will measure how shifting energy prices are affecting costs more broadly across the U.S. economy.`\
+**Live Updates: Inflation Edges Down**\
+`The Consumer Price Index for November was up 3.7 percent from a year earlier, a somewhat tamer reading, but underlying inflation continued to rise too fast for comfort.`\
 https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
 
 **Do High Interest Rates Actually Bring Down Prices?**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/10/arts/design/arthur-jafa-new-museum-abuse.html
 **‘George Michael: The Faith Tour’ Review: In Search of Freedom**\
 `The film documents Michael’s 1988 performances in Paris, where his physicality is every bit as captivating as his remarkable breath control.`\
 https://www.nytimes.com/2026/12/10/movies/george-michael-the-faith-tour-review-in-search-of-freedom.html
-
-**My Life as an NYT Critic: A Tour Through the Culture Archives**\
-`A tour through the culture archives of The New York Times reveals dogged attempts to explain the experience of experiencing art.`\
-https://www.nytimes.com/2026/12/10/arts/nyt-critic-culture-archives.html
 
