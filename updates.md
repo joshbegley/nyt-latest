@@ -1,3 +1,11 @@
+**‘I Don’t Believe Beauty Is Pain.’ A Cultural Critic on Her Beauty Philosophy**\
+`Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
+https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
+
+**Three Injured After Basement Fire in Former Pfizer Building**\
+`The fire also forced the evacuation of construction workers at the site in Midtown, which had structural issues in July.`\
+https://www.nytimes.com/2026/12/10/nyregion/pfizer-midtown-manhattan-fire-injuries.html
+
 **Blake Crouch: Lake of Fire**\
 `In a fictional short story, the best-selling author Blake Crouch conceives of a future where A.I. gives humanity what we crave most: subjugation.`\
 https://www.nytimes.com/2026/12/10/special-series/lake-of-fire.html
