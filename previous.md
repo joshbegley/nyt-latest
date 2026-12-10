@@ -158,6 +158,10 @@ https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.h
 `Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
 https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
 
+**Who could be in the new Israeli government?**\
+`(No description)`\
+https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-e.html
+
 **Three Injured After Basement Fire in Former Pfizer Building**\
 `The fire also forced the evacuation of construction workers at the site in Midtown, which had structural issues in July.`\
 https://www.nytimes.com/2026/12/10/nyregion/pfizer-midtown-manhattan-fire-injuries.html

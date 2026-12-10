@@ -1,3 +1,7 @@
+**Who could be in the new Israeli government?**\
+`(No description)`\
+https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-e.html
+
 **Senators Vent Frustration With the Iran War and Those Running It**\
 `The criticism from Republicans and Democrats at a routine confirmation hearing revealed a growing desire to demand accountability from the Pentagon.`\
 https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html

@@ -1,3 +1,7 @@
+**Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’**\
+`The Nvidia scandal has exposed the differences between two men widely seen as the leading Republican presidential contenders for 2028.`\
+https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html
+
 **Senators Vent Frustration With the Iran War and Those Running It**\
 `The criticism from Republicans and Democrats at a routine confirmation hearing revealed a growing desire to demand accountability from the Pentagon.`\
 https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html
@@ -158,9 +162,9 @@ https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.h
 `Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
 https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
 
-**Who could be in the new Israeli government?**\
-`(No description)`\
-https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-e.html
+**Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government**\
+`The coalition partners expected to assume positions in an Eisenkot government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid, Yaakov Asher and Yair Golan.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html
 
 **Three Injured After Basement Fire in Former Pfizer Building**\
 `The fire also forced the evacuation of construction workers at the site in Midtown, which had structural issues in July.`\
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/10/special-series/lake-of-fire.html
 **Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.**\
 `In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.`\
 https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html
-
-**Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101**\
-`For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.`\
-https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html
 
 **Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
 `Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
