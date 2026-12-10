@@ -1,3 +1,19 @@
+**Liang Jiecai’s Killing Puts a Spotlight on New York’s Juvenile Justice Laws**\
+`The 13-year-old and the 15-year-old charged in the assault on Mr. Liang will be tried in family court under New York State law.`\
+https://www.nytimes.com/2026/12/10/nyregion/subway-attack-liang-jiecai-family-court.html
+
+**Is a State Trial of Mangione Double Jeopardy? A Judge Will Decide.**\
+`Luigi Mangione’s lawyers say his guilty plea on federal stalking charges addressed the same crime as the state case, where he is accused of second-degree murder.`\
+https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-murder-double-jeopardy.html
+
+**School Enrollment Is Falling in New York City. Charters See an Opening.**\
+`In their push for more resources, charter supporters are citing a new report on funding disparities between district schools and charter schools, which are privately run but publicly funded.`\
+https://www.nytimes.com/2026/12/10/nyregion/nyc-enrollment-declines-charter-schools.html
+
+**NYT Spelling Bee Answers for December 10, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/10/crosswords/spelling-bee-forum.html
+
 **Late Night Takes Interest in Trump’s Unusual Appeal to the Fed**\
 `Ronny Chieng said the president “doesn’t get bogged down in concepts like ‘monetary theory,’ or ‘how the economy works.’”`\
 https://www.nytimes.com/2026/12/10/arts/television/late-night-trump-fed-interest-rates.html
@@ -173,22 +189,6 @@ https://www.nytimes.com/2026/12/09/opinion/andreas-malm-sweden-france.html
 **Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress**\
 `Making her farewell rounds on Capitol Hill, the former speaker said Congress had failed to serve as a check on President Trump but could renew its role as Democrats assume power next month.`\
 https://www.nytimes.com/2026/12/09/us/politics/nancy-pelosi-farewell-congress-trump.html
-
-**Ex-NBA Player Malik Beasley Pleads Guilty to Rigging Performances in Gambling Case**\
-`Malik Beasley and a former teammate decided how many points he would score in a given game, leading to huge paydays for bettors and help with his own gambling debt, prosecutors said.`\
-https://www.nytimes.com/2026/12/09/nyregion/nba-malik-beasley-guilty-sports-betting.html
-
-**VHS-Era Law May Protect Internet Privacy, Supreme Court Rules**\
-`In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.`\
-https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html
-
-**Long Covid Demands Real Scientific Answers**\
-`Attributing the symptoms of this illness and others to anxiety often prevents further diagnoses and effective treatments.`\
-https://www.nytimes.com/2026/12/09/special-series/long-covid-scientific-answers.html
-
-**Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls**\
-`Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.`\
-https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\

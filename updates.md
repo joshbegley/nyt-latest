@@ -1,3 +1,19 @@
+**Liang Jiecai’s Killing Puts a Spotlight on New York’s Juvenile Justice Laws**\
+`The 13-year-old and the 15-year-old charged in the assault on Mr. Liang will be tried in family court under New York State law.`\
+https://www.nytimes.com/2026/12/10/nyregion/subway-attack-liang-jiecai-family-court.html
+
+**Is a State Trial of Mangione Double Jeopardy? A Judge Will Decide.**\
+`Luigi Mangione’s lawyers say his guilty plea on federal stalking charges addressed the same crime as the state case, where he is accused of second-degree murder.`\
+https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-murder-double-jeopardy.html
+
+**School Enrollment Is Falling in New York City. Charters See an Opening.**\
+`In their push for more resources, charter supporters are citing a new report on funding disparities between district schools and charter schools, which are privately run but publicly funded.`\
+https://www.nytimes.com/2026/12/10/nyregion/nyc-enrollment-declines-charter-schools.html
+
+**NYT Spelling Bee Answers for December 10, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/10/crosswords/spelling-bee-forum.html
+
 **Late Night Takes Interest in Trump’s Unusual Appeal to the Fed**\
 `Ronny Chieng said the president “doesn’t get bogged down in concepts like ‘monetary theory,’ or ‘how the economy works.’”`\
 https://www.nytimes.com/2026/12/10/arts/television/late-night-trump-fed-interest-rates.html
