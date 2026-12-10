@@ -1,3 +1,7 @@
+**Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say**\
+`New Zealand aviation safety authorities cited a 2024 flight in which a fire switch probably released by itself, causing an engine shutdown. Airbus said a modification of the switches is underway.`\
+https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
+
 **Kevin Warsh’s New Challenge at the Fed**\
 `The Federal Reserve chairman faces a dilemma as the central bank fights persistent inflation: Can he keep investors and President Trump happy?`\
 https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/10/arts/nyt-critic-culture-archives.html
 **Newly Powerful, State Democrats Collide With Fresh Challenges**\
 `Newly Democratic statehouses could be forced to take up issues that a divided federal government has been unable to tackle, like regulating artificial intelligence and subsidizing health care.`\
 https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html
-
-**I Wrapped My Mom in a Real-Life Hallmark Christmas**\
-`A trip to Kansas City for the company’s holiday bash gave the author’s mother a chance to see a stage show, pick up limited-edition merchandise and even kiss her TV movie crush.`\
-https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html
 

@@ -1,3 +1,7 @@
+**Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say**\
+`New Zealand aviation safety authorities cited a 2024 flight in which a fire switch probably released by itself, causing an engine shutdown. Airbus said a modification of the switches is underway.`\
+https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
+
 **Kevin Warsh’s New Challenge at the Fed**\
 `The Federal Reserve chairman faces a dilemma as the central bank fights persistent inflation: Can he keep investors and President Trump happy?`\
 https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
