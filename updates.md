@@ -1,3 +1,7 @@
+**Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect**\
+`Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. But residents are still reporting attacks to the police.`\
+https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html
+
 **Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls**\
 `The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.`\
 https://www.nytimes.com/2026/12/10/us/politics/judge-orders-afghan-migrants-release-as-us-push-for-deportation-stalls.html

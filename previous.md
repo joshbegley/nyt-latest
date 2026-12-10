@@ -1,3 +1,7 @@
+**Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect**\
+`Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. But residents are still reporting attacks to the police.`\
+https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html
+
 **Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls**\
 `The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.`\
 https://www.nytimes.com/2026/12/10/us/politics/judge-orders-afghan-migrants-release-as-us-push-for-deportation-stalls.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/video/podcasts/100000011337519/yung-leans-early-viral-fa
 **Bad Bunny Talks Coming Back Home on His ‘Most Puerto Rican’ Album Yet**\
 `Watch the full conversation with Bad Bunny. Originally published January 5, 2025.`\
 https://www.nytimes.com/video/podcasts/100000011337505/bad-bunny-talks-coming-back-home-on-his-most-puerto-rican-album-yet.html
-
-**Gary Orfield Has Died. He Was a Relentless Advocate for School Integration.**\
-`His research factored into Supreme Court cases and shaped desegregation strategies in many major cities. He was 85.`\
-https://www.nytimes.com/2026/12/10/us/gary-orfield-dead.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

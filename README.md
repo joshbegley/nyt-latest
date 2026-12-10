@@ -1,3 +1,7 @@
+**House Passes Measure to Limit Trump’s Power to Continue War With Iran**\
+`It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.`\
+https://www.nytimes.com/2026/12/10/us/politics/house-measure-limit-trump-war-powers.html
+
 **Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect**\
 `Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. But residents are still reporting attacks to the police.`\
 https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html
