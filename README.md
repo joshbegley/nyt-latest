@@ -1,3 +1,27 @@
+**Tiger, Phil, Trump and the $7 Billion Saudi Fail**\
+`An autopsy of golf’s year of scandal with the journalist Alan Shipnuck.`\
+https://www.nytimes.com/2026/12/10/podcasts/tiger-woods-phil-mickelson-donald-trump-saudi-liv-golf.html
+
+**More Than 6,000 Newfound Objects Are Cruising Through the Solar System**\
+`The discoveries include an asteroid considered “potentially hazardous” to Earth and an object that could be a comet.`\
+https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html
+
+**No Matter What Trump Says, Jensen Huang Is Not Indispensable**\
+`The day the tech lord fell.`\
+https://www.nytimes.com/2026/12/10/opinion/jensen-huang-kennedy-trump.html
+
+**A.O.C. Makes Her Move**\
+`Decisions, decisions.`\
+https://www.nytimes.com/2026/12/10/opinion/aoc-schumer-afd-germany.html
+
+**Block-Printed Dog Beds With Blankets and Pillows to Match**\
+`Plus: botanical lights, a jeweler’s shop in Mexico City and more  from T Magazine.`\
+https://www.nytimes.com/2026/12/10/t-magazine/block-printed-dog-beds-with-blankets-and-pillows-to-match.html
+
+**Jensen Huang Returns to Capitol Hill for Grilling by House Intelligence Panel**\
+`The embattled Nvidia chief executive will appear before lawmakers for the third time in two weeks. He is expected to discuss classified matters behind closed doors.`\
+https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html
+
 **Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout**\
 `Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to an A.I.-related downturn on workers and communities.`\
 https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html
@@ -173,28 +197,4 @@ https://www.nytimes.com/2026/12/10/style/katya-braithwaite-gucci-style.html
 **Weddings, Yoga and Sam Rockwell: Cash-Strapped Theaters Try New Tack**\
 `Nonprofit theaters are increasingly opening up their spaces to outsiders in exchange for either rent or a cut of the box office.`\
 https://www.nytimes.com/2026/12/10/theater/theater-venues-rent-space-revenue-la-mama.html
-
-**Best Comedy 2026: ‘S.N.L.’ Sister Skit, Ziwe and More**\
-`Ashley Padilla on “S.N.L.,” Chris Fleming’s stand-up special and Ziwe’s celebrity interviews were among the highlights in an upside-down year. We talking transpo?`\
-https://www.nytimes.com/2026/12/10/arts/television/best-comedy-2026.html
-
-**Best Jazz Albums of 2026**\
-`In a year when history was top of mind, these releases found new wonder in the past and imagined twisty and textured paths forward.`\
-https://www.nytimes.com/2026/12/10/arts/music/best-jazz-albums-2026.html
-
-**Word of the Day: overwrought**\
-`This word has appeared in 42 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/10/learning/word-of-the-day-overwrought.html
-
-**The Best Graphic Novels of 2026**\
-`Some came from artists with ongoing gallery exhibitions and some came from superhero publishers. They’re all great.`\
-https://www.nytimes.com/2026/12/10/books/review/the-best-graphic-novels-of-2026.html
-
-**Want to Get More Flexible? Try Weight Lifting.**\
-`Contrary to outdated “musclebound” stereotypes, science now shows that strength training can make you more limber.`\
-https://www.nytimes.com/2026/12/10/well/move/strength-training-improves-flexibility.html
-
-**Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change**\
-`The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.`\
-https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html
 
