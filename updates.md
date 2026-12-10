@@ -1,3 +1,11 @@
+**The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.**\
+`A 1962 report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
+https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html
+
+**What Our Editorials Got Right and Wrong Over 175 Years**\
+`When our successors mark future Times anniversaries and look back to the current era, we hope that they can think of 2026 as a turning point.`\
+https://www.nytimes.com/2026/12/10/opinion/editorial-nyt-175.html
+
 **Divided Fed Finalizes Looser Capital Rules for Banks**\
 `Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.`\
 https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html
