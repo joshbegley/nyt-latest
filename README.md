@@ -1,3 +1,11 @@
+**Global Warming Surpassed a Grim Marker in November**\
+`For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.`\
+https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html
+
+**NYT Crossword Answers for Dec. 10, 2026**\
+`What’s beneath the surface of Sam Acker’s puzzle?`\
+https://www.nytimes.com/2026/12/09/crosswords/daily-puzzle-2026-12-10.html
+
 **Arkansas Used Faulty Data to Flag Lawyers in Bar Exam Scandal, Group Says**\
 `Dozens of people are poised to lose their law licenses after the state began investigating bar exam tampering. A group that helps oversee the test is disputing the findings.`\
 https://www.nytimes.com/2026/12/09/us/arkansas-bar-exam-lawyers.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/video/opinion/100000011322350/obamas-case-against-the-fi
 **How Anthropic’s AI Discovery Ignited a Race to Protect the Internet**\
 `Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.`\
 https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html
-
-**Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House**\
-`Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.`\
-https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html
-
-**Princess Diana’s ‘Revenge Dress’ Sells for a Record Amount**\
-`Princess Diana’s famous “revenge dress” has sold for $5.8 million for a total of $7.2 million, including the buyer’s premium, at an auction in New York. Vanessa Friedman, our chief fashion critic, explains the dress’s impact.`\
-https://www.nytimes.com/video/style/100000011326021/princess-dianas-revenge-dress-sells-for-a-record-amount.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
