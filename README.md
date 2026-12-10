@@ -1,4 +1,4 @@
-**Top Executive of Utility That Started the Eaton Fire to Retire**\
+**Top Executive of Utility Linked to the Eaton Fire Will Retire**\
 `Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif.`\
 https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html
 
@@ -177,10 +177,6 @@ https://www.nytimes.com/2026/12/10/dining/absolutely-delicious-toasted-coconut-r
 **The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.**\
 `A Pentagon report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
 https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html
-
-**What Our Editorials Got Right and Wrong Over 175 Years**\
-`When our successors mark future Times anniversaries and look back to the current era, we hope that they can think of 2026 as a turning point.`\
-https://www.nytimes.com/2026/12/10/opinion/editorial-nyt-175.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
