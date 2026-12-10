@@ -1,3 +1,11 @@
+**G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties**\
+`A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.`\
+https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html
+
+**Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill**\
+`Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence matters remained in limbo.`\
+https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html
+
 **Many American Jews See New Israeli Government as ‘Important Turning Point’**\
 `Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.`\
 https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html
@@ -59,7 +67,7 @@ https://www.nytimes.com/2026/12/10/style/brunello-cucinelli-chateau-marmont-dinn
 https://www.nytimes.com/2026/12/10/nyregion/subway-service-conductors-nyc.html
 
 **Eric Adams Fined $25,000 for Using His Aide to Manage His Brownstone**\
-`The employee collected rent, cleaned and arranged rat-fighting efforts at Mr. Adams’s building in Bedford-Stuyvesant as she received substantial raises and promotions.`\
+`She made a hefty salary from the city, but the aide spent time collecting rent, cleaning and arranging rat-fighting efforts at Mr. Adams’s building in Bedford-Stuyvesant.`\
 https://www.nytimes.com/2026/12/10/nyregion/eric-adams-fined-aide-conflict-interest.html
 
 **Rosalía Kicks Off ‘Popcast: Encore’**\
@@ -173,14 +181,6 @@ https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention
 **Books Our Editors Loved This Week**\
 `Reading recommendations from critics and editors at The New York Times.`\
 https://www.nytimes.com/2026/12/10/books/review/new-recommended-books.html
-
-**Twin Drone Attacks in Colombia Signal Growing Targeting of Cities**\
-`Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.`\
-https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html
-
-**Stocks Sink on Inflation Fears and Sign of A.I. Slowdown**\
-`The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.`\
-https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

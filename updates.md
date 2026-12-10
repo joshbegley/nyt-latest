@@ -1,3 +1,15 @@
+**G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties**\
+`A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.`\
+https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html
+
+**Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill**\
+`Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence matters remained in limbo.`\
+https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html
+
+**Eric Adams Fined $25,000 for Using His Aide to Manage His Brownstone**\
+`She made a hefty salary from the city, but the aide spent time collecting rent, cleaning and arranging rat-fighting efforts at Mr. Adams’s building in Bedford-Stuyvesant.`\
+https://www.nytimes.com/2026/12/10/nyregion/eric-adams-fined-aide-conflict-interest.html
+
 **Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls**\
 `The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.`\
 https://www.nytimes.com/2026/12/10/us/politics/trump-deportations-sardar-akbari-release.html
