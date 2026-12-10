@@ -1,3 +1,7 @@
+**Late Night Takes Interest in Trump’s Unusual Appeal to the Fed**\
+`Ronny Chieng said the president “doesn’t get bogged down in concepts like ‘monetary theory,’ or ‘how the economy works.’”`\
+https://www.nytimes.com/2026/12/10/arts/television/late-night-trump-fed-interest-rates.html
+
 **Donate This Holiday Season: Minnesotans Deserve Your Help**\
 `The bottom-up resistance to the federal immigration crackdown in Minnesota set an example for the country and the world.`\
 https://www.nytimes.com/2026/12/10/opinion/charity-holiday-gift-minnesota-mutual-aid.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/special-series/long-covid-scientific-answers.
 **Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls**\
 `Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.`\
 https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html
-
-**The Local: Metro Surge ‘challenge coins’**\
-`Also, a cookie contest that keeps up with the times.`\
-https://www.nytimes.com/2026/12/09/briefing/the-local-metro-surge-challenge-coins.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\

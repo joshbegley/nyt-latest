@@ -1,3 +1,7 @@
+**Late Night Takes Interest in Trump’s Unusual Appeal to the Fed**\
+`Ronny Chieng said the president “doesn’t get bogged down in concepts like ‘monetary theory,’ or ‘how the economy works.’”`\
+https://www.nytimes.com/2026/12/10/arts/television/late-night-trump-fed-interest-rates.html
+
 **This file was published in error.**\
 `.`\
 https://www.nytimes.com/video//100000011333452/nyt-video-dec10.html
