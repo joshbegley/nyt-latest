@@ -1,3 +1,7 @@
+**Is Family Just Another Relationship We Can Quit?**\
+`More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
+https://www.nytimes.com/video/opinion/100000011324031/is-family-just-another-relationship-we-can-quit.html
+
 **ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says**\
 `Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused the F.B.I. of exhibiting “extreme negligence” with its cybersecurity.`\
 https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/09/us/politics/disabled-students-exam-time-trump
 **Can We Trust Medical Research? Kay Dickersin Resolved to Find Out.**\
 `She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.`\
 https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html
-
-**Fed Raises Rates Again and Plans for More**\
-`The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
-https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates
 
