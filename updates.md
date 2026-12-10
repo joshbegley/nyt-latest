@@ -1,3 +1,11 @@
+**Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’**\
+`The Nvidia scandal has exposed the differences between two men widely seen as the leading Republican presidential contenders for 2028.`\
+https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html
+
+**Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government**\
+`The coalition partners expected to assume positions in an Eisenkot government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid, Yaakov Asher and Yair Golan.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html
+
 **Who could be in the new Israeli government?**\
 `(No description)`\
 https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-e.html

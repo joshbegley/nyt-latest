@@ -178,7 +178,7 @@ https://www.nytimes.com/2026/12/10/special-series/lake-of-fire.html
 `In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.`\
 https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html
 
-**Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
+**Live Updates: Israel’s Parliament Is Voting on Eisenkot’s Bid for a New Government**\
 `Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
