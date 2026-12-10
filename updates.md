@@ -1,3 +1,11 @@
+**Twin Drone Attacks in Colombia Signal Growing Targeting of Cities**\
+`Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.`\
+https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html
+
+**U.S. Stocks Slide on Inflation Fears and A.I. Pullback**\
+`The S&P 500 fell more than 2 percent on Thursday, putting it on track for its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.`\
+https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html
+
 **Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another**\
 `In remarks to F.B.I. agents, President Trump received an honorary badge, said violent criminals are born that way and brushed off the results of the midterm elections.`\
 https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html

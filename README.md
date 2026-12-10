@@ -1,3 +1,11 @@
+**Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say**\
+`Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.`\
+https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html
+
+**Books Our Editors Loved This Week**\
+`Reading recommendations from critics and editors at The New York Times.`\
+https://www.nytimes.com/2026/12/10/books/review/new-recommended-books.html
+
 **Twin Drone Attacks in Colombia Signal Growing Targeting of Cities**\
 `Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.`\
 https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html
@@ -165,14 +173,6 @@ https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-
 **Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates**\
 `Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.`\
 https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html
-
-**U.K. Bans Travel Visas for Eritreans Over Deportation Dispute**\
-`The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.`\
-https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
-
-**Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say**\
-`New Zealand aviation safety authorities cited a 2024 flight in which a fire switch probably released by itself, causing an engine shutdown. Airbus said a modification of the switches is underway.`\
-https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
 
 **Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
 `Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
