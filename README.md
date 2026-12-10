@@ -1,3 +1,7 @@
+**Three Injured After Basement Fire in Former Pfizer Building**\
+`The fire also forced the evacuation of construction workers at the site in Midtown, which had structural issues in July.`\
+https://www.nytimes.com/2026/12/10/nyregion/pfizer-midtown-manhattan-fire-injuries.html
+
 **Blake Crouch: Lake of Fire**\
 `In a fictional short story, the best-selling author Blake Crouch conceives of a future where A.I. gives humanity what we crave most: subjugation.`\
 https://www.nytimes.com/2026/12/10/special-series/lake-of-fire.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/10/dining/drinks/memorable-wines-2026.html
 **Trump Won These House Districts in Louisiana by 30 Points. Could Republicans Lose?**\
 `Two runoff elections — the final House races of the year — will take place on Saturday, when thousands of Louisianans will be watching the state’s high school football championships.`\
 https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html
-
-**‘Zero A.D.: The Birth of Christ’ Review: O Come, All Ye Faithful**\
-`The film by Alejandro Monteverde (“Sound of Freedom”) revisits the Nativity story, depicting Mary and Joseph as they face the threat of King Herod.`\
-https://www.nytimes.com/2026/12/10/movies/zero-ad-the-birth-of-christ-review.html
 

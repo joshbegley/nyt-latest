@@ -1,3 +1,7 @@
+**Blake Crouch: Lake of Fire**\
+`In a fictional short story, the best-selling author Blake Crouch conceives of a future where A.I. gives humanity what we crave most: subjugation.`\
+https://www.nytimes.com/2026/12/10/special-series/lake-of-fire.html
+
 **Nobel Peace Laureate Condemns U.S. Sanctions on International Court**\
 `In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.`\
 https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html
