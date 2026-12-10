@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/10/books/review/michelle-tea-free-love-polyamory
 `The move is part of an plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
 https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
 
-**‘I Don’t Believe Beauty Is Pain.’ A Cultural Critic on Her Beauty Philosophy**\
+**‘I Don’t Believe Beauty Is Pain’: A Cultural Critic on Her Beauty Philosophy**\
 `Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
 https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
 
@@ -66,8 +66,8 @@ https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
 `The Federal Reserve chairman faces a dilemma as the central bank fights persistent inflation: Can he keep investors and President Trump happy?`\
 https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
 
-**Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu**\
-`Gadi Eisenkot, the opposition leader, is speaking to the Knesset. He signed a coalition deal on Wednesday, clearing the way for him to become prime minister.`\
+**Live Updates: Eisenkot Makes His Case to Israel’s Parliament Before Vote on New Government**\
+`Gadi Eisenkot, the opposition leader, told lawmakers he would “change the direction in which the country is racing” before a vote that would clear the way for him to replace Benjamin Netanyahu as prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
 **In Limbo**\
@@ -154,13 +154,13 @@ https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
 `Get inspiration from year-end roundups by Times critics and readers. Then, make your own lists of recommendations and reflections for the end of the year.`\
 https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
 
-**‘The Debut’ Review: A Show Can Save a Life**\
-`Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
-https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
-
 **Tools to Measure the Economy Are Getting an Upgrade**\
 `Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
 https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
+
+**‘The Debut’ Review: A Show Can Save a Life**\
+`Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
+https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
 
 **A Daring New Home for M.I.T.’s Architecture School**\
 `The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.`\

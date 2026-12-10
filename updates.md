@@ -1,3 +1,7 @@
+**Met Gala Dress Code and Co-Chairs Announced for 2027**\
+`Audra McDonald, Jacob Elordi and Margot Robbie are among the celebrities heading up the event in May.`\
+https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html
+
 **Maps: Tracking Tropical Cyclone Kaani**\
 `See the likely path and wind arrival times for Kaani`\
 https://www.nytimes.com/interactive/2026/12/10/weather/kaani-map-path-tracker.html
