@@ -1,3 +1,19 @@
+**‘Absolutely Delicious’ Toasted Coconut Rice Salad**\
+`And more of our most popular new recipes of 2026.`\
+https://www.nytimes.com/2026/12/10/dining/absolutely-delicious-toasted-coconut-rice-salad.html
+
+**AR-15s Are Ideal for Mass Shootings. The Pentagon Knew This Decades Ago.**\
+`A 1962 report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
+https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html
+
+**‘We Can Have Faith’: 175 Years of Times Editorials**\
+`When our successors mark future Times anniversaries and look back to the current era, we hope that they can think of 2026 as a turning point.`\
+https://www.nytimes.com/2026/12/10/opinion/editorial-nyt-175.html
+
+**What Is Post-Traumatic Growth?**\
+`Post-traumatic growth can be a positive byproduct of painful events, experts say.`\
+https://www.nytimes.com/2026/12/10/well/mind/post-traumatic-growth.html
+
 **Met Gala Dress Code and Co-Chairs Announced for 2027**\
 `Audra McDonald, Jacob Elordi and Margot Robbie are among the celebrities heading up the event in May.`\
 https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html
@@ -154,13 +170,13 @@ https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
 `Get inspiration from year-end roundups by Times critics and readers. Then, make your own lists of recommendations and reflections for the end of the year.`\
 https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
 
-**Tools to Measure the Economy Are Getting an Upgrade**\
-`Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
-https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
-
 **‘The Debut’ Review: A Show Can Save a Life**\
 `Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
 https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
+
+**Tools to Measure the Economy Are Getting an Upgrade**\
+`Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
+https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
 
 **A Daring New Home for M.I.T.’s Architecture School**\
 `The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.`\
@@ -169,20 +185,4 @@ https://www.nytimes.com/2026/12/10/arts/design/mit-architecture-school-diller-re
 **Why a Christmas Album Has One Track With No Music**\
 `The musicians who made “Christmas Cards” decided to leave the silence on Track 20 to protect the performer.`\
 https://www.nytimes.com/2026/12/10/nyregion/christmas-album-missing-track.html
-
-**Debate in Massachusetts Town Over a Form to Track Hate Speech Online**\
-`Officials in Concord, Mass., approved a system in which people can report incidents of bias or hate, even ones that break no law. One resident said it was “flatly unconstitutional.”`\
-https://www.nytimes.com/2026/12/10/us/concord-hate-speech-bias-reporting.html
-
-**Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China**\
-`Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.`\
-https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html
-
-**London Remakes Royal Parks for Climate Change**\
-`The idyllic, traditional flower beds found in the royal parks of London are being replaced by desert-hardened plants as the city’s climate becomes warmer.`\
-https://www.nytimes.com/video/world/europe/100000011325488/london-parks-trees-climate-change.html
-
-**Democrats Won Big in Texas. Now Mayors Want Their Power Back.**\
-`As Democrats take the reins of state government, city leaders mostly agree on the need for more local control, but not on how — or whether — they should push for social change.`\
-https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html
 
