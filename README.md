@@ -1,3 +1,11 @@
+**Live Updates: An Update on Inflation’s Path**\
+`The Consumer Price Index for November will measure how shifting energy prices are affecting costs more broadly across the U.S. economy.`\
+https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
+
+**Do High Interest Rates Actually Bring Down Prices?**\
+`The Federal Reserve’s main tool to fight inflation isn’t always as effective as it would like.`\
+https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html
+
 **U.S. Seismologist**\
 `Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.`\
 https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/10/arts/dance/ominium-circus-accessibility-inclu
 **Can Parkinson’s Be Stopped When It First Starts?**\
 `The earliest signs aren’t the ones that define the disease, but odd clues like vivid nightmares. Doctors are now testing whether treating patients at that stage could make a difference.`\
 https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clincial-trial.html
-
-**These Auction Winners Extract Appliances From Luxury Homes Slated for Demolition**\
-`As tariffs drive up the costs of appliances, one couple offers a solution: auctioning off pieces of luxury homes slated for demolition. Just bring your own power tools.`\
-https://www.nytimes.com/2026/12/10/realestate/home-auction-winners.html
-
-**Katya Braithwaite’s Closet Might Scare a Normal Person**\
-`Katya Braithwaite wears clothes in combinations unlike anything you’ve ever seen.`\
-https://www.nytimes.com/2026/12/10/style/katya-braithwaite-gucci-style.html
 
