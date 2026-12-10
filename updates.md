@@ -1,3 +1,7 @@
+**Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
+`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
+https://www.nytimes.com/video/podcasts/100000011333452/rosalia-performs-at-the-times-boom-un-concierto-sorpresa.html
+
 **Colombia’s President Says He Was Targeted in a Drone Attack**\
 `President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.`\
 https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
