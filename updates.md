@@ -1,3 +1,11 @@
+**Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates**\
+`Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.`\
+https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html
+
+**Live Updates: Inflation Edges Down**\
+`The Consumer Price Index for November was up 3.7 percent from a year earlier, a somewhat tamer reading, but underlying inflation continued to rise too fast for comfort.`\
+https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
+
 **U.K. Bans Travel Visas for Eritreans Over Deportation Dispute**\
 `The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.`\
 https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
