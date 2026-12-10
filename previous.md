@@ -1,3 +1,11 @@
+**Turner Prize Goes to Simeon Barclay for Spoken-Word Performance**\
+`Simeon Barclay won the prestigious British art award for a performance that included narrating a journey across England to “nightclubs with names spouting exotic pretension.”`\
+https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barclay.html
+
+**Christina Koch: Here’s Why We Travel Farther Into Space**\
+`Exploring the unknown isn’t just about the scientific breakthroughs — it’s a part of the inherent curiosity that makes us human.`\
+https://www.nytimes.com/2026/12/10/special-series/christina-koch-artemis-moon.html
+
 **Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’**\
 `The Nvidia scandal has exposed the differences between two men widely seen as the leading Republican presidential contenders for 2028.`\
 https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html
@@ -166,19 +174,11 @@ https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.h
 `The coalition partners expected to assume positions in an Eisenkot government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid, Yaakov Asher and Yair Golan.`\
 https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html
 
-**Three Injured After Basement Fire in Former Pfizer Building**\
+**Basement Fire in Former Pfizer Building Injures Three**\
 `The fire also forced the evacuation of construction workers at the site in Midtown, which had structural issues in July.`\
 https://www.nytimes.com/2026/12/10/nyregion/pfizer-midtown-manhattan-fire-injuries.html
 
-**Blake Crouch: Lake of Fire**\
-`In a fictional short story, the best-selling author Blake Crouch conceives of a future where A.I. gives humanity what we crave most: subjugation.`\
-https://www.nytimes.com/2026/12/10/special-series/lake-of-fire.html
-
-**Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.**\
-`In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.`\
-https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html
-
-**Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
+**Live Updates: Israel’s Parliament Is Voting on Eisenkot’s Bid for a New Government**\
 `Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 

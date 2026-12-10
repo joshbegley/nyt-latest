@@ -178,8 +178,8 @@ https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenk
 `The fire also forced the evacuation of construction workers at the site in Midtown, which had structural issues in July.`\
 https://www.nytimes.com/2026/12/10/nyregion/pfizer-midtown-manhattan-fire-injuries.html
 
-**Live Updates: Israel’s Parliament Is Voting on Eisenkot’s Bid for a New Government**\
-`Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
+**Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
+`Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu, Israel’s longtime prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
 **Inflation Eases Slightly**\

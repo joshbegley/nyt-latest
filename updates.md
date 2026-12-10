@@ -1,3 +1,19 @@
+**Turner Prize Goes to Simeon Barclay for Spoken-Word Performance**\
+`Simeon Barclay won the prestigious British art award for a performance that included narrating a journey across England to “nightclubs with names spouting exotic pretension.”`\
+https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barclay.html
+
+**Christina Koch: Here’s Why We Travel Farther Into Space**\
+`Exploring the unknown isn’t just about the scientific breakthroughs — it’s a part of the inherent curiosity that makes us human.`\
+https://www.nytimes.com/2026/12/10/special-series/christina-koch-artemis-moon.html
+
+**Basement Fire in Former Pfizer Building Injures Three**\
+`The fire also forced the evacuation of construction workers at the site in Midtown, which had structural issues in July.`\
+https://www.nytimes.com/2026/12/10/nyregion/pfizer-midtown-manhattan-fire-injuries.html
+
+**Live Updates: Israel’s Parliament Is Voting on Eisenkot’s Bid for a New Government**\
+`Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
 **Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’**\
 `The Nvidia scandal has exposed the differences between two men widely seen as the leading Republican presidential contenders for 2028.`\
 https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html
