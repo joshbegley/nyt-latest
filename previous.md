@@ -1,3 +1,7 @@
+**Two Emerging Timelines in the Nvidia Scandal**\
+`Testimony before Congress by Nvidia’s leaders shows two intersecting timelines: Jensen Huang’s affair with an executive at a company on Nvidia’s no-sell list, and the Trump administration’s dealings with Nvidia. Maggie Haberman, a White House correspondent for The New York Times, walks through the most significant revelations from these timelines.`\
+https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html
+
 **Nobel Peace Prize Laureate Condemns U.S. Sanctions on I.C.C.**\
 `Accepting this year’s award at a ceremony in Oslo, Navi Pillay said U.S. sanctions on the International Criminal Court undermined efforts to punish human rights crimes.`\
 https://www.nytimes.com/video/world/100000011337046/navi-pillay-nobel-prize-icc-sanctions.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/10/opinion/trump-rare-earths-ai.html
 **36 Hours on St. Kitts: Things to Do and See**\
 `With the Caribbean on one side and the Atlantic on the other, this small volcanic island invites visitors to slow down and enjoy its stunning seascapes, friendly locals and fresh seafood.`\
 https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
-
-**What’s on Your ‘Best of 2026’ List?**\
-`Get inspiration from year-end roundups by Times critics and readers. Then, make your own lists of recommendations and reflections for the end of the year.`\
-https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
 

@@ -1,3 +1,7 @@
+**Two Emerging Timelines in the Nvidia Scandal**\
+`Testimony before Congress by Nvidia’s leaders shows two intersecting timelines: Jensen Huang’s affair with an executive at a company on Nvidia’s no-sell list, and the Trump administration’s dealings with Nvidia. Maggie Haberman, a White House correspondent for The New York Times, walks through the most significant revelations from these timelines.`\
+https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html
+
 **Nobel Peace Prize Laureate Condemns U.S. Sanctions on I.C.C.**\
 `Accepting this year’s award at a ceremony in Oslo, Navi Pillay said U.S. sanctions on the International Criminal Court undermined efforts to punish human rights crimes.`\
 https://www.nytimes.com/video/world/100000011337046/navi-pillay-nobel-prize-icc-sanctions.html
