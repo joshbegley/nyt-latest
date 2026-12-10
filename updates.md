@@ -1,3 +1,7 @@
+**Kevin Warsh’s New Challenge at the Fed**\
+`The Federal Reserve chairman faces a dilemma as the central bank fights persistent inflation: Can he keep investors and President Trump happy?`\
+https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
+
 **We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In.**\
 `Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
 https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html
