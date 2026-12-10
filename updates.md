@@ -1,3 +1,7 @@
+**Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.**\
+`The book was a Pulitzer finalist and changed her life. Then she developed a rare neurological disease.`\
+https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html
+
 **How We Report on Trans Teens**\
 `Plus, how we figured out what was missing from the Epstein files.`\
 https://www.nytimes.com/2026/12/10/insider/how-we-report-on-trans-teens.html

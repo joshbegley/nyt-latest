@@ -1,3 +1,7 @@
+**What Teenagers Are Saying About the Role of A.I. in Schools**\
+`Students debate whether the technology is a personalized tutor that prepares them for the future or a shortcut that weakens critical thinking and creativity.`\
+https://www.nytimes.com/2026/12/10/learning/what-teenagers-are-saying-about-the-role-of-ai-in-schools.html
+
 **Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.**\
 `The book was a Pulitzer finalist and changed her life. Then she developed a rare neurological disease.`\
 https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologi
 **Tiger, Phil, Trump and the $7 Billion Saudi Fail**\
 `An autopsy of golf’s year of scandal with the journalist Alan Shipnuck.`\
 https://www.nytimes.com/2026/12/10/podcasts/tiger-woods-phil-mickelson-donald-trump-saudi-liv-golf.html
-
-**More Than 6,000 Newfound Objects Are Cruising Through the Solar System**\
-`The discoveries include an asteroid considered “potentially hazardous” to Earth and an object that could be a comet.`\
-https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html
 
