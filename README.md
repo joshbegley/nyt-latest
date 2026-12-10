@@ -1,3 +1,7 @@
+**ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says**\
+`Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused the F.B.I. of exhibiting “extreme negligence” with its cybersecurity.`\
+https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html
+
 **Netanyahu and His Supporters Vow to Fight On as Eisenkot Closes In**\
 `Supporters of Prime Minister Benjamin Netanyahu gathered outside the Parliament building on Wednesday to protest the upcoming vote to form a new government in Israel.`\
 https://www.nytimes.com/video/world/middleeast/100000011336736/israel-netanyahu-eisenkot-protest.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/us/politics/disabled-students-exam-time-trump
 **Can We Trust Medical Research? Kay Dickersin Resolved to Find Out.**\
 `She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.`\
 https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html
-
-**The Good List: 6 Things to Add Delight to Your Day**\
-`Lost things found, tiny detail work and a love letter to the unpopular.`\
-https://www.nytimes.com/2026/12/09/briefing/the-good-list-sharks-sufjan.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
