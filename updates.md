@@ -1,3 +1,7 @@
+**This file was published in error.**\
+`.`\
+https://www.nytimes.com/video/embedded//100000011333452/nyt-video-dec10.html
+
 **Donate This Holiday Season: Minnesotans Deserve Your Help**\
 `The bottom-up resistance to the federal immigration crackdown in Minnesota set an example for the country and the world.`\
 https://www.nytimes.com/2026/12/10/opinion/charity-holiday-gift-minnesota-mutual-aid.html
