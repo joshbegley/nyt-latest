@@ -1,3 +1,15 @@
+**‘Rose’ Review: Sandra Hüller Is Cloaked, Captivating and Free**\
+`The actress plays a 17th-century woman who passes as a man, in an eloquent, surprising drama that draws from history and speaks to today.`\
+https://www.nytimes.com/2026/12/10/movies/rose-review-sandra-huller.html
+
+**What Is the Best Idea You Ever Had?**\
+`An entrepreneur, an artist, a writer, a choreographer and a scientist each share their greatest ideas.`\
+https://www.nytimes.com/2026/12/10/special-series/big-question-what-is-the-best-idea-you-ever-had.html
+
+**Potpies, Shepherd’s Pies, Cottage Pies**\
+`These casseroles are topped with golden puff pastry and creamy potatoes.`\
+https://www.nytimes.com/2026/12/10/dining/potpies-shepherds-pies-cottage-pies.html
+
 **The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.**\
 `A 1962 report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
 https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html

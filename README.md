@@ -1,3 +1,7 @@
+**A Hard Look at the Supreme Court**\
+`Senator Richard Blumenthal and other readers respond to a column by David French. Also: Fed of the future?`\
+https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html
+
 **‘Rose’ Review: Sandra Hüller Is Cloaked, Captivating and Free**\
 `The actress plays a 17th-century woman who passes as a man, in an eloquent, surprising drama that draws from history and speaks to today.`\
 https://www.nytimes.com/2026/12/10/movies/rose-review-sandra-huller.html
@@ -135,7 +139,7 @@ https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-
 https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html
 
 **U.K. Bans Travel Visas for Eritreans Over Deportation Dispute**\
-`The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.`\
+`The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.`\
 https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
 
 **Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say**\
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/10/crosswords/connections-companion-1279.html
 **NYT Strands Hints for December 11, 2026**\
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
 https://www.nytimes.com/2026/12/10/crosswords/strands-sidekick-1013.html
-
-**Today’s Wordle Hints for December 11, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
-https://www.nytimes.com/2026/12/10/crosswords/wordle-review-2001.html
 
 **Inflation Eases Slightly**\
 `The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\

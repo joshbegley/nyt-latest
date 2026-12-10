@@ -1,3 +1,15 @@
+**‘Rose’ Review: Sandra Hüller Is Cloaked, Captivating and Free**\
+`The actress plays a 17th-century woman who passes as a man, in an eloquent, surprising drama that draws from history and speaks to today.`\
+https://www.nytimes.com/2026/12/10/movies/rose-review-sandra-huller.html
+
+**What Is the Best Idea You Ever Had?**\
+`An entrepreneur, an artist, a writer, a choreographer and a scientist each share their greatest ideas.`\
+https://www.nytimes.com/2026/12/10/special-series/big-question-what-is-the-best-idea-you-ever-had.html
+
+**Potpies, Shepherd’s Pies, Cottage Pies**\
+`These casseroles are topped with golden puff pastry and creamy potatoes.`\
+https://www.nytimes.com/2026/12/10/dining/potpies-shepherds-pies-cottage-pies.html
+
 **Divided Fed Finalizes Looser Capital Rules for Banks**\
 `Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.`\
 https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html
@@ -169,16 +181,4 @@ https://www.nytimes.com/2026/12/10/crosswords/wordle-review-2001.html
 **Inflation Eases Slightly**\
 `The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
 https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
-
-**Inflation Eased in November, but Price Increases Remain Widespread**\
-`The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.`\
-https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html
-
-**Do High Interest Rates Actually Bring Down Prices?**\
-`The Federal Reserve’s main tool to fight inflation isn’t always as effective as it would like.`\
-https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html
-
-**China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says**\
-`Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.`\
-https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html
 
