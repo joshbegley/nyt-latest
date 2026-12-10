@@ -1,3 +1,7 @@
+**Twin Cyclones Are Spinning on Either Side of the Equator**\
+`It’s an unusual dance that only happens once a year or so, meteorologists said. One of them, Tropical Cyclone Kaani, is threatening the Maldives.`\
+https://www.nytimes.com/2026/12/10/weather/twin-cyclones-bertrand-kaani.html
+
 **Trump Is Made an Honorary Special Agent of the F.B.I.**\
 `At the F.B.I. National Academy graduation ceremony, President Trump was made an honorary special agent. Mr. Trump last addressed the academy in 2017, when he attacked the Justice Department for investigating his campaign’s ties to Russia.`\
 https://www.nytimes.com/video/us/100000011337862/trump-fbi-honorary-special-agent.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/10/us/william-zeigler-dead.html
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
-
-**Inflation Eases Slightly**\
-`The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
-https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
 
