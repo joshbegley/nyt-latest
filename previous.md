@@ -1,3 +1,7 @@
+**Putin Boasts About Nuclear Arsenal During News Conference**\
+`President Vladimir V. Putin boasted about Russia’s large nuclear arsenal and its position in the war with Ukraine during his annual marathon news conference in Moscow on Thursday.`\
+https://www.nytimes.com/video/world/europe/100000011337294/putin-news-conference-ukraine-russia-war.html
+
 **Israel’s ‘Evil Government’ Is Gone**\
 `It may have turned a corner by voting out Netanyahu, but things could get ugly.`\
 https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html
@@ -74,9 +78,9 @@ https://www.nytimes.com/2026/12/10/us/gary-orfield-dead.html
 `Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.`\
 https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html
 
-**Read Gadi Eisenkot’s speech to Israel’s Parliament.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/10/world/middleeast/read-gadi-eisenkots-speech-to-israels-parliament.html
+**Read Gadi Eisenkot’s Speech to Israel’s Parliament**\
+`Mr. Eisenkot promised a sharp break from Benjamin Netanyahu’s policies and praised President Trump before he was voted in as prime minister on Thursday.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
 
 **A Hard Look at the Supreme Court**\
 `Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?`\
@@ -177,10 +181,6 @@ https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-
 **‘Free Love’ Author Michelle Tea on Her Favorite Books**\
 `The author of more than a dozen books believes readers aren’t tired of the subject of her latest, “Free Love: Adventures in Marriage and Polyamory.”`\
 https://www.nytimes.com/2026/12/10/books/review/michelle-tea-free-love-polyamory.html
-
-**Canada Will Create Its First Foreign Spy Agency, Carney Says**\
-`The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
-https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

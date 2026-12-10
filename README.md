@@ -1,3 +1,7 @@
+**The Year’s Best Performances**\
+`Our culture critic hands out his own quirky awards for the year in acting.`\
+https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html
+
 **Putin Boasts About Nuclear Arsenal During News Conference**\
 `President Vladimir V. Putin boasted about Russia’s large nuclear arsenal and its position in the war with Ukraine during his annual marathon news conference in Moscow on Thursday.`\
 https://www.nytimes.com/video/world/europe/100000011337294/putin-news-conference-ukraine-russia-war.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/interactive/2026/12/10/weather/kaani-map-path-tracker.ht
 **Read the Ruling From Justice Gregory Carro**\
 `A state judge has ordered Luigi Mangione to face a state trial for the death of Brian Thompson.`\
 https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-document.html
-
-**‘Free Love’ Author Michelle Tea on Her Favorite Books**\
-`The author of more than a dozen books believes readers aren’t tired of the subject of her latest, “Free Love: Adventures in Marriage and Polyamory.”`\
-https://www.nytimes.com/2026/12/10/books/review/michelle-tea-free-love-polyamory.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

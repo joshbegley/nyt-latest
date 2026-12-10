@@ -1,3 +1,11 @@
+**Putin Boasts About Nuclear Arsenal During News Conference**\
+`President Vladimir V. Putin boasted about Russia’s large nuclear arsenal and its position in the war with Ukraine during his annual marathon news conference in Moscow on Thursday.`\
+https://www.nytimes.com/video/world/europe/100000011337294/putin-news-conference-ukraine-russia-war.html
+
+**Read Gadi Eisenkot’s Speech to Israel’s Parliament**\
+`Mr. Eisenkot promised a sharp break from Benjamin Netanyahu’s policies and praised President Trump before he was voted in as prime minister on Thursday.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
+
 **Israel’s ‘Evil Government’ Is Gone**\
 `It may have turned a corner by voting out Netanyahu, but things could get ugly.`\
 https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html
