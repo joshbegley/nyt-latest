@@ -1,3 +1,19 @@
+**‘Absolutely Delicious’ Toasted Coconut Rice Salad**\
+`And more of our most popular new recipes of 2026.`\
+https://www.nytimes.com/2026/12/10/dining/absolutely-delicious-toasted-coconut-rice-salad.html
+
+**AR-15s Are Ideal for Mass Shootings. The Pentagon Knew This Decades Ago.**\
+`A 1962 report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
+https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html
+
+**‘We Can Have Faith’: 175 Years of Times Editorials**\
+`When our successors mark future Times anniversaries and look back to the current era, we hope that they can think of 2026 as a turning point.`\
+https://www.nytimes.com/2026/12/10/opinion/editorial-nyt-175.html
+
+**What Is Post-Traumatic Growth?**\
+`Post-traumatic growth can be a positive byproduct of painful events, experts say.`\
+https://www.nytimes.com/2026/12/10/well/mind/post-traumatic-growth.html
+
 **Met Gala Dress Code and Co-Chairs Announced for 2027**\
 `Audra McDonald, Jacob Elordi and Margot Robbie are among the celebrities heading up the event in May.`\
 https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html
@@ -18,7 +34,7 @@ https://www.nytimes.com/2026/12/10/books/review/michelle-tea-free-love-polyamory
 `The move is part of an plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
 https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
 
-**‘I Don’t Believe Beauty Is Pain.’ A Cultural Critic on Her Beauty Philosophy**\
+**‘I Don’t Believe Beauty Is Pain’: A Cultural Critic on Her Beauty Philosophy**\
 `Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
 https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
 
@@ -66,8 +82,8 @@ https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
 `The Federal Reserve chairman faces a dilemma as the central bank fights persistent inflation: Can he keep investors and President Trump happy?`\
 https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
 
-**Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu**\
-`Gadi Eisenkot, the opposition leader, is speaking to the Knesset. He signed a coalition deal on Wednesday, clearing the way for him to become prime minister.`\
+**Live Updates: Eisenkot Makes His Case to Israel’s Parliament Before Vote on New Government**\
+`Gadi Eisenkot, the opposition leader, told lawmakers he would “change the direction in which the country is racing” before a vote that would clear the way for him to replace Benjamin Netanyahu as prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
 **In Limbo**\
@@ -169,20 +185,4 @@ https://www.nytimes.com/2026/12/10/arts/design/mit-architecture-school-diller-re
 **Why a Christmas Album Has One Track With No Music**\
 `The musicians who made “Christmas Cards” decided to leave the silence on Track 20 to protect the performer.`\
 https://www.nytimes.com/2026/12/10/nyregion/christmas-album-missing-track.html
-
-**Debate in Massachusetts Town Over a Form to Track Hate Speech Online**\
-`Officials in Concord, Mass., approved a system in which people can report incidents of bias or hate, even ones that break no law. One resident said it was “flatly unconstitutional.”`\
-https://www.nytimes.com/2026/12/10/us/concord-hate-speech-bias-reporting.html
-
-**Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China**\
-`Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.`\
-https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html
-
-**London Remakes Royal Parks for Climate Change**\
-`The idyllic, traditional flower beds found in the royal parks of London are being replaced by desert-hardened plants as the city’s climate becomes warmer.`\
-https://www.nytimes.com/video/world/europe/100000011325488/london-parks-trees-climate-change.html
-
-**Democrats Won Big in Texas. Now Mayors Want Their Power Back.**\
-`As Democrats take the reins of state government, city leaders mostly agree on the need for more local control, but not on how — or whether — they should push for social change.`\
-https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html
 

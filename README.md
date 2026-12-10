@@ -1,3 +1,7 @@
+**Rosalía’s Office Hour**\
+`The singer visited our office for a special live performance.`\
+https://www.nytimes.com/2026/12/10/briefing/rosalias-office-hour.html
+
 **‘Absolutely Delicious’ Toasted Coconut Rice Salad**\
 `And more of our most popular new recipes of 2026.`\
 https://www.nytimes.com/2026/12/10/dining/absolutely-delicious-toasted-coconut-rice-salad.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
 **A Daring New Home for M.I.T.’s Architecture School**\
 `The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.`\
 https://www.nytimes.com/2026/12/10/arts/design/mit-architecture-school-diller-renfro.html
-
-**Why a Christmas Album Has One Track With No Music**\
-`The musicians who made “Christmas Cards” decided to leave the silence on Track 20 to protect the performer.`\
-https://www.nytimes.com/2026/12/10/nyregion/christmas-album-missing-track.html
 

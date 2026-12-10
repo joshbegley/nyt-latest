@@ -1,3 +1,27 @@
+**‘Absolutely Delicious’ Toasted Coconut Rice Salad**\
+`And more of our most popular new recipes of 2026.`\
+https://www.nytimes.com/2026/12/10/dining/absolutely-delicious-toasted-coconut-rice-salad.html
+
+**AR-15s Are Ideal for Mass Shootings. The Pentagon Knew This Decades Ago.**\
+`A 1962 report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
+https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html
+
+**‘We Can Have Faith’: 175 Years of Times Editorials**\
+`When our successors mark future Times anniversaries and look back to the current era, we hope that they can think of 2026 as a turning point.`\
+https://www.nytimes.com/2026/12/10/opinion/editorial-nyt-175.html
+
+**What Is Post-Traumatic Growth?**\
+`Post-traumatic growth can be a positive byproduct of painful events, experts say.`\
+https://www.nytimes.com/2026/12/10/well/mind/post-traumatic-growth.html
+
+**‘I Don’t Believe Beauty Is Pain’: A Cultural Critic on Her Beauty Philosophy**\
+`Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
+https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
+
+**Live Updates: Eisenkot Makes His Case to Israel’s Parliament Before Vote on New Government**\
+`Gadi Eisenkot, the opposition leader, told lawmakers he would “change the direction in which the country is racing” before a vote that would clear the way for him to replace Benjamin Netanyahu as prime minister.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
 **Met Gala Dress Code and Co-Chairs Announced for 2027**\
 `Audra McDonald, Jacob Elordi and Margot Robbie are among the celebrities heading up the event in May.`\
 https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html
