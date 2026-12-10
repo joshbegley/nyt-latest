@@ -1,3 +1,7 @@
+**Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds**\
+`Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.`\
+https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html
+
 **A Hard Look at the Supreme Court**\
 `Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?`\
 https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html
@@ -169,10 +173,6 @@ https://www.nytimes.com/2026/12/10/podcasts/the-daily/schumer-aoc-democrats-2028
 **A Top Commander’s Secret Warning on Iran, and How Emissions Surged at Musk’s Data Center**\
 `Plus, the bar that cards anyone under 55.`\
 https://www.nytimes.com/2026/12/10/podcasts/the-headlines/secret-warning-iran-emissions-musk-data-center.html
-
-**NYT Connections Answers for December 11, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
-https://www.nytimes.com/2026/12/10/crosswords/connections-companion-1279.html
 
 **Inflation Eases Slightly**\
 `The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
