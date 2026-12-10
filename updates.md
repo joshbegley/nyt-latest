@@ -1,3 +1,15 @@
+**Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died**\
+`The 1971 hit, which eulogized “the day the music died,” struck a chord with generations of listeners. He was 81.`\
+https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html
+
+**Tell Us Your Smallest, Silliest Resolutions**\
+`This year, try something you won’t hate yourself for later.`\
+https://www.nytimes.com/2026/12/10/opinion/small-manageable-silly-resolutions.html
+
+**Stocks Sink on Inflation Fears and Sign of A.I. Slowdown**\
+`The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.`\
+https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html
+
 **Twin Cyclones Are Spinning on Either Side of the Equator**\
 `It’s an unusual dance that only happens once a year or so, meteorologists said. One of them, Tropical Cyclone Kaani, is threatening the Maldives.`\
 https://www.nytimes.com/2026/12/10/weather/twin-cyclones-bertrand-kaani.html

@@ -1,3 +1,11 @@
+**Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died**\
+`The 1971 hit, which eulogized “the day the music died,” struck a chord with generations of listeners. He was 81.`\
+https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html
+
+**Tell Us Your Smallest, Silliest Resolutions**\
+`This year, try something you won’t hate yourself for later.`\
+https://www.nytimes.com/2026/12/10/opinion/small-manageable-silly-resolutions.html
+
 **Twin Cyclones Are Spinning on Either Side of the Equator**\
 `It’s an unusual dance that only happens once a year or so, meteorologists said. One of them, Tropical Cyclone Kaani, is threatening the Maldives.`\
 https://www.nytimes.com/2026/12/10/weather/twin-cyclones-bertrand-kaani.html
@@ -90,8 +98,8 @@ https://www.nytimes.com/2026/12/10/books/review/new-recommended-books.html
 `Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.`\
 https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html
 
-**U.S. Stocks Slide on Inflation Fears and A.I. Pullback**\
-`The S&P 500 fell more than 2 percent on Thursday, putting it on track for its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.`\
+**Stocks Sink on Inflation Fears and Sign of A.I. Slowdown**\
+`The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.`\
 https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html
 
 **Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another**\
@@ -173,14 +181,6 @@ https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.ht
 **Two Emerging Timelines in the Nvidia Scandal**\
 `Testimony before Congress by Nvidia’s leaders shows two intersecting timelines: Jensen Huang’s affair with an executive at a company on Nvidia’s no-sell list, and the Trump administration’s dealings with Nvidia. Maggie Haberman, a White House correspondent for The New York Times, walks through the most significant revelations from these timelines.`\
 https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html
-
-**Nobel Peace Prize Laureate Condemns U.S. Sanctions on I.C.C.**\
-`Accepting this year’s award at a ceremony in Oslo, Navi Pillay said U.S. sanctions on the International Criminal Court undermined efforts to punish human rights crimes.`\
-https://www.nytimes.com/video/world/100000011337046/navi-pillay-nobel-prize-icc-sanctions.html
-
-**Tommy Zeigler, Who Spent 50 Years on Death Row, Has Died**\
-`Guilty of a quadruple murder, he was on Florida’s death row longer than any of its 200-plus inmates. He was 81.`\
-https://www.nytimes.com/2026/12/10/us/william-zeigler-dead.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

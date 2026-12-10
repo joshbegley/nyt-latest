@@ -1,3 +1,11 @@
+**James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance**\
+`The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar” franchise.`\
+https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html
+
+**F1: For 2026, Mercedes Won It All, but Look Out for Red Bull Next Year**\
+`Kimi Antonelli dominated, but once again Max Verstappen came on strong.`\
+https://www.nytimes.com/2026/12/10/sports/f1-mercedes-antonelli-red-bull.html
+
 **Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died**\
 `The 1971 hit, which eulogized “the day the music died,” struck a chord with generations of listeners. He was 81.`\
 https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html
@@ -173,14 +181,6 @@ https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html
 **Houston Schools Consider Resignation of Superintendent Mike Miles**\
 `Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.`\
 https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html
-
-**Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further**\
-`The deal comes as law firms look to gain scale to better compete for talent amid an escalating arms race for the most sought after lawyers.`\
-https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html
-
-**Two Emerging Timelines in the Nvidia Scandal**\
-`Testimony before Congress by Nvidia’s leaders shows two intersecting timelines: Jensen Huang’s affair with an executive at a company on Nvidia’s no-sell list, and the Trump administration’s dealings with Nvidia. Maggie Haberman, a White House correspondent for The New York Times, walks through the most significant revelations from these timelines.`\
-https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
