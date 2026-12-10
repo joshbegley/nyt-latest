@@ -1,3 +1,7 @@
+**Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers**\
+`The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.`\
+https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html
+
 **College Sports Bill Falters in the House, Likely Sealing Its Fate**\
 `A group of House Republicans joined Democrats in blocking debate on the legislation, forcing leaders to try to find another way forward and likely dooming its chances of enactment this year.`\
 https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/movies/rose-review-sandra-huller.html
 **What Is the Best Idea You Ever Had?**\
 `An entrepreneur, an artist, a writer, a choreographer and a scientist each share their greatest ideas.`\
 https://www.nytimes.com/2026/12/10/special-series/big-question-what-is-the-best-idea-you-ever-had.html
-
-**Potpies, Shepherd’s Pies, Cottage Pies**\
-`These casseroles are topped with golden puff pastry and creamy potatoes.`\
-https://www.nytimes.com/2026/12/10/dining/potpies-shepherds-pies-cottage-pies.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
