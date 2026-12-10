@@ -1,3 +1,11 @@
+**James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance**\
+`The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar” franchise.`\
+https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html
+
+**F1: For 2026, Mercedes Won It All, but Look Out for Red Bull Next Year**\
+`Kimi Antonelli dominated, but once again Max Verstappen came on strong.`\
+https://www.nytimes.com/2026/12/10/sports/f1-mercedes-antonelli-red-bull.html
+
 **Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died**\
 `The 1971 hit, which eulogized “the day the music died,” struck a chord with generations of listeners. He was 81.`\
 https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html
