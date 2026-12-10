@@ -1,3 +1,7 @@
+**Houston Schools Consider Resignation of Superintendent Mike Miles**\
+`Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.`\
+https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html
+
 **Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further**\
 `The deal comes as law firms look to gain scale to better compete for talent amid an escalating arms race for the most sought after lawyers.`\
 https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html
@@ -66,7 +70,7 @@ https://www.nytimes.com/2026/12/10/nyregion/pfizer-midtown-manhattan-fire-injuri
 `In a fictional short story, the best-selling author Blake Crouch conceives of a future where A.I. gives humanity what we crave most: subjugation.`\
 https://www.nytimes.com/2026/12/10/special-series/lake-of-fire.html
 
-**Nobel Peace Laureate Condemns U.S. Sanctions on International Court**\
+**Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.**\
 `In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.`\
 https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html
 
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence
 **Corrections: Dec. 10, 2026**\
 `Corrections that appeared in print on Thursday, Dec. 10, 2026.`\
 https://www.nytimes.com/2026/12/10/pageoneplus/corrections-dec-10-2026.html
-
-**Trump and the Art of a Deal That Makes No Sense**\
-`Do not make the “mistake of thinking that this is a negotiation,” one administration official said.`\
-https://www.nytimes.com/2026/12/10/opinion/trump-rare-earths-ai.html
 

@@ -1,3 +1,7 @@
+**Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
+`Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
 **Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further**\
 `The deal comes as law firms look to gain scale to better compete for talent amid an escalating arms race for the most sought after lawyers.`\
 https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html
