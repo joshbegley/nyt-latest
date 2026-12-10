@@ -1,3 +1,19 @@
+**Israel’s ‘Evil Government’ Is Gone**\
+`It may have turned a corner by voting out Netanyahu, but things could get ugly.`\
+https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html
+
+**Looking Good, Feeling Great**\
+`A new newsletter about “beauty.”`\
+https://www.nytimes.com/2026/12/10/style/the-beholder-welcome.html
+
+**Read Gadi Eisenkot’s speech to Israel’s Parliament.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/10/world/middleeast/read-gadi-eisenkots-speech-to-israels-parliament.html
+
+**Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
+`Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
 **Ex-UFC Fighters Darrick Minner, Isaac Dulgarian Rigged Matches, Prosecutors Say**\
 `Two fighters, Darrick Minner and Isaac Dulgarian, made deals with gamblers to lose their bouts in exchange for bribes, according to court records.`\
 https://www.nytimes.com/2026/12/10/nyregion/ufc-fight-fixing-darrick-minner-isaac-dulgarian.html
