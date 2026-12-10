@@ -1,3 +1,11 @@
+**Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison**\
+`Dana Williamson, a Democratic political strategist, has been influential in shaping state policy.`\
+https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html
+
+**What Earth Scientists Are Talking About This Week**\
+`Thousands of researchers convened in San Francisco to ponder all things Earth and climate and space.`\
+https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html
+
 **What Earth Scientists Are Talking About This Week**\
 `Thousands of scientists convened in San Francisco to ponder all things Earth and climate and space.`\
 https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html

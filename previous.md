@@ -1,5 +1,9 @@
+**Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison**\
+`Dana Williamson, a Democratic political strategist, has been influential in shaping state policy.`\
+https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html
+
 **What Earth Scientists Are Talking About This Week**\
-`Thousands of scientists convened in San Francisco to ponder all things Earth and climate and space.`\
+`Thousands of researchers convened in San Francisco to ponder all things Earth and climate and space.`\
 https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html
 
 **State Unemployment Benefits Systems Hit in Cyberattack**\
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/10/arts/music/popcast-rosalia-performance.html
 **Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
 `The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
 https://www.nytimes.com/video/podcasts/100000011337113/rosalia-performs-at-the-times-boom-un-concierto-sorpresa.html
-
-**Europe’s Richest Person Hails From Fast Fashion**\
-`The founder of Zara surpassed luxury titan Bernard Arnault on a list of billionaires. It’s a sign of the times.`\
-https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html
 
 **Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
 `Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
