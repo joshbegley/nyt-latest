@@ -1,3 +1,7 @@
+**Mamdani and City Council Reach Deal on Bill to Regulate Amazon**\
+`The bill to improve conditions for Amazon delivery workers is a compromise between Mayor Zohran Mamdani and Julie Menin, the Council speaker, who had concerns about job losses.`\
+https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html
+
 **Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime**\
 `“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.`\
 https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
 **House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive**\
 `The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.`\
 https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
-
-**Trump Halts Funding for California Coastal Commission, Escalating a Feud**\
-`The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias. Gov. Gavin Newsom criticized the move, saying the state “will not back down.”`\
-https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
