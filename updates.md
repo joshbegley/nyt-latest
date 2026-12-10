@@ -1,3 +1,7 @@
+**Mamdani and City Council Reach Deal on Bill to Regulate Amazon**\
+`The bill to improve conditions for Amazon delivery workers is a compromise between Mayor Zohran Mamdani and Julie Menin, the Council speaker, who had concerns about job losses.`\
+https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html
+
 **Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime**\
 `“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.`\
 https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html
