@@ -16,7 +16,7 @@ https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html
 
 **Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls**\
 `The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.`\
-https://www.nytimes.com/2026/12/10/us/politics/judge-orders-afghan-migrants-release-as-us-push-for-deportation-stalls.html
+https://www.nytimes.com/2026/12/10/us/politics/trump-deportations-sardar-akbari-release.html
 
 **Nvidia’s Stock Erases Gains Since Jensen Huang’s Return**\
 `The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.`\

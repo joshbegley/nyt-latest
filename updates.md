@@ -1,3 +1,7 @@
+**House Passes Measure to Limit Trump’s Power to Continue War With Iran**\
+`It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.`\
+https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html
+
 **Many American Jews See New Israeli Government as ‘Important Turning Point’**\
 `Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.`\
 https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html
