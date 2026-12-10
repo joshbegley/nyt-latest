@@ -1,3 +1,7 @@
+**Divided Fed Finalizes Looser Capital Rules for Banks**\
+`Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.`\
+https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html
+
 **What Teenagers Are Saying About the Role of A.I. in Schools**\
 `Students debate whether the technology is a personalized tutor that prepares them for the future or a shortcut that weakens critical thinking and creativity.`\
 https://www.nytimes.com/2026/12/10/learning/what-teenagers-are-saying-about-the-role-of-ai-in-schools.html
@@ -70,7 +74,7 @@ https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html
 `See the likely path and wind arrival times for Kaani`\
 https://www.nytimes.com/interactive/2026/12/10/weather/kaani-map-path-tracker.html
 
-**A state trial does not appear to violate Luigi Mangione’s protection against double jeopardy.**\
+**Read the Ruling From Justice Gregory Carro**\
 `A state judge has ordered Luigi Mangione to face a state trial for the death of Brian Thompson.`\
 https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-document.html
 
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-pr
 **China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says**\
 `Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.`\
 https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html
-
-**Tiger, Phil, Trump and the $7 Billion Saudi Fail**\
-`An autopsy of golf’s year of scandal with the journalist Alan Shipnuck.`\
-https://www.nytimes.com/2026/12/10/podcasts/tiger-woods-phil-mickelson-donald-trump-saudi-liv-golf.html
 

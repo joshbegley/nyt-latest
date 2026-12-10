@@ -1,3 +1,7 @@
+**What Teenagers Are Saying About the Role of A.I. in Schools**\
+`Students debate whether the technology is a personalized tutor that prepares them for the future or a shortcut that weakens critical thinking and creativity.`\
+https://www.nytimes.com/2026/12/10/learning/what-teenagers-are-saying-about-the-role-of-ai-in-schools.html
+
 **Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.**\
 `The book was a Pulitzer finalist and changed her life. Then she developed a rare neurological disease.`\
 https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html
