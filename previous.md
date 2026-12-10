@@ -1,3 +1,15 @@
+**Yung Lean’s Early Viral Fame Nearly Killed Him. Now, He’s Thriving.**\
+`Watch the full conversation with Yung lean. Originally published November 6, 2025.`\
+https://www.nytimes.com/video/podcasts/100000011337519/yung-leans-early-viral-fame-nearly-killed-him-now-hes-thriving.html
+
+**Bad Bunny Talks Coming Back Home on His ‘Most Puerto Rican’ Album Yet**\
+`Watch the full conversation with Bad Bunny. Originally published January 5, 2025.`\
+https://www.nytimes.com/video/podcasts/100000011337505/bad-bunny-talks-coming-back-home-on-his-most-puerto-rican-album-yet.html
+
+**Gary Orfield Has Died. He Was a Relentless Advocate for School Integration.**\
+`His research factored into Supreme Court cases and shaped desegregation strategies in many major cities. He was 85.`\
+https://www.nytimes.com/2026/12/10/us/gary-orfield-dead.html
+
 **Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds**\
 `Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.`\
 https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html
@@ -157,22 +169,6 @@ https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-t
 **Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
 `Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
-
-**In Limbo**\
-`We look at the status of health care for transgender teens.`\
-https://www.nytimes.com/2026/12/10/briefing/transgender-teens.html
-
-**​In a First, South Korea’s Supreme Court Chief Justice Is Impeached**\
-`​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.`\
-https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html
-
-**From Schumer to A.O.C.: The Democrats’ Generational Shift**\
-`The New York congresswoman Alexandria Ocasio-Cortez declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement.`\
-https://www.nytimes.com/2026/12/10/podcasts/the-daily/schumer-aoc-democrats-2028-election.html
-
-**A Top Commander’s Secret Warning on Iran, and How Emissions Surged at Musk’s Data Center**\
-`Plus, the bar that cards anyone under 55.`\
-https://www.nytimes.com/2026/12/10/podcasts/the-headlines/secret-warning-iran-emissions-musk-data-center.html
 
 **Inflation Eases Slightly**\
 `The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\

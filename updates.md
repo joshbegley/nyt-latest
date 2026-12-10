@@ -1,3 +1,15 @@
+**Yung Lean’s Early Viral Fame Nearly Killed Him. Now, He’s Thriving.**\
+`Watch the full conversation with Yung lean. Originally published November 6, 2025.`\
+https://www.nytimes.com/video/podcasts/100000011337519/yung-leans-early-viral-fame-nearly-killed-him-now-hes-thriving.html
+
+**Bad Bunny Talks Coming Back Home on His ‘Most Puerto Rican’ Album Yet**\
+`Watch the full conversation with Bad Bunny. Originally published January 5, 2025.`\
+https://www.nytimes.com/video/podcasts/100000011337505/bad-bunny-talks-coming-back-home-on-his-most-puerto-rican-album-yet.html
+
+**Gary Orfield Has Died. He Was a Relentless Advocate for School Integration.**\
+`His research factored into Supreme Court cases and shaped desegregation strategies in many major cities. He was 85.`\
+https://www.nytimes.com/2026/12/10/us/gary-orfield-dead.html
+
 **Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds**\
 `Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.`\
 https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html

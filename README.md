@@ -1,3 +1,7 @@
+**Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another**\
+`In remarks to F.B.I. agents, President Trump received an honorary badge, said violent criminals are born that way and brushed off the results of the midterm elections.`\
+https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html
+
 **Yung Lean’s Early Viral Fame Nearly Killed Him. Now, He’s Thriving.**\
 `Watch the full conversation with Yung lean. Originally published November 6, 2025.`\
 https://www.nytimes.com/video/podcasts/100000011337519/yung-leans-early-viral-fame-nearly-killed-him-now-hes-thriving.html
