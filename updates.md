@@ -1,3 +1,11 @@
+**Hunt for an Escaped Tiger Transfixes India**\
+`Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.`\
+https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html
+
+**Inflation Eased in November, but Price Increases Remain Widespread**\
+`The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.`\
+https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html
+
 **Houston Schools Consider Resignation of Superintendent Mike Miles**\
 `Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.`\
 https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html

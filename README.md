@@ -1,3 +1,11 @@
+**Second Thoughts on Third-Country Deportations at the Supreme Court?**\
+`Some conservative justices seemed troubled by parts of a program they had let stand for 18 months.`\
+https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html
+
+**Lawmaker From Netanyahu’s Party Calls on Him to Resign**\
+`Hours before a new Israeli government took office, Nir Barkat, a Likud lawmaker, urged Mr. Netanyahu to resign so their party could join a unity government.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html
+
 **Hunt for an Escaped Tiger Transfixes India**\
 `Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.`\
 https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html
@@ -142,7 +150,7 @@ https://www.nytimes.com/2026/12/10/crosswords/strands-sidekick-1013.html
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
 https://www.nytimes.com/2026/12/10/crosswords/wordle-review-2001.html
 
-**Live Updates: Inflation Eases Slightly**\
+**Inflation Eases Slightly**\
 `The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
 https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
 
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/10/opinion/aoc-schumer-afd-germany.html
 **Block-Printed Dog Beds With Blankets and Pillows to Match**\
 `Plus: botanical lights, a jeweler’s shop in Mexico City and more from T Magazine.`\
 https://www.nytimes.com/2026/12/10/t-magazine/block-printed-dog-beds-with-blankets-and-pillows-to-match.html
-
-**Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing**\
-`The embattled Nvidia chief executive will appear before lawmakers for the third time in two weeks. He is expected to discuss classified matters behind closed doors.`\
-https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html
-
-**Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout**\
-`Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to an A.I.-related downturn on workers and communities.`\
-https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html
 
