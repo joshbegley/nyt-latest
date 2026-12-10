@@ -1,3 +1,15 @@
+**Live Updates: An Update on Inflation’s Path**\
+`The Consumer Price Index for November will measure how shifting energy prices are affecting costs more broadly across the U.S. economy.`\
+https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
+
+**Do High Interest Rates Actually Bring Down Prices?**\
+`The Federal Reserve’s main tool to fight inflation isn’t always as effective as it would like.`\
+https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html
+
+**Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing**\
+`The embattled Nvidia chief executive will appear before lawmakers for the third time in two weeks. He is expected to discuss classified matters behind closed doors.`\
+https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html
+
 **U.S. Seismologist**\
 `Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.`\
 https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html
