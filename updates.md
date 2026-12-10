@@ -1,3 +1,7 @@
+**Canada Will Launch Its First Foreign Spy Agency, Carney Says**\
+`The move is part of an plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
+https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
+
 **‘I Don’t Believe Beauty Is Pain.’ A Cultural Critic on Her Beauty Philosophy**\
 `Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
 https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
