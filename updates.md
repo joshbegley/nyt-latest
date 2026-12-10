@@ -1,4 +1,12 @@
 **A Hard Look at the Supreme Court**\
+`Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?`\
+https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html
+
+**The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.**\
+`A Pentagon report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
+https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html
+
+**A Hard Look at the Supreme Court**\
 `Senator Richard Blumenthal and other readers respond to a column by David French. Also: Fed of the future?`\
 https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html
 
