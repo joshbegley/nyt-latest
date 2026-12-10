@@ -1,3 +1,7 @@
+**Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says**\
+`The federal government’s Office of Special Counsel found that Howard Lutnick, Scott Bessent and Kristi Noem violated the Hatch Act. The White House defended cabinet secretaries’ actions as nothing out of the ordinary.`\
+https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html
+
 **Trump Halts Funding for California Coastal Commission, Escalating a Feud**\
 `The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias. Gov. Gavin Newsom criticized the move, saying the state “will not back down.”`\
 https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html

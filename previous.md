@@ -51,7 +51,7 @@ https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html
 https://www.nytimes.com/video/us/politics/100000011335082/supreme-court-deportations-3rd-country.html
 
 **Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says**\
-`The federal government’s Office of Special Counsel found that Howard Lutnick, Scott Bessent and Kristi Noem violated the Hatch Act.`\
+`The federal government’s Office of Special Counsel found that Howard Lutnick, Scott Bessent and Kristi Noem violated the Hatch Act. The White House defended cabinet secretaries’ actions as nothing out of the ordinary.`\
 https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html
 
 **An Explosion Rocked Its Launchpad. Blue Origin Still Expects a Busy Year Ahead.**\
