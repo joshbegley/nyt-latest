@@ -182,7 +182,3 @@ https://www.nytimes.com/2026/12/10/opinion/jensen-huang-kennedy-trump.html
 `Decisions, decisions.`\
 https://www.nytimes.com/2026/12/10/opinion/aoc-schumer-afd-germany.html
 
-**Block-Printed Dog Beds With Blankets and Pillows to Match**\
-`Plus: botanical lights, a jeweler’s shop in Mexico City and more from T Magazine.`\
-https://www.nytimes.com/2026/12/10/t-magazine/block-printed-dog-beds-with-blankets-and-pillows-to-match.html
-

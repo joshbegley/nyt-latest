@@ -1,3 +1,15 @@
+**Second Thoughts on Third-Country Deportations at the Supreme Court?**\
+`Some conservative justices seemed troubled by parts of a program they had let stand for 18 months.`\
+https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html
+
+**Lawmaker From Netanyahu’s Party Calls on Him to Resign**\
+`Hours before a new Israeli government took office, Nir Barkat, a Likud lawmaker, urged Mr. Netanyahu to resign so their party could join a unity government.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html
+
+**Inflation Eases Slightly**\
+`The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
+https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
+
 **Hunt for an Escaped Tiger Transfixes India**\
 `Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.`\
 https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html
