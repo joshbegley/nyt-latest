@@ -1,3 +1,7 @@
+**In Limbo**\
+`We look at the status of health care for transgender teens.`\
+https://www.nytimes.com/2026/12/10/briefing/transgender-teens.html
+
 **​In a First, South Korea’s Supreme Court Chief Justice Is Impeached**\
 `​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.`\
 https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/10/business/doordash-instacart-delivery-workers-
 **Saudi Arabian Sands Yield Ancient Chemical-Coated Weapons**\
 `Stone tips dated to 125,000 years ago seem to have been dipped in poison, pushing back the earliest known use of such tools by millenniums.`\
 https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.html
-
-**Can Extremely Online 20-Something Horror Influencers Save Hollywood?**\
-`The success of “Backrooms” and “Obsession” has Hollywood scouring the web for the next low-budget horror hit made for, and by, Gen Z.`\
-https://www.nytimes.com/2026/12/10/magazine/horror-movies-youtube-reddit-directors.html
 
