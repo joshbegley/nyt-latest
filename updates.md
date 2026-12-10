@@ -1,3 +1,7 @@
+**Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds**\
+`Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.`\
+https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html
+
 **A Hard Look at the Supreme Court**\
 `Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?`\
 https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html
