@@ -1,3 +1,7 @@
+**Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further**\
+`The deal comes as law firms look to gain scale to better compete for talent amid an escalating arms race for the most sought after lawyers.`\
+https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html
+
 **Two Emerging Timelines in the Nvidia Scandal**\
 `Testimony before Congress by Nvidia’s leaders shows two intersecting timelines: Jensen Huang’s affair with an executive at a company on Nvidia’s no-sell list, and the Trump administration’s dealings with Nvidia. Maggie Haberman, a White House correspondent for The New York Times, walks through the most significant revelations from these timelines.`\
 https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/10/pageoneplus/corrections-dec-10-2026.html
 **Trump and the Art of a Deal That Makes No Sense**\
 `Do not make the “mistake of thinking that this is a negotiation,” one administration official said.`\
 https://www.nytimes.com/2026/12/10/opinion/trump-rare-earths-ai.html
-
-**36 Hours on St. Kitts: Things to Do and See**\
-`With the Caribbean on one side and the Atlantic on the other, this small volcanic island invites visitors to slow down and enjoy its stunning seascapes, friendly locals and fresh seafood.`\
-https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
 

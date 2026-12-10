@@ -102,8 +102,8 @@ https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
 `The Federal Reserve chairman faces a dilemma as the central bank fights persistent inflation: Can he keep investors and President Trump happy?`\
 https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
 
-**Israel Live Updates: Netanyahu Attacks Eisenkot’s Coalition Before Vote on New Government**\
-`Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister.`\
+**Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
+`Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
 **In Limbo**\

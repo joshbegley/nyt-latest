@@ -1,3 +1,7 @@
+**Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further**\
+`The deal comes as law firms look to gain scale to better compete for talent amid an escalating arms race for the most sought after lawyers.`\
+https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html
+
 **Two Emerging Timelines in the Nvidia Scandal**\
 `Testimony before Congress by Nvidia’s leaders shows two intersecting timelines: Jensen Huang’s affair with an executive at a company on Nvidia’s no-sell list, and the Trump administration’s dealings with Nvidia. Maggie Haberman, a White House correspondent for The New York Times, walks through the most significant revelations from these timelines.`\
 https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html
