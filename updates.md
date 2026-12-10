@@ -1,3 +1,7 @@
+**How We Report on Trans Teens**\
+`Plus, how we figured out what was missing from the Epstein files.`\
+https://www.nytimes.com/2026/12/10/insider/how-we-report-on-trans-teens.html
+
 **Second Thoughts on Third-Country Deportations at the Supreme Court?**\
 `Some conservative justices seemed troubled by parts of a program they had let stand for 18 months.`\
 https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html
