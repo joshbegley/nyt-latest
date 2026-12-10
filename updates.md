@@ -1,3 +1,15 @@
+**Eric Adams Fined $25,000 for Using His Aide to Manage His Brownstone**\
+`The employee collected rent, cleaned and arranged rat-fighting efforts at Mr. Adams’s building in Bedford-Stuyvesant as she received substantial raises and promotions.`\
+https://www.nytimes.com/2026/12/10/nyregion/eric-adams-fined-aide-conflict-interest.html
+
+**Rosalía Kicks Off ‘Popcast: Encore’**\
+`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
+https://www.nytimes.com/video/podcasts/100000011338349/rosalia-kicks-off-popcast-encore.html
+
+**Rosalía at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
+`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
+https://www.nytimes.com/video/podcasts/100000011338043/rosalia-at-the-times-boom-un-concierto-sorpresa.html
+
 **James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance**\
 `The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar” franchise.`\
 https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html
