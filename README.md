@@ -1,3 +1,7 @@
+**Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.**\
+`Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session.`\
+https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html
+
 **Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports**\
 `Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.`\
 https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html
 **The Best Hotels for Solo Travelers**\
 `Solo travel is on the rise — especially at this time of year — and resorts and retreats are responding in kind.`\
 https://www.nytimes.com/2026/12/09/t-magazine/solo-travel-ideas-holiday-season-hotels.html
-
-**52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding**\
-`Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.`\
-https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
