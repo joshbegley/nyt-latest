@@ -2,7 +2,7 @@
 `For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.`\
 https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html
 
-**Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
+**Rosalía Performs ‘Lux’ on ‘Popcast: Encore’ at The New York Times**\
 `Popcast welcomed the Spanish superstar to reimagine her Grammy-nominated album “Lux” — in the heart of our office.`\
 https://www.nytimes.com/2026/12/10/arts/music/popcast-rosalia-performance.html
 
