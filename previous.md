@@ -1,3 +1,7 @@
+**Arkansas Used Faulty Data to Flag Lawyers in Bar Exam Scandal, Group Says**\
+`Dozens of people are poised to lose their law licenses after the state began investigating bar exam tampering. A group that helps oversee the test is disputing the findings.`\
+https://www.nytimes.com/2026/12/09/us/arkansas-bar-exam-lawyers.html
+
 **House Passes Bill Limiting Stock Trades Across the Government**\
 `The measure, which would apply to Congress, the president and the Supreme Court justices, has drawn broad support amid a public rebuke of corruption.`\
 https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.h
 **Princess Diana’s ‘Revenge Dress’ Sells for a Record Amount**\
 `Princess Diana’s famous “revenge dress” has sold for $5.8 million for a total of $7.2 million, including the buyer’s premium, at an auction in New York. Vanessa Friedman, our chief fashion critic, explains the dress’s impact.`\
 https://www.nytimes.com/video/style/100000011326021/princess-dianas-revenge-dress-sells-for-a-record-amount.html
-
-**November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates**\
-`Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.`\
-https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\

@@ -1,3 +1,7 @@
+**Arkansas Used Faulty Data to Flag Lawyers in Bar Exam Scandal, Group Says**\
+`Dozens of people are poised to lose their law licenses after the state began investigating bar exam tampering. A group that helps oversee the test is disputing the findings.`\
+https://www.nytimes.com/2026/12/09/us/arkansas-bar-exam-lawyers.html
+
 **House Passes Bill Limiting Stock Trades Across the Government**\
 `The measure, which would apply to Congress, the president and the Supreme Court justices, has drawn broad support amid a public rebuke of corruption.`\
 https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html
