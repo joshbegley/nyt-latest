@@ -1,3 +1,7 @@
+**Tommy Zeigler, Who Spent 50 Years on Death Row, Has Died**\
+`Guilty of a quadruple murder, he was on Florida’s death row longer than any of its 200-plus inmates. He was 81.`\
+https://www.nytimes.com/2026/12/10/us/william-zeigler-dead.html
+
 **Rosalía’s Office Hour**\
 `The singer visited our office for a special live performance.`\
 https://www.nytimes.com/2026/12/10/briefing/rosalias-office-hour.html
@@ -122,6 +126,10 @@ https://www.nytimes.com/2026/12/10/crosswords/wordle-review-2001.html
 `The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
 https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
 
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html
+
 **Do High Interest Rates Actually Bring Down Prices?**\
 `The Federal Reserve’s main tool to fight inflation isn’t always as effective as it would like.`\
 https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
 **‘The Debut’ Review: A Show Can Save a Life**\
 `Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
 https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
-
-**Tools to Measure the Economy Are Getting an Upgrade**\
-`Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
-https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
-
-**A Daring New Home for M.I.T.’s Architecture School**\
-`The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.`\
-https://www.nytimes.com/2026/12/10/arts/design/mit-architecture-school-diller-renfro.html
 
