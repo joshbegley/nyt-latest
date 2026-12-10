@@ -1,3 +1,7 @@
+**Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime**\
+`“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.`\
+https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html
+
 **Quiz: Guess the Works of Art That Made Times Critics Howl**\
 `Try to name the books, movies, albums, plays and more that provoked these reactions.`\
 https://www.nytimes.com/interactive/2026/12/09/arts/culture-quiz-times-critics.html
