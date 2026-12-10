@@ -1,3 +1,7 @@
+**ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says**\
+`Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused the F.B.I. of exhibiting “extreme negligence” with its cybersecurity.`\
+https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html
+
 **Netanyahu and His Supporters Vow to Fight On as Eisenkot Closes In**\
 `Supporters of Prime Minister Benjamin Netanyahu gathered outside the Parliament building on Wednesday to protest the upcoming vote to form a new government in Israel.`\
 https://www.nytimes.com/video/world/middleeast/100000011336736/israel-netanyahu-eisenkot-protest.html
