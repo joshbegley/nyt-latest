@@ -1,3 +1,7 @@
+**Colombia’s President Says He Was Targeted in Fatal Drone Attack**\
+`President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter.`\
+https://www.nytimes.com/video/world/americas/100000011336552/colombia-president-drone.html
+
 **Liang Jiecai’s Killing Puts a Spotlight on New York’s Juvenile Justice Laws**\
 `The 13-year-old and the 15-year-old charged in the assault on Mr. Liang will be tried in family court under New York State law.`\
 https://www.nytimes.com/2026/12/10/nyregion/subway-attack-liang-jiecai-family-court.html
