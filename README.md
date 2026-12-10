@@ -1,3 +1,7 @@
+**How We Report on Trans Teens**\
+`Plus, how we figured out what was missing from the Epstein files.`\
+https://www.nytimes.com/2026/12/10/insider/how-we-report-on-trans-teens.html
+
 **Second Thoughts on Third-Country Deportations at the Supreme Court?**\
 `Some conservative justices seemed troubled by parts of a program they had let stand for 18 months.`\
 https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.htm
 **No Matter What Trump Says, Jensen Huang Is Not Indispensable**\
 `The day the tech lord fell.`\
 https://www.nytimes.com/2026/12/10/opinion/jensen-huang-kennedy-trump.html
-
-**A.O.C. Makes Her Move**\
-`Decisions, decisions.`\
-https://www.nytimes.com/2026/12/10/opinion/aoc-schumer-afd-germany.html
 
