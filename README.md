@@ -1,5 +1,5 @@
 **A Hard Look at the Supreme Court**\
-`Senator Richard Blumenthal and other readers respond to a column by David French. Also: Fed of the future?`\
+`Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?`\
 https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html
 
 **‘Rose’ Review: Sandra Hüller Is Cloaked, Captivating and Free**\
@@ -71,7 +71,7 @@ https://www.nytimes.com/2026/12/10/briefing/rosalias-office-hour.html
 https://www.nytimes.com/2026/12/10/dining/absolutely-delicious-toasted-coconut-rice-salad.html
 
 **The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.**\
-`A 1962 report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
+`A Pentagon report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
 https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html
 
 **What Our Editorials Got Right and Wrong Over 175 Years**\
@@ -173,10 +173,6 @@ https://www.nytimes.com/2026/12/10/podcasts/the-headlines/secret-warning-iran-em
 **NYT Connections Answers for December 11, 2026**\
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
 https://www.nytimes.com/2026/12/10/crosswords/connections-companion-1279.html
-
-**NYT Strands Hints for December 11, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 11, 2026.`\
-https://www.nytimes.com/2026/12/10/crosswords/strands-sidekick-1013.html
 
 **Inflation Eases Slightly**\
 `The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\

@@ -1,3 +1,11 @@
+**A Hard Look at the Supreme Court**\
+`Senator Richard Blumenthal and other readers respond to a column by David French. Also: Fed of the future?`\
+https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html
+
+**U.K. Bans Travel Visas for Eritreans Over Deportation Dispute**\
+`The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.`\
+https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html
+
 **‘Rose’ Review: Sandra Hüller Is Cloaked, Captivating and Free**\
 `The actress plays a 17th-century woman who passes as a man, in an eloquent, surprising drama that draws from history and speaks to today.`\
 https://www.nytimes.com/2026/12/10/movies/rose-review-sandra-huller.html
