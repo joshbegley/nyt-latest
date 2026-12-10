@@ -1,3 +1,11 @@
+**Senators Vent Frustration With the Iran War and Those Running It**\
+`The criticism from Republicans and Democrats at a routine confirmation hearing revealed a growing desire to demand accountability from the Pentagon.`\
+https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html
+
+**State Unemployment Benefits Systems Are Hit in Cyberattack**\
+`Some states experienced outages into Thursday, as the federal government opened an investigation.`\
+https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html
+
 **Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison**\
 `Dana Williamson, a Democratic political strategist, has been influential in shaping state policy.`\
 https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html

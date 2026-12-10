@@ -1,3 +1,7 @@
+**Senators Vent Frustration With the Iran War and Those Running It**\
+`The criticism from Republicans and Democrats at a routine confirmation hearing revealed a growing desire to demand accountability from the Pentagon.`\
+https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html
+
 **Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison**\
 `Dana Williamson, a Democratic political strategist, has been influential in shaping state policy.`\
 https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-senten
 `Thousands of researchers convened in San Francisco to ponder all things Earth and climate and space.`\
 https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html
 
-**State Unemployment Benefits Systems Hit in Cyberattack**\
+**State Unemployment Benefits Systems Are Hit in Cyberattack**\
 `Some states experienced outages into Thursday, as the federal government opened an investigation.`\
 https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html
 
@@ -169,14 +173,6 @@ https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-internat
 **Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101**\
 `For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.`\
 https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html
-
-**Rosalía Performs ‘Lux’ on ‘Popcast: Encore’ at The New York Times**\
-`Popcast welcomed the Spanish superstar to reimagine her Grammy-nominated album “Lux” — in the heart of our office.`\
-https://www.nytimes.com/2026/12/10/arts/music/popcast-rosalia-performance.html
-
-**Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
-`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
-https://www.nytimes.com/video/podcasts/100000011337113/rosalia-performs-at-the-times-boom-un-concierto-sorpresa.html
 
 **Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government**\
 `Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.`\
