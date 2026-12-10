@@ -1,3 +1,7 @@
+**Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant**\
+`Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.`\
+https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html
+
 **Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.**\
 `Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session.`\
 https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html
