@@ -1,3 +1,11 @@
+**Maps: Tracking Tropical Cyclone Kaani**\
+`See the likely path and wind arrival times for Kaani`\
+https://www.nytimes.com/interactive/2026/12/10/weather/kaani-map-path-tracker.html
+
+**Canada Will Create Its First Foreign Spy Agency, Carney Says**\
+`The move is part of an plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
+https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
+
 **A state trial does not appear to violate Luigi Mangione’s protection against double jeopardy.**\
 `A state judge has ordered Luigi Mangione to face a state trial for the death of Brian Thompson.`\
 https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-document.html

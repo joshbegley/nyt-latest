@@ -1,3 +1,7 @@
+**Maps: Tracking Tropical Cyclone Kaani**\
+`See the likely path and wind arrival times for Kaani`\
+https://www.nytimes.com/interactive/2026/12/10/weather/kaani-map-path-tracker.html
+
 **A state trial does not appear to violate Luigi Mangione’s protection against double jeopardy.**\
 `A state judge has ordered Luigi Mangione to face a state trial for the death of Brian Thompson.`\
 https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-document.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-
 `The author of more than a dozen books believes readers aren’t tired of the subject of her latest, “Free Love: Adventures in Marriage and Polyamory.”`\
 https://www.nytimes.com/2026/12/10/books/review/michelle-tea-free-love-polyamory.html
 
-**Canada Will Launch Its First Foreign Spy Agency, Carney Says**\
+**Canada Will Create Its First Foreign Spy Agency, Carney Says**\
 `The move is part of an plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
 https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
 
@@ -146,13 +150,13 @@ https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
 `Get inspiration from year-end roundups by Times critics and readers. Then, make your own lists of recommendations and reflections for the end of the year.`\
 https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
 
-**‘The Debut’ Review: A Show Can Save a Life**\
-`Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
-https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
-
 **Tools to Measure the Economy Are Getting an Upgrade**\
 `Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
 https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
+
+**‘The Debut’ Review: A Show Can Save a Life**\
+`Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
+https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
 
 **A Daring New Home for M.I.T.’s Architecture School**\
 `The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.`\
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html
 **$4,000 Per Foot for Kitchen Cabinets? There’s a Better Way.**\
 `With tariffs on kitchen cabinets set to rise to 50 percent, we offer ways to save.`\
 https://www.nytimes.com/2026/12/10/realestate/4000-per-foot-for-kitchen-cabinets-theres-a-better-way.html
-
-**We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In.**\
-`Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
-https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html
 
