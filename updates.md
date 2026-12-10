@@ -1,3 +1,19 @@
+**Many American Jews See New Israeli Government as ‘Important Turning Point’**\
+`Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.`\
+https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html
+
+**Republicans Opposed to Nvidia’s Jensen Huang Mark a New Divide Within the Party**\
+`The scrutiny of Nvidia and the Trump administration by Republicans marks a break in the party.`\
+https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html
+
+**House Passes Measure to Limit Trump’s Power to Continue War With Iran**\
+`It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.`\
+https://www.nytimes.com/2026/12/10/us/politics/house-measure-limit-trump-war-powers.html
+
+**Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison**\
+`Dana Williamson, a Democratic political strategist, has been influential in shaping state policy. She pleaded guilty to felonies for her role in a corruption scheme.`\
+https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html
+
 **Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect**\
 `Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. But residents are still reporting attacks to the police.`\
 https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html

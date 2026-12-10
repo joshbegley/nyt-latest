@@ -1,3 +1,15 @@
+**Many American Jews See New Israeli Government as ‘Important Turning Point’**\
+`Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.`\
+https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html
+
+**Republicans Opposed to Nvidia’s Jensen Huang Mark a New Divide Within the Party**\
+`The scrutiny of Nvidia and the Trump administration by Republicans marks a break in the party.`\
+https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html
+
+**House Passes Measure to Limit Trump’s Power to Continue War With Iran**\
+`It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.`\
+https://www.nytimes.com/2026/12/10/us/politics/house-measure-limit-trump-war-powers.html
+
 **Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect**\
 `Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. But residents are still reporting attacks to the police.`\
 https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html
@@ -143,7 +155,7 @@ https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html
 https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html
 
 **Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison**\
-`Dana Williamson, a Democratic political strategist, has been influential in shaping state policy.`\
+`Dana Williamson, a Democratic political strategist, has been influential in shaping state policy. She pleaded guilty to felonies for her role in a corruption scheme.`\
 https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html
 
 **What Earth Scientists Are Talking About This Week**\
@@ -169,18 +181,6 @@ https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-c
 **Stocks Sink on Inflation Fears and Sign of A.I. Slowdown**\
 `The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.`\
 https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html
-
-**Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another**\
-`In remarks to F.B.I. agents, President Trump received an honorary badge, said violent criminals are born that way and brushed off the results of the midterm elections.`\
-https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html
-
-**Yung Lean’s Early Viral Fame Nearly Killed Him. Now, He’s Thriving.**\
-`Watch the full conversation with Yung lean. Originally published November 6, 2025.`\
-https://www.nytimes.com/video/podcasts/100000011337519/yung-leans-early-viral-fame-nearly-killed-him-now-hes-thriving.html
-
-**Bad Bunny Talks Coming Back Home on His ‘Most Puerto Rican’ Album Yet**\
-`Watch the full conversation with Bad Bunny. Originally published January 5, 2025.`\
-https://www.nytimes.com/video/podcasts/100000011337505/bad-bunny-talks-coming-back-home-on-his-most-puerto-rican-album-yet.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
