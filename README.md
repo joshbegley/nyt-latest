@@ -54,11 +54,11 @@ https://www.nytimes.com/2026/12/10/briefing/rosalias-office-hour.html
 `And more of our most popular new recipes of 2026.`\
 https://www.nytimes.com/2026/12/10/dining/absolutely-delicious-toasted-coconut-rice-salad.html
 
-**AR-15s Are Ideal for Mass Shootings. The Pentagon Knew This Decades Ago.**\
+**The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.**\
 `A 1962 report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
 https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html
 
-**‘We Can Have Faith’: 175 Years of Times Editorials**\
+**What Our Editorials Got Right and Wrong Over 175 Years**\
 `When our successors mark future Times anniversaries and look back to the current era, we hope that they can think of 2026 as a turning point.`\
 https://www.nytimes.com/2026/12/10/opinion/editorial-nyt-175.html
 

@@ -1,3 +1,11 @@
+**Divided Fed Finalizes Looser Capital Rules for Banks**\
+`Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.`\
+https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html
+
+**Read the Ruling From Justice Gregory Carro**\
+`A state judge has ordered Luigi Mangione to face a state trial for the death of Brian Thompson.`\
+https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-document.html
+
 **What Teenagers Are Saying About the Role of A.I. in Schools**\
 `Students debate whether the technology is a personalized tutor that prepares them for the future or a shortcut that weakens critical thinking and creativity.`\
 https://www.nytimes.com/2026/12/10/learning/what-teenagers-are-saying-about-the-role-of-ai-in-schools.html
