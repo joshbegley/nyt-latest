@@ -1,3 +1,19 @@
+**Twin Cyclones Are Spinning on Either Side of the Equator**\
+`It’s an unusual dance that only happens once a year or so, meteorologists said. One of them, Tropical Cyclone Kaani, is threatening the Maldives.`\
+https://www.nytimes.com/2026/12/10/weather/twin-cyclones-bertrand-kaani.html
+
+**Trump Is Made an Honorary Special Agent of the F.B.I.**\
+`At the F.B.I. National Academy graduation ceremony, President Trump was made an honorary special agent. Mr. Trump last addressed the academy in 2017, when he attacked the Justice Department for investigating his campaign’s ties to Russia.`\
+https://www.nytimes.com/video/us/100000011337862/trump-fbi-honorary-special-agent.html
+
+**F1: Red Bull Made Its Own Power Unit for This Year. It Made a Difference.**\
+`The team started out slowly, but it began to appear regularly on the podium as the year progressed`\
+https://www.nytimes.com/2026/12/10/sports/f1-red-bull-power-unit.html
+
+**A.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.**\
+`A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.`\
+https://www.nytimes.com/2026/12/10/realestate/ai-photos-are-flooding-real-estate-listings-new-york-has-a-plan-to-change-that.html
+
 **Top Executive of Utility Linked to the Eaton Fire Will Retire**\
 `Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif.`\
 https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html
@@ -166,23 +182,7 @@ https://www.nytimes.com/video/world/100000011337046/navi-pillay-nobel-prize-icc-
 `Guilty of a quadruple murder, he was on Florida’s death row longer than any of its 200-plus inmates. He was 81.`\
 https://www.nytimes.com/2026/12/10/us/william-zeigler-dead.html
 
-**Rosalía’s Office Hour**\
-`The singer visited our office for a special live performance.`\
-https://www.nytimes.com/2026/12/10/briefing/rosalias-office-hour.html
-
-**‘Absolutely Delicious’ Toasted Coconut Rice Salad**\
-`And more of our most popular new recipes of 2026.`\
-https://www.nytimes.com/2026/12/10/dining/absolutely-delicious-toasted-coconut-rice-salad.html
-
-**The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.**\
-`A Pentagon report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.`\
-https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html
-
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
-
-**Inflation Eases Slightly**\
-`The Consumer Price Index for November was up 3.7 percent from a year earlier, a tamer reading, but underlying inflation remained too strong for comfort.`\
-https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november
 

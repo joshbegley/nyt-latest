@@ -1,3 +1,19 @@
+**Twin Cyclones Are Spinning on Either Side of the Equator**\
+`It’s an unusual dance that only happens once a year or so, meteorologists said. One of them, Tropical Cyclone Kaani, is threatening the Maldives.`\
+https://www.nytimes.com/2026/12/10/weather/twin-cyclones-bertrand-kaani.html
+
+**Trump Is Made an Honorary Special Agent of the F.B.I.**\
+`At the F.B.I. National Academy graduation ceremony, President Trump was made an honorary special agent. Mr. Trump last addressed the academy in 2017, when he attacked the Justice Department for investigating his campaign’s ties to Russia.`\
+https://www.nytimes.com/video/us/100000011337862/trump-fbi-honorary-special-agent.html
+
+**F1: Red Bull Made Its Own Power Unit for This Year. It Made a Difference.**\
+`The team started out slowly, but it began to appear regularly on the podium as the year progressed`\
+https://www.nytimes.com/2026/12/10/sports/f1-red-bull-power-unit.html
+
+**A.I. Photos Are Flooding Real Estate Listings. New York Has a Plan to Change That.**\
+`A new proposed rule from the mayor’s office would require listings to disclose that photos have been digitally altered, and make original images available to consumers.`\
+https://www.nytimes.com/2026/12/10/realestate/ai-photos-are-flooding-real-estate-listings-new-york-has-a-plan-to-change-that.html
+
 **Top Executive of Utility Linked to the Eaton Fire Will Retire**\
 `Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif.`\
 https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html
