@@ -1,3 +1,7 @@
+**Russian Court Extends Japanese Journalist’s Detention for 3 Months**\
+`Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.`\
+https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html
+
 **Quote of the Day: An A.I. Discovery Sets Off a Sprint to Protect Data**\
 `Quotation of the Day for Thursday, December 10, 2026.`\
 https://www.nytimes.com/2026/12/10/pageoneplus/quote-of-the-day-an-ai-discovery-sets-off-a-sprint-to-protect-data.html

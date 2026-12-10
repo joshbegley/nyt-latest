@@ -1,3 +1,7 @@
+**Russian Court Extends Japanese Journalist’s Detention for 3 Months**\
+`Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.`\
+https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html
+
 **Quote of the Day: An A.I. Discovery Sets Off a Sprint to Protect Data**\
 `Quotation of the Day for Thursday, December 10, 2026.`\
 https://www.nytimes.com/2026/12/10/pageoneplus/quote-of-the-day-an-ai-discovery-sets-off-a-sprint-to-protect-data.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-re
 **Andrew Tate Faces New Charges of Sex With Minor in Britain**\
 `The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.`\
 https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html
-
-**Ginger’s, a Lesbian Bar, Reminded Customers to Buy Drinks. Debate Ensued.**\
-`When Ginger’s, a lesbian dive in Brooklyn, posted a “gentle reminder” on Instagram, it drew the attention of online rubberneckers.`\
-https://www.nytimes.com/2026/12/09/style/gingers-brooklyn-lesbian-bar.html
 
 **Fed Raises Rates Again and Plans for More**\
 `The Federal Reserve raised interest rates for the second time this year and officials predicted at least two more increases next year. Kevin Warsh, the central bank’s chairman, said “further action was needed” to tame inflation.`\
