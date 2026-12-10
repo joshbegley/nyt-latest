@@ -1,3 +1,119 @@
+**An Artist Who ‘Doesn’t Do Uplift’ Digs Deep Into His Life and Tests His Fans**\
+`Arthur Jafa’s career retrospective, “I Am Tony,” at the New Museum is a complicated self-portrait. The cumulative effect is intense, even heartbreaking.`\
+https://www.nytimes.com/2026/12/10/arts/design/arthur-jafa-new-museum-abuse.html
+
+**‘George Michael: The Faith Tour’ Review: In Search of Freedom**\
+`The film documents Michael’s 1988 performances in Paris, where his physicality is every bit as captivating as his remarkable breath control.`\
+https://www.nytimes.com/2026/12/10/movies/george-michael-the-faith-tour-review-in-search-of-freedom.html
+
+**My Life as an NYT Critic: A Tour Through the Culture Archives**\
+`A tour through the culture archives of The New York Times reveals dogged attempts to explain the experience of experiencing art.`\
+https://www.nytimes.com/2026/12/10/arts/nyt-critic-culture-archives.html
+
+**Newly Powerful, State Democrats Collide With Fresh Challenges**\
+`Newly Democratic statehouses could be forced to take up issues that a divided federal government has been unable to tackle, like regulating artificial intelligence and subsidizing health care.`\
+https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html
+
+**I Wrapped My Mom in a Real-Life Hallmark Christmas**\
+`A trip to Kansas City for the company’s holiday bash gave the author’s mother a chance to see a stage show, pick up limited-edition merchandise and even kiss her TV movie crush.`\
+https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html
+
+**Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO**\
+`At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.`\
+https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html
+
+**The DoorDash and Instacart Delivery Hustle**\
+`The proposed merger of DoorDash and Instacart has concerned some shoppers and delivery drivers. For others? It’s all about the grind.`\
+https://www.nytimes.com/2026/12/10/business/doordash-instacart-delivery-workers-holidays.html
+
+**Saudi Arabian Sands Yield Ancient Chemical-Coated Weapons**\
+`Stone tips dated to 125,000 years ago seem to have been dipped in poison, pushing back the earliest known use of such tools by millenniums.`\
+https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.html
+
+**Can Extremely Online 20-Something Horror Influencers Save Hollywood?**\
+`The success of “Backrooms” and “Obsession” has Hollywood scouring the web for the next low-budget horror hit made for, and by, Gen Z.`\
+https://www.nytimes.com/2026/12/10/magazine/horror-movies-youtube-reddit-directors.html
+
+**Chalant. Whelmed. Gruntled. Why Aren’t These Words?**\
+`“Unpaired words” seem like negative versions of others, but their counterparts aren’t used. That is, until young people revive them.`\
+https://www.nytimes.com/2026/12/10/magazine/chalant-unpaired-words.html
+
+**Best Albums of 2026**\
+`Drake’s vengeance suite, Phoebe Bridgers’s journey through loss and Star Moles’s ode to idle time made our critics’ top 10 lists.`\
+https://www.nytimes.com/2026/12/10/arts/music/best-albums-of-2026.html
+
+**Is Javier Milei Making Argentina Great Again?**\
+`The Argentine president has achieved landmark goals of wiping out the budget deficit and lowering inflation, but his citizens are far from enjoying an economic boom.`\
+https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html
+
+**The Best Book Covers of 2026**\
+`A Book Review art director selects the book jackets that surprised him, delighted him and stayed with him this year.`\
+https://www.nytimes.com/2026/12/10/books/review/the-best-book-covers-of-2026.html
+
+**This Circus Welcomes All Expressions of Joy**\
+`Omnium Circus brings its vision of inclusion and accessibility to the Brooklyn Academy with “I’mPossible Holiday Wonders.”`\
+https://www.nytimes.com/2026/12/10/arts/dance/ominium-circus-accessibility-inclusive-bam.html
+
+**Can Parkinson’s Be Stopped When It First Starts?**\
+`The earliest signs aren’t the ones that define the disease, but odd clues like vivid nightmares. Doctors are now testing whether treating patients at that stage could make a difference.`\
+https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clincial-trial.html
+
+**These Auction Winners Extract Appliances From Luxury Homes Slated for Demolition**\
+`As tariffs drive up the costs of appliances, one couple offers a solution: auctioning off pieces of luxury homes slated for demolition. Just bring your own power tools.`\
+https://www.nytimes.com/2026/12/10/realestate/home-auction-winners.html
+
+**Katya Braithwaite’s Closet Might Scare a Normal Person**\
+`Katya Braithwaite wears clothes in combinations unlike anything you’ve ever seen.`\
+https://www.nytimes.com/2026/12/10/style/katya-braithwaite-gucci-style.html
+
+**Weddings, Yoga and Sam Rockwell: Cash-Strapped Theaters Try New Tack**\
+`Nonprofit theaters are increasingly opening up their spaces to outsiders in exchange for either rent or a cut of the box office.`\
+https://www.nytimes.com/2026/12/10/theater/theater-venues-rent-space-revenue-la-mama.html
+
+**Best Comedy 2026: ‘S.N.L.’ Sister Skit, Ziwe and More**\
+`Ashley Padilla on “S.N.L.,” Chris Fleming’s stand-up special and Ziwe’s celebrity interviews were among the highlights in an upside-down year. We talking transpo?`\
+https://www.nytimes.com/2026/12/10/arts/television/best-comedy-2026.html
+
+**Best Jazz Albums of 2026**\
+`In a year when history was top of mind, these releases found new wonder in the past and imagined twisty and textured paths forward.`\
+https://www.nytimes.com/2026/12/10/arts/music/best-jazz-albums-2026.html
+
+**Word of the Day: overwrought**\
+`This word has appeared in 42 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/10/learning/word-of-the-day-overwrought.html
+
+**The Best Graphic Novels of 2026**\
+`Some came from artists with ongoing gallery exhibitions and some came from superhero publishers. They’re all great.`\
+https://www.nytimes.com/2026/12/10/books/review/the-best-graphic-novels-of-2026.html
+
+**Want to Get More Flexible? Try Weight Lifting.**\
+`Contrary to outdated “musclebound” stereotypes, science now shows that strength training can make you more limber.`\
+https://www.nytimes.com/2026/12/10/well/move/strength-training-improves-flexibility.html
+
+**Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change**\
+`The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.`\
+https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html
+
+**Melissa McCarthy and Clive Owen on Becoming JonBenét Ramsey’s Parents**\
+`A new Netflix mini-series dramatizes the case of JonBenét Ramsey, who was 6 when she was found murdered 30 years ago in her Colorado home.`\
+https://www.nytimes.com/2026/12/10/arts/television/melissa-mccarthy-clive-owen-jonbenet-ramsey-netflix.html
+
+**6 Caribbean Beaches for Active Travelers: Surfing, Diving and More**\
+`These paradisiacal island destinations satisfy the urge to keep moving.`\
+https://www.nytimes.com/2026/12/10/travel/caribbean-beachs-for-sports.html
+
+**5 Classical Music Albums You Can Listen to Right Now**\
+`A conceptual program by David Greilsammer, a JACK Quartet violinist’s solo outing and Nikolai Kapustin’s piano concertos are among our selections.`\
+https://www.nytimes.com/2026/12/10/arts/music/best-classical-music-albums-december-2026.html
+
+**They Left Queens for Nassau County. Would $950,000 Be Enough for a House?**\
+`A couple of first-time homebuyers traded their Forest Hills studio for a house in Valley Stream. But how much house?`\
+https://www.nytimes.com/quiz/2026/12/10/realestate/valley-stream-queens-nassau-county-home-sale.html
+
+**As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference**\
+`President Vladimir V. Putin’s annual news conference is a centerpiece of the Kremlin’s domestic public relations effort.`\
+https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html
+
 **Is Family Just Another Relationship We Can Quit?**\
 `More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
 https://www.nytimes.com/video/opinion/100000011324031/is-family-just-another-relationship-we-can-quit.html
@@ -81,116 +197,4 @@ https://www.nytimes.com/interactive/2026/12/09/arts/culture-quiz-times-critics.h
 **Global Warming Surpassed a Grim Marker in November**\
 `For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.`\
 https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html
-
-**NYT Crossword Answers for Dec. 10, 2026**\
-`What’s beneath the surface of Sam Acker’s puzzle?`\
-https://www.nytimes.com/2026/12/09/crosswords/daily-puzzle-2026-12-10.html
-
-**Arkansas Used Faulty Data to Flag Lawyers in Bar Exam Scandal, Group Says**\
-`Dozens of people are poised to lose their law licenses after the state began investigating bar exam tampering. A group that helps oversee the test is disputing the findings.`\
-https://www.nytimes.com/2026/12/09/us/arkansas-bar-exam-lawyers.html
-
-**House Passes Bill Limiting Stock Trades Across the Government**\
-`The measure, which would apply to Congress, the president and the Supreme Court justices, has drawn broad support amid a public rebuke of corruption.`\
-https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html
-
-**This file was published in error.**\
-`.`\
-https://www.nytimes.com/video//100000011333452/nyt-video-dec10.html
-
-**Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools**\
-`The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.`\
-https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html
-
-**Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery**\
-`Shane Winnings wrote on social media that he was “saddened and ashamed” to confess he had been unfaithful to his wife and had used pornography.`\
-https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html
-
-**Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant**\
-`Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.`\
-https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html
-
-**Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.**\
-`Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session.`\
-https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html
-
-**Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports**\
-`Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.`\
-https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html
-
-**Agriculture Department Opens Investigation Into Two Meatpackers**\
-`Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.`\
-https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html
-
-**Columns Begin to Go Up at President Trump’s White House Ballroom**\
-`The site has largely been a pit of mud and rebar. But in recent months, a soaring concrete skeleton has emerged, with columns as one of the latest additions.`\
-https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html
-
-**Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors**\
-`Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”`\
-https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html
-
-**Before Iran War, Top Commander Pushed for More Planning in Secret Message**\
-`The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.`\
-https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html
-
-**Supreme Court Questions Process for Third-Country Deportations**\
-`The Supreme Court appeared skeptical over the Trump administration’s third-country deportations. The justices also appeared split over how courts can respond.`\
-https://www.nytimes.com/video/us/politics/100000011335082/supreme-court-deportations-3rd-country.html
-
-**Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says**\
-`The federal government’s Office of Special Counsel found that Howard Lutnick, Scott Bessent and Kristi Noem violated the Hatch Act. The White House defended cabinet secretaries’ actions as nothing out of the ordinary.`\
-https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html
-
-**An Explosion Rocked Its Launchpad. Blue Origin Still Expects a Busy Year Ahead.**\
-`The space company has been hustling to rebuild ahead of planned launches meant to play a crucial role in NASA’s Artemis program.`\
-https://www.nytimes.com/2026/12/09/science/blue-origin-launchpad-rebuild.html
-
-**Justices Question Third-Country Deportation Process**\
-`Also, the Fed raises interest rates. Here’s the latest at the end of Wednesday.`\
-https://www.nytimes.com/2026/12/09/briefing/supreme-court-deportations-fed-rates.html
-
-**FBI Director Kash Patel Stops in Russia for a Mystery Visit**\
-`The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.`\
-https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html
-
-**Trump Orders Review of Pardon Industry He Helped Create**\
-`The president tasked his White House lawyers with determining whether clemency seekers paid for assistance.`\
-https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html
-
-**Alarming Liberal Groups, a Left-Leaning Nonprofit Slides Toward Collapse**\
-`Beyond Impact, which houses dozens of liberal nonprofits, told the organizations that it planned to “wind down,” setting off a quiet frenzy in the Democratic philanthropic world.`\
-https://www.nytimes.com/2026/12/09/us/politics/beyond-impact-democratic-nonprofit-collapse.html
-
-**Nvidia Outlines New Risks to Its Business in Filing**\
-`The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.`\
-https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html
-
-**A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.**\
-`It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.`\
-https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html
-
-**James Taylor Was a Joyful Caretaker of His Berkshires Home**\
-`The singer’s home was destroyed by a fire on Monday. He had documented his bucolic life there in photos, videos and on social media over the years.`\
-https://www.nytimes.com/2026/12/09/arts/music/james-taylor-berkshires-house-fire.html
-
-**Colombia’s President Says He Was Targeted in a Drone Attack**\
-`President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.`\
-https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html
-
-**House Votes to Ban Sales of Chinese Cars in the U.S.**\
-`Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.`\
-https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html
-
-**A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912**\
-`After midnight, The Times received an ominous bulletin. Here’s the story of how the newsroom went to work.`\
-https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html
-
-**Lawsuit Challenges Extra Testing Time for Disabled Students in Law School**\
-`The suit against the federal government was filed by Defending Education, a group that has helped fuel the Trump administration’s bid to force cultural change in K-12 schools and college.`\
-https://www.nytimes.com/2026/12/09/us/politics/disabled-students-exam-time-trump-lawsuit.html
-
-**Can We Trust Medical Research? Kay Dickersin Resolved to Find Out.**\
-`She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.`\
-https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html
 
