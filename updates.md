@@ -1,3 +1,7 @@
+**Trump Halts Funding for California Coastal Commission, Escalating a Feud**\
+`The Trump administration accused the state commission of ignoring offshore oil needs and showing political bias. Gov. Gavin Newsom criticized the move, saying the state “will not back down.”`\
+https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html
+
 **Arkansas Used Faulty Data to Flag Lawyers in Bar Exam Scandal, Group Says**\
 `Dozens of people are poised to lose their law licenses after the state began investigating bar exam tampering. A group that helps oversee the test is disputing the findings.`\
 https://www.nytimes.com/2026/12/09/us/arkansas-bar-exam-lawyers.html
