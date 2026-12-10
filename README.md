@@ -1,3 +1,7 @@
+**Blake Crouch: Lake of Fire**\
+`In a fictional short story, the best-selling author Blake Crouch conceives of a future where A.I. gives humanity what we crave most: subjugation.`\
+https://www.nytimes.com/2026/12/10/special-series/lake-of-fire.html
+
 **Nobel Peace Laureate Condemns U.S. Sanctions on International Court**\
 `In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.`\
 https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.htm
 **‘Zero A.D.: The Birth of Christ’ Review: O Come, All Ye Faithful**\
 `The film by Alejandro Monteverde (“Sound of Freedom”) revisits the Nativity story, depicting Mary and Joseph as they face the threat of King Herod.`\
 https://www.nytimes.com/2026/12/10/movies/zero-ad-the-birth-of-christ-review.html
-
-**‘Tender Loving Care’ Review: A Great Mike Leigh Joint**\
-`This might be the filmmaker’s last movie. It’s one of the best of the year.`\
-https://www.nytimes.com/2026/12/10/movies/tender-loving-care-review.html
 
