@@ -1,3 +1,15 @@
+**A state trial does not appear to violate Luigi Mangione’s protection against double jeopardy.**\
+`A state judge has ordered Luigi Mangione to face a state trial for the death of Brian Thompson.`\
+https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-document.html
+
+**‘Free Love’ Author Michelle Tea on Her Favorite Books**\
+`The author of more than a dozen books believes readers aren’t tired of the subject of her latest, “Free Love: Adventures in Marriage and Polyamory.”`\
+https://www.nytimes.com/2026/12/10/books/review/michelle-tea-free-love-polyamory.html
+
+**Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu**\
+`Gadi Eisenkot, the opposition leader, is speaking to the Knesset. He signed a coalition deal on Wednesday, clearing the way for him to become prime minister.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
 **Canada Will Launch Its First Foreign Spy Agency, Carney Says**\
 `The move is part of an plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
 https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
