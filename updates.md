@@ -1,3 +1,15 @@
+**Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say**\
+`Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.`\
+https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html
+
+**Books Our Editors Loved This Week**\
+`Reading recommendations from critics and editors at The New York Times.`\
+https://www.nytimes.com/2026/12/10/books/review/new-recommended-books.html
+
+**Divided Fed Finalizes Looser Capital Rules for Banks**\
+`Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.`\
+https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html
+
 **Twin Drone Attacks in Colombia Signal Growing Targeting of Cities**\
 `Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.`\
 https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html
