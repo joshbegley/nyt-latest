@@ -1,3 +1,11 @@
+**MTA Planning More Trips, Fewer Conductors in Rare Subway Service Change**\
+`To address ridership growth, transit officials this spring will add service to three lines, phase out another and run more trains without a conductor on board.`\
+https://www.nytimes.com/2026/12/10/nyregion/subway-service-conductors-nyc.html
+
+**Read Gadi Eisenkot’s Speech to Israel’s Parliament**\
+`Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
+
 **Eric Adams Fined $25,000 for Using His Aide to Manage His Brownstone**\
 `The employee collected rent, cleaned and arranged rat-fighting efforts at Mr. Adams’s building in Bedford-Stuyvesant as she received substantial raises and promotions.`\
 https://www.nytimes.com/2026/12/10/nyregion/eric-adams-fined-aide-conflict-interest.html

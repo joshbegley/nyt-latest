@@ -1,3 +1,7 @@
+**MTA Planning More Trips, Fewer Conductors in Rare Subway Service Change**\
+`To address ridership growth, transit officials this spring will add service to three lines, phase out another and run more trains without a conductor on board.`\
+https://www.nytimes.com/2026/12/10/nyregion/subway-service-conductors-nyc.html
+
 **Eric Adams Fined $25,000 for Using His Aide to Manage His Brownstone**\
 `The employee collected rent, cleaned and arranged rat-fighting efforts at Mr. Adams’s building in Bedford-Stuyvesant as she received substantial raises and promotions.`\
 https://www.nytimes.com/2026/12/10/nyregion/eric-adams-fined-aide-conflict-interest.html
@@ -143,7 +147,7 @@ https://www.nytimes.com/2026/12/10/us/gary-orfield-dead.html
 https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html
 
 **Read Gadi Eisenkot’s Speech to Israel’s Parliament**\
-`Mr. Eisenkot promised a sharp break from Benjamin Netanyahu’s policies and praised President Trump before he was voted in as prime minister on Thursday.`\
+`Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.`\
 https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html
 
 **A Hard Look at the Supreme Court**\
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html
 **How We Report on Trans Teens**\
 `Plus, how we figured out what was missing from the Epstein files.`\
 https://www.nytimes.com/2026/12/10/insider/how-we-report-on-trans-teens.html
-
-**Second Thoughts on Third-Country Deportations at the Supreme Court?**\
-`Some conservative justices seemed troubled by parts of a program they had let stand for 18 months.`\
-https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
