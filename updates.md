@@ -1,3 +1,7 @@
+**Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls**\
+`The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.`\
+https://www.nytimes.com/2026/12/10/us/politics/trump-deportations-sardar-akbari-release.html
+
 **House Passes Measure to Limit Trump’s Power to Continue War With Iran**\
 `It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.`\
 https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html
