@@ -1,3 +1,11 @@
+**What Earth Scientists Are Talking About This Week**\
+`Thousands of scientists convened in San Francisco to ponder all things Earth and climate and space.`\
+https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html
+
+**State Unemployment Benefits Systems Hit in Cyberattack**\
+`Some states experienced outages into Thursday, as the federal government opened an investigation.`\
+https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html
+
 **Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say**\
 `Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.`\
 https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html

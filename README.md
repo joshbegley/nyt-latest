@@ -1,5 +1,5 @@
 **What Earth Scientists Are Talking About This Week**\
-`Thousands of scientists convened in San Francisco to ponder all things Earth and climate and space.`\
+`Thousands of researchers convened in San Francisco to ponder all things Earth and climate and space.`\
 https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html
 
 **State Unemployment Benefits Systems Hit in Cyberattack**\
