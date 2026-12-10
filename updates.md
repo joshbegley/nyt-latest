@@ -1,3 +1,11 @@
+**Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101**\
+`For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.`\
+https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html
+
+**Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
+`Popcast welcomed the Spanish superstar to reimagine her Grammy-nominated album “Lux” — in the heart of our office.`\
+https://www.nytimes.com/2026/12/10/arts/music/popcast-rosalia-performance.html
+
 **Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
 `The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
 https://www.nytimes.com/video/podcasts/100000011337113/rosalia-performs-at-the-times-boom-un-concierto-sorpresa.html
