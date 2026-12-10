@@ -1,3 +1,7 @@
+**Top Executive of Utility Linked to the Eaton Fire Will Retire**\
+`Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif.`\
+https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html
+
 **Top Executive of Utility That Started the Eaton Fire to Retire**\
 `Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif.`\
 https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html
