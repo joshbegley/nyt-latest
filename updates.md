@@ -1,3 +1,15 @@
+**Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls**\
+`The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.`\
+https://www.nytimes.com/2026/12/10/us/politics/judge-orders-afghan-migrants-release-as-us-push-for-deportation-stalls.html
+
+**Nvidia’s Stock Erases Gains Since Jensen Huang’s Return**\
+`The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.`\
+https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html
+
+**Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term**\
+`A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.`\
+https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html
+
 **Netanyahu Is Out. What Now?**\
 `In this episode of “The Call,” the host Natalie Kitroeff speaks with The Times’s Jerusalem Bureau Chief David Halbfinger following newly elected Prime Minister Gadi Eisenkot’s historic victory over Benjamin Netanyahu.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html
