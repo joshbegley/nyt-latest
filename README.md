@@ -1,3 +1,7 @@
+**Canada Will Launch Its First Foreign Spy Agency, Carney Says**\
+`The move is part of an plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.`\
+https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html
+
 **‘I Don’t Believe Beauty Is Pain.’ A Cultural Critic on Her Beauty Philosophy**\
 `Christiana Mbakwe Medina, host of a new podcast, opts for bare nails and natural hair and embraces the spectacle of dressing.`\
 https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/10/realestate/housing-market-near-nyc.html
 **Homes for Sale in Manhattan and Queens**\
 `This week’s properties are in the Meatpacking District, Hell’s Kitchen and Flushing.`\
 https://www.nytimes.com/2026/12/10/realestate/housing-market-nyc.html
-
-**Must-See Items From the NBC Archives: ‘Seinfeld’ Costumes, ‘Friends’ Props and More**\
-`We took a look inside a trove of costumes and props from the network, which is celebrating its 100th anniversary with a primetime special on Thursday.`\
-https://www.nytimes.com/2026/12/10/style/nbc-archives-100th-anniversary.html
 
