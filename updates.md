@@ -1,3 +1,7 @@
+**Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
+`Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu, Israel’s longtime prime minister.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
 **Turner Prize Goes to Simeon Barclay for Spoken-Word Performance**\
 `Simeon Barclay won the prestigious British art award for a performance that included narrating a journey across England to “nightclubs with names spouting exotic pretension.”`\
 https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barclay.html

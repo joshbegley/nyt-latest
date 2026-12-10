@@ -1,3 +1,7 @@
+**Ex-UFC Fighters Darrick Minner, Isaac Dulgarian Rigged Matches, Prosecutors Say**\
+`Two fighters, Darrick Minner and Isaac Dulgarian, made deals with gamblers to lose their bouts in exchange for bribes, according to court records.`\
+https://www.nytimes.com/2026/12/10/nyregion/ufc-fight-fixing-darrick-minner-isaac-dulgarian.html
+
 **Turner Prize Goes to Simeon Barclay for Spoken-Word Performance**\
 `Simeon Barclay won the prestigious British art award for a performance that included narrating a journey across England to “nightclubs with names spouting exotic pretension.”`\
 https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barclay.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/10/style/christiana-mbakwe-medina-pop-syllabus.h
 **Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government**\
 `The coalition partners expected to assume positions in an Eisenkot government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid, Yaakov Asher and Yair Golan.`\
 https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html
-
-**Basement Fire in Former Pfizer Building Injures Three**\
-`The fire also forced the evacuation of construction workers at the site in Midtown, which had structural issues in July.`\
-https://www.nytimes.com/2026/12/10/nyregion/pfizer-midtown-manhattan-fire-injuries.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu, Israel’s longtime prime minister.`\
