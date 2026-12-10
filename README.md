@@ -1,3 +1,7 @@
+**A state trial does not appear to violate Luigi Mangione’s protection against double jeopardy.**\
+`A state judge has ordered Luigi Mangione to face a state trial for the death of Brian Thompson.`\
+https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-document.html
+
 **‘Free Love’ Author Michelle Tea on Her Favorite Books**\
 `The author of more than a dozen books believes readers aren’t tired of the subject of her latest, “Free Love: Adventures in Marriage and Polyamory.”`\
 https://www.nytimes.com/2026/12/10/books/review/michelle-tea-free-love-polyamory.html
@@ -55,7 +59,7 @@ https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html
 https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html
 
 **Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu**\
-`Gadi Eisenkot, the opposition leader, signed a coalition deal on Wednesday, clearing the way for Prime Minister Benjamin Netanyahu to be driven from power.`\
+`Gadi Eisenkot, the opposition leader, is speaking to the Knesset. He signed a coalition deal on Wednesday, clearing the way for him to become prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
 **In Limbo**\
@@ -142,13 +146,13 @@ https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html
 `Get inspiration from year-end roundups by Times critics and readers. Then, make your own lists of recommendations and reflections for the end of the year.`\
 https://www.nytimes.com/2026/12/10/learning/whats-on-your-best-of-2026-list.html
 
-**Tools to Measure the Economy Are Getting an Upgrade**\
-`Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
-https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
-
 **‘The Debut’ Review: A Show Can Save a Life**\
 `Julianne Moore stars in Jesse Eisenberg’s ebullient comedy about local theater and the community that art creates.`\
 https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html
+
+**Tools to Measure the Economy Are Getting an Upgrade**\
+`Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.`\
+https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html
 
 **A Daring New Home for M.I.T.’s Architecture School**\
 `The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.`\
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/10/realestate/4000-per-foot-for-kitchen-cabinets
 **We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In.**\
 `Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.`\
 https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html
-
-**Homes for Sale in New York and New Jersey**\
-`This week’s properties are a four-bedroom in New Rochelle, N.Y., and a five-bedroom in Cherry Hill, N.J.`\
-https://www.nytimes.com/2026/12/10/realestate/housing-market-near-nyc.html
 
