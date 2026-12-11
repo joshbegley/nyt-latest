@@ -1,3 +1,7 @@
+**China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out**\
+`After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
+https://www.nytimes.com/video/opinion/100000011324136/china-might-get-high-on-its-ai-sugar-but-the-us-can-still-win-out.html
+
 **Punch, the Lonely Monkey Who Won Global Fame, Has Died**\
 `The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.`\
 https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html
@@ -50,13 +54,13 @@ https://www.nytimes.com/2026/12/11/arts/television/justin-timberlake-documentary
 `Quotation of the Day for Friday, December 11, 2026.`\
 https://www.nytimes.com/2026/12/11/pageoneplus/quote-of-the-day-a-quirk-in-scheduling-may-boost-democrats-in-louisianas-runoffs.html
 
-**Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.**\
-`The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.`\
-https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html
-
 **Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way**\
 `Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.`\
 https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html
+
+**Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.**\
+`The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.`\
+https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html
 
 **Please Read This, Metro Guy, and Recognize Yourself**\
 `My missed connection must be out there somewhere.`\
@@ -181,10 +185,6 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-ou
 **Israel’s Parliament Votes Netanyahu Out of Power**\
 `Also, Rosalía turned The New York Times office into a stage. Here’s the latest at the end of Thursday.`\
 https://www.nytimes.com/2026/12/10/briefing/israel-prime-minister-inflation.html
-
-**Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers**\
-`The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.`\
-https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html
 
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
