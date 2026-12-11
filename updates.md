@@ -1,3 +1,15 @@
+**How We Should Mourn Jacky Liang**\
+`We must mourn Mr. Liang as the person he was, separate from what his life represents in the dying terrain of the American dream.`\
+https://www.nytimes.com/2026/12/11/opinion/jacky-liang-subway-murder-nyc.html
+
+**Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’**\
+`The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.`\
+https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html
+
+**What Mindy Kaling Left Out of Her GLP-1 Confession**\
+`It’s become commonplace for celebrities to lose weight and hide or deny how they did it. But it should still surprise us that it took them so long to surrender.`\
+https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html
+
 **Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
 `In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”`\
 https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html

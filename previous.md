@@ -1,3 +1,7 @@
+**How We Should Mourn Jacky Liang**\
+`We must mourn Mr. Liang as the person he was, separate from what his life represents in the dying terrain of the American dream.`\
+https://www.nytimes.com/2026/12/11/opinion/jacky-liang-subway-murder-nyc.html
+
 **Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
 `In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”`\
 https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html
@@ -7,7 +11,7 @@ https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-
 https://www.nytimes.com/2026/12/11/us/james-taylor-fire-accidental.html
 
 **Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’**\
-`The Connecticut senator said federal agencies should investigate whether Google used its large presence in U.S. schools to push its A.I. into classrooms.`\
+`The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.`\
 https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html
 
 **Corrections: Dec. 11, 2026**\
@@ -30,7 +34,7 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011339553/supreme-court-w
 `We look at some surprising wellness habits.`\
 https://www.nytimes.com/2026/12/11/briefing/sniffing-books.html
 
-**Mindy Kaling and the GLP-1 Debate**\
+**What Mindy Kaling Left Out of Her GLP-1 Confession**\
 `It’s become commonplace for celebrities to lose weight and hide or deny how they did it. But it should still surprise us that it took them so long to surrender.`\
 https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html
 
@@ -138,13 +142,13 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-m
 `“What exactly is a microchip?”`\
 https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 
-**The Chips at the Center of Everything**\
-`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
-https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
-
 **A Supreme Court Showdown on Deportations**\
 `While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
 https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
+
+**The Chips at the Center of Everything**\
+`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
+https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
 
 **U.S. Tells Cuba’s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak**\
 `Plus, the Friday News Quiz.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/podcasts/affordable-little-luxuries-that-make
 **How to Exit the Stage Gracefully**\
 `Both Schumer and Pelosi offered a model of how to say goodbye, with dignity and grace, on their own terms.`\
 https://www.nytimes.com/2026/12/11/opinion/schumer-pelosi-retiring-senate-biden-ginsburg.html
-
-**Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile**\
-`The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.`\
-https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 
