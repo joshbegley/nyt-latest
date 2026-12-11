@@ -1,3 +1,7 @@
+**Senate Democrats Ask How TikTok Settlement Was Diverted to Fund Trump’s D.C. Projects**\
+`The incoming leaders of the Senate Appropriations Committee asked how a legal settlement paid by TikTok was shifted into a fund for the president’s projects.`\
+https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html
+
 **New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment**\
 `The findings are preliminary, but point to progress in recent decades in treating an aggressive type of breast cancer.`\
 https://www.nytimes.com/2026/12/11/well/breast-cancer-metastatic-stop-treatment.html
