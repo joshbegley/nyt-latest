@@ -1,3 +1,11 @@
+**What Do You Know About ‘American Pie’?**\
+`Drive your Chevy to the levee and take this quiz.`\
+https://www.nytimes.com/quiz/2026/12/11/arts/american-pie-song-quiz-don-mclean.html
+
+**How Trump’s Move Against Bar Association Accreditation Could Affect Law Education**\
+`The proposed ban on the American Bar Association’s accreditation of law schools was a warning to the profession that could eventually have broad repercussions.`\
+https://www.nytimes.com/2026/12/11/us/american-bar-association-accreditation-trump-administration.html
+
 **Oil Prices Drop to Lowest Level in Months**\
 `Optimism about a potential easing of tensions in the Middle East has driven oil prices down about 25 percent since the end of October.`\
 https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/11/movies/kids-movies-streaming-now.html
 **Even Professional Designers Melt Over Winter Holiday Decorations**\
 `We asked designers and decorators to share their favorite festive décor, expecting highly curated fare. We learned that when it comes to the holidays, they’re just like us.`\
 https://www.nytimes.com/2026/12/11/realestate/even-professional-designers-melt-over-winter-holiday-decorations.html
-
-**Rosamund Pike Is Putting a Mother’s Worst Nightmare Onstage, 8 Times a Week**\
-`The actress is giving an explosive performance in Suzie Miller’s latest Broadway play, “Inter Alia,” about parenting boys, sexual violence and the law.`\
-https://www.nytimes.com/2026/12/11/theater/rosamund-pike-suzie-miller-inter-alia-broadway.html
-
-**Debate Over Trans Women Splits the Daughters of the American Revolution**\
-`The D.A.R. has admitted transgender members since at least 2022. But now a bitter internal battle is raging over the definition of “woman.”`\
-https://www.nytimes.com/2026/12/11/us/daughters-of-the-american-revolution-transgender-women.html
 
