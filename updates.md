@@ -1,3 +1,7 @@
+**Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence**\
+`The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.`\
+https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
+
 **This Year, Queer Cinema Took a Moment to Have a Good Time Being Bad**\
 `Films like “Teenage Sex and Death at Camp Miasma" and “Pillion” made audiences feel frisky … and they loved it.`\
 https://www.nytimes.com/2026/12/11/movies/indie-films-queer-cinema.html

@@ -154,13 +154,13 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-m
 `“What exactly is a microchip?”`\
 https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 
-**The Chips at the Center of Everything**\
-`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
-https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
-
 **A Supreme Court Showdown on Deportations**\
 `While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
 https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
+
+**The Chips at the Center of Everything**\
+`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
+https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
 
 **U.S. Tells Cuba’s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak**\
 `Plus, the Friday News Quiz.`\
@@ -186,7 +186,7 @@ https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers
 `The fight-game expert Luke Thomas reacts to the Muhammad Ali American Boxing Revival Act and the last days of President Trump’s M.M.A. bromance.`\
 https://www.nytimes.com/2026/12/11/podcasts/combat-sports-are-running-the-government.html
 
-**Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu**\
+**Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence**\
 `The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.`\
 https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
 
