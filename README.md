@@ -78,7 +78,7 @@ https://www.nytimes.com/2026/12/11/well/surprising-wellness-habits-reader-submit
 `Our expert shares ideas for giving (and enjoying) the finer things on a budget.`\
 https://www.nytimes.com/2026/12/11/podcasts/affordable-little-luxuries-that-make-great-gifts.html
 
-**This Is How Politicians Should Retire**\
+**How to Exit the Stage Gracefully**\
 `Both Schumer and Pelosi offered a model of how to say goodbye, with dignity and grace, on their own terms.`\
 https://www.nytimes.com/2026/12/11/opinion/schumer-pelosi-retiring-senate-biden-ginsburg.html
 
