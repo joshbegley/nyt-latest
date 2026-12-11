@@ -1,3 +1,7 @@
+**Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital**\
+`The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.`\
+https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html
+
 **What to Know About the U.S. Blockade of Cuba**\
 `The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.`\
 https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/arts/design/best-art-of-2026.html
 **What Causes or Issues Do You Care Most About?**\
 `If you were to spread a message, start a movement or bring about meaningful change, what would it be for?`\
 https://www.nytimes.com/2026/12/11/learning/what-causes-or-issues-do-you-care-most-about.html
-
-**ICE Doesn’t Authorize Officers to Chase Cars. They Do It Anyway.**\
-`A New York Times visual investigation finds White House pressure has unleashed a surge of dangerous pursuits that ICE does not allow or train officers to do.`\
-https://www.nytimes.com/video/us/100000011195323/ice-car-chase-immigration.html
 
