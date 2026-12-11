@@ -1,3 +1,7 @@
+**Federal Authorities Raid Headquarters of Shen Yun Dance Group**\
+`The group, which is run by the Falun Gong religious movement, came under heightened scrutiny following an investigation by The New York Times.`\
+https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html
+
 **India and Britain Are in a Standoff Over Scotch. Here’s a Taste.**\
 `There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.`\
 https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html
