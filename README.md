@@ -1,3 +1,7 @@
+**Court Orders Trump Administration to Release California Highway Funds**\
+`The appeals court found that a division of the Transportation Department had acted “contrary to the law” by withholding the funds in a dispute over trucking licenses for noncitizens.`\
+https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html
+
 **Punch, Japan’s Lonely Monkey, Has Died**\
 `Japanese zoo officials said the macaque, who went viral for turning to a toy orangutan after his mother abandoned him, had been suffering from a parasitic infection.`\
 https://www.nytimes.com/video/world/asia/100000011339345/punch-japans-lonely-monkey-has-died.html
@@ -11,7 +15,7 @@ https://www.nytimes.com/2026/12/11/t-magazine/bath-routine-oils-candles-towels.h
 https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html
 
 **Supreme Court Will Review Trump’s U.S. Attorney Appointments**\
-`The justices will decide whether the president’s appointments violate a federal law outlining the process for filling federal government vacancies.`\
+`The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.`\
 https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html
 
 **Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011339553/supreme-court-w
 **Sniffing Books**\
 `We look at some surprising wellness habits.`\
 https://www.nytimes.com/2026/12/11/briefing/sniffing-books.html
-
-**What Mindy Kaling Left Out of Her GLP-1 Confession**\
-`It’s become commonplace for celebrities to lose weight and hide or deny how they did it. But it should still surprise us that it took them so long to surrender.`\
-https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html
 

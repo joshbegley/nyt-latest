@@ -1,3 +1,7 @@
+**Punch, Japan’s Lonely Monkey, Has Died**\
+`Japanese zoo officials said the macaque, who went viral for turning to a toy orangutan after his mother abandoned him, had been suffering from a parasitic infection.`\
+https://www.nytimes.com/video/world/asia/100000011339345/punch-japans-lonely-monkey-has-died.html
+
 **How to Take the Perfect Bath**\
 `An aesthetician, a dancer and a model share their multistep routines.`\
 https://www.nytimes.com/2026/12/11/t-magazine/bath-routine-oils-candles-towels.html
