@@ -1,3 +1,31 @@
+**Supreme Court Weighs Third-Country Deportations: What to Know**\
+`This week the Supreme Court heard oral arguments about one of the Trump era’s most disputed immigration policies: third-country deportations. Ann Marimow, Supreme Court reporter for The New York Times, joins “The Daily” to break down what happened in the courtroom, including the reaction from some conservative justices who appeared skeptical of the policy.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011339553/supreme-court-weighs-third-country-deportations-what-to-know.html
+
+**Sniffing Books**\
+`We look at some surprising wellness habits.`\
+https://www.nytimes.com/2026/12/11/briefing/sniffing-books.html
+
+**Mindy Kaling and the GLP-1 Debate**\
+`It’s become commonplace for celebrities to lose weight and hide or deny how they did it. But it should still surprise us that it took them so long to surrender.`\
+https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html
+
+**Don’t Skip the Lemon in This Creamy Lasagna Soup**\
+`And more popular recipes from the week.`\
+https://www.nytimes.com/2026/12/11/dining/dont-skip-the-lemon-in-this-creamy-lasagna-soup.html
+
+**N.I.H. Slowed Grant Funding While Hunting for Words Like ‘Minority’**\
+`Federal payments were much more likely to be held up if a grant contained disfavored terms, according to new research.`\
+https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html
+
+**The Best Horror, Science Fiction, Action and International Movies of the Year**\
+`From nights in demonic woods to days with multiple Vince Vaughns, a collection of the most intriguing genre movies this year.`\
+https://www.nytimes.com/2026/12/11/movies/the-best-horror-science-fiction-action-and-international-movies-of-the-year.html
+
+**What if Everybody Celebrated Hanukkah?**\
+`Even though Hanukkah is dominant, there are other holidays, like, for example, Christmas.`\
+https://www.nytimes.com/2026/12/11/opinion/holidays-hanukkah-christmas.html
+
 **Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules**\
 `By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.`\
 https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html
