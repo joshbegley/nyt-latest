@@ -1,3 +1,15 @@
+**NYC to Open 13,000 Additional Parking Spots for For-Hire Drivers**\
+`The new spots, most of which are in Manhattan, will allow the city’s Uber, Lyft and taxi drivers easier access to much-needed restrooms.`\
+https://www.nytimes.com/2026/12/11/nyregion/parking-bathrooms-drivers-taxi-lyft-uber.html
+
+**NYT Spelling Bee Answers for Decemeber 11, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/11/crosswords/spelling-bee-forum.html
+
+**‘Bad Day’ Review: It All Begins With a Blender Mishap**\
+`Cameron Diaz makes a return to raucous comedies as a stressed-out single mother hoping to keep a promise to her daughter.`\
+https://www.nytimes.com/2026/12/11/movies/bad-day-review-cameron-diaz.html
+
 **Xi’s Trump Card: Play Nice With the President and Tune Out Washington**\
 `As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.`\
 https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html
@@ -173,14 +185,6 @@ https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-mi
 **Stream These 5 Movies and Shows Before They Leave Netflix in January**\
 `A Brad Pitt space drama and an Al Pacino mob movie are among the titles leaving for U.S. subscribers next month.`\
 https://www.nytimes.com/2026/12/10/arts/television/netflix-expiring-january.html
-
-**Jennifer Lopez, Oprah Winfrey and More Celebrities Toast Brunello Cucinelli at Chateau Marmont**\
-`Celebrities descended on the Chateau Marmont in Los Angeles to toast Brunello Cucinelli and a night of gentle luxury.`\
-https://www.nytimes.com/2026/12/10/style/brunello-cucinelli-chateau-marmont-dinner.html
-
-**MTA Planning More Trips, Fewer Conductors in Rare Subway Service Change**\
-`To address ridership growth, transit officials this spring will add service to three lines, phase out another and run more trains without a conductor on board.`\
-https://www.nytimes.com/2026/12/10/nyregion/subway-service-conductors-nyc.html
 
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
