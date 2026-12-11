@@ -1,3 +1,7 @@
+**‘NBC100’: An ‘Office’ Reunion, No Leno and So Many Montages**\
+`The network celebrated its centennial with a three-hour live TV special featuring some of its best-known actors, comedians and commentators.`\
+https://www.nytimes.com/2026/12/11/arts/television/nbc-100-review.html
+
 **Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu**\
 `The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.`\
 https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html

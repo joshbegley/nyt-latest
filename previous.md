@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.
 `Optimism about a potential easing of tensions in the Middle East has driven oil prices down about 25 percent since the end of October.`\
 https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html
 
-**‘NBC 100’: An ‘Office’ Reunion, No Leno and So Many Montages**\
+**‘NBC100’: An ‘Office’ Reunion, No Leno and So Many Montages**\
 `The network celebrated its centennial with a three-hour live TV special featuring some of its best-known actors, comedians and commentators.`\
 https://www.nytimes.com/2026/12/11/arts/television/nbc-100-review.html
 

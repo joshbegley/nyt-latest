@@ -1,10 +1,14 @@
-**Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money**\
-`The audit firm has been monitoring a Treasury Department account that holds revenue collected from Venezuela’s exports of natural resources.`\
-https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html
-
 **Oil Prices Drop to Lowest Level in Months**\
 `Optimism about a potential easing of tensions in the Middle East has driven oil prices down about 25 percent since the end of October.`\
 https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html
+
+**Orville Peck: I Am Not Anonymous**\
+`In our world of oversharing, my mask allows for the magic and potential of uncertainty.`\
+https://www.nytimes.com/2026/12/11/special-series/orville-peck-mask.html
+
+**Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money**\
+`The audit firm has been monitoring a Treasury Department account that holds revenue collected from Venezuela’s exports of natural resources.`\
+https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html
 
 **‘NBC100’: An ‘Office’ Reunion, No Leno and So Many Montages**\
 `The network celebrated its centennial with a three-hour live TV special featuring some of its best-known actors, comedians and commentators.`\
@@ -14,8 +18,8 @@ https://www.nytimes.com/2026/12/11/arts/television/nbc-100-review.html
 `People who don’t itemize have been unable in recent years to claim a deduction for contributions. But the 2025 tax law changed that. Itemizers also face new rules.`\
 https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html
 
-**The new Guggenheim Abu Dhabi museum opens in the United Arab Emirates.**\
-`Opening of the new Guggenheim Abu Dhabi art museum designed by Frank Gehry on Saadiyat Island, Abu Dhabi.`\
+**New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates**\
+`Inside the new Guggenheim Abu Dhabi museum of modern and contemporary art designed by Frank Gehry on Saadiyat Island.`\
 https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html
 
 **New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/theater/rosamund-pike-suzie-miller-inter-alia
 **Debate Over Trans Women Splits the Daughters of the American Revolution**\
 `The D.A.R. has admitted transgender members since at least 2022. But now a bitter internal battle is raging over the definition of “woman.”`\
 https://www.nytimes.com/2026/12/11/us/daughters-of-the-american-revolution-transgender-women.html
-
-**Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race**\
-`An alliance between three major firms could help strengthen Europe’s space sector, which has lagged behind those of the United States and China.`\
-https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html
 
