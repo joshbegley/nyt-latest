@@ -1,3 +1,7 @@
+**Federal Authorities Raid Headquarters of Shen Yen Dance Group**\
+`The group, which is run by the Falun Gong religious movement, came under heightened scrutiny following an investigation by The New York Times.`\
+https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html
+
 **Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine**\
 `The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.`\
 https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html
