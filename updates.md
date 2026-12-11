@@ -1,3 +1,15 @@
+**This Year, Queer Cinema Took a Moment to Have a Good Time Being Bad**\
+`Films like “Teenage Sex and Death at Camp Miasma" and “Pillion” made audiences feel frisky … and they loved it.`\
+https://www.nytimes.com/2026/12/11/movies/indie-films-queer-cinema.html
+
+**Hollywood Is Falling Back in Love With Practical Effects**\
+`The growing backlash against A.I. is fueling a surge in practical effects in films like “The Odyssey” and “Project Hail Mary.”`\
+https://www.nytimes.com/2026/12/11/movies/practical-effects-odyssey-project-hail-mary.html
+
+**The Design Innovations That Power Home Gyms and Fitness Equipment**\
+`Personal fitness products like the Peloton trace their roots all the way back to the ancient Greeks. Since those early discoveries, innovation has been driven by both proven results and inflated promises.`\
+https://www.nytimes.com/interactive/2026/12/11/well/weights-treadmills-fitness-history.html
+
 **How We Should Mourn Jacky Liang**\
 `We must mourn Mr. Liang as the person he was, separate from what his life represents in the dying terrain of the American dream.`\
 https://www.nytimes.com/2026/12/11/opinion/jacky-liang-subway-murder-nyc.html

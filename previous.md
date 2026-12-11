@@ -1,3 +1,15 @@
+**This Year, Queer Cinema Took a Moment to Have a Good Time Being Bad**\
+`Films like “Teenage Sex and Death at Camp Miasma" and “Pillion” made audiences feel frisky … and they loved it.`\
+https://www.nytimes.com/2026/12/11/movies/indie-films-queer-cinema.html
+
+**Hollywood Is Falling Back in Love With Practical Effects**\
+`The growing backlash against A.I. is fueling a surge in practical effects in films like “The Odyssey” and “Project Hail Mary.”`\
+https://www.nytimes.com/2026/12/11/movies/practical-effects-odyssey-project-hail-mary.html
+
+**The Design Innovations That Power Home Gyms and Fitness Equipment**\
+`Personal fitness products like the Peloton trace their roots all the way back to the ancient Greeks. Since those early discoveries, innovation has been driven by both proven results and inflated promises.`\
+https://www.nytimes.com/interactive/2026/12/11/well/weights-treadmills-fitness-history.html
+
 **How We Should Mourn Jacky Liang**\
 `We must mourn Mr. Liang as the person he was, separate from what his life represents in the dying terrain of the American dream.`\
 https://www.nytimes.com/2026/12/11/opinion/jacky-liang-subway-murder-nyc.html
@@ -142,13 +154,13 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-m
 `“What exactly is a microchip?”`\
 https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 
-**A Supreme Court Showdown on Deportations**\
-`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
-https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
-
 **The Chips at the Center of Everything**\
 `Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
 https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
+
+**A Supreme Court Showdown on Deportations**\
+`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
+https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
 
 **U.S. Tells Cuba’s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak**\
 `Plus, the Friday News Quiz.`\
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia
 **N.F.L. Head Coaches on the Hot Seat**\
 `Plus, LeBron James’s impact in Philadelphia.`\
 https://www.nytimes.com/2026/12/11/podcasts/nfl-head-coaches-on-the-hot-seat.html
-
-**Surprising Wellness Habits, According to Our Readers**\
-`Sniffing books, touching moss and other go-to ways to feel good.`\
-https://www.nytimes.com/2026/12/11/well/surprising-wellness-habits-reader-submitted.html
-
-**Affordable Little Luxuries That Make Great Gifts**\
-`Our expert shares ideas for giving (and enjoying) the finer things on a budget.`\
-https://www.nytimes.com/2026/12/11/podcasts/affordable-little-luxuries-that-make-great-gifts.html
-
-**How to Exit the Stage Gracefully**\
-`Both Schumer and Pelosi offered a model of how to say goodbye, with dignity and grace, on their own terms.`\
-https://www.nytimes.com/2026/12/11/opinion/schumer-pelosi-retiring-senate-biden-ginsburg.html
 
