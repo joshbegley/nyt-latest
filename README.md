@@ -1,3 +1,7 @@
+**Punch, the Lonely Monkey Who Won Global Fame, Has Died**\
+`The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.`\
+https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html
+
 **India and Britain Are in a Standoff Over Scotch. Here’s a Taste.**\
 `There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.`\
 https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/10/briefing/israel-prime-minister-inflation.html
 **Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers**\
 `The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.`\
 https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html
-
-**College Sports Bill Falters in the House, Likely Sealing Its Fate**\
-`A group of House Republicans joined Democrats in blocking debate on the legislation, forcing leaders to try to find another way forward and likely dooming its chances of enactment this year.`\
-https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html
 
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
