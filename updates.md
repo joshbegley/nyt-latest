@@ -1,3 +1,11 @@
+**Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights**\
+`The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox and Univision.`\
+https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
+
+**India’s Prime Minister to Visit Canada and the U.S.**\
+`Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.`\
+https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
+
 **Palestinians Weigh In After Eisenkot Becomes Israel’s New Prime Minister**\
 `Palestinians in Gaza and the West Bank were unsure whether Israel’s new prime minister, Gadi Eisenkot, would bring change after he ousted Benjamin Netanyahu’s far-right government.`\
 https://www.nytimes.com/video/world/middleeast/100000011339313/israel-eisenkot-prime-minister-palestinians.html

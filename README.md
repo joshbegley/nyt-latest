@@ -1,3 +1,7 @@
+**Did You Follow the News Below the Fold? Take Our Year-End Quiz**\
+`These stories may not have made the front page — but they certainly left an impression.`\
+https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
+
 **Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights**\
 `The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox and Univision.`\
 https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html
 **Netanyahu’s Out**\
 `We look at Benjamin Netanyahu’s ouster as Israel’s prime minister.`\
 https://www.nytimes.com/2026/12/11/briefing/israel-eisenkot-netanyahu.html
-
-**Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence**\
-`The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.`\
-https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html
 

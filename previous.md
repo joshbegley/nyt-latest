@@ -1,3 +1,11 @@
+**Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights**\
+`The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox and Univision.`\
+https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
+
+**India’s Prime Minister to Visit Canada and the U.S.**\
+`Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.`\
+https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
+
 **Palestinians Weigh In After Eisenkot Becomes Israel’s New Prime Minister**\
 `Palestinians in Gaza and the West Bank were unsure whether Israel’s new prime minister, Gadi Eisenkot, would bring change after he ousted Benjamin Netanyahu’s far-right government.`\
 https://www.nytimes.com/video/world/middleeast/100000011339313/israel-eisenkot-prime-minister-palestinians.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/11/briefing/israel-eisenkot-netanyahu.html
 **Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence**\
 `The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.`\
 https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html
-
-**Supreme Court May Be Limited in Blocking Third-Country Deportations**\
-`Some conservative Supreme Court justices expressed skepticism about the legality of third-country deportations, a hallmark of the Trump administration’s deportation policy. Ann E. Marimow, a Supreme Court reporter, joins our host Rachel Abrams on “The Daily” to explain why, despite that skepticism, the court may be unable to stop the practice.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-may-be-limited-in-blocking-third-country-deportations.html
-
-**The Chips at the Center of Everything**\
-`“What exactly is a microchip?”`\
-https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 
