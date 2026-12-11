@@ -1,3 +1,7 @@
+**Live Updates: Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
+`The police responded to a shooting at the Milwaukee Islamic Dawah Center where worshipers were set to gather for afternoon prayers on Friday.`\
+https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
+
 **Russia Car Bomb in Kyiv Kills at Least Four**\
 `A Russian car bomb attack was the first of its kind in the capital in nearly five years of full-scale war, raising questions on Russia’s new tactics against Ukraine.`\
 https://www.nytimes.com/video/world/europe/100000011339669/ukraine-russia-car-bomb-attack.html
