@@ -1,3 +1,7 @@
+**After Palantir Outrage, Pioneer Works Admits to ‘Grave Misstep’**\
+`In a statement, Pioneer Works said it would compensate staff and donate the $85,000 fee paid by the A.I. company for its holiday party.`\
+https://www.nytimes.com/2026/12/11/style/palantir-pioneer-works-brooklyn.html
+
 **Cyberattacks in Australia Target Major Companies and Banks**\
 `A wave of cyberattacks in Australia targeted banks, government offices and stores. Officials said the attacks were occurring every six minutes.`\
 https://www.nytimes.com/video/world/australia/100000011339625/australia-cyberattacks-banks-government.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruli
 **Carnival Agrees to Pay $10.1 Million for Wastewater Violations**\
 `Over the past decade, the popular cruise ship company committed thousands of offenses.`\
 https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html
-
-**The Man Who Bought Princess Diana’s ‘Revenge Dress’ Says He Was Prepared to Spend Even More**\
-`Jorge Yarur, the founder of Museo de la Moda in Chile, talks about what he’s going to do with the dress and why “it represents many things.”`\
-https://www.nytimes.com/2026/12/11/style/diana-revenge-dress-jorge-yarur-museo-de-la-moda-chile.html
 

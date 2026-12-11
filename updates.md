@@ -1,3 +1,7 @@
+**After Palantir Outrage, Pioneer Works Admits to ‘Grave Misstep’**\
+`In a statement, Pioneer Works said it would compensate staff and donate the $85,000 fee paid by the A.I. company for its holiday party.`\
+https://www.nytimes.com/2026/12/11/style/palantir-pioneer-works-brooklyn.html
+
 **Cyberattacks in Australia Target Major Companies and Banks**\
 `A wave of cyberattacks in Australia targeted banks, government offices and stores. Officials said the attacks were occurring every six minutes.`\
 https://www.nytimes.com/video/world/australia/100000011339625/australia-cyberattacks-banks-government.html
