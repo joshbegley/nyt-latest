@@ -1,3 +1,7 @@
+**Live Updates: At Least One Dead in Shooting at a Milwaukee Mosque**\
+`The suspect was killed by a bystander, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were set to gather for afternoon prayers on Friday.`\
+https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
+
 **Alexander Cooper Has Died. He Set the Template for Today’s Manhattan.**\
 `One critic said he “might be the most influential architect in New York” because he was responsible for so many major developments. He was 90.`\
 https://www.nytimes.com/2026/12/11/arts/design/alex-cooper-dead.html

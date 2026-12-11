@@ -122,7 +122,7 @@ https://www.nytimes.com/2026/12/11/style/virigil-abloh-thefashions.html
 `These stories may not have made the front page — but they certainly left an impression.`\
 https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
 
-**Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights**\
+**Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports**\
 `The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.`\
 https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
 
