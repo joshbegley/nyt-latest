@@ -1,3 +1,7 @@
+**India and Britain Are in a Standoff Over Scotch. Here’s a Taste.**\
+`There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.`\
+https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html
+
 **Israelis React to Country’s New Government**\
 `People in Tel Aviv reacted to Israel’s new government on Thursday after Gadi Eisenkot, a center-right former military chief of staff, replaced Benjamin Netanyahu as prime minister.`\
 https://www.nytimes.com/video/world/middleeast/100000011339062/israel-eisenkot-netanyahu-celebration.html
@@ -42,13 +46,13 @@ https://www.nytimes.com/2026/12/11/arts/television/justin-timberlake-documentary
 `Quotation of the Day for Friday, December 11, 2026.`\
 https://www.nytimes.com/2026/12/11/pageoneplus/quote-of-the-day-a-quirk-in-scheduling-may-boost-democrats-in-louisianas-runoffs.html
 
-**Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.**\
-`The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.`\
-https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html
-
 **Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way**\
 `Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.`\
 https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html
+
+**Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.**\
+`The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.`\
+https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html
 
 **Please Read This, Metro Guy, and Recognize Yourself**\
 `My missed connection must be out there somewhere.`\
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html
 **College Sports Bill Falters in the House, Likely Sealing Its Fate**\
 `A group of House Republicans joined Democrats in blocking debate on the legislation, forcing leaders to try to find another way forward and likely dooming its chances of enactment this year.`\
 https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html
-
-**Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister**\
-`Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”`\
-https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html
 
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
