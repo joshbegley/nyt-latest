@@ -1,3 +1,7 @@
+**The Enduring Pop Culture Life of ‘American Pie’**\
+`Don McLean’s 1971 hit song mourned the end of an era in music but kept finding new life in covers, remakes and at least one classic comedy film.`\
+https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html
+
 **Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’**\
 `The chief of the world’s nuclear inspection agency, Rafael Grossi, who wants to become U.N. secretary general, said a 2025 attack set back Iran’s nuclear program, but the months of war since have not.`\
 https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.ht
 **Looking Good, Feeling Great**\
 `A new newsletter about “beauty.”`\
 https://www.nytimes.com/2026/12/10/style/the-beholder-welcome.html
-
-**Ex-UFC Fighters Darrick Minner, Isaac Dulgarian Rigged Matches, Prosecutors Say**\
-`Two fighters, Darrick Minner and Isaac Dulgarian, made deals with gamblers to lose their bouts in exchange for bribes, according to court records.`\
-https://www.nytimes.com/2026/12/10/nyregion/ufc-fight-fixing-darrick-minner-isaac-dulgarian.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
