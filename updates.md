@@ -1,3 +1,7 @@
+**Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China**\
+`Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.`\
+https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html
+
 **Live Updates: Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
 `The police responded to a shooting at the Milwaukee Islamic Da’wa Center where worshipers were set to gather for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
