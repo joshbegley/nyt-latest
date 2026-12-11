@@ -46,13 +46,13 @@ https://www.nytimes.com/2026/12/11/arts/television/justin-timberlake-documentary
 `Quotation of the Day for Friday, December 11, 2026.`\
 https://www.nytimes.com/2026/12/11/pageoneplus/quote-of-the-day-a-quirk-in-scheduling-may-boost-democrats-in-louisianas-runoffs.html
 
-**Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way**\
-`Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.`\
-https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html
-
 **Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.**\
 `The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.`\
 https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html
+
+**Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way**\
+`Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.`\
+https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html
 
 **Please Read This, Metro Guy, and Recognize Yourself**\
 `My missed connection must be out there somewhere.`\
