@@ -1,3 +1,7 @@
+**The shooting follows over 70 attacks on U.S. mosques this year.**\
+`There have been more than 70 instances of anti-Muslim hate against mosques or Islamic schools in 2026, according to the Council on American-Islamic Relations.`\
+https://www.nytimes.com/2026/12/11/us/the-shooting-is-the-latest-violent-attack-at-an-american-mosque.html
+
 **Former Sheriff’s Deputy Gets Nearly 4 Years for Attacking Trans Man**\
 `The sentencing brought to a close a yearslong case that had sparked outrage in the L.G.B.T.Q. community in Los Angeles and resulted in the firing of nine sheriff’s deputies.`\
 https://www.nytimes.com/2026/12/11/us/los-angeles-sheriff-deputy-trans-man-assault.html
