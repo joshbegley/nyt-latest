@@ -186,7 +186,3 @@ https://www.nytimes.com/2026/12/11/movies/indie-films-queer-cinema.html
 `The growing backlash against A.I. is fueling a surge in practical effects in films like “The Odyssey” and “Project Hail Mary.”`\
 https://www.nytimes.com/2026/12/11/movies/practical-effects-odyssey-project-hail-mary.html
 
-**The Design Innovations That Power Home Gyms and Fitness Equipment**\
-`Personal fitness products like the Peloton trace their roots all the way back to the ancient Greeks. Since those early discoveries, innovation has been driven by both proven results and inflated promises.`\
-https://www.nytimes.com/interactive/2026/12/11/well/weights-treadmills-fitness-history.html
-
