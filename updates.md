@@ -1,3 +1,11 @@
+**The Man Who Bought Princess Diana’s ‘Revenge Dress’ Says He Was Prepared to Spend Even More**\
+`Jorge Yarur, the founder of Museo de la Moda in Chile, talks about what he’s going to do with the dress and why “it represents many things.”`\
+https://www.nytimes.com/2026/12/11/style/diana-revenge-dress-jorge-yarur-museo-de-la-moda-chile.html
+
+**Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile**\
+`The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.`\
+https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
+
 **Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap**\
 `U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.`\
 https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html
