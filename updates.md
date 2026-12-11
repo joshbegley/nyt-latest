@@ -1,3 +1,11 @@
+**Russia Car Bomb in Kyiv Kills at Least Four**\
+`A Russian car bomb attack was the first of its kind in the capital in nearly five years of full-scale war, raising questions on Russia’s new tactics against Ukraine.`\
+https://www.nytimes.com/video/world/europe/100000011339669/ukraine-russia-car-bomb-attack.html
+
+**A House Label From a Craft-Focused Marketplace**\
+`Old Stone Trade is known for gathering chic and carefully made clothes from all over the world. Now, its founder is designing her own.`\
+https://www.nytimes.com/2026/12/11/t-magazine/old-stone-trade-house-label.html
+
 **Court Orders Trump Administration to Release California Highway Funds**\
 `The appeals court found that a division of the Transportation Department had acted “contrary to the law” by withholding the funds in a dispute over trucking licenses for noncitizens.`\
 https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html
