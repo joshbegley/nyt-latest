@@ -1,5 +1,5 @@
 **Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
-`In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “race and gender discrimination.”`\
+`In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”`\
 https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html
 
 **Fire That Destroyed James Taylor’s Home Was Accidental, Officials Say**\
