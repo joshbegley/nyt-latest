@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 11, 2026**\
+`Blake Slonecker opens our solving weekend.`\
+https://www.nytimes.com/2026/12/10/crosswords/daily-puzzle-2026-12-11.html
+
 **‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci**\
 `Senator Rand Paul appeared to escalate a yearslong feud with Dr. Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.`\
 https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html

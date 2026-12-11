@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 11, 2026**\
+`Blake Slonecker opens our solving weekend.`\
+https://www.nytimes.com/2026/12/10/crosswords/daily-puzzle-2026-12-11.html
+
 **‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci**\
 `Senator Rand Paul appeared to escalate a yearslong feud with Dr. Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.`\
 https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democra
 **A Feast for a Crowd, or Just for Two**\
 `Dim sum means a party of 12 is an asset, never a liability.`\
 https://www.nytimes.com/2026/12/10/dining/a-feast-for-a-crowd-or-just-for-two.html
-
-**The Year’s Best Performances**\
-`Our culture critic hands out his own quirky awards for the year in acting.`\
-https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
