@@ -1,6 +1,6 @@
 **Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine**\
 `The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.`\
-https://www.nytimes.com/2026/12/10/us/politics/of-all-the-trains-on-the-northeast-corridor-joe-biden-walked-onto-mine.html
+https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html
 
 **Author Sarah Chihaya Has Died. Here’s How She Spent Her Final Months.**\
 `Facing a terminal diagnosis, Sarah Chihaya, a celebrated author and critic, went on a quest to find her last words.`\
@@ -34,7 +34,7 @@ https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-tr
 `Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence matters remained in limbo.`\
 https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html
 
-**Many American Jews See New Israeli Government as ‘Important Turning Point’**\
+**For American Jews, New Israeli Government Brings Both Relief and Dismay**\
 `Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.`\
 https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html
 
