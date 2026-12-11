@@ -1,3 +1,7 @@
+**Palestinians React to New Israeli Government and Netanyahu’s Ouster**\
+`Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html
+
 **Salman Rushdie’s Attacker Will Spend More Than 30 Years in Prison**\
 `A federal judge sentenced Hadi Matar to 10 years in prison for a terror conviction, adding to a 25-year sentence that had been imposed after he was convicted of attempted murder in state court.`\
 https://www.nytimes.com/2026/12/10/nyregion/hadi-matar-salman-rushdie-sentence.html
