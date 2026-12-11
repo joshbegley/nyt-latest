@@ -1,3 +1,7 @@
+**Author Sarah Chihaya Has Died. Here’s How She Spent Her Final Months.**\
+`Facing a terminal diagnosis, Sarah Chihaya, a celebrated author and critic, went on a quest to find her last words.`\
+https://www.nytimes.com/2026/12/10/nyregion/sarah-chihaya-art-illness-death.html
+
 **U.S. Will Close 10 Organ Donation Groups for Poor Performance**\
 `The government has warned for years that it would oust poor performers, including groups that had obtained fewer organs and arranged fewer transplants than expected.`\
 https://www.nytimes.com/2026/12/10/health/organ-donation-nonprofits-closing.html
