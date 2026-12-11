@@ -190,7 +190,3 @@ https://www.nytimes.com/interactive/2026/12/11/well/weights-treadmills-fitness-h
 `We must mourn Mr. Liang as the person he was, separate from what his life represents in the dying terrain of the American dream.`\
 https://www.nytimes.com/2026/12/11/opinion/jacky-liang-subway-murder-nyc.html
 
-**Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
-`In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”`\
-https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html
-
