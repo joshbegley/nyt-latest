@@ -1,3 +1,7 @@
+**Putin Says Trump Freed Russian State News Journalist Held by ICE**\
+`The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.`\
+https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
+
 **The Subway Killing, and Asians’ Fears**\
 `Asian readers respond to the killing of Liang Jiecai in the New York subway system last month.`\
 https://www.nytimes.com/2026/12/11/opinion/liang-jiecai-asians-fear.html

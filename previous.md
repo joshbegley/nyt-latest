@@ -1,3 +1,7 @@
+**Putin Says Trump Freed Russian State News Journalist Held by ICE**\
+`The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.`\
+https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
+
 **The Subway Killing, and Asians’ Fears**\
 `Asian readers respond to the killing of Liang Jiecai in the New York subway system last month.`\
 https://www.nytimes.com/2026/12/11/opinion/liang-jiecai-asians-fear.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/special-series/orville-peck-mask.html
 **Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money**\
 `The audit firm has been monitoring a Treasury Department account that holds revenue collected from Venezuela’s exports of natural resources.`\
 https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html
-
-**‘NBC100’: An ‘Office’ Reunion, No Leno and So Many Montages**\
-`The network celebrated its centennial with a three-hour live TV special featuring some of its best-known actors, comedians and commentators.`\
-https://www.nytimes.com/2026/12/11/arts/television/nbc-100-review.html
 
