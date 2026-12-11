@@ -1,3 +1,7 @@
+**New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment**\
+`The findings are preliminary, but point to progress in recent decades in treating an aggressive type of breast cancer.`\
+https://www.nytimes.com/2026/12/11/well/breast-cancer-metastatic-stop-treatment.html
+
 **Nvidia’s Bid to Allay Security Fears May Hit Its Customers**\
 `A proposed change to the chip maker’s business is meant to address national security concerns. But its effect on data center buyers of its process is unclear.`\
 https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html
 **The Upside to the Apocalypse: Time to Embrace ‘Postdoom’**\
 `Or how to be “postdoom.”`\
 https://www.nytimes.com/2026/12/11/style/apocolypse-end-times-history.html
-
-**Pavel Kolesnikov and Samson Tsoy: Music and Art Without Boundaries**\
-`Pavel Kolesnikov and Samson Tsoy’s concerts are influenced by visual art, and they have caught the attention of artists worldwide.`\
-https://www.nytimes.com/2026/12/11/arts/music/pavel-kolesnikov-samson-tsoy-piano.html
 
