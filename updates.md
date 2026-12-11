@@ -1,3 +1,7 @@
+**Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Dies at 81**\
+`Don McLean, the singer-songwriter behind the 1971 hit “American Pie,” died on Thursday in Rancho Mirage, Calif.`\
+https://www.nytimes.com/video/arts/music/100000011338966/don-mclean-american-pie-dead.html
+
 **Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’**\
 `Jimmy Kimmel said that Trump was not the first president with the F.B.I.’s “honorary special agent” title, “but he is the first 34-time convicted felon to get one.”`\
 https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html

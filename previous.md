@@ -1,3 +1,7 @@
+**Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Dies at 81**\
+`Don McLean, the singer-songwriter behind the 1971 hit “American Pie,” died on Thursday in Rancho Mirage, Calif.`\
+https://www.nytimes.com/video/arts/music/100000011338966/don-mclean-american-pie-dead.html
+
 **Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’**\
 `Jimmy Kimmel said that Trump was not the first president with the F.B.I.’s “honorary special agent” title, “but he is the first 34-time convicted felon to get one.”`\
 https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/nyregion/subway-service-conductors-nyc.html
 **Eric Adams Fined $25,000 for Using His Aide to Manage His Brownstone**\
 `She made a hefty salary from the city, but the aide spent time collecting rent, cleaning and arranging rat-fighting efforts at Mr. Adams’s building in Bedford-Stuyvesant.`\
 https://www.nytimes.com/2026/12/10/nyregion/eric-adams-fined-aide-conflict-interest.html
-
-**Rosalía Kicks Off ‘Popcast: Encore’**\
-`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
-https://www.nytimes.com/video/podcasts/100000011338349/rosalia-kicks-off-popcast-encore.html
 
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
