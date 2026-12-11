@@ -1,3 +1,11 @@
+**Russia Car Bomb in Kyiv Kills at Least Four**\
+`A Russian car bomb attack was the first of its kind in the capital in nearly five years of full-scale war, raising questions on Russia’s new tactics against Ukraine.`\
+https://www.nytimes.com/video/world/europe/100000011339669/ukraine-russia-car-bomb-attack.html
+
+**A House Label From a Craft-Focused Marketplace**\
+`Old Stone Trade is known for gathering chic and carefully made clothes from all over the world. Now, its founder is designing her own.`\
+https://www.nytimes.com/2026/12/11/t-magazine/old-stone-trade-house-label.html
+
 **Court Orders Trump Administration to Release California Highway Funds**\
 `The appeals court found that a division of the Transportation Department had acted “contrary to the law” by withholding the funds in a dispute over trucking licenses for noncitizens.`\
 https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-9-2026.html
 **Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War**\
 `The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries.`\
 https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html
-
-**Supreme Court Weighs Third-Country Deportations: What to Know**\
-`This week the Supreme Court heard oral arguments about one of the Trump era’s most disputed immigration policies: third-country deportations. Ann Marimow, Supreme Court reporter for The New York Times, joins “The Daily” to break down what happened in the courtroom, including the reaction from some conservative justices who appeared skeptical of the policy.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011339553/supreme-court-weighs-third-country-deportations-what-to-know.html
-
-**Sniffing Books**\
-`We look at some surprising wellness habits.`\
-https://www.nytimes.com/2026/12/11/briefing/sniffing-books.html
 

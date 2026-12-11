@@ -1,3 +1,11 @@
+**Court Orders Trump Administration to Release California Highway Funds**\
+`The appeals court found that a division of the Transportation Department had acted “contrary to the law” by withholding the funds in a dispute over trucking licenses for noncitizens.`\
+https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html
+
+**Supreme Court Will Review Trump’s U.S. Attorney Appointments**\
+`The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.`\
+https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html
+
 **Punch, Japan’s Lonely Monkey, Has Died**\
 `Japanese zoo officials said the macaque, who went viral for turning to a toy orangutan after his mother abandoned him, had been suffering from a parasitic infection.`\
 https://www.nytimes.com/video/world/asia/100000011339345/punch-japans-lonely-monkey-has-died.html
