@@ -1,3 +1,7 @@
+**Nvidia’s Bid to Allay Security Fears May Hit Its Customers**\
+`A proposed change to the chip maker’s business is meant to address national security concerns. But its effect on data center buyers of its process is unclear.`\
+https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html
+
 **Senate Democrats Ask How $300 Million Was Transferred to Fund D.C. Makeover**\
 `The incoming leaders of the Senate Appropriations Committee asked how a legal settlement paid by TikTok was shifted into a fund for the president’s projects.`\
 https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/style/apocolypse-end-times-history.html
 **Pavel Kolesnikov and Samson Tsoy: Music and Art Without Boundaries**\
 `Pavel Kolesnikov and Samson Tsoy’s concerts are influenced by visual art, and they have caught the attention of artists worldwide.`\
 https://www.nytimes.com/2026/12/11/arts/music/pavel-kolesnikov-samson-tsoy-piano.html
-
-**Anarchy in the U.K. … and Everywhere Else**\
-`Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.`\
-https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html
 

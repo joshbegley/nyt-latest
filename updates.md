@@ -1,3 +1,7 @@
+**Nvidia’s Bid to Allay Security Fears May Hit Its Customers**\
+`A proposed change to the chip maker’s business is meant to address national security concerns. But its effect on data center buyers of its process is unclear.`\
+https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html
+
 **Senate Democrats Ask How $300 Million Was Transferred to Fund D.C. Makeover**\
 `The incoming leaders of the Senate Appropriations Committee asked how a legal settlement paid by TikTok was shifted into a fund for the president’s projects.`\
 https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html
