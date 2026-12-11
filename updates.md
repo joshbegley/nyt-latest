@@ -1,3 +1,19 @@
+**Israelis React to Country’s New Government**\
+`People in Tel Aviv reacted to Israel’s new government on Thursday after Gadi Eisenkot, a center-right former military chief of staff, replaced Benjamin Netanyahu as prime minister.`\
+https://www.nytimes.com/video/world/middleeast/100000011339062/israel-eisenkot-netanyahu-celebration.html
+
+**NYC to Open 13,000 Additional Parking Spots for For-Hire Drivers**\
+`The new spots, most of which are in Manhattan, will allow the city’s Uber, Lyft and taxi drivers easier access to much-needed restrooms.`\
+https://www.nytimes.com/2026/12/11/nyregion/parking-bathrooms-drivers-taxi-lyft-uber.html
+
+**NYT Spelling Bee Answers for Decemeber 11, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/11/crosswords/spelling-bee-forum.html
+
+**‘Bad Day’ Review: It All Begins With a Blender Mishap**\
+`Cameron Diaz makes a return to raucous comedies as a stressed-out single mother hoping to keep a promise to her daughter.`\
+https://www.nytimes.com/2026/12/11/movies/bad-day-review-cameron-diaz.html
+
 **Xi’s Trump Card: Play Nice With the President and Tune Out Washington**\
 `As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.`\
 https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html
