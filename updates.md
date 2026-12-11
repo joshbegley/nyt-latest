@@ -1,3 +1,7 @@
+**Alexander Cooper Has Died. He Set the Template for Today’s Manhattan.**\
+`One critic said he “might be the most influential architect in New York” because he was responsible for so many major developments. He was 90.`\
+https://www.nytimes.com/2026/12/11/arts/design/alex-cooper-dead.html
+
 **Why the Chip Supply Chain Is So Concentrated**\
 `On “Hard Fork,” the New York Times tech reporter Tripp Mickle spoke with Gideon Lewis-Kraus, a staff writer at The New Yorker, about why the chip-making process is often monopolized by one or two companies.`\
 https://www.nytimes.com/video/technology/100000011340909/why-the-chip-supply-chain-is-so-concentrated.html

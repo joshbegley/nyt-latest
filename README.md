@@ -50,8 +50,8 @@ https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.h
 `Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.`\
 https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html
 
-**Live Updates: Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
-`The police responded to a shooting at the Milwaukee Islamic Dawah Center where worshipers were set to gather for afternoon prayers on Friday.`\
+**Live Updates: At Least One Dead in Shooting at a Milwaukee Mosque**\
+`The suspect was killed by a bystander, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were set to gather for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
 
 **After Palantir Outrage, Pioneer Works Admits to ‘Grave Misstep’**\
