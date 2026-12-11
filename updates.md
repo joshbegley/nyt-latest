@@ -1,3 +1,7 @@
+**‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci**\
+`Senator Rand Paul appeared to escalate a yearslong feud with Dr. Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.`\
+https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html
+
 **Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington**\
 `For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.`\
 https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html
