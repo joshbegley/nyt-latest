@@ -1,3 +1,15 @@
+**Leo Cardenas Has Died. He Was ‘Mr. Automatic’ as the Reds’ Shortstop.**\
+`He rose from poverty in Cuba to become a five-time All-Star known for his dependable defense.`\
+https://www.nytimes.com/2026/12/11/sports/leo-cardenas-reds-dead.html
+
+**Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders**\
+`A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.`\
+https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
+
+**Don’t Call Him a San Francisco Food Influencer. Call Him Mr. Mayor.**\
+`In search of everyman cred with voters, Daniel Lurie has become an accidental social media personality.`\
+https://www.nytimes.com/2026/12/11/dining/san-francisco-restaurants-mayor-daniel-lurie.html
+
 **The Jockey Saffie Osborne Is a Woman of Firsts**\
 `She became the first female jockey to win a British Classic and to win at Dubai’s Meydan Racecourse.`\
 https://www.nytimes.com/2026/12/11/sports/horse-racing/saffie-osborne-jockey.html
@@ -170,13 +182,13 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-m
 `“What exactly is a microchip?”`\
 https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 
-**A Supreme Court Showdown on Deportations**\
-`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
-https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
-
 **The Chips at the Center of Everything**\
 `Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
 https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
+
+**A Supreme Court Showdown on Deportations**\
+`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
+https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
 
 **U.S. Tells Cuba’s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak**\
 `Plus, the Friday News Quiz.`\
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/11/podcasts/the-headlines/cuba-biden-amtrak.html
 **NYT Connections Answers for December 12, 2026**\
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
 https://www.nytimes.com/2026/12/11/crosswords/connections-companion-1280.html
-
-**NYT Strands Hints for December 12, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
-https://www.nytimes.com/2026/12/11/crosswords/strands-sidekick-1014.html
-
-**Today’s Wordle Hints for December 12, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
-https://www.nytimes.com/2026/12/11/crosswords/wordle-review-2002.html
-
-**Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?**\
-`The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.`\
-https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html
 
