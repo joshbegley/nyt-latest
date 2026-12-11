@@ -1,3 +1,7 @@
+**Cyberattacks in Australia Target Major Companies and Banks**\
+`A wave of cyberattacks in Australia targeted banks, government offices and stores. Officials said the attacks were occurring every six minutes.`\
+https://www.nytimes.com/video/world/australia/100000011339625/australia-cyberattacks-banks-government.html
+
 **Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
 `Details of violence reported at the Milwaukee Islamic Da’wa Center were scant. Investigators raced to the scene.`\
 https://www.nytimes.com/2026/12/11/us/mosque-shooting-islamic-center-milwaukee-wisconsin.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.
 **The Man Who Bought Princess Diana’s ‘Revenge Dress’ Says He Was Prepared to Spend Even More**\
 `Jorge Yarur, the founder of Museo de la Moda in Chile, talks about what he’s going to do with the dress and why “it represents many things.”`\
 https://www.nytimes.com/2026/12/11/style/diana-revenge-dress-jorge-yarur-museo-de-la-moda-chile.html
-
-**Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap**\
-`U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.`\
-https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html
 

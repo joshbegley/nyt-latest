@@ -1,3 +1,15 @@
+**Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
+`Details of violence reported at the Milwaukee Islamic Da’wa Center were scant. Investigators raced to the scene.`\
+https://www.nytimes.com/2026/12/11/us/mosque-shooting-islamic-center-milwaukee-wisconsin.html
+
+**Inside the Tumult at New York Public Radio**\
+`Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.`\
+https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html
+
+**India’s Prime Minister Visits Canada and, Soon, the U.S.**\
+`Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.`\
+https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
+
 **Janelly Farías: The Rising Cost of Soccer Fandom**\
 `Record-breaking ticket prices to attend the 2026 World Cup show how far the sport has shifted from its humble origins as the people’s game.`\
 https://www.nytimes.com/2026/12/11/special-series/soccer-fandom-janelly-farias.html
