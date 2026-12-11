@@ -91,7 +91,7 @@ https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers
 https://www.nytimes.com/2026/12/11/podcasts/combat-sports-are-running-the-government.html
 
 **Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu**\
-`Prime Minister Gadi Eisenkot began assuming his responsibilities after Parliament ousted Benjamin Netanyahu’s far-right government.`\
+`The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.`\
 https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
 
 **Former Ukraine Army Chief Says the West Is Unready for Peril From Russia**\

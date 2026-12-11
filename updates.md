@@ -1,3 +1,7 @@
+**Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu**\
+`The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.`\
+https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
+
 **Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money**\
 `The audit firm has been monitoring a Treasury Department account that holds revenue collected from Venezuela’s exports of natural resources.`\
 https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html
