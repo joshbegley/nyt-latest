@@ -138,7 +138,7 @@ https://www.nytimes.com/2026/12/11/podcasts/affordable-little-luxuries-that-make
 `Both Schumer and Pelosi offered a model of how to say goodbye, with dignity and grace, on their own terms.`\
 https://www.nytimes.com/2026/12/11/opinion/schumer-pelosi-retiring-senate-biden-ginsburg.html
 
-**U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion**\
+**Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile**\
 `The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.`\
 https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 
