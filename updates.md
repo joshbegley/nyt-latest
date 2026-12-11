@@ -1,3 +1,19 @@
+**Leo Cardenas Has Died. He Was ‘Mr. Automatic’ as the Reds’ Shortstop.**\
+`He rose from poverty in Cuba to become a five-time All-Star known for his dependable defense.`\
+https://www.nytimes.com/2026/12/11/sports/leo-cardenas-reds-dead.html
+
+**Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders**\
+`A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.`\
+https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
+
+**Don’t Call Him a San Francisco Food Influencer. Call Him Mr. Mayor.**\
+`In search of everyman cred with voters, Daniel Lurie has become an accidental social media personality.`\
+https://www.nytimes.com/2026/12/11/dining/san-francisco-restaurants-mayor-daniel-lurie.html
+
+**The Jockey Saffie Osborne Is a Woman of Firsts**\
+`She became the first female jockey to win a British Classic and to win at Dubai’s Meydan Racecourse.`\
+https://www.nytimes.com/2026/12/11/sports/horse-racing/saffie-osborne-jockey.html
+
 **House Passes Farm Bill, but Its Fate Remains Uncertain**\
 `The legislation reauthorizing food and farming programs has not been updated since 2018. It was not clear whether it could make it through the Senate in the little remaining time left in this Congress.`\
 https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html
