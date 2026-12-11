@@ -110,13 +110,13 @@ https://www.nytimes.com/2026/12/11/opinion/hegseth-defense-war-budget-congress.h
 `The panic over Gen Z says as much about older generations as it does about us.`\
 https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html
 
-**Hanukkah Is the Reason for the Season**\
-`Even though Hanukkah is dominant, there are other holidays, like, for example, Christmas.`\
-https://www.nytimes.com/2026/12/11/opinion/holidays-hanukkah-christmas.html
-
 **8 New Movies Our Critics Are Talking About This Week**\
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
 https://www.nytimes.com/2026/12/11/movies/new-movies-this-week-critics.html
+
+**Hanukkah Is the Reason for the Season**\
+`Even though Hanukkah is dominant, there are other holidays, like, for example, Christmas.`\
+https://www.nytimes.com/2026/12/11/opinion/holidays-hanukkah-christmas.html
 
 **Carrier Snails Actively Choose What to Collect, a New Study Suggests**\
 `Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?`\
