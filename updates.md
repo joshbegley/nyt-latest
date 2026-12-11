@@ -1,3 +1,7 @@
+**Xi’s Trump Card: Play Nice With the President and Tune Out Washington**\
+`As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.`\
+https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html
+
 **Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Dies at 81**\
 `Don McLean, the singer-songwriter behind the 1971 hit “American Pie,” died on Thursday in Rancho Mirage, Calif.`\
 https://www.nytimes.com/video/arts/music/100000011338966/don-mclean-american-pie-dead.html
