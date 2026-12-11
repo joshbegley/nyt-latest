@@ -1,3 +1,11 @@
+**The Hometown Hero Ka Ying Rising Continues to Dominate Horse Racing**\
+`The 6-year-old gelding has won 23 times in 26 starts and is the highest-rated horse in the world.`\
+https://www.nytimes.com/2026/12/11/sports/horse-racing/ka-ying-rising.html
+
+**Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’**\
+`The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.`\
+https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html
+
 **The Standard for Horse Racing Resides in Hong Kong**\
 `As the sport struggles, the Hong Kong Jockey Club runs clean events and has become one of the world’s most admired racetrack operators.`\
 https://www.nytimes.com/2026/12/11/sports/horse-racing/hong-kong-jockey-club.html
