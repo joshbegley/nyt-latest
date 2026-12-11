@@ -1,3 +1,7 @@
+**He Helped Topple Maduro. A Giant Oil Deal Was His Reward**\
+`Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.`\
+https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
+
 **Live Video Streamed Out to the World During Milwaukee Mosque Attack**\
 `“I hope that this is not something that people think this is entertainment,” said Milwaukee’s police chief. “This is not a game.”`\
 https://www.nytimes.com/2026/12/11/us/live-stream-milwaukee-islamic-center-shooting.html
@@ -181,12 +185,4 @@ https://www.nytimes.com/2026/12/11/dining/san-francisco-restaurants-mayor-daniel
 **The Jockey Saffie Osborne Is a Woman of Firsts**\
 `She became the first female jockey to win a British Classic and to win at Dubai’s Meydan Racecourse.`\
 https://www.nytimes.com/2026/12/11/sports/horse-racing/saffie-osborne-jockey.html
-
-**House Passes Farm Bill, but Its Fate Remains Uncertain**\
-`The legislation reauthorizing food and farming programs has not been updated since 2018. It was not clear whether it could make it through the Senate in the little remaining time left in this Congress.`\
-https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html
-
-**Flashback: Your Weekly History Quiz, Dec. 12, 2026**\
-`Can you sort 8 historical events?`\
-https://www.nytimes.com/interactive/2026/12/11/upshot/flashback.html
 
