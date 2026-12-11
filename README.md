@@ -1,3 +1,7 @@
+**Supreme Court Will Review Trump’s Loyalist Picks for U.S. Attorney**\
+`The justices will decide whether the president’s appointments violate a federal law outlining the process for filling federal government vacancies.`\
+https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html
+
 **Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China**\
 `Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.`\
 https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html
 **The Best Horror, Science Fiction, Action and International Movies of the Year**\
 `From nights in demonic woods to days with multiple Vince Vaughns, a collection of the most intriguing genre movies this year.`\
 https://www.nytimes.com/2026/12/11/movies/the-best-horror-science-fiction-action-and-international-movies-of-the-year.html
-
-**Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules**\
-`By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.`\
-https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html
 
