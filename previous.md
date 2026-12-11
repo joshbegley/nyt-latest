@@ -1,3 +1,7 @@
+**Palestinians Express Cautious Optimism for Relief Under a New Government**\
+`Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/israel-palestinians-cautious-optimism.html
+
 **Israel Swears In New Government, Ending Netanyahu’s Rule**\
 `Israel’s Parliament swore in a new government on Thursday, ousting Prime Minister Benjamin Netanyahu. Gadi Eisenkot, the center-right former military chief of staff, became Israel’s new prime minister.`\
 https://www.nytimes.com/video/world/middleeast/100000011338129/israel-eisenkot-government-knesset-vote.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html
 **Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison**\
 `Dana Williamson, a Democratic political strategist, has been influential in shaping state policy. She pleaded guilty to felonies for her role in a corruption scheme.`\
 https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html
-
-**What Earth Scientists Are Talking About This Week**\
-`Thousands of researchers convened in San Francisco to ponder all things Earth and climate and space.`\
-https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

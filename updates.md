@@ -1,3 +1,7 @@
+**Palestinians Express Cautious Optimism for Relief Under a New Government**\
+`Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.`\
+https://www.nytimes.com/2026/12/10/world/middleeast/israel-palestinians-cautious-optimism.html
+
 **Israel Swears In New Government, Ending Netanyahu’s Rule**\
 `Israel’s Parliament swore in a new government on Thursday, ousting Prime Minister Benjamin Netanyahu. Gadi Eisenkot, the center-right former military chief of staff, became Israel’s new prime minister.`\
 https://www.nytimes.com/video/world/middleeast/100000011338129/israel-eisenkot-government-knesset-vote.html
