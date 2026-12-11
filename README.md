@@ -1,3 +1,7 @@
+**Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China**\
+`Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.`\
+https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html
+
 **Live Updates: Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
 `The police responded to a shooting at the Milwaukee Islamic Da’wa Center where worshipers were set to gather for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/movies/the-best-horror-science-fiction-action
 **Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules**\
 `By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.`\
 https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html
-
-**Carnival Agrees to Pay $10.1 Million for Wastewater Violations**\
-`Over the past decade, the popular cruise ship company committed thousands of offenses.`\
-https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html
 
