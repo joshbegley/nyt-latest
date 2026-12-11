@@ -1,3 +1,27 @@
+**Fire That Destroyed James Taylor’s Home Was Accidental, Officials Say**\
+`The blaze in the Berkshires this week consumed the home of the singer, a six-time Grammy winner with deep roots in Massachusetts.`\
+https://www.nytimes.com/2026/12/11/us/james-taylor-fire-accidental.html
+
+**Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’**\
+`The Connecticut senator said federal agencies should investigate whether Google used its large presence in U.S. schools to push its A.I. into classrooms.`\
+https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html
+
+**Corrections: Dec. 11, 2026**\
+`Corrections that appeared in print on Friday, Dec. 11, 2026.`\
+https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-11-2026.html
+
+**Corrections: Dec. 9, 2026**\
+`Corrections that appeared in print on Wednesday, Dec. 9, 2026.`\
+https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-9-2026.html
+
+**Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War**\
+`The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries`\
+https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html
+
+**A Supreme Court Showdown on Deportations**\
+`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
+https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
+
 **Supreme Court Weighs Third-Country Deportations: What to Know**\
 `This week the Supreme Court heard oral arguments about one of the Trump era’s most disputed immigration policies: third-country deportations. Ann Marimow, Supreme Court reporter for The New York Times, joins “The Daily” to break down what happened in the courtroom, including the reaction from some conservative justices who appeared skeptical of the policy.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011339553/supreme-court-weighs-third-country-deportations-what-to-know.html

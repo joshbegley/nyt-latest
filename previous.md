@@ -1,3 +1,23 @@
+**Fire That Destroyed James Taylor’s Home Was Accidental, Officials Say**\
+`The blaze in the Berkshires this week consumed the home of the singer, a six-time Grammy winner with deep roots in Massachusetts.`\
+https://www.nytimes.com/2026/12/11/us/james-taylor-fire-accidental.html
+
+**Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’**\
+`The Connecticut senator said federal agencies should investigate whether Google used its large presence in U.S. schools to push its A.I. into classrooms.`\
+https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html
+
+**Corrections: Dec. 11, 2026**\
+`Corrections that appeared in print on Friday, Dec. 11, 2026.`\
+https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-11-2026.html
+
+**Corrections: Dec. 9, 2026**\
+`Corrections that appeared in print on Wednesday, Dec. 9, 2026.`\
+https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-9-2026.html
+
+**Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War**\
+`The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries`\
+https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html
+
 **Supreme Court Weighs Third-Country Deportations: What to Know**\
 `This week the Supreme Court heard oral arguments about one of the Trump era’s most disputed immigration policies: third-country deportations. Ann Marimow, Supreme Court reporter for The New York Times, joins “The Daily” to break down what happened in the courtroom, including the reaction from some conservative justices who appeared skeptical of the policy.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011339553/supreme-court-weighs-third-country-deportations-what-to-know.html
@@ -118,7 +138,7 @@ https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 `Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
 https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
 
-**The Supreme Court Weighs In on Third-Country Deportations**\
+**A Supreme Court Showdown on Deportations**\
 `While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
 https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
 
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 **Hegseth Wants $1.5 Trillion From Congress. Can He Be Trusted With It?**\
 `Congress’s reluctance to approve a military budget reflects a lack of trust in the Pentagon’s leader.`\
 https://www.nytimes.com/2026/12/11/opinion/hegseth-defense-war-budget-congress.html
-
-**How to Understand Gen Z**\
-`The panic over Gen Z says as much about older generations as it does about us.`\
-https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html
-
-**8 New Movies Our Critics Are Talking About This Week**\
-`Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
-https://www.nytimes.com/2026/12/11/movies/new-movies-this-week-critics.html
-
-**What if Everybody Celebrated Hanukkah?**\
-`Even though Hanukkah is dominant, there are other holidays, like, for example, Christmas.`\
-https://www.nytimes.com/2026/12/11/opinion/holidays-hanukkah-christmas.html
-
-**Carrier Snails Actively Choose What to Collect, a New Study Suggests**\
-`Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?`\
-https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html
-
-**The Best TV Shows of the 21st Century: Zach Cherry on ‘The Rehearsal’**\
-`The “Severance” actor discussed Nathan Fielder’s singular brand of comedy and what makes his work so funny, unsettling and (sometimes) surprisingly moving.`\
-https://www.nytimes.com/2026/12/11/podcasts/zach-cherry-the-rehearsal.html
 
