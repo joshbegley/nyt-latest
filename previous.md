@@ -1,3 +1,7 @@
+**Palestinians Weigh In After Eisenkot Becomes Israel’s New Prime Minister**\
+`Palestinians in Gaza and the West Bank were unsure whether Israel’s new prime minister, Gadi Eisenkot, would bring change after he ousted Benjamin Netanyahu’s far-right government.`\
+https://www.nytimes.com/video/world/middleeast/100000011339313/israel-eisenkot-prime-minister-palestinians.html
+
 **The Hometown Hero Ka Ying Rising Continues to Dominate Horse Racing**\
 `The 6-year-old gelding has won 23 times in 26 starts and is the highest-rated horse in the world.`\
 https://www.nytimes.com/2026/12/11/sports/horse-racing/ka-ying-rising.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-m
 **The Chips at the Center of Everything**\
 `“What exactly is a microchip?”`\
 https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
-
-**The Chips at the Center of Everything**\
-`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
-https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
 
