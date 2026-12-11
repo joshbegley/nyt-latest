@@ -194,7 +194,7 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-m
 `“What exactly is a microchip?”`\
 https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 
-**A Supreme Court Showdown on Deportations**\
-`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
-https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
+**The Chips at the Center of Everything**\
+`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
+https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
 
