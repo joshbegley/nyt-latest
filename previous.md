@@ -1,3 +1,7 @@
+**Maryland Declares Emergency Amid Cyberattack on Unemployment Systems**\
+`The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.`\
+https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html
+
 **In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash**\
 `An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.`\
 https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/us/american-bar-association-accreditation-tru
 **Oil Prices Drop to Lowest Level in Months**\
 `Optimism about a potential easing of tensions in the Middle East has driven oil prices down about 25 percent since the end of October.`\
 https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html
-
-**Orville Peck: I Am Not Anonymous**\
-`In our world of oversharing, my mask allows for the magic and potential of uncertainty.`\
-https://www.nytimes.com/2026/12/11/special-series/orville-peck-mask.html
 
