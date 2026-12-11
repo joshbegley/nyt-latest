@@ -1,3 +1,7 @@
+**Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
+`In a 48-page lawsuit, Ms. Tanner said she was fired because she complained about a culture of “race and gender discrimination.”`\
+https://www.nytimes.com/interactive/2026/12/11/business/media/nypr-tanner-lawsuit.html
+
 **Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence**\
 `The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.`\
 https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html

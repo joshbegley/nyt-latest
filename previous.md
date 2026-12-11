@@ -1,3 +1,7 @@
+**Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
+`In a 48-page lawsuit, Ms. Tanner said she was fired because she complained about a culture of “race and gender discrimination.”`\
+https://www.nytimes.com/interactive/2026/12/11/business/media/nypr-tanner-lawsuit.html
+
 **This Year, Queer Cinema Took a Moment to Have a Good Time Being Bad**\
 `Films like “Teenage Sex and Death at Camp Miasma" and “Pillion” made audiences feel frisky … and they loved it.`\
 https://www.nytimes.com/2026/12/11/movies/indie-films-queer-cinema.html
@@ -154,13 +158,13 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-m
 `“What exactly is a microchip?”`\
 https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 
-**A Supreme Court Showdown on Deportations**\
-`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
-https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
-
 **The Chips at the Center of Everything**\
 `Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
 https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
+
+**A Supreme Court Showdown on Deportations**\
+`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
+https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
 
 **U.S. Tells Cuba’s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak**\
 `Plus, the Friday News Quiz.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meet
 **Former Ukraine Army Chief Says the West Is Unready for Peril From Russia**\
 `In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.`\
 https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html
-
-**N.F.L. Head Coaches on the Hot Seat**\
-`Plus, LeBron James’s impact in Philadelphia.`\
-https://www.nytimes.com/2026/12/11/podcasts/nfl-head-coaches-on-the-hot-seat.html
 
