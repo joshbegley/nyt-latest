@@ -178,10 +178,6 @@ https://www.nytimes.com/video/world/europe/100000011337294/putin-news-conference
 `It may have turned a corner by voting out Netanyahu, but things could get ugly.`\
 https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html
 
-**Looking Good, Feeling Great**\
-`A new newsletter about “beauty.”`\
-https://www.nytimes.com/2026/12/10/style/the-beholder-welcome.html
-
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
