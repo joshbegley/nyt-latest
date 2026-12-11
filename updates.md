@@ -1,3 +1,11 @@
+**Mississippi Passes State Legislative Redistricting Plan in Bid to Help Republicans**\
+`The new map is the second time this month that Mississippi has capitalized on a weakened Voting Rights Act to increase the chances of flipping seats to Republicans.`\
+https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html
+
+**Supreme Court Will Review Trump’s Loyalist Picks for U.S. Attorney**\
+`The justices will decide whether the president’s appointments violate a federal law outlining the process for filling federal government vacancies.`\
+https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html
+
 **Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know**\
 `Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.`\
 https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
