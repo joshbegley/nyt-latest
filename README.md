@@ -1,3 +1,27 @@
+**Supreme Court Weighs Third-Country Deportations: What to Know**\
+`This week the Supreme Court heard oral arguments about one of the Trump era’s most disputed immigration policies: third-country deportations. Ann Marimow, Supreme Court reporter for The New York Times, joins “The Daily” to break down what happened in the courtroom, including the reaction from some conservative justices who appeared skeptical of the policy.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011339553/supreme-court-weighs-third-country-deportations-what-to-know.html
+
+**Sniffing Books**\
+`We look at some surprising wellness habits.`\
+https://www.nytimes.com/2026/12/11/briefing/sniffing-books.html
+
+**Mindy Kaling and the GLP-1 Debate**\
+`It’s become commonplace for celebrities to lose weight and hide or deny how they did it. But it should still surprise us that it took them so long to surrender.`\
+https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html
+
+**Don’t Skip the Lemon in This Creamy Lasagna Soup**\
+`And more popular recipes from the week.`\
+https://www.nytimes.com/2026/12/11/dining/dont-skip-the-lemon-in-this-creamy-lasagna-soup.html
+
+**N.I.H. Slowed Grant Funding While Hunting for Words Like ‘Minority’**\
+`Federal payments were much more likely to be held up if a grant contained disfavored terms, according to new research.`\
+https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html
+
+**The Best Horror, Science Fiction, Action and International Movies of the Year**\
+`From nights in demonic woods to days with multiple Vince Vaughns, a collection of the most intriguing genre movies this year.`\
+https://www.nytimes.com/2026/12/11/movies/the-best-horror-science-fiction-action-and-international-movies-of-the-year.html
+
 **Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules**\
 `By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.`\
 https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html
@@ -162,7 +186,7 @@ https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pand
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
 https://www.nytimes.com/2026/12/11/movies/new-movies-this-week-critics.html
 
-**Hanukkah Is the Reason for the Season**\
+**What if Everybody Celebrated Hanukkah?**\
 `Even though Hanukkah is dominant, there are other holidays, like, for example, Christmas.`\
 https://www.nytimes.com/2026/12/11/opinion/holidays-hanukkah-christmas.html
 
@@ -173,28 +197,4 @@ https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html
 **The Best TV Shows of the 21st Century: Zach Cherry on ‘The Rehearsal’**\
 `The “Severance” actor discussed Nathan Fielder’s singular brand of comedy and what makes his work so funny, unsettling and (sometimes) surprisingly moving.`\
 https://www.nytimes.com/2026/12/11/podcasts/zach-cherry-the-rehearsal.html
-
-**What Makes Nathan Fielder Break Character?**\
-`What does it take to make Nathan Fielder laugh? On “The Book Review” podcast, Zach Cherry, an actor on “Severance” and a longtime improviser, breaks down a rare moment in “The Rehearsal” when even Fielder couldn’t anticipate what would happen next.`\
-https://www.nytimes.com/video/podcasts/100000011338589/what-makes-nathan-fielder-break-character.html
-
-**The Magic Trick of Nathan Fielder’s Comedy**\
-`What do magic and comedy have in common? On “The Book Review” podcast, the “Severance” actor Zach Cherry explores Nathan Fielder’s fascination with magic and explains why a great punchline, like a great magic trick, depends on misdirection.`\
-https://www.nytimes.com/video/podcasts/100000011338790/the-magic-trick-of-nathan-fielders-comedy.html
-
-**What Lies Ahead for Charters and District Schools?**\
-`As enrollment declines in traditional public schools, charters are trying to get the cap on their numbers lifted.`\
-https://www.nytimes.com/2026/12/11/nyregion/what-lies-ahead-for-charters-and-district-schools.html
-
-**Since 2009, Even Buffett Didn’t Beat the Stock Market**\
-`When you include dividends, Berkshire Hathaway’s returns lagged those of S&P 500 index funds. No wonder the great investor recommended them.`\
-https://www.nytimes.com/2026/12/11/business/buffett-stock-market-dividends-index-funds.html
-
-**‘The Holiday’ Is 20 Years Old. Let’s Chat About It.**\
-`Revisit Nancy Meyers’s rom-com for its 20th anniversary and join us in the chat.`\
-https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html
-
-**Word of the Day: digression**\
-`This word has appeared in 43 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/11/learning/word-of-the-day-digression.html
 
