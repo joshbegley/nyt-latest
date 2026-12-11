@@ -1,3 +1,11 @@
+**‘NBC 100’: An ‘Office’ Reunion, No Leno and So Many Montages**\
+`The network celebrated its centennial with a three-hour live TV special featuring some of its best-known actors, comedians and commentators.`\
+https://www.nytimes.com/2026/12/11/arts/television/nbc-100-review.html
+
+**Donating to Charity Has an Added Bonus This Year: A Tax Deduction**\
+`People who don’t itemize have been unable in recent years to claim a deduction for contributions. But the 2025 tax law changed that. Itemizers also face new rules.`\
+https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html
+
 **The new Guggenheim Abu Dhabi museum opens in the United Arab Emirates.**\
 `Opening of the new Guggenheim Abu Dhabi art museum designed by Frank Gehry on Saadiyat Island, Abu Dhabi.`\
 https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/11/us/chicago-budget-credit-brandon-johnson.html
 **Vintage or Modern? Choose Your Favorite Home in Brussels.**\
 `For sale this week: A townhouse with period charm, a renovated midcentury suburban flat and a contemporary condominium with a terrace.`\
 https://www.nytimes.com/2026/12/11/realestate/vintage-or-modern-choose-your-favorite-home-in-brussels.html
-
-**What to Know About Traveling With GLP-1s**\
-`Safely packing weight-loss drugs and steering clear of side effects can take extra planning. Here are some tips for GLP-1 users to smooth their journeys.`\
-https://www.nytimes.com/2026/12/11/travel/how-to-travel-with-glp-1s.html
-
-**Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.**\
-`Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.`\
-https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html
 
