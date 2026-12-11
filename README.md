@@ -1,3 +1,7 @@
+**Punch, Japan’s Lonely Monkey, Has Died**\
+`Japanese zoo officials said the macaque, who went viral for turning to a toy orangutan after his mother abandoned him, had been suffering from a parasitic infection.`\
+https://www.nytimes.com/video/world/asia/100000011339345/punch-japans-lonely-monkey-has-died.html
+
 **How to Take the Perfect Bath**\
 `An aesthetician, a dancer and a model share their multistep routines.`\
 https://www.nytimes.com/2026/12/11/t-magazine/bath-routine-oils-candles-towels.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/briefing/sniffing-books.html
 **What Mindy Kaling Left Out of Her GLP-1 Confession**\
 `It’s become commonplace for celebrities to lose weight and hide or deny how they did it. But it should still surprise us that it took them so long to surrender.`\
 https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html
-
-**Don’t Skip the Lemon in This Creamy Lasagna Soup**\
-`And more popular recipes from the week.`\
-https://www.nytimes.com/2026/12/11/dining/dont-skip-the-lemon-in-this-creamy-lasagna-soup.html
 

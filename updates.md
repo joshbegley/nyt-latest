@@ -1,3 +1,11 @@
+**How to Take the Perfect Bath**\
+`An aesthetician, a dancer and a model share their multistep routines.`\
+https://www.nytimes.com/2026/12/11/t-magazine/bath-routine-oils-candles-towels.html
+
+**Supreme Court Will Review Trump’s U.S. Attorney Appointments**\
+`The justices will decide whether the president’s appointments violate a federal law outlining the process for filling federal government vacancies.`\
+https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html
+
 **Mississippi Passes State Legislative Redistricting Plan in Bid to Help Republicans**\
 `The new map is the second time this month that Mississippi has capitalized on a weakened Voting Rights Act to increase the chances of flipping seats to Republicans.`\
 https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html
