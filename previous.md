@@ -1,3 +1,11 @@
+**Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money**\
+`The audit firm has been monitoring a Treasury Department account that holds revenue collected from Venezuela’s exports of natural resources.`\
+https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html
+
+**Oil Prices Drop to Lowest Level in Months**\
+`Optimism about a potential easing of tensions in the Middle East has driven oil prices down about 25 percent since the end of October.`\
+https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html
+
 **‘NBC 100’: An ‘Office’ Reunion, No Leno and So Many Montages**\
 `The network celebrated its centennial with a three-hour live TV special featuring some of its best-known actors, comedians and commentators.`\
 https://www.nytimes.com/2026/12/11/arts/television/nbc-100-review.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/11/us/daughters-of-the-american-revolution-trans
 **Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race**\
 `An alliance between three major firms could help strengthen Europe’s space sector, which has lagged behind those of the United States and China.`\
 https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html
-
-**Chicago’s Finances Are a Mess. Taxpayers Could Pay the Price.**\
-`Pensions, police settlements and social programs are straining the budget. As a possible bond rating downgrade looms, city leaders remain at odds.`\
-https://www.nytimes.com/2026/12/11/us/chicago-budget-credit-brandon-johnson.html
-
-**Vintage or Modern? Choose Your Favorite Home in Brussels.**\
-`For sale this week: A townhouse with period charm, a renovated midcentury suburban flat and a contemporary condominium with a terrace.`\
-https://www.nytimes.com/2026/12/11/realestate/vintage-or-modern-choose-your-favorite-home-in-brussels.html
 
