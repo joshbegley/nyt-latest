@@ -1,3 +1,11 @@
+**C.D.C. Updates Measles Death Tally to 17, Ending Feud With States**\
+`The agency changed its total after a group of disease experts established a national definition for what counts as a death from the disease.`\
+https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html
+
+**The Void Left by Virgil Abloh**\
+`His obsession with pop culture made his designs feel vital.`\
+https://www.nytimes.com/2026/12/11/style/virigil-abloh-thefashions.html
+
 **Did You Follow the News Below the Fold? Take Our Year-End Quiz**\
 `These stories may not have made the front page — but they certainly left an impression.`\
 https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
