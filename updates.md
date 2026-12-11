@@ -1,3 +1,7 @@
+**The Enduring Pop Culture Life of ‘American Pie’**\
+`Don McLean’s 1971 hit song mourned the end of an era in music but kept finding new life in covers, remakes and at least one classic comedy film.`\
+https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html
+
 **Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’**\
 `The chief of the world’s nuclear inspection agency, Rafael Grossi, who wants to become U.N. secretary general, said a 2025 attack set back Iran’s nuclear program, but the months of war since have not.`\
 https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html
