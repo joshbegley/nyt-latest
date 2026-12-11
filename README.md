@@ -1,3 +1,11 @@
+**The Subway Killing, and Asians’ Fears**\
+`Asian readers respond to the killing of Liang Jiecai in the New York subway system last month.`\
+https://www.nytimes.com/2026/12/11/opinion/liang-jiecai-asians-fear.html
+
+**Big East Coast Storm Will Bring Rain Instead of Snow, Weather Forecasters Say**\
+`But it won’t bring snow. Instead, heavy rain and warm temperatures will feel decidedly un-December-like, forecasters said.`\
+https://www.nytimes.com/2026/12/11/weather/east-coast-storm-rain-snow-forecast.html
+
 **Trump Inaugural Fund Moved Nearly $170 Million to His Library**\
 `The transfer means that a majority of the money raised for Donald Trump’s inauguration was not ultimately used for that purpose.`\
 https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.
 **‘NBC100’: An ‘Office’ Reunion, No Leno and So Many Montages**\
 `The network celebrated its centennial with a three-hour live TV special featuring some of its best-known actors, comedians and commentators.`\
 https://www.nytimes.com/2026/12/11/arts/television/nbc-100-review.html
-
-**Donating to Charity Has an Added Bonus This Year: A Tax Deduction**\
-`People who don’t itemize have been unable in recent years to claim a deduction for contributions. But the 2025 tax law changed that. Itemizers also face new rules.`\
-https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html
-
-**New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates**\
-`Inside the new Guggenheim Abu Dhabi museum of modern and contemporary art designed by Frank Gehry on Saadiyat Island.`\
-https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html
 
