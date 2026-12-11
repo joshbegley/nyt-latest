@@ -1,3 +1,7 @@
+**Federal Authorities Raid Headquarters of Shen Yen Dance Group**\
+`The group, which is run by the Falun Gong religious movement, came under heightened scrutiny following an investigation by The New York Times.`\
+https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html
+
 **Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine**\
 `The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.`\
 https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barcla
 **Christina Koch: Here’s Why We Travel Farther Into Space**\
 `Exploring the unknown isn’t just about the scientific breakthroughs — it’s a part of the inherent curiosity that makes us human.`\
 https://www.nytimes.com/2026/12/10/special-series/christina-koch-artemis-moon.html
-
-**Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’**\
-`The Nvidia scandal has exposed the differences between two men widely seen as the leading Republican presidential contenders for 2028.`\
-https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

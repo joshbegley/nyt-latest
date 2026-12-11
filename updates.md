@@ -1,3 +1,15 @@
+**Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine**\
+`The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.`\
+https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html
+
+**For American Jews, New Israeli Government Brings Both Relief and Dismay**\
+`Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.`\
+https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html
+
+**Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect**\
+`Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. In an unexpected twist, the owl died of suspected rodenticide poisoning, an official said.`\
+https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html
+
 **Author Sarah Chihaya Has Died. Here’s How She Spent Her Final Months.**\
 `Facing a terminal diagnosis, Sarah Chihaya, a celebrated author and critic, went on a quest to find her last words.`\
 https://www.nytimes.com/2026/12/10/nyregion/sarah-chihaya-art-illness-death.html
