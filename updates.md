@@ -1,3 +1,11 @@
+**Archaeologists Uncover Rare Details Inside Ancient Nubian Church**\
+`Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.`\
+https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html
+
+**Democrats Embrace Generational Change — Just Not All at Once**\
+`Democrats in Congress agreed to eventually impose term limits on committee leaders, but they also re-elected some of their longest-serving and oldest members for key posts.`\
+https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html
+
 **Live Updates: Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
 `The police responded to a shooting at the Milwaukee Islamic Dawah Center where worshipers were set to gather for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
