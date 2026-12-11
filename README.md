@@ -1,3 +1,7 @@
+**Author Sarah Chihaya Has Died. Here’s How She Spent Her Final Months.**\
+`Facing a terminal diagnosis, Sarah Chihaya, a celebrated author and critic, went on a quest to find her last words.`\
+https://www.nytimes.com/2026/12/10/nyregion/sarah-chihaya-art-illness-death.html
+
 **Salman Rushdie’s Attacker Will Spend More Than 30 Years in Prison**\
 `A federal judge sentenced Hadi Matar to 10 years in prison for a terror conviction, adding to a 25-year sentence that had been imposed after he was convicted of attempted murder in state court.`\
 https://www.nytimes.com/2026/12/10/nyregion/hadi-matar-salman-rushdie-sentence.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/special-series/christina-koch-artemis-moon.ht
 **Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’**\
 `The Nvidia scandal has exposed the differences between two men widely seen as the leading Republican presidential contenders for 2028.`\
 https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html
-
-**Senators Vent Frustration With the Iran War and Those Running It**\
-`The criticism from Republicans and Democrats at a routine confirmation hearing revealed a growing desire to demand accountability from the Pentagon.`\
-https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

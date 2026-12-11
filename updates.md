@@ -1,3 +1,7 @@
+**U.S. Will Close 10 Organ Donation Groups for Poor Performance**\
+`The government has warned for years that it would oust poor performers, including groups that had obtained fewer organs and arranged fewer transplants than expected.`\
+https://www.nytimes.com/2026/12/10/health/organ-donation-nonprofits-closing.html
+
 **Palestinians React to New Israeli Government and Netanyahu’s Ouster**\
 `Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.`\
 https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html

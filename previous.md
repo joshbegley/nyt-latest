@@ -134,7 +134,7 @@ https://www.nytimes.com/2026/12/10/realestate/ai-photos-are-flooding-real-estate
 `Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif.`\
 https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html
 
-**U.S. Will Close 14 Organ Donation Groups for Poor Performance**\
+**U.S. Will Close 10 Organ Donation Groups for Poor Performance**\
 `The government has warned for years that it would oust poor performers, including groups that had obtained fewer organs and arranged fewer transplants than expected.`\
 https://www.nytimes.com/2026/12/10/health/organ-donation-nonprofits-closing.html
 
