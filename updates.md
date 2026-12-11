@@ -1,3 +1,19 @@
+**Janelly Farías: The Rising Cost of Soccer Fandom**\
+`Record-breaking ticket prices to attend the 2026 World Cup show how far the sport has shifted from its humble origins as the people’s game.`\
+https://www.nytimes.com/2026/12/11/special-series/soccer-fandom-janelly-farias.html
+
+**Inside the Tumult at New York Public Radio**\
+`Months of tension at an iconic New York institution led to the sudden  dismissal of its sixth chief executive in eight years.`\
+https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html
+
+**The Local: Will Minnesota State close campuses?**\
+`Also, a new magazine will ask Midwesterners to enter a confessional.`\
+https://www.nytimes.com/2026/12/11/briefing/minnesota-state-budget.html
+
+**N.I.H. Slowed Grant Funding While Hunting for Words Like ‘Gender’**\
+`Federal payments were much more likely to be held up if a grant contained disfavored terms, according to new research.`\
+https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html
+
 **Maryland Declares Emergency Amid Cyberattack on Unemployment Systems**\
 `The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.`\
 https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html
