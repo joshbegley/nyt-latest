@@ -1,3 +1,7 @@
+**Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital**\
+`The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.`\
+https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html
+
 **What to Know About the U.S. Blockade of Cuba**\
 `The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.`\
 https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html
