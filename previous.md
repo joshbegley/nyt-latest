@@ -78,7 +78,7 @@ https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
 `The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.`\
 https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
 
-**India’s Prime Minister Visits Canada and, Soon, the U.S.**\
+**Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know**\
 `Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.`\
 https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
 

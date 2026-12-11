@@ -1,3 +1,7 @@
+**Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know**\
+`Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.`\
+https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
+
 **Trump and Putin Announce Holiday Cease-Fire in Ukraine War**\
 `The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.`\
 https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
