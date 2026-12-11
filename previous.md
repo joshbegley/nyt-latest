@@ -1,3 +1,167 @@
+**Surprising Wellness Habits, According to Our Readers**\
+`Sniffing books, touching moss and other go-to ways to feel good.`\
+https://www.nytimes.com/2026/12/11/well/surprising-wellness-habits-reader-submitted.html
+
+**Affordable Little Luxuries That Make Great Gifts**\
+`Our expert shares ideas for giving (and enjoying) the finer things on a budget.`\
+https://www.nytimes.com/2026/12/11/podcasts/affordable-little-luxuries-that-make-great-gifts.html
+
+**This Is How Politicians Should Retire**\
+`Both Schumer and Pelosi offered a model of how to say goodbye, with dignity and grace, on their own terms.`\
+https://www.nytimes.com/2026/12/11/opinion/schumer-pelosi-retiring-senate-biden-ginsburg.html
+
+**U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion**\
+`The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.`\
+https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
+
+**Hegseth Wants $1.5 Trillion From Congress. Can He Be Trusted With It?**\
+`Congress’s reluctance to approve a military budget reflects a lack of trust in the Pentagon’s leader.`\
+https://www.nytimes.com/2026/12/11/opinion/hegseth-defense-war-budget-congress.html
+
+**How to Understand Gen Z**\
+`The panic over Gen Z says as much about older generations as it does about us.`\
+https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html
+
+**Hanukkah Is the Reason for the Season**\
+`Even though Hanukkah is dominant, there are other holidays, like, for example, Christmas.`\
+https://www.nytimes.com/2026/12/11/opinion/holidays-hanukkah-christmas.html
+
+**8 New Movies Our Critics Are Talking About This Week**\
+`Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
+https://www.nytimes.com/2026/12/11/movies/new-movies-this-week-critics.html
+
+**Carrier Snails Actively Choose What to Collect, a New Study Suggests**\
+`Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?`\
+https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html
+
+**The Best TV Shows of the 21st Century: Zach Cherry on ‘The Rehearsal’**\
+`The “Severance” actor discussed Nathan Fielder’s singular brand of comedy and what makes his work so funny, unsettling and (sometimes) surprisingly moving.`\
+https://www.nytimes.com/2026/12/11/podcasts/zach-cherry-the-rehearsal.html
+
+**What Makes Nathan Fielder Break Character?**\
+`What does it take to make Nathan Fielder laugh? On “The Book Review” podcast, Zach Cherry, an actor on “Severance” and a longtime improviser, breaks down a rare moment in “The Rehearsal” when even Fielder couldn’t anticipate what would happen next.`\
+https://www.nytimes.com/video/podcasts/100000011338589/what-makes-nathan-fielder-break-character.html
+
+**The Magic Trick of Nathan Fielder’s Comedy**\
+`What do magic and comedy have in common? On “The Book Review” podcast, the “Severance” actor Zach Cherry explores Nathan Fielder’s fascination with magic and explains why a great punchline, like a great magic trick, depends on misdirection.`\
+https://www.nytimes.com/video/podcasts/100000011338790/the-magic-trick-of-nathan-fielders-comedy.html
+
+**What Lies Ahead for Charters and District Schools?**\
+`As enrollment declines in traditional public schools, charters are trying to get the cap on their numbers lifted.`\
+https://www.nytimes.com/2026/12/11/nyregion/what-lies-ahead-for-charters-and-district-schools.html
+
+**Since 2009, Even Buffett Didn’t Beat the Stock Market**\
+`When you include dividends, Berkshire Hathaway’s returns lagged those of S&P 500 index funds. No wonder the great investor recommended them.`\
+https://www.nytimes.com/2026/12/11/business/buffett-stock-market-dividends-index-funds.html
+
+**‘The Holiday’ Is 20 Years Old. Let’s Chat About It.**\
+`Revisit Nancy Meyers’s rom-com for its 20th anniversary and join us in the chat.`\
+https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html
+
+**Word of the Day: digression**\
+`This word has appeared in 43 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/11/learning/word-of-the-day-digression.html
+
+**Erika Alexander Breaks the Pattern**\
+`After years of smaller roles, the “Living Single” actress lives large on the NBC mockumentary “The Fall and Rise of Reggie Dinkins.”`\
+https://www.nytimes.com/2026/12/11/arts/television/erika-alexander-reggie-dinkins.html
+
+**Why Some Democratic Shifts Didn’t Turn Florida Blue in the 2026 Elections**\
+`A comparison of Florida and Texas reveals key differences that led to one state going blue while the other stayed red.`\
+https://www.nytimes.com/interactive/2026/12/11/us/politics/democrats-2026-elections-florida-texas.html
+
+**China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out**\
+`After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
+https://www.nytimes.com/2026/12/11/opinion/ai-china-us-rivalry.html
+
+**5 Children’s Movies to Stream Now**\
+`This month’s picks include festive options for the holiday season and other treats.`\
+https://www.nytimes.com/2026/12/11/movies/kids-movies-streaming-now.html
+
+**Even Professional Designers Melt Over Winter Holiday Decorations**\
+`We asked designers and decorators to share their favorite festive décor, expecting highly curated fare. We learned that when it comes to the holidays, they’re just like us.`\
+https://www.nytimes.com/2026/12/11/realestate/even-professional-designers-melt-over-winter-holiday-decorations.html
+
+**Rosamund Pike Is Putting a Mother’s Worst Nightmare Onstage, 8 Times a Week**\
+`The actress is giving an explosive performance in Suzie Miller’s latest Broadway play, “Inter Alia,” about parenting boys, sexual violence and the law.`\
+https://www.nytimes.com/2026/12/11/theater/rosamund-pike-suzie-miller-inter-alia-broadway.html
+
+**Debate Over Trans Women Splits the Daughters of the American Revolution**\
+`The D.A.R. has admitted transgender members since at least 2022. But now a bitter internal battle is raging over the definition of “woman.”`\
+https://www.nytimes.com/2026/12/11/us/daughters-of-the-american-revolution-transgender-women.html
+
+**Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race**\
+`An alliance between three major firms could help strengthen Europe’s space sector, which has lagged behind those of the United States and China.`\
+https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html
+
+**Chicago’s Finances Are a Mess. Taxpayers Could Pay the Price.**\
+`Pensions, police settlements and social programs are straining the budget. As a possible bond rating downgrade looms, city leaders remain at odds.`\
+https://www.nytimes.com/2026/12/11/us/chicago-budget-credit-brandon-johnson.html
+
+**Vintage or Modern? Choose Your Favorite Home in Brussels.**\
+`For sale this week: A townhouse with period charm, a renovated midcentury suburban flat and a contemporary condominium with a terrace.`\
+https://www.nytimes.com/2026/12/11/realestate/vintage-or-modern-choose-your-favorite-home-in-brussels.html
+
+**What to Know About Traveling With GLP-1s**\
+`Safely packing weight-loss drugs and steering clear of side effects can take extra planning. Here are some tips for GLP-1 users to smooth their journeys.`\
+https://www.nytimes.com/2026/12/11/travel/how-to-travel-with-glp-1s.html
+
+**Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.**\
+`Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.`\
+https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html
+
+**The Upside to the Apocalypse: Time to Embrace ‘Postdoom’**\
+`Or how to be “postdoom.”`\
+https://www.nytimes.com/2026/12/11/style/apocolypse-end-times-history.html
+
+**Pavel Kolesnikov and Samson Tsoy: Music and Art Without Boundaries**\
+`Pavel Kolesnikov and Samson Tsoy’s concerts are influenced by visual art, and they have caught the attention of artists worldwide.`\
+https://www.nytimes.com/2026/12/11/arts/music/pavel-kolesnikov-samson-tsoy-piano.html
+
+**Anarchy in the U.K. … and Everywhere Else**\
+`Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.`\
+https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html
+
+**Best Art of 2026**\
+`Major museum shows celebrated the 20th century’s most influential artist, yielded revelations about a brilliant career overshadowed by marriage and visited utopian architecture.`\
+https://www.nytimes.com/2026/12/11/arts/design/best-art-of-2026.html
+
+**What Causes or Issues Do You Care Most About?**\
+`If you were to spread a message, start a movement or bring about meaningful change, what would it be for?`\
+https://www.nytimes.com/2026/12/11/learning/what-causes-or-issues-do-you-care-most-about.html
+
+**ICE Doesn’t Authorize Officers to Chase Cars. They Do It Anyway.**\
+`A New York Times visual investigation finds White House pressure has unleashed a surge of dangerous pursuits that ICE does not allow or train officers to do.`\
+https://www.nytimes.com/video/us/100000011195323/ice-car-chase-immigration.html
+
+**The Best Horror Novels of 2026**\
+`Our columnist on the books that are haunting her this year.`\
+https://www.nytimes.com/2026/12/11/books/review/best-horror-novels-2026.html
+
+**The Trump Ally Who Helped Bring MAGA to Latin America**\
+`Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.`\
+https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html
+
+**The Best Fantasy Books of 2026**\
+`Here are the books our columnist loved the most this year.`\
+https://www.nytimes.com/2026/12/11/books/review/the-best-fantasy-novels-of-2026.html
+
+**Book Review: ‘The Wild Season: The Remarkable True Story of a Rabbit Rescue,’ by Dashka Slater**\
+`“The Wild Season,” Dashka Slater’s nonfiction middle grade debut, recounts a community’s rabbit-rescue effort and life lessons learned along the way.`\
+https://www.nytimes.com/2026/12/11/books/review/wild-season-dashka-slater-rabbit-rescue.html
+
+**The New York Times News Quiz, December 11, 2026**\
+`Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
+https://www.nytimes.com/quiz/2026/12/11/briefing/weekly-news-quiz.html
+
+**Can You Look at the Picture While Puzzling?**\
+`A ruling on a jigsaw-related dispute.`\
+https://www.nytimes.com/quiz/2026/12/10/magazine/puzzle-box-hodgman-quiz.html
+
+**China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out**\
+`After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
+https://www.nytimes.com/video/opinion/100000011324136/china-might-get-high-on-its-ai-sugar-but-the-us-can-still-win-out.html
+
 **Punch, the Lonely Monkey Who Won Global Fame, Has Died**\
 `The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.`\
 https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html
@@ -33,160 +197,4 @@ https://www.nytimes.com/video/arts/music/100000011338966/don-mclean-american-pie
 **Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’**\
 `Jimmy Kimmel said that Trump was not the first president with the F.B.I.’s “honorary special agent” title, “but he is the first 34-time convicted felon to get one.”`\
 https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html
-
-**Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government**\
-`Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.`\
-https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html
-
-**This Is the Heart of Europe’s Discontent**\
-`Beneath the protests and the polls lies chronic economic weakness.`\
-https://www.nytimes.com/2026/12/11/opinion/europe-economy-far-right.html
-
-**Janet Jackson Calls Super Bowl Fallout for Justin Timberlake ‘Unfair’**\
-`In a new docuseries, Jackson says the pop star didn’t deserve criticism after he exposed her breast during a halftime performance in 2004.`\
-https://www.nytimes.com/2026/12/11/arts/television/justin-timberlake-documentary-takeaways-janet-jackson.html
-
-**Quote of the Day: A Quirk in Scheduling May Boost Democrats in Louisiana’s Runoffs**\
-`Quotation of the Day for Friday, December 11, 2026.`\
-https://www.nytimes.com/2026/12/11/pageoneplus/quote-of-the-day-a-quirk-in-scheduling-may-boost-democrats-in-louisianas-runoffs.html
-
-**Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.**\
-`The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.`\
-https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html
-
-**Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way**\
-`Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.`\
-https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html
-
-**Please Read This, Metro Guy, and Recognize Yourself**\
-`My missed connection must be out there somewhere.`\
-https://www.nytimes.com/2026/12/11/style/modern-love-please-read-this-and-recognize-yourself.html
-
-**An Impromptu Wedding, and it Only Took 23 Years**\
-`Brad Zeifman and Lisette Sand-Freedman saw their two-decade engagement as merely symbolic. Then they had a change of heart.`\
-https://www.nytimes.com/2026/12/11/style/lisette-sand-freedman-brad-zeifman.html
-
-**He Couldn’t See Her. She Took His Hand Anyway.**\
-`Brice Reynolds was recovering from LASIK when he met Rachel Inman on a night out in New York. Since then, they have lived in New Zealand and are expecting a baby any day now.`\
-https://www.nytimes.com/2026/12/11/style/brice-reynolds-rachel-inman-wedding.html
-
-**They Loved Bad Bunny First. Then Each Other.**\
-`Aldo Martinez had an extra ticket to a concert that had brought him to New York from Austin, Texas. Nadia Kirsch took it, prompting a connection that defied long distance.`\
-https://www.nytimes.com/2026/12/11/style/nadia-kirsch-aldo-martinez-wedding.html
-
-**Seventeen Years Passed Between Their First Meeting and First Date**\
-`Stephanie Horan and N.J. Burkett, a correspondent at WABC-TV, had been catching up every year at the same fund-raiser since 2005.`\
-https://www.nytimes.com/2026/12/11/style/stephanie-horan-nj-burkett-wedding.html
-
-**From the Front Page: Germany and Italy Declare War on the United States on Dec. 11, 1941**\
-`Congress responded with its own declarations of war against both European Axis countries, and President Franklin D. Roosevelt signed them — four days after Japan attacked Pearl Harbor.`\
-https://www.nytimes.com/2026/12/11/learning/from-the-front-page-germany-and-italy-declare-war-on-the-united-states-on-dec-11-1941.html
-
-**Grand Theft Auto VI Takes Out Competition at the Game Awards**\
-`The satirical crime franchise impressed critics with its immersive Bonnie-and-Clyde story.`\
-https://www.nytimes.com/2026/12/10/arts/game-awards-winners-list-nominees.html
-
-**NYT Crossword Answers for Dec. 11, 2026**\
-`Blake Slonecker opens our solving weekend.`\
-https://www.nytimes.com/2026/12/10/crosswords/daily-puzzle-2026-12-11.html
-
-**‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci**\
-`Senator Rand Paul appeared to escalate a yearslong feud with Dr. Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.`\
-https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html
-
-**Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington**\
-`For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.`\
-https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html
-
-**The Enduring Pop Culture Life of ‘American Pie’**\
-`Don McLean’s 1971 hit song mourned the end of an era in music but kept finding new life in covers, remakes and at least one classic comedy film.`\
-https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html
-
-**Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’**\
-`The chief of the world’s nuclear inspection agency, Rafael Grossi, who wants to become U.N. secretary general, said a 2025 attack set back Iran’s nuclear program, but the months of war since have not.`\
-https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html
-
-**Federal Authorities Raid Headquarters of Shen Yun Dance Group**\
-`The group, which is run by the Falun Gong religious movement, came under heightened scrutiny following an investigation by The New York Times.`\
-https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html
-
-**Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine**\
-`The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.`\
-https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html
-
-**Author Sarah Chihaya Has Died. Here’s How She Spent Her Final Months.**\
-`Facing a terminal diagnosis, Sarah Chihaya, a celebrated author and critic, went on a quest to find her last words.`\
-https://www.nytimes.com/2026/12/10/nyregion/sarah-chihaya-art-illness-death.html
-
-**Salman Rushdie’s Attacker Will Spend More Than 30 Years in Prison**\
-`A federal judge sentenced Hadi Matar to 10 years in prison for a terror conviction, adding to a 25-year sentence that had been imposed after he was convicted of attempted murder in state court.`\
-https://www.nytimes.com/2026/12/10/nyregion/hadi-matar-salman-rushdie-sentence.html
-
-**Palestinians React to New Israeli Government and Netanyahu’s Ouster**\
-`Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.`\
-https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html
-
-**Israel Swears In New Government, Ending Netanyahu’s Rule**\
-`Israel’s Parliament swore in a new government on Thursday, ousting Prime Minister Benjamin Netanyahu. Gadi Eisenkot, the center-right former military chief of staff, became Israel’s new prime minister.`\
-https://www.nytimes.com/video/world/middleeast/100000011338129/israel-eisenkot-government-knesset-vote.html
-
-**Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case**\
-`He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.`\
-https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html
-
-**Granta’s Editor, Thomas Meaney, Is Leaving the Literary Journal**\
-`His abrupt departure, after just three and a half years at the helm, surprised and dismayed writers who worked with him.`\
-https://www.nytimes.com/2026/12/10/style/granta-editor-thomas-meaney.html
-
-**G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties**\
-`A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.`\
-https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html
-
-**Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill**\
-`Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence matters remained in limbo.`\
-https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html
-
-**For American Jews, New Israeli Government Brings Both Relief and Dismay**\
-`Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.`\
-https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html
-
-**Republicans Opposed to Nvidia’s Jensen Huang Mark a New Divide Within the Party**\
-`The scrutiny of Nvidia and the Trump administration by Republicans marks a break in the party.`\
-https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html
-
-**House Passes Measure to Limit Trump’s Power to Continue War With Iran**\
-`It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.`\
-https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html
-
-**Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect**\
-`Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. In an unexpected twist, the owl died of suspected rodenticide poisoning, an official said.`\
-https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html
-
-**Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls**\
-`The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.`\
-https://www.nytimes.com/2026/12/10/us/politics/trump-deportations-sardar-akbari-release.html
-
-**Nvidia’s Stock Erases Gains Since Jensen Huang’s Return**\
-`The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.`\
-https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html
-
-**Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term**\
-`A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.`\
-https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html
-
-**Netanyahu Is Out. What Now?**\
-`In this episode of “The Call,” the host Natalie Kitroeff speaks with The Times’s Jerusalem Bureau Chief David Halbfinger following newly elected Prime Minister Gadi Eisenkot’s historic victory over Benjamin Netanyahu.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html
-
-**Israel’s Parliament Votes Netanyahu Out of Power**\
-`Also, Rosalía turned The New York Times office into a stage. Here’s the latest at the end of Thursday.`\
-https://www.nytimes.com/2026/12/10/briefing/israel-prime-minister-inflation.html
-
-**Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers**\
-`The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.`\
-https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html
-
-**Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
-`Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
-https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
 
