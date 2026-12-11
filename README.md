@@ -1,3 +1,7 @@
+**Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government**\
+`Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.`\
+https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html
+
 **This Is the Heart of Europe’s Discontent**\
 `Beneath the protests and the polls lies chronic economic weakness.`\
 https://www.nytimes.com/2026/12/11/opinion/europe-economy-far-right.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/video/podcasts/100000011338349/rosalia-kicks-off-popcast
 **Rosalía at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
 `The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
 https://www.nytimes.com/video/podcasts/100000011338043/rosalia-at-the-times-boom-un-concierto-sorpresa.html
-
-**James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance**\
-`The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar” franchise.`\
-https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html
 
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
