@@ -1,3 +1,7 @@
+**Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?**\
+`The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.`\
+https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html
+
 **‘Combat Sports Are Running the Government’**\
 `The fight-game expert Luke Thomas reacts to the Muhammad Ali American Boxing Revival Act and the last days of President Trump’s M.M.A. bromance.`\
 https://www.nytimes.com/2026/12/11/podcasts/combat-sports-are-running-the-government.html
