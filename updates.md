@@ -1,3 +1,7 @@
+**Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill**\
+`Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence matters remained in limbo.`\
+https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html
+
 **The Enduring Pop Culture Life of ‘American Pie’**\
 `Don McLean’s 1971 hit song mourned the end of an era in music but kept finding new life in covers, remakes and at least one classic comedy film.`\
 https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html
