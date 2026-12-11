@@ -1,3 +1,7 @@
+**Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
+`In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “race and gender discrimination.”`\
+https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html
+
 **Fire That Destroyed James Taylor’s Home Was Accidental, Officials Say**\
 `The blaze in the Berkshires this week consumed the home of the singer, a six-time Grammy winner with deep roots in Massachusetts.`\
 https://www.nytimes.com/2026/12/11/us/james-taylor-fire-accidental.html

@@ -1,3 +1,7 @@
+**Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
+`In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “race and gender discrimination.”`\
+https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html
+
 **Fire That Destroyed James Taylor’s Home Was Accidental, Officials Say**\
 `The blaze in the Berkshires this week consumed the home of the singer, a six-time Grammy winner with deep roots in Massachusetts.`\
 https://www.nytimes.com/2026/12/11/us/james-taylor-fire-accidental.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/opinion/schumer-pelosi-retiring-senate-biden-
 **Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile**\
 `The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.`\
 https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
-
-**Hegseth Wants $1.5 Trillion From Congress. Can He Be Trusted With It?**\
-`Congress’s reluctance to approve a military budget reflects a lack of trust in the Pentagon’s leader.`\
-https://www.nytimes.com/2026/12/11/opinion/hegseth-defense-war-budget-congress.html
 
