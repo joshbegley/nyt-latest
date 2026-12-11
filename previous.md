@@ -1,3 +1,7 @@
+**A Fatal Mosque Shooting in Milwaukee**\
+`Also, the Senate moves to avert a government shutdown. Here’s the latest at the end of Friday.`\
+https://www.nytimes.com/2026/12/11/briefing/a-fatal-mosque-shooting-in-milwaukee.html
+
 **Alexander Cooper Has Died. He Set the Template for Today’s Manhattan.**\
 `One critic said he “might be the most influential architect in New York” because he was responsible for so many major developments. He was 90.`\
 https://www.nytimes.com/2026/12/11/arts/design/alex-cooper-dead.html
@@ -51,7 +55,7 @@ https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.h
 https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html
 
 **Live Updates: At Least One Dead in Shooting at a Milwaukee Mosque**\
-`The suspect was killed by a bystander, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were set to gather for afternoon prayers on Friday.`\
+`The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were set to gather for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
 
 **After Palantir Outrage, Pioneer Works Admits to ‘Grave Misstep’**\
@@ -181,12 +185,4 @@ https://www.nytimes.com/2026/12/11/movies/indie-films-queer-cinema.html
 **Hollywood Is Falling Back in Love With Practical Effects**\
 `The growing backlash against A.I. is fueling a surge in practical effects in films like “The Odyssey” and “Project Hail Mary.”`\
 https://www.nytimes.com/2026/12/11/movies/practical-effects-odyssey-project-hail-mary.html
-
-**The Design Innovations That Power Home Gyms and Fitness Equipment**\
-`Personal fitness products like the Peloton trace their roots all the way back to the ancient Greeks. Since those early discoveries, innovation has been driven by both proven results and inflated promises.`\
-https://www.nytimes.com/interactive/2026/12/11/well/weights-treadmills-fitness-history.html
-
-**How We Should Mourn Jacky Liang**\
-`We must mourn Mr. Liang as the person he was, separate from what his life represents in the dying terrain of the American dream.`\
-https://www.nytimes.com/2026/12/11/opinion/jacky-liang-subway-murder-nyc.html
 

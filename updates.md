@@ -1,3 +1,11 @@
+**A Fatal Mosque Shooting in Milwaukee**\
+`Also, the Senate moves to avert a government shutdown. Here’s the latest at the end of Friday.`\
+https://www.nytimes.com/2026/12/11/briefing/a-fatal-mosque-shooting-in-milwaukee.html
+
+**Live Updates: At Least One Dead in Shooting at a Milwaukee Mosque**\
+`The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were set to gather for afternoon prayers on Friday.`\
+https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
+
 **Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports**\
 `The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.`\
 https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
