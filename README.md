@@ -1,3 +1,7 @@
+**House Passes Farm Bill, but Its Fate Remains Uncertain**\
+`The legislation reauthorizing food and farming programs has not been updated since 2018. It was not clear whether it could make it through the Senate in the little remaining time left in this Congress.`\
+https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html
+
 **Flashback: Your Weekly History Quiz, Dec. 12, 2026**\
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2026/12/11/upshot/flashback.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers
 **‘Combat Sports Are Running the Government’**\
 `The fight-game expert Luke Thomas reacts to the Muhammad Ali American Boxing Revival Act and the last days of President Trump’s M.M.A. bromance.`\
 https://www.nytimes.com/2026/12/11/podcasts/combat-sports-are-running-the-government.html
-
-**Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence**\
-`The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.`\
-https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
 
