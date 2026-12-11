@@ -1,10 +1,14 @@
+**Judge Delays Hearing for Teen Charged in Attack on Liang Jiecai**\
+`A family court judge delayed a fact-finding hearing for the girl accused in the attack on Mr. Liang. She will return to court on Monday.`\
+https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html
+
 **Former Sheriff’s Deputy Gets Nearly 4 Years for Attacking Trans Man**\
 `The sentencing brought to a close a yearslong case that had sparked outrage in the L.G.B.T.Q. community in Los Angeles and resulted in the firing of nine sheriff’s deputies.`\
 https://www.nytimes.com/2026/12/11/us/los-angeles-sheriff-deputy-trans-man-assault.html
 
-**The shooting follows over 70 attacks on U.S. mosques this year.**\
-`There have been more than 70 instances of anti-Muslim hate against mosques or Islamic schools in 2026, according to the Council on American-Islamic Relations.`\
-https://www.nytimes.com/2026/12/11/us/the-shooting-is-the-latest-violent-attack-at-an-american-mosque.html
+**Milwaukee Shooting Follows Over 70 Attacks on U.S. Mosques This Year**\
+`There was an uptick in instances of anti-Muslim hate against mosques or Islamic schools in 2026, according to the Council on American-Islamic Relations.`\
+https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html
 
 **A Fatal Mosque Shooting in Milwaukee**\
 `Also, the Senate moves to avert a government shutdown. Here’s the latest at the end of Friday.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/interactive/2026/12/11/upshot/flashback.html
 **Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
 `In a 48-page lawsuit, Ms. Tanner said she was fired because she complained about a culture of “race and gender discrimination.”`\
 https://www.nytimes.com/interactive/2026/12/11/business/media/nypr-tanner-lawsuit.html
-
-**This Year, Queer Cinema Took a Moment to Have a Good Time Being Bad**\
-`Films like “Teenage Sex and Death at Camp Miasma" and “Pillion” made audiences feel frisky … and they loved it.`\
-https://www.nytimes.com/2026/12/11/movies/indie-films-queer-cinema.html
 

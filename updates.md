@@ -1,3 +1,11 @@
+**Judge Delays Hearing for Teen Charged in Attack on Liang Jiecai**\
+`A family court judge delayed a fact-finding hearing for the girl accused in the attack on Mr. Liang. She will return to court on Monday.`\
+https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html
+
+**Milwaukee Shooting Follows Over 70 Attacks on U.S. Mosques This Year**\
+`There was an uptick in instances of anti-Muslim hate against mosques or Islamic schools in 2026, according to the Council on American-Islamic Relations.`\
+https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html
+
 **The shooting follows over 70 attacks on U.S. mosques this year.**\
 `There have been more than 70 instances of anti-Muslim hate against mosques or Islamic schools in 2026, according to the Council on American-Islamic Relations.`\
 https://www.nytimes.com/2026/12/11/us/the-shooting-is-the-latest-violent-attack-at-an-american-mosque.html
