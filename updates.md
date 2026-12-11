@@ -1,3 +1,7 @@
+**Senate Democrats Ask How $300 Million Was Transferred to Fund D.C. Makeover**\
+`The incoming leaders of the Senate Appropriations Committee asked how a legal settlement paid by TikTok was shifted into a fund for the president’s projects.`\
+https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html
+
 **How to Exit the Stage Gracefully**\
 `Both Schumer and Pelosi offered a model of how to say goodbye, with dignity and grace, on their own terms.`\
 https://www.nytimes.com/2026/12/11/opinion/schumer-pelosi-retiring-senate-biden-ginsburg.html

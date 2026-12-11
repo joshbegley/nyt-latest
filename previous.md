@@ -1,3 +1,7 @@
+**Senate Democrats Ask How $300 Million Was Transferred to Fund D.C. Makeover**\
+`The incoming leaders of the Senate Appropriations Committee asked how a legal settlement paid by TikTok was shifted into a fund for the president’s projects.`\
+https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html
+
 **‘The Headlines’ News Quiz: Dec. 11, 2026**\
 `Following the news? Tracy Mumford has some questions for you.`\
 https://www.nytimes.com/2026/12/11/podcasts/the-headlines/the-headlines-news-quiz-dec-11-2026.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/arts/music/pavel-kolesnikov-samson-tsoy-piano
 **Anarchy in the U.K. … and Everywhere Else**\
 `Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.`\
 https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html
-
-**Best Art of 2026**\
-`Major museum shows celebrated the 20th century’s most influential artist, yielded revelations about a brilliant career overshadowed by marriage and visited utopian architecture.`\
-https://www.nytimes.com/2026/12/11/arts/design/best-art-of-2026.html
 
