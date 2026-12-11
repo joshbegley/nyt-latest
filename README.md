@@ -1,3 +1,7 @@
+**Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’**\
+`Jimmy Kimmel said that Trump was not the first president with the F.B.I.’s “honorary special agent” title, “but he is the first 34-time convicted felon to get one.”`\
+https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html
+
 **Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government**\
 `Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.`\
 https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/nyregion/eric-adams-fined-aide-conflict-inter
 **Rosalía Kicks Off ‘Popcast: Encore’**\
 `The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
 https://www.nytimes.com/video/podcasts/100000011338349/rosalia-kicks-off-popcast-encore.html
-
-**Rosalía at the Times: ‘¡Boom! Un Concierto Sorpresa’**\
-`The pathbreaking Spanish pop star Rosalía recently took over The New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick off “Popcast: Encore,” our new live performance series.`\
-https://www.nytimes.com/video/podcasts/100000011338043/rosalia-at-the-times-boom-un-concierto-sorpresa.html
 
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

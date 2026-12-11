@@ -1,3 +1,7 @@
+**Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government**\
+`Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.`\
+https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html
+
 **This Is the Heart of Europe’s Discontent**\
 `Beneath the protests and the polls lies chronic economic weakness.`\
 https://www.nytimes.com/2026/12/11/opinion/europe-economy-far-right.html
