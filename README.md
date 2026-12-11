@@ -31,7 +31,7 @@ https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.h
 https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html
 
 **Live Updates: Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
-`The police responded to a shooting at the Milwaukee Islamic Da’wa Center where worshipers were set to gather for afternoon prayers on Friday.`\
+`The police responded to a shooting at the Milwaukee Islamic Dawah Center where worshipers were set to gather for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
 
 **After Palantir Outrage, Pioneer Works Admits to ‘Grave Misstep’**\
