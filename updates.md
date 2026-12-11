@@ -1,3 +1,7 @@
+**Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington**\
+`For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.`\
+https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html
+
 **Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill**\
 `Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence matters remained in limbo.`\
 https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html

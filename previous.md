@@ -1,3 +1,7 @@
+**Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington**\
+`For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.`\
+https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html
+
 **The Enduring Pop Culture Life of ‘American Pie’**\
 `Don McLean’s 1971 hit song mourned the end of an era in music but kept finding new life in covers, remakes and at least one classic comedy film.`\
 https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html
@@ -173,10 +177,6 @@ https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenko
 **Putin Boasts About Nuclear Arsenal During News Conference**\
 `President Vladimir V. Putin boasted about Russia’s large nuclear arsenal and its position in the war with Ukraine during his annual marathon news conference in Moscow on Thursday.`\
 https://www.nytimes.com/video/world/europe/100000011337294/putin-news-conference-ukraine-russia-war.html
-
-**Israel’s ‘Evil Government’ Is Gone**\
-`It may have turned a corner by voting out Netanyahu, but things could get ugly.`\
-https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
