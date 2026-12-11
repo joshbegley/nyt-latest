@@ -1,3 +1,35 @@
+**Supreme Court May Be Limited in Blocking Third-Country Deportations**\
+`Some conservative Supreme Court justices expressed skepticism about the legality of third-country deportations, a hallmark of the Trump administration’s deportation policy. Ann E. Marimow, a Supreme Court reporter, joins our host Rachel Abrams on “The Daily” to explain why, despite that skepticism, the court may be unable to stop the practice.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-may-be-limited-in-blocking-third-country-deportations.html
+
+**The Chips at the Center of Everything**\
+`“What exactly is a microchip?”`\
+https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
+
+**The Supreme Court Weighs In on Third-Country Deportations**\
+`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
+https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
+
+**The Chips at the Center of Everything**\
+`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
+https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
+
+**U.S. Tells Cuba’s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak**\
+`Plus, the Friday News Quiz.`\
+https://www.nytimes.com/2026/12/11/podcasts/the-headlines/cuba-biden-amtrak.html
+
+**NYT Connections Answers for December 12, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
+https://www.nytimes.com/2026/12/11/crosswords/connections-companion-1280.html
+
+**NYT Strands Hints for December 12, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
+https://www.nytimes.com/2026/12/11/crosswords/strands-sidekick-1014.html
+
+**Today’s Wordle Hints for December 12, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
+https://www.nytimes.com/2026/12/11/crosswords/wordle-review-2002.html
+
 **Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?**\
 `The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.`\
 https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html

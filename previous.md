@@ -1,3 +1,35 @@
+**Supreme Court May Be Limited in Blocking Third-Country Deportations**\
+`Some conservative Supreme Court justices expressed skepticism about the legality of third-country deportations, a hallmark of the Trump administration’s deportation policy. Ann E. Marimow, a Supreme Court reporter, joins our host Rachel Abrams on “The Daily” to explain why, despite that skepticism, the court may be unable to stop the practice.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-may-be-limited-in-blocking-third-country-deportations.html
+
+**The Chips at the Center of Everything**\
+`“What exactly is a microchip?”`\
+https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
+
+**The Supreme Court Weighs In on Third-Country Deportations**\
+`While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
+https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
+
+**The Chips at the Center of Everything**\
+`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
+https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
+
+**U.S. Tells Cuba’s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak**\
+`Plus, the Friday News Quiz.`\
+https://www.nytimes.com/2026/12/11/podcasts/the-headlines/cuba-biden-amtrak.html
+
+**NYT Connections Answers for December 12, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
+https://www.nytimes.com/2026/12/11/crosswords/connections-companion-1280.html
+
+**NYT Strands Hints for December 12, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
+https://www.nytimes.com/2026/12/11/crosswords/strands-sidekick-1014.html
+
+**Today’s Wordle Hints for December 12, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
+https://www.nytimes.com/2026/12/11/crosswords/wordle-review-2002.html
+
 **Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?**\
 `The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.`\
 https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html
@@ -165,36 +197,4 @@ https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-
 **The Best Fantasy Books of 2026**\
 `Here are the books our columnist loved the most this year.`\
 https://www.nytimes.com/2026/12/11/books/review/the-best-fantasy-novels-of-2026.html
-
-**Book Review: ‘The Wild Season: The Remarkable True Story of a Rabbit Rescue,’ by Dashka Slater**\
-`“The Wild Season,” Dashka Slater’s nonfiction middle grade debut, recounts a community’s rabbit-rescue effort and life lessons learned along the way.`\
-https://www.nytimes.com/2026/12/11/books/review/wild-season-dashka-slater-rabbit-rescue.html
-
-**The New York Times News Quiz, December 11, 2026**\
-`Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
-https://www.nytimes.com/quiz/2026/12/11/briefing/weekly-news-quiz.html
-
-**Can You Look at the Picture While Puzzling?**\
-`A ruling on a jigsaw-related dispute.`\
-https://www.nytimes.com/quiz/2026/12/10/magazine/puzzle-box-hodgman-quiz.html
-
-**China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out**\
-`After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
-https://www.nytimes.com/video/opinion/100000011324136/china-might-get-high-on-its-ai-sugar-but-the-us-can-still-win-out.html
-
-**Punch, the Lonely Monkey Who Won Global Fame, Has Died**\
-`The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.`\
-https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html
-
-**India and Britain Are in a Standoff Over Scotch. Here’s a Taste.**\
-`There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.`\
-https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html
-
-**Israelis React to Country’s New Government**\
-`People in Tel Aviv reacted to Israel’s new government on Thursday after Gadi Eisenkot, a center-right former military chief of staff, replaced Benjamin Netanyahu as prime minister.`\
-https://www.nytimes.com/video/world/middleeast/100000011339062/israel-eisenkot-netanyahu-celebration.html
-
-**NYC to Open 13,000 Additional Parking Spots for For-Hire Drivers**\
-`The new spots, most of which are in Manhattan, will allow the city’s Uber, Lyft and taxi drivers easier access to much-needed restrooms.`\
-https://www.nytimes.com/2026/12/11/nyregion/parking-bathrooms-drivers-taxi-lyft-uber.html
 
