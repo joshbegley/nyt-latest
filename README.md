@@ -1,3 +1,7 @@
+**Fire That Destroyed James Taylor’s Home Was Accidental, Officials Say**\
+`The blaze in the Berkshires this week consumed the home of the singer, a six-time Grammy winner with deep roots in Massachusetts.`\
+https://www.nytimes.com/2026/12/11/us/james-taylor-fire-accidental.html
+
 **Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’**\
 `The Connecticut senator said federal agencies should investigate whether Google used its large presence in U.S. schools to push its A.I. into classrooms.`\
 https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html
 **Hegseth Wants $1.5 Trillion From Congress. Can He Be Trusted With It?**\
 `Congress’s reluctance to approve a military budget reflects a lack of trust in the Pentagon’s leader.`\
 https://www.nytimes.com/2026/12/11/opinion/hegseth-defense-war-budget-congress.html
-
-**How to Understand Gen Z**\
-`The panic over Gen Z says as much about older generations as it does about us.`\
-https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html
 
