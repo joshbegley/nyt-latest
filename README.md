@@ -1,3 +1,7 @@
+**Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine**\
+`The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.`\
+https://www.nytimes.com/2026/12/10/us/politics/of-all-the-trains-on-the-northeast-corridor-joe-biden-walked-onto-mine.html
+
 **Author Sarah Chihaya Has Died. Here’s How She Spent Her Final Months.**\
 `Facing a terminal diagnosis, Sarah Chihaya, a celebrated author and critic, went on a quest to find her last words.`\
 https://www.nytimes.com/2026/12/10/nyregion/sarah-chihaya-art-illness-death.html
@@ -43,7 +47,7 @@ https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-ru
 https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html
 
 **Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect**\
-`Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. But residents are still reporting attacks to the police.`\
+`Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. In an unexpected twist, the owl died of suspected rodenticide poisoning, an official said.`\
 https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html
 
 **Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls**\
