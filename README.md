@@ -1,3 +1,11 @@
+**Archaeologists Uncover Rare Details Inside Ancient Nubian Church**\
+`Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.`\
+https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html
+
+**Democrats Embrace Generational Change — Just Not All at Once**\
+`Democrats in Congress agreed to eventually impose term limits on committee leaders, but they also re-elected some of their longest-serving and oldest members for key posts.`\
+https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html
+
 **Russia Car Bomb in Kyiv Kills at Least Four**\
 `A Russian car bomb attack was the first of its kind in the capital in nearly five years of full-scale war, raising questions on Russia’s new tactics against Ukraine.`\
 https://www.nytimes.com/video/world/europe/100000011339669/ukraine-russia-car-bomb-attack.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html
 **Corrections: Dec. 11, 2026**\
 `Corrections that appeared in print on Friday, Dec. 11, 2026.`\
 https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-11-2026.html
-
-**Corrections: Dec. 9, 2026**\
-`Corrections that appeared in print on Wednesday, Dec. 9, 2026.`\
-https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-9-2026.html
-
-**Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War**\
-`The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries.`\
-https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html
 
