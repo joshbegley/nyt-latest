@@ -1,3 +1,7 @@
+**Senate Moves Toward Passing Spending Bill to Avert Government Shutdown**\
+`The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.`\
+https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html
+
 **Trump Inaugural Fund Moved Nearly $170 Million to His Library**\
 `The transfer means that a majority of the money raised for Donald Trump’s inauguration was not ultimately used for that purpose.`\
 https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html

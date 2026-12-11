@@ -6,8 +6,8 @@ https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html
 `The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.`\
 https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html
 
-**Senate Moves Toward Clearing Spending Bill to Avert a Shutdown**\
-`The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who had hoped to use the funding deadline to cut off money for the conflict.`\
+**Senate Moves Toward Passing Spending Bill to Avert Government Shutdown**\
+`The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.`\
 https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html
 
 **Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’**\
