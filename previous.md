@@ -1,3 +1,11 @@
+**Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules**\
+`By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.`\
+https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html
+
+**Carnival Agrees to Pay $10.1 Million for Wastewater Violations**\
+`Over the past decade, the popular cruise ship company committed thousands of offenses.`\
+https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html
+
 **The Man Who Bought Princess Diana’s ‘Revenge Dress’ Says He Was Prepared to Spend Even More**\
 `Jorge Yarur, the founder of Museo de la Moda in Chile, talks about what he’s going to do with the dress and why “it represents many things.”`\
 https://www.nytimes.com/2026/12/11/style/diana-revenge-dress-jorge-yarur-museo-de-la-moda-chile.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html
 **Word of the Day: digression**\
 `This word has appeared in 43 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/11/learning/word-of-the-day-digression.html
-
-**Erika Alexander Breaks the Pattern**\
-`After years of smaller roles, the “Living Single” actress lives large on the NBC mockumentary “The Fall and Rise of Reggie Dinkins.”`\
-https://www.nytimes.com/2026/12/11/arts/television/erika-alexander-reggie-dinkins.html
-
-**Why Some Democratic Shifts Didn’t Turn Florida Blue in the 2026 Elections**\
-`A comparison of Florida and Texas reveals key differences that led to one state going blue while the other stayed red.`\
-https://www.nytimes.com/interactive/2026/12/11/us/politics/democrats-2026-elections-florida-texas.html
 
