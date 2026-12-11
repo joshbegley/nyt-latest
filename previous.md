@@ -1,3 +1,11 @@
+**Why the Chip Supply Chain Is So Concentrated**\
+`On “Hard Fork,” the New York Times tech reporter Tripp Mickle spoke with Gideon Lewis-Kraus, a staff writer at The New Yorker, about why the chip-making process is often monopolized by one or two companies.`\
+https://www.nytimes.com/video/technology/100000011340909/why-the-chip-supply-chain-is-so-concentrated.html
+
+**Nvidia’s General Counsel Delivered ‘Jaw-Dropping’ Revelations in Washington**\
+`The New York Times tech reporter Tripp Mickle breaks down Nvidia’s general counsel’s “jaw-dropping” revelations in Washington.`\
+https://www.nytimes.com/video/technology/100000011341026/nvidias-general-counsel-delivered-jaw-dropping-revelations-in-washington.html
+
 **Archaeologists Uncover Rare Details Inside Ancient Nubian Church**\
 `Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.`\
 https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-
 **Fire That Destroyed James Taylor’s Home Was Accidental, Officials Say**\
 `The blaze in the Berkshires this week consumed the home of the singer, a six-time Grammy winner with deep roots in Massachusetts.`\
 https://www.nytimes.com/2026/12/11/us/james-taylor-fire-accidental.html
-
-**Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’**\
-`The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.`\
-https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html
-
-**Corrections: Dec. 11, 2026**\
-`Corrections that appeared in print on Friday, Dec. 11, 2026.`\
-https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-11-2026.html
 

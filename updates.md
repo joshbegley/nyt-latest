@@ -1,3 +1,11 @@
+**Why the Chip Supply Chain Is So Concentrated**\
+`On “Hard Fork,” the New York Times tech reporter Tripp Mickle spoke with Gideon Lewis-Kraus, a staff writer at The New Yorker, about why the chip-making process is often monopolized by one or two companies.`\
+https://www.nytimes.com/video/technology/100000011340909/why-the-chip-supply-chain-is-so-concentrated.html
+
+**Nvidia’s General Counsel Delivered ‘Jaw-Dropping’ Revelations in Washington**\
+`The New York Times tech reporter Tripp Mickle breaks down Nvidia’s general counsel’s “jaw-dropping” revelations in Washington.`\
+https://www.nytimes.com/video/technology/100000011341026/nvidias-general-counsel-delivered-jaw-dropping-revelations-in-washington.html
+
 **Archaeologists Uncover Rare Details Inside Ancient Nubian Church**\
 `Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.`\
 https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html
