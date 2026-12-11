@@ -1,3 +1,7 @@
+**Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
+`Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
+https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
+
 **NYT Crossword Answers for Dec. 11, 2026**\
 `Blake Slonecker opens our solving weekend.`\
 https://www.nytimes.com/2026/12/10/crosswords/daily-puzzle-2026-12-11.html
