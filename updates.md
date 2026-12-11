@@ -1,3 +1,7 @@
+**Cyberattacks in Australia Target Major Companies and Banks**\
+`A wave of cyberattacks in Australia targeted banks, government offices and stores. Officials said the attacks were occurring every six minutes.`\
+https://www.nytimes.com/video/world/australia/100000011339625/australia-cyberattacks-banks-government.html
+
 **Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
 `Details of violence reported at the Milwaukee Islamic Da’wa Center were scant. Investigators raced to the scene.`\
 https://www.nytimes.com/2026/12/11/us/mosque-shooting-islamic-center-milwaukee-wisconsin.html
