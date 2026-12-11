@@ -1,3 +1,11 @@
+**Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap**\
+`U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.`\
+https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html
+
+**New Permitting Law Will Lead to More Power Lines and Pipelines**\
+`A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.`\
+https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html
+
 **What Do You Know About ‘American Pie’?**\
 `Drive your Chevy to the levee and take this quiz.`\
 https://www.nytimes.com/quiz/2026/12/11/arts/american-pie-song-quiz-don-mclean.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/interactive/2026/12/11/us/politics/democrats-2026-electi
 **China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out**\
 `After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
 https://www.nytimes.com/2026/12/11/opinion/ai-china-us-rivalry.html
-
-**5 Children’s Movies to Stream Now**\
-`This month’s picks include festive options for the holiday season and other treats.`\
-https://www.nytimes.com/2026/12/11/movies/kids-movies-streaming-now.html
-
-**Even Professional Designers Melt Over Winter Holiday Decorations**\
-`We asked designers and decorators to share their favorite festive décor, expecting highly curated fare. We learned that when it comes to the holidays, they’re just like us.`\
-https://www.nytimes.com/2026/12/11/realestate/even-professional-designers-melt-over-winter-holiday-decorations.html
 
