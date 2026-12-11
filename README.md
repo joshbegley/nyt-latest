@@ -1,3 +1,7 @@
+**The new Guggenheim Abu Dhabi museum opens in the United Arab Emirates.**\
+`Opening of the new Guggenheim Abu Dhabi art museum designed by Frank Gehry on Saadiyat Island, Abu Dhabi.`\
+https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html
+
 **New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment**\
 `The findings are preliminary, but point to progress in recent decades in treating an aggressive type of breast cancer.`\
 https://www.nytimes.com/2026/12/11/well/breast-cancer-metastatic-stop-treatment.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/travel/how-to-travel-with-glp-1s.html
 **Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.**\
 `Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.`\
 https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html
-
-**The Upside to the Apocalypse: Time to Embrace ‘Postdoom’**\
-`Or how to be “postdoom.”`\
-https://www.nytimes.com/2026/12/11/style/apocolypse-end-times-history.html
 
