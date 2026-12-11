@@ -34,8 +34,8 @@ https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insura
 `An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.`\
 https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html
 
-**Putin Says Trump Freed Russian State News Journalist Held by ICE**\
-`The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.`\
+**Trump and Putin Announce Holiday Cease-Fire in Ukraine War**\
+`The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.`\
 https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
 
 **The Subway Killing, and Asians’ Fears**\
