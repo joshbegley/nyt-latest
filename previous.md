@@ -1,3 +1,7 @@
+**Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence**\
+`The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.`\
+https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html
+
 **Supreme Court May Be Limited in Blocking Third-Country Deportations**\
 `Some conservative Supreme Court justices expressed skepticism about the legality of third-country deportations, a hallmark of the Trump administration’s deportation policy. Ann E. Marimow, a Supreme Court reporter, joins our host Rachel Abrams on “The Daily” to explain why, despite that skepticism, the court may be unable to stop the practice.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-may-be-limited-in-blocking-third-country-deportations.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/books/review/best-horror-novels-2026.html
 **The Trump Ally Who Helped Bring MAGA to Latin America**\
 `Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.`\
 https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html
-
-**The Best Fantasy Books of 2026**\
-`Here are the books our columnist loved the most this year.`\
-https://www.nytimes.com/2026/12/11/books/review/the-best-fantasy-novels-of-2026.html
 
