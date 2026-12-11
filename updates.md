@@ -1,3 +1,7 @@
+**Janet Jackson Calls Super Bowl Fallout for Justin Timberlake ‘Unfair’**\
+`In a new docuseries, Jackson says the pop star didn’t deserve criticism after he exposed her breast during a halftime performance in 2004.`\
+https://www.nytimes.com/2026/12/11/arts/television/justin-timberlake-documentary-takeaways-janet-jackson.html
+
 **Quote of the Day: A Quirk in Scheduling May Boost Democrats in Louisiana’s Runoffs**\
 `Quotation of the Day for Friday, December 11, 2026.`\
 https://www.nytimes.com/2026/12/11/pageoneplus/quote-of-the-day-a-quirk-in-scheduling-may-boost-democrats-in-louisianas-runoffs.html
