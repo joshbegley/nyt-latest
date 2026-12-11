@@ -1,3 +1,11 @@
+**Trump Inaugural Fund Moved Nearly $170 Million to His Library**\
+`The transfer means that a majority of the money raised for Donald Trump’s inauguration was not ultimately used for that purpose.`\
+https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html
+
+**Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves**\
+`The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.`\
+https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html
+
 **Senate Moves Toward Clearing Spending Bill to Avert a Shutdown**\
 `The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who had hoped to use the funding deadline to cut off money for the conflict.`\
 https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduc
 **New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates**\
 `Inside the new Guggenheim Abu Dhabi museum of modern and contemporary art designed by Frank Gehry on Saadiyat Island.`\
 https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html
-
-**New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment**\
-`The findings are preliminary, but point to progress in recent decades in treating an aggressive type of breast cancer.`\
-https://www.nytimes.com/2026/12/11/well/breast-cancer-metastatic-stop-treatment.html
-
-**Nvidia’s Bid to Allay Security Fears May Hit Its Customers**\
-`A proposed change to the chip maker’s business is meant to address national security concerns. But its effect on data center buyers of its process is unclear.`\
-https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html
 
