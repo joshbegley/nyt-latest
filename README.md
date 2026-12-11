@@ -166,13 +166,13 @@ https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html
 `This word has appeared in 43 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/11/learning/word-of-the-day-digression.html
 
-**Why Some Democratic Shifts Didn’t Turn Florida Blue in the 2026 Elections**\
-`A comparison of Florida and Texas reveals key differences that led to one state going blue while the other stayed red.`\
-https://www.nytimes.com/interactive/2026/12/11/us/politics/democrats-2026-elections-florida-texas.html
-
 **Erika Alexander Breaks the Pattern**\
 `After years of smaller roles, the “Living Single” actress lives large on the NBC mockumentary “The Fall and Rise of Reggie Dinkins.”`\
 https://www.nytimes.com/2026/12/11/arts/television/erika-alexander-reggie-dinkins.html
+
+**Why Some Democratic Shifts Didn’t Turn Florida Blue in the 2026 Elections**\
+`A comparison of Florida and Texas reveals key differences that led to one state going blue while the other stayed red.`\
+https://www.nytimes.com/interactive/2026/12/11/us/politics/democrats-2026-elections-florida-texas.html
 
 **China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out**\
 `After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
