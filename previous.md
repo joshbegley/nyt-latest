@@ -1,3 +1,11 @@
+**House Passes Farm Bill, but Its Fate Remains Uncertain**\
+`The legislation reauthorizing food and farming programs has not been updated since 2018. It was not clear whether it could make it through the Senate in the little remaining time left in this Congress.`\
+https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html
+
+**Flashback: Your Weekly History Quiz, Dec. 12, 2026**\
+`Can you sort 8 historical events?`\
+https://www.nytimes.com/interactive/2026/12/11/upshot/flashback.html
+
 **Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
 `In a 48-page lawsuit, Ms. Tanner said she was fired because she complained about a culture of “race and gender discrimination.”`\
 https://www.nytimes.com/interactive/2026/12/11/business/media/nypr-tanner-lawsuit.html
@@ -158,13 +166,13 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-m
 `“What exactly is a microchip?”`\
 https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 
-**The Chips at the Center of Everything**\
-`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
-https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
-
 **A Supreme Court Showdown on Deportations**\
 `While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
 https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
+
+**The Chips at the Center of Everything**\
+`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
+https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
 
 **U.S. Tells Cuba’s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak**\
 `Plus, the Friday News Quiz.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers
 **‘Combat Sports Are Running the Government’**\
 `The fight-game expert Luke Thomas reacts to the Muhammad Ali American Boxing Revival Act and the last days of President Trump’s M.M.A. bromance.`\
 https://www.nytimes.com/2026/12/11/podcasts/combat-sports-are-running-the-government.html
-
-**Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence**\
-`The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.`\
-https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
-
-**Former Ukraine Army Chief Says the West Is Unready for Peril From Russia**\
-`In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.`\
-https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html
 

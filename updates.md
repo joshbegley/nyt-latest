@@ -1,3 +1,11 @@
+**House Passes Farm Bill, but Its Fate Remains Uncertain**\
+`The legislation reauthorizing food and farming programs has not been updated since 2018. It was not clear whether it could make it through the Senate in the little remaining time left in this Congress.`\
+https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html
+
+**Flashback: Your Weekly History Quiz, Dec. 12, 2026**\
+`Can you sort 8 historical events?`\
+https://www.nytimes.com/interactive/2026/12/11/upshot/flashback.html
+
 **Former New York Public Radio C.E.O. Sues, Alleging Discrimination**\
 `In a 48-page lawsuit, Ms. Tanner said she was fired because she complained about a culture of “race and gender discrimination.”`\
 https://www.nytimes.com/interactive/2026/12/11/business/media/nypr-tanner-lawsuit.html

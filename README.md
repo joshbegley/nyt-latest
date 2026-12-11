@@ -1,3 +1,7 @@
+**The Jockey Saffie Osborne Is a Woman of Firsts**\
+`She became the first female jockey to win a British Classic and to win at Dubai’s Meydan Racecourse.`\
+https://www.nytimes.com/2026/12/11/sports/horse-racing/saffie-osborne-jockey.html
+
 **House Passes Farm Bill, but Its Fate Remains Uncertain**\
 `The legislation reauthorizing food and farming programs has not been updated since 2018. It was not clear whether it could make it through the Senate in the little remaining time left in this Congress.`\
 https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/11/crosswords/wordle-review-2002.html
 **Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?**\
 `The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.`\
 https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html
-
-**‘Combat Sports Are Running the Government’**\
-`The fight-game expert Luke Thomas reacts to the Muhammad Ali American Boxing Revival Act and the last days of President Trump’s M.M.A. bromance.`\
-https://www.nytimes.com/2026/12/11/podcasts/combat-sports-are-running-the-government.html
 
