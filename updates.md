@@ -1,3 +1,7 @@
+**The new Guggenheim Abu Dhabi museum opens in the United Arab Emirates.**\
+`Opening of the new Guggenheim Abu Dhabi art museum designed by Frank Gehry on Saadiyat Island, Abu Dhabi.`\
+https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html
+
 **Senate Democrats Ask How TikTok Settlement Was Diverted to Fund Trump’s D.C. Projects**\
 `The incoming leaders of the Senate Appropriations Committee asked how a legal settlement paid by TikTok was shifted into a fund for the president’s projects.`\
 https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html
