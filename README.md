@@ -1,3 +1,7 @@
+**Israelis React to Country’s New Government**\
+`People in Tel Aviv reacted to Israel’s new government on Thursday after Gadi Eisenkot, a center-right former military chief of staff, replaced Benjamin Netanyahu as prime minister.`\
+https://www.nytimes.com/video/world/middleeast/100000011339062/israel-eisenkot-netanyahu-celebration.html
+
 **NYC to Open 13,000 Additional Parking Spots for For-Hire Drivers**\
 `The new spots, most of which are in Manhattan, will allow the city’s Uber, Lyft and taxi drivers easier access to much-needed restrooms.`\
 https://www.nytimes.com/2026/12/11/nyregion/parking-bathrooms-drivers-taxi-lyft-uber.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html
 **Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister**\
 `Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”`\
 https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html
-
-**Stream These 5 Movies and Shows Before They Leave Netflix in January**\
-`A Brad Pitt space drama and an Al Pacino mob movie are among the titles leaving for U.S. subscribers next month.`\
-https://www.nytimes.com/2026/12/10/arts/television/netflix-expiring-january.html
 
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
