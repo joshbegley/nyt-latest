@@ -1,4 +1,8 @@
-**Lawyers for Fed Governor Targeted by Trump Raise Fears That Justice Dept. Plans ‘Ambush’**\
+**Senate Moves Toward Clearing Spending Bill to Avert a Shutdown**\
+`The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who had hoped to use the funding deadline to cut off money for the conflict.`\
+https://www.nytimes.com/2026/12/11/us/politics/senate-moves-toward-clearing-spending-bill-to-avert-a-shutdown.html
+
+**Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’**\
 `The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.`\
 https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html
 
@@ -103,7 +107,7 @@ https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-11-2026.html
 https://www.nytimes.com/2026/12/11/pageoneplus/corrections-dec-9-2026.html
 
 **Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War**\
-`The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries`\
+`The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries.`\
 https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html
 
 **Supreme Court Weighs Third-Country Deportations: What to Know**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/well/breast-cancer-metastatic-stop-treatment.
 **Nvidia’s Bid to Allay Security Fears May Hit Its Customers**\
 `A proposed change to the chip maker’s business is meant to address national security concerns. But its effect on data center buyers of its process is unclear.`\
 https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html
-
-**Senate Democrats Ask How TikTok Settlement Was Diverted to Fund Trump’s D.C. Projects**\
-`The incoming leaders of the Senate Appropriations Committee asked how a legal settlement paid by TikTok was shifted into a fund for the president’s projects.`\
-https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html
 
