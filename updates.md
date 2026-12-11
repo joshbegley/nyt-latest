@@ -1,3 +1,7 @@
+**Grand Theft Auto VI Takes Out Competition at the Game Awards**\
+`The satirical crime franchise impressed critics with its immersive Bonnie-and-Clyde story.`\
+https://www.nytimes.com/2026/12/10/arts/game-awards-winners-list-nominees.html
+
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
 https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government
