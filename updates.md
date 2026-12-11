@@ -1,3 +1,7 @@
+**India and Britain Are in a Standoff Over Scotch. Here’s a Taste.**\
+`There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.`\
+https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html
+
 **Israelis React to Country’s New Government**\
 `People in Tel Aviv reacted to Israel’s new government on Thursday after Gadi Eisenkot, a center-right former military chief of staff, replaced Benjamin Netanyahu as prime minister.`\
 https://www.nytimes.com/video/world/middleeast/100000011339062/israel-eisenkot-netanyahu-celebration.html
