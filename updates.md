@@ -1,3 +1,39 @@
+**Quote of the Day: A Quirk in Scheduling May Boost Democrats in Louisiana’s Runoffs**\
+`Quotation of the Day for Friday, December 11, 2026.`\
+https://www.nytimes.com/2026/12/11/pageoneplus/quote-of-the-day-a-quirk-in-scheduling-may-boost-democrats-in-louisianas-runoffs.html
+
+**Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.**\
+`The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.`\
+https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html
+
+**Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way**\
+`Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.`\
+https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html
+
+**Please Read This, Metro Guy, and Recognize Yourself**\
+`My missed connection must be out there somewhere.`\
+https://www.nytimes.com/2026/12/11/style/modern-love-please-read-this-and-recognize-yourself.html
+
+**An Impromptu Wedding, and it Only Took 23 Years**\
+`Brad Zeifman and Lisette Sand-Freedman saw their two-decade engagement as merely symbolic. Then they had a change of heart.`\
+https://www.nytimes.com/2026/12/11/style/lisette-sand-freedman-brad-zeifman.html
+
+**He Couldn’t See Her. She Took His Hand Anyway.**\
+`Brice Reynolds was recovering from LASIK when he met Rachel Inman on a night out in New York. Since then, they have lived in New Zealand and are expecting a baby any day now.`\
+https://www.nytimes.com/2026/12/11/style/brice-reynolds-rachel-inman-wedding.html
+
+**They Loved Bad Bunny First. Then Each Other.**\
+`Aldo Martinez had an extra ticket to a concert that had brought him to New York from Austin, Texas. Nadia Kirsch took it, prompting a connection that defied long distance.`\
+https://www.nytimes.com/2026/12/11/style/nadia-kirsch-aldo-martinez-wedding.html
+
+**Seventeen Years Passed Between Their First Meeting and First Date**\
+`Stephanie Horan and N.J. Burkett, a correspondent at WABC-TV, had been catching up every year at the same fund-raiser since 2005.`\
+https://www.nytimes.com/2026/12/11/style/stephanie-horan-nj-burkett-wedding.html
+
+**From the Front Page: Germany and Italy Declare War on the United States on Dec. 11, 1941**\
+`Congress responded with its own declarations of war against both European Axis countries, and President Franklin D. Roosevelt signed them — four days after Japan attacked Pearl Harbor.`\
+https://www.nytimes.com/2026/12/11/learning/from-the-front-page-germany-and-italy-declare-war-on-the-united-states-on-dec-11-1941.html
+
 **Grand Theft Auto VI Takes Out Competition at the Game Awards**\
 `The satirical crime franchise impressed critics with its immersive Bonnie-and-Clyde story.`\
 https://www.nytimes.com/2026/12/10/arts/game-awards-winners-list-nominees.html
