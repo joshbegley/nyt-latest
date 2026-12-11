@@ -1,3 +1,19 @@
+**‘Combat Sports Are Running the Government’**\
+`The fight-game expert Luke Thomas reacts to the Muhammad Ali American Boxing Revival Act and the last days of President Trump’s M.M.A. bromance.`\
+https://www.nytimes.com/2026/12/11/podcasts/combat-sports-are-running-the-government.html
+
+**Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu**\
+`Prime Minister Gadi Eisenkot began assuming his responsibilities after Parliament ousted Benjamin Netanyahu’s far-right government.`\
+https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
+
+**Former Ukraine Army Chief Says the West Is Unready for Peril From Russia**\
+`In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.`\
+https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html
+
+**N.F.L. Head Coaches on the Hot Seat**\
+`Plus, LeBron James’s impact in Philadelphia.`\
+https://www.nytimes.com/2026/12/11/podcasts/nfl-head-coaches-on-the-hot-seat.html
+
 **Surprising Wellness Habits, According to Our Readers**\
 `Sniffing books, touching moss and other go-to ways to feel good.`\
 https://www.nytimes.com/2026/12/11/well/surprising-wellness-habits-reader-submitted.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/11/nyregion/parking-bathrooms-drivers-taxi-lyft-
 **NYT Spelling Bee Answers for Decemeber 11, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/11/crosswords/spelling-bee-forum.html
-
-**‘Bad Day’ Review: It All Begins With a Blender Mishap**\
-`Cameron Diaz makes a return to raucous comedies as a stressed-out single mother hoping to keep a promise to her daughter.`\
-https://www.nytimes.com/2026/12/11/movies/bad-day-review-cameron-diaz.html
-
-**Xi’s Trump Card: Play Nice With the President and Tune Out Washington**\
-`As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.`\
-https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html
-
-**Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Dies at 81**\
-`Don McLean, the singer-songwriter behind the 1971 hit “American Pie,” died on Thursday in Rancho Mirage, Calif.`\
-https://www.nytimes.com/video/arts/music/100000011338966/don-mclean-american-pie-dead.html
-
-**Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’**\
-`Jimmy Kimmel said that Trump was not the first president with the F.B.I.’s “honorary special agent” title, “but he is the first 34-time convicted felon to get one.”`\
-https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html
 
