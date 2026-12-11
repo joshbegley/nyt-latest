@@ -1,3 +1,7 @@
+**Lawyers for Fed Governor Targeted by Trump Raise Fears That Justice Dept. Plans ‘Ambush’**\
+`The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.`\
+https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html
+
 **C.D.C. Updates Measles Death Tally to 17, Ending Feud With States**\
 `The agency changed its total after a group of disease experts established a national definition for what counts as a death from the disease.`\
 https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neocloud
 **Senate Democrats Ask How TikTok Settlement Was Diverted to Fund Trump’s D.C. Projects**\
 `The incoming leaders of the Senate Appropriations Committee asked how a legal settlement paid by TikTok was shifted into a fund for the president’s projects.`\
 https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html
-
-**‘The Headlines’ News Quiz: Dec. 11, 2026**\
-`Following the news? Tracy Mumford has some questions for you.`\
-https://www.nytimes.com/2026/12/11/podcasts/the-headlines/the-headlines-news-quiz-dec-11-2026.html
 
