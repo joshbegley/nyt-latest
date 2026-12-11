@@ -1,3 +1,19 @@
+**Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap**\
+`U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.`\
+https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html
+
+**New Permitting Law Will Lead to More Power Lines and Pipelines**\
+`A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.`\
+https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html
+
+**What Do You Know About ‘American Pie’?**\
+`Drive your Chevy to the levee and take this quiz.`\
+https://www.nytimes.com/quiz/2026/12/11/arts/american-pie-song-quiz-don-mclean.html
+
+**How Trump’s Move Against Bar Association Accreditation Could Affect Law Education**\
+`The proposed ban on the American Bar Association’s accreditation of law schools was a warning to the profession that could eventually have broad repercussions.`\
+https://www.nytimes.com/2026/12/11/us/american-bar-association-accreditation-trump-administration.html
+
 **Orville Peck: I Am Not Anonymous**\
 `In our world of oversharing, my mask allows for the magic and potential of uncertainty.`\
 https://www.nytimes.com/2026/12/11/special-series/orville-peck-mask.html
