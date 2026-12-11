@@ -1,3 +1,11 @@
+**The Standard for Horse Racing Resides in Hong Kong**\
+`As the sport struggles, the Hong Kong Jockey Club runs clean events and has become one of the world’s most admired racetrack operators.`\
+https://www.nytimes.com/2026/12/11/sports/horse-racing/hong-kong-jockey-club.html
+
+**For the Highest-Earning Racehorse in History, a Heroic Farewell**\
+`Romantic Warrior, an 8-year-old gelding, will wrap up a memorable career with special honors at the Longines Hong Kong International Races.`\
+https://www.nytimes.com/2026/12/11/sports/horse-racing/romantic-warrior-gelding-retire.html
+
 **Leo Cardenas Has Died. He Was ‘Mr. Automatic’ as the Reds’ Shortstop.**\
 `He rose from poverty in Cuba to become a five-time All-Star known for his dependable defense.`\
 https://www.nytimes.com/2026/12/11/sports/leo-cardenas-reds-dead.html

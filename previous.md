@@ -1,3 +1,11 @@
+**The Standard for Horse Racing Resides in Hong Kong**\
+`As the sport struggles, the Hong Kong Jockey Club runs clean events and has become one of the world’s most admired racetrack operators.`\
+https://www.nytimes.com/2026/12/11/sports/horse-racing/hong-kong-jockey-club.html
+
+**For the Highest-Earning Racehorse in History, a Heroic Farewell**\
+`Romantic Warrior, an 8-year-old gelding, will wrap up a memorable career with special honors at the Longines Hong Kong International Races.`\
+https://www.nytimes.com/2026/12/11/sports/horse-racing/romantic-warrior-gelding-retire.html
+
 **Leo Cardenas Has Died. He Was ‘Mr. Automatic’ as the Reds’ Shortstop.**\
 `He rose from poverty in Cuba to become a five-time All-Star known for his dependable defense.`\
 https://www.nytimes.com/2026/12/11/sports/leo-cardenas-reds-dead.html
@@ -182,19 +190,11 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011338771/supreme-court-m
 `“What exactly is a microchip?”`\
 https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html
 
-**The Chips at the Center of Everything**\
-`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
-https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
-
 **A Supreme Court Showdown on Deportations**\
 `While the justices appeared skeptical regarding the Trump administration’s third-country deportations, they seemed split over how courts could respond.`\
 https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html
 
-**U.S. Tells Cuba’s Leaders to Flee, and What Happens When Biden Sits by You on Amtrak**\
-`Plus, the Friday News Quiz.`\
-https://www.nytimes.com/2026/12/11/podcasts/the-headlines/cuba-biden-amtrak.html
-
-**NYT Connections Answers for December 12, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 12, 2026.`\
-https://www.nytimes.com/2026/12/11/crosswords/connections-companion-1280.html
+**The Chips at the Center of Everything**\
+`Max Read talks with Tripp Mickle, Erin Griffith and Gideon Lewis-Kraus about the chips that are at the heart of all modern technology.`\
+https://www.nytimes.com/video/podcasts/100000011338562/the-chips-at-the-center-of-everything.html
 
