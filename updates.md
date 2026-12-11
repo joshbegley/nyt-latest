@@ -1,3 +1,11 @@
+**The Subway Killing, and Asians’ Fears**\
+`Asian readers respond to the killing of Liang Jiecai in the New York subway system last month.`\
+https://www.nytimes.com/2026/12/11/opinion/liang-jiecai-asians-fear.html
+
+**Big East Coast Storm Will Bring Rain Instead of Snow, Weather Forecasters Say**\
+`But it won’t bring snow. Instead, heavy rain and warm temperatures will feel decidedly un-December-like, forecasters said.`\
+https://www.nytimes.com/2026/12/11/weather/east-coast-storm-rain-snow-forecast.html
+
 **Senate Moves Toward Passing Spending Bill to Avert Government Shutdown**\
 `The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.`\
 https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html
