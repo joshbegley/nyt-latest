@@ -1,9 +1,13 @@
+**Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
+`Details of violence reported at the Milwaukee Islamic Da’wa Center were scant. Investigators raced to the scene.`\
+https://www.nytimes.com/2026/12/11/us/mosque-shooting-islamic-center-milwaukee-wisconsin.html
+
 **Janelly Farías: The Rising Cost of Soccer Fandom**\
 `Record-breaking ticket prices to attend the 2026 World Cup show how far the sport has shifted from its humble origins as the people’s game.`\
 https://www.nytimes.com/2026/12/11/special-series/soccer-fandom-janelly-farias.html
 
 **Inside the Tumult at New York Public Radio**\
-`Months of tension at an iconic New York institution led to the sudden  dismissal of its sixth chief executive in eight years.`\
+`Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.`\
 https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html
 
 **The Local: Will Minnesota State close campuses?**\
@@ -62,7 +66,7 @@ https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
 `The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.`\
 https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
 
-**India’s Prime Minister to Visit Canada and the U.S.**\
+**India’s Prime Minister Visits Canada and, Soon, the U.S.**\
 `Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.`\
 https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/style/diana-revenge-dress-jorge-yarur-museo-d
 **Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap**\
 `U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.`\
 https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html
-
-**New Permitting Law Will Lead to More Power Lines and Pipelines**\
-`A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.`\
-https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html
 
