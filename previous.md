@@ -1,3 +1,7 @@
+**Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’**\
+`The chief of the world’s nuclear inspection agency, Rafael Grossi, who wants to become U.N. secretary general, said a 2025 attack set back Iran’s nuclear program, but the months of war since have not.`\
+https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html
+
 **Federal Authorities Raid Headquarters of Shen Yen Dance Group**\
 `The group, which is run by the Falun Gong religious movement, came under heightened scrutiny following an investigation by The New York Times.`\
 https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/10/nyregion/ufc-fight-fixing-darrick-minner-isaa
 **Turner Prize Goes to Simeon Barclay for Spoken-Word Performance**\
 `Simeon Barclay won the prestigious British art award for a performance that included narrating a journey across England to “nightclubs with names spouting exotic pretension.”`\
 https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barclay.html
-
-**Christina Koch: Here’s Why We Travel Farther Into Space**\
-`Exploring the unknown isn’t just about the scientific breakthroughs — it’s a part of the inherent curiosity that makes us human.`\
-https://www.nytimes.com/2026/12/10/special-series/christina-koch-artemis-moon.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\

@@ -1,3 +1,7 @@
+**Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’**\
+`The chief of the world’s nuclear inspection agency, Rafael Grossi, who wants to become U.N. secretary general, said a 2025 attack set back Iran’s nuclear program, but the months of war since have not.`\
+https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html
+
 **Federal Authorities Raid Headquarters of Shen Yen Dance Group**\
 `The group, which is run by the Falun Gong religious movement, came under heightened scrutiny following an investigation by The New York Times.`\
 https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html
