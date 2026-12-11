@@ -1,3 +1,7 @@
+**In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash**\
+`An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.`\
+https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html
+
 **Putin Says Trump Freed Russian State News Journalist Held by ICE**\
 `The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.`\
 https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
@@ -39,7 +43,7 @@ https://www.nytimes.com/2026/12/11/style/virigil-abloh-thefashions.html
 https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
 
 **Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights**\
-`The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox and Univision.`\
+`The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.`\
 https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
 
 **India’s Prime Minister to Visit Canada and the U.S.**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html
 **Orville Peck: I Am Not Anonymous**\
 `In our world of oversharing, my mask allows for the magic and potential of uncertainty.`\
 https://www.nytimes.com/2026/12/11/special-series/orville-peck-mask.html
-
-**Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money**\
-`The audit firm has been monitoring a Treasury Department account that holds revenue collected from Venezuela’s exports of natural resources.`\
-https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html
 

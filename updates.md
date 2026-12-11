@@ -1,3 +1,11 @@
+**In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash**\
+`An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.`\
+https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html
+
+**Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights**\
+`The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.`\
+https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
+
 **Putin Says Trump Freed Russian State News Journalist Held by ICE**\
 `The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.`\
 https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
