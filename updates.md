@@ -1,3 +1,7 @@
+**Did You Follow the News Below the Fold? Take Our Year-End Quiz**\
+`These stories may not have made the front page — but they certainly left an impression.`\
+https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
+
 **Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights**\
 `The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox and Univision.`\
 https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html

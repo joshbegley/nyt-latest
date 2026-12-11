@@ -1,3 +1,11 @@
+**C.D.C. Updates Measles Death Tally to 17, Ending Feud With States**\
+`The agency changed its total after a group of disease experts established a national definition for what counts as a death from the disease.`\
+https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html
+
+**The Void Left by Virgil Abloh**\
+`His obsession with pop culture made his designs feel vital.`\
+https://www.nytimes.com/2026/12/11/style/virigil-abloh-thefashions.html
+
 **Did You Follow the News Below the Fold? Take Our Year-End Quiz**\
 `These stories may not have made the front page — but they certainly left an impression.`\
 https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
@@ -185,16 +193,4 @@ https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tikt
 **‘The Headlines’ News Quiz: Dec. 11, 2026**\
 `Following the news? Tracy Mumford has some questions for you.`\
 https://www.nytimes.com/2026/12/11/podcasts/the-headlines/the-headlines-news-quiz-dec-11-2026.html
-
-**Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital**\
-`The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.`\
-https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html
-
-**What to Know About the U.S. Blockade of Cuba**\
-`The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.`\
-https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html
-
-**Netanyahu’s Out**\
-`We look at Benjamin Netanyahu’s ouster as Israel’s prime minister.`\
-https://www.nytimes.com/2026/12/11/briefing/israel-eisenkot-netanyahu.html
 
