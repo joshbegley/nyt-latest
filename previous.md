@@ -1,3 +1,11 @@
+**What to Know About the U.S. Blockade of Cuba**\
+`The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.`\
+https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html
+
+**Netanyahu’s Out**\
+`We look at Benjamin Netanyahu’s ouster as Israel’s prime minister.`\
+https://www.nytimes.com/2026/12/11/briefing/israel-eisenkot-netanyahu.html
+
 **Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence**\
 `The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.`\
 https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/11/learning/what-causes-or-issues-do-you-care-mo
 **ICE Doesn’t Authorize Officers to Chase Cars. They Do It Anyway.**\
 `A New York Times visual investigation finds White House pressure has unleashed a surge of dangerous pursuits that ICE does not allow or train officers to do.`\
 https://www.nytimes.com/video/us/100000011195323/ice-car-chase-immigration.html
-
-**The Best Horror Novels of 2026**\
-`Our columnist on the books that are haunting her this year.`\
-https://www.nytimes.com/2026/12/11/books/review/best-horror-novels-2026.html
-
-**The Trump Ally Who Helped Bring MAGA to Latin America**\
-`Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.`\
-https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html
 

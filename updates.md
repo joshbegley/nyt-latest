@@ -1,3 +1,11 @@
+**What to Know About the U.S. Blockade of Cuba**\
+`The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.`\
+https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html
+
+**Netanyahu’s Out**\
+`We look at Benjamin Netanyahu’s ouster as Israel’s prime minister.`\
+https://www.nytimes.com/2026/12/11/briefing/israel-eisenkot-netanyahu.html
+
 **Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence**\
 `The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.`\
 https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html
