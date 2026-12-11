@@ -1,3 +1,7 @@
+**This Is the Heart of Europe’s Discontent**\
+`Beneath the protests and the polls lies chronic economic weakness.`\
+https://www.nytimes.com/2026/12/11/opinion/europe-economy-far-right.html
+
 **Janet Jackson Calls Super Bowl Fallout for Justin Timberlake ‘Unfair’**\
 `In a new docuseries, Jackson says the pop star didn’t deserve criticism after he exposed her breast during a halftime performance in 2004.`\
 https://www.nytimes.com/2026/12/11/arts/television/justin-timberlake-documentary-takeaways-janet-jackson.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/video/podcasts/100000011338043/rosalia-at-the-times-boom
 **James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance**\
 `The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar” franchise.`\
 https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html
-
-**F1: For 2026, Mercedes Won It All, but Look Out for Red Bull Next Year**\
-`Kimi Antonelli dominated, but once again Max Verstappen came on strong.`\
-https://www.nytimes.com/2026/12/10/sports/f1-mercedes-antonelli-red-bull.html
 
 **Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
