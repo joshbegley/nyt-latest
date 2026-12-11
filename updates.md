@@ -1,3 +1,7 @@
+**‘The Headlines’ News Quiz: Dec. 11, 2026**\
+`Following the news? Tracy Mumford has some questions for you.`\
+https://www.nytimes.com/2026/12/11/podcasts/the-headlines/the-headlines-news-quiz-dec-11-2026.html
+
 **Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital**\
 `The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.`\
 https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html
