@@ -1,3 +1,11 @@
+**Orville Peck: I Am Not Anonymous**\
+`In our world of oversharing, my mask allows for the magic and potential of uncertainty.`\
+https://www.nytimes.com/2026/12/11/special-series/orville-peck-mask.html
+
+**New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates**\
+`Inside the new Guggenheim Abu Dhabi museum of modern and contemporary art designed by Frank Gehry on Saadiyat Island.`\
+https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html
+
 **‘NBC100’: An ‘Office’ Reunion, No Leno and So Many Montages**\
 `The network celebrated its centennial with a three-hour live TV special featuring some of its best-known actors, comedians and commentators.`\
 https://www.nytimes.com/2026/12/11/arts/television/nbc-100-review.html
