@@ -1,3 +1,7 @@
+**Punch, the Lonely Monkey Who Won Global Fame, Has Died**\
+`The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.`\
+https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html
+
 **Federal Authorities Raid Headquarters of Shen Yun Dance Group**\
 `The group, which is run by the Falun Gong religious movement, came under heightened scrutiny following an investigation by The New York Times.`\
 https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html
