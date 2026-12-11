@@ -1,6 +1,10 @@
+**Salman Rushdie’s Attacker Will Spend More Than 30 Years in Prison**\
+`A federal judge sentenced Hadi Matar to 10 years in prison for a terror conviction, adding to a 25-year sentence that had been imposed after he was convicted of attempted murder in state court.`\
+https://www.nytimes.com/2026/12/10/nyregion/hadi-matar-salman-rushdie-sentence.html
+
 **Palestinians Express Cautious Optimism for Relief Under a New Government**\
 `Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.`\
-https://www.nytimes.com/2026/12/10/world/middleeast/israel-palestinians-cautious-optimism.html
+https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html
 
 **Israel Swears In New Government, Ending Netanyahu’s Rule**\
 `Israel’s Parliament swore in a new government on Thursday, ousting Prime Minister Benjamin Netanyahu. Gadi Eisenkot, the center-right former military chief of staff, became Israel’s new prime minister.`\
@@ -177,10 +181,6 @@ https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html
 **Senators Vent Frustration With the Iran War and Those Running It**\
 `The criticism from Republicans and Democrats at a routine confirmation hearing revealed a growing desire to demand accountability from the Pentagon.`\
 https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html
-
-**Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison**\
-`Dana Williamson, a Democratic political strategist, has been influential in shaping state policy. She pleaded guilty to felonies for her role in a corruption scheme.`\
-https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html
 
 **Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote**\
 `Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.`\
