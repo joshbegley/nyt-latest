@@ -1,3 +1,7 @@
+**Live Updates: Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
+`The police responded to a shooting at the Milwaukee Islamic Da’wa Center where worshipers were set to gather for afternoon prayers on Friday.`\
+https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
+
 **After Palantir Outrage, Pioneer Works Admits to ‘Grave Misstep’**\
 `In a statement, Pioneer Works said it would compensate staff and donate the $85,000 fee paid by the A.I. company for its holiday party.`\
 https://www.nytimes.com/2026/12/11/style/palantir-pioneer-works-brooklyn.html

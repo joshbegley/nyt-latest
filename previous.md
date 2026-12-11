@@ -1,3 +1,7 @@
+**Live Updates: Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
+`The police responded to a shooting at the Milwaukee Islamic Da’wa Center where worshipers were set to gather for afternoon prayers on Friday.`\
+https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
+
 **After Palantir Outrage, Pioneer Works Admits to ‘Grave Misstep’**\
 `In a statement, Pioneer Works said it would compensate staff and donate the $85,000 fee paid by the A.I. company for its holiday party.`\
 https://www.nytimes.com/2026/12/11/style/palantir-pioneer-works-brooklyn.html
@@ -5,10 +9,6 @@ https://www.nytimes.com/2026/12/11/style/palantir-pioneer-works-brooklyn.html
 **Cyberattacks in Australia Target Major Companies and Banks**\
 `A wave of cyberattacks in Australia targeted banks, government offices and stores. Officials said the attacks were occurring every six minutes.`\
 https://www.nytimes.com/video/world/australia/100000011339625/australia-cyberattacks-banks-government.html
-
-**Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says**\
-`Details of violence reported at the Milwaukee Islamic Da’wa Center were scant. Investigators raced to the scene.`\
-https://www.nytimes.com/2026/12/11/us/mosque-shooting-islamic-center-milwaukee-wisconsin.html
 
 **Janelly Farías: The Rising Cost of Soccer Fandom**\
 `Record-breaking ticket prices to attend the 2026 World Cup show how far the sport has shifted from its humble origins as the people’s game.`\
