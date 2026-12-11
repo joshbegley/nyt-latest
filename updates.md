@@ -1,3 +1,7 @@
+**Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’**\
+`Jimmy Kimmel said that Trump was not the first president with the F.B.I.’s “honorary special agent” title, “but he is the first 34-time convicted felon to get one.”`\
+https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html
+
 **Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government**\
 `Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.`\
 https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html
