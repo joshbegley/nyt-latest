@@ -1,3 +1,7 @@
+**Trump and Putin Announce Holiday Cease-Fire in Ukraine War**\
+`The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.`\
+https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
+
 **Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China**\
 `Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.`\
 https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html
