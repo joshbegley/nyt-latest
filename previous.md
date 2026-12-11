@@ -1,3 +1,7 @@
+**Former Sheriff’s Deputy Gets Nearly 4 Years for Attacking Trans Man**\
+`The sentencing brought to a close a yearslong case that had sparked outrage in the L.G.B.T.Q. community in Los Angeles and resulted in the firing of nine sheriff’s deputies.`\
+https://www.nytimes.com/2026/12/11/us/los-angeles-sheriff-deputy-trans-man-assault.html
+
 **A Fatal Mosque Shooting in Milwaukee**\
 `Also, the Senate moves to avert a government shutdown. Here’s the latest at the end of Friday.`\
 https://www.nytimes.com/2026/12/11/briefing/a-fatal-mosque-shooting-in-milwaukee.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/interactive/2026/12/11/business/media/nypr-tanner-lawsui
 **This Year, Queer Cinema Took a Moment to Have a Good Time Being Bad**\
 `Films like “Teenage Sex and Death at Camp Miasma" and “Pillion” made audiences feel frisky … and they loved it.`\
 https://www.nytimes.com/2026/12/11/movies/indie-films-queer-cinema.html
-
-**Hollywood Is Falling Back in Love With Practical Effects**\
-`The growing backlash against A.I. is fueling a surge in practical effects in films like “The Odyssey” and “Project Hail Mary.”`\
-https://www.nytimes.com/2026/12/11/movies/practical-effects-odyssey-project-hail-mary.html
 

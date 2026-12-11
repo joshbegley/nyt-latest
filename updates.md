@@ -1,3 +1,7 @@
+**Former Sheriff’s Deputy Gets Nearly 4 Years for Attacking Trans Man**\
+`The sentencing brought to a close a yearslong case that had sparked outrage in the L.G.B.T.Q. community in Los Angeles and resulted in the firing of nine sheriff’s deputies.`\
+https://www.nytimes.com/2026/12/11/us/los-angeles-sheriff-deputy-trans-man-assault.html
+
 **A Fatal Mosque Shooting in Milwaukee**\
 `Also, the Senate moves to avert a government shutdown. Here’s the latest at the end of Friday.`\
 https://www.nytimes.com/2026/12/11/briefing/a-fatal-mosque-shooting-in-milwaukee.html
