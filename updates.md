@@ -1,3 +1,19 @@
+**‘Combat Sports Are Running the Government’**\
+`The fight-game expert Luke Thomas reacts to the Muhammad Ali American Boxing Revival Act and the last days of President Trump’s M.M.A. bromance.`\
+https://www.nytimes.com/2026/12/11/podcasts/combat-sports-are-running-the-government.html
+
+**Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu**\
+`Prime Minister Gadi Eisenkot began assuming his responsibilities after Parliament ousted Benjamin Netanyahu’s far-right government.`\
+https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html
+
+**Former Ukraine Army Chief Says the West Is Unready for Peril From Russia**\
+`In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.`\
+https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html
+
+**N.F.L. Head Coaches on the Hot Seat**\
+`Plus, LeBron James’s impact in Philadelphia.`\
+https://www.nytimes.com/2026/12/11/podcasts/nfl-head-coaches-on-the-hot-seat.html
+
 **Surprising Wellness Habits, According to Our Readers**\
 `Sniffing books, touching moss and other go-to ways to feel good.`\
 https://www.nytimes.com/2026/12/11/well/surprising-wellness-habits-reader-submitted.html
