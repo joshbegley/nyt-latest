@@ -1,3 +1,7 @@
+**How to Exit the Stage Gracefully**\
+`Both Schumer and Pelosi offered a model of how to say goodbye, with dignity and grace, on their own terms.`\
+https://www.nytimes.com/2026/12/11/opinion/schumer-pelosi-retiring-senate-biden-ginsburg.html
+
 **‘The Headlines’ News Quiz: Dec. 11, 2026**\
 `Following the news? Tracy Mumford has some questions for you.`\
 https://www.nytimes.com/2026/12/11/podcasts/the-headlines/the-headlines-news-quiz-dec-11-2026.html
