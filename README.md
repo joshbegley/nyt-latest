@@ -190,9 +190,9 @@ https://www.nytimes.com/video/podcasts/100000011330100/sarah-huckabee-sanders-on
 `On “The Interview,” Lulu Garcia-Navarro asked Sarah Huckabee Sanders, the governor of Arkansas, whether she’s considering a run for the presidency.`\
 https://www.nytimes.com/video/podcasts/100000011330097/sarah-huckabee-sanders-on-running-for-president-in-2028.html
 
-**Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.**\
-`The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
-https://www.nytimes.com/video/podcasts/100000011330094/sarah-huckabee-sanders-interview.html
+**U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening**\
+`New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.`\
+https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html
 
 **Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
