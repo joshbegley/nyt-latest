@@ -63,7 +63,7 @@ https://www.nytimes.com/2026/12/12/arts/tom-bunk-dead.html
 https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html
 
 **Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds**\
-`The number of deaths was undetermined in the explosion outside the capital, Belgrade, an official said. It also forced evacuations and damaged houses.`\
+`The number of deaths was undetermined in the explosions outside the capital, Belgrade, an official said. The blasts also forced evacuations and damaged houses.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
 
 **Aurel Schmidt Loves Mess**\
