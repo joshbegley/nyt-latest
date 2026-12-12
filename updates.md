@@ -1,3 +1,7 @@
+**Deadly Blasts Rip Through Serbian Explosives Factory**\
+`A series of blasts tore through an explosives factory early on Saturday near the Serbian capital, Belgrade, killing at least 11 people, according to officials.`\
+https://www.nytimes.com/video/world/europe/100000011341818/serbia-explosions-arms-plant-belgrade.html
+
 **Milwaukee Muslims Mourn After Shooting at Mosque**\
 `Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.`\
 https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html

@@ -1,3 +1,7 @@
+**Deadly Blasts Rip Through Serbian Explosives Factory**\
+`A series of blasts tore through an explosives factory early on Saturday near the Serbian capital, Belgrade, killing at least 11 people, according to officials.`\
+https://www.nytimes.com/video/world/europe/100000011341818/serbia-explosions-arms-plant-belgrade.html
+
 **Milwaukee Muslims Mourn After Shooting at Mosque**\
 `Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.`\
 https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/podcasts/100000011330100/sarah-huckabee-sanders-on
 **Sarah Huckabee Sanders on Running for President in 2028**\
 `On “The Interview,” Lulu Garcia-Navarro asked Sarah Huckabee Sanders, the governor of Arkansas, whether she’s considering a run for the presidency.`\
 https://www.nytimes.com/video/podcasts/100000011330097/sarah-huckabee-sanders-on-running-for-president-in-2028.html
-
-**Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.**\
-`The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
-https://www.nytimes.com/video/podcasts/100000011330094/sarah-huckabee-sanders-interview.html
 
 **U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening**\
 `New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.`\
