@@ -1,3 +1,7 @@
+**Live Video Streamed Out to the World During Milwaukee Mosque Attack**\
+`“I hope that this is not something that people think, this is entertainment,” said the city’s police chief. “This is not a game.”`\
+https://www.nytimes.com/2026/12/11/us/live-stream-milwaukee-islamic-center-shooting.html
+
 **One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
 `One person was killed and another was wounded when a 19-year-old man with an assault rifle attacked the Milwaukee Islamic Dawah Center on Friday.`\
 https://www.nytimes.com/video/us/100000011341312/milwaukee-islamic-center-shooting-mosque.html

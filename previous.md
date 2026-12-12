@@ -71,7 +71,7 @@ https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.
 https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
 
 **Live Video Streamed Out to the World During Milwaukee Mosque Attack**\
-`“I hope that this is not something that people think this is entertainment,” said Milwaukee’s police chief. “This is not a game.”`\
+`“I hope that this is not something that people think, this is entertainment,” said the city’s police chief. “This is not a game.”`\
 https://www.nytimes.com/2026/12/11/us/live-stream-milwaukee-islamic-center-shooting.html
 
 **Judge Keeps Teen Girl Charged in Subway Attack in Custody**\
