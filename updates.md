@@ -1,3 +1,15 @@
+**The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?**\
+`Larger and more expensive parties fit into a wider spending trend.`\
+https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html
+
+**Sarah Huckabee Sanders Says MAGA Isn’t Dead**\
+`The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
+https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html
+
+**Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant**\
+`More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
+https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
+
 **Frank Miller Invented the Modern Super-Antihero**\
 `Frank Miller, who died on Dec. 6, changed the course of pop culture by imagining superheroes who weren’t hesitant to beat someone to a pulp.`\
 https://www.nytimes.com/2026/12/12/opinion/frank-miller-batman-antihero.html

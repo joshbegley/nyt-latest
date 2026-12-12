@@ -1,3 +1,7 @@
+**The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?**\
+`Larger and more expensive parties fit into a wider spending trend.`\
+https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html
+
 **Frank Miller Invented the Modern Super-Antihero**\
 `Frank Miller, who died on Dec. 6, changed the course of pop culture by imagining superheroes who weren’t hesitant to beat someone to a pulp.`\
 https://www.nytimes.com/2026/12/12/opinion/frank-miller-batman-antihero.html
@@ -62,7 +66,7 @@ https://www.nytimes.com/2026/12/12/crosswords/wordle-review-2003.html
 `Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
 https://www.nytimes.com/2026/12/12/crosswords/strands-sidekick-1015.html
 
-**Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.**\
+**Sarah Huckabee Sanders Says MAGA Isn’t Dead**\
 `The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
 https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html
 
@@ -126,8 +130,8 @@ https://www.nytimes.com/2026/12/12/arts/tom-bunk-dead.html
 `Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.`\
 https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html
 
-**Live Updates: Fatal Blasts Rip Through Serbian Explosives Plant**\
-`The number of deaths was undetermined, and more than 100 people were hospitalized, according to the interior ministry. The blasts outside the capital, Belgrade, also forced evacuations and damaged houses.`\
+**Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant**\
+`More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
 
 **Aurel Schmidt Loves Mess**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.h
 **From the French Riviera, the Mayor of Cannes Shakes Up France’s Election**\
 `David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.`\
 https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html
-
-**Quote of the Day: Humanizing Vilified Parents**\
-`Quotation of the Day for Saturday, December 12, 2026.`\
-https://www.nytimes.com/2026/12/12/pageoneplus/quote-of-the-day-humanizing-vilified-parents.html
 
