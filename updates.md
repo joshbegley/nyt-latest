@@ -1,3 +1,7 @@
+**Government Shutdown Is Averted as Senate Votes to Pass Spending Bill**\
+`The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.`\
+https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html
+
 **Man Suspected in Mosque Shooting Was a Quiet High-School Wrestler**\
 `Teammates from Edgerton, a small Wisconsin town, described him as reserved, but friendly. Friday’s violence miles away in Milwaukee stunned them.`\
 https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html
