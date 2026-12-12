@@ -10,15 +10,15 @@ https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html
 `Larger and more expensive parties fit into a wider spending trend.`\
 https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html
 
-**Weeks after an election, Serbia is still awaiting a new government.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/12/world/europe/weeks-after-an-election-serbia-is-still-awaiting-a-new-government.html
+**Deadly Explosion Comes as Serbia Awaits a New Government**\
+`The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.`\
+https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html
 
 **Frank Miller Invented the Modern Super-Antihero**\
 `Frank Miller, who died on Dec. 6, changed the course of pop culture by imagining superheroes who weren’t hesitant to beat someone to a pulp.`\
 https://www.nytimes.com/2026/12/12/opinion/frank-miller-batman-antihero.html
 
-**2026’s Political Winners, Losers and Everything in Between**\
+**Picking the Most Corrupt Moment of 2026 Was Hard. But We Did It.**\
 `Who won 2026? Who lost it? Our year-end list.`\
 https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html
 
