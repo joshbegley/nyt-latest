@@ -1,3 +1,7 @@
+**Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands**\
+`Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.`\
+https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
+
 **Man Suspected in Mosque Shooting Was a Quiet High-School Wrestler**\
 `Teammates from Edgerton, a small Wisconsin town, described him as reserved, but friendly. Friday’s violence miles away in Milwaukee stunned them.`\
 https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html
@@ -173,12 +177,4 @@ https://www.nytimes.com/2026/12/11/style/virigil-abloh-thefashions.html
 **Did You Follow the News Below the Fold? Take Our Year-End Quiz**\
 `These stories may not have made the front page — but they certainly left an impression.`\
 https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
-
-**Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports**\
-`The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.`\
-https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html
-
-**Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know**\
-`Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.`\
-https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
 

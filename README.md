@@ -1,3 +1,7 @@
+**Congress weighs giving Trump power over Copyright Office**\
+`The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.`\
+https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html
+
 **Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands**\
 `Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.`\
 https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html
 **The Void Left by Virgil Abloh**\
 `His obsession with pop culture made his designs feel vital.`\
 https://www.nytimes.com/2026/12/11/style/virigil-abloh-thefashions.html
-
-**Did You Follow the News Below the Fold? Take Our Year-End Quiz**\
-`These stories may not have made the front page — but they certainly left an impression.`\
-https://www.nytimes.com/quiz/2026/12/11/special-series/below-the-fold-quiz.html
 

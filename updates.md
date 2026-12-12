@@ -1,3 +1,7 @@
+**Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands**\
+`Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.`\
+https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
+
 **Government Shutdown Is Averted as Senate Votes to Pass Spending Bill**\
 `The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.`\
 https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html
