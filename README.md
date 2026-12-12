@@ -6,6 +6,10 @@ https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html
 `The queen of project baking takes the Bake Time Questionnaire.`\
 https://www.nytimes.com/2026/12/12/dining/nicola-lamb-keeps-emergency-crumble-topping-in-her-freezer.html
 
+**The authorities are not ruling out sabotage in explosives factory blast.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/12/world/europe/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast.html
+
 **Esther Perel’s New Approach to the Holidays**\
 `The holidays can bring complicated family dynamics to the surface. On “The Opinions,” the psychotherapist Esther Perel offers a simple way to make holiday gatherings a little easier with complicated families. And it has nothing to do with the food.`\
 https://www.nytimes.com/video/opinion/100000011337945/esther-perels-new-approach-to-the-holidays.html
@@ -66,7 +70,7 @@ https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html
 `Who won 2026? Who lost it? Our year-end list.`\
 https://www.nytimes.com/video/opinion/100000011335495/2026-politics-wrapped.html
 
-**Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says**\
+**Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says**\
 `The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.`\
 https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html
 

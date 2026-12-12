@@ -1,3 +1,7 @@
+**Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died**\
+`Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.`\
+https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html
+
 **A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.**\
 `Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.`\
 https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
