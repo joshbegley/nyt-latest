@@ -1,3 +1,7 @@
+**Xtra Octane Option**\
+`Kameron Austin Collins presents a Saturday puzzle with ferocious velocity.`\
+https://www.nytimes.com/2026/12/11/crosswords/daily-puzzle-2026-12-12.html
+
 **One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say**\
 `Another person was injured in the shooting on Friday at a Wisconsin Islamic center. The gunman was also killed, officials said.`\
 https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html

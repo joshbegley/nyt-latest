@@ -1,3 +1,7 @@
+**Xtra Octane Option**\
+`Kameron Austin Collins presents a Saturday puzzle with ferocious velocity.`\
+https://www.nytimes.com/2026/12/11/crosswords/daily-puzzle-2026-12-12.html
+
 **One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say**\
 `Another person was injured in the shooting on Friday at a Wisconsin Islamic center. The gunman was also killed, officials said.`\
 https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-governm
 **Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’**\
 `The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.`\
 https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html
-
-**C.D.C. Updates Measles Death Tally to 17, Ending Feud With States**\
-`The agency changed its total after a group of disease experts established a national definition for what counts as a death from the disease.`\
-https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html
 
