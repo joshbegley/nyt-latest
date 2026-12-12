@@ -1,3 +1,7 @@
+**ICE Claims Authority to Investigate Its Own Shootings**\
+`The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.`\
+https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html
+
 **Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died**\
 `Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.`\
 https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html
@@ -6,9 +10,9 @@ https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html
 `The queen of project baking takes the Bake Time Questionnaire.`\
 https://www.nytimes.com/2026/12/12/dining/nicola-lamb-keeps-emergency-crumble-topping-in-her-freezer.html
 
-**The authorities are not ruling out sabotage in explosives factory blast.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/12/world/europe/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast.html
+**Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion**\
+`Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.`\
+https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
 
 **Esther Perel’s New Approach to the Holidays**\
 `The holidays can bring complicated family dynamics to the surface. On “The Opinions,” the psychotherapist Esther Perel offers a simple way to make holiday gatherings a little easier with complicated families. And it has nothing to do with the food.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html
 **Hank Willis Thomas Creates Art for Mount Sinai Hospital**\
 `Hank Willis Thomas has made monumental public artworks across the United States. His latest was just installed in the hospital that treated his disease.`\
 https://www.nytimes.com/2026/12/12/arts/mount-sinai-hospital-art.html
-
-**49 Things That Stuck With Us in 2026**\
-`Madonna rapping. Shoegaze in a parking lot. Episode 3 of “Lanterns.” These are a few of the performances, shows and other moments Culture staffers couldn’t stop thinking about.`\
-https://www.nytimes.com/2026/12/12/arts/movies-tv-art-music-theater-2026.html
 
