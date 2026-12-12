@@ -1,3 +1,7 @@
+**How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations**\
+`In 1996, Chief Washington Correspondent Peter Baker began reporting on the White House, and Benjamin Netanyahu started his first term as Israel’s prime minister. Since then, Mr. Netanyahu has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful.`\
+https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-with-iran-has-shaped-us-israel-relations.html
+
 **What We Know About Liang Jiecai’s Fatal Subway Attack**\
 `The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.`\
 https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
 **Palestinians Weigh In After Eisenkot Becomes Israel’s New Prime Minister**\
 `Palestinians in Gaza and the West Bank were unsure whether Israel’s new prime minister, Gadi Eisenkot, would bring change after he ousted Benjamin Netanyahu’s far-right government.`\
 https://www.nytimes.com/video/world/middleeast/100000011339313/israel-eisenkot-prime-minister-palestinians.html
-
-**The Hometown Hero Ka Ying Rising Continues to Dominate Horse Racing**\
-`The 6-year-old gelding has won 23 times in 26 starts and is the highest-rated horse in the world.`\
-https://www.nytimes.com/2026/12/11/sports/horse-racing/ka-ying-rising.html
 
