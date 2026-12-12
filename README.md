@@ -182,7 +182,3 @@ https://www.nytimes.com/2026/12/11/sports/horse-racing/hong-kong-jockey-club.htm
 `Romantic Warrior, an 8-year-old gelding, will wrap up a memorable career with special honors at the Longines Hong Kong International Races.`\
 https://www.nytimes.com/2026/12/11/sports/horse-racing/romantic-warrior-gelding-retire.html
 
-**Leo Cardenas Has Died. He Was ‘Mr. Automatic’ as the Reds’ Shortstop.**\
-`He rose from poverty in Cuba to become a five-time All-Star known for his dependable defense.`\
-https://www.nytimes.com/2026/12/11/sports/leo-cardenas-reds-dead.html
-
