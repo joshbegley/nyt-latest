@@ -1,3 +1,11 @@
+**One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
+`One person was killed and another was wounded when a 19-year-old man with an assault rifle attacked the Milwaukee Islamic Dawah Center on Friday.`\
+https://www.nytimes.com/video/us/100000011341312/one-dead-and-one-wounded-in-shooting-at-a-milwaukee-mosque.html
+
+**What We Know About the Suspect in the Mosque Shooting**\
+`The 19-year-old from Edgerton, a small Wisconsin town, is said to have worn tactical gear adorned with a swastika during the attack, which shocked those who knew him.`\
+https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html
+
 **Xtra Octane Option**\
 `Kameron Austin Collins presents a Saturday puzzle with ferocious velocity.`\
 https://www.nytimes.com/2026/12/11/crosswords/daily-puzzle-2026-12-12.html
