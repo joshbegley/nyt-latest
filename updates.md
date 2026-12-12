@@ -1,3 +1,7 @@
+**Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant**\
+`More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
+https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
+
 **ICE Claims Authority to Investigate Its Own Shootings**\
 `The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.`\
 https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html
