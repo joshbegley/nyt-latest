@@ -1,3 +1,7 @@
+**Nicola Lamb Keeps Emergency Crumble Topping in Her Freezer**\
+`The queen of project baking takes the Bake Time Questionnaire.`\
+https://www.nytimes.com/2026/12/12/dining/nicola-lamb-keeps-emergency-crumble-topping-in-her-freezer.html
+
 **Esther Perel’s New Approach to the Holidays**\
 `The holidays can bring complicated family dynamics to the surface. On “The Opinions,” the psychotherapist Esther Perel offers a simple way to make holiday gatherings a little easier with complicated families. And it has nothing to do with the food.`\
 https://www.nytimes.com/video/opinion/100000011337945/esther-perels-new-approach-to-the-holidays.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/12/style/handwriting-wedding-keepsakes-heirlooms
 **Trump Expands Use of Political Appointees Across Federal Government**\
 `In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.`\
 https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html
-
-**Book Review: ‘Frank Capra,’ by Sam Wasson**\
-`Sam Wasson may overdo the adulation, but his biography is so fair-minded and detailed that it allows plenty of room for disagreement.`\
-https://www.nytimes.com/2026/12/12/books/review/frank-capra-sam-wasson.html
 

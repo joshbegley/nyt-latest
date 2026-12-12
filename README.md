@@ -144,7 +144,7 @@ https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.htm
 
 **A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.**\
 `Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.`\
-https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html
+https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 
 **Tom Bunk Has Died. He Turned Zits, Snot and Pus Into … Eww! … Art.**\
 `His illustrations, some of them bursting with bodily fluids, appeared in Mad magazine and on Garbage Pail Kids stickers. He was 80.`\

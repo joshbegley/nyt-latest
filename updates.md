@@ -1,3 +1,7 @@
+**Nicola Lamb Keeps Emergency Crumble Topping in Her Freezer**\
+`The queen of project baking takes the Bake Time Questionnaire.`\
+https://www.nytimes.com/2026/12/12/dining/nicola-lamb-keeps-emergency-crumble-topping-in-her-freezer.html
+
 **Esther Perel’s New Approach to the Holidays**\
 `The holidays can bring complicated family dynamics to the surface. On “The Opinions,” the psychotherapist Esther Perel offers a simple way to make holiday gatherings a little easier with complicated families. And it has nothing to do with the food.`\
 https://www.nytimes.com/video/opinion/100000011337945/esther-perels-new-approach-to-the-holidays.html
