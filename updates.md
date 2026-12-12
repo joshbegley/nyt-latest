@@ -1,3 +1,7 @@
+**A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.**\
+`New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.`\
+https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html
+
 **‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited**\
 `After leaving jail, Jeffrey Epstein created a new system of predation and influence peddling. The Times found that he connected dozens of his friends with his victims.`\
 https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html

@@ -1,3 +1,7 @@
+**A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.**\
+`New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.`\
+https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html
+
 **‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited**\
 `After leaving jail, Jeffrey Epstein created a new system of predation and influence peddling. The Times found that he connected dozens of his friends with his victims.`\
 https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/arts/tenebrae-lux-grand-theft-auto-vi.html
 **What Could the Midterm Results Mean for Abortion Rights?**\
 `Democrats won key midterm elections in a number of states with abortion bans. Our national political correspondent Lisa Lerer explains how the incoming Democrats could ease abortion restrictions.`\
 https://www.nytimes.com/video/us/politics/100000011330451/what-could-the-midterm-results-mean-for-abortion-rights.html
-
-**Sarah Huckabee Sanders Responds to Tucker Carlson on Israel**\
-`On “The Interview,” Sarah Huckabee Sanders talked about why the U.S. should support Israel and how the Republican Party should handle a critic like Tucker Carlson.`\
-https://www.nytimes.com/video/podcasts/100000011330101/sarah-huckabee-sanders-responds-to-tucker-carlson-on-israel.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
