@@ -14,6 +14,10 @@ https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-preside
 `A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.`\
 https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html
 
+**Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/12/world/europe/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows.html
+
 **Belgian Prime Minister Resigns as Budget Woes Topple Government**\
 `The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.`\
 https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html

@@ -1,3 +1,7 @@
+**Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/12/world/europe/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows.html
+
 **Things That Happened for the First Time in 2026**\
 `A series of milestones that happened for the first time during the past 12 months.`\
 https://www.nytimes.com/2026/12/12/special-series/firsts-of-2026.html
