@@ -1,3 +1,7 @@
+**Canada and India Reach Sweeping Trade Deal**\
+`Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.`\
+https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html
+
 **Al Leong, Who Fatally Exited ‘Die Hard’ and Other Action Films, Has Died**\
 `With slick martial arts moves, he went down swinging in “Die Hard,” “Lethal Weapon” and other blockbusters. He was 74.`\
 https://www.nytimes.com/2026/12/12/movies/al-leong-dead.html
