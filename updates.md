@@ -1,3 +1,15 @@
+**I Love Being Single. Why Is That So Hard to Believe?**\
+`Glynnis MacNicol and Kris Marsh are both single women who write about what it means to be single in today’s society. They tell Anna Martin, the host of the “Modern Love” podcast, what they often hear when they tell others they’re single.`\
+https://www.nytimes.com/video/podcasts/100000011339907/i-love-being-single-why-is-that-so-hard-to-believe.html
+
+**The Double Standard for Single People**\
+`Kris Marsh and Glynnis MacNicol tell Anna Martin, the host of the “Modern Love” podcast, the expectations they feel as single people to open up about their romantic life.`\
+https://www.nytimes.com/video/podcasts/100000011339959/the-double-standard-for-single-people.html
+
+**He Helped Topple Maduro. A Giant Oil Deal Was His Reward.**\
+`Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.`\
+https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
+
 **Here’s How the United States Is Ruling Venezuela**\
 `Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.`\
 https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html
