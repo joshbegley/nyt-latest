@@ -1,3 +1,7 @@
+**Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds**\
+`It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.`\
+https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html
+
 **Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.**\
 `The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
 https://www.nytimes.com/video/podcasts/100000011330094/sarah-huckabee-sanders-interview.html
