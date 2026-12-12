@@ -1,3 +1,15 @@
+**Things That Happened for the First Time in 2026**\
+`A series of milestones that happened for the first time during the past 12 months.`\
+https://www.nytimes.com/2026/12/12/special-series/firsts-of-2026.html
+
+**Barbara Teller Ornelas: Giving Myself Permission to Be Free**\
+`When my own art began to feel like a job, I embraced color and gave myself permission to be free.`\
+https://www.nytimes.com/2026/12/12/special-series/barbara-teller-ornelas.html
+
+**‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations**\
+`Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.`\
+https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html
+
 **Fears Loom Among American Muslims After Mosque Shooting in Milwaukee**\
 `A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.`\
 https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html
@@ -174,19 +186,7 @@ https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.htm
 `Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.`\
 https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 
-**Tom Bunk Has Died. He Turned Zits, Snot and Pus Into … Eww! … Art.**\
-`His illustrations, some of them bursting with bodily fluids, appeared in Mad magazine and on Garbage Pail Kids stickers. He was 80.`\
-https://www.nytimes.com/2026/12/12/arts/tom-bunk-dead.html
-
-**Abortion Rights Supporters See Fresh Opportunities After Midterms**\
-`Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.`\
-https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html
-
 **Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
-
-**Aurel Schmidt Loves Mess**\
-`Aurel Schmidt captures the detritus of our consumerist lives in her cute but sinister pencil drawings.`\
-https://www.nytimes.com/2026/12/12/style/aurel-schmidt-drawings-skims.html
 

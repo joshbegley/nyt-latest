@@ -1,3 +1,7 @@
+**Fears Loom Among American Muslims After Mosque Shooting in Milwaukee**\
+`A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.`\
+https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html
+
 **Belgian Prime Minister Resigns as Budget Woes Topple Government**\
 `The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.`\
 https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
 **Aurel Schmidt Loves Mess**\
 `Aurel Schmidt captures the detritus of our consumerist lives in her cute but sinister pencil drawings.`\
 https://www.nytimes.com/2026/12/12/style/aurel-schmidt-drawings-skims.html
-
-**It Turns Out Your Apartment Is Illegal. What Rights Do You Have?**\
-`A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.`\
-https://www.nytimes.com/2026/12/12/realestate/illegal-apartment-tenant-rights.html
 

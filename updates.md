@@ -1,3 +1,7 @@
+**Fears Loom Among American Muslims After Mosque Shooting in Milwaukee**\
+`A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.`\
+https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html
+
 **Belgian Prime Minister Resigns as Budget Woes Topple Government**\
 `The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.`\
 https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html
