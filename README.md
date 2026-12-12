@@ -1,3 +1,11 @@
+**Al Leong, Who Fatally Exited ‘Die Hard’ and Other Action Films, Has Died**\
+`With slick martial arts moves, he went down swinging in “Die Hard,” “Lethal Weapon” and other blockbusters. He was 74.`\
+https://www.nytimes.com/2026/12/12/movies/al-leong-dead.html
+
+**Time Changes**\
+`Erik Agard treats us to a little R&R (Rumination and Racking one’s brain).`\
+https://www.nytimes.com/2026/12/12/crosswords/daily-puzzle-2026-12-13.html
+
 **A Nonprofit Made Headlines for Saving a Cat. Not Everyone Was Happy.**\
 `Flatbush Cats reunited a 13-year-old girl with her cat after a building collapsed. But the Brooklyn group’s volunteers say it hasn’t been doing enough to rescue cats elsewhere in the neighborhood.`\
 https://www.nytimes.com/2026/12/12/nyregion/flatbush-cats-brooklyn-building-collapse.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html
 **The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.**\
 `President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.`\
 https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html
-
-**TIAA Added Random People to a Woman’s Retirement Account. Why?**\
-`TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.`\
-https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html
-
-**The Electrical Grid That Couldn’t Stay Current**\
-`Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.`\
-https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
