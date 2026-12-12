@@ -1,3 +1,11 @@
+**‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited**\
+`After leaving jail, Jeffrey Epstein created a new system of predation and influence peddling. The Times found that he connected dozens of his friends with his victims.`\
+https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html
+
+**What’s Next for the Business of Beauty and Wellness**\
+`An abundance of options is at the core of the wellness, GLP-1 and aesthetics industries. We asked some experts what’s next for these businesses.`\
+https://www.nytimes.com/2026/12/12/special-series/business-beauty-wellness.html
+
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
