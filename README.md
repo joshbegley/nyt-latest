@@ -1,3 +1,23 @@
+**Do I Have to Get Christmas Gifts for My New Adult Step-Relatives?**\
+`When we made our holiday budget, we did not account for gifts for our new sister-in-law’s children.`\
+https://www.nytimes.com/2026/12/12/magazine/christmas-gifts-relatives-ethics.html
+
+**Canada’s National Security Shifts to Meet a Brave New World**\
+`A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.`\
+https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html
+
+**NYT Connections Answers for December 13, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
+https://www.nytimes.com/2026/12/12/crosswords/connections-companion-1281.html
+
+**Today’s Wordle Hints for December 13, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
+https://www.nytimes.com/2026/12/12/crosswords/wordle-review-2003.html
+
+**NYT Strands Hints for December 13, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
+https://www.nytimes.com/2026/12/12/crosswords/strands-sidekick-1015.html
+
 **Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.**\
 `The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
 https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html
@@ -173,22 +193,6 @@ https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-wit
 **What We Know About Liang Jiecai’s Fatal Subway Attack**\
 `The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.`\
 https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html
-
-**Attackers Increasingly Use Livestreams to Broadcast Their Violence**\
-`The shooting in Milwaukee on Friday followed a pattern of assailants posting their attacks online. Some have become totemic for those who want to kill in public.`\
-https://www.nytimes.com/2026/12/11/us/mass-attackers-livestreaming-violence.html
-
-**I Love Being Single. Why Is That So Hard to Believe?**\
-`Glynnis MacNicol and Kris Marsh are both single women who write about what it means to be single in today’s society. They tell Anna Martin, the host of the “Modern Love” podcast, what they often hear when they tell others they’re single.`\
-https://www.nytimes.com/video/podcasts/100000011339907/i-love-being-single-why-is-that-so-hard-to-believe.html
-
-**The Double Standard for Single People**\
-`Kris Marsh and Glynnis MacNicol tell Anna Martin, the host of the “Modern Love” podcast, the expectations they feel as single people to open up about their romantic life.`\
-https://www.nytimes.com/video/podcasts/100000011339959/the-double-standard-for-single-people.html
-
-**Here’s How the United States Is Ruling Venezuela**\
-`Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.`\
-https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html
 
 **Milwaukee Shooting: One Dead and One Wounded at a Mosque**\
 `The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\
