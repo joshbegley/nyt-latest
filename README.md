@@ -1,3 +1,55 @@
+**Abortion Rights Supporters See Fresh Opportunities After Midterms**\
+`Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.`\
+https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html
+
+**Aurel Schmidt Loves Mess**\
+`Aurel Schmidt captures the detritus of our consumerist lives in her cute but sinister pencil drawings.`\
+https://www.nytimes.com/2026/12/12/style/aurel-schmidt-drawings-skims.html
+
+**It Turns Out Your Apartment Is Illegal. What Rights Do You Have?**\
+`A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.`\
+https://www.nytimes.com/2026/12/12/realestate/illegal-apartment-tenant-rights.html
+
+**Iran War Could Usher in a New Energy World Order**\
+`The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?`\
+https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html
+
+**Is This Woman UK TikTok’s New Queen of Food?**\
+`A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.`\
+https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html
+
+**This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists**\
+`The group is cosmically funky, consisting of a red dwarf and two white dwarfs.`\
+https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html
+
+**Hank Willis Thomas Creates Art for Mount Sinai Hospital**\
+`Hank Willis Thomas has made monumental public artworks across the United States. His latest was just installed in the hospital that treated his disease.`\
+https://www.nytimes.com/2026/12/12/arts/mount-sinai-hospital-art.html
+
+**49 Things That Stuck With Us in 2026**\
+`Madonna rapping. Shoegaze in a parking lot. Episode 3 of “Lanterns.” These are a few of the performances, shows and other moments Culture staffers couldn’t stop thinking about.`\
+https://www.nytimes.com/2026/12/12/arts/movies-tv-art-music-theater-2026.html
+
+**Couples Incorporating Handwriting Into Their Weddings**\
+`From love letters sewn into suits to a note from a grandmother’s Bible, couples are finding ways to turn handwriting into mementos.`\
+https://www.nytimes.com/2026/12/12/style/handwriting-wedding-keepsakes-heirlooms.html
+
+**Trump Expands Use of Political Appointees Across Federal Government**\
+`In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.`\
+https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html
+
+**Book Review: ‘Frank Capra,’ by Sam Wasson**\
+`Sam Wasson may overdo the adulation, but his biography is so fair-minded and detailed that it allows plenty of room for disagreement.`\
+https://www.nytimes.com/2026/12/12/books/review/frank-capra-sam-wasson.html
+
+**Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime**\
+`Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.`\
+https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html
+
+**Joey Graziadei’s Feed Is Full of Pokémon Card Unboxings**\
+`“I keep seeing that it’s performing better than the stock market every year, so who knows?” said the actor and reality TV contestant, who’s now starring in “The Holiday Spark.”`\
+https://www.nytimes.com/2026/12/12/movies/joey-graziadei-holiday-spark-traitors.html
+
 **NYT Spelling Bee Answers for December 12, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/12/crosswords/spelling-bee-forum.html
@@ -130,55 +182,7 @@ https://www.nytimes.com/2026/12/11/t-magazine/old-stone-trade-house-label.html
 `The appeals court found that a division of the Transportation Department had acted “contrary to the law” by withholding the funds in a dispute over trucking licenses for noncitizens.`\
 https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html
 
-**Punch, Japan’s Lonely Monkey, Has Died**\
-`Japanese zoo officials said the macaque, who went viral for turning to a toy orangutan after his mother abandoned him, had been suffering from a parasitic infection.`\
-https://www.nytimes.com/video/world/asia/100000011339345/punch-japans-lonely-monkey-has-died.html
-
-**How to Take the Perfect Bath**\
-`An aesthetician, a dancer and a model share their multistep routines.`\
-https://www.nytimes.com/2026/12/11/t-magazine/bath-routine-oils-candles-towels.html
-
-**Mississippi Passes State Legislative Redistricting Plan in Bid to Help Republicans**\
-`The new map is the second time this month that Mississippi has capitalized on a weakened Voting Rights Act to increase the chances of flipping seats to Republicans.`\
-https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html
-
-**Supreme Court Will Review Trump’s U.S. Attorney Appointments**\
-`The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.`\
-https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html
-
-**Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China**\
-`Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.`\
-https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html
-
 **Milwaukee Shooting: One Dead and One Wounded at a Mosque**\
 `The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
-
-**After Palantir Outrage, Pioneer Works Admits to ‘Grave Misstep’**\
-`In a statement, Pioneer Works said it would compensate staff and donate the $85,000 fee paid by the A.I. company for its holiday party.`\
-https://www.nytimes.com/2026/12/11/style/palantir-pioneer-works-brooklyn.html
-
-**Cyberattacks in Australia Target Major Companies and Banks**\
-`A wave of cyberattacks in Australia targeted banks, government offices and stores. Officials said the attacks were occurring every six minutes.`\
-https://www.nytimes.com/video/world/australia/100000011339625/australia-cyberattacks-banks-government.html
-
-**Janelly Farías: The Rising Cost of Soccer Fandom**\
-`Record-breaking ticket prices to attend the 2026 World Cup show how far the sport has shifted from its humble origins as the people’s game.`\
-https://www.nytimes.com/2026/12/11/special-series/soccer-fandom-janelly-farias.html
-
-**Inside the Tumult at New York Public Radio**\
-`Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.`\
-https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html
-
-**The Local: Will Minnesota State close campuses?**\
-`Also, a new magazine will ask Midwesterners to enter a confessional.`\
-https://www.nytimes.com/2026/12/11/briefing/minnesota-state-budget.html
-
-**Maryland Declares Emergency Amid Cyberattack on Unemployment Systems**\
-`The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.`\
-https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html
-
-**In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash**\
-`An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.`\
-https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html
 
