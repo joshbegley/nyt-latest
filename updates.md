@@ -1,3 +1,7 @@
+**One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
+`One person was killed and another was wounded when a 19-year-old man with an assault rifle attacked the Milwaukee Islamic Dawah Center on Friday.`\
+https://www.nytimes.com/video/us/100000011341312/milwaukee-islamic-center-shooting-mosque.html
+
 **From the French Riviera, the Mayor of Cannes Shakes Up France’s Election**\
 `David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.`\
 https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html

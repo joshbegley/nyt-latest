@@ -20,7 +20,7 @@ https://www.nytimes.com/2026/12/12/learning/from-the-front-page-kenya-gains-inde
 
 **One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
 `One person was killed and another was wounded when a 19-year-old man with an assault rifle attacked the Milwaukee Islamic Dawah Center on Friday.`\
-https://www.nytimes.com/video/us/100000011341312/one-dead-and-one-wounded-in-shooting-at-a-milwaukee-mosque.html
+https://www.nytimes.com/video/us/100000011341312/milwaukee-islamic-center-shooting-mosque.html
 
 **Xtra Octane Option**\
 `Kameron Austin Collins presents a Saturday puzzle with ferocious velocity.`\
