@@ -1,8 +1,16 @@
+**I Love Being Single. Why Is That So Hard to Believe?**\
+`Glynnis MacNicol and Kris Marsh are both single women who write about what it means to be single in today’s society. They tell Anna Martin, the host of the “Modern Love” podcast, what they often hear when they tell others they’re single.`\
+https://www.nytimes.com/video/podcasts/100000011339907/i-love-being-single-why-is-that-so-hard-to-believe.html
+
+**The Double Standard for Single People**\
+`Kris Marsh and Glynnis MacNicol tell Anna Martin, the host of the “Modern Love” podcast, the expectations they feel as single people to open up about their romantic life.`\
+https://www.nytimes.com/video/podcasts/100000011339959/the-double-standard-for-single-people.html
+
 **Here’s How the United States Is Ruling Venezuela**\
 `Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.`\
 https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html
 
-**He Helped Topple Maduro. A Giant Oil Deal Was His Reward**\
+**He Helped Topple Maduro. A Giant Oil Deal Was His Reward.**\
 `Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.`\
 https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
 
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/11/sports/horse-racing/romantic-warrior-gelding-
 **Leo Cardenas Has Died. He Was ‘Mr. Automatic’ as the Reds’ Shortstop.**\
 `He rose from poverty in Cuba to become a five-time All-Star known for his dependable defense.`\
 https://www.nytimes.com/2026/12/11/sports/leo-cardenas-reds-dead.html
-
-**Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders**\
-`A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.`\
-https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html
-
-**Don’t Call Him a San Francisco Food Influencer. Call Him Mr. Mayor.**\
-`In search of everyman cred with voters, Daniel Lurie has become an accidental social media personality.`\
-https://www.nytimes.com/2026/12/11/dining/san-francisco-restaurants-mayor-daniel-lurie.html
 
