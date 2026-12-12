@@ -1,3 +1,7 @@
+**NYT Spelling Bee Answers for December 12, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/12/crosswords/spelling-bee-forum.html
+
 **What to Know About the Attack on a Milwaukee Mosque**\
 `One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.`\
 https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insura
 **In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash**\
 `An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.`\
 https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html
-
-**Trump and Putin Announce Holiday Cease-Fire in Ukraine War**\
-`The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.`\
-https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
 
