@@ -1,3 +1,7 @@
+**Belgian Prime Minister Resigns as Budget Woes Topple Government**\
+`The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.`\
+https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html
+
 **How to Make Your Own Vanilla Extract**\
 `Really good vanilla makes all the difference in these soft and chewy sugar cookies.`\
 https://www.nytimes.com/2026/12/12/dining/how-to-make-your-own-vanilla-extract.html

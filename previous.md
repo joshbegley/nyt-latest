@@ -1,3 +1,7 @@
+**Belgian Prime Minister Resigns as Budget Woes Topple Government**\
+`The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.`\
+https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html
+
 **How to Make Your Own Vanilla Extract**\
 `Really good vanilla makes all the difference in these soft and chewy sugar cookies.`\
 https://www.nytimes.com/2026/12/12/dining/how-to-make-your-own-vanilla-extract.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/12/realestate/illegal-apartment-tenant-rights.ht
 **Iran War Could Usher in a New Energy World Order**\
 `The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?`\
 https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html
-
-**Is This Woman UK TikTok’s New Queen of Food?**\
-`A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.`\
-https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html
 
