@@ -1,3 +1,7 @@
+**What We Know About Liang Jiecai’s Fatal Subway Attack**\
+`The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.`\
+https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html
+
 **Attackers Increasingly Use Livestreams to Broadcast Their Violence**\
 `The shooting in Milwaukee on Friday followed a pattern of assailants posting their attacks online. Some have become totemic for those who want to kill in public.`\
 https://www.nytimes.com/2026/12/11/us/mass-attackers-livestreaming-violence.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/video/world/middleeast/100000011339313/israel-eisenkot-p
 **The Hometown Hero Ka Ying Rising Continues to Dominate Horse Racing**\
 `The 6-year-old gelding has won 23 times in 26 starts and is the highest-rated horse in the world.`\
 https://www.nytimes.com/2026/12/11/sports/horse-racing/ka-ying-rising.html
-
-**The Standard for Horse Racing Resides in Hong Kong**\
-`As the sport struggles, the Hong Kong Jockey Club runs clean events and has become one of the world’s most admired racetrack operators.`\
-https://www.nytimes.com/2026/12/11/sports/horse-racing/hong-kong-jockey-club.html
 

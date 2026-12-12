@@ -26,8 +26,8 @@ https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt
 `“I hope that this is not something that people think this is entertainment,” said Milwaukee’s police chief. “This is not a game.”`\
 https://www.nytimes.com/2026/12/11/us/live-stream-milwaukee-islamic-center-shooting.html
 
-**Judge Delays Hearing for Teen Charged in Attack on Liang Jiecai**\
-`A family court judge delayed a fact-finding hearing for the girl accused in the attack on Mr. Liang. She will return to court on Monday.`\
+**Judge Keeps Teen Girl Charged in Subway Attack in Custody**\
+`A family court judge delayed a fact-finding hearing for the girl accused in the attack on Liang Jiecai. She will return to court on Monday.`\
 https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html
 
 **Former Sheriff’s Deputy Gets Nearly 4 Years for Attacking Trans Man**\

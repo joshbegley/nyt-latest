@@ -1,3 +1,7 @@
+**What We Know About Liang Jiecai’s Fatal Subway Attack**\
+`The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.`\
+https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html
+
 **Live Updates: One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
 `The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
