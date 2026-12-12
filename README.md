@@ -1,3 +1,7 @@
+**What to Know About the Attack on a Milwaukee Mosque**\
+`One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.`\
+https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html
+
 **From the French Riviera, the Mayor of Cannes Shakes Up France’s Election**\
 `David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.`\
 https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html
 **Trump and Putin Announce Holiday Cease-Fire in Ukraine War**\
 `The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.`\
 https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html
-
-**The Subway Killing, and Asians’ Fears**\
-`Asian readers respond to the killing of Liang Jiecai in the New York subway system last month.`\
-https://www.nytimes.com/2026/12/11/opinion/liang-jiecai-asians-fear.html
 
