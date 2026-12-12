@@ -1,3 +1,7 @@
+**Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows**\
+`Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.`\
+https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html
+
 **Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.**\
 `(No description)`\
 https://www.nytimes.com/2026/12/12/world/europe/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows.html
