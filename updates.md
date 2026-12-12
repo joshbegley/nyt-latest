@@ -1,3 +1,15 @@
+**ICE Claims Authority to Investigate Its Own Shootings**\
+`The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.`\
+https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html
+
+**Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion**\
+`Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.`\
+https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
+
+**Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says**\
+`The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.`\
+https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html
+
 **Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died**\
 `Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.`\
 https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html

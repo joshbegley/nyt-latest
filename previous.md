@@ -1,3 +1,7 @@
+**ICE Claims Authority to Investigate Its Own Shootings**\
+`The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.`\
+https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html
+
 **Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died**\
 `Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.`\
 https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html
@@ -5,6 +9,10 @@ https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html
 **Nicola Lamb Keeps Emergency Crumble Topping in Her Freezer**\
 `The queen of project baking takes the Bake Time Questionnaire.`\
 https://www.nytimes.com/2026/12/12/dining/nicola-lamb-keeps-emergency-crumble-topping-in-her-freezer.html
+
+**Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion**\
+`Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.`\
+https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
 
 **Esther Perel’s New Approach to the Holidays**\
 `The holidays can bring complicated family dynamics to the surface. On “The Opinions,” the psychotherapist Esther Perel offers a simple way to make holiday gatherings a little easier with complicated families. And it has nothing to do with the food.`\
@@ -66,7 +74,7 @@ https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html
 `Who won 2026? Who lost it? Our year-end list.`\
 https://www.nytimes.com/video/opinion/100000011335495/2026-politics-wrapped.html
 
-**Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says**\
+**Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says**\
 `The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.`\
 https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html
 
@@ -185,8 +193,4 @@ https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html
 **Hank Willis Thomas Creates Art for Mount Sinai Hospital**\
 `Hank Willis Thomas has made monumental public artworks across the United States. His latest was just installed in the hospital that treated his disease.`\
 https://www.nytimes.com/2026/12/12/arts/mount-sinai-hospital-art.html
-
-**49 Things That Stuck With Us in 2026**\
-`Madonna rapping. Shoegaze in a parking lot. Episode 3 of “Lanterns.” These are a few of the performances, shows and other moments Culture staffers couldn’t stop thinking about.`\
-https://www.nytimes.com/2026/12/12/arts/movies-tv-art-music-theater-2026.html
 
