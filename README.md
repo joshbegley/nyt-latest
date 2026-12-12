@@ -1,3 +1,7 @@
+**Louisiana Runoff Election Results 2026**\
+`Get live results and maps from the 2026 Louisiana runoff election.`\
+https://www.nytimes.com/interactive/2026/12/12/us/elections/results-louisiana-house-runoffs.html
+
 **How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe**\
 `The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.`\
 https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/12/movies/joey-graziadei-holiday-spark-traitors.
 **NYT Spelling Bee Answers for December 12, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/12/crosswords/spelling-bee-forum.html
-
-**What to Know About the Attack on a Milwaukee Mosque**\
-`One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.`\
-https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html
 
