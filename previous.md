@@ -1,3 +1,7 @@
+**2026 Politics, Wrapped**\
+`Who won 2026? Who lost it? Our year-end list.`\
+https://www.nytimes.com/video/opinion/100000011335495/2026-politics-wrapped.html
+
 **Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says**\
 `The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.`\
 https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-c
 **Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands**\
 `Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.`\
 https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
-
-**What We Know About the Suspect in the Mosque Shooting**\
-`The 19-year-old from Edgerton, a small Wisconsin town, is said to have worn tactical gear adorned with a swastika during the attack, which shocked those who knew him.`\
-https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html
 
 **Milwaukee Shooting: One Dead and One Wounded at a Mosque**\
 `The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\

@@ -1,3 +1,7 @@
+**2026 Politics, Wrapped**\
+`Who won 2026? Who lost it? Our year-end list.`\
+https://www.nytimes.com/video/opinion/100000011335495/2026-politics-wrapped.html
+
 **Live Updates: Fatal Blasts Rip Through Serbian Explosives Plant**\
 `The number of deaths was undetermined, and more than 100 people were hospitalized, according to the interior ministry. The blasts outside the capital, Belgrade, also forced evacuations and damaged houses.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
