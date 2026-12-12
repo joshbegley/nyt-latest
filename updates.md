@@ -1,3 +1,7 @@
+**How to Make Your Own Vanilla Extract**\
+`Really good vanilla makes all the difference in these soft and chewy sugar cookies.`\
+https://www.nytimes.com/2026/12/12/dining/how-to-make-your-own-vanilla-extract.html
+
 **In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols**\
 `The street patrols do not just involve F.B.I. investigators who work in or near the city. They are also pulling in personnel from other cities and divisions.`\
 https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html

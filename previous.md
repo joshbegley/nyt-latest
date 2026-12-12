@@ -1,3 +1,7 @@
+**How to Make Your Own Vanilla Extract**\
+`Really good vanilla makes all the difference in these soft and chewy sugar cookies.`\
+https://www.nytimes.com/2026/12/12/dining/how-to-make-your-own-vanilla-extract.html
+
 **In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols**\
 `The street patrols do not just involve F.B.I. investigators who work in or near the city. They are also pulling in personnel from other cities and divisions.`\
 https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-
 **Is This Woman UK TikTok’s New Queen of Food?**\
 `A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.`\
 https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html
-
-**This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists**\
-`The group is cosmically funky, consisting of a red dwarf and two white dwarfs.`\
-https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html
 
