@@ -1,3 +1,7 @@
+**Steal a Car. Buy Some Flowers. Be a Better Person.**\
+`The new installment of the freewheeling Grand Theft Auto franchise offers something welcome and new: moral instruction.`\
+https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html
+
 **Doechii Said Gotye OK’d Her Hit Sample. His $10 Million Lawsuit Disagrees.**\
 `Doechii’s Grammy-winning “Anxiety” sampled Gotye’s equally popular “Somebody That I Used to Know.” A new lawsuit says the artists never reached an agreement.`\
 https://www.nytimes.com/2026/12/12/arts/music/doechii-gotye-lawsuit-anxiety.html
