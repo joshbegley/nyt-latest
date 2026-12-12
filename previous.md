@@ -194,7 +194,3 @@ https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federa
 `Sam Wasson may overdo the adulation, but his biography is so fair-minded and detailed that it allows plenty of room for disagreement.`\
 https://www.nytimes.com/2026/12/12/books/review/frank-capra-sam-wasson.html
 
-**Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime**\
-`Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.`\
-https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html
-
