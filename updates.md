@@ -1,3 +1,7 @@
+**NYT Spelling Bee Answers for December 12, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/12/crosswords/spelling-bee-forum.html
+
 **What to Know About the Attack on a Milwaukee Mosque**\
 `One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.`\
 https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html
