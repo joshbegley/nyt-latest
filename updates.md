@@ -1,3 +1,27 @@
+**Do I Have to Get Christmas Gifts for My New Adult Step-Relatives?**\
+`When we made our holiday budget, we did not account for gifts for our new sister-in-law’s children.`\
+https://www.nytimes.com/2026/12/12/magazine/christmas-gifts-relatives-ethics.html
+
+**Canada’s National Security Shifts to Meet a Brave New World**\
+`A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.`\
+https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html
+
+**NYT Connections Answers for December 13, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
+https://www.nytimes.com/2026/12/12/crosswords/connections-companion-1281.html
+
+**Today’s Wordle Hints for December 13, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
+https://www.nytimes.com/2026/12/12/crosswords/wordle-review-2003.html
+
+**NYT Strands Hints for December 13, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
+https://www.nytimes.com/2026/12/12/crosswords/strands-sidekick-1015.html
+
+**Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds**\
+`The number of deaths was undetermined in the explosions outside the capital, Belgrade, an official said. The blasts also forced evacuations and damaged houses.`\
+https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
+
 **Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds**\
 `The number of deaths was undetermined in the explosion outside the capital, Belgrade, an official said. It also forced evacuations and damaged houses.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
