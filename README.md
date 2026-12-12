@@ -1,3 +1,7 @@
+**Milwaukee Muslims Mourn After Shooting at Mosque**\
+`Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.`\
+https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html
+
 **How A.I. Is Reshaping the U.S.-China Rivalry**\
 `After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
 https://www.nytimes.com/video/opinion/100000011341911/how-ai-is-reshaping-the-us-china-rivalry.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/podcasts/100000011330094/sarah-huckabee-sanders-in
 **U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening**\
 `New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.`\
 https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html
-
-**A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.**\
-`Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.`\
-https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html
 
 **Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\

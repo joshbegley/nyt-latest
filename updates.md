@@ -1,3 +1,7 @@
+**How A.I. Is Reshaping the U.S.-China Rivalry**\
+`After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
+https://www.nytimes.com/video/opinion/100000011341911/how-ai-is-reshaping-the-us-china-rivalry.html
+
 **Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows**\
 `Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.`\
 https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html
