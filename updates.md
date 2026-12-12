@@ -1,3 +1,7 @@
+**Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.**\
+`The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
+https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html
+
 **Ethel Caterham, World’s Oldest Person, Dies at 117**\
 `Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.`\
 https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html

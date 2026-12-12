@@ -1,3 +1,7 @@
+**Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.**\
+`The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
+https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html
+
 **Ethel Caterham, World’s Oldest Person, Dies at 117**\
 `Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.`\
 https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/podcasts/100000011339959/the-double-standard-for-s
 **Here’s How the United States Is Ruling Venezuela**\
 `Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.`\
 https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html
-
-**He Helped Topple Maduro. A Giant Oil Deal Was His Reward.**\
-`Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.`\
-https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
 
 **Milwaukee Shooting: One Dead and One Wounded at a Mosque**\
 `The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\
