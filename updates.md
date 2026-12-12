@@ -1,3 +1,7 @@
+**One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say**\
+`Another person was injured in the shooting on Friday at a Wisconsin Islamic center. The gunman was also killed, officials said.`\
+https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html
+
 **Milwaukee Shooting: One Dead and One Wounded at a Mosque**\
 `The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
