@@ -1,3 +1,15 @@
+**Louisiana Runoff Election Results 2026**\
+`Get live results and maps from the 2026 Louisiana runoff election.`\
+https://www.nytimes.com/interactive/2026/12/12/us/elections/results-louisiana-house-runoffs.html
+
+**Deadly Explosion Comes as Serbia Awaits a New Government**\
+`The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.`\
+https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html
+
+**Picking the Most Corrupt Moment of 2026 Was Hard. But We Did It.**\
+`Who won 2026? Who lost it? Our year-end list.`\
+https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html
+
 **Weeks after an election, Serbia is still awaiting a new government.**\
 `(No description)`\
 https://www.nytimes.com/2026/12/12/world/europe/weeks-after-an-election-serbia-is-still-awaiting-a-new-government.html

@@ -1,3 +1,7 @@
+**Louisiana Runoff Election Results 2026**\
+`Get live results and maps from the 2026 Louisiana runoff election.`\
+https://www.nytimes.com/interactive/2026/12/12/us/elections/results-louisiana-house-runoffs.html
+
 **How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe**\
 `The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.`\
 https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html
@@ -6,15 +10,15 @@ https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html
 `Larger and more expensive parties fit into a wider spending trend.`\
 https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html
 
-**Weeks after an election, Serbia is still awaiting a new government.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/12/world/europe/weeks-after-an-election-serbia-is-still-awaiting-a-new-government.html
+**Deadly Explosion Comes as Serbia Awaits a New Government**\
+`The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.`\
+https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html
 
 **Frank Miller Invented the Modern Super-Antihero**\
 `Frank Miller, who died on Dec. 6, changed the course of pop culture by imagining superheroes who weren’t hesitant to beat someone to a pulp.`\
 https://www.nytimes.com/2026/12/12/opinion/frank-miller-batman-antihero.html
 
-**2026’s Political Winners, Losers and Everything in Between**\
+**Picking the Most Corrupt Moment of 2026 Was Hard. But We Did It.**\
 `Who won 2026? Who lost it? Our year-end list.`\
 https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/12/movies/joey-graziadei-holiday-spark-traitors.
 **NYT Spelling Bee Answers for December 12, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/12/crosswords/spelling-bee-forum.html
-
-**What to Know About the Attack on a Milwaukee Mosque**\
-`One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.`\
-https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html
 
