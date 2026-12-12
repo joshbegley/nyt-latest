@@ -122,7 +122,7 @@ https://www.nytimes.com/2026/12/12/opinion/santacon-christmas-capitalism.html
 `The price we paid for Bibi.`\
 https://www.nytimes.com/2026/12/12/opinion/israel-netanyahu-election.html
 
-**How Should a (Carjacking, Drug-Dealing) Person Be?**\
+**Steal a Car. Buy Some Flowers. Be a Better Person.**\
 `The new installment of the freewheeling Grand Theft Auto franchise offers something welcome and new: moral instruction.`\
 https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html
 
