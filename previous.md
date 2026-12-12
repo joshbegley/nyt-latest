@@ -1,3 +1,7 @@
+**Man Suspected in Mosque Shooting Was a Quiet High-School Wrestler**\
+`Teammates from Edgerton, a small Wisconsin town, described him as reserved, but friendly. Friday’s violence miles away in Milwaukee stunned them.`\
+https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html
+
 **How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations**\
 `In 1996, Chief Washington Correspondent Peter Baker began reporting on the White House, and Benjamin Netanyahu started his first term as Israel’s prime minister. Since then, Mr. Netanyahu has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful.`\
 https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-with-iran-has-shaped-us-israel-relations.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.
 **Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know**\
 `Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.`\
 https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html
-
-**Palestinians Weigh In After Eisenkot Becomes Israel’s New Prime Minister**\
-`Palestinians in Gaza and the West Bank were unsure whether Israel’s new prime minister, Gadi Eisenkot, would bring change after he ousted Benjamin Netanyahu’s far-right government.`\
-https://www.nytimes.com/video/world/middleeast/100000011339313/israel-eisenkot-prime-minister-palestinians.html
 
