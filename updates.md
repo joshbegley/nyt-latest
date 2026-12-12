@@ -1,3 +1,7 @@
+**A Nonprofit Made Headlines for Saving a Cat. Not Everyone Was Happy.**\
+`Flatbush Cats reunited a 13-year-old girl with her cat after a building collapsed. But the Brooklyn group’s volunteers say it hasn’t been doing enough to rescue cats elsewhere in the neighborhood.`\
+https://www.nytimes.com/2026/12/12/nyregion/flatbush-cats-brooklyn-building-collapse.html
+
 **Steal a Car. Buy Some Flowers. Be a Better Person.**\
 `The new installment of the freewheeling Grand Theft Auto franchise offers something welcome and new: moral instruction.`\
 https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html
