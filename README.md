@@ -1,3 +1,11 @@
+**‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited**\
+`After leaving jail, Jeffrey Epstein created a new system of predation and influence peddling. The Times found that he connected dozens of his friends with his victims.`\
+https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html
+
+**What’s Next for the Business of Beauty and Wellness**\
+`An abundance of options is at the core of the wellness, GLP-1 and aesthetics industries. We asked some experts what’s next for these businesses.`\
+https://www.nytimes.com/2026/12/12/special-series/business-beauty-wellness.html
+
 **Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds**\
 `It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.`\
 https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/video/us/politics/100000011330451/what-could-the-midterm
 **Sarah Huckabee Sanders Responds to Tucker Carlson on Israel**\
 `On “The Interview,” Sarah Huckabee Sanders talked about why the U.S. should support Israel and how the Republican Party should handle a critic like Tucker Carlson.`\
 https://www.nytimes.com/video/podcasts/100000011330101/sarah-huckabee-sanders-responds-to-tucker-carlson-on-israel.html
-
-**Sarah Huckabee Sanders on the Rise of the Religious Left**\
-`On “The Interview,” Lulu Garcia-Navarro asked Sarah Huckabee Sanders, the governor of Arkansas, about religious Democrats like James Talarico of Texas and Adam Hamilton of Kansas, who both won Senate seats this year.`\
-https://www.nytimes.com/video/podcasts/100000011330100/sarah-huckabee-sanders-on-the-rise-of-the-religious-left.html
-
-**Sarah Huckabee Sanders on Running for President in 2028**\
-`On “The Interview,” Lulu Garcia-Navarro asked Sarah Huckabee Sanders, the governor of Arkansas, whether she’s considering a run for the presidency.`\
-https://www.nytimes.com/video/podcasts/100000011330097/sarah-huckabee-sanders-on-running-for-president-in-2028.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
