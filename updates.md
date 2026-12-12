@@ -1,3 +1,7 @@
+**Live Updates: Fatal Blasts Rip Through Serbian Explosives Plant**\
+`The number of deaths was undetermined, and more than 100 people were hospitalized, according to the interior ministry. The blasts outside the capital, Belgrade, also forced evacuations and damaged houses.`\
+https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
+
 **Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says**\
 `The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.`\
 https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html

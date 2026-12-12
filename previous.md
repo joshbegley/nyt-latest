@@ -90,8 +90,8 @@ https://www.nytimes.com/2026/12/12/arts/tom-bunk-dead.html
 `Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.`\
 https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html
 
-**Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds**\
-`The number of deaths was undetermined in the explosions outside the capital, Belgrade, an official said. The blasts also forced evacuations and damaged houses.`\
+**Live Updates: Fatal Blasts Rip Through Serbian Explosives Plant**\
+`The number of deaths was undetermined, and more than 100 people were hospitalized, according to the interior ministry. The blasts outside the capital, Belgrade, also forced evacuations and damaged houses.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
 
 **Aurel Schmidt Loves Mess**\
