@@ -1,3 +1,7 @@
+**Weeks after an election, Serbia is still awaiting a new government.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/12/world/europe/weeks-after-an-election-serbia-is-still-awaiting-a-new-government.html
+
 **How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe**\
 `The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.`\
 https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html
