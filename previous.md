@@ -1,3 +1,7 @@
+**Here’s How the United States Is Ruling Venezuela**\
+`Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.`\
+https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html
+
 **He Helped Topple Maduro. A Giant Oil Deal Was His Reward**\
 `Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.`\
 https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
@@ -14,8 +18,8 @@ https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-co
 `The sentencing brought to a close a yearslong case that had sparked outrage in the L.G.B.T.Q. community in Los Angeles and resulted in the firing of nine sheriff’s deputies.`\
 https://www.nytimes.com/2026/12/11/us/los-angeles-sheriff-deputy-trans-man-assault.html
 
-**Milwaukee Shooting Follows Over 70 Attacks on U.S. Mosques This Year**\
-`There was an uptick in instances of anti-Muslim hate against mosques or Islamic schools in 2026, according to the Council on American-Islamic Relations.`\
+**Milwaukee Shooting Follows Over 70 Attacks or Threats on U.S. Mosques in 2026**\
+`There was an uptick in instances of anti-Muslim hate against mosques in 2026, according to the Council on American-Islamic Relations.`\
 https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html
 
 **A Fatal Mosque Shooting in Milwaukee**\
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-ha
 **Don’t Call Him a San Francisco Food Influencer. Call Him Mr. Mayor.**\
 `In search of everyman cred with voters, Daniel Lurie has become an accidental social media personality.`\
 https://www.nytimes.com/2026/12/11/dining/san-francisco-restaurants-mayor-daniel-lurie.html
-
-**The Jockey Saffie Osborne Is a Woman of Firsts**\
-`She became the first female jockey to win a British Classic and to win at Dubai’s Meydan Racecourse.`\
-https://www.nytimes.com/2026/12/11/sports/horse-racing/saffie-osborne-jockey.html
 

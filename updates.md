@@ -1,3 +1,11 @@
+**Here’s How the United States Is Ruling Venezuela**\
+`Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.`\
+https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html
+
+**Milwaukee Shooting Follows Over 70 Attacks or Threats on U.S. Mosques in 2026**\
+`There was an uptick in instances of anti-Muslim hate against mosques in 2026, according to the Council on American-Islamic Relations.`\
+https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html
+
 **He Helped Topple Maduro. A Giant Oil Deal Was His Reward**\
 `Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.`\
 https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html
