@@ -1,3 +1,7 @@
+**What to Know About the Attack on a Milwaukee Mosque**\
+`One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.`\
+https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html
+
 **Live Video Streamed Out to the World During Milwaukee Mosque Attack**\
 `“I hope that this is not something that people think, this is entertainment,” said the city’s police chief. “This is not a game.”`\
 https://www.nytimes.com/2026/12/11/us/live-stream-milwaukee-islamic-center-shooting.html
