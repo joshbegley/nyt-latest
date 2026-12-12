@@ -1,3 +1,7 @@
+**New Yorkers Gather, With Candles and Music, for Liang Jiecai’s Vigil**\
+`The gathering was one of several across the country organized to memorialized Mr. Liang and to combat anti-Asian hate.`\
+https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html
+
 **Canada and India Reach Sweeping Trade Deal**\
 `Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.`\
 https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html

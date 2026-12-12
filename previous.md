@@ -1,3 +1,7 @@
+**New Yorkers Gather, With Candles and Music, for Liang Jiecai’s Vigil**\
+`The gathering was one of several across the country organized to memorialized Mr. Liang and to combat anti-Asian hate.`\
+https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html
+
 **Canada and India Reach Sweeping Trade Deal**\
 `Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.`\
 https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/crosswords/strands-sidekick-1015.html
 **Sarah Huckabee Sanders Says MAGA Isn’t Dead**\
 `The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
 https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html
-
-**Ethel Caterham, World’s Oldest Person, Dies at 117**\
-`Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.`\
-https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
