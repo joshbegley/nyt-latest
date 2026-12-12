@@ -1,3 +1,7 @@
+**How A.I. Is Reshaping the U.S.-China Rivalry**\
+`After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
+https://www.nytimes.com/video/opinion/100000011341911/how-ai-is-reshaping-the-us-china-rivalry.html
+
 **Things That Happened for the First Time in 2026**\
 `A series of milestones that happened for the first time during the past 12 months.`\
 https://www.nytimes.com/2026/12/12/special-series/firsts-of-2026.html
