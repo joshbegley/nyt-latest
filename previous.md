@@ -1,3 +1,7 @@
+**In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols**\
+`The street patrols do not just involve F.B.I. investigators who work in or near the city. They are also pulling in personnel from other cities and divisions.`\
+https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html
+
 **ICE Claims Authority to Investigate Its Own Shootings**\
 `The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.`\
 https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-foo
 **This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists**\
 `The group is cosmically funky, consisting of a red dwarf and two white dwarfs.`\
 https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html
-
-**Hank Willis Thomas Creates Art for Mount Sinai Hospital**\
-`Hank Willis Thomas has made monumental public artworks across the United States. His latest was just installed in the hospital that treated his disease.`\
-https://www.nytimes.com/2026/12/12/arts/mount-sinai-hospital-art.html
 

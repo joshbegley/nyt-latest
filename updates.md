@@ -1,3 +1,7 @@
+**In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols**\
+`The street patrols do not just involve F.B.I. investigators who work in or near the city. They are also pulling in personnel from other cities and divisions.`\
+https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html
+
 **Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
