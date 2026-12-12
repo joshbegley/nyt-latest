@@ -110,7 +110,7 @@ https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.h
 `Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.`\
 https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html
 
-**Live Updates: One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
+**Milwaukee Shooting: One Dead and One Wounded at a Mosque**\
 `The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\
 https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
 
