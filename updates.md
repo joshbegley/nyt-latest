@@ -1,3 +1,7 @@
+**Congress weighs giving Trump power over Copyright Office**\
+`The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.`\
+https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html
+
 **Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands**\
 `Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.`\
 https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
