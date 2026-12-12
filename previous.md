@@ -1,4 +1,4 @@
-**Congress weighs giving Trump power over Copyright Office**\
+**Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears**\
 `The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.`\
 https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html
 
