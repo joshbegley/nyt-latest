@@ -1,3 +1,7 @@
+**A Nonprofit Made Headlines for Saving a Cat. Not Everyone Was Happy.**\
+`Flatbush Cats reunited a 13-year-old girl with her cat after a building collapsed. But the Brooklyn group’s volunteers say it hasn’t been doing enough to rescue cats elsewhere in the neighborhood.`\
+https://www.nytimes.com/2026/12/12/nyregion/flatbush-cats-brooklyn-building-collapse.html
+
 **Doechii Said Gotye OK’d Her Hit Sample. His $10 Million Lawsuit Disagrees.**\
 `Doechii’s Grammy-winning “Anxiety” sampled Gotye’s equally popular “Somebody That I Used to Know.” A new lawsuit says the artists never reached an agreement.`\
 https://www.nytimes.com/2026/12/12/arts/music/doechii-gotye-lawsuit-anxiety.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html
 **The Electrical Grid That Couldn’t Stay Current**\
 `Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.`\
 https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html
-
-**Sarah Huckabee Sanders on What Went Wrong for Republicans in Texas**\
-`On “The Interview,” Lulu Garcia-Navarro asked Sarah Huckabee Sanders about President Trump’s support for the Republican candidate Ken Paxton, who lost the Senate race in Texas to James Talarico.`\
-https://www.nytimes.com/video/podcasts/100000011334733/sarah-huckabee-sanders-on-what-went-wrong-for-republicans-in-texas.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
