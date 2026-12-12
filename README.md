@@ -1,3 +1,7 @@
+**Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died**\
+`Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.`\
+https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html
+
 **Nicola Lamb Keeps Emergency Crumble Topping in Her Freezer**\
 `The queen of project baking takes the Bake Time Questionnaire.`\
 https://www.nytimes.com/2026/12/12/dining/nicola-lamb-keeps-emergency-crumble-topping-in-her-freezer.html
@@ -185,12 +189,4 @@ https://www.nytimes.com/2026/12/12/arts/mount-sinai-hospital-art.html
 **49 Things That Stuck With Us in 2026**\
 `Madonna rapping. Shoegaze in a parking lot. Episode 3 of “Lanterns.” These are a few of the performances, shows and other moments Culture staffers couldn’t stop thinking about.`\
 https://www.nytimes.com/2026/12/12/arts/movies-tv-art-music-theater-2026.html
-
-**Couples Incorporating Handwriting Into Their Weddings**\
-`From love letters sewn into suits to a note from a grandmother’s Bible, couples are finding ways to turn handwriting into mementos.`\
-https://www.nytimes.com/2026/12/12/style/handwriting-wedding-keepsakes-heirlooms.html
-
-**Trump Expands Use of Political Appointees Across Federal Government**\
-`In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.`\
-https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html
 
