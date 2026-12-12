@@ -22,13 +22,13 @@ https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html
 `Readers respond to an Opinion guest essay about understanding the behavior of dogs — and humans.`\
 https://www.nytimes.com/2026/12/12/opinion/dogs-behavior.html
 
-**Katie Kitamura: When a Father and Son Fall Out**\
-`Can a long-ago front page open a path to reunion?`\
-https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html
-
 **Donate This Holiday Season: Children With Cancer Need Your Help**\
 `Funding to fight D.I.P.G. has been obliterated. One couple is helping fill the gap.`\
 https://www.nytimes.com/2026/12/12/opinion/charity-holiday-gift-braden-james-cancer.html
+
+**Katie Kitamura: When a Father and Son Fall Out**\
+`Can a long-ago front page open a path to reunion?`\
+https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html
 
 **2026 Politics, Wrapped**\
 `Who won 2026? Who lost it? Our year-end list.`\

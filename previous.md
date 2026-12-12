@@ -1,3 +1,35 @@
+**Frank Miller Invented the Modern Super-Antihero**\
+`Frank Miller, who died on Dec. 6, changed the course of pop culture by imagining superheroes who weren’t hesitant to beat someone to a pulp.`\
+https://www.nytimes.com/2026/12/12/opinion/frank-miller-batman-antihero.html
+
+**2026’s Political Winners, Losers and Everything in Between**\
+`Who won 2026? Who lost it? Our year-end list.`\
+https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html
+
+**These Drunken, Disruptive Santas Are the True Spirit of Christmas**\
+`At SantaCon, St. Nick sheds his ye olde benevolence and embraces his true self — a creature of vice-riddled deviance and market forces.`\
+https://www.nytimes.com/2026/12/12/opinion/santacon-christmas-capitalism.html
+
+**Where Does Netanyahu End and Israel Begin?**\
+`The price we paid for Bibi.`\
+https://www.nytimes.com/2026/12/12/opinion/israel-netanyahu-election.html
+
+**How Should a (Carjacking, Drug-Dealing) Person Be?**\
+`The new installment of the freewheeling Grand Theft Auto franchise offers something welcome and new: moral instruction.`\
+https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html
+
+**Are They Good Dogs, or Bad?**\
+`Readers respond to an Opinion guest essay about understanding the behavior of dogs — and humans.`\
+https://www.nytimes.com/2026/12/12/opinion/dogs-behavior.html
+
+**Katie Kitamura: When a Father and Son Fall Out**\
+`Can a long-ago front page open a path to reunion?`\
+https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html
+
+**Donate This Holiday Season: Children With Cancer Need Your Help**\
+`Funding to fight D.I.P.G. has been obliterated. One couple is helping fill the gap.`\
+https://www.nytimes.com/2026/12/12/opinion/charity-holiday-gift-braden-james-cancer.html
+
 **2026 Politics, Wrapped**\
 `Who won 2026? Who lost it? Our year-end list.`\
 https://www.nytimes.com/video/opinion/100000011335495/2026-politics-wrapped.html
@@ -161,40 +193,4 @@ https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.h
 **Quote of the Day: Humanizing Vilified Parents**\
 `Quotation of the Day for Saturday, December 12, 2026.`\
 https://www.nytimes.com/2026/12/12/pageoneplus/quote-of-the-day-humanizing-vilified-parents.html
-
-**Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.**\
-`Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?`\
-https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html
-
-**Harry Potter and the Prisoners of the Christmas Market Queue**\
-`An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.`\
-https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html
-
-**From the Front Page: Kenya Gains Independence on Dec. 12, 1963**\
-`The nation, the last in East Africa under British control, celebrated the end of nearly seven decades of colonial rule.`\
-https://www.nytimes.com/2026/12/12/learning/from-the-front-page-kenya-gains-independence-on-dec-12-1963.html
-
-**One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
-`One person was killed and another was wounded when a 19-year-old man with an assault rifle attacked the Milwaukee Islamic Dawah Center on Friday.`\
-https://www.nytimes.com/video/us/100000011341312/milwaukee-islamic-center-shooting-mosque.html
-
-**Xtra Octane Option**\
-`Kameron Austin Collins presents a Saturday puzzle with ferocious velocity.`\
-https://www.nytimes.com/2026/12/11/crosswords/daily-puzzle-2026-12-12.html
-
-**One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say**\
-`Another person was injured in the shooting on Friday at a Wisconsin Islamic center. The gunman was also killed, officials said.`\
-https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html
-
-**Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears**\
-`The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.`\
-https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html
-
-**Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands**\
-`Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.`\
-https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
-
-**Milwaukee Shooting: One Dead and One Wounded at a Mosque**\
-`The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\
-https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
 

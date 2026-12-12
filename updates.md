@@ -1,3 +1,35 @@
+**Frank Miller Invented the Modern Super-Antihero**\
+`Frank Miller, who died on Dec. 6, changed the course of pop culture by imagining superheroes who weren’t hesitant to beat someone to a pulp.`\
+https://www.nytimes.com/2026/12/12/opinion/frank-miller-batman-antihero.html
+
+**2026’s Political Winners, Losers and Everything in Between**\
+`Who won 2026? Who lost it? Our year-end list.`\
+https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html
+
+**These Drunken, Disruptive Santas Are the True Spirit of Christmas**\
+`At SantaCon, St. Nick sheds his ye olde benevolence and embraces his true self — a creature of vice-riddled deviance and market forces.`\
+https://www.nytimes.com/2026/12/12/opinion/santacon-christmas-capitalism.html
+
+**Where Does Netanyahu End and Israel Begin?**\
+`The price we paid for Bibi.`\
+https://www.nytimes.com/2026/12/12/opinion/israel-netanyahu-election.html
+
+**How Should a (Carjacking, Drug-Dealing) Person Be?**\
+`The new installment of the freewheeling Grand Theft Auto franchise offers something welcome and new: moral instruction.`\
+https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html
+
+**Are They Good Dogs, or Bad?**\
+`Readers respond to an Opinion guest essay about understanding the behavior of dogs — and humans.`\
+https://www.nytimes.com/2026/12/12/opinion/dogs-behavior.html
+
+**Katie Kitamura: When a Father and Son Fall Out**\
+`Can a long-ago front page open a path to reunion?`\
+https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html
+
+**Donate This Holiday Season: Children With Cancer Need Your Help**\
+`Funding to fight D.I.P.G. has been obliterated. One couple is helping fill the gap.`\
+https://www.nytimes.com/2026/12/12/opinion/charity-holiday-gift-braden-james-cancer.html
+
 **2026 Politics, Wrapped**\
 `Who won 2026? Who lost it? Our year-end list.`\
 https://www.nytimes.com/video/opinion/100000011335495/2026-politics-wrapped.html
