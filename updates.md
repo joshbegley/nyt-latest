@@ -1,3 +1,11 @@
+**How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations**\
+`In 1996, Chief Washington Correspondent Peter Baker began reporting on the White House, and Benjamin Netanyahu started his first term as Israel’s prime minister. Since then, Mr. Netanyahu has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful.`\
+https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-with-iran-has-shaped-us-israel-relations.html
+
+**Judge Keeps Teen Girl Charged in Subway Attack in Custody**\
+`A family court judge delayed a fact-finding hearing for the girl accused in the attack on Liang Jiecai. She will return to court on Monday.`\
+https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html
+
 **What We Know About Liang Jiecai’s Fatal Subway Attack**\
 `The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.`\
 https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html
