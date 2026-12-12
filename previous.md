@@ -1,3 +1,7 @@
+**Mother of Victim Brutally Murdered by Christa Pike Dies**\
+`Ms. Martinez had worked for years to protect the memory of her daughter, Colleen Slemmer, and traveled to Nashville, where she witnessed the botched execution.`\
+https://www.nytimes.com/2026/12/12/us/may-martinez-daughter-victim-christa-pike.html
+
 **A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.**\
 `New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.`\
 https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/podcasts/100000011334733/sarah-huckabee-sanders-on
 **Grand Theft Auto VI’s Satire Even Targets Video Games**\
 `Internal development teams built games within a game like Bang for Your Buck and the auteur-driven Tenebrae Lux.`\
 https://www.nytimes.com/2026/12/12/arts/tenebrae-lux-grand-theft-auto-vi.html
-
-**What Could the Midterm Results Mean for Abortion Rights?**\
-`Democrats won key midterm elections in a number of states with abortion bans. Our national political correspondent Lisa Lerer explains how the incoming Democrats could ease abortion restrictions.`\
-https://www.nytimes.com/video/us/politics/100000011330451/what-could-the-midterm-results-mean-for-abortion-rights.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\

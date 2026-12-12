@@ -1,3 +1,7 @@
+**Mother of Victim Brutally Murdered by Christa Pike Dies**\
+`Ms. Martinez had worked for years to protect the memory of her daughter, Colleen Slemmer, and traveled to Nashville, where she witnessed the botched execution.`\
+https://www.nytimes.com/2026/12/12/us/may-martinez-daughter-victim-christa-pike.html
+
 **A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.**\
 `New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.`\
 https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html
