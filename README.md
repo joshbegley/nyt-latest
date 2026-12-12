@@ -1,3 +1,7 @@
+**One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
+`One person was killed and another was wounded when a 19-year-old man with an assault rifle attacked the Milwaukee Islamic Dawah Center on Friday.`\
+https://www.nytimes.com/video/us/100000011341312/one-dead-and-one-wounded-in-shooting-at-a-milwaukee-mosque.html
+
 **Xtra Octane Option**\
 `Kameron Austin Collins presents a Saturday puzzle with ferocious velocity.`\
 https://www.nytimes.com/2026/12/11/crosswords/daily-puzzle-2026-12-12.html
@@ -14,8 +18,8 @@ https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-c
 `Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.`\
 https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
 
-**Man Suspected in Mosque Shooting Was a Quiet High-School Wrestler**\
-`Teammates from Edgerton, a small Wisconsin town, described him as reserved, but friendly. Friday’s violence miles away in Milwaukee stunned them.`\
+**What We Know About the Suspect in the Mosque Shooting**\
+`The 19-year-old from Edgerton, a small Wisconsin town, is said to have worn tactical gear adorned with a swastika during the attack, which shocked those who knew him.`\
 https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html
 
 **How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations**\
