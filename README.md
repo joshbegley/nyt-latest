@@ -1,3 +1,7 @@
+**One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say**\
+`Another person was injured in the shooting on Friday at a Wisconsin Islamic center. The gunman was also killed, officials said.`\
+https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html
+
 **Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears**\
 `The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.`\
 https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html
@@ -173,8 +177,4 @@ https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing
 **C.D.C. Updates Measles Death Tally to 17, Ending Feud With States**\
 `The agency changed its total after a group of disease experts established a national definition for what counts as a death from the disease.`\
 https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html
-
-**The Void Left by Virgil Abloh**\
-`His obsession with pop culture made his designs feel vital.`\
-https://www.nytimes.com/2026/12/11/style/virigil-abloh-thefashions.html
 
