@@ -1,3 +1,11 @@
+**Al Leong, Who Fatally Exited ‘Die Hard’ and Other Action Films, Has Died**\
+`With slick martial arts moves, he went down swinging in “Die Hard,” “Lethal Weapon” and other blockbusters. He was 74.`\
+https://www.nytimes.com/2026/12/12/movies/al-leong-dead.html
+
+**Time Changes**\
+`Erik Agard treats us to a little R&R (Rumination and Racking one’s brain).`\
+https://www.nytimes.com/2026/12/12/crosswords/daily-puzzle-2026-12-13.html
+
 **A Nonprofit Made Headlines for Saving a Cat. Not Everyone Was Happy.**\
 `Flatbush Cats reunited a 13-year-old girl with her cat after a building collapsed. But the Brooklyn group’s volunteers say it hasn’t been doing enough to rescue cats elsewhere in the neighborhood.`\
 https://www.nytimes.com/2026/12/12/nyregion/flatbush-cats-brooklyn-building-collapse.html
