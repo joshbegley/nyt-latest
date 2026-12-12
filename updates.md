@@ -1,3 +1,7 @@
+**Live Updates: One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
+`The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\
+https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center
+
 **Attackers Increasingly Use Livestreams to Broadcast Their Violence**\
 `The shooting in Milwaukee on Friday followed a pattern of assailants posting their attacks online. Some have become totemic for those who want to kill in public.`\
 https://www.nytimes.com/2026/12/11/us/mass-attackers-livestreaming-violence.html
