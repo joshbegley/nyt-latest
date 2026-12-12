@@ -62,7 +62,7 @@ https://www.nytimes.com/2026/12/12/arts/tom-bunk-dead.html
 `Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.`\
 https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html
 
-**Live Updates: Fatal Blast at Serbian Explosives Plant Injures Hundreds**\
+**Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds**\
 `The number of deaths was undetermined in the explosion outside the capital, Belgrade, an official said. It also forced evacuations and damaged houses.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
 

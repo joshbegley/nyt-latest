@@ -1,3 +1,7 @@
+**Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds**\
+`The number of deaths was undetermined in the explosion outside the capital, Belgrade, an official said. It also forced evacuations and damaged houses.`\
+https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
+
 **Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.**\
 `The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
 https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html
