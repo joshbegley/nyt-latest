@@ -1,3 +1,7 @@
+**Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says**\
+`The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.`\
+https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html
+
 **Party Favor**\
 `It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.`\
 https://www.nytimes.com/2026/12/12/briefing/party-favor.html

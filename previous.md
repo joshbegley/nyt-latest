@@ -1,3 +1,7 @@
+**Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says**\
+`The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.`\
+https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html
+
 **Party Favor**\
 `It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.`\
 https://www.nytimes.com/2026/12/12/briefing/party-favor.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html
 **What We Know About the Suspect in the Mosque Shooting**\
 `The 19-year-old from Edgerton, a small Wisconsin town, is said to have worn tactical gear adorned with a swastika during the attack, which shocked those who knew him.`\
 https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html
-
-**How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations**\
-`In 1996, Chief Washington Correspondent Peter Baker began reporting on the White House, and Benjamin Netanyahu started his first term as Israel’s prime minister. Since then, Mr. Netanyahu has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful.`\
-https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-with-iran-has-shaped-us-israel-relations.html
 
 **Milwaukee Shooting: One Dead and One Wounded at a Mosque**\
 `The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\
