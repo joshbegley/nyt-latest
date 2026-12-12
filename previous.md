@@ -1,3 +1,7 @@
+**Attackers Increasingly Use Livestreams to Broadcast Their Violence**\
+`The shooting in Milwaukee on Friday followed a pattern of assailants posting their attacks online. Some have become totemic for those who want to kill in public.`\
+https://www.nytimes.com/2026/12/11/us/mass-attackers-livestreaming-violence.html
+
 **I Love Being Single. Why Is That So Hard to Believe?**\
 `Glynnis MacNicol and Kris Marsh are both single women who write about what it means to be single in today’s society. They tell Anna Martin, the host of the “Modern Love” podcast, what they often hear when they tell others they’re single.`\
 https://www.nytimes.com/video/podcasts/100000011339907/i-love-being-single-why-is-that-so-hard-to-believe.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/11/sports/horse-racing/ka-ying-rising.html
 **The Standard for Horse Racing Resides in Hong Kong**\
 `As the sport struggles, the Hong Kong Jockey Club runs clean events and has become one of the world’s most admired racetrack operators.`\
 https://www.nytimes.com/2026/12/11/sports/horse-racing/hong-kong-jockey-club.html
-
-**For the Highest-Earning Racehorse in History, a Heroic Farewell**\
-`Romantic Warrior, an 8-year-old gelding, will wrap up a memorable career with special honors at the Longines Hong Kong International Races.`\
-https://www.nytimes.com/2026/12/11/sports/horse-racing/romantic-warrior-gelding-retire.html
 

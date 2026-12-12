@@ -1,3 +1,7 @@
+**Attackers Increasingly Use Livestreams to Broadcast Their Violence**\
+`The shooting in Milwaukee on Friday followed a pattern of assailants posting their attacks online. Some have become totemic for those who want to kill in public.`\
+https://www.nytimes.com/2026/12/11/us/mass-attackers-livestreaming-violence.html
+
 **I Love Being Single. Why Is That So Hard to Believe?**\
 `Glynnis MacNicol and Kris Marsh are both single women who write about what it means to be single in today’s society. They tell Anna Martin, the host of the “Modern Love” podcast, what they often hear when they tell others they’re single.`\
 https://www.nytimes.com/video/podcasts/100000011339907/i-love-being-single-why-is-that-so-hard-to-believe.html
