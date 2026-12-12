@@ -1,3 +1,11 @@
+**Esther Perel’s New Approach to the Holidays**\
+`The holidays can bring complicated family dynamics to the surface. On “The Opinions,” the psychotherapist Esther Perel offers a simple way to make holiday gatherings a little easier with complicated families. And it has nothing to do with the food.`\
+https://www.nytimes.com/video/opinion/100000011337945/esther-perels-new-approach-to-the-holidays.html
+
+**Is Therapy Making Family Estrangement Worse?**\
+`On “The Opinions,” the psychotherapist Esther Perel explores the complicated role therapy can play in how we understand our families, and why we shouldn’t be too quick to idealize or dismiss them.`\
+https://www.nytimes.com/video/opinion/100000011324034/is-therapy-making-family-estrangement-worse.html
+
 **Louisiana Runoff Election Results 2026**\
 `Get live results and maps from the 2026 Louisiana runoff election.`\
 https://www.nytimes.com/interactive/2026/12/12/us/elections/results-louisiana-house-runoffs.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/12/books/review/frank-capra-sam-wasson.html
 **Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime**\
 `Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.`\
 https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html
-
-**Joey Graziadei’s Feed Is Full of Pokémon Card Unboxings**\
-`“I keep seeing that it’s performing better than the stock market every year, so who knows?” said the actor and reality TV contestant, who’s now starring in “The Holiday Spark.”`\
-https://www.nytimes.com/2026/12/12/movies/joey-graziadei-holiday-spark-traitors.html
-
-**NYT Spelling Bee Answers for December 12, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/12/crosswords/spelling-bee-forum.html
 

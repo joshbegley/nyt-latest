@@ -1,3 +1,11 @@
+**Esther Perel’s New Approach to the Holidays**\
+`The holidays can bring complicated family dynamics to the surface. On “The Opinions,” the psychotherapist Esther Perel offers a simple way to make holiday gatherings a little easier with complicated families. And it has nothing to do with the food.`\
+https://www.nytimes.com/video/opinion/100000011337945/esther-perels-new-approach-to-the-holidays.html
+
+**Is Therapy Making Family Estrangement Worse?**\
+`On “The Opinions,” the psychotherapist Esther Perel explores the complicated role therapy can play in how we understand our families, and why we shouldn’t be too quick to idealize or dismiss them.`\
+https://www.nytimes.com/video/opinion/100000011324034/is-therapy-making-family-estrangement-worse.html
+
 **Louisiana Runoff Election Results 2026**\
 `Get live results and maps from the 2026 Louisiana runoff election.`\
 https://www.nytimes.com/interactive/2026/12/12/us/elections/results-louisiana-house-runoffs.html
