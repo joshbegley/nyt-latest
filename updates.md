@@ -1,3 +1,7 @@
+**Doechii Said Gotye OK’d Her Hit Sample. His $10 Million Lawsuit Disagrees.**\
+`Doechii’s Grammy-winning “Anxiety” sampled Gotye’s equally popular “Somebody That I Used to Know.” A new lawsuit says the artists never reached an agreement.`\
+https://www.nytimes.com/2026/12/12/arts/music/doechii-gotye-lawsuit-anxiety.html
+
 **Mother of Victim Brutally Murdered by Christa Pike Dies**\
 `Ms. Martinez had worked for years to protect the memory of her daughter, Colleen Slemmer, and traveled to Nashville, where she witnessed the botched execution.`\
 https://www.nytimes.com/2026/12/12/us/may-martinez-daughter-victim-christa-pike.html

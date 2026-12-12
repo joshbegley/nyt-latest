@@ -1,3 +1,7 @@
+**Doechii Said Gotye OK’d Her Hit Sample. His $10 Million Lawsuit Disagrees.**\
+`Doechii’s Grammy-winning “Anxiety” sampled Gotye’s equally popular “Somebody That I Used to Know.” A new lawsuit says the artists never reached an agreement.`\
+https://www.nytimes.com/2026/12/12/arts/music/doechii-gotye-lawsuit-anxiety.html
+
 **Mother of Victim Brutally Murdered by Christa Pike Dies**\
 `Ms. Martinez had worked for years to protect the memory of her daughter, Colleen Slemmer, and traveled to Nashville, where she witnessed the botched execution.`\
 https://www.nytimes.com/2026/12/12/us/may-martinez-daughter-victim-christa-pike.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-sta
 **Sarah Huckabee Sanders on What Went Wrong for Republicans in Texas**\
 `On “The Interview,” Lulu Garcia-Navarro asked Sarah Huckabee Sanders about President Trump’s support for the Republican candidate Ken Paxton, who lost the Senate race in Texas to James Talarico.`\
 https://www.nytimes.com/video/podcasts/100000011334733/sarah-huckabee-sanders-on-what-went-wrong-for-republicans-in-texas.html
-
-**Grand Theft Auto VI’s Satire Even Targets Video Games**\
-`Internal development teams built games within a game like Bang for Your Buck and the auteur-driven Tenebrae Lux.`\
-https://www.nytimes.com/2026/12/12/arts/tenebrae-lux-grand-theft-auto-vi.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
