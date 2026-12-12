@@ -1,3 +1,7 @@
+**Canada and India Reach Sweeping Trade Deal**\
+`Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.`\
+https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html
+
 **Al Leong, Who Fatally Exited ‘Die Hard’ and Other Action Films, Has Died**\
 `With slick martial arts moves, he went down swinging in “Die Hard,” “Lethal Weapon” and other blockbusters. He was 74.`\
 https://www.nytimes.com/2026/12/12/movies/al-leong-dead.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.htm
 **Ethel Caterham, World’s Oldest Person, Dies at 117**\
 `Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.`\
 https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html
-
-**The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.**\
-`President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.`\
-https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
