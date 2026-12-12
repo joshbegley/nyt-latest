@@ -1,3 +1,7 @@
+**Party Favor**\
+`It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.`\
+https://www.nytimes.com/2026/12/12/briefing/party-favor.html
+
 **Do I Have to Get Christmas Gifts for My New Adult Step-Relatives?**\
 `When we made our holiday budget, we did not account for gifts for our new sister-in-law’s children.`\
 https://www.nytimes.com/2026/12/12/magazine/christmas-gifts-relatives-ethics.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html
 **How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations**\
 `In 1996, Chief Washington Correspondent Peter Baker began reporting on the White House, and Benjamin Netanyahu started his first term as Israel’s prime minister. Since then, Mr. Netanyahu has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful.`\
 https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-with-iran-has-shaped-us-israel-relations.html
-
-**What We Know About Liang Jiecai’s Fatal Subway Attack**\
-`The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.`\
-https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html
 
 **Milwaukee Shooting: One Dead and One Wounded at a Mosque**\
 `The suspect, a 19-year-old man, is also dead, officials said. The shooting at the Milwaukee Islamic Dawah Center happened as worshipers were gathering for afternoon prayers on Friday.`\

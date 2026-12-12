@@ -1,3 +1,7 @@
+**Party Favor**\
+`It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.`\
+https://www.nytimes.com/2026/12/12/briefing/party-favor.html
+
 **Do I Have to Get Christmas Gifts for My New Adult Step-Relatives?**\
 `When we made our holiday budget, we did not account for gifts for our new sister-in-law’s children.`\
 https://www.nytimes.com/2026/12/12/magazine/christmas-gifts-relatives-ethics.html
