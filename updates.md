@@ -1,3 +1,7 @@
+**Milwaukee Muslims Mourn After Shooting at Mosque**\
+`Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.`\
+https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html
+
 **How A.I. Is Reshaping the U.S.-China Rivalry**\
 `After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.`\
 https://www.nytimes.com/video/opinion/100000011341911/how-ai-is-reshaping-the-us-china-rivalry.html
