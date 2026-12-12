@@ -190,7 +190,3 @@ https://www.nytimes.com/2026/12/12/style/aurel-schmidt-drawings-skims.html
 `A reader in Santa Monica, Calif., worries that her daughter may lose her rental apartment if it wasn’t properly permitted. But there are tenant protections to explore.`\
 https://www.nytimes.com/2026/12/12/realestate/illegal-apartment-tenant-rights.html
 
-**Iran War Could Usher in a New Energy World Order**\
-`The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?`\
-https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html
-
