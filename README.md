@@ -1,3 +1,7 @@
+**How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe**\
+`The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.`\
+https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html
+
 **The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?**\
 `Larger and more expensive parties fit into a wider spending trend.`\
 https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html
@@ -10,7 +14,7 @@ https://www.nytimes.com/2026/12/12/opinion/frank-miller-batman-antihero.html
 `Who won 2026? Who lost it? Our year-end list.`\
 https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html
 
-**These Drunken, Disruptive Santas Are the True Spirit of Christmas**\
+**A Drunken Mob of Santas Is the Christmas We Deserve**\
 `At SantaCon, St. Nick sheds his ye olde benevolence and embraces his true self — a creature of vice-riddled deviance and market forces.`\
 https://www.nytimes.com/2026/12/12/opinion/santacon-christmas-capitalism.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/12/crosswords/spelling-bee-forum.html
 **What to Know About the Attack on a Milwaukee Mosque**\
 `One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.`\
 https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html
-
-**From the French Riviera, the Mayor of Cannes Shakes Up France’s Election**\
-`David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.`\
-https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html
 
