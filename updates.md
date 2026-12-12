@@ -1,3 +1,7 @@
+**At Least 11 Killed in Blasts at Serbian Explosives Plant**\
+`More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
+https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
+
 **Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds**\
 `It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.`\
 https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html

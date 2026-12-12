@@ -194,7 +194,7 @@ https://www.nytimes.com/video/podcasts/100000011330100/sarah-huckabee-sanders-on
 `On “The Interview,” Lulu Garcia-Navarro asked Sarah Huckabee Sanders, the governor of Arkansas, whether she’s considering a run for the presidency.`\
 https://www.nytimes.com/video/podcasts/100000011330097/sarah-huckabee-sanders-on-running-for-president-in-2028.html
 
-**Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant**\
+**At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
 https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
 
