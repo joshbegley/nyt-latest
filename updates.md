@@ -1,3 +1,15 @@
+**Things That Happened for the First Time in 2026**\
+`A series of milestones that happened for the first time during the past 12 months.`\
+https://www.nytimes.com/2026/12/12/special-series/firsts-of-2026.html
+
+**Barbara Teller Ornelas: Giving Myself Permission to Be Free**\
+`When my own art began to feel like a job, I embraced color and gave myself permission to be free.`\
+https://www.nytimes.com/2026/12/12/special-series/barbara-teller-ornelas.html
+
+**‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations**\
+`Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.`\
+https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html
+
 **Fears Loom Among American Muslims After Mosque Shooting in Milwaukee**\
 `A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.`\
 https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html
