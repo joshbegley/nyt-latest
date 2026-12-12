@@ -1,3 +1,23 @@
+**From the French Riviera, the Mayor of Cannes Shakes Up France’s Election**\
+`David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.`\
+https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html
+
+**Quote of the Day: Humanizing Vilified Parents**\
+`Quotation of the Day for Saturday, December 12, 2026.`\
+https://www.nytimes.com/2026/12/12/pageoneplus/quote-of-the-day-humanizing-vilified-parents.html
+
+**Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.**\
+`Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?`\
+https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html
+
+**Harry Potter and the Prisoners of the Christmas Market Queue**\
+`An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.`\
+https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html
+
+**From the Front Page: Kenya Gains Independence on Dec. 12, 1963**\
+`The nation, the last in East Africa under British control, celebrated the end of nearly seven decades of colonial rule.`\
+https://www.nytimes.com/2026/12/12/learning/from-the-front-page-kenya-gains-independence-on-dec-12-1963.html
+
 **One Dead and One Wounded in Shooting at a Milwaukee Mosque**\
 `One person was killed and another was wounded when a 19-year-old man with an assault rifle attacked the Milwaukee Islamic Dawah Center on Friday.`\
 https://www.nytimes.com/video/us/100000011341312/one-dead-and-one-wounded-in-shooting-at-a-milwaukee-mosque.html
