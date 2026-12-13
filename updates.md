@@ -1,3 +1,7 @@
+**Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi**\
+`Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.`\
+https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html
+
 **White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims**\
 `Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.`\
 https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html
