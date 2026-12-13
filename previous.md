@@ -1,3 +1,7 @@
+**Lee Majors, Lead of ‘The Six Million Dollar Man,’ Dies at 87**\
+`Lee Majors, the television and film actor who starred as Col. Steve Austin in “The Six Million Dollar Man,” died on Saturday at 87.`\
+https://www.nytimes.com/video/obituaries/100000011342524/lee-majors-actor-obituary-tv-film.html
+
 **‘Bigfoot Ripped My Dog in Half I Saw It’: Plays Our Critics Are Talking About**\
 `This holiday season, our critics saw productions like “Bigfoot,” “Tell Me I’m Good,” and a demented double bill of one-act plays by Christopher Durang.`\
 https://www.nytimes.com/2026/12/13/theater/bigfoot-plays-our-critics-are-talking-about.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/crosswords/spelling-bee-forum.html
 **For Teenage Hero of Bondi, a Year of Recovery and Rediscovery**\
 `Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.`\
 https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html
-
-**A Year After Bondi Massacre, Australia Struggles for Unity**\
-`Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.`\
-https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html
 
