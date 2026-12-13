@@ -1,3 +1,7 @@
+**Inside a Free Dental Clinic Helping Americans Struggling to Afford Care**\
+`Even those with insurance are turning to free clinics for fillings, extractions and other treatments that would otherwise be out of reach`\
+https://www.nytimes.com/interactive/2026/12/13/well/dental-health-care-costs.html
+
 **NYT Crossword Answers: Monday, Dec. 14, 2026**\
 `Mike Graczyk opens our solving week.`\
 https://www.nytimes.com/2026/12/13/crosswords/daily-puzzle-2026-12-14.html
