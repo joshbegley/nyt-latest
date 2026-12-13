@@ -1,3 +1,7 @@
+**Real-Life ‘Up’ House Travels 80 Miles by With Helium Balloons**\
+`A YouTube personality recreated the floating home from the 2009 animated movie in an unsuccessful attempt to set a world record.`\
+https://www.nytimes.com/2026/12/12/us/michelle-khare-up-house-balloons.html
+
 **San Francisco Hosts a Jensen Huang Look-Alike Contest**\
 `A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.`\
 https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/crosswords/connections-companion-1281.html
 **Today’s Wordle Hints for December 13, 2026**\
 `Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
 https://www.nytimes.com/2026/12/12/crosswords/wordle-review-2003.html
-
-**NYT Strands Hints for December 13, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
-https://www.nytimes.com/2026/12/12/crosswords/strands-sidekick-1015.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
