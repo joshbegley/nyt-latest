@@ -1,3 +1,19 @@
+**The Geminids Will Peak Tonight. Here’s How to See Them.**\
+`With the moon only 17 percent full, expect dark enough skies to catch a good show.`\
+https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html
+
+**Quote of the Day: Inflation Hits Devotion Where It Hurts: Beer, Parking and Tickets**\
+`Quotation of the Day for Sunday, December 13, 2026.`\
+https://www.nytimes.com/2026/12/13/pageoneplus/quote-of-the-day-inflation-hits-devotion-where-it-hurts-beer-parking-and-tickets.html
+
+**Samuel L. Jackson Brings Some Swagger to the Taylor Sheridan Universe**\
+`As he enters the Taylor Sheridan universe with “Frisco King,” the actor brings the same commanding, profanity-laced presence that has defined his career.`\
+https://www.nytimes.com/2026/12/13/arts/television/samuel-l-jackson-frisco-king-interview.html
+
+**From the Front Page: Poland’s Communist Government Imposes Martial Law on Dec. 13, 1981**\
+`The country’s military leaders restricted civil liberties and cracked down on the Solidarity labor movement, whose leaders had proposed a vote on ending Communist rule.`\
+https://www.nytimes.com/2026/12/13/learning/from-the-front-page-polands-communist-government-imposes-martial-law-on-dec-13-1981.html
+
 **Thousands Heed Netanyahu’s Call to Protest Israel’s New Government**\
 `Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans.`\
 https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
@@ -177,22 +193,6 @@ https://www.nytimes.com/2026/12/12/opinion/charity-holiday-gift-braden-james-can
 **Katie Kitamura: When a Father and Son Fall Out**\
 `Can a long-ago front page open a path to reunion?`\
 https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html
-
-**2026 Politics, Wrapped**\
-`Who won 2026? Who lost it? Our year-end list.`\
-https://www.nytimes.com/video/opinion/100000011335495/2026-politics-wrapped.html
-
-**Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says**\
-`The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.`\
-https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html
-
-**Party Favor**\
-`It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.`\
-https://www.nytimes.com/2026/12/12/briefing/party-favor.html
-
-**Do I Have to Get Christmas Gifts for My New Adult Step-Relatives?**\
-`When we made our holiday budget, we did not account for gifts for our new sister-in-law’s children.`\
-https://www.nytimes.com/2026/12/12/magazine/christmas-gifts-relatives-ethics.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
