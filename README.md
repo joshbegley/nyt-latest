@@ -1,3 +1,7 @@
+**Serbian Factory Blasts Fit a Pattern of Mayhem**\
+`But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.`\
+https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
+
 **An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search**\
 `The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.`\
 https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
@@ -30,7 +34,7 @@ https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-c
 `Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html
 
-**An Antidote to Antihero Worship**\
+**I’m Sick of Antihero Worship**\
 `Evil is seductive but it is still evil. Good people are flawed but they are still good.`\
 https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/learning/from-the-front-page-polands-communis
 **Thousands Heed Netanyahu’s Call to Protest Israel’s New Government**\
 `Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.`\
 https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
-
-**Midterms End With Republican Victories in Louisiana House Runoffs**\
-`Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.`\
-https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html
 
