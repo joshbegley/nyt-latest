@@ -1,6 +1,6 @@
 **Trump Wants ‘Denuclearization.’ China Appears to Seek the Opposite.**\
 `As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
-https://www.nytimes.com/2026/12/13/us/politics/trump-wants-denuclearization-china-appears-to-seek-the-opposite.html
+https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html
 
 **A New Mayor and New Promises for L.A., With the Same Thorny Challenges**\
 `Nithya Raman will be sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.`\
@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/13/dining/the-dish-im-making-for-christmas-eve-t
 `Rainfall rates of up to two inches an hour are forecast after the state recorded an exceptionally wet November. Some intense bands of rain could linger for several hours on Monday.`\
 https://www.nytimes.com/2026/12/13/weather/east-coast-storm-florida-flood-risk.html
 
-**Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87**\
+**Lee Majors, Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87**\
 `He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”`\
 https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html
 
