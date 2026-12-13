@@ -1,3 +1,7 @@
+**Thousands Heed Netanyahu’s Call to Protest Israel’s New Government**\
+`Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans.`\
+https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
+
 **Midterms End With Republican Victories in Louisiana House Runoffs**\
 `Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.`\
 https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/briefing/party-favor.html
 **Do I Have to Get Christmas Gifts for My New Adult Step-Relatives?**\
 `When we made our holiday budget, we did not account for gifts for our new sister-in-law’s children.`\
 https://www.nytimes.com/2026/12/12/magazine/christmas-gifts-relatives-ethics.html
-
-**Canada’s National Security Shifts to Meet a Brave New World**\
-`A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.`\
-https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
