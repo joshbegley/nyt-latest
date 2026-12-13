@@ -1,3 +1,7 @@
+**Volunteer Security Guard Fatally Shot Gunman at Milwaukee Mosque**\
+`In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.`\
+https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html
+
 **Real-Life ‘Up’ House Travels 80 Miles by With Helium Balloons**\
 `A YouTube personality recreated the floating home from the 2009 animated movie in an unsuccessful attempt to set a world record.`\
 https://www.nytimes.com/2026/12/12/us/michelle-khare-up-house-balloons.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-de
 **NYT Connections Answers for December 13, 2026**\
 `Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
 https://www.nytimes.com/2026/12/12/crosswords/connections-companion-1281.html
-
-**Today’s Wordle Hints for December 13, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
-https://www.nytimes.com/2026/12/12/crosswords/wordle-review-2003.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
