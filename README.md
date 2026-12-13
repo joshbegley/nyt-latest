@@ -1,3 +1,11 @@
+**For Teenage Hero of Bondi, a Year of Recovery and Rediscovery**\
+`Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.`\
+https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html
+
+**A Year After Bondi Massacre, Australia Struggles for Unity**\
+`Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.`\
+https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html
+
 **Please Save Me From Productivity**\
 `The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.`\
 https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html
 **A Drunken Mob of Santas Is the Christmas We Deserve**\
 `At SantaCon, St. Nick sheds his ye olde benevolence and embraces his true self — a creature of vice-riddled deviance and market forces.`\
 https://www.nytimes.com/2026/12/12/opinion/santacon-christmas-capitalism.html
-
-**Where Does Netanyahu End and Israel Begin?**\
-`The price we paid for Bibi.`\
-https://www.nytimes.com/2026/12/12/opinion/israel-netanyahu-election.html
-
-**Steal a Car. Buy Some Flowers. Be a Better Person.**\
-`The new installment of the freewheeling Grand Theft Auto franchise offers something welcome and new: moral instruction.`\
-https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
