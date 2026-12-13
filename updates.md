@@ -1,3 +1,7 @@
+**Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot**\
+`A two-part episode of “The Six Million Dollar Man” in 1976 had Majors’s character battling Sasquatch. To the show’s fans, it was nirvana.`\
+https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html
+
 **Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi**\
 `Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.`\
 https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html

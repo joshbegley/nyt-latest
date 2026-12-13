@@ -1,3 +1,7 @@
+**NYT Crossword Answers: Monday, Dec. 14, 2026**\
+`Mike Graczyk opens our solving week.`\
+https://www.nytimes.com/2026/12/13/crosswords/daily-puzzle-2026-12-14.html
+
 **Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot**\
 `A two-part episode of “The Six Million Dollar Man” in 1976 had Majors’s character battling Sasquatch. To the show’s fans, it was nirvana.`\
 https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html
@@ -150,13 +154,13 @@ https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
 `The Roman Space Telescope just sent back its first images. We asked a rabbi, a pastor and an astrophysicist to look at the stars.`\
 https://www.nytimes.com/2026/12/13/briefing/what-theologians-see-in-nasas-new-photos-of-the-universe.html
 
-**A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
-`A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
-https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
-
 **We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
 `A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
 https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
+
+**A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
+`A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
+https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
 
 **TMZ Is Humanizing Congress, One iPhone Interview at a Time**\
 `The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/us/100000011342215/israel-protest-netanyahu.html
 **After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home**\
 `The Guggenheim Abu Dhabi, financed by the Emirati government, is opening to great fanfare. But back in New York, the flagship museum’s fortunes are falling.`\
 https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html
-
-**Way Beyond ‘Jingle Bells’: The Hunt for Rare Holiday Records**\
-`A community of collectors pursues Christmas rarities including a “holy grail,” a 1963 comedy record about J.F.K. meeting Santa that was pulled in the wake of the president’s assassination.`\
-https://www.nytimes.com/2026/12/13/arts/music/christmas-music-holiday-record-collectors.html
 
