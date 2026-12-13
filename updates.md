@@ -1,3 +1,7 @@
+**A Holiday Party on ‘S.N.L.,’ With Rubio, Vance, Hegseth and More**\
+`Top Republicans were roasted on a “Saturday Night Live” episode hosted by Robert De Niro that also featured a surprise cameo from Mick Jagger.`\
+https://www.nytimes.com/2026/12/13/arts/television/snl-robert-de-niro-mick-jagger.html
+
 **Trump and China at Odds Over Nuclear Arms Control Ahead of G20**\
 `As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
 https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html

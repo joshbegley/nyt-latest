@@ -30,7 +30,7 @@ https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.
 `The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.`\
 https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
 
-**A Holiday Party on ‘S.N.L.’, With Rubio, Vance, Hegseth and More**\
+**A Holiday Party on ‘S.N.L.,’ With Rubio, Vance, Hegseth and More**\
 `Top Republicans were roasted on a “Saturday Night Live” episode hosted by Robert De Niro that also featured a surprise cameo from Mick Jagger.`\
 https://www.nytimes.com/2026/12/13/arts/television/snl-robert-de-niro-mick-jagger.html
 
@@ -102,13 +102,13 @@ https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
 `The Roman Space Telescope just sent back its first images. We asked a rabbi, a pastor and an astrophysicist to look at the stars.`\
 https://www.nytimes.com/2026/12/13/briefing/what-theologians-see-in-nasas-new-photos-of-the-universe.html
 
-**A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
-`A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
-https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
-
 **We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
 `A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
 https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
+
+**A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
+`A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
+https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
 
 **TMZ Is Humanizing Congress, One iPhone Interview at a Time**\
 `The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.`\
