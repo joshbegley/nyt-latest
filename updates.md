@@ -1,3 +1,11 @@
+**Eisenkot Gets to Work in Israel Even as Protests Erupt**\
+`The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.`\
+https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html
+
+**Why the Anglosphere Can’t Quit America**\
+`The United States is still powerful enough to attract anxious imitators.`\
+https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html
+
 **Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87**\
 `He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”`\
 https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html
