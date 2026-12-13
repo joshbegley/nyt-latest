@@ -1,3 +1,7 @@
+**‘Bigfoot Ripped My Dog in Half I Saw It’: Plays Our Critics Are Talking About**\
+`This holiday season, our critics saw productions like “Bigfoot,” “Tell Me I’m Good,” and a demented double bill of one-act plays by Christopher Durang.`\
+https://www.nytimes.com/2026/12/13/theater/bigfoot-plays-our-critics-are-talking-about.html
+
 **An ‘Up’-Inspired House Flew Across the Sky With Hundreds of Balloons**\
 `A YouTube personality used more than 600 helium balloons to fly a house across the sky in Southern California on Friday. The stunt was inspired by the Pixar film “Up.”`\
 https://www.nytimes.com/video/us/100000011342526/up-house-balloons-michelle-khare.html
