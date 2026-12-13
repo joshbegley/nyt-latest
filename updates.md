@@ -1,5 +1,13 @@
 **Trump Wants ‘Denuclearization.’ China Appears to Seek the Opposite.**\
 `As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
+https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html
+
+**Lee Majors, Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87**\
+`He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”`\
+https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html
+
+**Trump Wants ‘Denuclearization.’ China Appears to Seek the Opposite.**\
+`As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
 https://www.nytimes.com/2026/12/13/us/politics/trump-wants-denuclearization-china-appears-to-seek-the-opposite.html
 
 **A New Mayor and New Promises for L.A., With the Same Thorny Challenges**\
