@@ -1,3 +1,7 @@
+**Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal**\
+`Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.`\
+https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html
+
 **Eisenkot Gets to Work in Israel Even as Protests Erupt**\
 `Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html

@@ -1,3 +1,7 @@
+**Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal**\
+`Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.`\
+https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html
+
 **Eisenkot Gets to Work in Israel Even as Protests Erupt**\
 `Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html
 **Al Leong, Who Fatally Exited ‘Die Hard’ and Other Action Films, Has Died**\
 `With slick martial arts moves, he went down swinging in “Die Hard,” “Lethal Weapon” and other blockbusters. He was 74.`\
 https://www.nytimes.com/2026/12/12/movies/al-leong-dead.html
-
-**Time Changes**\
-`Erik Agard treats us to a little R&R (Rumination and Racking one’s brain).`\
-https://www.nytimes.com/2026/12/12/crosswords/daily-puzzle-2026-12-13.html
 
