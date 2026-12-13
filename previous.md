@@ -1,3 +1,59 @@
+**14 Numbers That Tell the Story of the 2026 Midterm Elections**\
+`A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.`\
+https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html
+
+**Me, Svalbard and the World’s Last Seeds**\
+`As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.`\
+https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html
+
+**Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’**\
+`Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.`\
+https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html
+
+**Red and Green? This Year, It’s Pink Christmas.**\
+`From craft stores to the Plaza to TikTok feeds, an all-pink holiday décor aesthetic is taking hold.`\
+https://www.nytimes.com/2026/12/13/style/pink-christmas-pinkmas-tiktok-michaels-at-home.html
+
+**The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too**\
+`Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben & Jerry’s.`\
+https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html
+
+**Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays**\
+`Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.`\
+https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html
+
+**Thousands Protest Israel’s New Government After Netanyahu’s Call**\
+`Demonstrators in Tel Aviv clashed with the authorities after former Prime Minister Benjamin Netanyahu of Israel urged supporters to oppose the government that ousted him.`\
+https://www.nytimes.com/video/us/100000011342215/israel-protest-netanyahu.html
+
+**After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home**\
+`The Guggenheim Abu Dhabi, financed by the Emirati government, is opening to great fanfare. But back in New York, the flagship museum’s fortunes are falling.`\
+https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html
+
+**Way Beyond ‘Jingle Bells’: The Hunt for Rare Holiday Records**\
+`A community of collectors pursues Christmas rarities including a “holy grail,” a 1963 comedy record about J.F.K. meeting Santa that was pulled in the wake of the president’s assassination.`\
+https://www.nytimes.com/2026/12/13/arts/music/christmas-music-holiday-record-collectors.html
+
+**How Ukrainians Seized Professor Molchanov, a Russian Research Vessel**\
+`Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.`\
+https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html
+
+**Book Reviews: ‘Weird Era,’ by Ryan Schreiber, and ‘It’s Got to Be Funky,’ by Alan Leeds**\
+`In new memoirs, the founder of Pitchfork and a right-hand man to Prince take us to hipster havens and concert arenas, while wrenching changes loom.`\
+https://www.nytimes.com/2026/12/13/books/review/weird-era-pitchfork-ryan-schreiber-alan-leeds.html
+
+**Moon Joy: What Captivated the Artemis II Astronauts**\
+`Like explorers of centuries past, the crew members used basic tools to record the remarkable sights they witnessed during the historic lunar flyby.`\
+https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html
+
+**Epstein Connected Dozens of Men to Women He Abused**\
+`After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter Nicholas Confessore walks through the inner workings of this web.`\
+https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html
+
+**At Least 11 Killed in Serbia Explosions: What to Know**\
+`A series of blasts at an explosives factory shook a suburb of the capital. Thousands of residents were told to evacuate as emergency responders picked through the rubble.`\
+https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
+
 **‘At Each Stop, More People Pressed Inside, and Everyone Made Do’**\
 `Name that tune on the A train, a reverie of roses and fireworks and more reader tales on New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/13/nyregion/metropolitan-diary.html
@@ -47,7 +103,7 @@ https://www.nytimes.com/2026/12/13/arts/television/samuel-l-jackson-frisco-king-
 https://www.nytimes.com/2026/12/13/learning/from-the-front-page-polands-communist-government-imposes-martial-law-on-dec-13-1981.html
 
 **Thousands Heed Netanyahu’s Call to Protest Israel’s New Government**\
-`Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans.`\
+`Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans.`\
 https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
 
 **Midterms End With Republican Victories in Louisiana House Runoffs**\
@@ -141,60 +197,4 @@ https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooti
 **Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows**\
 `Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.`\
 https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html
-
-**Belgian Prime Minister Resigns as Budget Woes Topple Government**\
-`The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.`\
-https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html
-
-**How to Make Your Own Vanilla Extract**\
-`Really good vanilla makes all the difference in these soft and chewy sugar cookies.`\
-https://www.nytimes.com/2026/12/12/dining/how-to-make-your-own-vanilla-extract.html
-
-**In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols**\
-`The street patrols do not just involve F.B.I. investigators who work in or near the city. They are also pulling in personnel from other cities and divisions.`\
-https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html
-
-**ICE Claims Authority to Investigate Its Own Shootings**\
-`The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.`\
-https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html
-
-**Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died**\
-`Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.`\
-https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html
-
-**Nicola Lamb Keeps Emergency Crumble Topping in Her Freezer**\
-`The queen of project baking takes the Bake Time Questionnaire.`\
-https://www.nytimes.com/2026/12/12/dining/nicola-lamb-keeps-emergency-crumble-topping-in-her-freezer.html
-
-**Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion**\
-`Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.`\
-https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html
-
-**Esther Perel’s New Approach to the Holidays**\
-`The holidays can bring complicated family dynamics to the surface. On “The Opinions,” the psychotherapist Esther Perel offers a simple way to make holiday gatherings a little easier with complicated families. And it has nothing to do with the food.`\
-https://www.nytimes.com/video/opinion/100000011337945/esther-perels-new-approach-to-the-holidays.html
-
-**Is Therapy Making Family Estrangement Worse?**\
-`On “The Opinions,” the psychotherapist Esther Perel explores the complicated role therapy can play in how we understand our families, and why we shouldn’t be too quick to idealize or dismiss them.`\
-https://www.nytimes.com/video/opinion/100000011324034/is-therapy-making-family-estrangement-worse.html
-
-**Louisiana Runoff Election Results 2026**\
-`Get live results and maps from the 2026 Louisiana runoff election.`\
-https://www.nytimes.com/interactive/2026/12/12/us/elections/results-louisiana-house-runoffs.html
-
-**How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe**\
-`The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.`\
-https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html
-
-**The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?**\
-`Larger and more expensive parties fit into a wider spending trend.`\
-https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html
-
-**Deadly Explosion Comes as Serbia Awaits a New Government**\
-`The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.`\
-https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html
-
-**At Least 11 Killed in Blasts at Serbian Explosives Plant**\
-`More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
-https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion
 

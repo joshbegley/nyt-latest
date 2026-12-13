@@ -1,3 +1,63 @@
+**14 Numbers That Tell the Story of the 2026 Midterm Elections**\
+`A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.`\
+https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html
+
+**Me, Svalbard and the World’s Last Seeds**\
+`As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.`\
+https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html
+
+**Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’**\
+`Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.`\
+https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html
+
+**Red and Green? This Year, It’s Pink Christmas.**\
+`From craft stores to the Plaza to TikTok feeds, an all-pink holiday décor aesthetic is taking hold.`\
+https://www.nytimes.com/2026/12/13/style/pink-christmas-pinkmas-tiktok-michaels-at-home.html
+
+**The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too**\
+`Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben & Jerry’s.`\
+https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html
+
+**Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays**\
+`Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.`\
+https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html
+
+**Thousands Protest Israel’s New Government After Netanyahu’s Call**\
+`Demonstrators in Tel Aviv clashed with the authorities after former Prime Minister Benjamin Netanyahu of Israel urged supporters to oppose the government that ousted him.`\
+https://www.nytimes.com/video/us/100000011342215/israel-protest-netanyahu.html
+
+**After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home**\
+`The Guggenheim Abu Dhabi, financed by the Emirati government, is opening to great fanfare. But back in New York, the flagship museum’s fortunes are falling.`\
+https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html
+
+**Way Beyond ‘Jingle Bells’: The Hunt for Rare Holiday Records**\
+`A community of collectors pursues Christmas rarities including a “holy grail,” a 1963 comedy record about J.F.K. meeting Santa that was pulled in the wake of the president’s assassination.`\
+https://www.nytimes.com/2026/12/13/arts/music/christmas-music-holiday-record-collectors.html
+
+**How Ukrainians Seized Professor Molchanov, a Russian Research Vessel**\
+`Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.`\
+https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html
+
+**Book Reviews: ‘Weird Era,’ by Ryan Schreiber, and ‘It’s Got to Be Funky,’ by Alan Leeds**\
+`In new memoirs, the founder of Pitchfork and a right-hand man to Prince take us to hipster havens and concert arenas, while wrenching changes loom.`\
+https://www.nytimes.com/2026/12/13/books/review/weird-era-pitchfork-ryan-schreiber-alan-leeds.html
+
+**Moon Joy: What Captivated the Artemis II Astronauts**\
+`Like explorers of centuries past, the crew members used basic tools to record the remarkable sights they witnessed during the historic lunar flyby.`\
+https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html
+
+**Epstein Connected Dozens of Men to Women He Abused**\
+`After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter Nicholas Confessore walks through the inner workings of this web.`\
+https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html
+
+**At Least 11 Killed in Serbia Explosions: What to Know**\
+`A series of blasts at an explosives factory shook a suburb of the capital. Thousands of residents were told to evacuate as emergency responders picked through the rubble.`\
+https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
+
+**Thousands Heed Netanyahu’s Call to Protest Israel’s New Government**\
+`Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans.`\
+https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
+
 **I’m Done With Efficiency**\
 `The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.`\
 https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html
