@@ -1,3 +1,7 @@
+**NYT Crossword Answers: Monday, Dec. 14, 2026**\
+`Mike Graczyk opens our solving week.`\
+https://www.nytimes.com/2026/12/13/crosswords/daily-puzzle-2026-12-14.html
+
 **Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot**\
 `A two-part episode of “The Six Million Dollar Man” in 1976 had Majors’s character battling Sasquatch. To the show’s fans, it was nirvana.`\
 https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html
