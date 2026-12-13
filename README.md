@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html
 `Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.`\
 https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html
 
-**Please Save Me From Productivity**\
+**I’m Done With Efficiency**\
 `The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.`\
 https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html
 
