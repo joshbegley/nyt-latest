@@ -1,3 +1,7 @@
+**Eisenkot Gets to Work in Israel Even as Protests Erupt**\
+`Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.`\
+https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html
+
 **An Antidote to Antihero Worship**\
 `Evil is seductive but it is still evil. Good people are flawed but they are still good.`\
 https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/12/movies/al-leong-dead.html
 **Time Changes**\
 `Erik Agard treats us to a little R&R (Rumination and Racking one’s brain).`\
 https://www.nytimes.com/2026/12/12/crosswords/daily-puzzle-2026-12-13.html
-
-**A Nonprofit Made Headlines for Saving a Cat. Not Everyone Was Happy.**\
-`Flatbush Cats reunited a 13-year-old girl with her cat after a building collapsed. But the Brooklyn group’s volunteers say it hasn’t been doing enough to rescue cats elsewhere in the neighborhood.`\
-https://www.nytimes.com/2026/12/12/nyregion/flatbush-cats-brooklyn-building-collapse.html
 

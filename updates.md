@@ -1,3 +1,7 @@
+**Eisenkot Gets to Work in Israel Even as Protests Erupt**\
+`Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.`\
+https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html
+
 **An Antidote to Antihero Worship**\
 `Evil is seductive but it is still evil. Good people are flawed but they are still good.`\
 https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html
