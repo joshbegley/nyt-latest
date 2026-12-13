@@ -1,3 +1,19 @@
+**2026 Was the Year of …**\
+`When we look back on the year that was, what will we remember the most?`\
+https://www.nytimes.com/2026/12/13/podcasts/the-daily/2026-was-the-year-of.html
+
+**NYT Connections Answers for December 14, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 14, 2026.`\
+https://www.nytimes.com/2026/12/13/crosswords/connections-companion-1282.html
+
+**NYT Strands Hints for December 14, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 14, 2026.`\
+https://www.nytimes.com/2026/12/13/crosswords/strands-sidekick-1016.html
+
+**Today’s Wordle Hints for December 14, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 14, 2026.`\
+https://www.nytimes.com/2026/12/13/crosswords/wordle-review-2004.html
+
 **After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers**\
 `A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or rely on volunteer guards.`\
 https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html
@@ -74,8 +90,8 @@ https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html
 `After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter Nicholas Confessore walks through the inner workings of this web.`\
 https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html
 
-**At Least 11 Killed in Serbia Explosions: What to Know**\
-`A series of blasts at an explosives factory shook a suburb of the capital. Thousands of residents were told to evacuate as emergency responders picked through the rubble.`\
+**Death Toll Rises to 13 in Serbia Explosions**\
+`Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.`\
 https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
 
 **‘At Each Stop, More People Pressed Inside, and Everyone Made Do’**\
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html
 **‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited**\
 `After leaving jail, Jeffrey Epstein created a new system of predation and influence peddling. The Times found that he connected dozens of his friends with his victims.`\
 https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html
-
-**What’s Next for the Business of Beauty and Wellness**\
-`An abundance of options is at the core of the wellness, GLP-1 and aesthetics industries. We asked some experts what’s next for these businesses.`\
-https://www.nytimes.com/2026/12/12/special-series/business-beauty-wellness.html
-
-**Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds**\
-`It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.`\
-https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html
-
-**Deadly Blasts Rip Through Serbian Explosives Factory**\
-`A series of blasts tore through an explosives factory early on Saturday near the Serbian capital, Belgrade, killing at least 11 people, according to officials.`\
-https://www.nytimes.com/video/world/europe/100000011341818/serbia-explosions-arms-plant-belgrade.html
-
-**Milwaukee Muslims Mourn After Shooting at Mosque**\
-`Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.`\
-https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html
 
