@@ -1,3 +1,7 @@
+**San Francisco Hosts a Jensen Huang Look-Alike Contest**\
+`A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.`\
+https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html
+
 **New Yorkers Gather, With Candles and Music, for Liang Jiecai’s Vigil**\
 `The gathering was one of several across the country organized to memorialized Mr. Liang and to combat anti-Asian hate.`\
 https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html

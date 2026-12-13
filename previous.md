@@ -1,3 +1,7 @@
+**San Francisco Hosts a Jensen Huang Look-Alike Contest**\
+`A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.`\
+https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html
+
 **New Yorkers Gather, With Candles and Music, for Liang Jiecai’s Vigil**\
 `The gathering was one of several across the country organized to memorialized Mr. Liang and to combat anti-Asian hate.`\
 https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/crosswords/wordle-review-2003.html
 **NYT Strands Hints for December 13, 2026**\
 `Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
 https://www.nytimes.com/2026/12/12/crosswords/strands-sidekick-1015.html
-
-**Sarah Huckabee Sanders Says MAGA Isn’t Dead**\
-`The governor of Arkansas and Trump loyalist on what comes next for Republicans.`\
-https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
