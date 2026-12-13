@@ -126,7 +126,7 @@ https://www.nytimes.com/interactive/2026/12/12/us/elections/results-louisiana-ho
 `The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.`\
 https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html
 
-**The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?**\
+**The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?**\
 `Larger and more expensive parties fit into a wider spending trend.`\
 https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html
 
