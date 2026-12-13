@@ -1,3 +1,7 @@
+**New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil**\
+`The gathering was one of several across the country organized to memorialize Mr. Liang and to combat anti-Asian hate.`\
+https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html
+
 **Real-Life ‘Up’ House Travels 80 Miles by With Helium Balloons**\
 `A YouTube personality recreated the floating home from the 2009 animated movie in an unsuccessful attempt to set a world record.`\
 https://www.nytimes.com/2026/12/12/us/michelle-khare-up-house-balloons.html
