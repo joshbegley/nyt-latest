@@ -1,3 +1,15 @@
+**‘At Each Stop, More People Pressed Inside, and Everyone Made Do’**\
+`Name that tune on the A train, a reverie of roses and fireworks and more reader tales on New York City in this week’s Metropolitan Diary.`\
+https://www.nytimes.com/2026/12/13/nyregion/metropolitan-diary.html
+
+**N.Y. Senators Face Scrutiny Over Family Ties to Tech and A.I. Industries**\
+`Democrats Chuck Schumer and Kirsten Gillibrand have faced criticism by some in their own party after their children took jobs in industries with business before the government.`\
+https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html
+
+**NYT Spelling Bee Answers for December 13, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/13/crosswords/spelling-bee-forum.html
+
 **For Teenage Hero of Bondi, a Year of Recovery and Rediscovery**\
 `Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.`\
 https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html
