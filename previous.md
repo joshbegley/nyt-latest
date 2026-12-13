@@ -1,3 +1,11 @@
+**Florida Faces High Flooding Risk as Powerful Storm Moves In**\
+`Rainfall rates of up to two inches an hour are forecast after the state recorded an exceptionally wet November. Some intense bands of rain could linger for several hours on Monday.`\
+https://www.nytimes.com/2026/12/13/weather/east-coast-storm-florida-flood-risk.html
+
+**Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87**\
+`He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”`\
+https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html
+
 **Serbian Factory Blasts Fit a Pattern of Mayhem**\
 `But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.`\
 https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/13/pageoneplus/quote-of-the-day-inflation-hits-d
 **Samuel L. Jackson Brings Some Swagger to the Taylor Sheridan Universe**\
 `As he enters the Taylor Sheridan universe with “Frisco King,” the actor brings the same commanding, profanity-laced presence that has defined his career.`\
 https://www.nytimes.com/2026/12/13/arts/television/samuel-l-jackson-frisco-king-interview.html
-
-**From the Front Page: Poland’s Communist Government Imposes Martial Law on Dec. 13, 1981**\
-`The country’s military leaders restricted civil liberties and cracked down on the Solidarity labor movement, whose leaders had proposed a vote on ending Communist rule.`\
-https://www.nytimes.com/2026/12/13/learning/from-the-front-page-polands-communist-government-imposes-martial-law-on-dec-13-1981.html
-
-**Thousands Heed Netanyahu’s Call to Protest Israel’s New Government**\
-`Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.`\
-https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
 

@@ -1,3 +1,11 @@
+**Florida Faces High Flooding Risk as Powerful Storm Moves In**\
+`Rainfall rates of up to two inches an hour are forecast after the state recorded an exceptionally wet November. Some intense bands of rain could linger for several hours on Monday.`\
+https://www.nytimes.com/2026/12/13/weather/east-coast-storm-florida-flood-risk.html
+
+**Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87**\
+`He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”`\
+https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html
+
 **Serbian Factory Blasts Fit a Pattern of Mayhem**\
 `But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.`\
 https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
