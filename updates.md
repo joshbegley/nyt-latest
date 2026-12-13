@@ -1,3 +1,7 @@
+**I’m Done With Efficiency**\
+`The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.`\
+https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html
+
 **‘At Each Stop, More People Pressed Inside, and Everyone Made Do’**\
 `Name that tune on the A train, a reverie of roses and fireworks and more reader tales on New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/13/nyregion/metropolitan-diary.html
