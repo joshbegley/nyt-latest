@@ -1,4 +1,4 @@
-**Judge Blocks Trump Administration From Closing D.C. Golf Course**\
+**Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course**\
 `The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.`\
 https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html
 
