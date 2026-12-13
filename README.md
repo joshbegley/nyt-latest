@@ -1,3 +1,7 @@
+**An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search**\
+`The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.`\
+https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
+
 **A Holiday Party on ‘S.N.L.’, With Rubio, Vance, Hegseth and More**\
 `Top Republicans were roasted on a “Saturday Night Live” episode hosted by Robert De Niro that also featured a surprise cameo from Mick Jagger.`\
 https://www.nytimes.com/2026/12/13/arts/television/snl-robert-de-niro-mick-jagger.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-neta
 **Midterms End With Republican Victories in Louisiana House Runoffs**\
 `Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.`\
 https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html
-
-**Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting**\
-`In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.`\
-https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html
 
