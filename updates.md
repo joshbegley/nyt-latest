@@ -1,3 +1,19 @@
+**An Antidote to Antihero Worship**\
+`Evil is seductive but it is still evil. Good people are flawed but they are still good.`\
+https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html
+
+**The World Resents America. There’s Still No Escaping Its Pull.**\
+`The United States is still powerful enough to attract anxious imitators.`\
+https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html
+
+**A Job Training Program That Helps Self-Starters**\
+`High-quality job training programs can transform lives. To support them, we encourage you to consider donating to UJA through The New York Times Communities Fund.`\
+https://www.nytimes.com/2026/12/13/opinion/communities-fund-uja.html
+
+**I Am a Writer, Mother, Wife and Returner of Online Shopping Orders**\
+`I am a chronic returner of online purchases, and it’s not my fault.`\
+https://www.nytimes.com/2026/12/13/opinion/online-shopping-returns.html
+
 **2026 Was the Year of …**\
 `When we look back on the year that was, what will we remember the most?`\
 https://www.nytimes.com/2026/12/13/podcasts/the-daily/2026-was-the-year-of.html
