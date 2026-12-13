@@ -102,13 +102,13 @@ https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
 `The Roman Space Telescope just sent back its first images. We asked a rabbi, a pastor and an astrophysicist to look at the stars.`\
 https://www.nytimes.com/2026/12/13/briefing/what-theologians-see-in-nasas-new-photos-of-the-universe.html
 
-**We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
-`A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
-https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
-
 **A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
 `A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
 https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
+
+**We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
+`A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
+https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
 
 **TMZ Is Humanizing Congress, One iPhone Interview at a Time**\
 `The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.`\
@@ -174,7 +174,7 @@ https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.ht
 `Name that tune on the A train, a reverie of roses and fireworks and more reader tales on New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/13/nyregion/metropolitan-diary.html
 
-**N.Y. Senators Face Scrutiny Over Family Ties to Tech and A.I. Industries**\
+**Schumer and Gillibrand Face Scrutiny Over Family Ties to Tech and A.I.**\
 `Democrats Chuck Schumer and Kirsten Gillibrand have faced criticism by some in their own party after their children took jobs in industries with business before the government.`\
 https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html
 
