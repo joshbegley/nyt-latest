@@ -1,3 +1,7 @@
+**‘Bigfoot Ripped My Dog in Half I Saw It’: Plays Our Critics Are Talking About**\
+`This holiday season, our critics saw productions like “Bigfoot,” “Tell Me I’m Good,” and a demented double bill of one-act plays by Christopher Durang.`\
+https://www.nytimes.com/2026/12/13/theater/bigfoot-plays-our-critics-are-talking-about.html
+
 **An ‘Up’-Inspired House Flew Across the Sky With Hundreds of Balloons**\
 `A YouTube personality used more than 600 helium balloons to fly a house across the sky in Southern California on Friday. The stunt was inspired by the Pixar film “Up.”`\
 https://www.nytimes.com/video/us/100000011342526/up-house-balloons-michelle-khare.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html
 **A Year After Bondi Massacre, Australia Struggles for Unity**\
 `Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.`\
 https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html
-
-**I’m Done With Efficiency**\
-`The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.`\
-https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html
 
