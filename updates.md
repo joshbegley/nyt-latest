@@ -1,3 +1,23 @@
+**A Holiday Party on ‘S.N.L.’, With Rubio, Vance, Hegseth and More**\
+`Top Republicans were roasted on a “Saturday Night Live” episode hosted by Robert De Niro that also featured a surprise cameo from Mick Jagger.`\
+https://www.nytimes.com/2026/12/13/arts/television/snl-robert-de-niro-mick-jagger.html
+
+**Ali Slagle’s Shawarma-Spiced Turkey Chili**\
+`And four more fast weeknight dinners to warm and delight.`\
+https://www.nytimes.com/2026/12/13/dining/ali-slagles-shawarma-spiced-turkey-chili.html
+
+**Maternity Clothes Have Reached New Levels of Cursed**\
+`Pregnant women are on our own, and no one is coming to save us. At least when it comes to how to dress.`\
+https://www.nytimes.com/2026/12/13/opinion/maternity-clothes-pregnancy-fashion.html
+
+**Raising Boys to Become Good Men**\
+`Readers respond to “Want Better Men? Start With Your Sons,” an Opinion guest essay by Hope Reeves. Also: Lessons from past financial crises.`\
+https://www.nytimes.com/2026/12/13/opinion/boys-men.html
+
+**Welcome to Your New Full Time Job: Returner of Online Shipping Orders**\
+`I am a chronic returner of online purchases, and it’s not my fault.`\
+https://www.nytimes.com/2026/12/13/opinion/online-shopping-returns.html
+
 **Art in Unexpected Places**\
 `For one afternoon, Rosalía made our newsroom her place of work.`\
 https://www.nytimes.com/2026/12/13/briefing/rosalia.html

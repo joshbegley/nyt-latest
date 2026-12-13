@@ -1,3 +1,19 @@
+**A Holiday Party on ‘S.N.L.’, With Rubio, Vance, Hegseth and More**\
+`Top Republicans were roasted on a “Saturday Night Live” episode hosted by Robert De Niro that also featured a surprise cameo from Mick Jagger.`\
+https://www.nytimes.com/2026/12/13/arts/television/snl-robert-de-niro-mick-jagger.html
+
+**Ali Slagle’s Shawarma-Spiced Turkey Chili**\
+`And four more fast weeknight dinners to warm and delight.`\
+https://www.nytimes.com/2026/12/13/dining/ali-slagles-shawarma-spiced-turkey-chili.html
+
+**Maternity Clothes Have Reached New Levels of Cursed**\
+`Pregnant women are on our own, and no one is coming to save us. At least when it comes to how to dress.`\
+https://www.nytimes.com/2026/12/13/opinion/maternity-clothes-pregnancy-fashion.html
+
+**Raising Boys to Become Good Men**\
+`Readers respond to “Want Better Men? Start With Your Sons,” an Opinion guest essay by Hope Reeves. Also: Lessons from past financial crises.`\
+https://www.nytimes.com/2026/12/13/opinion/boys-men.html
+
 **Art in Unexpected Places**\
 `For one afternoon, Rosalía made our newsroom her place of work.`\
 https://www.nytimes.com/2026/12/13/briefing/rosalia.html
@@ -22,7 +38,7 @@ https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.ht
 `High-quality job training programs can transform lives. To support them, we encourage you to consider donating to UJA through The New York Times Communities Fund.`\
 https://www.nytimes.com/2026/12/13/opinion/communities-fund-uja.html
 
-**I Am a Writer, Mother, Wife and Returner of Online Shopping Orders**\
+**Welcome to Your New Full Time Job: Returner of Online Shipping Orders**\
 `I am a chronic returner of online purchases, and it’s not my fault.`\
 https://www.nytimes.com/2026/12/13/opinion/online-shopping-returns.html
 
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runo
 **Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting**\
 `In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.`\
 https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html
-
-**Real-Life ‘Up’ House Travels 80 Miles by With Helium Balloons**\
-`A YouTube personality recreated the floating home from the 2009 animated movie in an unsuccessful attempt to set a world record.`\
-https://www.nytimes.com/2026/12/12/us/michelle-khare-up-house-balloons.html
-
-**San Francisco Hosts a Jensen Huang Look-Alike Contest**\
-`A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.`\
-https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html
-
-**New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil**\
-`The gathering was one of several across the country organized to memorialize Mr. Liang and to combat anti-Asian hate.`\
-https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html
-
-**Canada and India Reach Sweeping Trade Deal**\
-`Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.`\
-https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html
 
