@@ -1,3 +1,7 @@
+**When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot**\
+`A two-part episode of “The Six Million Dollar Man” in 1976 had Majors’s character battling Sasquatch. To the show’s fans, it was nirvana.`\
+https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html
+
 **Inside a Free Dental Clinic Helping Americans Struggling to Afford Care**\
 `Even those with insurance are turning to free clinics for fillings, extractions and other treatments that would otherwise be out of reach`\
 https://www.nytimes.com/interactive/2026/12/13/well/dental-health-care-costs.html
