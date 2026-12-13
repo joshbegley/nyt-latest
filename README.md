@@ -1,3 +1,7 @@
+**Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi**\
+`Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.`\
+https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html
+
 **White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims**\
 `Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.`\
 https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html
@@ -142,13 +146,13 @@ https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
 `The Roman Space Telescope just sent back its first images. We asked a rabbi, a pastor and an astrophysicist to look at the stars.`\
 https://www.nytimes.com/2026/12/13/briefing/what-theologians-see-in-nasas-new-photos-of-the-universe.html
 
-**A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
-`A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
-https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
-
 **We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
 `A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
 https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
+
+**A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
+`A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
+https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
 
 **TMZ Is Humanizing Congress, One iPhone Interview at a Time**\
 `The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/arts/music/christmas-music-holiday-record-col
 **How Ukrainians Seized Professor Molchanov, a Russian Research Vessel**\
 `Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.`\
 https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html
-
-**Book Reviews: ‘Weird Era,’ by Ryan Schreiber, and ‘It’s Got to Be Funky,’ by Alan Leeds**\
-`In new memoirs, the founder of Pitchfork and a right-hand man to Prince take us to hipster havens and concert arenas, while wrenching changes loom.`\
-https://www.nytimes.com/2026/12/13/books/review/weird-era-pitchfork-ryan-schreiber-alan-leeds.html
 
