@@ -1,3 +1,15 @@
+**‘At Each Stop, More People Pressed Inside, and Everyone Made Do’**\
+`Name that tune on the A train, a reverie of roses and fireworks and more reader tales on New York City in this week’s Metropolitan Diary.`\
+https://www.nytimes.com/2026/12/13/nyregion/metropolitan-diary.html
+
+**N.Y. Senators Face Scrutiny Over Family Ties to Tech and A.I. Industries**\
+`Democrats Chuck Schumer and Kirsten Gillibrand have faced criticism by some in their own party after their children took jobs in industries with business before the government.`\
+https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html
+
+**NYT Spelling Bee Answers for December 13, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/13/crosswords/spelling-bee-forum.html
+
 **For Teenage Hero of Bondi, a Year of Recovery and Rediscovery**\
 `Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.`\
 https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html
@@ -181,18 +193,6 @@ https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-
 **Deadly Explosion Comes as Serbia Awaits a New Government**\
 `The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.`\
 https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html
-
-**Frank Miller Invented the Modern Super-Antihero**\
-`Frank Miller, who died on Dec. 6, changed the course of pop culture by imagining superheroes who weren’t hesitant to beat someone to a pulp.`\
-https://www.nytimes.com/2026/12/12/opinion/frank-miller-batman-antihero.html
-
-**Picking the Most Corrupt Moment of 2026 Was Hard. But We Did It.**\
-`Who won 2026? Who lost it? Our year-end list.`\
-https://www.nytimes.com/2026/12/12/opinion/losers-winners-politics-2026.html
-
-**A Drunken Mob of Santas Is the Christmas We Deserve**\
-`At SantaCon, St. Nick sheds his ye olde benevolence and embraces his true self — a creature of vice-riddled deviance and market forces.`\
-https://www.nytimes.com/2026/12/12/opinion/santacon-christmas-capitalism.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
