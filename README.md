@@ -1,3 +1,7 @@
+**Trump Wants ‘Denuclearization.’ China Appears to Seek the Opposite.**\
+`As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
+https://www.nytimes.com/2026/12/13/us/politics/trump-wants-denuclearization-china-appears-to-seek-the-opposite.html
+
 **A New Mayor and New Promises for L.A., With the Same Thorny Challenges**\
 `Nithya Raman will be sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.`\
 https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html
@@ -94,13 +98,13 @@ https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
 `The Roman Space Telescope just sent back its first images. We asked a rabbi, a pastor and an astrophysicist to look at the stars.`\
 https://www.nytimes.com/2026/12/13/briefing/what-theologians-see-in-nasas-new-photos-of-the-universe.html
 
-**A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
-`A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
-https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
-
 **We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
 `A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
 https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
+
+**A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
+`A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
+https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
 
 **TMZ Is Humanizing Congress, One iPhone Interview at a Time**\
 `The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-go
 **Protesters Across the U.S. Rally in Honor of Liang Jiecai**\
 `Large crowds gathered across the United States on Saturday to honor Liang Jiecai, a chef who died after being attacked on a subway platform in New York.`\
 https://www.nytimes.com/video/us/100000011341897/protests-asian-american-immigrant-jacky-liang.html
-
-**The Geminids Will Peak Tonight. Here’s How to See Them.**\
-`With the moon only 17 percent full, expect dark enough skies to catch a good show.`\
-https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html
 
