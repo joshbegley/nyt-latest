@@ -1,3 +1,11 @@
+**Trump and China at Odds Over Nuclear Arms Control Ahead of G20**\
+`As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
+https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html
+
+**Schumer and Gillibrand Face Scrutiny Over Family Ties to Tech and A.I.**\
+`Democrats Chuck Schumer and Kirsten Gillibrand have faced criticism by some in their own party after their children took jobs in industries with business before the government.`\
+https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html
+
 **N.Y. Archbishop Will Become a Top Adviser to Pope Leo as a Cardinal**\
 `Pope Leo XIV appointed Archbishop Ronald A. Hicks as a cardinal on Sunday, a promotion shared by eight of New York’s last 10 leaders.`\
 https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html
