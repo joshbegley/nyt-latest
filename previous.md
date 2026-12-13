@@ -1,3 +1,11 @@
+**A Chance for a U.S.-Israel Reset**\
+`Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.`\
+https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
+
+**Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up**\
+`Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.`\
+https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html
+
 **31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns**\
 `Capital Brands is recalling Nutribullet 600 and 900 series blenders after more than 300 reports of consumers being injured, officials said on Thursday.`\
 https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.ht
 **‘At Each Stop, More People Pressed Inside, and Everyone Made Do’**\
 `Name that tune on the A train, a reverie of roses and fireworks and more reader tales on New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/13/nyregion/metropolitan-diary.html
-
-**Schumer and Gillibrand Face Scrutiny Over Family Ties to Tech and A.I.**\
-`Democrats Chuck Schumer and Kirsten Gillibrand have faced criticism by some in their own party after their children took jobs in industries with business before the government.`\
-https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html
-
-**NYT Spelling Bee Answers for December 13, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/13/crosswords/spelling-bee-forum.html
 

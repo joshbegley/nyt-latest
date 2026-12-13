@@ -1,3 +1,11 @@
+**A Chance for a U.S.-Israel Reset**\
+`Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.`\
+https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
+
+**Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up**\
+`Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.`\
+https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html
+
 **31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns**\
 `Capital Brands is recalling Nutribullet 600 and 900 series blenders after more than 300 reports of consumers being injured, officials said on Thursday.`\
 https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html
