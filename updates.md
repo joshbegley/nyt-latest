@@ -1,3 +1,19 @@
+**The Geminids Will Peak Tonight. Here’s How to See Them.**\
+`With the moon only 17 percent full, expect dark enough skies to catch a good show.`\
+https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html
+
+**Quote of the Day: Inflation Hits Devotion Where It Hurts: Beer, Parking and Tickets**\
+`Quotation of the Day for Sunday, December 13, 2026.`\
+https://www.nytimes.com/2026/12/13/pageoneplus/quote-of-the-day-inflation-hits-devotion-where-it-hurts-beer-parking-and-tickets.html
+
+**Samuel L. Jackson Brings Some Swagger to the Taylor Sheridan Universe**\
+`As he enters the Taylor Sheridan universe with “Frisco King,” the actor brings the same commanding, profanity-laced presence that has defined his career.`\
+https://www.nytimes.com/2026/12/13/arts/television/samuel-l-jackson-frisco-king-interview.html
+
+**From the Front Page: Poland’s Communist Government Imposes Martial Law on Dec. 13, 1981**\
+`The country’s military leaders restricted civil liberties and cracked down on the Solidarity labor movement, whose leaders had proposed a vote on ending Communist rule.`\
+https://www.nytimes.com/2026/12/13/learning/from-the-front-page-polands-communist-government-imposes-martial-law-on-dec-13-1981.html
+
 **Thousands Heed Netanyahu’s Call to Protest Israel’s New Government**\
 `Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans.`\
 https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
