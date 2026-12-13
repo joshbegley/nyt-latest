@@ -1,3 +1,7 @@
+**Please Save Me From Productivity**\
+`The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.`\
+https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html
+
 **Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course**\
 `The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.`\
 https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html

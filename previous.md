@@ -1,3 +1,7 @@
+**Please Save Me From Productivity**\
+`The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.`\
+https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html
+
 **Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course**\
 `The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.`\
 https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/opinion/israel-netanyahu-election.html
 **Steal a Car. Buy Some Flowers. Be a Better Person.**\
 `The new installment of the freewheeling Grand Theft Auto franchise offers something welcome and new: moral instruction.`\
 https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html
-
-**Are They Good Dogs, or Bad?**\
-`Readers respond to an Opinion guest essay about understanding the behavior of dogs — and humans.`\
-https://www.nytimes.com/2026/12/12/opinion/dogs-behavior.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
