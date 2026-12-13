@@ -1,3 +1,11 @@
+**White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims**\
+`Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.`\
+https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html
+
+**Video Shows Apocalyptic Destruction After Explosion in Serbia**\
+`A blast at an explosives factory in Baric, Serbia, on Saturday killed at least 14 people and injured more than 1,700. Aerial footage shows the aftermath of the explosion, which destroyed a large part of the town.`\
+https://www.nytimes.com/video/world/europe/100000011342634/serbia-explosion-destruction-baric.html
+
 **Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress**\
 `Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.`\
 https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html
