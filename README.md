@@ -1,3 +1,19 @@
+**An Antidote to Antihero Worship**\
+`Evil is seductive but it is still evil. Good people are flawed but they are still good.`\
+https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html
+
+**The World Resents America. There’s Still No Escaping Its Pull.**\
+`The United States is still powerful enough to attract anxious imitators.`\
+https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html
+
+**A Job Training Program That Helps Self-Starters**\
+`High-quality job training programs can transform lives. To support them, we encourage you to consider donating to UJA through The New York Times Communities Fund.`\
+https://www.nytimes.com/2026/12/13/opinion/communities-fund-uja.html
+
+**I Am a Writer, Mother, Wife and Returner of Online Shopping Orders**\
+`I am a chronic returner of online purchases, and it’s not my fault.`\
+https://www.nytimes.com/2026/12/13/opinion/online-shopping-returns.html
+
 **2026 Was the Year of …**\
 `When we look back on the year that was, what will we remember the most?`\
 https://www.nytimes.com/2026/12/13/podcasts/the-daily/2026-was-the-year-of.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/12/crosswords/daily-puzzle-2026-12-13.html
 **A Nonprofit Made Headlines for Saving a Cat. Not Everyone Was Happy.**\
 `Flatbush Cats reunited a 13-year-old girl with her cat after a building collapsed. But the Brooklyn group’s volunteers say it hasn’t been doing enough to rescue cats elsewhere in the neighborhood.`\
 https://www.nytimes.com/2026/12/12/nyregion/flatbush-cats-brooklyn-building-collapse.html
-
-**Doechii Said Gotye OK’d Her Hit Sample. His $10 Million Lawsuit Disagrees.**\
-`Doechii’s Grammy-winning “Anxiety” sampled Gotye’s equally popular “Somebody That I Used to Know.” A new lawsuit says the artists never reached an agreement.`\
-https://www.nytimes.com/2026/12/12/arts/music/doechii-gotye-lawsuit-anxiety.html
-
-**Mother of Victim Brutally Murdered by Christa Pike Dies**\
-`Ms. Martinez had worked for years to protect the memory of her daughter, Colleen Slemmer, and traveled to Nashville, where she witnessed the botched execution.`\
-https://www.nytimes.com/2026/12/12/us/may-martinez-daughter-victim-christa-pike.html
-
-**A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.**\
-`New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.`\
-https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html
-
-**‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited**\
-`After leaving jail, Jeffrey Epstein created a new system of predation and influence peddling. The Times found that he connected dozens of his friends with his victims.`\
-https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html
 
