@@ -1,3 +1,7 @@
+**An ‘Up’-Inspired House Flew Across the Sky With Hundreds of Balloons**\
+`A YouTube personality used more than 600 helium balloons to fly a house across the sky in Southern California on Friday. The stunt was inspired by the Pixar film “Up.”`\
+https://www.nytimes.com/video/us/100000011342526/up-house-balloons-michelle-khare.html
+
 **A Holiday Party on ‘S.N.L.,’ With Rubio, Vance, Hegseth and More**\
 `Top Republicans were roasted on a “Saturday Night Live” episode hosted by Robert De Niro that also featured a surprise cameo from Mick Jagger.`\
 https://www.nytimes.com/2026/12/13/arts/television/snl-robert-de-niro-mick-jagger.html
