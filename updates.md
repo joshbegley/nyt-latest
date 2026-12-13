@@ -1,3 +1,7 @@
+**31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns**\
+`Capital Brands is recalling Nutribullet 600 and 900 series blenders after more than 300 reports of consumers being injured, officials said on Thursday.`\
+https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html
+
 **Lee Majors, Lead of ‘The Six Million Dollar Man,’ Dies at 87**\
 `Lee Majors, the television and film actor who starred as Col. Steve Austin in “The Six Million Dollar Man,” died on Saturday at 87.`\
 https://www.nytimes.com/video/obituaries/100000011342524/lee-majors-actor-obituary-tv-film.html
