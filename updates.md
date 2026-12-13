@@ -1,3 +1,15 @@
+**Serbian Factory Blasts Fit a Pattern of Mayhem**\
+`But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.`\
+https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
+
+**An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search**\
+`The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.`\
+https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
+
+**I’m Sick of Antihero Worship**\
+`Evil is seductive but it is still evil. Good people are flawed but they are still good.`\
+https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html
+
 **A Holiday Party on ‘S.N.L.’, With Rubio, Vance, Hegseth and More**\
 `Top Republicans were roasted on a “Saturday Night Live” episode hosted by Robert De Niro that also featured a surprise cameo from Mick Jagger.`\
 https://www.nytimes.com/2026/12/13/arts/television/snl-robert-de-niro-mick-jagger.html
