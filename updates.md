@@ -1,3 +1,7 @@
+**Thousands Heed Netanyahu’s Call to Protest Israel’s New Government**\
+`Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans.`\
+https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html
+
 **Midterms End With Republican Victories in Louisiana House Runoffs**\
 `Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.`\
 https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html
