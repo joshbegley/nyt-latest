@@ -1,3 +1,11 @@
+**Midterms End With Republican Victories in Louisiana House Runoffs**\
+`Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.`\
+https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html
+
+**Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting**\
+`In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.`\
+https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html
+
 **Volunteer Security Guard Fatally Shot Gunman at Milwaukee Mosque**\
 `In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.`\
 https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html

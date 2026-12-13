@@ -1,4 +1,8 @@
-**Volunteer Security Guard Fatally Shot Gunman at Milwaukee Mosque**\
+**Midterms End With Republican Victories in Louisiana House Runoffs**\
+`Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.`\
+https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html
+
+**Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting**\
 `In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.`\
 https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html
 
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/12/magazine/christmas-gifts-relatives-ethics.htm
 **Canada’s National Security Shifts to Meet a Brave New World**\
 `A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.`\
 https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html
-
-**NYT Connections Answers for December 13, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 13, 2026.`\
-https://www.nytimes.com/2026/12/12/crosswords/connections-companion-1281.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\
