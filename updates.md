@@ -1,3 +1,7 @@
+**Philadelphia to Host 2028 Democratic National Convention**\
+`The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.`\
+https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html
+
 **A Chance for a U.S.-Israel Reset**\
 `Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.`\
 https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
