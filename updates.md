@@ -1,3 +1,7 @@
+**Trump Wants ‘Denuclearization.’ China Appears to Seek the Opposite.**\
+`As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
+https://www.nytimes.com/2026/12/13/us/politics/trump-wants-denuclearization-china-appears-to-seek-the-opposite.html
+
 **A New Mayor and New Promises for L.A., With the Same Thorny Challenges**\
 `Nithya Raman will be sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.`\
 https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html
