@@ -1,3 +1,7 @@
+**The Dish I’m Making for Christmas Eve This Year**\
+`These oven-braised short ribs from Genevieve Ko are tender and tangy.`\
+https://www.nytimes.com/2026/12/13/dining/the-dish-im-making-for-christmas-eve-this-year.html
+
 **Florida Faces High Flooding Risk as Powerful Storm Moves In**\
 `Rainfall rates of up to two inches an hour are forecast after the state recorded an exceptionally wet November. Some intense bands of rain could linger for several hours on Monday.`\
 https://www.nytimes.com/2026/12/13/weather/east-coast-storm-florida-flood-risk.html
