@@ -1,3 +1,7 @@
+**PATH Shut Down. NJ Transit Slowed. And It Was SantaCon Weekend.**\
+`Travelers between New Jersey and New York encountered delays and service suspensions over the weekend, and the PATH system shut down entirely on Saturday evening.`\
+https://www.nytimes.com/2026/12/13/nyregion/path-nj-transit-delays.html
+
 **Inside a Free Dental Clinic Helping Americans Struggling to Afford Care**\
 `Even those with insurance are turning to free clinics for fillings, extractions and other treatments that would otherwise be out of reach`\
 https://www.nytimes.com/interactive/2026/12/13/well/dental-health-care-costs.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-je
 **Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays**\
 `Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.`\
 https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html
-
-**Thousands Protest Israel’s New Government After Netanyahu’s Call**\
-`Demonstrators in Tel Aviv clashed with the authorities after former Prime Minister Benjamin Netanyahu of Israel urged supporters to oppose the government that ousted him.`\
-https://www.nytimes.com/video/us/100000011342215/israel-protest-netanyahu.html
 

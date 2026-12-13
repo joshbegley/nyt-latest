@@ -1,3 +1,7 @@
+**PATH Shut Down. NJ Transit Slowed. And It Was SantaCon Weekend.**\
+`Travelers between New Jersey and New York encountered delays and service suspensions over the weekend, and the PATH system shut down entirely on Saturday evening.`\
+https://www.nytimes.com/2026/12/13/nyregion/path-nj-transit-delays.html
+
 **When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot**\
 `A two-part episode of “The Six Million Dollar Man” in 1976 had Majors’s character battling Sasquatch. To the show’s fans, it was nirvana.`\
 https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html
