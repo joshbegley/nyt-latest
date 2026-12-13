@@ -2,7 +2,7 @@
 `Pope Leo XIV appointed Archbishop Ronald A. Hicks as a cardinal on Sunday, a promotion shared by eight of New York’s last 10 leaders.`\
 https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html
 
-**Trump Wants ‘Denuclearization.’ China Appears to Seek the Opposite.**\
+**Trump and China at Odds Over Nuclear Arms Control Ahead of G20**\
 `As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
 https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html
 

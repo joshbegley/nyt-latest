@@ -1,3 +1,7 @@
+**N.Y. Archbishop Will Become a Top Adviser to Pope Leo as a Cardinal**\
+`Pope Leo XIV appointed Archbishop Ronald A. Hicks as a cardinal on Sunday, a promotion shared by eight of New York’s last 10 leaders.`\
+https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html
+
 **Eisenkot Gets to Work in Israel Even as Protests Erupt**\
 `The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.`\
 https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html
