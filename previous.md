@@ -1,3 +1,7 @@
+**Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress**\
+`Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.`\
+https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html
+
 **Philadelphia to Host 2028 Democratic National Convention**\
 `The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.`\
 https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html
 **Epstein Connected Dozens of Men to Women He Abused**\
 `After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter Nicholas Confessore walks through the inner workings of this web.`\
 https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html
-
-**Death Toll Rises to 13 in Serbia Explosions**\
-`Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.`\
-https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html
 

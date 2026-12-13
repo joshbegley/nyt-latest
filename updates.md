@@ -1,3 +1,7 @@
+**Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress**\
+`Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.`\
+https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html
+
 **Philadelphia to Host 2028 Democratic National Convention**\
 `The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.`\
 https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html

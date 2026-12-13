@@ -1,3 +1,11 @@
+**White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims**\
+`Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.`\
+https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html
+
+**Video Shows Apocalyptic Destruction After Explosion in Serbia**\
+`A blast at an explosives factory in Baric, Serbia, on Saturday killed at least 14 people and injured more than 1,700. Aerial footage shows the aftermath of the explosion, which destroyed a large part of the town.`\
+https://www.nytimes.com/video/world/europe/100000011342634/serbia-explosion-destruction-baric.html
+
 **Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress**\
 `Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.`\
 https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchan
 **Book Reviews: ‘Weird Era,’ by Ryan Schreiber, and ‘It’s Got to Be Funky,’ by Alan Leeds**\
 `In new memoirs, the founder of Pitchfork and a right-hand man to Prince take us to hipster havens and concert arenas, while wrenching changes loom.`\
 https://www.nytimes.com/2026/12/13/books/review/weird-era-pitchfork-ryan-schreiber-alan-leeds.html
-
-**Moon Joy: What Captivated the Artemis II Astronauts**\
-`Like explorers of centuries past, the crew members used basic tools to record the remarkable sights they witnessed during the historic lunar flyby.`\
-https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html
-
-**Epstein Connected Dozens of Men to Women He Abused**\
-`After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter Nicholas Confessore walks through the inner workings of this web.`\
-https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html
 
