@@ -1,3 +1,7 @@
+**An ‘Up’-Inspired House Flew Across the Sky With Hundreds of Balloons**\
+`A YouTube personality used more than 600 helium balloons to fly a house across the sky in Southern California on Friday. The stunt was inspired by the Pixar film “Up.”`\
+https://www.nytimes.com/video/us/100000011342526/up-house-balloons-michelle-khare.html
+
 **N.Y. Archbishop Will Become a Top Adviser to Pope Leo as a Cardinal**\
 `Pope Leo XIV appointed Archbishop Ronald A. Hicks as a cardinal on Sunday, a promotion shared by eight of New York’s last 10 leaders.`\
 https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html
@@ -102,13 +106,13 @@ https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
 `The Roman Space Telescope just sent back its first images. We asked a rabbi, a pastor and an astrophysicist to look at the stars.`\
 https://www.nytimes.com/2026/12/13/briefing/what-theologians-see-in-nasas-new-photos-of-the-universe.html
 
-**We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
-`A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
-https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
-
 **A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
 `A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
 https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
+
+**We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
+`A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
+https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
 
 **TMZ Is Humanizing Congress, One iPhone Interview at a Time**\
 `The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.ht
 **I’m Done With Efficiency**\
 `The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.`\
 https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html
-
-**Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course**\
-`The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.`\
-https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html
 
