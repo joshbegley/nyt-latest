@@ -1,4 +1,4 @@
-**Volunteer Security Guard Fatally Shot Gunman at Milwaukee Mosque**\
+**Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting**\
 `In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.`\
 https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html
 

@@ -1,3 +1,7 @@
+**Volunteer Security Guard Fatally Shot Gunman at Milwaukee Mosque**\
+`In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.`\
+https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html
+
 **The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?**\
 `Larger and more expensive parties fit into a wider spending trend.`\
 https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html
