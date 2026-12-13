@@ -1,3 +1,11 @@
+**Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course**\
+`The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.`\
+https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html
+
+**Protesters Across the U.S. Rally in Honor of Liang Jiecai**\
+`Large crowds gathered across the United States on Saturday to honor Liang Jiecai, a chef who died after being attacked on a subway platform in New York.`\
+https://www.nytimes.com/video/us/100000011341897/protests-asian-american-immigrant-jacky-liang.html
+
 **The Geminids Will Peak Tonight. Here’s How to See Them.**\
 `With the moon only 17 percent full, expect dark enough skies to catch a good show.`\
 https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html
 **Are They Good Dogs, or Bad?**\
 `Readers respond to an Opinion guest essay about understanding the behavior of dogs — and humans.`\
 https://www.nytimes.com/2026/12/12/opinion/dogs-behavior.html
-
-**Donate This Holiday Season: Children With Cancer Need Your Help**\
-`Funding to fight D.I.P.G. has been obliterated. One couple is helping fill the gap.`\
-https://www.nytimes.com/2026/12/12/opinion/charity-holiday-gift-braden-james-cancer.html
-
-**Katie Kitamura: When a Father and Son Fall Out**\
-`Can a long-ago front page open a path to reunion?`\
-https://www.nytimes.com/2026/12/12/opinion/katie-kitamura-nyt-175.html
 
 **At Least 11 Killed in Blasts at Serbian Explosives Plant**\
 `More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.`\

@@ -1,3 +1,11 @@
+**Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course**\
+`The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.`\
+https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html
+
+**Protesters Across the U.S. Rally in Honor of Liang Jiecai**\
+`Large crowds gathered across the United States on Saturday to honor Liang Jiecai, a chef who died after being attacked on a subway platform in New York.`\
+https://www.nytimes.com/video/us/100000011341897/protests-asian-american-immigrant-jacky-liang.html
+
 **The Geminids Will Peak Tonight. Here’s How to See Them.**\
 `With the moon only 17 percent full, expect dark enough skies to catch a good show.`\
 https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html
