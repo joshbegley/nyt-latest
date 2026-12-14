@@ -1,3 +1,7 @@
+**José E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died**\
+`The longest-serving Hispanic and Puerto Rican member of the House, he fought for federal funds to help revive his district. He died at 83.`\
+https://www.nytimes.com/2026/12/14/nyregion/jose-e-serrano-dead.html
+
 **On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education**\
 `The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.`\
 https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html
