@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html
 
 **Residents React to Deadly Blasts at Serbian Explosives Factory**\
-`Residents recalled how blasts tore through an explosives factory in Baric, Serbia, leaving more than a dozen dead and more than 1,700 injured.`\
+`Residents recalled how blasts tore through an explosives factory in Baric, Serbia. More than a dozen people were dead and more than 1,700 were injured, according to officials.`\
 https://www.nytimes.com/video/world/europe/100000011343152/serbia-factory-explosion-baric.html
 
 **NYT Spelling Bee Answers for December 14, 2026**\
