@@ -1,3 +1,7 @@
+**BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business**\
+`The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.`\
+https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html
+
 **How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran**\
 `The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.`\
 https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/fashion/craftsmanship-silversmith-brett-payne
 **Want to Get Stronger in 2027? Sign Up for Well’s January Challenge.**\
 `Just a few short strength workouts a week can have big health benefits.`\
 https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html
-
-**‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend**\
-`The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.`\
-https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html
 

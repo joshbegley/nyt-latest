@@ -1,3 +1,7 @@
+**BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business**\
+`The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.`\
+https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html
+
 **How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran**\
 `The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.`\
 https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html
