@@ -1,3 +1,11 @@
+**Jose E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died**\
+`The longest-serving Hispanic and Puerto Rican member of the House, he fought for federal funds to help revive his district. He died at 83.`\
+https://www.nytimes.com/2026/12/14/nyregion/jose-e-serrano-dead.html
+
+**Trump Administration Halts Disaster Aid to Minnesota**\
+`The decision follows months of accusations by the president and his top officials that the Democratic-led state has tolerated rampant abuse of federal programs.`\
+https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html
+
 **Videos Show ICE Keeps Chasing Cars. The Agency Keeps Denying It.**\
 `A New York Times visual investigation finds White House pressure has unleashed a surge of dangerous pursuits that ICE does not allow or train officers to do.`\
 https://www.nytimes.com/video/us/100000011318941/videos-ice-car-chase.html

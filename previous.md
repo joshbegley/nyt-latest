@@ -1,3 +1,11 @@
+**Jose E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died**\
+`The longest-serving Hispanic and Puerto Rican member of the House, he fought for federal funds to help revive his district. He died at 83.`\
+https://www.nytimes.com/2026/12/14/nyregion/jose-e-serrano-dead.html
+
+**Trump Administration Halts Disaster Aid to Minnesota**\
+`The decision follows months of accusations by the president and his top officials that the Democratic-led state has tolerated rampant abuse of federal programs.`\
+https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html
+
 **Videos Show ICE Keeps Chasing Cars. The Agency Keeps Denying It.**\
 `A New York Times visual investigation finds White House pressure has unleashed a surge of dangerous pursuits that ICE does not allow or train officers to do.`\
 https://www.nytimes.com/video/us/100000011318941/videos-ice-car-chase.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html
 **Dozens of Miners Missing After Deadly Blast in India**\
 `Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.`\
 https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
-
-**What to Expect From Trump and Xi’s Next Meeting**\
-`President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.`\
-https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html
-
-**Earthquake in Northwest China Kills Dozens**\
-`An earthquake in the Gansu Province of China killed dozens of people, according to Chinese state media. Thousands of homes were damaged, China’s official news agency said, in an area known for its harsh winters.`\
-https://www.nytimes.com/video/world/asia/100000011343393/china-earthquake-gansu-province.html
 
