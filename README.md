@@ -1,3 +1,11 @@
+**Remains of 28 People Are Found in Stolen Moving Truck in California**\
+`The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police said.`\
+https://www.nytimes.com/2026/12/14/us/human-remains-stolen-truck-torrance-california.html
+
+**Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans**\
+`She’s leaving the Senate just as Democrats claim a big majority.`\
+https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html
+
 **Leaders at G20 Summit Call on Russia to End War in Ukraine**\
 `European leaders called on President Vladimir Putin of Russia to end the war in Ukraine at the G20 Summit on Monday. President Trump hosted the event at his golf resort in Doral, Fla.`\
 https://www.nytimes.com/video/us/100000011344714/g20-summit-putin-russia-ukraine-war.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/14/briefing/fomo-more-like-fobo.html
 **A Lighter, Brothier Chicken Curry for Your Week**\
 `While this Vietnamese curry is lighter than its Japanese and Thai counterparts, it’s no less flavorful.`\
 https://www.nytimes.com/2026/12/14/dining/a-lighter-brothier-chicken-curry-for-your-week.html
-
-**G.M. and Ford Race to Try to Catch Up to China on Batteries**\
-`The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.`\
-https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html
-
-**World Leaders Head to Florida for G20 Hosted by Trump**\
-`The world’s major leaders traveled to South Florida for the annual Group of 20 meeting, which President Trump is hosting.`\
-https://www.nytimes.com/video/us/100000011343382/g20-summit-trump-xi-putin-florida.html
 
