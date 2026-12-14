@@ -1,3 +1,7 @@
+**How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran**\
+`The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.`\
+https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html
+
 **Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe**\
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
