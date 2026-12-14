@@ -1,3 +1,7 @@
+**Congress Votes to Legalize Supersonic Flight Over U.S.**\
+`The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.`\
+https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html
+
 **Egypt’s Journalists on Trial**\
 `More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.`\
 https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html

@@ -1,3 +1,7 @@
+**Videos Show ICE Keeps Chasing Cars. The Agency Keeps Denying It.**\
+`A New York Times visual investigation finds White House pressure has unleashed a surge of dangerous pursuits that ICE does not allow or train officers to do.`\
+https://www.nytimes.com/video/us/100000011318941/videos-ice-car-chase.html
+
 **Congress Votes to Legalize Supersonic Flight Over U.S.**\
 `The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.`\
 https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html
 **Earthquake in Northwest China Kills Dozens**\
 `An earthquake in the Gansu Province of China killed dozens of people, according to Chinese state media. Thousands of homes were damaged, China’s official news agency said, in an area known for its harsh winters.`\
 https://www.nytimes.com/video/world/asia/100000011343393/china-earthquake-gansu-province.html
-
-**Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close**\
-`The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.`\
-https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html
 
