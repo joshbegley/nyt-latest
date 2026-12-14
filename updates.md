@@ -1,3 +1,7 @@
+**Deen Castronovo, Longtime Drummer for the Journey, Dies at 62**\
+`His death came days after he announced he was leaving the rock band permanently, following a leave from its U.S. tour for health reasons.`\
+https://www.nytimes.com/2026/12/14/arts/music/deen-castronovo-dead.html
+
 **Microsoft Outage Affects Cloud Services, a Month After Major Disruption**\
 `Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.`\
 https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html
