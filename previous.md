@@ -42,8 +42,8 @@ https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defens
 `A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.`\
 https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
 
-**Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts**\
-`The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
+**Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms**\
+`The justices declined to intervene in lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
 https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
 
 **Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs**\

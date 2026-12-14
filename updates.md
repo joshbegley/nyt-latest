@@ -1,3 +1,7 @@
+**Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms**\
+`The justices declined to intervene in lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
+https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
+
 **A Peek Inside a Secretive Semiconductor Factory in Taiwan**\
 `On the “Hard Fork” podcast, Gideon Lewis-Kraus, a reporter for The New Yorker, described his experience touring the secret TSMC facility in Taiwan.`\
 https://www.nytimes.com/video/podcasts/100000011343860/a-peek-inside-a-secretive-semiconductor-factory-in-taiwan.html
