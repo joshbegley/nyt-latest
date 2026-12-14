@@ -174,13 +174,13 @@ https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-ir
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
 
-**Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
-`Gay artists and gay characters abound this Oscar season.`\
-https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
-
 **Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
 `A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
 https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
+
+**Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
+`Gay artists and gay characters abound this Oscar season.`\
+https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
 
 **What to Know About the G20 Meeting of World Leaders**\
 `The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
