@@ -1,3 +1,7 @@
+**Golden Trump Statue Greets G20 Dignitaries**\
+`The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.`\
+https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html
+
 **The Psychiatrist Who Bolstered John Hinckley’s Insanity Defense Has Died**\
 `William T. Carpenter took the witness stand to describe his diagnosis of the man who tried to assassinate President Ronald Reagan. He was 90.`\
 https://www.nytimes.com/2026/12/14/obituaries/william-carpenter-dead.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html
 **Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered**\
 `The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
 https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
-
-**The Deepening Challenges Facing A.I. Data Center Companies**\
-`Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.`\
-https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html
 

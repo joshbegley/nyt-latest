@@ -1,3 +1,11 @@
+**The Psychiatrist Who Bolstered John Hinckley’s Insanity Defense Has Died**\
+`William T. Carpenter took the witness stand to describe his diagnosis of the man who tried to assassinate President Ronald Reagan. He was 90.`\
+https://www.nytimes.com/2026/12/14/obituaries/william-carpenter-dead.html
+
+**Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks**\
+`The move was the latest obstacle the department has faced in its relentless efforts to pursue James B. Comey, one of President Trump’s most reviled political opponents.`\
+https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
+
 **Judge Deals Blow to Justice Dept. Effort to Indict Comey Over Classified Leaks**\
 `The move was the latest obstacle the department has faced in its relentless efforts to pursue James B. Comey, one of President Trump’s most reviled political opponents.`\
 https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
