@@ -1,3 +1,11 @@
+**The Deepening Challenges Facing A.I. Data Center Companies**\
+`Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.`\
+https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html
+
+**Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses**\
+`Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career.`\
+https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html
+
 **Dozens of Miners Missing After Deadly Blast in India**\
 `Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.`\
 https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/14/learning/word-of-the-day-expound.html
 **What Do I Do With My Old Suits in My New Life?**\
 `A reader is leaving her office behind and wants help with a wardrobe transition.`\
 https://www.nytimes.com/2026/12/14/style/workwear-work-life-balance.html
-
-**Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.**\
-`Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.`\
-https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html
-
-**‘Mother Mary,’ ‘Tuner’ and More of the Best Streaming Gems of the Year**\
-`This year, Charli XCX went searching for herself in Warsaw, Marc Jacobs told stories to Sofia Coppola and Callum Turner sailed back in time.`\
-https://www.nytimes.com/2026/12/14/movies/best-streaming-movies-mother-mary-tuner.html
 

@@ -1,3 +1,11 @@
+**The Deepening Challenges Facing A.I. Data Center Companies**\
+`Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.`\
+https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html
+
+**Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses**\
+`Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career.`\
+https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html
+
 **A.O.C. Is Out of the Presidential Race. To Whom Can Progressives Turn?**\
 `The best way to build a successful pro-worker presidential campaign.`\
 https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html
