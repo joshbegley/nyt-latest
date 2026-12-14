@@ -1,3 +1,7 @@
+**Golden Trump Statue Greets G20 Dignitaries**\
+`The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.`\
+https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html
+
 **The Psychiatrist Who Bolstered John Hinckley’s Insanity Defense Has Died**\
 `William T. Carpenter took the witness stand to describe his diagnosis of the man who tried to assassinate President Ronald Reagan. He was 90.`\
 https://www.nytimes.com/2026/12/14/obituaries/william-carpenter-dead.html

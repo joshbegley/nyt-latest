@@ -7,7 +7,7 @@ https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html
 https://www.nytimes.com/2026/12/14/obituaries/william-carpenter-dead.html
 
 **Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks**\
-`The move was the latest obstacle the department has faced in its relentless efforts to pursue James B. Comey, one of President Trump’s most reviled political opponents.`\
+`By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.`\
 https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
 
 **Jose E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died**\
