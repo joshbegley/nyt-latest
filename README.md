@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/14/arts/music/deen-castronovo-dead.html
 `Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.`\
 https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html
 
-**Israel Launches Long-Anticipated Inquiry Into Oct. 7 Attacks**\
+**Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks**\
 `Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.`\
 https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
 
