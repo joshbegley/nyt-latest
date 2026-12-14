@@ -1,3 +1,7 @@
+**A Collaborative Student Art Exhibition That Brought 12 Schools Together**\
+`Inspired by our annual Coming of Age contest, a cohort of New England schools hosted a student-curated exhibit of work that addressed the question, “What’s it like to be a teenager in 2026?”`\
+https://www.nytimes.com/2026/12/14/learning/a-collaborative-student-art-exhibition-that-brought-12-schools-together.html
+
 **2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang**\
 `Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.`\
 https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.ht
 **Wife of Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
 `Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
 https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
-
-**Can You Recall These Literary Sidekicks and Confidants?**\
-`Try this short quiz to see how many Friends of the Protagonist you can identify.`\
-https://www.nytimes.com/quiz/2026/12/14/bookreview/literary-sidekicks-quiz.html
 
