@@ -1,3 +1,11 @@
+**A Peek Inside a Secretive Semiconductor Factory in Taiwan**\
+`On the “Hard Fork” podcast, Gideon Lewis-Kraus, a reporter for The New Yorker, described his experience touring the secret TSMC facility in Taiwan.`\
+https://www.nytimes.com/video/podcasts/100000011343860/a-peek-inside-a-secretive-semiconductor-factory-in-taiwan.html
+
+**A Spanish Translation of Handel’s ‘Messiah’ Crosses Borders in San Diego and Tijuana**\
+`A Spanish translation of Handel’s “Messiah,” the joint effort of a San Diego period ensemble and a Tijuana librettist, is thought to be the first of its kind.`\
+https://www.nytimes.com/2026/12/14/arts/music/handel-messiah-spanish-mesias-san-diego-tijuana.html
+
 **Trump Administration Didn’t Invite Ukraine’s Leader to G20 Summit**\
 `President Vladimir V. Putin of Russia is expected to take part by video link, but Ukraine’s president, Volodymyr Zelensky, who took part in the 2022 summit, was not invited.`\
 https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html

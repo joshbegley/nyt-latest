@@ -1,3 +1,11 @@
+**A Peek Inside a Secretive Semiconductor Factory in Taiwan**\
+`On the “Hard Fork” podcast, Gideon Lewis-Kraus, a reporter for The New Yorker, described his experience touring the secret TSMC facility in Taiwan.`\
+https://www.nytimes.com/video/podcasts/100000011343860/a-peek-inside-a-secretive-semiconductor-factory-in-taiwan.html
+
+**A Spanish Translation of Handel’s ‘Messiah’ Crosses Borders in San Diego and Tijuana**\
+`A Spanish translation of Handel’s “Messiah,” the joint effort of a San Diego period ensemble and a Tijuana librettist, is thought to be the first of its kind.`\
+https://www.nytimes.com/2026/12/14/arts/music/handel-messiah-spanish-mesias-san-diego-tijuana.html
+
 **Trump Administration Didn’t Invite Ukraine’s Leader to G20 Summit**\
 `President Vladimir V. Putin of Russia is expected to take part by video link, but Ukraine’s president, Volodymyr Zelensky, who took part in the 2022 summit, was not invited.`\
 https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/14/learning/what-time-and-place-would-you-recrea
 **Need a New Party Game? Writers May Give You Some Ideas.**\
 `As the holidays (and bored loved ones) arrive, take inspiration from pastimes invented, altered and adored by authors throughout history.`\
 https://www.nytimes.com/2026/12/14/books/review/games-literature.html
-
-**A.O.C. Is Out of the Presidential Race. To Whom Can Progressives Turn?**\
-`The best way to build a successful pro-worker presidential campaign.`\
-https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html
-
-**When Progressives Cover Their Ears**\
-`We started a center to examine America. Students and faculty members called for a boycott.`\
-https://www.nytimes.com/2026/12/14/opinion/progressives-boycott-students.html
 
