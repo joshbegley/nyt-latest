@@ -1,3 +1,7 @@
+**Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang**\
+`The rapper, who has a history of racist comments, had been scheduled to perform in New York on Monday. She posted online about the killing of Liang Jiecai.`\
+https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html
+
 **Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn**\
 `A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.`\
 https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.
 **Me, Svalbard and the World’s Last Seeds**\
 `As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.`\
 https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html
-
-**Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’**\
-`Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.`\
-https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html
 
