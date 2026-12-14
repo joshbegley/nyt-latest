@@ -1,3 +1,11 @@
+**Corrections: Dec. 13, 2026**\
+`Corrections that appeared in print on Sunday, Dec. 13, 2026.`\
+https://www.nytimes.com/2026/12/14/pageoneplus/corrections-dec-13-2026.html
+
+**Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms**\
+`The Supreme Court declined to intervene in lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
+https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
+
 **The Art World Needs to Loosen Up**\
 `It’s all just too imperious. Let the new money in, let people get lucky and flip, celebrate the crypto guy who paid $6.2 million for that conceptual-art banana.`\
 https://www.nytimes.com/2026/12/14/opinion/art-sales-dealers-galleries.html

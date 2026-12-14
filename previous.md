@@ -1,3 +1,7 @@
+**Corrections: Dec. 13, 2026**\
+`Corrections that appeared in print on Sunday, Dec. 13, 2026.`\
+https://www.nytimes.com/2026/12/14/pageoneplus/corrections-dec-13-2026.html
+
 **The Art World Needs to Loosen Up**\
 `It’s all just too imperious. Let the new money in, let people get lucky and flip, celebrate the crypto guy who paid $6.2 million for that conceptual-art banana.`\
 https://www.nytimes.com/2026/12/14/opinion/art-sales-dealers-galleries.html
@@ -47,7 +51,7 @@ https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defens
 https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
 
 **Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms**\
-`The justices declined to intervene in lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
+`The Supreme Court declined to intervene in lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
 https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
 
 **Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs**\
@@ -162,13 +166,13 @@ https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
 `Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
 https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
 
-**Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
-`The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
-https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
-
 **I Enrolled an A.I. Agent in College. It Just Graduated.**\
 `Education is hurtling toward an existential crisis.`\
 https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
+
+**Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
+`The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
+https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
 
 **How a D.J. and Talent Buyer Lives on $80,000 in Bushwick**\
 `After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/theater/uk-pantomime-jewish.html
 **Every Constructor Who Debuted a Crossword Puzzle in 2026**\
 `These 57 constructors broke rules, twisted wordplay into puns and created gasp-worthy solving moments.`\
 https://www.nytimes.com/2026/12/14/crosswords/2026-crossword-puzzle-debuts.html
-
-**What Time and Place Would You Recreate if You Could?**\
-`The New York Times recently profiled Tashawn Davis, 29, for whom it’s always 1978. Do you share Gen Z’s nostalgia for the past?`\
-https://www.nytimes.com/2026/12/14/learning/what-time-and-place-would-you-recreate-if-you-could.html
 

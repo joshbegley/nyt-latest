@@ -150,13 +150,13 @@ https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-ir
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
 
-**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
-`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
-https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
-
 **Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
 `Gay artists and gay characters abound this Oscar season.`\
 https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
+
+**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
+`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
+https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
 
 **What to Know About the G20 Meeting of World Leaders**\
 `The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
@@ -166,25 +166,25 @@ https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
 `Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
 https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
 
-**I Enrolled an A.I. Agent in College. It Just Graduated.**\
-`Education is hurtling toward an existential crisis.`\
-https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
-
 **Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
 `The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
 https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
+
+**I Enrolled an A.I. Agent in College. It Just Graduated.**\
+`Education is hurtling toward an existential crisis.`\
+https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
 
 **How a D.J. and Talent Buyer Lives on $80,000 in Bushwick**\
 `After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
 https://www.nytimes.com/interactive/2026/12/14/nyregion/nyc-budgeting-affordability-davis.html
 
-**Why Did We Evolve to Dream? Scientists Want to Know.**\
-`You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.`\
-https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
-
 **Do Food Lovers Still Need M.F.K. Fisher?**\
 `As five of her seminal books on eating and appetite are reissued, Pete Wells takes a closer look at her cult and her blind spots.`\
 https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
+
+**Why Did We Evolve to Dream? Scientists Want to Know.**\
+`You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.`\
+https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
 
 **Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
 `A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.`\
