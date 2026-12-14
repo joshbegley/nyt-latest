@@ -1,3 +1,7 @@
+**Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe**\
+`As China bites into European industry, Brussels is racing to keep the continent in business.`\
+https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
+
 **Fries, Coffins, Cars: A Second ‘China Shock’ Rocks Europe**\
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
