@@ -1,3 +1,7 @@
+**From the Front Page: Roald Amundsen Reaches the South Pole on Dec. 14, 1911**\
+`The Norwegian explorer and four companions became the first people to stand at the world’s southernmost point.`\
+https://www.nytimes.com/2026/12/14/learning/from-the-front-page-roald-amundsen-reaches-the-south-pole-on-dec-14-1911.html
+
 **Map: 5.4-Magnitude Earthquake Shakes China**\
 `View the location of the quake’s epicenter and shake area.`\
 https://www.nytimes.com/interactive/2026/12/13/world/asia/quake-tracker-china-gansu.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/briefing/what-theologians-see-in-nasas-new-ph
 **A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
 `A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
 https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
-
-**We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
-`A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
-https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
 
