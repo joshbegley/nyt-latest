@@ -1,3 +1,7 @@
+**NYT Spelling Bee Answers for December 14, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/14/crosswords/spelling-bee-forum.html
+
 **Earthquake Kills Dozens in Northwest China**\
 `Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.`\
 https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/crosswords/strands-sidekick-1016.html
 **Today’s Wordle Hints for December 14, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Dec. 14, 2026.`\
 https://www.nytimes.com/2026/12/13/crosswords/wordle-review-2004.html
-
-**After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers**\
-`A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or rely on volunteer guards.`\
-https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html
 

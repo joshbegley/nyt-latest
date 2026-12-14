@@ -1,3 +1,7 @@
+**NYT Spelling Bee Answers for December 14, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/14/crosswords/spelling-bee-forum.html
+
 **Earthquake Kills Dozens in Northwest China**\
 `Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.`\
 https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
