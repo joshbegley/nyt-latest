@@ -1,3 +1,139 @@
+**When Progressives Cover Their Ears**\
+`We started a center to examine America. Students and faculty members called for a boycott.`\
+https://www.nytimes.com/2026/12/14/opinion/progressives-boycott-students.html
+
+**Reimagining a Home to Reflect the Way a Family Lives Now**\
+`After their son moved to college, a high-powered couple in Los Altos, Calif., sought to create a more cohesive design that would enable them to slow down.`\
+https://www.nytimes.com/2026/12/14/realestate/los-altos-california-home-renovation.html
+
+**From Brain Scans to Art in the MoMA Garden**\
+`Pierre Huyghe’s mesmerizing pictures of our consciousness trouble the boundary between the human and the artificial.`\
+https://www.nytimes.com/2026/12/14/arts/design/from-brain-scans-to-art-in-the-moma-garden.html
+
+**Horror Films Love a Possessed Woman. Yes, It’s an Allegory.**\
+`These demon-bearers are telling us something about our politics.`\
+https://www.nytimes.com/2026/12/14/magazine/horror-possession-young-women.html
+
+**As G-20 Takes Place in Doral, Residents Fear Increased ICE Presence**\
+`Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.`\
+https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html
+
+**‘A Lightning Rod for So Much of Our Political Angst’: 3 Legal Experts on the Supreme Court**\
+`Three views on the importance, or not, of court reform.`\
+https://www.nytimes.com/2026/12/14/opinion/supreme-court-reform.html
+
+**Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca’**\
+`Warner Bros. unwittingly helped a cookbook author, a software consultant and a retired golf pro reclaim the rights to the play that became the classic film.`\
+https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html
+
+**A Bathroom Break for Cabbies and For-Hire Drivers**\
+`The city has made parking spaces that were once reserved for trucks available to the drivers, who had struggled to park to use a restroom or have a meal.`\
+https://www.nytimes.com/2026/12/14/nyregion/a-bathroom-break-for-cabbies-and-for-hire-drivers.html
+
+**South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric**\
+`In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.`\
+https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html
+
+**The New York Times Travel Desk’s Favorite Trips of 2026**\
+`From South Korea to Kansas, our reporters and editors reflect on the best places they visited this year.`\
+https://www.nytimes.com/2026/12/14/travel/the-new-york-times-travel-desks-favorite-trips-of-2026.html
+
+**With A.I. Career Anxiety, Gen Z Has ‘FOBO’**\
+`In the A.I. era, the “fear of missing out” among young people has given way to the “fear of becoming obsolete.”`\
+https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html
+
+**Sam Rockwell Leads a Sublime ‘View From the Bridge’**\
+`In this glimmering production of Arthur Miller’s midcentury immigration tragedy, a cocksure patriarch’s desires shatter his family.`\
+https://www.nytimes.com/2026/12/14/theater/view-from-the-bridge-review-sam-rockwell.html
+
+**Word of the Day: expound**\
+`This word has appeared in 61 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/14/learning/word-of-the-day-expound.html
+
+**What Do I Do With My Old Suits in My New Life?**\
+`A reader is leaving her office behind and wants help with a wardrobe transition.`\
+https://www.nytimes.com/2026/12/14/style/workwear-work-life-balance.html
+
+**The Vast Shadow Stock Market That Most People Can’t Partake In**\
+`Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.`\
+https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html
+
+**‘Mother Mary,’ ‘Tuner’ and More of the Best Streaming Gems of the Year**\
+`This year, Charli XCX went searching for herself in Warsaw, Marc Jacobs told stories to Sofia Coppola and Callum Turner sailed back in time.`\
+https://www.nytimes.com/2026/12/14/movies/best-streaming-movies-mother-mary-tuner.html
+
+**Born Into Yemen’s War**\
+`Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone months without pay.`\
+https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html
+
+**Everything You Need to Know Before Seeing ‘Avengers: Doomsday’**\
+`Robert Downey Jr. isn’t Iron Man, the timelines are fractured and other points to remember before the new film hits theaters on Friday.`\
+https://www.nytimes.com/2026/12/14/movies/avengers-doomsday-marvel-doctor-doom-mutiverse.html
+
+**What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.**\
+`A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.`\
+https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html
+
+**Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa**\
+`Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.`\
+https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html
+
+**Best Songs of 2026**\
+`Our critics picked their top 10 tracks of the year.`\
+https://www.nytimes.com/2026/12/14/arts/music/best-pop-songs.html
+
+**Man Who Saved a Bird From Extinction Has Died**\
+`David Wingate spent decades restoring a barren island as part of his efforts to rescue the Bermuda petrel, a seabird known as the cahow. He was 91.`\
+https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html
+
+**Embroidery Is a Couture Skill at Ateliers Vermont**\
+`Ateliers Vermont, now owned by Dior, has embraced scores of special techniques since its founding in 1956.`\
+https://www.nytimes.com/2026/12/14/fashion/craftsmanship-embroidery-ateliers-vermont-dior-paris.html
+
+**They Went Looking for a Rental With the Shortest Possible Commute**\
+`Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.`\
+https://www.nytimes.com/2026/12/14/realestate/renting-is-worth-it-when-you-have-a-60-second-commute.html
+
+**Our Favorite Children’s Rooms**\
+`Playful yet elevated spaces that will bring out the kid in anyone.`\
+https://www.nytimes.com/2026/12/14/t-magazine/best-interior-design-children-room-bedroom.html
+
+**2026 in Books: Our Critics Look Back at a Year of Reading**\
+`The Book Review’s daily critics — Jennifer Szalai, Dwight Garner and Alexandra Jacobs — reflect on the books that stuck with them in 2026.`\
+https://www.nytimes.com/2026/12/14/books/review/book-critics-2026.html
+
+**A Rush Weaving Company That Revels in Unusual Jobs**\
+`Felicity Irons’s business, Rush Matters, primarily makes floor matting, but coffins, armor and even laptop cases are not beyond its reach.`\
+https://www.nytimes.com/2026/12/14/fashion/craftsmanship-rush-weaving-felicity-irons-england.html
+
+**Sustainable Denim Takes Skill**\
+`Companies that make, age and upcycle the prized fabric talk about how it all happens.`\
+https://www.nytimes.com/2026/12/14/fashion/craftsmanship-sustainable-denim-japan.html
+
+**At Pace University’s Commercial Dance Program, Students Dream of Broadway and the Rockettes**\
+`Most college dance programs have focused on concert forms like modern and ballet, but at Pace the emphasis is on commercial dance. The program has new quarters and new influence.`\
+https://www.nytimes.com/2026/12/14/arts/dance/pace-university-commercial-dance-rockettes-broadway.html
+
+**10 Story Collections to Help You Hit Your Reading Goal**\
+`Short stories offer a satisfying achievable path when a long book feels too daunting or out of reach.`\
+https://www.nytimes.com/2026/12/14/books/short-story-collections.html
+
+**A Silversmith Who Puts the Emphasis on the Everyday**\
+`Brett Payne is “interested in making things that people actually use in their daily lives.”`\
+https://www.nytimes.com/2026/12/14/fashion/craftsmanship-silversmith-brett-payne-sheffield-england.html
+
+**Want to Get Stronger in 2027? Sign Up for Well’s January Challenge.**\
+`Just a few short strength workouts a week can have big health benefits.`\
+https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html
+
+**‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend**\
+`The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.`\
+https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html
+
+**How Healthy Are Brussels Sprouts?**\
+`Nutrition experts weigh in on this perennially polarizing vegetable.`\
+https://www.nytimes.com/2026/12/14/well/eat/brussels-sprouts-health-benefits-recipes.html
+
 **China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade**\
 `Xi Jinping played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.`\
 https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html
@@ -10,8 +146,8 @@ https://www.nytimes.com/video/world/europe/100000011343152/serbia-factory-explos
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/14/crosswords/spelling-bee-forum.html
 
-**Earthquake in Northwest China Kills at Least 61**\
-`Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.`\
+**Earthquake in Northwest China Kills at Least 62**\
+`Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.`\
 https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
 
 **‘Unaccustomed Earth,’ and 9 More Shows to Watch on TV This Week**\
@@ -61,140 +197,4 @@ https://www.nytimes.com/2026/12/13/nyregion/path-nj-transit-delays.html
 **Inside a Free Dental Clinic Helping Americans Struggling to Afford Care**\
 `Even those with insurance are turning to free clinics for fillings, extractions and other treatments that would otherwise be out of reach`\
 https://www.nytimes.com/interactive/2026/12/13/well/dental-health-care-costs.html
-
-**NYT Crossword Answers: Monday, Dec. 14, 2026**\
-`Mike Graczyk opens our solving week.`\
-https://www.nytimes.com/2026/12/13/crosswords/daily-puzzle-2026-12-14.html
-
-**When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot**\
-`A two-part episode of “The Six Million Dollar Man” in 1976 had Majors’s character battling Sasquatch. To the show’s fans, it was nirvana.`\
-https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html
-
-**Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi**\
-`Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.`\
-https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html
-
-**White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims**\
-`Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.`\
-https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html
-
-**Video Shows Apocalyptic Destruction After Explosion in Serbia**\
-`A blast at an explosives factory in Baric, Serbia, on Saturday killed at least 14 people and injured more than 1,700. Aerial footage shows the aftermath of the explosion, which destroyed a large part of the town.`\
-https://www.nytimes.com/video/world/europe/100000011342634/serbia-explosion-destruction-baric.html
-
-**Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress**\
-`Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.`\
-https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html
-
-**Philadelphia to Host 2028 Democratic National Convention**\
-`The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.`\
-https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html
-
-**A Chance for a U.S.-Israel Reset**\
-`Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.`\
-https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html
-
-**Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up**\
-`Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.`\
-https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html
-
-**31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns**\
-`Capital Brands is recalling Nutribullet 600 and 900 series blenders after more than 300 reports of consumers being injured, officials said on Thursday.`\
-https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html
-
-**Lee Majors, Lead of ‘The Six Million Dollar Man,’ Dies at 87**\
-`Lee Majors, the television and film actor who starred as Col. Steve Austin in “The Six Million Dollar Man,” died on Saturday at 87.`\
-https://www.nytimes.com/video/obituaries/100000011342524/lee-majors-actor-obituary-tv-film.html
-
-**‘Bigfoot Ripped My Dog in Half I Saw It’: Plays Our Critics Are Talking About**\
-`This holiday season, our critics saw productions like “Bigfoot,” “Tell Me I’m Good,” and a demented double bill of one-act plays by Christopher Durang.`\
-https://www.nytimes.com/2026/12/13/theater/bigfoot-plays-our-critics-are-talking-about.html
-
-**An ‘Up’-Inspired House Flew Across the Sky With Hundreds of Balloons**\
-`A YouTube personality used more than 600 helium balloons to fly a house across the sky in Southern California on Friday. The stunt was inspired by the Pixar film “Up.”`\
-https://www.nytimes.com/video/us/100000011342526/up-house-balloons-michelle-khare.html
-
-**N.Y. Archbishop Will Become a Top Adviser to Pope Leo as a Cardinal**\
-`Pope Leo XIV appointed Archbishop Ronald A. Hicks as a cardinal on Sunday, a promotion shared by eight of New York’s last 10 leaders.`\
-https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html
-
-**Trump and China at Odds Over Nuclear Arms Control Ahead of G20**\
-`As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
-https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html
-
-**A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges**\
-`Nithya Raman’s inauguration on Sunday ushered in a new generation of leadership for the country’s second-largest city.`\
-https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html
-
-**The Dish I’m Making for Christmas Eve This Year**\
-`These oven-braised short ribs from Genevieve Ko are tender and tangy.`\
-https://www.nytimes.com/2026/12/13/dining/the-dish-im-making-for-christmas-eve-this-year.html
-
-**Florida Faces High Flooding Risk as Powerful Storm Moves In**\
-`Rainfall rates of up to two inches an hour are forecast after the state recorded an exceptionally wet November. Some intense bands of rain could linger for several hours on Monday.`\
-https://www.nytimes.com/2026/12/13/weather/east-coast-storm-florida-flood-risk.html
-
-**Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87**\
-`He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”`\
-https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html
-
-**Serbian Factory Blasts Fit a Pattern of Mayhem**\
-`But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.`\
-https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html
-
-**An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search**\
-`The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.`\
-https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html
-
-**A Holiday Party on ‘S.N.L.,’ With Rubio, Vance, Hegseth and More**\
-`Top Republicans were roasted on a “Saturday Night Live” episode hosted by Robert De Niro that also featured a surprise cameo from Mick Jagger.`\
-https://www.nytimes.com/2026/12/13/arts/television/snl-robert-de-niro-mick-jagger.html
-
-**Ali Slagle’s Shawarma-Spiced Turkey Chili**\
-`And four more fast weeknight dinners to warm and delight.`\
-https://www.nytimes.com/2026/12/13/dining/ali-slagles-shawarma-spiced-turkey-chili.html
-
-**Maternity Clothes Have Reached New Levels of Cursed**\
-`Pregnant women are on our own, and no one is coming to save us. At least when it comes to how to dress.`\
-https://www.nytimes.com/2026/12/13/opinion/maternity-clothes-pregnancy-fashion.html
-
-**Raising Boys to Become Good Men**\
-`Readers respond to “Want Better Men? Start With Your Sons,” an Opinion guest essay by Hope Reeves. Also: Lessons from past financial crises.`\
-https://www.nytimes.com/2026/12/13/opinion/boys-men.html
-
-**Art in Unexpected Places**\
-`For one afternoon, Rosalía made our newsroom her place of work.`\
-https://www.nytimes.com/2026/12/13/briefing/rosalia.html
-
-**Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal**\
-`Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.`\
-https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html
-
-**Eisenkot Gets to Work in Israel Even as Protests Erupt**\
-`The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.`\
-https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html
-
-**I’m Sick of Antihero Worship**\
-`Evil is seductive but it is still evil. Good people are flawed but they are still good.`\
-https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html
-
-**Why the Anglosphere Can’t Quit America**\
-`The United States is still powerful enough to attract anxious imitators.`\
-https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html
-
-**A Job Training Program That Helps Self-Starters**\
-`High-quality job training programs can transform lives. To support them, we encourage you to consider donating to UJA through The New York Times Communities Fund.`\
-https://www.nytimes.com/2026/12/13/opinion/communities-fund-uja.html
-
-**Welcome to Your New Full Time Job: Returner of Online Shipping Orders**\
-`I am a chronic returner of online purchases, and it’s not my fault.`\
-https://www.nytimes.com/2026/12/13/opinion/online-shopping-returns.html
-
-**2026 Was the Year of …**\
-`When we look back on the year that was, what will we remember the most?`\
-https://www.nytimes.com/2026/12/13/podcasts/the-daily/2026-was-the-year-of.html
-
-**NYT Connections Answers for December 14, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 14, 2026.`\
-https://www.nytimes.com/2026/12/13/crosswords/connections-companion-1282.html
 
