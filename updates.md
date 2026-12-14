@@ -1,3 +1,7 @@
+**Earthquake in Northwest China Kills at Least 61**\
+`Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.`\
+https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
+
 **Residents React to Deadly Blasts at Serbian Explosives Factory**\
 `Residents recalled how blasts tore through an explosives factory in Baric, Serbia. More than a dozen people were dead and more than 1,700 were injured, according to officials.`\
 https://www.nytimes.com/video/world/europe/100000011343152/serbia-factory-explosion-baric.html
