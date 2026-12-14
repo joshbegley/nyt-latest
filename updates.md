@@ -1,3 +1,7 @@
+**Residents React to Deadly Blasts at Serbian Explosives Factory**\
+`Residents recalled how blasts tore through an explosives factory in Baric, Serbia, leaving more than a dozen dead and more than 1,700 injured.`\
+https://www.nytimes.com/video/world/europe/100000011343152/serbia-factory-explosion-baric.html
+
 **NYT Spelling Bee Answers for December 14, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/14/crosswords/spelling-bee-forum.html

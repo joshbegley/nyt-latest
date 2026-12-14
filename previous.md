@@ -1,3 +1,7 @@
+**Residents React to Deadly Blasts at Serbian Explosives Factory**\
+`Residents recalled how blasts tore through an explosives factory in Baric, Serbia, leaving more than a dozen dead and more than 1,700 injured.`\
+https://www.nytimes.com/video/world/europe/100000011343152/serbia-factory-explosion-baric.html
+
 **NYT Spelling Bee Answers for December 14, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/14/crosswords/spelling-bee-forum.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/crosswords/connections-companion-1282.html
 **NYT Strands Hints for December 14, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Dec. 14, 2026.`\
 https://www.nytimes.com/2026/12/13/crosswords/strands-sidekick-1016.html
-
-**Today’s Wordle Hints for December 14, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 14, 2026.`\
-https://www.nytimes.com/2026/12/13/crosswords/wordle-review-2004.html
 
