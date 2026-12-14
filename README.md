@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html
 `The report is intended to guide the development of A.I. safety regulations for children.`\
 https://www.nytimes.com/2026/12/13/technology/un-ai-children.html
 
-**Shooting at Indiana Mall Prompts Evacuation and Large Police Response**\
+**One Victim in Shooting at Indiana Mall, Official Says**\
 `The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening, a city spokeswoman said. The shooting prompted a large police response and the evacuation of the mall.`\
 https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html
 
