@@ -1,3 +1,7 @@
+**The Art World Needs to Loosen Up**\
+`It’s all just too imperious. Let the new money in, let people get lucky and flip, celebrate the crypto guy who paid $6.2 million for that conceptual-art banana.`\
+https://www.nytimes.com/2026/12/14/opinion/art-sales-dealers-galleries.html
+
 **Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit**\
 `President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.`\
 https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html

@@ -1,3 +1,7 @@
+**The Art World Needs to Loosen Up**\
+`It’s all just too imperious. Let the new money in, let people get lucky and flip, celebrate the crypto guy who paid $6.2 million for that conceptual-art banana.`\
+https://www.nytimes.com/2026/12/14/opinion/art-sales-dealers-galleries.html
+
 **A Peek Inside a Secretive Semiconductor Factory in Taiwan**\
 `On the “Hard Fork” podcast, Gideon Lewis-Kraus, a reporter for The New Yorker, described his experience touring the secret TSMC facility in Taiwan.`\
 https://www.nytimes.com/video/podcasts/100000011343860/a-peek-inside-a-secretive-semiconductor-factory-in-taiwan.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/crosswords/2026-crossword-puzzle-debuts.html
 **What Time and Place Would You Recreate if You Could?**\
 `The New York Times recently profiled Tashawn Davis, 29, for whom it’s always 1978. Do you share Gen Z’s nostalgia for the past?`\
 https://www.nytimes.com/2026/12/14/learning/what-time-and-place-would-you-recreate-if-you-could.html
-
-**Need a New Party Game? Writers May Give You Some Ideas.**\
-`As the holidays (and bored loved ones) arrive, take inspiration from pastimes invented, altered and adored by authors throughout history.`\
-https://www.nytimes.com/2026/12/14/books/review/games-literature.html
 
