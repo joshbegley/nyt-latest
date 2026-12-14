@@ -1,5 +1,9 @@
+**How Investment in A.I. Is Driving Up Costs**\
+`As tech companies invest in artificial intelligence, the costs of electronics are rising in unexpected sectors, like construction. Our chief economics correspondent Ben Casselman explains how the technology that our economy is most reliant on is also a big driver of inflation.`\
+https://www.nytimes.com/video/business/100000011337561/how-investment-in-ai-is-driving-up-costs.html
+
 **G20 Live Updates: Trump Hosts World Leaders in Florida for Economic Summit**\
-`President Trump is hosting the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
+`President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
 https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
 
 **Trump’s Oil Man**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-nata
 **Best Songs of 2026**\
 `Our critics picked their top 10 tracks of the year.`\
 https://www.nytimes.com/2026/12/14/arts/music/best-pop-songs.html
-
-**Man Who Saved a Bird From Extinction Has Died**\
-`David Wingate spent decades restoring a barren island as part of his efforts to rescue the Bermuda petrel, a seabird known as the cahow. He was 91.`\
-https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html
 

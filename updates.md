@@ -1,3 +1,11 @@
+**How Investment in A.I. Is Driving Up Costs**\
+`As tech companies invest in artificial intelligence, the costs of electronics are rising in unexpected sectors, like construction. Our chief economics correspondent Ben Casselman explains how the technology that our economy is most reliant on is also a big driver of inflation.`\
+https://www.nytimes.com/video/business/100000011337561/how-investment-in-ai-is-driving-up-costs.html
+
+**G20 Live Updates: Trump Hosts World Leaders in Florida for Economic Summit**\
+`President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
+https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
+
 **G20 Live Updates: Trump Hosts World Leaders in Florida for Economic Summit**\
 `President Trump is hosting the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
 https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
