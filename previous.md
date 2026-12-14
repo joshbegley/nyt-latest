@@ -62,7 +62,7 @@ https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-ir
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
 
-**Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House**\
+**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
 `A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
 https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
 
@@ -90,13 +90,13 @@ https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
 `After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
 https://www.nytimes.com/interactive/2026/12/14/nyregion/nyc-budgeting-affordability-davis.html
 
-**Do Food Lovers Still Need M.F.K. Fisher?**\
-`As her seminal books on eating and appetite have been reissued to worshipful praise, Pete Wells takes a closer look at her blind spots.`\
-https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
-
 **Why Did We Evolve to Dream? Scientists Want to Know.**\
 `You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.`\
 https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
+
+**Do Food Lovers Still Need M.F.K. Fisher?**\
+`As five of her seminal books on eating are reissued, Pete Wells takes a closer look at her cult and her blind spots.`\
+https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
 
 **Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
 `A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.`\

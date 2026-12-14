@@ -1,3 +1,11 @@
+**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
+`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
+https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
+
+**Do Food Lovers Still Need M.F.K. Fisher?**\
+`As five of her seminal books on eating are reissued, Pete Wells takes a closer look at her cult and her blind spots.`\
+https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
+
 **Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close**\
 `The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.`\
 https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html

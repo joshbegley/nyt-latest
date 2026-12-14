@@ -95,7 +95,7 @@ https://www.nytimes.com/interactive/2026/12/14/nyregion/nyc-budgeting-affordabil
 https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
 
 **Do Food Lovers Still Need M.F.K. Fisher?**\
-`As five of her seminal books on eating are reissued, Pete Wells takes a closer look at her cult and her blind spots.`\
+`As five of her seminal books on eating and appetite are reissued, Pete Wells takes a closer look at her cult and her blind spots.`\
 https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
 
 **Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
@@ -114,13 +114,13 @@ https://www.nytimes.com/2026/12/14/crosswords/2026-crossword-puzzle-debuts.html
 `The New York Times recently profiled Tashawn Davis, 29, for whom it’s always 1978. Do you share Gen Z’s nostalgia for the past?`\
 https://www.nytimes.com/2026/12/14/learning/what-time-and-place-would-you-recreate-if-you-could.html
 
-**A.O.C. Isn’t Running for President. Which Progressive Should Instead?**\
-`The best way to build a successful pro-worker presidential campaign.`\
-https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html
-
 **Need a New Party Game? Writers May Give You Some Ideas.**\
 `As the holidays (and bored loved ones) arrive, take inspiration from pastimes invented, altered and adored by authors throughout history.`\
 https://www.nytimes.com/2026/12/14/books/review/games-literature.html
+
+**A.O.C. Isn’t Running for President. Which Progressive Should Instead?**\
+`The best way to build a successful pro-worker presidential campaign.`\
+https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html
 
 **When Progressives Cover Their Ears**\
 `We started a center to examine America. Students and faculty members called for a boycott.`\
