@@ -1,3 +1,7 @@
+**Judge Deals Blow to Justice Dept. Effort to Indict Comey Over Classified Leaks**\
+`The move was the latest obstacle the department has faced in its relentless efforts to pursue James B. Comey, one of President Trump’s most reviled political opponents.`\
+https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
+
 **Jose E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died**\
 `The longest-serving Hispanic and Puerto Rican member of the House, he fought for federal funds to help revive his district. He died at 83.`\
 https://www.nytimes.com/2026/12/14/nyregion/jose-e-serrano-dead.html
