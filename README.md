@@ -1,3 +1,7 @@
+**On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education**\
+`The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.`\
+https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html
+
 **New Driver’s License Photo Rules Set for People Wearing Head Coverings**\
 `The changes stem from an Orthodox Jewish woman’s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.MV. office.`\
 https://www.nytimes.com/2026/12/14/nyregion/drivers-license-photos-headcoverings-protocol.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defens
 **After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child**\
 `A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.`\
 https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
-
-**Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms**\
-`The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
-https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
 
