@@ -1,3 +1,7 @@
+**Questions Swirl After Off-Duty Border Agent Fatally Shoots Woman**\
+`The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.`\
+https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
+
 **Dozens of Workers Missing in India After Mine Explosion**\
 `A government-owned mine collapsed in India on Sunday, killing at least one person and leaving more than 50 trapped, officials said. Rescuers continued to search for workers on Monday.`\
 https://www.nytimes.com/video/world/asia/100000011343774/missing-workers-mine-india-explosion.html

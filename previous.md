@@ -1,3 +1,7 @@
+**Questions Swirl After Off-Duty Border Agent Fatally Shoots Woman**\
+`The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.`\
+https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
+
 **Dozens of Workers Missing in India After Mine Explosion**\
 `A government-owned mine collapsed in India on Sunday, killing at least one person and leaving more than 50 trapped, officials said. Rescuers continued to search for workers on Monday.`\
 https://www.nytimes.com/video/world/asia/100000011343774/missing-workers-mine-india-explosion.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
 **What to Know About the G20 Meeting of World Leaders**\
 `The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
 https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
-
-**California Supreme Court Weighs Newsom Death Row Commutations**\
-`Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
-https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
 
