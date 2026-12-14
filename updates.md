@@ -1,3 +1,7 @@
+**Trump Administration Didn’t Invite Ukraine’s Leader to G20 Summit**\
+`President Vladimir V. Putin of Russia is expected to take part by video link, but Ukraine’s president, Volodymyr Zelensky, who took part in the 2022 summit, was not invited.`\
+https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html
+
 **Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
 `Emilie Kuening was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
 https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
