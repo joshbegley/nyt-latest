@@ -1,3 +1,7 @@
+**Dozens of Miners Missing After Deadly Blast in India**\
+`Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.`\
+https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
+
 **What to Expect From Trump and Xi’s Next Meeting**\
 `President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.`\
 https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html
@@ -34,7 +38,7 @@ https://www.nytimes.com/2026/12/14/arts/music/deen-castronovo-dead.html
 `Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.`\
 https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html
 
-**Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks**\
+**Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before**\
 `Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.`\
 https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html
 **‘Mother Mary,’ ‘Tuner’ and More of the Best Streaming Gems of the Year**\
 `This year, Charli XCX went searching for herself in Warsaw, Marc Jacobs told stories to Sofia Coppola and Callum Turner sailed back in time.`\
 https://www.nytimes.com/2026/12/14/movies/best-streaming-movies-mother-mary-tuner.html
-
-**Born Into Yemen’s War**\
-`Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone months without pay.`\
-https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html
 
