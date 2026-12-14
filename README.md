@@ -92,7 +92,7 @@ https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
 
 **Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
 `A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.`\
-https://www.nytimes.com/2026/12/14/us/miami-knows-traffic-jams-the-g20-might-be-the-ultimate-test.html
+https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html
 
 **With Schmaltz and Slapstick, a Panto Gets a Kosher Twist**\
 `In Britain, Christmas means pantomime: a rowdy, corny, call-and-response theatrical tradition. A London Jewish community center has made the spectacle its own.`\

@@ -1,3 +1,7 @@
+**With Schmaltz and Slapstick, a Panto Gets a Kosher Twist**\
+`In Britain, Christmas means pantomime: a rowdy, corny, call-and-response theatrical tradition. A London Jewish community center has made the spectacle its own.`\
+https://www.nytimes.com/2026/12/14/theater/uk-pantomime-jewish.html
+
 **How Investment in A.I. Is Driving Up Costs**\
 `As tech companies invest in artificial intelligence, the costs of electronics are rising in unexpected sectors, like construction. Our chief economics correspondent Ben Casselman explains how the technology that our economy is most reliant on is also a big driver of inflation.`\
 https://www.nytimes.com/video/business/100000011337561/how-investment-in-ai-is-driving-up-costs.html

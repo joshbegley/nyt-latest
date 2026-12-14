@@ -96,7 +96,7 @@ https://www.nytimes.com/2026/12/14/us/miami-knows-traffic-jams-the-g20-might-be-
 
 **With Schmaltz and Slapstick, a Panto Gets a Kosher Twist**\
 `In Britain, Christmas means pantomime: a rowdy, corny, call-and-response theatrical tradition. A London Jewish community center has made the spectacle its own.`\
-https://www.nytimes.com/2026/12/14/theater/with-schmaltz-and-slapstick-a-british-holiday-tradition-gets-a-kosher-twist.html
+https://www.nytimes.com/2026/12/14/theater/uk-pantomime-jewish.html
 
 **Every Constructor Who Debuted a Crossword Puzzle in 2026**\
 `These 57 constructors broke rules, twisted wordplay into puns and created gasp-worthy solving moments.`\
