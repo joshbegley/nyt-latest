@@ -1,3 +1,7 @@
+**As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry**\
+`Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions.`\
+https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html
+
 **The Internet Is Losing Its Mind Over This Bucket**\
 `It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.`\
 https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html
