@@ -1,4 +1,8 @@
-**Town’s Police All Resign After Officer Uses Stun Gun on Woman, 70**\
+**A G20 Snub? Trump Leaves South Africa Off the Invite List**\
+`President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.`\
+https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html
+
+**Oklahoma Town’s Police Resign After Video of 70-Year-Old Woman’s Traffic Stop Goes Viral**\
 `The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
 https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html
 **Sam Rockwell Leads a Sublime ‘View From the Bridge’**\
 `In this glimmering production of Arthur Miller’s midcentury immigration tragedy, a cocksure patriarch’s desires shatter his family.`\
 https://www.nytimes.com/2026/12/14/theater/view-from-the-bridge-review-sam-rockwell.html
-
-**Word of the Day: expound**\
-`This word has appeared in 61 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/14/learning/word-of-the-day-expound.html
 

@@ -1,3 +1,7 @@
+**Town’s Police All Resign After Officer Uses Stun Gun on Woman, 70**\
+`The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
+https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
+
 **The Deepening Challenges Facing A.I. Data Center Companies**\
 `Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.`\
 https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html
