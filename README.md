@@ -178,7 +178,7 @@ https://www.nytimes.com/2026/12/14/learning/word-of-the-day-expound.html
 `A reader is leaving her office behind and wants help with a wardrobe transition.`\
 https://www.nytimes.com/2026/12/14/style/workwear-work-life-balance.html
 
-**The Vast Shadow Stock Market That Most People Can’t Partake In**\
+**Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.**\
 `Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.`\
 https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html
 
