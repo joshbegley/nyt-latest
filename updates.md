@@ -1,3 +1,15 @@
+**G.M. and Ford Race to Try to Catch Up to China on Batteries**\
+`The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.`\
+https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html
+
+**World Leaders Head to Florida for G20 Hosted by Trump**\
+`The world’s major leaders traveled to South Florida for the annual Group of 20 meeting, which President Trump is hosting.`\
+https://www.nytimes.com/video/us/100000011343382/g20-summit-trump-xi-putin-florida.html
+
+**Entire Police Force in Oklahoma Resigns After 70-Year-Old Woman Is Tasered**\
+`The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
+https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
+
 **After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child**\
 `A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.`\
 https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
