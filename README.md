@@ -1,3 +1,7 @@
+**How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran**\
+`The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.`\
+https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html
+
 **Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe**\
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html
 **‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend**\
 `The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.`\
 https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html
-
-**How Healthy Are Brussels Sprouts?**\
-`Nutrition experts weigh in on this perennially polarizing vegetable.`\
-https://www.nytimes.com/2026/12/14/well/eat/brussels-sprouts-health-benefits-recipes.html
 
