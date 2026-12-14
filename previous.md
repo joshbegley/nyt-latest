@@ -1,3 +1,7 @@
+**China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade**\
+`Xi Jinping played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.`\
+https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html
+
 **Residents React to Deadly Blasts at Serbian Explosives Factory**\
 `Residents recalled how blasts tore through an explosives factory in Baric, Serbia, leaving more than a dozen dead and more than 1,700 injured.`\
 https://www.nytimes.com/video/world/europe/100000011343152/serbia-factory-explosion-baric.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/podcasts/the-daily/2026-was-the-year-of.html
 **NYT Connections Answers for December 14, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Dec. 14, 2026.`\
 https://www.nytimes.com/2026/12/13/crosswords/connections-companion-1282.html
-
-**NYT Strands Hints for December 14, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 14, 2026.`\
-https://www.nytimes.com/2026/12/13/crosswords/strands-sidekick-1016.html
 
