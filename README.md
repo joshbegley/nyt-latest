@@ -1,4 +1,8 @@
-**Judge Deals Blow to Justice Dept. Effort to Indict Comey Over Classified Leaks**\
+**The Psychiatrist Who Bolstered John Hinckley’s Insanity Defense Has Died**\
+`William T. Carpenter took the witness stand to describe his diagnosis of the man who tried to assassinate President Ronald Reagan. He was 90.`\
+https://www.nytimes.com/2026/12/14/obituaries/william-carpenter-dead.html
+
+**Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks**\
 `The move was the latest obstacle the department has faced in its relentless efforts to pursue James B. Comey, one of President Trump’s most reviled political opponents.`\
 https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.ht
 **The Deepening Challenges Facing A.I. Data Center Companies**\
 `Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.`\
 https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html
-
-**Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses**\
-`Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career.`\
-https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html
 
