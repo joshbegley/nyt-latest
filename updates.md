@@ -1,3 +1,7 @@
+**Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks**\
+`By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.`\
+https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
+
 **Golden Trump Statue Greets G20 Dignitaries**\
 `The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.`\
 https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html
