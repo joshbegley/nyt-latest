@@ -1,3 +1,15 @@
+**G20 Live Updates: Trump Hosts World Leaders in Florida for Economic Summit**\
+`President Trump is hosting the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
+https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
+
+**Trump’s Oil Man**\
+`We look at the businessman on track to become a top Venezuelan oil producer.`\
+https://www.nytimes.com/2026/12/14/briefing/alejandro-betancourt-venezuela-oil.html
+
+**Deen Castronovo, Longtime Drummer for Journey, Dies at 62**\
+`His death came days after he announced he was leaving the rock band permanently, following a leave from its U.S. tour for health reasons.`\
+https://www.nytimes.com/2026/12/14/arts/music/deen-castronovo-dead.html
+
 **Deen Castronovo, Longtime Drummer for the Journey, Dies at 62**\
 `His death came days after he announced he was leaving the rock band permanently, following a leave from its U.S. tour for health reasons.`\
 https://www.nytimes.com/2026/12/14/arts/music/deen-castronovo-dead.html
