@@ -1,3 +1,7 @@
+**UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20**\
+`Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.`\
+https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html
+
 **Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks**\
 `Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.`\
 https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
