@@ -1,3 +1,11 @@
+**Dozens of Workers Missing in India After Mine Explosion**\
+`A government-owned mine collapsed in India on Sunday, killing at least one person and leaving more than 50 trapped, officials said. Rescuers continued to search for workers on Monday.`\
+https://www.nytimes.com/video/world/asia/100000011343774/missing-workers-mine-india-explosion.html
+
+**Right and Wrong in the Ukraine War**\
+`Readers respond to a news article about President Vladimir Putin’s newest war threats. Also: Regulating gas station drugs; water woes in Texas; a Canadian complaint for the U.S.`\
+https://www.nytimes.com/2026/12/14/opinion/right-and-wrong-in-the-ukraine-war.html
+
 **Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?**\
 `Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.`\
 https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
 **California Supreme Court Weighs Newsom Death Row Commutations**\
 `Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
 https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
-
-**Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
-`The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
-https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
-
-**I Enrolled an A.I. Agent in College. It Just Graduated.**\
-`Education is hurtling toward an existential crisis.`\
-https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
 
