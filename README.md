@@ -1,3 +1,15 @@
+**Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn**\
+`A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.`\
+https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html
+
+**U.N. Outlines A.I.’s Potential for Child Harm in New Report**\
+`The report is intended to guide the development of A.I. safety regulations for children.`\
+https://www.nytimes.com/2026/12/13/technology/un-ai-children.html
+
+**Shooting at Indiana Mall Prompts Evacuation and Large Police Response**\
+`The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening, a city spokeswoman said. The shooting prompted a large police response and the evacuation of the mall.`\
+https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html
+
 **PATH Shut Down. NJ Transit Slowed. And It Was SantaCon Weekend.**\
 `Travelers between New Jersey and New York encountered delays and service suspensions over the weekend, and the PATH system shut down entirely on Saturday evening.`\
 https://www.nytimes.com/2026/12/13/nyregion/path-nj-transit-delays.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html
 **Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’**\
 `Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.`\
 https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html
-
-**Red and Green? This Year, It’s Pink Christmas.**\
-`From craft stores to the Plaza to TikTok feeds, an all-pink holiday décor aesthetic is taking hold.`\
-https://www.nytimes.com/2026/12/13/style/pink-christmas-pinkmas-tiktok-michaels-at-home.html
-
-**The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too**\
-`Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben & Jerry’s.`\
-https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html
-
-**Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays**\
-`Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.`\
-https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html
 

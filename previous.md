@@ -67,7 +67,7 @@ https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html
 https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html
 
 **A New Mayor and New Promises for L.A., With the Same Thorny Challenges**\
-`Nithya Raman will be sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.`\
+`Nithya Raman was sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.`\
 https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html
 
 **The Dish I’m Making for Christmas Eve This Year**\
@@ -162,13 +162,13 @@ https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
 `The Roman Space Telescope just sent back its first images. We asked a rabbi, a pastor and an astrophysicist to look at the stars.`\
 https://www.nytimes.com/2026/12/13/briefing/what-theologians-see-in-nasas-new-photos-of-the-universe.html
 
-**We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
-`A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
-https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
-
 **A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
 `A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
 https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
+
+**We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
+`A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
+https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
 
 **TMZ Is Humanizing Congress, One iPhone Interview at a Time**\
 `The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.`\

@@ -1,3 +1,7 @@
+**A New Mayor and New Promises for L.A., With the Same Thorny Challenges**\
+`Nithya Raman was sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.`\
+https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html
+
 **PATH Shut Down. NJ Transit Slowed. And It Was SantaCon Weekend.**\
 `Travelers between New Jersey and New York encountered delays and service suspensions over the weekend, and the PATH system shut down entirely on Saturday evening.`\
 https://www.nytimes.com/2026/12/13/nyregion/path-nj-transit-delays.html
