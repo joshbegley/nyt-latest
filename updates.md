@@ -1,3 +1,7 @@
+**Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang**\
+`The rapper, who has a history of racist comments, had been scheduled to perform in New York on Monday. She posted online about the killing of Liang Jiecai.`\
+https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html
+
 **One Victim in Shooting at Indiana Mall, Official Says**\
 `The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening, a city spokeswoman said. The shooting prompted a large police response and the evacuation of the mall.`\
 https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html

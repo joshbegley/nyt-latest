@@ -82,7 +82,7 @@ https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html
 `As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.`\
 https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html
 
-**A New Mayor and New Promises for L.A., With the Same Thorny Challenges**\
+**A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges**\
 `Nithya Raman was sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.`\
 https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html
 
