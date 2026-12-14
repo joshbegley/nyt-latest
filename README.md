@@ -190,11 +190,11 @@ https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
 `Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
 https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
 
-**Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
-`The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
-https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
-
 **I Enrolled an A.I. Agent in College. It Just Graduated.**\
 `Education is hurtling toward an existential crisis.`\
 https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
+
+**Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
+`The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
+https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
 
