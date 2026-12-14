@@ -114,13 +114,13 @@ https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
 `Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
 https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
 
-**I Enrolled an A.I. Agent in College. It Just Graduated.**\
-`Education is hurtling toward an existential crisis.`\
-https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
-
 **Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
 `The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
 https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
+
+**I Enrolled an A.I. Agent in College. It Just Graduated.**\
+`Education is hurtling toward an existential crisis.`\
+https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
 
 **How a D.J. and Talent Buyer Lives on $80,000 in Bushwick**\
 `After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
@@ -189,8 +189,4 @@ https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyrig
 **A Bathroom Break for Cabbies and For-Hire Drivers**\
 `The city has made parking spaces that were once reserved for trucks available to the drivers, who had struggled to park to use a restroom or have a meal.`\
 https://www.nytimes.com/2026/12/14/nyregion/a-bathroom-break-for-cabbies-and-for-hire-drivers.html
-
-**South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric**\
-`In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.`\
-https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html
 

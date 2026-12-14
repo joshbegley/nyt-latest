@@ -1,3 +1,7 @@
+**After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child**\
+`A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.`\
+https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
+
 **Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts**\
 `The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
 https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
