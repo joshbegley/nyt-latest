@@ -1,3 +1,11 @@
+**On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education**\
+`The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.`\
+https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html
+
+**New Driver’s License Photo Rules Set for People Wearing Head Coverings**\
+`The changes stem from an Orthodox Jewish woman’s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.MV. office.`\
+https://www.nytimes.com/2026/12/14/nyregion/drivers-license-photos-headcoverings-protocol.html
+
 **As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry**\
 `Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions.`\
 https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html
@@ -150,7 +158,7 @@ https://www.nytimes.com/2026/12/14/arts/music/handel-messiah-spanish-mesias-san-
 `President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.`\
 https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html
 
-**Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
+**Wife of Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
 `Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
 https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
 
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defens
 **After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child**\
 `A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.`\
 https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
-
-**Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms**\
-`The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
-https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
-
-**Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs**\
-`Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.`\
-https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
 

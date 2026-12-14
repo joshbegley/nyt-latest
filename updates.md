@@ -1,3 +1,15 @@
+**On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education**\
+`The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.`\
+https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html
+
+**New Driver’s License Photo Rules Set for People Wearing Head Coverings**\
+`The changes stem from an Orthodox Jewish woman’s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.MV. office.`\
+https://www.nytimes.com/2026/12/14/nyregion/drivers-license-photos-headcoverings-protocol.html
+
+**Wife of Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
+`Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
+https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
+
 **As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry**\
 `Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions.`\
 https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html
