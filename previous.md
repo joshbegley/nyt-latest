@@ -1,3 +1,39 @@
+**John Turturro Explains the Moral Code of Pickpockets**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was John Turturro for his role in “The Only Living Pickpocket in New York.”`\
+https://www.nytimes.com/video/magazine/100000011336006/john-turturro-explains-the-moral-code-of-pickpockets.html
+
+**Why Amanda Seyfried Didn’t Like Billy Evans**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
+https://www.nytimes.com/video/magazine/100000011343170/why-amanda-seyfried-didnt-like-billy-evans.html
+
+**What Happened When Elizabeth Holmes Called Amanda Seyfried**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
+https://www.nytimes.com/video/magazine/100000011343180/what-happened-when-elizabeth-holmes-called-amanda-seyfried.html
+
+**Why ‘You Can See Everything’ Changed How People See Amanda Seyfried**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
+https://www.nytimes.com/video/magazine/100000011337931/why-you-can-see-everything-changed-how-people-see-amanda-seyfried.html
+
+**How Tom Cruise Physically Prepared for ‘Digger’**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
+https://www.nytimes.com/video/magazine/100000011337895/how-tom-cruise-physically-prepared-for-digger.html
+
+**How Tom Cruise Performs on a Motorcycle**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
+https://www.nytimes.com/video/magazine/100000011337739/how-tom-cruise-performs-on-a-motorcycle.html
+
+**How Tom Cruise Said Yes to ‘Digger’**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
+https://www.nytimes.com/video/magazine/100000011336007/how-tom-cruise-said-yes-to-digger.html
+
+**Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died**\
+`Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.`\
+https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html
+
+**Cash in Europe Gets a Makeover: It’s Gone to the Birds.**\
+`The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.`\
+https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html
+
 **Questions Swirl After Off-Duty Border Agent Fatally Shoots Woman**\
 `The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.`\
 https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
@@ -161,40 +197,4 @@ https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-
 **World Leaders Gather at Trump’s Golf Club, and Milwaukee Mourns After Mosque Attack**\
 `Plus, FOMO or FOBO?`\
 https://www.nytimes.com/2026/12/14/podcasts/the-headlines/g20-florida-trump-golf-club-milwaukee-mosque-attack.html
-
-**NYT Connections Answers for December 15, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 15, 2026.`\
-https://www.nytimes.com/2026/12/14/crosswords/connections-companion-1283.html
-
-**NYT Strands Hints for December 15, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 15, 2027.`\
-https://www.nytimes.com/2026/12/14/crosswords/strands-sidekick-1017.html
-
-**Today’s Wordle Hints for December 15, 2026**\
-`Scroll down for hints and conversation about the puzzle for day, Dec. 15, 2026.`\
-https://www.nytimes.com/2026/12/14/crosswords/wordle-review-2005.html
-
-**BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business**\
-`The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.`\
-https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html
-
-**How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran**\
-`The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.`\
-https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html
-
-**Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe**\
-`As China bites into European industry, Brussels is racing to keep the continent in business.`\
-https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
-
-**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
-`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
-https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
-
-**Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
-`Gay artists and gay characters abound this Oscar season.`\
-https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
-
-**What to Know About the G20 Meeting of World Leaders**\
-`The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
-https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
 

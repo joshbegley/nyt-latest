@@ -1,3 +1,39 @@
+**John Turturro Explains the Moral Code of Pickpockets**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was John Turturro for his role in “The Only Living Pickpocket in New York.”`\
+https://www.nytimes.com/video/magazine/100000011336006/john-turturro-explains-the-moral-code-of-pickpockets.html
+
+**Why Amanda Seyfried Didn’t Like Billy Evans**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
+https://www.nytimes.com/video/magazine/100000011343170/why-amanda-seyfried-didnt-like-billy-evans.html
+
+**What Happened When Elizabeth Holmes Called Amanda Seyfried**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
+https://www.nytimes.com/video/magazine/100000011343180/what-happened-when-elizabeth-holmes-called-amanda-seyfried.html
+
+**Why ‘You Can See Everything’ Changed How People See Amanda Seyfried**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
+https://www.nytimes.com/video/magazine/100000011337931/why-you-can-see-everything-changed-how-people-see-amanda-seyfried.html
+
+**How Tom Cruise Physically Prepared for ‘Digger’**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
+https://www.nytimes.com/video/magazine/100000011337895/how-tom-cruise-physically-prepared-for-digger.html
+
+**How Tom Cruise Performs on a Motorcycle**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
+https://www.nytimes.com/video/magazine/100000011337739/how-tom-cruise-performs-on-a-motorcycle.html
+
+**How Tom Cruise Said Yes to ‘Digger’**\
+`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
+https://www.nytimes.com/video/magazine/100000011336007/how-tom-cruise-said-yes-to-digger.html
+
+**Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died**\
+`Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.`\
+https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html
+
+**Cash in Europe Gets a Makeover: It’s Gone to the Birds.**\
+`The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.`\
+https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html
+
 **Questions Swirl After Off-Duty Border Agent Fatally Shoots Woman**\
 `The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.`\
 https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
