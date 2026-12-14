@@ -1,3 +1,11 @@
+**A G20 Snub? Trump Leaves South Africa Off the Invite List**\
+`President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.`\
+https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html
+
+**Oklahoma Town’s Police Resign After Video of 70-Year-Old Woman’s Traffic Stop Goes Viral**\
+`The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
+https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
+
 **Town’s Police All Resign After Officer Uses Stun Gun on Woman, 70**\
 `The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
 https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
