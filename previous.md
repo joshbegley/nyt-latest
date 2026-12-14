@@ -1,3 +1,19 @@
+**Ponche Navideño (Warm Spiced Christmas Punch)**\
+`Ponche is the undisputed drink of posadas, the Mexican Christmas party circuit, and it’s impossible to walk past a steaming pot of it without pausing to inhale its spiced, citrusy fragrance.`\
+https://www.nytimes.com/video/dining/100000011344266/ponche-navideno-warm-spiced-christmas-punch.html
+
+**Charred Green Beans With Olive-Herb Relish**\
+`Elegant and striking, this recipe transforms humble green beans into the star of the table.`\
+https://www.nytimes.com/video/dining/100000011344260/charred-green-beans-with-olive-herb-relish.html
+
+**Shrimp Fra Diavolo**\
+`This rich, spicy tomato sauce is traditionally studded with lobster, but this version becomes easier and less expensive with shrimp.`\
+https://www.nytimes.com/video/dining/100000011344217/shrimp-fra-diavolo.html
+
+**Maple Cardamom Sticky Buns**\
+`With their spiced filling and buttery maple glaze, these pillowy sticky buns are the chic older cousins of a classic cinnamon roll.`\
+https://www.nytimes.com/video/dining/100000011344194/maple-cardamom-sticky-buns.html
+
 **The Local: N.Y.C. cookie buckets sure look familiar**\
 `Also, when more snow might arrive.`\
 https://www.nytimes.com/2026/12/14/briefing/sweet-marthas-cookie-jar.html
@@ -177,20 +193,4 @@ https://www.nytimes.com/video/business/100000011337561/how-investment-in-ai-is-d
 **G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit**\
 `President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
 https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
-
-**Trump’s Oil Man**\
-`We look at the businessman on track to become a top Venezuelan oil producer.`\
-https://www.nytimes.com/2026/12/14/briefing/alejandro-betancourt-venezuela-oil.html
-
-**Deen Castronovo, Longtime Drummer for Journey, Dies at 62**\
-`His death came days after he announced he was leaving the rock band permanently, following a leave from its U.S. tour for health reasons.`\
-https://www.nytimes.com/2026/12/14/arts/music/deen-castronovo-dead.html
-
-**Microsoft Outage Affects Cloud Services, a Month After Major Disruption**\
-`Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.`\
-https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html
-
-**Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before**\
-`Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.`\
-https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
 

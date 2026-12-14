@@ -1,3 +1,19 @@
+**Ponche Navideño (Warm Spiced Christmas Punch)**\
+`Ponche is the undisputed drink of posadas, the Mexican Christmas party circuit, and it’s impossible to walk past a steaming pot of it without pausing to inhale its spiced, citrusy fragrance.`\
+https://www.nytimes.com/video/dining/100000011344266/ponche-navideno-warm-spiced-christmas-punch.html
+
+**Charred Green Beans With Olive-Herb Relish**\
+`Elegant and striking, this recipe transforms humble green beans into the star of the table.`\
+https://www.nytimes.com/video/dining/100000011344260/charred-green-beans-with-olive-herb-relish.html
+
+**Shrimp Fra Diavolo**\
+`This rich, spicy tomato sauce is traditionally studded with lobster, but this version becomes easier and less expensive with shrimp.`\
+https://www.nytimes.com/video/dining/100000011344217/shrimp-fra-diavolo.html
+
+**Maple Cardamom Sticky Buns**\
+`With their spiced filling and buttery maple glaze, these pillowy sticky buns are the chic older cousins of a classic cinnamon roll.`\
+https://www.nytimes.com/video/dining/100000011344194/maple-cardamom-sticky-buns.html
+
 **17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang**\
 `The teenager is one of three young people accused in the Nov. 25 assault on Mr. Liang. Because of his age, he is the only one who could be tried in adult court.`\
 https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
