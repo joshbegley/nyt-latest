@@ -1,3 +1,7 @@
+**Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.**\
+`Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.`\
+https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html
+
 **Remains of 28 People Are Found in Stolen Moving Truck in California**\
 `The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police said.`\
 https://www.nytimes.com/2026/12/14/us/human-remains-stolen-truck-torrance-california.html
@@ -19,7 +23,7 @@ https://www.nytimes.com/2026/12/14/briefing/supreme-court-ten-commandments.html
 https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html
 
 **New Head-Covering Rules in New York for Driver’s License Photos**\
-`The changes stem from an Orthodox Jewish woman’s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.MV. office.`\
+`The changes stem from an Orthodox Jewish woman’s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.M.V. office.`\
 https://www.nytimes.com/2026/12/14/nyregion/drivers-license-photos-head-coverings-protocol.html
 
 **As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry**\
@@ -185,8 +189,4 @@ https://www.nytimes.com/quiz/2026/12/14/bookreview/literary-sidekicks-quiz.html
 **FOMO? More Like FOBO.**\
 `The fear of becoming obsolete has taken over.`\
 https://www.nytimes.com/2026/12/14/briefing/fomo-more-like-fobo.html
-
-**A Lighter, Brothier Chicken Curry for Your Week**\
-`While this Vietnamese curry is lighter than its Japanese and Thai counterparts, it’s no less flavorful.`\
-https://www.nytimes.com/2026/12/14/dining/a-lighter-brothier-chicken-curry-for-your-week.html
 
