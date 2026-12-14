@@ -1,3 +1,63 @@
+**Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House**\
+`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
+https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
+
+**Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
+`Gay artists and gay characters abound this Oscar season.`\
+https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
+
+**What to Know About the G20 Meeting of World Leaders**\
+`The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
+https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
+
+**California Supreme Court Weighs Newsom Death Row Commutations**\
+`Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
+https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
+
+**Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
+`The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
+https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
+
+**I Enrolled an A.I. Agent in College. It Just Graduated.**\
+`Education is hurtling toward an existential crisis.`\
+https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
+
+**How a D.J. and Talent Buyer Lives on $80,000 in Bushwick**\
+`After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
+https://www.nytimes.com/interactive/2026/12/14/nyregion/nyc-budgeting-affordability-davis.html
+
+**Do Food Lovers Still Need M.F.K. Fisher?**\
+`As her seminal books on eating and appetite have been reissued to worshipful praise, Pete Wells takes a closer look at her blind spots.`\
+https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
+
+**Why Did We Evolve to Dream? Scientists Want to Know.**\
+`You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.`\
+https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
+
+**Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
+`A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.`\
+https://www.nytimes.com/2026/12/14/us/miami-knows-traffic-jams-the-g20-might-be-the-ultimate-test.html
+
+**With Schmaltz and Slapstick, a Panto Gets a Kosher Twist**\
+`In Britain, Christmas means pantomime: a rowdy, corny, call-and-response theatrical tradition. A London Jewish community center has made the spectacle its own.`\
+https://www.nytimes.com/2026/12/14/theater/with-schmaltz-and-slapstick-a-british-holiday-tradition-gets-a-kosher-twist.html
+
+**Every Constructor Who Debuted a Crossword Puzzle in 2026**\
+`These 57 constructors broke rules, twisted wordplay into puns and created gasp-worthy solving moments.`\
+https://www.nytimes.com/2026/12/14/crosswords/2026-crossword-puzzle-debuts.html
+
+**What Time and Place Would You Recreate if You Could?**\
+`The New York Times recently profiled Tashawn Davis, 29, for whom it’s always 1978. Do you share Gen Z’s nostalgia for the past?`\
+https://www.nytimes.com/2026/12/14/learning/what-time-and-place-would-you-recreate-if-you-could.html
+
+**A.O.C. Isn’t Running for President. Which Progressive Should Instead?**\
+`The best way to build a successful pro-worker presidential campaign.`\
+https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html
+
+**Need a New Party Game? Writers May Give You Some Ideas.**\
+`As the holidays (and bored loved ones) arrive, take inspiration from pastimes invented, altered and adored by authors throughout history.`\
+https://www.nytimes.com/2026/12/14/books/review/games-literature.html
+
 **When Progressives Cover Their Ears**\
 `We started a center to examine America. Students and faculty members called for a boycott.`\
 https://www.nytimes.com/2026/12/14/opinion/progressives-boycott-students.html

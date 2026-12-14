@@ -1,3 +1,63 @@
+**Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House**\
+`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
+https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
+
+**Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
+`Gay artists and gay characters abound this Oscar season.`\
+https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
+
+**What to Know About the G20 Meeting of World Leaders**\
+`The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
+https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
+
+**California Supreme Court Weighs Newsom Death Row Commutations**\
+`Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
+https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
+
+**Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
+`The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
+https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
+
+**I Enrolled an A.I. Agent in College. It Just Graduated.**\
+`Education is hurtling toward an existential crisis.`\
+https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
+
+**How a D.J. and Talent Buyer Lives on $80,000 in Bushwick**\
+`After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
+https://www.nytimes.com/interactive/2026/12/14/nyregion/nyc-budgeting-affordability-davis.html
+
+**Do Food Lovers Still Need M.F.K. Fisher?**\
+`As her seminal books on eating and appetite have been reissued to worshipful praise, Pete Wells takes a closer look at her blind spots.`\
+https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
+
+**Why Did We Evolve to Dream? Scientists Want to Know.**\
+`You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.`\
+https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
+
+**Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
+`A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.`\
+https://www.nytimes.com/2026/12/14/us/miami-knows-traffic-jams-the-g20-might-be-the-ultimate-test.html
+
+**With Schmaltz and Slapstick, a Panto Gets a Kosher Twist**\
+`In Britain, Christmas means pantomime: a rowdy, corny, call-and-response theatrical tradition. A London Jewish community center has made the spectacle its own.`\
+https://www.nytimes.com/2026/12/14/theater/with-schmaltz-and-slapstick-a-british-holiday-tradition-gets-a-kosher-twist.html
+
+**Every Constructor Who Debuted a Crossword Puzzle in 2026**\
+`These 57 constructors broke rules, twisted wordplay into puns and created gasp-worthy solving moments.`\
+https://www.nytimes.com/2026/12/14/crosswords/2026-crossword-puzzle-debuts.html
+
+**What Time and Place Would You Recreate if You Could?**\
+`The New York Times recently profiled Tashawn Davis, 29, for whom it’s always 1978. Do you share Gen Z’s nostalgia for the past?`\
+https://www.nytimes.com/2026/12/14/learning/what-time-and-place-would-you-recreate-if-you-could.html
+
+**A.O.C. Isn’t Running for President. Which Progressive Should Instead?**\
+`The best way to build a successful pro-worker presidential campaign.`\
+https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html
+
+**Need a New Party Game? Writers May Give You Some Ideas.**\
+`As the holidays (and bored loved ones) arrive, take inspiration from pastimes invented, altered and adored by authors throughout history.`\
+https://www.nytimes.com/2026/12/14/books/review/games-literature.html
+
 **When Progressives Cover Their Ears**\
 `We started a center to examine America. Students and faculty members called for a boycott.`\
 https://www.nytimes.com/2026/12/14/opinion/progressives-boycott-students.html
@@ -137,64 +197,4 @@ https://www.nytimes.com/2026/12/14/well/eat/brussels-sprouts-health-benefits-rec
 **China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade**\
 `Xi Jinping played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.`\
 https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html
-
-**Residents React to Deadly Blasts at Serbian Explosives Factory**\
-`Residents recalled how blasts tore through an explosives factory in Baric, Serbia. More than a dozen people were dead and more than 1,700 were injured, according to officials.`\
-https://www.nytimes.com/video/world/europe/100000011343152/serbia-factory-explosion-baric.html
-
-**NYT Spelling Bee Answers for December 14, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/14/crosswords/spelling-bee-forum.html
-
-**Earthquake in Northwest China Kills at Least 62**\
-`Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.`\
-https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
-
-**‘Unaccustomed Earth,’ and 9 More Shows to Watch on TV This Week**\
-`A new series based on a short story collection by Jhumpa Lahiri premieres. And a special celebrates the enduring influence of “I Love Lucy.”`\
-https://www.nytimes.com/2026/12/14/arts/television/unaccustomed-earth-watch-on-tv-this-week.html
-
-**The Big A.I. Safety Risk We’re Ignoring**\
-`If the U.S. loses to China, it won’t be because of overregulation. It will be because we failed to secure the labs.`\
-https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html
-
-**From the Front Page: Roald Amundsen Reaches the South Pole on Dec. 14, 1911**\
-`The Norwegian explorer and four companions became the first people to stand at the world’s southernmost point.`\
-https://www.nytimes.com/2026/12/14/learning/from-the-front-page-roald-amundsen-reaches-the-south-pole-on-dec-14-1911.html
-
-**Map: 5.4-Magnitude Earthquake Shakes China**\
-`View the location of the quake’s epicenter and shake area.`\
-https://www.nytimes.com/interactive/2026/12/13/world/asia/quake-tracker-china-gansu.html
-
-**‘Hate Don’t Win’: Milwaukee Muslims Call for Shift in Political Rhetoric**\
-`Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.`\
-https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html
-
-**Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88**\
-`The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.`\
-https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html
-
-**Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang**\
-`The rapper, who has a history of racist comments, had been scheduled to perform in New York on Monday. She posted online about the killing of Liang Jiecai.`\
-https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html
-
-**Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn**\
-`A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.`\
-https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html
-
-**U.N. Outlines A.I.’s Potential for Child Harm in New Report**\
-`The report is intended to guide the development of A.I. safety regulations for children.`\
-https://www.nytimes.com/2026/12/13/technology/un-ai-children.html
-
-**One Dead in Shooting at Indiana Mall, Police Say**\
-`The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening. The gunman fled the scene and was being sought, the police said.`\
-https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html
-
-**PATH Shut Down. NJ Transit Slowed. And It Was SantaCon Weekend.**\
-`Travelers between New Jersey and New York encountered delays and service suspensions over the weekend, and the PATH system shut down entirely on Saturday evening.`\
-https://www.nytimes.com/2026/12/13/nyregion/path-nj-transit-delays.html
-
-**Inside a Free Dental Clinic Helping Americans Struggling to Afford Care**\
-`Even those with insurance are turning to free clinics for fillings, extractions and other treatments that would otherwise be out of reach`\
-https://www.nytimes.com/interactive/2026/12/13/well/dental-health-care-costs.html
 
