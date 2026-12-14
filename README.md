@@ -1,3 +1,7 @@
+**‘Hate Don’t Win’: Milwaukee Muslims Call for Shift in Political Rhetoric**\
+`Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.`\
+https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html
+
 **Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88**\
 `The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.`\
 https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html
@@ -14,8 +18,8 @@ https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html
 `The report is intended to guide the development of A.I. safety regulations for children.`\
 https://www.nytimes.com/2026/12/13/technology/un-ai-children.html
 
-**One Victim in Shooting at Indiana Mall, Official Says**\
-`The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening, a city spokeswoman said. The shooting prompted a large police response and the evacuation of the mall.`\
+**One Dead in Shooting at Indiana Mall, Police Say**\
+`The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening. The gunman fled the scene and was being sought, the police said.`\
 https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html
 
 **PATH Shut Down. NJ Transit Slowed. And It Was SantaCon Weekend.**\
@@ -87,7 +91,7 @@ https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html
 https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html
 
 **A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges**\
-`Nithya Raman was sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.`\
+`Nithya Raman’s inauguration on Sunday ushered in a new generation of leadership for the country’s second-largest city.`\
 https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html
 
 **The Dish I’m Making for Christmas Eve This Year**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-
 **TMZ Is Humanizing Congress, One iPhone Interview at a Time**\
 `The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.`\
 https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html
-
-**14 Numbers That Tell the Story of the 2026 Midterm Elections**\
-`A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.`\
-https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html
 

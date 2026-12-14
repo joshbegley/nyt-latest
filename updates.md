@@ -1,3 +1,11 @@
+**Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88**\
+`The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.`\
+https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html
+
+**A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges**\
+`Nithya Raman was sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.`\
+https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html
+
 **Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang**\
 `The rapper, who has a history of racist comments, had been scheduled to perform in New York on Monday. She posted online about the killing of Liang Jiecai.`\
 https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html
