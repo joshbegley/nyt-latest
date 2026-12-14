@@ -1,3 +1,7 @@
+**Fries, Coffins, Cars: A Second ‘China Shock’ Rocks Europe**\
+`As China bites into European industry, Brussels is racing to keep the continent in business.`\
+https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
+
 **Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House**\
 `A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
 https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
