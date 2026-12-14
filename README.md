@@ -156,7 +156,7 @@ https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rheto
 
 **The New York Times Travel Desk’s Favorite Trips of 2026**\
 `From South Korea to Kansas, our reporters and editors reflect on the best places they visited this year.`\
-https://www.nytimes.com/2026/12/14/travel/the-new-york-times-travel-desks-favorite-trips-of-2026.html
+https://www.nytimes.com/2026/12/14/travel/best-places-trips-vacations-2026.html
 
 **With A.I. Career Anxiety, Gen Z Has ‘FOBO’**\
 `In the A.I. era, the “fear of missing out” among young people has given way to the “fear of becoming obsolete.”`\
