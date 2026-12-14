@@ -1,3 +1,7 @@
+**Videos Show ICE Keeps Chasing Cars. The Agency Keeps Denying It.**\
+`A New York Times visual investigation finds White House pressure has unleashed a surge of dangerous pursuits that ICE does not allow or train officers to do.`\
+https://www.nytimes.com/video/us/100000011318941/videos-ice-car-chase.html
+
 **Congress Votes to Legalize Supersonic Flight Over U.S.**\
 `The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.`\
 https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html
