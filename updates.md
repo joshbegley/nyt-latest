@@ -1,3 +1,23 @@
+**How a Tiny Chip Became America’s Biggest Weapon**\
+`China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.`\
+https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html
+
+**World Leaders Gather at Trump’s Golf Club, and Milwaukee Mourns After Mosque Attack**\
+`Plus, FOMO or FOBO?`\
+https://www.nytimes.com/2026/12/14/podcasts/the-headlines/g20-florida-trump-golf-club-milwaukee-mosque-attack.html
+
+**NYT Connections Answers for December 15, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 15, 2026.`\
+https://www.nytimes.com/2026/12/14/crosswords/connections-companion-1283.html
+
+**NYT Strands Hints for December 15, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 15, 2027.`\
+https://www.nytimes.com/2026/12/14/crosswords/strands-sidekick-1017.html
+
+**Today’s Wordle Hints for December 15, 2026**\
+`Scroll down for hints and conversation about the puzzle for day, Dec. 15, 2026.`\
+https://www.nytimes.com/2026/12/14/crosswords/wordle-review-2005.html
+
 **BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business**\
 `The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.`\
 https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html

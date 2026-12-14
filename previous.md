@@ -1,3 +1,23 @@
+**How a Tiny Chip Became America’s Biggest Weapon**\
+`China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.`\
+https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html
+
+**World Leaders Gather at Trump’s Golf Club, and Milwaukee Mourns After Mosque Attack**\
+`Plus, FOMO or FOBO?`\
+https://www.nytimes.com/2026/12/14/podcasts/the-headlines/g20-florida-trump-golf-club-milwaukee-mosque-attack.html
+
+**NYT Connections Answers for December 15, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 15, 2026.`\
+https://www.nytimes.com/2026/12/14/crosswords/connections-companion-1283.html
+
+**NYT Strands Hints for December 15, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 15, 2027.`\
+https://www.nytimes.com/2026/12/14/crosswords/strands-sidekick-1017.html
+
+**Today’s Wordle Hints for December 15, 2026**\
+`Scroll down for hints and conversation about the puzzle for day, Dec. 15, 2026.`\
+https://www.nytimes.com/2026/12/14/crosswords/wordle-review-2005.html
+
 **BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business**\
 `The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.`\
 https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/14/books/review/book-critics-2026.html
 **A Rush Weaving Company That Revels in Unusual Jobs**\
 `Felicity Irons’s business, Rush Matters, primarily makes floor matting, but coffins, armor and even laptop cases are not beyond its reach.`\
 https://www.nytimes.com/2026/12/14/fashion/craftsmanship-rush-weaving-felicity-irons-england.html
-
-**Sustainable Denim Takes Skill**\
-`Companies that make, age and upcycle the prized fabric talk about how it all happens.`\
-https://www.nytimes.com/2026/12/14/fashion/craftsmanship-sustainable-denim-japan.html
-
-**At Pace University’s Commercial Dance Program, Students Dream of Broadway and the Rockettes**\
-`Most college dance programs have focused on concert forms like modern and ballet, but at Pace the emphasis is on commercial dance. The program has new quarters and new influence.`\
-https://www.nytimes.com/2026/12/14/arts/dance/pace-university-commercial-dance-rockettes-broadway.html
-
-**10 Story Collections to Help You Hit Your Reading Goal**\
-`Short stories offer a satisfying achievable path when a long book feels too daunting or out of reach.`\
-https://www.nytimes.com/2026/12/14/books/short-story-collections.html
-
-**A Silversmith Who Puts the Emphasis on the Everyday**\
-`Brett Payne is “interested in making things that people actually use in their daily lives.”`\
-https://www.nytimes.com/2026/12/14/fashion/craftsmanship-silversmith-brett-payne-sheffield-england.html
-
-**Want to Get Stronger in 2027? Sign Up for Well’s January Challenge.**\
-`Just a few short strength workouts a week can have big health benefits.`\
-https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html
 
