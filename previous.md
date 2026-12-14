@@ -1,3 +1,7 @@
+**Trump Media Shareholders Approve Merger With Nuclear Fusion Company**\
+`President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.`\
+https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html
+
 **Trump Uses Misleading Arguments to Push His D.C. Construction Projects**\
 `President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding.`\
 https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html
@@ -35,7 +39,7 @@ https://www.nytimes.com/2026/12/14/arts/music/handel-messiah-spanish-mesias-san-
 https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html
 
 **Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
-`Emilie Kuening was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
+`Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
 https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
 
 **Can You Recall These Literary Sidekicks and Confidants?**\
@@ -67,7 +71,7 @@ https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defens
 https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
 
 **Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms**\
-`The Supreme Court declined to intervene in lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
+`The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
 https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
 
 **Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs**\
@@ -166,13 +170,13 @@ https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-ir
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
 
-**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
-`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
-https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
-
 **Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
 `Gay artists and gay characters abound this Oscar season.`\
 https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
+
+**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
+`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
+https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
 
 **What to Know About the G20 Meeting of World Leaders**\
 `The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
 **How a D.J. and Talent Buyer Lives on $80,000 in Bushwick**\
 `After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
 https://www.nytimes.com/interactive/2026/12/14/nyregion/nyc-budgeting-affordability-davis.html
-
-**Why Did We Evolve to Dream? Scientists Want to Know.**\
-`You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.`\
-https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
 

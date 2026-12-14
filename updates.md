@@ -1,3 +1,15 @@
+**Trump Media Shareholders Approve Merger With Nuclear Fusion Company**\
+`President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.`\
+https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html
+
+**Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
+`Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
+https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
+
+**Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms**\
+`The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
+https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
+
 **Trump Uses Misleading Arguments to Push His D.C. Construction Projects**\
 `President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding.`\
 https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html
