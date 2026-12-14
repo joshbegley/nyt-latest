@@ -1,3 +1,11 @@
+**Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?**\
+`Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.`\
+https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html
+
+**G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit**\
+`President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
+https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
+
 **Trump Media Shareholders Approve Merger With Nuclear Fusion Company**\
 `President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.`\
 https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html
