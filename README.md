@@ -1,3 +1,11 @@
+**What to Expect From Trump and Xi’s Next Meeting**\
+`President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.`\
+https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html
+
+**Earthquake in Northwest China Kills Dozens**\
+`An earthquake in the Gansu Province of China killed dozens of people, according to Chinese state media. Thousands of homes were damaged, China’s official news agency said, in an area known for its harsh winters.`\
+https://www.nytimes.com/video/world/asia/100000011343393/china-earthquake-gansu-province.html
+
 **Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close**\
 `The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.`\
 https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html
@@ -138,7 +146,7 @@ https://www.nytimes.com/2026/12/14/arts/design/from-brain-scans-to-art-in-the-mo
 `These demon-bearers are telling us something about our politics.`\
 https://www.nytimes.com/2026/12/14/magazine/horror-possession-young-women.html
 
-**As G-20 Takes Place in Doral, Residents Fear Increased ICE Presence**\
+**As G20 Takes Place in Doral, Residents Fear Increased ICE Presence**\
 `Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.`\
 https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/14/movies/best-streaming-movies-mother-mary-tune
 **Born Into Yemen’s War**\
 `Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone months without pay.`\
 https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html
-
-**Everything You Need to Know Before Seeing ‘Avengers: Doomsday’**\
-`Robert Downey Jr. isn’t Iron Man, the timelines are fractured and other points to remember before the new film hits theaters on Friday.`\
-https://www.nytimes.com/2026/12/14/movies/avengers-doomsday-marvel-doctor-doom-mutiverse.html
-
-**What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.**\
-`A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.`\
-https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html
 
