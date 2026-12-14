@@ -1,3 +1,7 @@
+**17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang**\
+`The teenager is one of three young people accused in the Nov. 25 assault on Liang Jiecai. Because of his age, he is the only one to be tried in adult court.`\
+https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
+
 **2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang**\
 `Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.`\
 https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html
