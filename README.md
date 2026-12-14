@@ -1,3 +1,7 @@
+**Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88**\
+`The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.`\
+https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html
+
 **Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang**\
 `The rapper, who has a history of racist comments, had been scheduled to perform in New York on Monday. She posted online about the killing of Liang Jiecai.`\
 https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html
 **14 Numbers That Tell the Story of the 2026 Midterm Elections**\
 `A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.`\
 https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html
-
-**Me, Svalbard and the World’s Last Seeds**\
-`As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.`\
-https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html
 
