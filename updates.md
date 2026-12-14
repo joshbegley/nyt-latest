@@ -1,3 +1,11 @@
+**Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.**\
+`Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.`\
+https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html
+
+**New Head-Covering Rules in New York for Driver’s License Photos**\
+`The changes stem from an Orthodox Jewish woman’s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.M.V. office.`\
+https://www.nytimes.com/2026/12/14/nyregion/drivers-license-photos-head-coverings-protocol.html
+
 **Remains of 28 People Are Found in Stolen Moving Truck in California**\
 `The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police said.`\
 https://www.nytimes.com/2026/12/14/us/human-remains-stolen-truck-torrance-california.html

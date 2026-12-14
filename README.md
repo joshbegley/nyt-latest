@@ -1,3 +1,7 @@
+**2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang**\
+`Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.`\
+https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html
+
 **Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.**\
 `Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.`\
 https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie
 **Can You Recall These Literary Sidekicks and Confidants?**\
 `Try this short quiz to see how many Friends of the Protagonist you can identify.`\
 https://www.nytimes.com/quiz/2026/12/14/bookreview/literary-sidekicks-quiz.html
-
-**FOMO? More Like FOBO.**\
-`The fear of becoming obsolete has taken over.`\
-https://www.nytimes.com/2026/12/14/briefing/fomo-more-like-fobo.html
 
