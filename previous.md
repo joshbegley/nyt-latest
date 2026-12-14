@@ -1,10 +1,14 @@
+**Justices Let Stand Laws Requiring Ten Commandments in Schools**\
+`Also, divisions over Ukraine war show at the G20 summit. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/12/14/briefing/supreme-court-ten-commandments.html
+
 **On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education**\
 `The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.`\
 https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html
 
-**New Driver’s License Photo Rules Set for People Wearing Head Coverings**\
+**New Head-Covering Rules in New York for Driver’s License Photos**\
 `The changes stem from an Orthodox Jewish woman’s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.MV. office.`\
-https://www.nytimes.com/2026/12/14/nyregion/drivers-license-photos-headcoverings-protocol.html
+https://www.nytimes.com/2026/12/14/nyregion/drivers-license-photos-head-coverings-protocol.html
 
 **As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry**\
 `Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/video/us/100000011343382/g20-summit-trump-xi-putin-flori
 **Japan’s Leader Seeks to Talk Defense With Trump**\
 `Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.`\
 https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html
-
-**After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child**\
-`A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.`\
-https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
 

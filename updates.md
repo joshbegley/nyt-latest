@@ -1,3 +1,11 @@
+**Justices Let Stand Laws Requiring Ten Commandments in Schools**\
+`Also, divisions over Ukraine war show at the G20 summit. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/12/14/briefing/supreme-court-ten-commandments.html
+
+**New Head-Covering Rules in New York for Driver’s License Photos**\
+`The changes stem from an Orthodox Jewish woman’s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.MV. office.`\
+https://www.nytimes.com/2026/12/14/nyregion/drivers-license-photos-head-coverings-protocol.html
+
 **José E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died**\
 `The longest-serving Hispanic and Puerto Rican member of the House, he fought for federal funds to help revive his district. He died at 83.`\
 https://www.nytimes.com/2026/12/14/nyregion/jose-e-serrano-dead.html
