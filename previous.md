@@ -1,3 +1,7 @@
+**Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close**\
+`The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.`\
+https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html
+
 **UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20**\
 `Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.`\
 https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/movies/avengers-doomsday-marvel-doctor-doom-m
 **What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.**\
 `A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.`\
 https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html
-
-**Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa**\
-`Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.`\
-https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html
 

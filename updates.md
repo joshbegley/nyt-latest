@@ -1,3 +1,7 @@
+**Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close**\
+`The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.`\
+https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html
+
 **The New York Times Travel Desk’s Favorite Trips of 2026**\
 `From South Korea to Kansas, our reporters and editors reflect on the best places they visited this year.`\
 https://www.nytimes.com/2026/12/14/travel/best-places-trips-vacations-2026.html
