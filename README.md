@@ -1,3 +1,7 @@
+**Egypt’s Journalists on Trial**\
+`More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.`\
+https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html
+
 **Ponche Navideño (Warm Spiced Christmas Punch)**\
 `Ponche is the undisputed drink of posadas, the Mexican Christmas party circuit, and it’s impossible to walk past a steaming pot of it without pausing to inhale its spiced, citrusy fragrance.`\
 https://www.nytimes.com/video/dining/100000011344266/ponche-navideno-warm-spiced-christmas-punch.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.ht
 **UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20**\
 `Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.`\
 https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html
-
-**How Investment in A.I. Is Driving Up Costs**\
-`As tech companies invest in artificial intelligence, the costs of electronics are rising in unexpected sectors, like construction. Our chief economics correspondent Ben Casselman explains how the technology that our economy is most reliant on is also a big driver of inflation.`\
-https://www.nytimes.com/video/business/100000011337561/how-investment-in-ai-is-driving-up-costs.html
 
