@@ -1,3 +1,7 @@
+**The New York Times Travel Desk’s Favorite Trips of 2026**\
+`From South Korea to Kansas, our reporters and editors reflect on the best places they visited this year.`\
+https://www.nytimes.com/2026/12/14/travel/best-places-trips-vacations-2026.html
+
 **UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20**\
 `Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.`\
 https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html
