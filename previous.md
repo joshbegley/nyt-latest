@@ -1,3 +1,11 @@
+**‘Unaccustomed Earth,’ and 9 More Shows to Watch on TV This Week**\
+`A new series based on a short story collection by Jhumpa Lahiri premieres. And a special celebrates the enduring influence of “I Love Lucy.”`\
+https://www.nytimes.com/2026/12/14/arts/television/unaccustomed-earth-watch-on-tv-this-week.html
+
+**The Big A.I. Safety Risk We’re Ignoring**\
+`If the U.S. loses to China, it won’t be because of overregulation. It will be because we failed to secure the labs.`\
+https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html
+
 **From the Front Page: Roald Amundsen Reaches the South Pole on Dec. 14, 1911**\
 `The Norwegian explorer and four companions became the first people to stand at the world’s southernmost point.`\
 https://www.nytimes.com/2026/12/14/learning/from-the-front-page-roald-amundsen-reaches-the-south-pole-on-dec-14-1911.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measure
 **Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists**\
 `The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.`\
 https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
-
-**What Theologians See in NASA’s New Photos of the Universe**\
-`The Roman Space Telescope just sent back its first images. We asked a rabbi, a pastor and an astrophysicist to look at the stars.`\
-https://www.nytimes.com/2026/12/13/briefing/what-theologians-see-in-nasas-new-photos-of-the-universe.html
-
-**A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.**\
-`A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.`\
-https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
 
