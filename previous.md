@@ -1,3 +1,7 @@
+**Israel Launches Long-Anticipated Inquiry Into Oct. 7 Attacks**\
+`Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.`\
+https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
+
 **How a Tiny Chip Became America’s Biggest Weapon**\
 `China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.`\
 https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/t-magazine/best-interior-design-children-room
 **2026 in Books: Our Critics Look Back at a Year of Reading**\
 `The Book Review’s daily critics — Jennifer Szalai, Dwight Garner and Alexandra Jacobs — reflect on the books that stuck with them in 2026.`\
 https://www.nytimes.com/2026/12/14/books/review/book-critics-2026.html
-
-**A Rush Weaving Company That Revels in Unusual Jobs**\
-`Felicity Irons’s business, Rush Matters, primarily makes floor matting, but coffins, armor and even laptop cases are not beyond its reach.`\
-https://www.nytimes.com/2026/12/14/fashion/craftsmanship-rush-weaving-felicity-irons-england.html
 

@@ -1,3 +1,7 @@
+**Israel Launches Long-Anticipated Inquiry Into Oct. 7 Attacks**\
+`Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.`\
+https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
+
 **How a Tiny Chip Became America’s Biggest Weapon**\
 `China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.`\
 https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html
