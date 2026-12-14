@@ -1,3 +1,11 @@
+**Why Does Every Restaurant Want to Be a ‘Neighborhood Restaurant’ These Days?**\
+`In theory, a neighborhood restaurant is anointed by, well, the neighborhood. But more businesses are declaring themselves such, sometimes before they even open.`\
+https://www.nytimes.com/2026/12/14/dining/neighborhood-restaurant.html
+
+**What Is the G20?**\
+`Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world’s economic output.`\
+https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html
+
 **Corrections: Dec. 13, 2026**\
 `Corrections that appeared in print on Sunday, Dec. 13, 2026.`\
 https://www.nytimes.com/2026/12/14/pageoneplus/corrections-dec-13-2026.html
@@ -98,7 +106,7 @@ https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russ
 `As tech companies invest in artificial intelligence, the costs of electronics are rising in unexpected sectors, like construction. Our chief economics correspondent Ben Casselman explains how the technology that our economy is most reliant on is also a big driver of inflation.`\
 https://www.nytimes.com/video/business/100000011337561/how-investment-in-ai-is-driving-up-costs.html
 
-**G20 Live Updates: Trump Hosts World Leaders in Florida for Economic Summit**\
+**G20 Live Updates: Trump Opens Summit and Putin Speaks by Video**\
 `President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
 https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
 **Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
 `A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.`\
 https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html
-
-**With Schmaltz and Slapstick, a Panto Gets a Kosher Twist**\
-`In Britain, Christmas means pantomime: a rowdy, corny, call-and-response theatrical tradition. A London Jewish community center has made the spectacle its own.`\
-https://www.nytimes.com/2026/12/14/theater/uk-pantomime-jewish.html
-
-**Every Constructor Who Debuted a Crossword Puzzle in 2026**\
-`These 57 constructors broke rules, twisted wordplay into puns and created gasp-worthy solving moments.`\
-https://www.nytimes.com/2026/12/14/crosswords/2026-crossword-puzzle-debuts.html
 
