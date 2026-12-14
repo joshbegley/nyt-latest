@@ -1,3 +1,7 @@
+**The Local: N.Y.C. cookie buckets sure look familiar**\
+`Also, when more snow might arrive.`\
+https://www.nytimes.com/2026/12/14/briefing/sweet-marthas-cookie-jar.html
+
 **John Turturro Explains the Moral Code of Pickpockets**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was John Turturro for his role in “The Only Living Pickpocket in New York.”`\
 https://www.nytimes.com/video/magazine/100000011336006/john-turturro-explains-the-moral-code-of-pickpockets.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eis
 **How a Tiny Chip Became America’s Biggest Weapon**\
 `China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.`\
 https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html
-
-**World Leaders Gather at Trump’s Golf Club, and Milwaukee Mourns After Mosque Attack**\
-`Plus, FOMO or FOBO?`\
-https://www.nytimes.com/2026/12/14/podcasts/the-headlines/g20-florida-trump-golf-club-milwaukee-mosque-attack.html
 
