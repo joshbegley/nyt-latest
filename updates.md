@@ -1,3 +1,15 @@
+**‘Hate Don’t Win’: Milwaukee Muslims Call for Shift in Political Rhetoric**\
+`Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.`\
+https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html
+
+**One Dead in Shooting at Indiana Mall, Police Say**\
+`The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening. The gunman fled the scene and was being sought, the police said.`\
+https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html
+
+**A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges**\
+`Nithya Raman’s inauguration on Sunday ushered in a new generation of leadership for the country’s second-largest city.`\
+https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html
+
 **Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88**\
 `The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.`\
 https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html
