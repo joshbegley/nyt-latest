@@ -6,6 +6,10 @@ https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.
 `The world’s major leaders traveled to South Florida for the annual Group of 20 meeting, which President Trump is hosting.`\
 https://www.nytimes.com/video/us/100000011343382/g20-summit-trump-xi-putin-florida.html
 
+**Japan’s Leader Seeks to Talk Defense With Trump**\
+`Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.`\
+https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html
+
 **After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child**\
 `A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.`\
 https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
@@ -13,6 +17,10 @@ https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winqui
 **Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts**\
 `The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
 https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
+
+**Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs**\
+`Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.`\
+https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
 
 **A G20 Snub? Trump Leaves South Africa Off the Invite List**\
 `President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.`\
@@ -106,13 +114,13 @@ https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-ir
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
 
-**Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
-`Gay artists and gay characters abound this Oscar season.`\
-https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
-
 **Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
 `A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
 https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
+
+**Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
+`Gay artists and gay characters abound this Oscar season.`\
+https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
 
 **What to Know About the G20 Meeting of World Leaders**\
 `The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\

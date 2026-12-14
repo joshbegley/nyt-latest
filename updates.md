@@ -1,3 +1,11 @@
+**Japan’s Leader Seeks to Talk Defense With Trump**\
+`Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.`\
+https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html
+
+**Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs**\
+`Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.`\
+https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
+
 **G.M. and Ford Race to Try to Catch Up to China on Batteries**\
 `The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.`\
 https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html

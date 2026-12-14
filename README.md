@@ -1,3 +1,19 @@
+**Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
+`Emilie Kuening was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
+https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
+
+**Can You Recall These Literary Sidekicks and Confidants?**\
+`Try this short quiz to see how many Friends of the Protagonist you can identify.`\
+https://www.nytimes.com/quiz/2026/12/14/bookreview/literary-sidekicks-quiz.html
+
+**FOMO? More Like FOBO.**\
+`The fear of becoming obsolete has taken over.`\
+https://www.nytimes.com/2026/12/14/briefing/fomo-more-like-fobo.html
+
+**A Lighter, Brothier Chicken Curry for Your Week**\
+`While this Vietnamese curry is lighter than its Japanese and Thai counterparts, it’s no less flavorful.`\
+https://www.nytimes.com/2026/12/14/dining/a-lighter-brothier-chicken-curry-for-your-week.html
+
 **G.M. and Ford Race to Try to Catch Up to China on Batteries**\
 `The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.`\
 https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html
@@ -130,13 +146,13 @@ https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
 `Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
 https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
 
-**Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
-`The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
-https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
-
 **I Enrolled an A.I. Agent in College. It Just Graduated.**\
 `Education is hurtling toward an existential crisis.`\
 https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
+
+**Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
+`The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
+https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
 
 **How a D.J. and Talent Buyer Lives on $80,000 in Bushwick**\
 `After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/14/opinion/progressives-boycott-students.html
 **Reimagining a Home to Reflect the Way a Family Lives Now**\
 `After their son moved to college, a high-powered couple in Los Altos, Calif., sought to create a more cohesive design that would enable them to slow down.`\
 https://www.nytimes.com/2026/12/14/realestate/los-altos-california-home-renovation.html
-
-**From Brain Scans to Art in the MoMA Garden**\
-`Pierre Huyghe’s mesmerizing pictures of our consciousness trouble the boundary between the human and the artificial.`\
-https://www.nytimes.com/2026/12/14/arts/design/from-brain-scans-to-art-in-the-moma-garden.html
-
-**Horror Films Love a Possessed Woman. Yes, It’s an Allegory.**\
-`These demon-bearers are telling us something about our politics.`\
-https://www.nytimes.com/2026/12/14/magazine/horror-possession-young-women.html
-
-**As G20 Takes Place in Doral, Residents Fear Increased ICE Presence**\
-`Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.`\
-https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html
-
-**‘A Lightning Rod for So Much of Our Political Angst’: 3 Legal Experts on the Supreme Court**\
-`Three views on the importance, or not, of court reform.`\
-https://www.nytimes.com/2026/12/14/opinion/supreme-court-reform.html
 
