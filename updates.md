@@ -1,3 +1,7 @@
+**Trump Uses Misleading Arguments to Push His D.C. Construction Projects**\
+`President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding.`\
+https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html
+
 **17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Liang Jiecai**\
 `The teenager is one of three young people accused in the Nov. 25 assault on Mr. Liang. Because of his age, he is the only one to be tried in adult court.`\
 https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
