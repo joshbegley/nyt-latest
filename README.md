@@ -1,3 +1,7 @@
+**Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts**\
+`The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
+https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
+
 **A G20 Snub? Trump Leaves South Africa Off the Invite List**\
 `President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.`\
 https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html
@@ -90,13 +94,13 @@ https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-ir
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
 
-**Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
-`Gay artists and gay characters abound this Oscar season.`\
-https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
-
 **Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
 `A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
 https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
+
+**Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
+`Gay artists and gay characters abound this Oscar season.`\
+https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
 
 **What to Know About the G20 Meeting of World Leaders**\
 `The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
@@ -106,13 +110,13 @@ https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html
 `Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.`\
 https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html
 
-**I Enrolled an A.I. Agent in College. It Just Graduated.**\
-`Education is hurtling toward an existential crisis.`\
-https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
-
 **Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20**\
 `The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.`\
 https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
+
+**I Enrolled an A.I. Agent in College. It Just Graduated.**\
+`Education is hurtling toward an existential crisis.`\
+https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html
 
 **How a D.J. and Talent Buyer Lives on $80,000 in Bushwick**\
 `After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rheto
 **The New York Times Travel Desk’s Favorite Trips of 2026**\
 `From South Korea to Kansas, our reporters and editors reflect on the best places they visited this year.`\
 https://www.nytimes.com/2026/12/14/travel/best-places-trips-vacations-2026.html
-
-**With A.I. Career Anxiety, Gen Z Has ‘FOBO’**\
-`In the A.I. era, the “fear of missing out” among young people has given way to the “fear of becoming obsolete.”`\
-https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html
 
