@@ -1,3 +1,11 @@
+**Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks**\
+`Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.`\
+https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
+
+**Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
+`A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.`\
+https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html
+
 **With Schmaltz and Slapstick, a Panto Gets a Kosher Twist**\
 `In Britain, Christmas means pantomime: a rowdy, corny, call-and-response theatrical tradition. A London Jewish community center has made the spectacle its own.`\
 https://www.nytimes.com/2026/12/14/theater/uk-pantomime-jewish.html
