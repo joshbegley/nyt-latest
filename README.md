@@ -1,3 +1,7 @@
+**Map: 5.4-Magnitude Earthquake Shakes China**\
+`View the location of the quake’s epicenter and shake area.`\
+https://www.nytimes.com/interactive/2026/12/13/world/asia/quake-tracker-china-gansu.html
+
 **‘Hate Don’t Win’: Milwaukee Muslims Call for Shift in Political Rhetoric**\
 `Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.`\
 https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
 **We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?**\
 `A month on Congo’s dangerous roads showed us why the epidemic is so hard to contain.`\
 https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html
-
-**TMZ Is Humanizing Congress, One iPhone Interview at a Time**\
-`The celebrity gossip outlet first unleashed its reporters on Washington to shame lawmakers. Now it is seen as a safe space for members eager to appeal to the masses.`\
-https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html
 
