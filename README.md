@@ -1,3 +1,7 @@
+**As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry**\
+`Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions.`\
+https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html
+
 **The Internet Is Losing Its Mind Over This Bucket**\
 `It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.`\
 https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-sc
 **Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs**\
 `Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.`\
 https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html
-
-**A G20 Snub? Trump Leaves South Africa Off the Invite List**\
-`President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.`\
-https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html
 

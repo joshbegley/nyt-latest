@@ -1,3 +1,7 @@
+**The Internet Is Losing Its Mind Over This Bucket**\
+`It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.`\
+https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html
+
 **Golden Trump Statue Greets G20 Dignitaries**\
 `The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.`\
 https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-tr
 **A G20 Snub? Trump Leaves South Africa Off the Invite List**\
 `President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.`\
 https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html
-
-**Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered**\
-`The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
-https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
 

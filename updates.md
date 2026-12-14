@@ -1,3 +1,7 @@
+**The Internet Is Losing Its Mind Over This Bucket**\
+`It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.`\
+https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html
+
 **Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks**\
 `By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.`\
 https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
