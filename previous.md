@@ -6,8 +6,8 @@ https://www.nytimes.com/video/podcasts/100000011343860/a-peek-inside-a-secretive
 `A Spanish translation of Handel’s “Messiah,” the joint effort of a San Diego period ensemble and a Tijuana librettist, is thought to be the first of its kind.`\
 https://www.nytimes.com/2026/12/14/arts/music/handel-messiah-spanish-mesias-san-diego-tijuana.html
 
-**Trump Administration Didn’t Invite Ukraine’s Leader to G20 Summit**\
-`President Vladimir V. Putin of Russia is expected to take part by video link, but Ukraine’s president, Volodymyr Zelensky, who took part in the 2022 summit, was not invited.`\
+**Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit**\
+`President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.`\
 https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html
 
 **Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\

@@ -1,3 +1,7 @@
+**Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit**\
+`President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.`\
+https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html
+
 **Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms**\
 `The justices declined to intervene in lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
 https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
