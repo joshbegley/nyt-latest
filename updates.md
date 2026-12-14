@@ -1,3 +1,19 @@
+**What to Expect From Trump and Xi’s Next Meeting**\
+`President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.`\
+https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html
+
+**Earthquake in Northwest China Kills Dozens**\
+`An earthquake in the Gansu Province of China killed dozens of people, according to Chinese state media. Thousands of homes were damaged, China’s official news agency said, in an area known for its harsh winters.`\
+https://www.nytimes.com/video/world/asia/100000011343393/china-earthquake-gansu-province.html
+
+**As G20 Takes Place in Doral, Residents Fear Increased ICE Presence**\
+`Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.`\
+https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html
+
+**Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.**\
+`Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.`\
+https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html
+
 **Do Food Lovers Still Need M.F.K. Fisher?**\
 `As five of her seminal books on eating and appetite are reissued, Pete Wells takes a closer look at her cult and her blind spots.`\
 https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
