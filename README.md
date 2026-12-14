@@ -1,3 +1,7 @@
+**Trump Administration Didn’t Invite Ukraine’s Leader to G20 Summit**\
+`President Vladimir V. Putin of Russia is expected to take part by video link, but Ukraine’s president, Volodymyr Zelensky, who took part in the 2022 summit, was not invited.`\
+https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html
+
 **Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
 `Emilie Kuening was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
 https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
@@ -130,13 +134,13 @@ https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-ir
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
 
-**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
-`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
-https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
-
 **Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
 `Gay artists and gay characters abound this Oscar season.`\
 https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
+
+**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
+`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
+https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
 
 **What to Know About the G20 Meeting of World Leaders**\
 `The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
@@ -158,13 +162,13 @@ https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html
 `After Tyler Davis lost his job in the corporate world, along with his six-figure salary, he dedicated himself to the nightlife business.`\
 https://www.nytimes.com/interactive/2026/12/14/nyregion/nyc-budgeting-affordability-davis.html
 
-**Why Did We Evolve to Dream? Scientists Want to Know.**\
-`You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.`\
-https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
-
 **Do Food Lovers Still Need M.F.K. Fisher?**\
 `As five of her seminal books on eating and appetite are reissued, Pete Wells takes a closer look at her cult and her blind spots.`\
 https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
+
+**Why Did We Evolve to Dream? Scientists Want to Know.**\
+`You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.`\
+https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
 
 **Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
 `A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.
 **When Progressives Cover Their Ears**\
 `We started a center to examine America. Students and faculty members called for a boycott.`\
 https://www.nytimes.com/2026/12/14/opinion/progressives-boycott-students.html
-
-**Reimagining a Home to Reflect the Way a Family Lives Now**\
-`After their son moved to college, a high-powered couple in Los Altos, Calif., sought to create a more cohesive design that would enable them to slow down.`\
-https://www.nytimes.com/2026/12/14/realestate/los-altos-california-home-renovation.html
 

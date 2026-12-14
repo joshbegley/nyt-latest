@@ -1,3 +1,19 @@
+**Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
+`Emilie Kuening was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
+https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
+
+**Can You Recall These Literary Sidekicks and Confidants?**\
+`Try this short quiz to see how many Friends of the Protagonist you can identify.`\
+https://www.nytimes.com/quiz/2026/12/14/bookreview/literary-sidekicks-quiz.html
+
+**FOMO? More Like FOBO.**\
+`The fear of becoming obsolete has taken over.`\
+https://www.nytimes.com/2026/12/14/briefing/fomo-more-like-fobo.html
+
+**A Lighter, Brothier Chicken Curry for Your Week**\
+`While this Vietnamese curry is lighter than its Japanese and Thai counterparts, it’s no less flavorful.`\
+https://www.nytimes.com/2026/12/14/dining/a-lighter-brothier-chicken-curry-for-your-week.html
+
 **Japan’s Leader Seeks to Talk Defense With Trump**\
 `Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.`\
 https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html
