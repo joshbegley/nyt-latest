@@ -1,3 +1,7 @@
+**Deen Castronovo, Longtime Drummer for the Journey, Dies at 62**\
+`His death came days after he announced he was leaving the rock band permanently, following a leave from its U.S. tour for health reasons.`\
+https://www.nytimes.com/2026/12/14/arts/music/deen-castronovo-dead.html
+
 **Microsoft Outage Affects Cloud Services, a Month After Major Disruption**\
 `Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.`\
 https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/fashion/craftsmanship-embroidery-ateliers-ver
 **They Went Looking for a Rental With the Shortest Possible Commute**\
 `Although buying a place is the ultimate goal, a couple has rented a series of Upper East Side apartments to keep the office within walking distance.`\
 https://www.nytimes.com/2026/12/14/realestate/renting-is-worth-it-when-you-have-a-60-second-commute.html
-
-**Our Favorite Children’s Rooms**\
-`Playful yet elevated spaces that will bring out the kid in anyone.`\
-https://www.nytimes.com/2026/12/14/t-magazine/best-interior-design-children-room-bedroom.html
 
