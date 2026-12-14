@@ -1,3 +1,7 @@
+**Earthquake Kills Dozens in Northwest China**\
+`Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.`\
+https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
+
 **‘Unaccustomed Earth,’ and 9 More Shows to Watch on TV This Week**\
 `A new series based on a short story collection by Jhumpa Lahiri premieres. And a special celebrates the enduring influence of “I Love Lucy.”`\
 https://www.nytimes.com/2026/12/14/arts/television/unaccustomed-earth-watch-on-tv-this-week.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/13/crosswords/wordle-review-2004.html
 **After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers**\
 `A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or rely on volunteer guards.`\
 https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html
-
-**Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists**\
-`The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.`\
-https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html
 

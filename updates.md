@@ -1,3 +1,7 @@
+**Earthquake Kills Dozens in Northwest China**\
+`Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.`\
+https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html
+
 **‘Unaccustomed Earth,’ and 9 More Shows to Watch on TV This Week**\
 `A new series based on a short story collection by Jhumpa Lahiri premieres. And a special celebrates the enduring influence of “I Love Lucy.”`\
 https://www.nytimes.com/2026/12/14/arts/television/unaccustomed-earth-watch-on-tv-this-week.html
