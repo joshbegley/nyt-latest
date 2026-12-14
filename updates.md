@@ -1,3 +1,7 @@
+**2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang**\
+`Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.`\
+https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html
+
 **Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.**\
 `Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.`\
 https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html
