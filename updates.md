@@ -1,3 +1,11 @@
+**Dozens of Miners Missing After Deadly Blast in India**\
+`Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.`\
+https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html
+
+**Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before**\
+`Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.`\
+https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
+
 **What to Expect From Trump and Xi’s Next Meeting**\
 `President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.`\
 https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html
