@@ -1,3 +1,7 @@
+**A.O.C. Is Out of the Presidential Race. To Whom Can Progressives Turn?**\
+`The best way to build a successful pro-worker presidential campaign.`\
+https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html
+
 **Dozens of Miners Missing After Deadly Blast in India**\
 `Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.`\
 https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html

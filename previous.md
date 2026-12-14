@@ -130,7 +130,7 @@ https://www.nytimes.com/2026/12/14/learning/what-time-and-place-would-you-recrea
 `As the holidays (and bored loved ones) arrive, take inspiration from pastimes invented, altered and adored by authors throughout history.`\
 https://www.nytimes.com/2026/12/14/books/review/games-literature.html
 
-**A.O.C. Isn’t Running for President. Which Progressive Should Instead?**\
+**A.O.C. Is Out of the Presidential Race. To Whom Can Progressives Turn?**\
 `The best way to build a successful pro-worker presidential campaign.`\
 https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html
 
