@@ -1,3 +1,15 @@
+**Why Does Every Restaurant Want to Be a ‘Neighborhood Restaurant’ These Days?**\
+`In theory, a neighborhood restaurant is anointed by, well, the neighborhood. But more businesses are declaring themselves such, sometimes before they even open.`\
+https://www.nytimes.com/2026/12/14/dining/neighborhood-restaurant.html
+
+**What Is the G20?**\
+`Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world’s economic output.`\
+https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html
+
+**G20 Live Updates: Trump Opens Summit and Putin Speaks by Video**\
+`President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
+https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
+
 **Corrections: Dec. 13, 2026**\
 `Corrections that appeared in print on Sunday, Dec. 13, 2026.`\
 https://www.nytimes.com/2026/12/14/pageoneplus/corrections-dec-13-2026.html
