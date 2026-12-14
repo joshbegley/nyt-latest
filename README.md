@@ -1,3 +1,7 @@
+**Town’s Police All Resign After Officer Uses Stun Gun on Woman, 70**\
+`The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
+https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
+
 **The Deepening Challenges Facing A.I. Data Center Companies**\
 `Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.`\
 https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/theater/view-from-the-bridge-review-sam-rockw
 **Word of the Day: expound**\
 `This word has appeared in 61 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/14/learning/word-of-the-day-expound.html
-
-**What Do I Do With My Old Suits in My New Life?**\
-`A reader is leaving her office behind and wants help with a wardrobe transition.`\
-https://www.nytimes.com/2026/12/14/style/workwear-work-life-balance.html
 
