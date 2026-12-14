@@ -1,3 +1,7 @@
+**UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20**\
+`Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.`\
+https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html
+
 **How Investment in A.I. Is Driving Up Costs**\
 `As tech companies invest in artificial intelligence, the costs of electronics are rising in unexpected sectors, like construction. Our chief economics correspondent Ben Casselman explains how the technology that our economy is most reliant on is also a big driver of inflation.`\
 https://www.nytimes.com/video/business/100000011337561/how-investment-in-ai-is-driving-up-costs.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html
 **Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa**\
 `Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.`\
 https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html
-
-**Best Songs of 2026**\
-`Our critics picked their top 10 tracks of the year.`\
-https://www.nytimes.com/2026/12/14/arts/music/best-pop-songs.html
 
