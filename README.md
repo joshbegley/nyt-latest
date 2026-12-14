@@ -1,3 +1,7 @@
+**Congress Votes to Legalize Supersonic Flight Over U.S.**\
+`The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.`\
+https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html
+
 **Egypt’s Journalists on Trial**\
 `More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.`\
 https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/video/world/asia/100000011343393/china-earthquake-gansu-
 **Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close**\
 `The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.`\
 https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html
-
-**UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20**\
-`Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.`\
-https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html
 
