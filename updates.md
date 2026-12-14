@@ -1,3 +1,15 @@
+**Questions Swirl After Off-Duty Federal Border Agent Fatally Shoots Woman**\
+`The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.`\
+https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
+
+**The Art World Needs to Loosen Up**\
+`The art world needs to loosen up.`\
+https://www.nytimes.com/2026/12/14/opinion/art-sales-dealers-galleries.html
+
+**Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms**\
+`The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
+https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
+
 **17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang**\
 `The teenager is one of three young people accused in the Nov. 25 assault on Mr. Liang. Because of his age, he is the only one to be tried in adult court.`\
 https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
