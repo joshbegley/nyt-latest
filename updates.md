@@ -1,3 +1,7 @@
+**Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts**\
+`The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
+https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
+
 **A G20 Snub? Trump Leaves South Africa Off the Invite List**\
 `President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.`\
 https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html
