@@ -1,3 +1,7 @@
+**Trump Uses Misleading Arguments to Push His D.C. Construction Projects**\
+`President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding.`\
+https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html
+
 **17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Liang Jiecai**\
 `The teenager is one of three young people accused in the Nov. 25 assault on Mr. Liang. Because of his age, he is the only one to be tried in adult court.`\
 https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/14/nyregion/nyc-budgeting-affordabil
 **Why Did We Evolve to Dream? Scientists Want to Know.**\
 `You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.`\
 https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
-
-**Do Food Lovers Still Need M.F.K. Fisher?**\
-`As five of her seminal books on eating and appetite are reissued, Pete Wells takes a closer look at her cult and her blind spots.`\
-https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
 

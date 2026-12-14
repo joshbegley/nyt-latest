@@ -1,3 +1,7 @@
+**17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Liang Jiecai**\
+`The teenager is one of three young people accused in the Nov. 25 assault on Mr. Liang. Because of his age, he is the only one to be tried in adult court.`\
+https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
+
 **Why Does Every Restaurant Want to Be a ‘Neighborhood Restaurant’ These Days?**\
 `In theory, a neighborhood restaurant is anointed by, well, the neighborhood. But more businesses are declaring themselves such, sometimes before they even open.`\
 https://www.nytimes.com/2026/12/14/dining/neighborhood-restaurant.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html
 **Do Food Lovers Still Need M.F.K. Fisher?**\
 `As five of her seminal books on eating and appetite are reissued, Pete Wells takes a closer look at her cult and her blind spots.`\
 https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html
-
-**Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.**\
-`A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.`\
-https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html
 

@@ -1,3 +1,7 @@
+**17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Liang Jiecai**\
+`The teenager is one of three young people accused in the Nov. 25 assault on Mr. Liang. Because of his age, he is the only one to be tried in adult court.`\
+https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
+
 **Why Does Every Restaurant Want to Be a ‘Neighborhood Restaurant’ These Days?**\
 `In theory, a neighborhood restaurant is anointed by, well, the neighborhood. But more businesses are declaring themselves such, sometimes before they even open.`\
 https://www.nytimes.com/2026/12/14/dining/neighborhood-restaurant.html
