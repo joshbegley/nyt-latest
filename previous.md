@@ -62,7 +62,7 @@ https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.
 `President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding.`\
 https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html
 
-**17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Liang Jiecai**\
+**17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang**\
 `The teenager is one of three young people accused in the Nov. 25 assault on Mr. Liang. Because of his age, he is the only one to be tried in adult court.`\
 https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
 
@@ -138,7 +138,7 @@ https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-tr
 `President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.`\
 https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html
 
-**Entire Police Force in Oklahoma Resigns After 70-Year-Old Woman Is Tasered**\
+**Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered**\
 `The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
 https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
 

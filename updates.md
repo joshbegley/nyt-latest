@@ -1,3 +1,11 @@
+**17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang**\
+`The teenager is one of three young people accused in the Nov. 25 assault on Mr. Liang. Because of his age, he is the only one to be tried in adult court.`\
+https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
+
+**Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered**\
+`The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
+https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
+
 **The Local: N.Y.C. cookie buckets sure look familiar**\
 `Also, when more snow might arrive.`\
 https://www.nytimes.com/2026/12/14/briefing/sweet-marthas-cookie-jar.html

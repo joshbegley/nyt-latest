@@ -126,7 +126,7 @@ https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defens
 `A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.`\
 https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
 
-**Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms**\
+**Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms**\
 `The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.`\
 https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html
 
@@ -193,8 +193,4 @@ https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instag
 **Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before**\
 `Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.`\
 https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html
-
-**How a Tiny Chip Became America’s Biggest Weapon**\
-`China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.`\
-https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html
 
