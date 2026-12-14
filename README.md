@@ -38,7 +38,7 @@ https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html
 `The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.`\
 https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html
 
-**Questions Swirl After Off-Duty Border Agent Fatally Shoots Woman**\
+**Questions Swirl After Off-Duty Federal Border Agent Fatally Shoots Woman**\
 `The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.`\
 https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
 
@@ -79,7 +79,7 @@ https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html
 https://www.nytimes.com/2026/12/14/pageoneplus/corrections-dec-13-2026.html
 
 **The Art World Needs to Loosen Up**\
-`It’s all just too imperious. Let the new money in, let people get lucky and flip, celebrate the crypto guy who paid $6.2 million for that conceptual-art banana.`\
+`The art world needs to loosen up.`\
 https://www.nytimes.com/2026/12/14/opinion/art-sales-dealers-galleries.html
 
 **A Peek Inside a Secretive Semiconductor Factory in Taiwan**\
