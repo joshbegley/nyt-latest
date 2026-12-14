@@ -1,3 +1,7 @@
+**One Victim in Shooting at Indiana Mall, Official Says**\
+`The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening, a city spokeswoman said. The shooting prompted a large police response and the evacuation of the mall.`\
+https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html
+
 **Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn**\
 `A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.`\
 https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html
