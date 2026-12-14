@@ -1,3 +1,11 @@
+**G.M. and Ford Race to Try to Catch Up to China on Batteries**\
+`The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.`\
+https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html
+
+**World Leaders Head to Florida for G20 Hosted by Trump**\
+`The world’s major leaders traveled to South Florida for the annual Group of 20 meeting, which President Trump is hosting.`\
+https://www.nytimes.com/video/us/100000011343382/g20-summit-trump-xi-putin-florida.html
+
 **After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child**\
 `A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.`\
 https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html
@@ -10,7 +18,7 @@ https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-sc
 `President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.`\
 https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html
 
-**Oklahoma Town’s Police Resign After Video of 70-Year-Old Woman’s Traffic Stop Goes Viral**\
+**Entire Police Force in Oklahoma Resigns After 70-Year-Old Woman Is Tasered**\
 `The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.`\
 https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html
 
@@ -98,13 +106,13 @@ https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-ir
 `As China bites into European industry, Brussels is racing to keep the continent in business.`\
 https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html
 
-**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
-`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
-https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
-
 **Hollywood Is Finally Giving Great Gay Roles to Gay Actors**\
 `Gay artists and gay characters abound this Oscar season.`\
 https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html
+
+**Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing**\
+`A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.`\
+https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html
 
 **What to Know About the G20 Meeting of World Leaders**\
 `The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.`\
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html
 **‘A Lightning Rod for So Much of Our Political Angst’: 3 Legal Experts on the Supreme Court**\
 `Three views on the importance, or not, of court reform.`\
 https://www.nytimes.com/2026/12/14/opinion/supreme-court-reform.html
-
-**Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca’**\
-`Warner Bros. unwittingly helped a cookbook author, a software consultant and a retired golf pro reclaim the rights to the play that became the classic film.`\
-https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html
-
-**A Bathroom Break for Cabbies and For-Hire Drivers**\
-`The city has made parking spaces that were once reserved for trucks available to the drivers, who had struggled to park to use a restroom or have a meal.`\
-https://www.nytimes.com/2026/12/14/nyregion/a-bathroom-break-for-cabbies-and-for-hire-drivers.html
 
