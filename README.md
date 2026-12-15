@@ -1,3 +1,7 @@
+**What Are Your 2027 Anti-Resolutions?**\
+`We want to know.`\
+https://www.nytimes.com/2026/12/15/briefing/what-are-your-2027-anti-resolutions.html
+
 **Minnesota Charges Immigration Agent With Murder**\
 `Also, the F.D.A. approves a blood test to detect multiple cancers. Here’s the latest at the end of Tuesday.`\
 https://www.nytimes.com/2026/12/15/briefing/minnesota-immigration-agent-charges.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/fashion/craftsmanship-lace-tarmo-thorstrom-fi
 **How Russian Operators Used AI to Lure Foreigners Into War in Ukraine**\
 `Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.`\
 https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html
-
-**Planes Collide at J.F.K. Airport, Leaving 3 Injured**\
-`Two planes collided on a taxiway at John F. Kennedy International Airport after midnight on Tuesday. Officials said that three people sustained minor injuries and passengers on both planes were evacuated and taken back to the terminal.`\
-https://www.nytimes.com/video/us/100000011345797/jfk-plane-collision-injuries.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
