@@ -1,3 +1,7 @@
+**An Italian Artisan Creates Elaborate Displays in Glass**\
+`Complex centerpieces and unusual chandeliers are just a few of Simone Crestani’s creations.`\
+https://www.nytimes.com/2026/12/15/fashion/craftsmanship-glass-simone-crestani-italy.html
+
 **One Last Great Outfit**\
 `Don’t underestimate the element of surprise.`\
 https://www.nytimes.com/2026/12/15/style/carson-nobel-most-stylish.html
