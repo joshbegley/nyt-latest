@@ -1,3 +1,7 @@
+**In 2026, Joy, and More Joy Filled Sports**\
+`The World Cup brought so many people together across the United States, Canada and Mexico, and then the Knicks won the championship. Celebrations ignited.`\
+https://www.nytimes.com/2026/12/15/sports/joy-sports-world-cup-titles.html
+
 **Ruth Patir Navigates Complicated Motherhood**\
 `The Jewish Museum is hosting the U.S. premiere of Ruth Patir’s “(M)otherland” video installations originally intended for the Israel pavilion at the Venice Biennale.`\
 https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-museum-venice-biennale.html
@@ -118,13 +122,13 @@ https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sa
 `Jan. 1 is going to be a big day.`\
 https://www.nytimes.com/2026/12/15/opinion/republicans-public-schools-tax.html
 
-**Airport Strikes in Europe: What to Know About Potential Delays and Cancellations**\
-`Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.`\
-https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html
-
 **A Czech Home Designed by, and for, an Artist**\
 `Lucie Jindrak Skrivankova and her creative cohort designed every aspect of her sub-1,000-square-foot second home not far from Prague.`\
 https://www.nytimes.com/2026/12/15/realestate/a-czech-home-designed-by-and-for-an-artist.html
+
+**Airport Strikes in Europe: What to Know About Potential Delays and Cancellations**\
+`Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.`\
+https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html
 
 **Universal Child Care in New York May Depend on a ‘Volatile Source of Money’**\
 `New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated but may aim to close.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/style/matt-damon-david-letterman-gilded-age-c
 **How Bird Flu on a Utah Mink Farm Could Turn Into a Deadly ‘Experiment’**\
 `Minks have airways ominously similar to those in people — which makes them more likely than other species to incubate an airborne human pandemic.`\
 https://www.nytimes.com/2026/12/15/science/mink-farm-bird-flu-outbreak.html
-
-**In Tennis, It Was a Time of Transition and Tension**\
-`Some familiar players continued to win, but a few succumbed to injuries and shut down.`\
-https://www.nytimes.com/2026/12/15/sports/tennis/tennis-year-end-players.html
 

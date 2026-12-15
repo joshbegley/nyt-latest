@@ -1,3 +1,7 @@
+**In 2026, Joy, and More Joy Filled Sports**\
+`The World Cup brought so many people together across the United States, Canada and Mexico, and then the Knicks won the championship. Celebrations ignited.`\
+https://www.nytimes.com/2026/12/15/sports/joy-sports-world-cup-titles.html
+
 **Universal Child Care in New York May Depend on a ‘Volatile Source of Money’**\
 `New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated but may aim to close.`\
 https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html
