@@ -1,3 +1,7 @@
+**States Sue Federal Regulator Over New Prediction Market Rule**\
+`In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.`\
+https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html
+
 **From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban**\
 `Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.`\
 https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html

@@ -16,7 +16,7 @@ https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.ht
 
 **States Sue Federal Regulator Over New Prediction Market Rule**\
 `In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.`\
-https://www.nytimes.com/2026/12/14/business/states-sue-federal-regulator-over-new-prediction-market-rule.html
+https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html
 
 **China Wants to Encourage Spending, but Consumers Are Holding Back**\
 `The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.`\
