@@ -1,3 +1,11 @@
+**NYT Spelling Bee Answers for December 15, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/15/crosswords/spelling-bee-forum.html
+
+**Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang**\
+`More sophisticated fare gates are now scheduled in 200 of the system’s 472 stations after video showed three youths accused in the fatal beating of Liang Jiecai had skipped the fare.`\
+https://www.nytimes.com/2026/12/15/nyregion/jacky-liang-subway-gates-hochul.html
+
 **At Least 2 Injured in Plane Collision at J.F.K.**\
 `The people sustained minor injuries after one plane appeared to have backed into another at Kennedy International Airport, officials said.`\
 https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/video/dining/100000011344194/maple-cardamom-sticky-buns.
 **The Local: N.Y.C. cookie buckets sure look familiar**\
 `Also, when more snow might arrive.`\
 https://www.nytimes.com/2026/12/14/briefing/sweet-marthas-cookie-jar.html
-
-**John Turturro Explains the Moral Code of Pickpockets**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was John Turturro for his role in “The Only Living Pickpocket in New York.”`\
-https://www.nytimes.com/video/magazine/100000011336006/john-turturro-explains-the-moral-code-of-pickpockets.html
-
-**Why Amanda Seyfried Didn’t Like Billy Evans**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
-https://www.nytimes.com/video/magazine/100000011343170/why-amanda-seyfried-didnt-like-billy-evans.html
 
