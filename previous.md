@@ -1,3 +1,7 @@
+**South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone**\
+`Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.`\
+https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html
+
 **World Leaders and Billionaires Dine With Trump at G20 Dinner**\
 `President Trump hosted a dinner at Mar-a-Lago for world leaders and several billionaires as part of the Group of 20 summit in South Florida.`\
 https://www.nytimes.com/video/us/politics/100000011345502/trump-g20-dinner-mar-a-lago.html
