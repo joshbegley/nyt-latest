@@ -1,3 +1,11 @@
+**World Leaders and Billionaires Dine With Trump at G20 Dinner**\
+`President Trump hosted a dinner at Mar-a-Lago for world leaders and several billionaires as part of the Group of 20 summit in South Florida.`\
+https://www.nytimes.com/video/us/politics/100000011345502/trump-g20-dinner-mar-a-lago.html
+
+**Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats**\
+`The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.`\
+https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html
+
 **At Least 3 Injured in Plane Collision at J.F.K.**\
 `One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.`\
 https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html

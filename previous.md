@@ -1,3 +1,7 @@
+**World Leaders and Billionaires Dine With Trump at G20 Dinner**\
+`President Trump hosted a dinner at Mar-a-Lago for world leaders and several billionaires as part of the Group of 20 summit in South Florida.`\
+https://www.nytimes.com/video/us/politics/100000011345502/trump-g20-dinner-mar-a-lago.html
+
 **NYT Spelling Bee Answers for December 15, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/15/crosswords/spelling-bee-forum.html
@@ -90,8 +94,8 @@ https://www.nytimes.com/video/nyregion/100000011344997/teenager-adult-trial-subw
 `The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.`\
 https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html
 
-**U.S. Says It Has Reached Trade Deals With India and Vietnam**\
-`The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.`\
+**Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats**\
+`The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.`\
 https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html
 
 **A Collaborative Student Art Exhibition That Brought 12 Schools Together**\
@@ -185,8 +189,4 @@ https://www.nytimes.com/video/dining/100000011344217/shrimp-fra-diavolo.html
 **Maple Cardamom Sticky Buns**\
 `With their spiced filling and buttery maple glaze, these pillowy sticky buns are the chic older cousins of a classic cinnamon roll.`\
 https://www.nytimes.com/video/dining/100000011344194/maple-cardamom-sticky-buns.html
-
-**The Local: N.Y.C. cookie buckets sure look familiar**\
-`Also, when more snow might arrive.`\
-https://www.nytimes.com/2026/12/14/briefing/sweet-marthas-cookie-jar.html
 
