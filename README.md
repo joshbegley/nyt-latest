@@ -1,6 +1,6 @@
 **A Surge of ICE Car Chases, and the Foreigners Duped Into Fighting for Russia**\
 `Plus, Campbell’s discontinues a pantry classic.`\
-https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-car-chases-foreigners-fighting-for-russia-campbells-onion-soup.html
+https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-russia-campbells-nvidia.html
 
 **The Toll of E.P.A. Rollbacks in One Texas Town**\
 `A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.`\
