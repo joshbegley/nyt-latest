@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/14/business/states-sue-federal-regulator-over-ne
 https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html
 
 **Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang**\
-`Some people on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
+`Some on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
 https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html
 
 **Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans**\

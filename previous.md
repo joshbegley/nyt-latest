@@ -1,3 +1,15 @@
+**Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will**\
+`Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.`\
+https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html
+
+**States Sue Federal Regulator Over New Prediction Market Rule**\
+`In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.`\
+https://www.nytimes.com/2026/12/14/business/states-sue-federal-regulator-over-new-prediction-market-rule.html
+
+**China Wants to Encourage Spending, but Consumers Are Holding Back**\
+`The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.`\
+https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html
+
 **Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang**\
 `Some people on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
 https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html
@@ -177,16 +189,4 @@ https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
 **Dozens of Workers Missing in India After Mine Explosion**\
 `A government-owned mine collapsed in India on Sunday, killing at least one person and leaving more than 50 trapped, officials said. Rescuers continued to search for workers on Monday.`\
 https://www.nytimes.com/video/world/asia/100000011343774/missing-workers-mine-india-explosion.html
-
-**Right and Wrong in the Ukraine War**\
-`Readers respond to a news article about President Vladimir Putin’s newest war threats. Also: Regulating gas station drugs; water woes in Texas; a Canadian complaint for the U.S.`\
-https://www.nytimes.com/2026/12/14/opinion/right-and-wrong-in-the-ukraine-war.html
-
-**Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?**\
-`Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.`\
-https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html
-
-**Trump Media Shareholders Approve Merger With Nuclear Fusion Company**\
-`President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.`\
-https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html
 

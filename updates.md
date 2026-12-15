@@ -1,3 +1,15 @@
+**Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will**\
+`Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.`\
+https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html
+
+**States Sue Federal Regulator Over New Prediction Market Rule**\
+`In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.`\
+https://www.nytimes.com/2026/12/14/business/states-sue-federal-regulator-over-new-prediction-market-rule.html
+
+**China Wants to Encourage Spending, but Consumers Are Holding Back**\
+`The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.`\
+https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html
+
 **Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang**\
 `Some people on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
 https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html
