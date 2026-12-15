@@ -1,3 +1,7 @@
+**Venezuela Announces Presidential Pardons for Over 1,000 People**\
+`Venezuela’s interim president announced a decree pardoning more than 1,000 people, including political prisoners. Some of the freed detainees reunited with their families in the country’s capital city of Caracas.`\
+https://www.nytimes.com/video/world/americas/100000011345959/venezuela-president-pardons-detainees.html
+
 **The Best Breakup Lines**\
 `“I knew we would always be together — until today.”`\
 https://www.nytimes.com/2026/12/15/briefing/the-best-breakup-lines.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/opinion/editorials/communities-fund-reading-f
 **Book Review: ‘Fabrications,’ by Zachary Mason**\
 `“Fabrications,” by Zachary Mason, considers the ways artificial intelligence might shape existence, from the mundane to the absurd.`\
 https://www.nytimes.com/2026/12/15/books/review/fabrications-zachary-mason.html
-
-**Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.**\
-`Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.`\
-https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html
 
