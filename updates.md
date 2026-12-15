@@ -1,3 +1,7 @@
+**Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’**\
+`Ratings are down from last season, and a survey by Skydance, CBS’s owner, showed some viewers disapproved of the news division’s direction under Bari Weiss and David Ellison.`\
+https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html
+
 **Minneapolis Prosecutor Has Pushed for Answers in Immigration Crackdown Cases**\
 `Mary Moriarty has brought cases against federal agents that could test the bounds of legal immunity for immigration officials.`\
 https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html
