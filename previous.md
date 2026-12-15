@@ -1,3 +1,11 @@
+**A.O.C. Doesn’t Need the White House**\
+`Representative Alexandria Ocasio-Cortez’s decision to run for the Senate, rather than the White House, has disappointed some on the left. Michelle Cottle argues on “The Opinions” that Ocasio-Cortez has plenty of time to run for president. “Compared to the geriatric parade of people we’ve had running for president, she can just sit in the Senate for decades, and it still will be better,” she says.`\
+https://www.nytimes.com/video/opinion/100000011335500/aoc-doesnt-need-the-white-house.html
+
+**Jamelle Bouie Crowns Politics’ Biggest Loser**\
+`Who had the worst year in politics? For the columnist Jamelle Bouie, it’s Defense Secretary Pete Hegseth. On “The Opinions,” he argues that Hegseth helped push the country into a disastrous war with Iran, hurt Republicans in the midterms and drove away allies in Congress and the Pentagon. “I wouldn’t trust this guy to be dogcatcher,” Jamelle says.`\
+https://www.nytimes.com/video/opinion/100000011344371/jamelle-bouie-crowns-politics-biggest-loser.html
+
 **The Cancer Curse of the Egbert Family**\
 `For generations, cancer followed the Egbert family, killing one person after another. After his own diagnosis, can Ben Egbert beat the odds?`\
 https://www.nytimes.com/interactive/2026/12/14/well/cancer-family-history-genetics-egbert.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-chec
 **17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang**\
 `The teenager is one of three young people accused in the Nov. 25 assault on Liang Jiecai. Because of his age, he is the only one to be tried in adult court.`\
 https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html
-
-**Why Does Every Restaurant Want to Be a ‘Neighborhood Restaurant’ These Days?**\
-`In theory, a neighborhood restaurant is anointed by, well, the neighborhood. But more businesses are declaring themselves such, sometimes before they even open.`\
-https://www.nytimes.com/2026/12/14/dining/neighborhood-restaurant.html
-
-**What Is the G20?**\
-`Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world’s economic output.`\
-https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html
 
