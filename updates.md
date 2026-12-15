@@ -1,3 +1,15 @@
+**Pennsylvania Will Join the National Voucher Program Dividing Democrats**\
+`Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.`\
+https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html
+
+**Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal**\
+`The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.`\
+https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html
+
+**Anne Carson Accepted Her Nobel Prize in Cowboy Boots and Tails**\
+`A look that nodded at tradition and added a spritz of surprise.`\
+https://www.nytimes.com/2026/12/15/style/anne-carson-nobel-prize-most-stylish.html
+
 **Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal**\
 `The justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.`\
 https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html

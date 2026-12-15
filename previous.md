@@ -1,5 +1,9 @@
+**Pennsylvania Will Join the National Voucher Program Dividing Democrats**\
+`Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.`\
+https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html
+
 **Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal**\
-`The justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.`\
+`The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.`\
 https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html
 
 **Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight**\
@@ -10,9 +14,9 @@ https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html
 `Complex centerpieces and unusual chandeliers are just a few of Simone Crestani’s creations.`\
 https://www.nytimes.com/2026/12/15/fashion/craftsmanship-glass-simone-crestani-italy.html
 
-**One Last Great Outfit**\
-`Don’t underestimate the element of surprise.`\
-https://www.nytimes.com/2026/12/15/style/carson-nobel-most-stylish.html
+**Anne Carson Accepted Her Nobel Prize in Cowboy Boots and Tails**\
+`A look that nodded at tradition and added a spritz of surprise.`\
+https://www.nytimes.com/2026/12/15/style/anne-carson-nobel-prize-most-stylish.html
 
 **Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM**\
 `General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/learning/is-there-a-limit-to-what-we-should-d
 **Restaurant Review: Wilde’s in Los Angeles**\
 `At Wilde’s in the Los Feliz neighborhood, the alchemy of English cooking and Mediterranean sensibilities is perfectly at home in Southern California.`\
 https://www.nytimes.com/2026/12/15/dining/wildes-pub-los-angeles-review.html
-
-**Why Homeless People in This Twin City Are Going Into Hiding**\
-`As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.`\
-https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html
 
