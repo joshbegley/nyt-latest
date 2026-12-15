@@ -1,3 +1,11 @@
+**A Former Tesla Executive Could Succeed Mary Barra at G.M.**\
+`General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.`\
+https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html
+
+**F.D.A. Approves Blood Test to Detect a Range of Cancers**\
+`The test, Galleri, is already sold in the United States, but the approval could open the door for wider use and insurance coverage.`\
+https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
+
 **Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump**\
 `Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html
