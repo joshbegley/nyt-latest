@@ -1,3 +1,7 @@
+**Why This G20 Summit Is Unprecedented**\
+`The G20 summit is being held on President Trump’s private properties, in an untraditional arrangement. Our White House correspondent Katie Rogers describes the scene in Florida.`\
+https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html
+
 **A New York Times visual analysis revealed flawed and fatal decisions in the shooting of Pretti.**\
 `Mr. Pretti suffered 10 gunshot wounds, according to charges filed by prosecutors on Tuesday.`\
 https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html

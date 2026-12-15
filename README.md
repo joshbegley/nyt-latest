@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-prome
 `State officials said Tuesday that their investigation of the killing of Ms. Good during immigration protests in January was not complete.`\
 https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html
 
-**Before a Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey**\
+**Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey**\
 `It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.`\
 https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html
 
