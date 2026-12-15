@@ -1,3 +1,7 @@
+**Michelin Awards New Stars for New York, Chicago and Washington**\
+`Philadelphia and Boston received no new stars as the restaurant guide announced its 2027 ratings for the five cities.`\
+https://www.nytimes.com/2026/12/14/dining/michelin-star-awards-new-york-chicago-washington-dc.html
+
 **Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang**\
 `Some on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
 https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html

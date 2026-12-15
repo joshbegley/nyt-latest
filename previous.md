@@ -1,3 +1,7 @@
+**Michelin Awards New Stars for New York, Chicago and Washington**\
+`Philadelphia and Boston received no new stars as the restaurant guide announced its 2027 ratings for the five cities.`\
+https://www.nytimes.com/2026/12/14/dining/michelin-star-awards-new-york-chicago-washington-dc.html
+
 **Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will**\
 `Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.`\
 https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html
 **Border Agent Shooting in ‘Road Rage Incident’ Sparks Demand for Answers**\
 `Few details have emerged in the days since Olivia Kim Quinn was fatally shot by an off-duty federal agent in San Francisco, and no arrests have been made.`\
 https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
-
-**Dozens of Workers Missing in India After Mine Explosion**\
-`A government-owned mine collapsed in India on Sunday, killing at least one person and leaving more than 50 trapped, officials said. Rescuers continued to search for workers on Monday.`\
-https://www.nytimes.com/video/world/asia/100000011343774/missing-workers-mine-india-explosion.html
 
