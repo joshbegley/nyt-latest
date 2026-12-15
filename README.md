@@ -1,3 +1,7 @@
+**U.S. Says It Has Reached Trade Deals With India and Vietnam**\
+`The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.`\
+https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html
+
 **A Collaborative Student Art Exhibition That Brought 12 Schools Together**\
 `Inspired by our annual Coming of Age contest, a cohort of New England schools hosted a student-curated exhibit of work that addressed the question, “What’s it like to be a teenager in 2026?”`\
 https://www.nytimes.com/2026/12/14/learning/a-collaborative-student-art-exhibition-that-brought-12-schools-together.html
@@ -130,8 +134,8 @@ https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html
 `The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.`\
 https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html
 
-**Questions Swirl After Off-Duty Federal Border Agent Fatally Shoots Woman**\
-`The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.`\
+**Border Agent Shooting in ‘Road Rage Incident’ Sparks Demand for Answers**\
+`Few details have emerged in the days since Olivia Kim Quinn was fatally shot by an off-duty federal agent in San Francisco, and no arrests have been made.`\
 https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
 
 **Dozens of Workers Missing in India After Mine Explosion**\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/arts/music/handel-messiah-spanish-mesias-san-
 **Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit**\
 `President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.`\
 https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html
-
-**Wife of Killers’ Guitarist Said She Jumped From Window to Escape Burglars**\
-`Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.`\
-https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html
 
