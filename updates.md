@@ -1,3 +1,11 @@
+**‘Housing First’ Can Be Deadly for Addicted Homeless People**\
+`Treatment is crucial.`\
+https://www.nytimes.com/2026/12/15/opinion/housing-first-can-be-deadly-for-addicted-homeless-people.html
+
+**The Times Pages You Couldn’t Throw Away**\
+`To mark 175 years of the paper, editors asked readers to dig through their own archives. Here’s what they saw.`\
+https://www.nytimes.com/2026/12/15/us/times-papers-archive-175.html
+
 **When Disaster Aid Suddenly Stops**\
 `The Trump administration has halted assistance to Minnesota, and more news.`\
 https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html
