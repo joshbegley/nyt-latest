@@ -1,3 +1,11 @@
+**Minneapolis Prosecutor Has Pushed for Answers in Immigration Crackdown Cases**\
+`Mary Moriarty has brought cases against federal agents that could test the bounds of legal immunity for immigration officials.`\
+https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html
+
+**Live Updates: Minnesota Charges Immigration Agent With Murder in Pretti Shooting**\
+`Alex Pretti, a nurse, was killed on his knees during the Minneapolis crackdown. The Justice Department is expected to resist a trial in state court on the second-degree murder charges.`\
+https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
+
 **Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth**\
 `The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.`\
 https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-russia-campbells-n
 **The Toll of E.P.A. Rollbacks in One Texas Town**\
 `A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.`\
 https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html
-
-**NYT Connections Answers for December 16, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
-https://www.nytimes.com/2026/12/15/crosswords/connections-companion-1284.html
-
-**NYT Strands Hints for December 16, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
-https://www.nytimes.com/2026/12/15/crosswords/strands-sidekick-1018.html
 
