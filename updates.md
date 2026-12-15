@@ -1,3 +1,7 @@
+**U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo**\
+`The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.`\
+https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html
+
 **The Supreme Court’s Silence on the Ten Commandments Cases**\
 `Readers respond to a decision about court cases involving religion in public schools. Also: What is America’s moral code?`\
 https://www.nytimes.com/2026/12/15/opinion/supreme-court-ten-commandments.html

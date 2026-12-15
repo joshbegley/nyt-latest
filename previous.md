@@ -1,3 +1,7 @@
+**U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo**\
+`The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.`\
+https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html
+
 **The Supreme Court’s Silence on the Ten Commandments Cases**\
 `Readers respond to a decision about court cases involving religion in public schools. Also: What is America’s moral code?`\
 https://www.nytimes.com/2026/12/15/opinion/supreme-court-ten-commandments.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/pageoneplus/corrections-dec-15-2026.html
 **A.I. Discovers Possible Errors or Fraud in Hundreds of Science Papers**\
 `Researchers once feared A.I. would enable greater deception in research. Now it is helping to ferret out inaccuracies and raising concerns about the quality of published findings.`\
 https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html
-
-**We Bought Diamonds on TikTok Shop … for Journalism**\
-`Lab-grown diamonds are upending the gemstone market. Here’s how to shop smarter.`\
-https://www.nytimes.com/2026/12/15/podcasts/we-bought-diamonds-on-tiktok-shop-for-journalism.html
 
