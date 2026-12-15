@@ -1,3 +1,7 @@
+**They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’**\
+`Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.`\
+https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html
+
 **A Ravishing ‘Penelope’ Sings Her Way Into the Epic**\
 `In this bracingly modern song cycle, a radiant Grace McLean plays the despairing wife from “The Odyssey” who waits 20 years for her husband to return from war.`\
 https://www.nytimes.com/2026/12/15/theater/penelope-musical-review.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/style/modern-love-the-best-breakup-lines-of-2
 **Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy**\
 `Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.`\
 https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html
-
-**Our Favorite Hidden Gem Books of 2026**\
-`The staff of the Book Review recommends unforgettable books that made our personal best-of-the-year lists.`\
-https://www.nytimes.com/2026/12/15/books/hidden-gems-books-favorites.html
 

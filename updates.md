@@ -1,3 +1,7 @@
+**They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’**\
+`Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.`\
+https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html
+
 **A Ravishing ‘Penelope’ Sings Her Way Into the Epic**\
 `In this bracingly modern song cycle, a radiant Grace McLean plays the despairing wife from “The Odyssey” who waits 20 years for her husband to return from war.`\
 https://www.nytimes.com/2026/12/15/theater/penelope-musical-review.html
