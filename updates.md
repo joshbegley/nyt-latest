@@ -1,3 +1,7 @@
+**Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans**\
+`Cans of cream of onion soup disappeared from store shelves this fall after the company discontinued the product in September, a change shoppers recently began to notice.`\
+https://www.nytimes.com/2026/12/14/us/campbells-cream-of-onion-soup-discontinued.html
+
 **A.O.C. Doesn’t Need the White House**\
 `Representative Alexandria Ocasio-Cortez’s decision to run for the Senate, rather than the White House, has disappointed some on the left. Michelle Cottle argues on “The Opinions” that Ocasio-Cortez has plenty of time to run for president. “Compared to the geriatric parade of people we’ve had running for president, she can just sit in the Senate for decades, and it still will be better,” she says.`\
 https://www.nytimes.com/video/opinion/100000011335500/aoc-doesnt-need-the-white-house.html
