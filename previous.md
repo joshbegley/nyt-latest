@@ -62,8 +62,8 @@ https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-rati
 `Mary Moriarty has brought cases against federal agents that could test the bounds of legal immunity for immigration officials.`\
 https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html
 
-**Live Updates: Minnesota Charges Immigration Agent With Murder in Pretti Shooting**\
-`Alex Pretti, a nurse, was killed during the Minneapolis crackdown in January. The Justice Department is expected to resist a trial in state court on the second-degree murder charges.`\
+**Live Updates: Minnesota Seeks Arrest of Agent Charged With Murder in Alex Pretti Shooting**\
+`The charges in state court set up a possible standoff with the Trump administration over attempts to prosecute the Border Patrol agent, who is based in Texas.`\
 https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
 
 **Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth**\

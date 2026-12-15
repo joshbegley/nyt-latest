@@ -1,3 +1,7 @@
+**Live Updates: Minnesota Seeks Arrest of Agent Charged With Murder in Alex Pretti Shooting**\
+`The charges in state court set up a possible standoff with the Trump administration over attempts to prosecute the Border Patrol agent, who is based in Texas.`\
+https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
+
 **Alex Pretti Was a Nurse and Legal Gun Owner Who Had Protested ICE**\
 `Mr. Pretti, a U.S. citizen raised in Wisconsin, was fatally shot by federal agents in January in Minneapolis. “He was a happy guy,” a colleague said shortly after the killing.`\
 https://www.nytimes.com/2026/12/15/us/alex-pretti-nurse-ice-protest.html
