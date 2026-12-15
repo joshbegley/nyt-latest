@@ -1,3 +1,7 @@
+**Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump**\
+`The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.`\
+https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html
+
 **Nvidia Leader Won’t Be Among the Billionaires at the G20 Dinner**\
 `The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.`\
 https://www.nytimes.com/2026/12/14/us/politics/billionaires-will-gather-at-trumps-mar-a-lago-g20-dinner.html
