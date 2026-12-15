@@ -1,3 +1,7 @@
+**Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang**\
+`Some people on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
+https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html
+
 **Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans**\
 `Cans of cream of onion soup disappeared from store shelves this fall after the company discontinued the product in September, a change shoppers recently began to notice.`\
 https://www.nytimes.com/2026/12/14/us/campbells-cream-of-onion-soup-discontinued.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html
 **Trump Media Shareholders Approve Merger With Nuclear Fusion Company**\
 `President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.`\
 https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html
-
-**Trump Uses Misleading Arguments to Push His D.C. Construction Projects**\
-`President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding.`\
-https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html
 
