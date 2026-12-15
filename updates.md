@@ -1,3 +1,11 @@
+**U.S. Says It Has Reached Trade Deals With India and Vietnam**\
+`The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.`\
+https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html
+
+**Border Agent Shooting in ‘Road Rage Incident’ Sparks Demand for Answers**\
+`Few details have emerged in the days since Olivia Kim Quinn was fatally shot by an off-duty federal agent in San Francisco, and no arrests have been made.`\
+https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
+
 **A Collaborative Student Art Exhibition That Brought 12 Schools Together**\
 `Inspired by our annual Coming of Age contest, a cohort of New England schools hosted a student-curated exhibit of work that addressed the question, “What’s it like to be a teenager in 2026?”`\
 https://www.nytimes.com/2026/12/14/learning/a-collaborative-student-art-exhibition-that-brought-12-schools-together.html
