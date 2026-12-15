@@ -1,3 +1,15 @@
+**Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
+`Eric Ulrich, who served briefly under Mayor Eric Adams, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
+https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
+
+**Italian Coastal Cooking Docks in SoHo**\
+`Levanto offers the flavors of the Ligurian Coast, Satoru Tanaka brings a trio of Japanese restaurants to TriBeCa and more food news.`\
+https://www.nytimes.com/2026/12/15/dining/italian-coastal-cooking-docks-in-soho.html
+
+**Trump Holds Power to Decide Future of an Agency Related to Civil Rights Era**\
+`Congress stalled for months on renewing the mandate for a board releasing records from unresolved civil rights-era cases.`\
+https://www.nytimes.com/2026/12/15/us/civil-rights-cold-cases-review-board-congress-trump.html
+
 **Venezuela Announces Presidential Pardons for Over 1,000 People**\
 `Venezuela’s interim president announced a decree pardoning more than 1,000 people, including political prisoners. Some of the freed detainees reunited with their families in the country’s capital city of Caracas.`\
 https://www.nytimes.com/video/world/americas/100000011345959/venezuela-president-pardons-detainees.html

@@ -1,3 +1,15 @@
+**Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
+`Eric Ulrich, who served briefly under Mayor Eric Adams, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
+https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
+
+**Italian Coastal Cooking Docks in SoHo**\
+`Levanto offers the flavors of the Ligurian Coast, Satoru Tanaka brings a trio of Japanese restaurants to TriBeCa and more food news.`\
+https://www.nytimes.com/2026/12/15/dining/italian-coastal-cooking-docks-in-soho.html
+
+**Trump Holds Power to Decide Future of an Agency Related to Civil Rights Era**\
+`Congress stalled for months on renewing the mandate for a board releasing records from unresolved civil rights-era cases.`\
+https://www.nytimes.com/2026/12/15/us/civil-rights-cold-cases-review-board-congress-trump.html
+
 **Venezuela Announces Presidential Pardons for Over 1,000 People**\
 `Venezuela’s interim president announced a decree pardoning more than 1,000 people, including political prisoners. Some of the freed detainees reunited with their families in the country’s capital city of Caracas.`\
 https://www.nytimes.com/video/world/americas/100000011345959/venezuela-president-pardons-detainees.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/video/insider/100000011329981/our-new-media-columnist-lo
 **The Christmas Music Playlist Never Seems to Change**\
 `You can expect to hear “Last Christmas” next Christmas while newer songs seldom enter the seasonal canon.`\
 https://www.nytimes.com/2026/12/15/arts/music/why-no-new-holiday-song-hits.html
-
-**Word of the Day: aerie**\
-`This word has appeared in 16 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/15/learning/word-of-the-day-aerie.html
-
-**How to Help Students Fall in Love With Reading**\
-`To make a meaningful contribution to our nation’s young people, we encourage you to donate to First Book.`\
-https://www.nytimes.com/2026/12/15/opinion/editorials/communities-fund-reading-first-book.html
-
-**Book Review: ‘Fabrications,’ by Zachary Mason**\
-`“Fabrications,” by Zachary Mason, considers the ways artificial intelligence might shape existence, from the mundane to the absurd.`\
-https://www.nytimes.com/2026/12/15/books/review/fabrications-zachary-mason.html
 
