@@ -7,7 +7,7 @@ https://www.nytimes.com/2026/12/15/theater/lesley-manville-les-liaisons-dangereu
 https://www.nytimes.com/2026/12/15/sports/joy-sports-world-cup-titles.html
 
 **Ruth Patir Navigates Complicated Motherhood**\
-`The Jewish Museum is hosting the U.S. premiere of Ruth Patir’s “(M)otherland” video installations originally intended for the Israel pavilion at the Venice Biennale.`\
+`The Jewish Museum is hosting the U.S. premiere of Ruth Patir’s “(M)otherland” video installations originally intended for the 2024 Israel pavilion at the Venice Biennale.`\
 https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-museum-venice-biennale.html
 
 **Venezuela Pardons More Than 1,000 People, Including Political Prisoners**\
