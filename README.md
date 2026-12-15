@@ -55,7 +55,7 @@ https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-rati
 https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html
 
 **Live Updates: Minnesota Charges Immigration Agent With Murder in Pretti Shooting**\
-`Alex Pretti, a nurse, was killed on his knees during the Minneapolis crackdown. The Justice Department is expected to resist a trial in state court on the second-degree murder charges.`\
+`Alex Pretti, a nurse, was killed during the Minneapolis crackdown in January. The Trump administration is expected to resist a state trial. Watch prosecutors discuss the charges.`\
 https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
 
 **Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth**\

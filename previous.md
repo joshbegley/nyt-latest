@@ -1,3 +1,7 @@
+**Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas**\
+`In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.`\
+https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html
+
 **Broadway’s ‘Galileo’ Musical Will Close After Brief Run**\
 `The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10.`\
 https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.ht
 **A Ravishing ‘Penelope’ Sings Her Way Into the Epic**\
 `In this bracingly modern song cycle, a radiant Grace McLean plays the despairing wife from “The Odyssey” who waits 20 years for her husband to return from war.`\
 https://www.nytimes.com/2026/12/15/theater/penelope-musical-review.html
-
-**Storm Over Florida Dumps a Month of Rain in a Day**\
-`A powerful storm swept the southeastern United States on Monday, setting records for December rainfall in parts of Florida.`\
-https://www.nytimes.com/2026/12/15/weather/storm-florida-rainfall-totals-set-records.html
 
 **G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
 `Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\

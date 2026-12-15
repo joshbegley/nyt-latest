@@ -1,3 +1,7 @@
+**Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas**\
+`In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.`\
+https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html
+
 **Broadway’s ‘Galileo’ Musical Will Close After Brief Run**\
 `The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10.`\
 https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html
