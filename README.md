@@ -194,7 +194,7 @@ https://www.nytimes.com/2026/12/15/dining/classic-tiramisu-for-you.html
 `Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.`\
 https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html
 
-**G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
-`Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
+**G20 Live Updates: Trump to Answer Questions After Summit Ends**\
+`Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.`\
 https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 
