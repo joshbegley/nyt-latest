@@ -1,3 +1,7 @@
+**Dashcam Video Recorded Slain Driver Olivia Kim Quinn’s Rage**\
+`A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in her death.`\
+https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html
+
 **Live Updates: Minnesota Seeks Arrest of Agent Charged With Murder in Alex Pretti Shooting**\
 `The charges in state court set up a possible standoff with the Trump administration over attempts to prosecute the Border Patrol agent, who is based in Texas.`\
 https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice

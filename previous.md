@@ -1,3 +1,7 @@
+**Dashcam Video Recorded Slain Driver Olivia Kim Quinn’s Rage**\
+`A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in her death.`\
+https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html
+
 **US Soldier Says He Used Public Information for Polymarket Bet on Maduro’s Capture**\
 `The army sergeant took the unusual step of testifying in his own defense and said he used public, not classified, information in betting on Nicolás Maduro’s ouster from Venezuela.`\
 https://www.nytimes.com/2026/12/15/nyregion/nicolas-maduro-polymarket-bet-soldier.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/opinion/trump-corruption-boss-tweed.html
 **Classic Tiramisù for You**\
 `It’s a terrific no-bake dessert that can be assembled entirely in advance.`\
 https://www.nytimes.com/2026/12/15/dining/classic-tiramisu-for-you.html
-
-**They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’**\
-`Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.`\
-https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html
 
 **G20 Live Updates: Trump to Answer Questions After Summit Ends**\
 `Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.`\
