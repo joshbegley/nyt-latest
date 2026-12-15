@@ -1,3 +1,7 @@
+**‘Buena Vista Social Club’ Hits Rare Broadway Milestone: Profitability**\
+`The musical, which opened in 2025, has just one more month left in its Broadway run, but it will live on in touring productions.`\
+https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html
+
 **Media Matters**\
 `Meet our new media columnist.`\
 https://www.nytimes.com/2026/12/15/briefing/media-matters.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html
 **World Leaders and Billionaires Dine With Trump at G20 Dinner**\
 `President Trump hosted a dinner at Mar-a-Lago for world leaders and several billionaires as part of the Group of 20 summit in South Florida.`\
 https://www.nytimes.com/video/us/politics/100000011345502/trump-g20-dinner-mar-a-lago.html
-
-**NYT Spelling Bee Answers for December 15, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/15/crosswords/spelling-bee-forum.html
 
