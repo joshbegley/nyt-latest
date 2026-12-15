@@ -1,3 +1,15 @@
+**The Best Breakup Lines**\
+`“I knew we would always be together — until today.”`\
+https://www.nytimes.com/2026/12/15/briefing/the-best-breakup-lines.html
+
+**‘Even More Innovative in His Corruption Than Was Boss Tweed’**\
+`Who wants to take Corruptology 101?`\
+https://www.nytimes.com/2026/12/15/opinion/trump-corruption-boss-tweed.html
+
+**Classic Tiramisù for You**\
+`It’s a terrific no-bake dessert that can be assembled entirely in advance.`\
+https://www.nytimes.com/2026/12/15/dining/classic-tiramisu-for-you.html
+
 **They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’**\
 `Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.`\
 https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html
