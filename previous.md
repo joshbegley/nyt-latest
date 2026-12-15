@@ -6,9 +6,9 @@ https://www.nytimes.com/2026/12/15/crosswords/spelling-bee-forum.html
 `More sophisticated fare gates are now scheduled in 200 of the system’s 472 stations after video showed three youths accused in the fatal beating of Liang Jiecai had skipped the fare.`\
 https://www.nytimes.com/2026/12/15/nyregion/jacky-liang-subway-gates-hochul.html
 
-**At Least 2 Injured in Plane Collision at J.F.K.**\
-`The people sustained minor injuries after one plane appeared to have backed into another at Kennedy International Airport, officials said.`\
-https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html
+**At Least 3 Injured in Plane Collision at J.F.K.**\
+`One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.`\
+https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html
 
 **Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home**\
 `The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”`\

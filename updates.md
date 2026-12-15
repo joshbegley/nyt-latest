@@ -1,3 +1,7 @@
+**At Least 3 Injured in Plane Collision at J.F.K.**\
+`One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.`\
+https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html
+
 **NYT Spelling Bee Answers for December 15, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/15/crosswords/spelling-bee-forum.html
