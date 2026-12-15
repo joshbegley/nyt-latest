@@ -1,3 +1,11 @@
+**Ruth Patir Navigates Complicated Motherhood**\
+`The Jewish Museum is hosting the U.S. premiere of Ruth Patir’s “(M)otherland” video installations originally intended for the Israel pavilion at the Venice Biennale.`\
+https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-museum-venice-biennale.html
+
+**Venezuela Pardons More Than 1,000 People, Including Political Prisoners**\
+`A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.`\
+https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html
+
 **Pilot Who Dropped Political Leaflets Over Cuba Is Arrested in Florida**\
 `Steven Mylrea, 37, was detained Saturday. The authorities said he had failed to identify himself to sheriff’s deputies and walked onto a highway after a run-in at a Waffle House.`\
 https://www.nytimes.com/2026/12/15/us/steven-mylrea-canadian-pilot-cuba-arrested-florida.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/15/science/mink-farm-bird-flu-outbreak.html
 **In Tennis, It Was a Time of Transition and Tension**\
 `Some familiar players continued to win, but a few succumbed to injuries and shut down.`\
 https://www.nytimes.com/2026/12/15/sports/tennis/tennis-year-end-players.html
-
-**The Breakout Stars of 2026: Ella Langley, Inde Navarrette, Connor Storrie and More**\
-`Unfiltered, self-made, impossible to ignore: the artists who reshaped the conversation this year.`\
-https://www.nytimes.com/2026/12/15/arts/breakout-stars-2026-music-tv-movies.html
-
-**A Diagnosis Can Be a Blessing or a Curse**\
-`We often treat a diagnosis as a prelude to medical intervention, but the diagnosis itself is an intervention, with its own risks and benefits.`\
-https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html
 
