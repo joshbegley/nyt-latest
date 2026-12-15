@@ -1,3 +1,7 @@
+**Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’**\
+`Ratings are down from last season, and a survey by Skydance, CBS’s owner, showed some viewers disapproved of the news division’s direction under Bari Weiss and David Ellison.`\
+https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html
+
 **Minneapolis Prosecutor Has Pushed for Answers in Immigration Crackdown Cases**\
 `Mary Moriarty has brought cases against federal agents that could test the bounds of legal immunity for immigration officials.`\
 https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/15/briefing/media-matters.html
 **A Surge of ICE Car Chases, and the Foreigners Duped Into Fighting for Russia**\
 `Plus, Campbell’s discontinues a pantry classic.`\
 https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-russia-campbells-nvidia.html
-
-**The Toll of E.P.A. Rollbacks in One Texas Town**\
-`A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.`\
-https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html
 
