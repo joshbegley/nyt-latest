@@ -1,3 +1,19 @@
+**A Ravishing ‘Penelope’ Sings Her Way Into the Epic**\
+`In this bracingly modern song cycle, a radiant Grace McLean plays the despairing wife from “The Odyssey” who waits 20 years for her husband to return from war.`\
+https://www.nytimes.com/2026/12/15/theater/penelope-musical-review.html
+
+**Storm Over Florida Dumps a Month of Rain in a Day**\
+`A powerful storm swept the southeastern United States on Monday, setting records for December rainfall in parts of Florida.`\
+https://www.nytimes.com/2026/12/15/weather/storm-florida-rainfall-totals-set-records.html
+
+**The U.S. Has the Chips but China Controls the Robots**\
+`In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.`\
+https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html
+
+**G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day**\
+`Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.`\
+https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
+
 **In Trade Rivalry, the U.S. Has the Chips but China Controls the Robots**\
 `In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.`\
 https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html
