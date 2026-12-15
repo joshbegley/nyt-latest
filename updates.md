@@ -1,3 +1,15 @@
+**Read the Murder Charges Against Border Patrol Agent Jesus Ochoa**\
+`Mr. Ochoa is charged with second-degree murder in the death of Alex Pretti.`\
+https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html
+
+**Prosecutors Say Jesus Ochoa, Agent Who Shot Alex Pretti, Fired First and Multiple Times**\
+`Minnesota prosecutors said the immigration agent they charged with second-degree murder fired eight shots at Alex Pretti, striking him at least twice in the back.`\
+https://www.nytimes.com/2026/12/15/us/jesus-ochoa-agent-minnesota.html
+
+**‘Housing First’ Can Be Deadly for Addicted Homeless People**\
+`Treatment is crucial.`\
+https://www.nytimes.com/2026/12/15/opinion/housing-first-homeless-addiction.html
+
 **‘Housing First’ Can Be Deadly for Addicted Homeless People**\
 `Treatment is crucial.`\
 https://www.nytimes.com/2026/12/15/opinion/housing-first-can-be-deadly-for-addicted-homeless-people.html

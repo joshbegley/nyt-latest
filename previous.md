@@ -1,6 +1,14 @@
+**Read the Murder Charges Against Border Patrol Agent Jesus Ochoa**\
+`Mr. Ochoa is charged with second-degree murder in the death of Alex Pretti.`\
+https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html
+
+**Prosecutors Say Jesus Ochoa, Agent Who Shot Alex Pretti, Fired First and Multiple Times**\
+`Minnesota prosecutors said the immigration agent they charged with second-degree murder fired eight shots at Alex Pretti, striking him at least twice in the back.`\
+https://www.nytimes.com/2026/12/15/us/jesus-ochoa-agent-minnesota.html
+
 **‘Housing First’ Can Be Deadly for Addicted Homeless People**\
 `Treatment is crucial.`\
-https://www.nytimes.com/2026/12/15/opinion/housing-first-can-be-deadly-for-addicted-homeless-people.html
+https://www.nytimes.com/2026/12/15/opinion/housing-first-homeless-addiction.html
 
 **The Times Pages You Couldn’t Throw Away**\
 `To mark 175 years of the paper, editors asked readers to dig through their own archives. Here’s what they saw.`\
@@ -181,14 +189,6 @@ https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-muse
 **Venezuela Pardons More Than 1,000 People, Including Political Prisoners**\
 `A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.`\
 https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html
-
-**Pilot Who Dropped Political Leaflets Over Cuba Is Arrested in Florida**\
-`Steven Mylrea, 37, was detained Saturday. The authorities said he had failed to identify himself to sheriff’s deputies and walked onto a highway after a run-in at a Waffle House.`\
-https://www.nytimes.com/2026/12/15/us/steven-mylrea-canadian-pilot-cuba-arrested-florida.html
-
-**Trump and Modi Make a Show of Camaraderie After 2 Tense Years**\
-`President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.`\
-https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html
 
 **G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
 `Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
