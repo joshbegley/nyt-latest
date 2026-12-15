@@ -1,3 +1,11 @@
+**Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey**\
+`It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.`\
+https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html
+
+**G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
+`President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
+https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
+
 **Why This G20 Summit Is Unprecedented**\
 `The G20 summit is being held on President Trump’s private properties, in an untraditional arrangement. Our White House correspondent Katie Rogers describes the scene in Florida.`\
 https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html

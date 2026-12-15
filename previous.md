@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-prome
 `State officials said Tuesday that their investigation of the killing of Ms. Good during immigration protests in January was not complete.`\
 https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html
 
-**Before a Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey**\
+**Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey**\
 `It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.`\
 https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html
 
@@ -194,7 +194,7 @@ https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian
 `The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.`\
 https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
 
-**G20 Live Updates: Trump Answering Questions After Summit Ends**\
-`Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.`\
+**G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
+`President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
 https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 
