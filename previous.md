@@ -1,3 +1,11 @@
+**Broadway’s ‘Galileo’ Musical Will Close After Brief Run**\
+`The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10.`\
+https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html
+
+**‘The Odyssey,’ Taylor Swift Make the Oscar Shortlists**\
+`Christopher Nolan’s epic made the cut the shortlists in seven categories, while the singer-songwriter’s “Toy Story 5” tune and “Michael” also got some love.`\
+https://www.nytimes.com/2026/12/15/movies/oscar-shortlist-odyssey-taylor-swift.html
+
 **Have High Costs Damped Your Holiday Plans?**\
 `A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are embracing.`\
 https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/2026/12/15/theater/penelope-musical-review.html
 **Storm Over Florida Dumps a Month of Rain in a Day**\
 `A powerful storm swept the southeastern United States on Monday, setting records for December rainfall in parts of Florida.`\
 https://www.nytimes.com/2026/12/15/weather/storm-florida-rainfall-totals-set-records.html
-
-**The U.S. Has the Chips but China Controls the Robots**\
-`In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.`\
-https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html
-
-**Lesley Manville in ‘Les Liaisons Dangereuses,’ and More Theater to Stream**\
-`The actress stars as the coolly calculating marquise in this National Theater production. There are new audio offerings, too: “Soon” and “Beau the Musical.”`\
-https://www.nytimes.com/2026/12/15/theater/lesley-manville-les-liaisons-dangereuses-theater-to-stream.html
 
 **G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
 `Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\

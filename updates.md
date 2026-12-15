@@ -1,3 +1,11 @@
+**Broadway’s ‘Galileo’ Musical Will Close After Brief Run**\
+`The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10.`\
+https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html
+
+**‘The Odyssey,’ Taylor Swift Make the Oscar Shortlists**\
+`Christopher Nolan’s epic made the cut the shortlists in seven categories, while the singer-songwriter’s “Toy Story 5” tune and “Michael” also got some love.`\
+https://www.nytimes.com/2026/12/15/movies/oscar-shortlist-odyssey-taylor-swift.html
+
 **Have High Costs Damped Your Holiday Plans?**\
 `A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are embracing.`\
 https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html
