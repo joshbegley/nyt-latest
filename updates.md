@@ -1,3 +1,15 @@
+**Quote of the Day: In Explosion, Serbs Beheld End of World**\
+`Quotation of the Day for Tuesday, December 15, 2026.`\
+https://www.nytimes.com/2026/12/15/pageoneplus/quote-of-the-day-in-explosion-serbs-beheld-end-of-world.html
+
+**‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients**\
+`A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.`\
+https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html
+
+**From the Front Page: Carter Announces Diplomatic Ties With China on Dec. 15, 1978**\
+`The agreement with Beijing would take effect Jan. 1, 1979, ending Washington’s formal diplomatic recognition of Taiwan’s government.`\
+https://www.nytimes.com/2026/12/15/learning/from-the-front-page-carter-announces-diplomatic-ties-with-china-on-dec-15-1978.html
+
 **Four of Ben Egbert’s Brothers Got Cancer. Now It’s His Turn.**\
 `For generations, cancer followed the Egbert family, killing one person after another. After his own diagnosis, can Ben Egbert beat the odds?`\
 https://www.nytimes.com/interactive/2026/12/14/well/cancer-family-history-genetics-egbert.html

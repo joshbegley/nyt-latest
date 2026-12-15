@@ -1,3 +1,15 @@
+**Quote of the Day: In Explosion, Serbs Beheld End of World**\
+`Quotation of the Day for Tuesday, December 15, 2026.`\
+https://www.nytimes.com/2026/12/15/pageoneplus/quote-of-the-day-in-explosion-serbs-beheld-end-of-world.html
+
+**‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients**\
+`A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.`\
+https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html
+
+**From the Front Page: Carter Announces Diplomatic Ties With China on Dec. 15, 1978**\
+`The agreement with Beijing would take effect Jan. 1, 1979, ending Washington’s formal diplomatic recognition of Taiwan’s government.`\
+https://www.nytimes.com/2026/12/15/learning/from-the-front-page-carter-announces-diplomatic-ties-with-china-on-dec-15-1978.html
+
 **From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban**\
 `Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.`\
 https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html
@@ -177,16 +189,4 @@ https://www.nytimes.com/video/magazine/100000011337931/why-you-can-see-everythin
 **How Tom Cruise Physically Prepared for ‘Digger’**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
 https://www.nytimes.com/video/magazine/100000011337895/how-tom-cruise-physically-prepared-for-digger.html
-
-**How Tom Cruise Performs on a Motorcycle**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
-https://www.nytimes.com/video/magazine/100000011337739/how-tom-cruise-performs-on-a-motorcycle.html
-
-**How Tom Cruise Said Yes to ‘Digger’**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
-https://www.nytimes.com/video/magazine/100000011336007/how-tom-cruise-said-yes-to-digger.html
-
-**Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died**\
-`Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.`\
-https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html
 
