@@ -1,3 +1,7 @@
+**One Last Great Outfit**\
+`Don’t underestimate the element of surprise.`\
+https://www.nytimes.com/2026/12/15/style/carson-nobel-most-stylish.html
+
 **A Former Tesla Executive Could Succeed Mary Barra at G.M.**\
 `General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.`\
 https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html

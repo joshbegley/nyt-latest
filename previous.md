@@ -1,3 +1,7 @@
+**One Last Great Outfit**\
+`Don’t underestimate the element of surprise.`\
+https://www.nytimes.com/2026/12/15/style/carson-nobel-most-stylish.html
+
 **A Former Tesla Executive Could Succeed Mary Barra at G.M.**\
 `General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.`\
 https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html
@@ -186,15 +190,11 @@ https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.ht
 `A new exhibition at the Pitti Palace shows how Lorenzo de’ Medici used art masterpieces and curiosities from around the world to project power.`\
 https://www.nytimes.com/2026/12/15/arts/design/florence-medici-magnifico-1492-palazzo-pitti.html
 
-**In Haiti, the Gangs Are Finally on the Run**\
-`After years of gang warfare, Haitians finally have cause for hope.`\
-https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
-
 **How to End Hamas’s Rule in Gaza**\
 `There is already an effective plan. Now there’s an Israeli government to back it up.`\
 https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
 
-**Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
-`Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
-https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html
+**In Haiti, the Gangs Are Finally on the Run**\
+`After years of gang warfare, Haitians finally have cause for hope.`\
+https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
 
