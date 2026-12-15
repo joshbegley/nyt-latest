@@ -1,3 +1,7 @@
+**Filming of ‘Beast Games’ at Colosseum in Rome Irks Italian Officials**\
+`The finale of the third season of MrBeast’s reality competition show was filmed at the ancient arena over two days this summer.`\
+https://www.nytimes.com/2026/12/15/arts/television/beast-games-colosseum-rome.html
+
 **Russia and Ukraine Swap Record Number of POWs**\
 `The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.`\
 https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/podcasts/we-bought-diamonds-on-tiktok-shop-fo
 **How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister**\
 `Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html
-
-**He Went to All 472 Subway Stations in the City**\
-`And he did it in 21 hours 14 minutes and 42 seconds.`\
-https://www.nytimes.com/2026/12/15/nyregion/he-went-to-all-472-subway-stations-in-the-city.html
 
