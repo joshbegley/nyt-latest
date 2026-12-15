@@ -1,5 +1,13 @@
+**From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban**\
+`Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.`\
+https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html
+
+**NYT Crossword Answers for Dec. 15, 2026**\
+`Kiran Pandey holds it in.`\
+https://www.nytimes.com/2026/12/14/crosswords/daily-puzzle-2026-12-15.html
+
 **Michelin Awards New Stars for New York, Chicago and Washington**\
-`Philadelphia and Boston received no new stars as the restaurant guide announced its 2027 ratings for the five cities.`\
+`Philadelphia and Boston received no new stars as the restaurant guide announced its 2026 ratings for the five cities.`\
 https://www.nytimes.com/2026/12/14/dining/michelin-star-awards-new-york-chicago-washington-dc.html
 
 **Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will**\
@@ -181,12 +189,4 @@ https://www.nytimes.com/video/magazine/100000011336007/how-tom-cruise-said-yes-t
 **Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died**\
 `Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.`\
 https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html
-
-**Cash in Europe Gets a Makeover: It’s Gone to the Birds.**\
-`The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.`\
-https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html
-
-**Border Agent Shooting in ‘Road Rage Incident’ Sparks Demand for Answers**\
-`Few details have emerged in the days since Olivia Kim Quinn was fatally shot by an off-duty federal agent in San Francisco, and no arrests have been made.`\
-https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html
 
