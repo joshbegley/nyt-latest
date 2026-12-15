@@ -1,3 +1,11 @@
+**Have High Costs Dampened Your Holiday Plans?**\
+`A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are embracing.`\
+https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html
+
+**Read the Murder Charges Against the Border Patrol Agent Jesus Ochoa**\
+`Mr. Ochoa is charged with second-degree murder in the death of Alex Pretti.`\
+https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html
+
 **For Alex Pretti’s Parents, a Moment That Took Months to Arrive**\
 `Michael and Susan Pretti, who live in Colorado, had long sought from the authorities details of their son’s death.`\
 https://www.nytimes.com/2026/12/15/us/alex-pretti-family-minnesota.html
