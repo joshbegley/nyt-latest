@@ -1,3 +1,7 @@
+**Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang**\
+`Some on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
+https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html
+
 **Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will**\
 `Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.`\
 https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html
