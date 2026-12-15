@@ -1,3 +1,7 @@
+**Media Matters**\
+`Meet our new media columnist.`\
+https://www.nytimes.com/2026/12/15/briefing/media-matters.html
+
 **A Surge of ICE Car Chases, and the Foreigners Duped Into Fighting for Russia**\
 `Plus, Campbell’s discontinues a pantry classic.`\
 https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-russia-campbells-nvidia.html
@@ -74,13 +78,13 @@ https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
 `After years of gang warfare, Haitians finally have cause for hope.`\
 https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
 
-**Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
-`Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
-https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html
-
 **Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms**\
 `More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.`\
 https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html
+
+**Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
+`Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
+https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html
 
 **Why Are Republicans Standing By This Wildly Unpopular School Policy?**\
 `Jan. 1 is going to be a big day.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/us/politics/100000011345502/trump-g20-dinner-mar-a
 **NYT Spelling Bee Answers for December 15, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/15/crosswords/spelling-bee-forum.html
-
-**Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang**\
-`More sophisticated fare gates are now scheduled in 200 of the system’s 472 stations after video showed three youths accused in the fatal beating of Liang Jiecai had skipped the fare.`\
-https://www.nytimes.com/2026/12/15/nyregion/jacky-liang-subway-gates-hochul.html
 

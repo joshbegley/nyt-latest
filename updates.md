@@ -1,3 +1,7 @@
+**Media Matters**\
+`Meet our new media columnist.`\
+https://www.nytimes.com/2026/12/15/briefing/media-matters.html
+
 **A Surge of ICE Car Chases, and the Foreigners Duped Into Fighting for Russia**\
 `Plus, Campbell’s discontinues a pantry classic.`\
 https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-russia-campbells-nvidia.html
