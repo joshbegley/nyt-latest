@@ -1,3 +1,11 @@
+**Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth**\
+`The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.`\
+https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html
+
+**Blood Test Risks Fruitless Hunts for Cancer, Experts Warn**\
+`A newly approved cancer-detection test could lead to confusion and huge demand for follow-up testing.`\
+https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html
+
 **Best Music of 2026**\
 `Hear tracks from Tinashe, Star Moles and more that made our critics’ year-end lists.`\
 https://www.nytimes.com/2026/12/15/arts/music/amplifier-newsletter-best-music-of-the-year.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/15/crosswords/connections-companion-1284.html
 **NYT Strands Hints for December 16, 2026**\
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
 https://www.nytimes.com/2026/12/15/crosswords/strands-sidekick-1018.html
-
-**Today's Wordle Hints for December 16, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
-https://www.nytimes.com/2026/12/15/crosswords/wordle-review-2006.html
-
-**David Letterman’s State of the Union**\
-`The late-night legend surveys the landscape of entertainment, including ESPN and Aaron Rodgers; Nathan Fielder; and the joy of not covering Trump.`\
-https://www.nytimes.com/2026/12/15/podcasts/david-lettermans-state-of-the-union.html
 
