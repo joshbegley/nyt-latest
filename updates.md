@@ -1,3 +1,7 @@
+**‘Avengers: Doomsday’ Review: The Gang’s All Here**\
+`The film is a two-and-a-half-hour-long hodgepodge of collisions: planets colliding, timelines colliding, franchises colliding.`\
+https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html
+
 **What Are Your 2027 Anti-Resolutions?**\
 `We want to know.`\
 https://www.nytimes.com/2026/12/15/briefing/what-are-your-2027-anti-resolutions.html
