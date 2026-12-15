@@ -1,3 +1,11 @@
+**Minnesota Charges Immigration Agent With Murder**\
+`Also, the F.D.A. approves a blood test to detect multiple cancers. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/15/briefing/minnesota-immigration-agent-charges.html
+
+**A Visual Analysis Revealed Fatal Decisions in the Pretti Shooting**\
+`Alex Pretti suffered 10 gunshot wounds when he was killed by federal agents in January, according to charges filed by prosecutors.`\
+https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html
+
 **Justice Dept. Says It Continues to Investigate Pretti’s Killing**\
 `The investigation, which the department announced in January, has so far yielded few results, and officials have sought to downplay its significance.`\
 https://www.nytimes.com/2026/12/15/us/minnesota-charges-doj.html

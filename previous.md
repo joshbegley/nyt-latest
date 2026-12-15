@@ -1,3 +1,7 @@
+**Minnesota Charges Immigration Agent With Murder**\
+`Also, the F.D.A. approves a blood test to detect multiple cancers. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/15/briefing/minnesota-immigration-agent-charges.html
+
 **Justice Dept. Says It Continues to Investigate Pretti’s Killing**\
 `The investigation, which the department announced in January, has so far yielded few results, and officials have sought to downplay its significance.`\
 https://www.nytimes.com/2026/12/15/us/minnesota-charges-doj.html
@@ -10,8 +14,8 @@ https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html
 `The G20 summit is being held on President Trump’s private properties, in an untraditional arrangement. Our White House correspondent Katie Rogers describes the scene in Florida.`\
 https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html
 
-**A New York Times visual analysis revealed flawed and fatal decisions in the shooting of Pretti.**\
-`Mr. Pretti suffered 10 gunshot wounds, according to charges filed by prosecutors on Tuesday.`\
+**A Visual Analysis Revealed Fatal Decisions in the Pretti Shooting**\
+`Alex Pretti suffered 10 gunshot wounds when he was killed by federal agents in January, according to charges filed by prosecutors.`\
 https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html
 
 **When the Nazis Stole Our Photo Trove**\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment
 **Planes Collide at J.F.K. Airport, Leaving 3 Injured**\
 `Two planes collided on a taxiway at John F. Kennedy International Airport after midnight on Tuesday. Officials said that three people sustained minor injuries and passengers on both planes were evacuated and taken back to the terminal.`\
 https://www.nytimes.com/video/us/100000011345797/jfk-plane-collision-injuries.html
-
-**A Delicate Question for G20 Leaders: Where to Stay in Florida?**\
-`The G20 summit is taking place at the Trump National Doral in Florida, President Trump’s golf resort near Miami. That has put some visiting leaders on the spot.`\
-https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
