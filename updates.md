@@ -1,3 +1,7 @@
+**Universal Child Care in New York May Depend on a ‘Volatile Source of Money’**\
+`New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated but may aim to close.`\
+https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html
+
 **Ruth Patir Navigates Complicated Motherhood**\
 `The Jewish Museum is hosting the U.S. premiere of Ruth Patir’s “(M)otherland” video installations originally intended for the Israel pavilion at the Venice Biennale.`\
 https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-museum-venice-biennale.html

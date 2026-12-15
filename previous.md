@@ -126,8 +126,8 @@ https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html
 `Lucie Jindrak Skrivankova and her creative cohort designed every aspect of her sub-1,000-square-foot second home not far from Prague.`\
 https://www.nytimes.com/2026/12/15/realestate/a-czech-home-designed-by-and-for-an-artist.html
 
-**Hochul’s Child Care Plan Bets on a Tax Loophole Washington Aims to Close**\
-`New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated — for now.`\
+**Universal Child Care in New York May Depend on a ‘Volatile Source of Money’**\
+`New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated but may aim to close.`\
 https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html
 
 **Listen Up. Is That the Growl of a V8 Returning to F1?**\
