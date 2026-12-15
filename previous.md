@@ -1,3 +1,19 @@
+**Filming of ‘Beast Games’ at Colosseum in Rome Irks Italian Officials**\
+`The finale of the third season of MrBeast’s reality competition show was filmed at the ancient arena over two days this summer.`\
+https://www.nytimes.com/2026/12/15/arts/television/beast-games-colosseum-rome.html
+
+**Russia and Ukraine Swap Record Number of POWs**\
+`The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.`\
+https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html
+
+**Ken Paff Has Died. A Lifelong Labor Organizer, He Sought to Reform the Teamsters.**\
+`College educated with a degree in physics, Mr. Paff joined the blue-collar work force and organized others to oust old-guard union leaders. He died at 80.`\
+https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html
+
+**Karen Read, Acquitted in Boyfriend’s Death, Settles Suits Against Police**\
+`Ms. Read argued at her criminal trial that investigators had conspired to frame her for murder in the death of John O’Keefe.`\
+https://www.nytimes.com/2026/12/15/us/karen-read-police-lawsuit-settlement.html
+
 **Pennsylvania Will Join the National Voucher Program Dividing Democrats**\
 `Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.`\
 https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/15/podcasts/we-bought-diamonds-on-tiktok-shop-fo
 **How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister**\
 `Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html
-
-**He Went to All 472 Subway Stations in the City**\
-`And he did it in 21 hours 14 minutes and 42 seconds.`\
-https://www.nytimes.com/2026/12/15/nyregion/he-went-to-all-472-subway-stations-in-the-city.html
-
-**An Ad Campaign Urges Democrats Not to Be the Anti-Data-Center Party**\
-`Opposition to data centers animated the midterm elections, but those who view the industry as an economic development boon are planning to get that message across, starting in just a few days.`\
-https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html
-
-**Is There a Limit to What We Should Do for Our Pets?**\
-`Cat cabins. Catios. Bunk beds for dogs. What is your reaction to the growing trend of dedicated pet spaces?`\
-https://www.nytimes.com/2026/12/15/learning/is-there-a-limit-to-what-we-should-do-for-our-pets.html
-
-**Restaurant Review: Wilde’s in Los Angeles**\
-`At Wilde’s in the Los Feliz neighborhood, the alchemy of English cooking and Mediterranean sensibilities is perfectly at home in Southern California.`\
-https://www.nytimes.com/2026/12/15/dining/wildes-pub-los-angeles-review.html
 

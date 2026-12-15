@@ -1,3 +1,19 @@
+**Filming of ‘Beast Games’ at Colosseum in Rome Irks Italian Officials**\
+`The finale of the third season of MrBeast’s reality competition show was filmed at the ancient arena over two days this summer.`\
+https://www.nytimes.com/2026/12/15/arts/television/beast-games-colosseum-rome.html
+
+**Russia and Ukraine Swap Record Number of POWs**\
+`The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.`\
+https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html
+
+**Ken Paff Has Died. A Lifelong Labor Organizer, He Sought to Reform the Teamsters.**\
+`College educated with a degree in physics, Mr. Paff joined the blue-collar work force and organized others to oust old-guard union leaders. He died at 80.`\
+https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html
+
+**Karen Read, Acquitted in Boyfriend’s Death, Settles Suits Against Police**\
+`Ms. Read argued at her criminal trial that investigators had conspired to frame her for murder in the death of John O’Keefe.`\
+https://www.nytimes.com/2026/12/15/us/karen-read-police-lawsuit-settlement.html
+
 **Pennsylvania Will Join the National Voucher Program Dividing Democrats**\
 `Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.`\
 https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html
