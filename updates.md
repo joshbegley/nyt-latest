@@ -1,3 +1,15 @@
+**A Delicate Question for G20 Leaders: Where to Stay in Florida?**\
+`The G20 summit is taking place at the Trump National Doral in Florida, President Trump’s golf resort near Miami. That has put some visiting leaders on the spot.`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html
+
+**Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea**\
+`A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.`\
+https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html
+
+**F.D.A. Approves Blood Test for Detecting Cancer**\
+`The test, Galleri, is already sold in the United States, but the approval could open the door for wider use and insurance coverage.`\
+https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
+
 **Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
 `Eric Ulrich, who served briefly under Mayor Eric Adams, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
 https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html

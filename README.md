@@ -1,3 +1,7 @@
+**Planes Collide at J.F.K. Airport, Leaving 3 Injured**\
+`Two planes collided on a taxiway at John F. Kennedy International Airport after midnight on Tuesday. Officials said that three people sustained minor injuries and passengers on both planes were evacuated and taken back to the terminal.`\
+https://www.nytimes.com/video/us/100000011345797/jfk-plane-collision-injuries.html
+
 **A Delicate Question for G20 Leaders: Where to Stay in Florida?**\
 `The G20 summit is taking place at the Trump National Doral in Florida, President Trump’s golf resort near Miami. That has put some visiting leaders on the spot.`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html
 **Universal Child Care in New York May Depend on a ‘Volatile Source of Money’**\
 `New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated but may aim to close.`\
 https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html
-
-**Listen Up. Is That the Growl of a V8 Returning to F1?**\
-`The sport used to roar with 8-cylinder power units, but the hybrid V6s changed that. Drivers are thrilled.`\
-https://www.nytimes.com/2026/12/15/sports/f1-engine-cars.html
 

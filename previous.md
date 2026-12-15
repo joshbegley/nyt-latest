@@ -1,3 +1,15 @@
+**A Delicate Question for G20 Leaders: Where to Stay in Florida?**\
+`The G20 summit is taking place at the Trump National Doral in Florida, President Trump’s golf resort near Miami. That has put some visiting leaders on the spot.`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html
+
+**Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea**\
+`A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.`\
+https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html
+
+**F.D.A. Approves Blood Test for Detecting Cancer**\
+`The test, Galleri, is already sold in the United States, but the approval could open the door for wider use and insurance coverage.`\
+https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
+
 **Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
 `Eric Ulrich, who served briefly under Mayor Eric Adams, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
 https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
@@ -150,13 +162,13 @@ https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.ht
 `A new exhibition at the Pitti Palace shows how Lorenzo de’ Medici used art masterpieces and curiosities from around the world to project power.`\
 https://www.nytimes.com/2026/12/15/arts/design/florence-medici-magnifico-1492-palazzo-pitti.html
 
-**In Haiti, the Gangs Are Finally on the Run**\
-`After years of gang warfare, Haitians finally have cause for hope.`\
-https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
-
 **How to End Hamas’s Rule in Gaza**\
 `There is already an effective plan. Now there’s an Israeli government to back it up.`\
 https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
+
+**In Haiti, the Gangs Are Finally on the Run**\
+`After years of gang warfare, Haitians finally have cause for hope.`\
+https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
 
 **Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
 `Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html
 **Listen Up. Is That the Growl of a V8 Returning to F1?**\
 `The sport used to roar with 8-cylinder power units, but the hybrid V6s changed that. Drivers are thrilled.`\
 https://www.nytimes.com/2026/12/15/sports/f1-engine-cars.html
-
-**Small Factories Struggle to Meet Defense Department Cyber Standards**\
-`Manufacturers are prime targets for hackers. The Pentagon has paused a cybersecurity certification mandate because it was too costly for suppliers.`\
-https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html
-
-**Our New Media Columnist Looks to the Future**\
-`As Michael Hirschorn steps into the role of media columnist for The New York Times, he shares his perspective on the column and his interest in helping readers navigate a fractured media landscape.`\
-https://www.nytimes.com/video/insider/100000011329981/our-new-media-columnist-looks-to-the-future.html
-
-**The Christmas Music Playlist Never Seems to Change**\
-`You can expect to hear “Last Christmas” next Christmas while newer songs seldom enter the seasonal canon.`\
-https://www.nytimes.com/2026/12/15/arts/music/why-no-new-holiday-song-hits.html
 
