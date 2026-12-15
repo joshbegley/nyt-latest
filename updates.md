@@ -1,3 +1,7 @@
+**Nvidia Leader Won’t Be Among the Billionaires at the G20 Dinner**\
+`The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.`\
+https://www.nytimes.com/2026/12/14/us/politics/billionaires-will-gather-at-trumps-mar-a-lago-g20-dinner.html
+
 **G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit**\
 `President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
 https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit

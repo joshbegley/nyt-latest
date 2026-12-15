@@ -1,3 +1,7 @@
+**Nvidia Leader Won’t Be Among the Billionaires at the G20 Dinner**\
+`The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.`\
+https://www.nytimes.com/2026/12/14/us/politics/billionaires-will-gather-at-trumps-mar-a-lago-g20-dinner.html
+
 **U.S. Says It Has Reached Trade Deals With India and Vietnam**\
 `The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.`\
 https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/video/podcasts/100000011343860/a-peek-inside-a-secretive
 **A Spanish Translation of Handel’s ‘Messiah’ Crosses Borders in San Diego and Tijuana**\
 `A Spanish translation of Handel’s “Messiah,” the joint effort of a San Diego period ensemble and a Tijuana librettist, is thought to be the first of its kind.`\
 https://www.nytimes.com/2026/12/14/arts/music/handel-messiah-spanish-mesias-san-diego-tijuana.html
-
-**G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit**\
-`President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
-https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
 
