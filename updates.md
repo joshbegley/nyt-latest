@@ -1,3 +1,11 @@
+**When Disaster Aid Suddenly Stops**\
+`The Trump administration has halted assistance to Minnesota, and more news.`\
+https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html
+
+**Two Agents Shot Alex Pretti. Why Has Only One Been Charged?**\
+`State officials have cited missing evidence and a lack of cooperation from the Justice Department as the central reason prosecutors have yet to charge the second agent.`\
+https://www.nytimes.com/2026/12/15/us/agents-raymundo-gutierrez-alex-pretti.html
+
 **Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’**\
 `Ratings are down from last season, and a survey by Skydance, CBS’s owner, showed some viewers disapproved of the news division’s direction under Bari Weiss and David Ellison.`\
 https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html

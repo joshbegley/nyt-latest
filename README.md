@@ -1,3 +1,11 @@
+**‘Housing First’ Can Be Deadly for Addicted Homeless People**\
+`Treatment is crucial.`\
+https://www.nytimes.com/2026/12/15/opinion/housing-first-can-be-deadly-for-addicted-homeless-people.html
+
+**The Times Pages You Couldn’t Throw Away**\
+`To mark 175 years of the paper, editors asked readers to dig through their own archives. Here’s what they saw.`\
+https://www.nytimes.com/2026/12/15/us/times-papers-archive-175.html
+
 **When Disaster Aid Suddenly Stops**\
 `The Trump administration has halted assistance to Minnesota, and more news.`\
 https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html
 **G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
 `Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
 https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
-
-**Is Oracle’s Good News Enough to Bolster the A.I. Rally?**\
-`The technology company reported solid results and a strong sales outlook, easing fears of a wider slowdown.`\
-https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html
-
-**‘Buena Vista Social Club’ Hits Rare Broadway Milestone: Profitability**\
-`The musical, which opened in 2025, has just one more month left in its Broadway run, but it will live on in touring productions.`\
-https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html
 
