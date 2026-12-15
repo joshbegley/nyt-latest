@@ -1,4 +1,4 @@
-**Have High Costs Dampened Your Holiday Plans?**\
+**Have High Costs Damped Your Holiday Plans?**\
 `A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are embracing.`\
 https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html
 
