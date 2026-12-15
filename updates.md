@@ -1,5 +1,9 @@
 **A Surge of ICE Car Chases, and the Foreigners Duped Into Fighting for Russia**\
 `Plus, Campbell’s discontinues a pantry classic.`\
+https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-russia-campbells-nvidia.html
+
+**A Surge of ICE Car Chases, and the Foreigners Duped Into Fighting for Russia**\
+`Plus, Campbell’s discontinues a pantry classic.`\
 https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-car-chases-foreigners-fighting-for-russia-campbells-onion-soup.html
 
 **The Toll of E.P.A. Rollbacks in One Texas Town**\
