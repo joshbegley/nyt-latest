@@ -87,7 +87,7 @@ https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian
 https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
 
 **Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
-`Eric Ulrich, who served briefly under Mayor Eric Adams, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
+`Eric Ulrich, who served under Mayor Eric Adams in New York, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
 https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
 
 **Italian Coastal Cooking Docks in SoHo**\

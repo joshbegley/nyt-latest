@@ -1,3 +1,7 @@
+**Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
+`Eric Ulrich, who served under Mayor Eric Adams in New York, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
+https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
+
 **Best Music of 2026**\
 `Hear tracks from Tinashe, Star Moles and more that made our critics’ year-end lists.`\
 https://www.nytimes.com/2026/12/15/arts/music/amplifier-newsletter-best-music-of-the-year.html
