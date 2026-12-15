@@ -1,3 +1,15 @@
+**Pilot Who Dropped Political Leaflets Over Cuba Is Arrested in Florida**\
+`Steven Mylrea, 37, was detained Saturday. The authorities said he had failed to identify himself to sheriff’s deputies and walked onto a highway after a run-in at a Waffle House.`\
+https://www.nytimes.com/2026/12/15/us/steven-mylrea-canadian-pilot-cuba-arrested-florida.html
+
+**Trump and Modi Make a Show of Camaraderie After 2 Tense Years**\
+`President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.`\
+https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html
+
+**G20 Live Updates: World Leaders to Focus on Energy Security and A.I.**\
+`Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with President Xi Jinping of China.`\
+https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
+
 **Is Oracle’s Good News Enough to Bolster the A.I. Rally?**\
 `The technology company reported solid results and a strong sales outlook, easing fears of a wider slowdown.`\
 https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/15/arts/breakout-stars-2026-music-tv-movies.html
 **A Diagnosis Can Be a Blessing or a Curse**\
 `We often treat a diagnosis as a prelude to medical intervention, but the diagnosis itself is an intervention, with its own risks and benefits.`\
 https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html
-
-**The Songwriter Who Hurried Her Way to the Grammys**\
-`Sarah Aarons has served as a “pop doctor” for artists including Gracie Abrams and Tame Impala. But when she first chased success, she saw it as a race against the clock.`\
-https://www.nytimes.com/2026/12/15/arts/music/sarah-aarons-songwriter-dracula-grammy-awards.html
-
-**What Causes Déjà Vu?**\
-`This spooky feeling is challenging to study, but scientists have found some notable patterns.`\
-https://www.nytimes.com/2026/12/15/well/mind/biology-deja-vu.html
-
-**South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone**\
-`Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.`\
-https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html
 
