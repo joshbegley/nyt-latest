@@ -194,7 +194,7 @@ https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian
 `The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.`\
 https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
 
-**G20 Live Updates: Trump Answering Questions After Summit Ends**\
-`Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.`\
+**G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
+`President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
 https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 
