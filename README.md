@@ -1,4 +1,12 @@
-**In Trade Rivalry, the U.S. Has the Chips but China Controls the Robots**\
+**A Ravishing ‘Penelope’ Sings Her Way Into the Epic**\
+`In this bracingly modern song cycle, a radiant Grace McLean plays the despairing wife from “The Odyssey” who waits 20 years for her husband to return from war.`\
+https://www.nytimes.com/2026/12/15/theater/penelope-musical-review.html
+
+**Storm Over Florida Dumps a Month of Rain in a Day**\
+`A powerful storm swept the southeastern United States on Monday, setting records for December rainfall in parts of Florida.`\
+https://www.nytimes.com/2026/12/15/weather/storm-florida-rainfall-totals-set-records.html
+
+**The U.S. Has the Chips but China Controls the Robots**\
 `In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.`\
 https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil
 **Our Favorite Hidden Gem Books of 2026**\
 `The staff of the Book Review recommends unforgettable books that made our personal best-of-the-year lists.`\
 https://www.nytimes.com/2026/12/15/books/hidden-gems-books-favorites.html
-
-**Street Style Look of the Week: A Pop of Color on the Steps of the Met**\
-`A 24-year-old nursing student doesn’t often get a chance to dress up, but a recent visit to the Costume Institute’s latest exhibition called a bit of panache.`\
-https://www.nytimes.com/2026/12/15/style/street-style-look-knitted-scarf-quilted-jacket.html
-
-**How Pop Culture Turned El Niño into America’s Favorite Punchline**\
-`The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over.`\
-https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html
 
