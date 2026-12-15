@@ -1,3 +1,11 @@
+**Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump**\
+`Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html
+
+**An Ad Campaign Urges Democrats Not to Be the Anti-Data-Center Party**\
+`Opposition to data centers animated the midterm elections, but those who view the industry as an economic development boon are planning to get that message across, starting in just a few days.`\
+https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html
+
 **With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates**\
 `A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.`\
 https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html

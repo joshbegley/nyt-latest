@@ -1,3 +1,7 @@
+**A Former Tesla Executive Could Succeed Mary Barra at G.M.**\
+`General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.`\
+https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html
+
 **Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump**\
 `Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html
@@ -26,7 +30,7 @@ https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-st
 `A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.`\
 https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html
 
-**F.D.A. Approves Blood Test for Detecting Cancer**\
+**F.D.A. Approves Blood Test to Detect a Range of Cancers**\
 `The test, Galleri, is already sold in the United States, but the approval could open the door for wider use and insurance coverage.`\
 https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
 **Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
 `Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
 https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html
-
-**Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms**\
-`More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.`\
-https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html
 
