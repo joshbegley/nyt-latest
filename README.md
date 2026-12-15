@@ -78,13 +78,13 @@ https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
 `After years of gang warfare, Haitians finally have cause for hope.`\
 https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
 
-**Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
-`Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
-https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html
-
 **Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms**\
 `More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.`\
 https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html
+
+**Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
+`Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
+https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html
 
 **Why Are Republicans Standing By This Wildly Unpopular School Policy?**\
 `Jan. 1 is going to be a big day.`\
