@@ -1,3 +1,7 @@
+**A New York Times visual analysis revealed flawed and fatal decisions in the shooting of Pretti.**\
+`Mr. Pretti suffered 10 gunshot wounds, according to charges filed by prosecutors on Tuesday.`\
+https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html
+
 **When the Nazis Stole Our Photo Trove**\
 `Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.`\
 https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.ht
 **Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
 `Eric Ulrich, who served under Mayor Eric Adams in New York, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
 https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
-
-**Italian Coastal Cooking Docks in SoHo**\
-`Levanto offers the flavors of the Ligurian Coast, Satoru Tanaka brings a trio of Japanese restaurants to TriBeCa and more food news.`\
-https://www.nytimes.com/2026/12/15/dining/italian-coastal-cooking-docks-in-soho.html
 
 **G20 Live Updates: Trump Answering Questions After Summit Ends**\
 `Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.`\

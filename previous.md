@@ -1,3 +1,7 @@
+**When the Nazis Stole Our Photo Trove**\
+`Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.`\
+https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html
+
 **Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power**\
 `President Trump is racing to get some of his favored projects through bureaucratic hoops before the new year, when Democrats will take over the House and Senate.`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-prome
 `State officials said Tuesday that their investigation of the killing of Ms. Good during immigration protests in January was not complete.`\
 https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html
 
-**In Latest Failure by Justice Dept., a Grand Jury Rejected Efforts to Indict Comey**\
+**Before a Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey**\
 `It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.`\
 https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html
 
@@ -190,11 +194,7 @@ https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
 `Levanto offers the flavors of the Ligurian Coast, Satoru Tanaka brings a trio of Japanese restaurants to TriBeCa and more food news.`\
 https://www.nytimes.com/2026/12/15/dining/italian-coastal-cooking-docks-in-soho.html
 
-**Trump Holds Power to Decide Future of an Agency Related to Civil Rights Era**\
-`Congress stalled for months on renewing the mandate for a board releasing records from unresolved civil rights-era cases.`\
-https://www.nytimes.com/2026/12/15/us/civil-rights-cold-cases-review-board-congress-trump.html
-
-**G20 Live Updates: Trump to Answer Questions After Summit Ends**\
+**G20 Live Updates: Trump Answering Questions After Summit Ends**\
 `Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.`\
 https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 
