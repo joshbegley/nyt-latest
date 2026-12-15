@@ -1,3 +1,7 @@
+**Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal**\
+`The justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.`\
+https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html
+
 **Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM**\
 `General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.`\
 https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html
