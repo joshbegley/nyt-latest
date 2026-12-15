@@ -1,3 +1,19 @@
+**Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power**\
+`President Trump is racing to get some of his favored projects through bureaucratic hoops before the new year, when Democrats will take over the House and Senate.`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html
+
+**Why Haven’t There Been Charges in the Shooting of Renee Good?**\
+`State officials said Tuesday that their investigation of the killing of Ms. Good during immigration protests in January was not complete.`\
+https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html
+
+**In Latest Failure by Justice Dept., a Grand Jury Rejected Efforts to Indict Comey**\
+`It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.`\
+https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html
+
+**Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine**\
+`The president’s son-in-law, Jared Kushner, and a top diplomat, Steve Witkoff, insist Russia wants peace, setting them apart from some in the Trump administration.`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html
+
 **Dashcam Video Recorded Slain Driver Olivia Kim Quinn’s Rage**\
 `A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in her death.`\
 https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html
