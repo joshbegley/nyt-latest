@@ -1,3 +1,7 @@
+**Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang**\
+`Some people on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
+https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html
+
 **Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans**\
 `Cans of cream of onion soup disappeared from store shelves this fall after the company discontinued the product in September, a change shoppers recently began to notice.`\
 https://www.nytimes.com/2026/12/14/us/campbells-cream-of-onion-soup-discontinued.html
