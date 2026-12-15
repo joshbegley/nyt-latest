@@ -1,3 +1,7 @@
+**Is Oracle’s Good News Enough to Bolster the A.I. Rally?**\
+`The technology company reported solid results and a strong sales outlook, easing fears of a wider slowdown.`\
+https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html
+
 **‘Buena Vista Social Club’ Hits Rare Broadway Milestone: Profitability**\
 `The musical, which opened in 2025, has just one more month left in its Broadway run, but it will live on in touring productions.`\
 https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html
