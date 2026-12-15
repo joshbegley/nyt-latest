@@ -1,3 +1,7 @@
+**David Letterman’s State of the Union**\
+`The late-night legend surveys the landscape of entertainment, including ESPN and Aaron Rodgers; Nathan Fielder; and the joy of not covering Trump.`\
+https://www.nytimes.com/2026/12/15/podcasts/david-lettermans-state-of-the-union.html
+
 **Solve a Special Crossword That was Co-Constructed by Natasha Rothwell**\
 `Natasha Rothwell, an actress best known for her role as Belinda on “The White Lotus” and Kelli on “Insecure,” co-constructed this puzzle.`\
 https://www.nytimes.com/2026/12/15/crosswords/special-crossword-comedy.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/pageoneplus/quote-of-the-day-in-explosion-ser
 **‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients**\
 `A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.`\
 https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html
-
-**From the Front Page: Carter Announces Diplomatic Ties With China on Dec. 15, 1978**\
-`The agreement with Beijing would take effect Jan. 1, 1979, ending Washington’s formal diplomatic recognition of Taiwan’s government.`\
-https://www.nytimes.com/2026/12/15/learning/from-the-front-page-carter-announces-diplomatic-ties-with-china-on-dec-15-1978.html
 
