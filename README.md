@@ -122,13 +122,13 @@ https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sa
 `Jan. 1 is going to be a big day.`\
 https://www.nytimes.com/2026/12/15/opinion/republicans-public-schools-tax.html
 
-**Airport Strikes in Europe: What to Know About Potential Delays and Cancellations**\
-`Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.`\
-https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html
-
 **A Czech Home Designed by, and for, an Artist**\
 `Lucie Jindrak Skrivankova and her creative cohort designed every aspect of her sub-1,000-square-foot second home not far from Prague.`\
 https://www.nytimes.com/2026/12/15/realestate/a-czech-home-designed-by-and-for-an-artist.html
+
+**Airport Strikes in Europe: What to Know About Potential Delays and Cancellations**\
+`Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.`\
+https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html
 
 **Universal Child Care in New York May Depend on a ‘Volatile Source of Money’**\
 `New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated but may aim to close.`\
