@@ -190,11 +190,11 @@ https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.ht
 `A new exhibition at the Pitti Palace shows how Lorenzo de’ Medici used art masterpieces and curiosities from around the world to project power.`\
 https://www.nytimes.com/2026/12/15/arts/design/florence-medici-magnifico-1492-palazzo-pitti.html
 
-**How to End Hamas’s Rule in Gaza**\
-`There is already an effective plan. Now there’s an Israeli government to back it up.`\
-https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
-
 **In Haiti, the Gangs Are Finally on the Run**\
 `After years of gang warfare, Haitians finally have cause for hope.`\
 https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
+
+**How to End Hamas’s Rule in Gaza**\
+`There is already an effective plan. Now there’s an Israeli government to back it up.`\
+https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
 
