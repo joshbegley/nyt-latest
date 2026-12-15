@@ -1,3 +1,7 @@
+**2027 Will Be Europe’s Crucible Year**\
+`Europe’s crises are magnified by Trump but won’t end with him.`\
+https://www.nytimes.com/2026/12/15/opinion/europe-putin-serbia-ukraine.html
+
 **Quote of the Day: In Explosion, Serbs Beheld End of World**\
 `Quotation of the Day for Tuesday, December 15, 2026.`\
 https://www.nytimes.com/2026/12/15/pageoneplus/quote-of-the-day-in-explosion-serbs-beheld-end-of-world.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/video/magazine/100000011343180/what-happened-when-elizab
 **Why ‘You Can See Everything’ Changed How People See Amanda Seyfried**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
 https://www.nytimes.com/video/magazine/100000011337931/why-you-can-see-everything-changed-how-people-see-amanda-seyfried.html
-
-**How Tom Cruise Physically Prepared for ‘Digger’**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Tom Cruise in “Digger.”`\
-https://www.nytimes.com/video/magazine/100000011337895/how-tom-cruise-physically-prepared-for-digger.html
 
