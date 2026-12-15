@@ -1,3 +1,7 @@
+**What Are Your 2027 Anti-Resolutions?**\
+`We want to know.`\
+https://www.nytimes.com/2026/12/15/briefing/what-are-your-2027-anti-resolutions.html
+
 **Minnesota Charges Immigration Agent With Murder**\
 `Also, the F.D.A. approves a blood test to detect multiple cancers. Here’s the latest at the end of Tuesday.`\
 https://www.nytimes.com/2026/12/15/briefing/minnesota-immigration-agent-charges.html

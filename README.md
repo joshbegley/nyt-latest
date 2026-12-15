@@ -1,3 +1,7 @@
+**‘Avengers: Doomsday’ Review: The Gang’s All Here**\
+`The film is a two-and-a-half-hour-long hodgepodge of collisions: planets colliding, timelines colliding, franchises colliding.`\
+https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html
+
 **What Are Your 2027 Anti-Resolutions?**\
 `We want to know.`\
 https://www.nytimes.com/2026/12/15/briefing/what-are-your-2027-anti-resolutions.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-cea
 **In Finland, Lace Making Takes Unusual Forms**\
 `Tarmo Thorstrom, a master craftsman in the bobbin technique, has created everything from graffiti to erotica.`\
 https://www.nytimes.com/2026/12/15/fashion/craftsmanship-lace-tarmo-thorstrom-finland.html
-
-**How Russian Operators Used AI to Lure Foreigners Into War in Ukraine**\
-`Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.`\
-https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
