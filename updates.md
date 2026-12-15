@@ -1,3 +1,7 @@
+**Lesley Manville in ‘Les Liaisons Dangereuses,’ and More Theater to Stream**\
+`The actress stars as the coolly calculating marquise in this National Theater production. There are new audio offerings, too: “Soon” and “Beau the Musical.”`\
+https://www.nytimes.com/2026/12/15/theater/lesley-manville-les-liaisons-dangereuses-theater-to-stream.html
+
 **In 2026, Joy, and More Joy Filled Sports**\
 `The World Cup brought so many people together across the United States, Canada and Mexico, and then the Knicks won the championship. Celebrations ignited.`\
 https://www.nytimes.com/2026/12/15/sports/joy-sports-world-cup-titles.html

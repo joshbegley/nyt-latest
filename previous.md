@@ -1,3 +1,7 @@
+**Lesley Manville in ‘Les Liaisons Dangereuses,’ and More Theater to Stream**\
+`The actress stars as the coolly calculating marquise in this National Theater production. There are new audio offerings, too: “Soon” and “Beau the Musical.”`\
+https://www.nytimes.com/2026/12/15/theater/lesley-manville-les-liaisons-dangereuses-theater-to-stream.html
+
 **In 2026, Joy, and More Joy Filled Sports**\
 `The World Cup brought so many people together across the United States, Canada and Mexico, and then the Knicks won the championship. Celebrations ignited.`\
 https://www.nytimes.com/2026/12/15/sports/joy-sports-world-cup-titles.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html
 **Matt Damon and David Letterman Walk Onto ‘The Gilded Age’**\
 `Damon and Letterman make a six-second cameo together in the HBO series — a moment that the television host has waited his whole life for.`\
 https://www.nytimes.com/2026/12/15/style/matt-damon-david-letterman-gilded-age-cameo.html
-
-**How Bird Flu on a Utah Mink Farm Could Turn Into a Deadly ‘Experiment’**\
-`Minks have airways ominously similar to those in people — which makes them more likely than other species to incubate an airborne human pandemic.`\
-https://www.nytimes.com/2026/12/15/science/mink-farm-bird-flu-outbreak.html
 
