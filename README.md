@@ -1,3 +1,11 @@
+**At Least 2 Injured in Plane Collision at J.F.K.**\
+`The people sustained minor injuries after one plane appeared to have backed into another at Kennedy International Airport, officials said.`\
+https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html
+
+**Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home**\
+`The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”`\
+https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html
+
 **2027 Will Be Europe’s Crucible Year**\
 `Europe’s crises are magnified by Trump but won’t end with him.`\
 https://www.nytimes.com/2026/12/15/opinion/europe-putin-serbia-ukraine.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/video/magazine/100000011336006/john-turturro-explains-th
 **Why Amanda Seyfried Didn’t Like Billy Evans**\
 `Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
 https://www.nytimes.com/video/magazine/100000011343170/why-amanda-seyfried-didnt-like-billy-evans.html
-
-**What Happened When Elizabeth Holmes Called Amanda Seyfried**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
-https://www.nytimes.com/video/magazine/100000011343180/what-happened-when-elizabeth-holmes-called-amanda-seyfried.html
-
-**Why ‘You Can See Everything’ Changed How People See Amanda Seyfried**\
-`Every year for The New York Times Magazine, the critic Wesley Morris makes a list of the greatest, wildest, weirdest, leave-it-all-out-there performances. Among the 30 actors he chose this year was Amanda Seyfried, for her surprising, brilliant turn in “You Can See Everything.”`\
-https://www.nytimes.com/video/magazine/100000011337931/why-you-can-see-everything-changed-how-people-see-amanda-seyfried.html
 
