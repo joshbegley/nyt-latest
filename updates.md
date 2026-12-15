@@ -1,3 +1,19 @@
+**For Alex Pretti’s Parents, a Moment That Took Months to Arrive**\
+`Michael and Susan Pretti, who live in Colorado, had long sought from the authorities details of their son’s death.`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-family-minnesota.html
+
+**Why Modern Wars Last So Long**\
+`Armed conflicts around the world aren’t just multiplying. They’re also lasting longer.`\
+https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html
+
+**‘We Are Seeing a Transformation of Corruption’**\
+`Who wants to take Corruptology 101?`\
+https://www.nytimes.com/2026/12/15/opinion/trump-corruption-boss-tweed.html
+
+**G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
+`Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
+https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
+
 **Read the Murder Charges Against Border Patrol Agent Jesus Ochoa**\
 `Mr. Ochoa is charged with second-degree murder in the death of Alex Pretti.`\
 https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html

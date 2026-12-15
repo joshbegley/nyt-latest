@@ -1,3 +1,11 @@
+**For Alex Pretti’s Parents, a Moment That Took Months to Arrive**\
+`Michael and Susan Pretti, who live in Colorado, had long sought from the authorities details of their son’s death.`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-family-minnesota.html
+
+**Why Modern Wars Last So Long**\
+`Armed conflicts around the world aren’t just multiplying. They’re also lasting longer.`\
+https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html
+
 **Read the Murder Charges Against Border Patrol Agent Jesus Ochoa**\
 `Mr. Ochoa is charged with second-degree murder in the death of Alex Pretti.`\
 https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html
@@ -150,7 +158,7 @@ https://www.nytimes.com/video/world/americas/100000011345959/venezuela-president
 `“I knew we would always be together — until today.”`\
 https://www.nytimes.com/2026/12/15/briefing/the-best-breakup-lines.html
 
-**‘Even More Innovative in His Corruption Than Was Boss Tweed’**\
+**‘We Are Seeing a Transformation of Corruption’**\
 `Who wants to take Corruptology 101?`\
 https://www.nytimes.com/2026/12/15/opinion/trump-corruption-boss-tweed.html
 
@@ -182,15 +190,7 @@ https://www.nytimes.com/2026/12/15/theater/lesley-manville-les-liaisons-dangereu
 `The World Cup brought so many people together across the United States, Canada and Mexico, and then the Knicks won the championship. Celebrations ignited.`\
 https://www.nytimes.com/2026/12/15/sports/joy-sports-world-cup-titles.html
 
-**Ruth Patir Navigates Complicated Motherhood**\
-`The Jewish Museum is hosting the U.S. premiere of Ruth Patir’s “(M)otherland” video installations originally intended for the 2024 Israel pavilion at the Venice Biennale.`\
-https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-museum-venice-biennale.html
-
-**Venezuela Pardons More Than 1,000 People, Including Political Prisoners**\
-`A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.`\
-https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html
-
 **G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
-`Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
+`Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
 https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 
