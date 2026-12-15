@@ -1,3 +1,7 @@
+**In Finland, Lace Making Takes Unusual Forms**\
+`Tarmo Thorstrom, a master craftsman in the bobbin technique, has created everything from graffiti to erotica.`\
+https://www.nytimes.com/2026/12/15/fashion/craftsmanship-lace-tarmo-thorstrom-finland.html
+
 **How Russian Operators Used AI to Lure Foreigners Into War in Ukraine**\
 `Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.`\
 https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html

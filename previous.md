@@ -1,3 +1,7 @@
+**In Finland, Lace Making Takes Unusual Forms**\
+`Tarmo Thorstrom, a master craftsman in the bobbin technique, has created everything from graffiti to erotica.`\
+https://www.nytimes.com/2026/12/15/fashion/craftsmanship-lace-tarmo-thorstrom-finland.html
+
 **How Russian Operators Used AI to Lure Foreigners Into War in Ukraine**\
 `Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.`\
 https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/opinion/republicans-public-schools-tax.html
 **A Czech Home Designed by, and for, an Artist**\
 `Lucie Jindrak Skrivankova and her creative cohort designed every aspect of her sub-1,000-square-foot second home not far from Prague.`\
 https://www.nytimes.com/2026/12/15/realestate/a-czech-home-designed-by-and-for-an-artist.html
-
-**Airport Strikes in Europe: What to Know About Potential Delays and Cancellations**\
-`Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.`\
-https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html
 
