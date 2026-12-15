@@ -38,7 +38,7 @@ https://www.nytimes.com/video/opinion/100000011335500/aoc-doesnt-need-the-white-
 `Who had the worst year in politics? For the columnist Jamelle Bouie, it’s Defense Secretary Pete Hegseth. On “The Opinions,” he argues that Hegseth helped push the country into a disastrous war with Iran, hurt Republicans in the midterms and drove away allies in Congress and the Pentagon. “I wouldn’t trust this guy to be dogcatcher,” Jamelle says.`\
 https://www.nytimes.com/video/opinion/100000011344371/jamelle-bouie-crowns-politics-biggest-loser.html
 
-**The Cancer Curse of the Egbert Family**\
+**Four of Ben Egbert’s Brothers Got Cancer. Now It’s His Turn.**\
 `For generations, cancer followed the Egbert family, killing one person after another. After his own diagnosis, can Ben Egbert beat the odds?`\
 https://www.nytimes.com/interactive/2026/12/14/well/cancer-family-history-genetics-egbert.html
 
