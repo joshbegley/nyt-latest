@@ -1,3 +1,7 @@
+**China Wants to Encourage Spending, but Consumers Are Holding Back**\
+`The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.`\
+https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html
+
 **Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang**\
 `Some people on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
 https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/14/opinion/right-and-wrong-in-the-ukraine-war.ht
 **Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?**\
 `Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.`\
 https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html
-
-**Trump Media Shareholders Approve Merger With Nuclear Fusion Company**\
-`President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.`\
-https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html
 
