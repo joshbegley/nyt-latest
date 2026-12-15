@@ -1,3 +1,15 @@
+**From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban**\
+`Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.`\
+https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html
+
+**NYT Crossword Answers for Dec. 15, 2026**\
+`Kiran Pandey holds it in.`\
+https://www.nytimes.com/2026/12/14/crosswords/daily-puzzle-2026-12-15.html
+
+**Michelin Awards New Stars for New York, Chicago and Washington**\
+`Philadelphia and Boston received no new stars as the restaurant guide announced its 2026 ratings for the five cities.`\
+https://www.nytimes.com/2026/12/14/dining/michelin-star-awards-new-york-chicago-washington-dc.html
+
 **Michelin Awards New Stars for New York, Chicago and Washington**\
 `Philadelphia and Boston received no new stars as the restaurant guide announced its 2027 ratings for the five cities.`\
 https://www.nytimes.com/2026/12/14/dining/michelin-star-awards-new-york-chicago-washington-dc.html
