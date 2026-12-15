@@ -1,3 +1,7 @@
+**Live Updates: Minnesota Charges Immigration Agent With Murder in Pretti Shooting**\
+`Alex Pretti, a nurse, was killed during the Minneapolis crackdown in January. The Trump administration is expected to resist a state trial. Watch prosecutors discuss the charges.`\
+https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
+
 **Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas**\
 `In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.`\
 https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html
