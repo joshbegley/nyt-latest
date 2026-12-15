@@ -1,3 +1,15 @@
+**Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM**\
+`General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.`\
+https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html
+
+**F.D.A. Approves Blood Test to Detect Multiple Cancers**\
+`The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.`\
+https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
+
+**G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
+`Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
+https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
+
 **Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight**\
 `As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.`\
 https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html

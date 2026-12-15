@@ -1,3 +1,7 @@
+**Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal**\
+`The justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.`\
+https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html
+
 **Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight**\
 `As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.`\
 https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/dining/wildes-pub-los-angeles-review.html
 **Why Homeless People in This Twin City Are Going Into Hiding**\
 `As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.`\
 https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html
-
-**In Florence, a Magnificent Reunion of Medici Treasures**\
-`A new exhibition at the Pitti Palace shows how Lorenzo de’ Medici used art masterpieces and curiosities from around the world to project power.`\
-https://www.nytimes.com/2026/12/15/arts/design/florence-medici-magnifico-1492-palazzo-pitti.html
 
