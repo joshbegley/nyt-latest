@@ -1,3 +1,11 @@
+**Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth**\
+`The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.`\
+https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html
+
+**Blood Test Risks Fruitless Hunts for Cancer, Experts Warn**\
+`A newly approved cancer-detection test could lead to confusion and huge demand for follow-up testing.`\
+https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html
+
 **Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
 `Eric Ulrich, who served under Mayor Eric Adams in New York, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
 https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
