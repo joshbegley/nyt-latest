@@ -1,3 +1,15 @@
+**US Soldier Says He Used Public Information for Polymarket Bet on Maduro’s Capture**\
+`The army sergeant took the unusual step of testifying in his own defense and said he used public, not classified, information in betting on Nicolás Maduro’s ouster from Venezuela.`\
+https://www.nytimes.com/2026/12/15/nyregion/nicolas-maduro-polymarket-bet-soldier.html
+
+**‘The Odyssey,’ Taylor Swift Make the Oscar Shortlists**\
+`Christopher Nolan’s epic made the cut in seven categories, while the singer-songwriter’s “Toy Story 5” tune and “Michael” also got some love.`\
+https://www.nytimes.com/2026/12/15/movies/oscar-shortlist-odyssey-taylor-swift.html
+
+**Alex Pretti was a nurse and legal gun owner who had protested ICE.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-was-a-nurse-and-legal-gun-owner-who-had-protested-ice.html
+
 **Live Updates: Minnesota Charges Immigration Agent With Murder in Pretti Shooting**\
 `Alex Pretti, a nurse, was killed during the Minneapolis crackdown in January. The Trump administration is expected to resist a state trial. Watch prosecutors discuss the charges.`\
 https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice

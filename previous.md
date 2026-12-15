@@ -1,3 +1,7 @@
+**US Soldier Says He Used Public Information for Polymarket Bet on Maduro’s Capture**\
+`The army sergeant took the unusual step of testifying in his own defense and said he used public, not classified, information in betting on Nicolás Maduro’s ouster from Venezuela.`\
+https://www.nytimes.com/2026/12/15/nyregion/nicolas-maduro-polymarket-bet-soldier.html
+
 **Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas**\
 `In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.`\
 https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html
@@ -7,7 +11,7 @@ https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradi
 https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html
 
 **‘The Odyssey,’ Taylor Swift Make the Oscar Shortlists**\
-`Christopher Nolan’s epic made the cut the shortlists in seven categories, while the singer-songwriter’s “Toy Story 5” tune and “Michael” also got some love.`\
+`Christopher Nolan’s epic made the cut in seven categories, while the singer-songwriter’s “Toy Story 5” tune and “Michael” also got some love.`\
 https://www.nytimes.com/2026/12/15/movies/oscar-shortlist-odyssey-taylor-swift.html
 
 **Have High Costs Damped Your Holiday Plans?**\
@@ -29,6 +33,10 @@ https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-mu
 **Prosecutors Say Jesus Ochoa, Agent Who Shot Alex Pretti, Fired First and Multiple Times**\
 `Minnesota prosecutors said the immigration agent they charged with second-degree murder fired eight shots at Alex Pretti, striking him at least twice in the back.`\
 https://www.nytimes.com/2026/12/15/us/jesus-ochoa-agent-minnesota.html
+
+**Alex Pretti was a nurse and legal gun owner who had protested ICE.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-was-a-nurse-and-legal-gun-owner-who-had-protested-ice.html
 
 **‘Housing First’ Can Be Deadly for Addicted Homeless People**\
 `Treatment is crucial.`\
@@ -185,10 +193,6 @@ https://www.nytimes.com/2026/12/15/dining/classic-tiramisu-for-you.html
 **They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’**\
 `Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.`\
 https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html
-
-**A Ravishing ‘Penelope’ Sings Her Way Into the Epic**\
-`In this bracingly modern song cycle, a radiant Grace McLean plays the despairing wife from “The Odyssey” who waits 20 years for her husband to return from war.`\
-https://www.nytimes.com/2026/12/15/theater/penelope-musical-review.html
 
 **G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
 `Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
