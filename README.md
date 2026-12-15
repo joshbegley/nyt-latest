@@ -26,8 +26,8 @@ https://www.nytimes.com/2026/12/15/us/steven-mylrea-canadian-pilot-cuba-arrested
 `President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.`\
 https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html
 
-**G20 Live Updates: World Leaders to Focus on Energy Security and A.I.**\
-`Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with President Xi Jinping of China.`\
+**G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day**\
+`Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.`\
 https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 
 **Is Oracle’s Good News Enough to Bolster the A.I. Rally?**\

@@ -1,3 +1,7 @@
+**In Trade Rivalry, the U.S. Has the Chips but China Controls the Robots**\
+`In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.`\
+https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html
+
 **Ruth Patir Navigates Complicated Motherhood**\
 `The Jewish Museum is hosting the U.S. premiere of Ruth Patir’s “(M)otherland” video installations originally intended for the 2024 Israel pavilion at the Venice Biennale.`\
 https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-museum-venice-biennale.html

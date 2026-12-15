@@ -1,3 +1,7 @@
+**In Trade Rivalry, the U.S. Has the Chips but China Controls the Robots**\
+`In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.`\
+https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html
+
 **Lesley Manville in ‘Les Liaisons Dangereuses,’ and More Theater to Stream**\
 `The actress stars as the coolly calculating marquise in this National Theater production. There are new audio offerings, too: “Soon” and “Beau the Musical.”`\
 https://www.nytimes.com/2026/12/15/theater/lesley-manville-les-liaisons-dangereuses-theater-to-stream.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/style/street-style-look-knitted-scarf-quilted
 **How Pop Culture Turned El Niño into America’s Favorite Punchline**\
 `The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over.`\
 https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html
-
-**Matt Damon and David Letterman Walk Onto ‘The Gilded Age’**\
-`Damon and Letterman make a six-second cameo together in the HBO series — a moment that the television host has waited his whole life for.`\
-https://www.nytimes.com/2026/12/15/style/matt-damon-david-letterman-gilded-age-cameo.html
 
