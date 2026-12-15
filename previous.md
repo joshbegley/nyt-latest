@@ -1,3 +1,7 @@
+**The Supreme Court’s Silence on the Ten Commandments Cases**\
+`Readers respond to a decision about court cases involving religion in public schools. Also: What is America’s moral code?`\
+https://www.nytimes.com/2026/12/15/opinion/supreme-court-ten-commandments.html
+
 **Filming of ‘Beast Games’ at Colosseum in Rome Irks Italian Officials**\
 `The finale of the third season of MrBeast’s reality competition show was filmed at the ancient arena over two days this summer.`\
 https://www.nytimes.com/2026/12/15/arts/television/beast-games-colosseum-rome.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html
 **We Bought Diamonds on TikTok Shop … for Journalism**\
 `Lab-grown diamonds are upending the gemstone market. Here’s how to shop smarter.`\
 https://www.nytimes.com/2026/12/15/podcasts/we-bought-diamonds-on-tiktok-shop-for-journalism.html
-
-**How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister**\
-`Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.`\
-https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html
 
