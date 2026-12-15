@@ -1,3 +1,7 @@
+**How Russian Operators Used AI to Lure Foreigners Into War in Ukraine**\
+`Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.`\
+https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html
+
 **Planes Collide at J.F.K. Airport, Leaving 3 Injured**\
 `Two planes collided on a taxiway at John F. Kennedy International Airport after midnight on Tuesday. Officials said that three people sustained minor injuries and passengers on both planes were evacuated and taken back to the terminal.`\
 https://www.nytimes.com/video/us/100000011345797/jfk-plane-collision-injuries.html
