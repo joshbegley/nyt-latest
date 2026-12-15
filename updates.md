@@ -1,3 +1,19 @@
+**The Cancer Curse of the Egbert Family**\
+`For generations, cancer followed the Egbert family, killing one person after another. After his own diagnosis, can Ben Egbert beat the odds?`\
+https://www.nytimes.com/interactive/2026/12/14/well/cancer-family-history-genetics-egbert.html
+
+**The Universities Coming Out Ahead Under Trump**\
+`The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.`\
+https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html
+
+**New Species of Shrew Discovered in Colorado**\
+`Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.`\
+https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html
+
+**17-Year-Old in Subway Murder Case to Face Trial in Adult Court**\
+`Naizaya Gaddist, one of three teenagers accused in the Nov. 25 fatal beating of Liang Jiecai, will be tried as an adult if the case goes to trial, a Brooklyn judge ruled on Monday. Mr. Gaddist has pleaded not guilty.`\
+https://www.nytimes.com/video/nyregion/100000011344997/teenager-adult-trial-subway-murder.html
+
 **Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump**\
 `The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.`\
 https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html
