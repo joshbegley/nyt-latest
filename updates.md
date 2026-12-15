@@ -1,3 +1,11 @@
+**NYT Spelling Bee Answers for December 15, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/15/crosswords/spelling-bee-forum.html
+
+**Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang**\
+`More sophisticated fare gates are now scheduled in 200 of the system’s 472 stations after video showed three youths accused in the fatal beating of Liang Jiecai had skipped the fare.`\
+https://www.nytimes.com/2026/12/15/nyregion/jacky-liang-subway-gates-hochul.html
+
 **At Least 2 Injured in Plane Collision at J.F.K.**\
 `The people sustained minor injuries after one plane appeared to have backed into another at Kennedy International Airport, officials said.`\
 https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html
