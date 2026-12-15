@@ -1,3 +1,7 @@
+**With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates**\
+`A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.`\
+https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html
+
 **In Finland, Lace Making Takes Unusual Forms**\
 `Tarmo Thorstrom, a master craftsman in the bobbin technique, has created everything from graffiti to erotica.`\
 https://www.nytimes.com/2026/12/15/fashion/craftsmanship-lace-tarmo-thorstrom-finland.html

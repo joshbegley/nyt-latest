@@ -1,3 +1,7 @@
+**Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump**\
+`Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html
+
 **With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates**\
 `A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.`\
 https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html
@@ -158,7 +162,7 @@ https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minist
 `And he did it in 21 hours 14 minutes and 42 seconds.`\
 https://www.nytimes.com/2026/12/15/nyregion/he-went-to-all-472-subway-stations-in-the-city.html
 
-**Data Center Wars Coming to the Early States of 2028 Democratic Primary**\
+**An Ad Campaign Urges Democrats Not to Be the Anti-Data-Center Party**\
 `Opposition to data centers animated the midterm elections, but those who view the industry as an economic development boon are planning to get that message across, starting in just a few days.`\
 https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html
 
@@ -178,13 +182,13 @@ https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.ht
 `A new exhibition at the Pitti Palace shows how Lorenzo de’ Medici used art masterpieces and curiosities from around the world to project power.`\
 https://www.nytimes.com/2026/12/15/arts/design/florence-medici-magnifico-1492-palazzo-pitti.html
 
-**How to End Hamas’s Rule in Gaza**\
-`There is already an effective plan. Now there’s an Israeli government to back it up.`\
-https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
-
 **In Haiti, the Gangs Are Finally on the Run**\
 `After years of gang warfare, Haitians finally have cause for hope.`\
 https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
+
+**How to End Hamas’s Rule in Gaza**\
+`There is already an effective plan. Now there’s an Israeli government to back it up.`\
+https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
 
 **Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
 `Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html
 **Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms**\
 `More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.`\
 https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html
-
-**Why Are Republicans Standing By This Wildly Unpopular School Policy?**\
-`Jan. 1 is going to be a big day.`\
-https://www.nytimes.com/2026/12/15/opinion/republicans-public-schools-tax.html
 

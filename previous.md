@@ -1,3 +1,7 @@
+**With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates**\
+`A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.`\
+https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html
+
 **In Finland, Lace Making Takes Unusual Forms**\
 `Tarmo Thorstrom, a master craftsman in the bobbin technique, has created everything from graffiti to erotica.`\
 https://www.nytimes.com/2026/12/15/fashion/craftsmanship-lace-tarmo-thorstrom-finland.html
@@ -174,13 +178,13 @@ https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.ht
 `A new exhibition at the Pitti Palace shows how Lorenzo de’ Medici used art masterpieces and curiosities from around the world to project power.`\
 https://www.nytimes.com/2026/12/15/arts/design/florence-medici-magnifico-1492-palazzo-pitti.html
 
-**In Haiti, the Gangs Are Finally on the Run**\
-`After years of gang warfare, Haitians finally have cause for hope.`\
-https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
-
 **How to End Hamas’s Rule in Gaza**\
 `There is already an effective plan. Now there’s an Israeli government to back it up.`\
 https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
+
+**In Haiti, the Gangs Are Finally on the Run**\
+`After years of gang warfare, Haitians finally have cause for hope.`\
+https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
 
 **Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
 `Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sa
 **Why Are Republicans Standing By This Wildly Unpopular School Policy?**\
 `Jan. 1 is going to be a big day.`\
 https://www.nytimes.com/2026/12/15/opinion/republicans-public-schools-tax.html
-
-**A Czech Home Designed by, and for, an Artist**\
-`Lucie Jindrak Skrivankova and her creative cohort designed every aspect of her sub-1,000-square-foot second home not far from Prague.`\
-https://www.nytimes.com/2026/12/15/realestate/a-czech-home-designed-by-and-for-an-artist.html
 
