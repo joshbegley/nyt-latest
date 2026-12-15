@@ -1,3 +1,15 @@
+**The Best Breakup Lines**\
+`“I knew we would always be together — until today.”`\
+https://www.nytimes.com/2026/12/15/briefing/the-best-breakup-lines.html
+
+**‘Even More Innovative in His Corruption Than Was Boss Tweed’**\
+`Who wants to take Corruptology 101?`\
+https://www.nytimes.com/2026/12/15/opinion/trump-corruption-boss-tweed.html
+
+**Classic Tiramisù for You**\
+`It’s a terrific no-bake dessert that can be assembled entirely in advance.`\
+https://www.nytimes.com/2026/12/15/dining/classic-tiramisu-for-you.html
+
 **They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’**\
 `Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.`\
 https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/15/books/review/fabrications-zachary-mason.html
 **Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.**\
 `Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.`\
 https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html
-
-**A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.**\
-`Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?`\
-https://www.nytimes.com/2026/12/15/travel/ai-booking.html
-
-**The Best Breakup Lines of 2026**\
-`Looking for a fresh start in the New Year? Here are 52 ways to leave your lover, provided by people from around the world — one for each week of the year.`\
-https://www.nytimes.com/2026/12/15/style/modern-love-the-best-breakup-lines-of-2026.html
-
-**Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy**\
-`Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.`\
-https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html
 
