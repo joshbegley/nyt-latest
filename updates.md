@@ -1,3 +1,23 @@
+**A Surge of ICE Car Chases, and the Foreigners Duped Into Fighting for Russia**\
+`Plus, Campbell’s discontinues a pantry classic.`\
+https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-car-chases-foreigners-fighting-for-russia-campbells-onion-soup.html
+
+**The Toll of E.P.A. Rollbacks in One Texas Town**\
+`A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.`\
+https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html
+
+**NYT Connections Answers for December 16, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
+https://www.nytimes.com/2026/12/15/crosswords/connections-companion-1284.html
+
+**NYT Strands Hints for December 16, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
+https://www.nytimes.com/2026/12/15/crosswords/strands-sidekick-1018.html
+
+**Today's Wordle Hints for December 16, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
+https://www.nytimes.com/2026/12/15/crosswords/wordle-review-2006.html
+
 **David Letterman’s State of the Union**\
 `The late-night legend surveys the landscape of entertainment, including ESPN and Aaron Rodgers; Nathan Fielder; and the joy of not covering Trump.`\
 https://www.nytimes.com/2026/12/15/podcasts/david-lettermans-state-of-the-union.html

@@ -1,3 +1,23 @@
+**A Surge of ICE Car Chases, and the Foreigners Duped Into Fighting for Russia**\
+`Plus, Campbell’s discontinues a pantry classic.`\
+https://www.nytimes.com/2026/12/15/podcasts/the-headlines/ice-car-chases-foreigners-fighting-for-russia-campbells-onion-soup.html
+
+**The Toll of E.P.A. Rollbacks in One Texas Town**\
+`A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.`\
+https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html
+
+**NYT Connections Answers for December 16, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
+https://www.nytimes.com/2026/12/15/crosswords/connections-companion-1284.html
+
+**NYT Strands Hints for December 16, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
+https://www.nytimes.com/2026/12/15/crosswords/strands-sidekick-1018.html
+
+**Today's Wordle Hints for December 16, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 16, 2026.`\
+https://www.nytimes.com/2026/12/15/crosswords/wordle-review-2006.html
+
 **David Letterman’s State of the Union**\
 `The late-night legend surveys the landscape of entertainment, including ESPN and Aaron Rodgers; Nathan Fielder; and the joy of not covering Trump.`\
 https://www.nytimes.com/2026/12/15/podcasts/david-lettermans-state-of-the-union.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/15/crosswords/spelling-bee-forum.html
 **Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang**\
 `More sophisticated fare gates are now scheduled in 200 of the system’s 472 stations after video showed three youths accused in the fatal beating of Liang Jiecai had skipped the fare.`\
 https://www.nytimes.com/2026/12/15/nyregion/jacky-liang-subway-gates-hochul.html
-
-**At Least 3 Injured in Plane Collision at J.F.K.**\
-`One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.`\
-https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html
-
-**Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home**\
-`The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”`\
-https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html
-
-**2027 Will Be Europe’s Crucible Year**\
-`Europe’s crises are magnified by Trump but won’t end with him.`\
-https://www.nytimes.com/2026/12/15/opinion/europe-putin-serbia-ukraine.html
-
-**Quote of the Day: In Explosion, Serbs Beheld End of World**\
-`Quotation of the Day for Tuesday, December 15, 2026.`\
-https://www.nytimes.com/2026/12/15/pageoneplus/quote-of-the-day-in-explosion-serbs-beheld-end-of-world.html
-
-**‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients**\
-`A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.`\
-https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html
 
