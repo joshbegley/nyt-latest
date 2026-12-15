@@ -186,7 +186,7 @@ https://www.nytimes.com/video/podcasts/100000011343860/a-peek-inside-a-secretive
 `A Spanish translation of Handel’s “Messiah,” the joint effort of a San Diego period ensemble and a Tijuana librettist, is thought to be the first of its kind.`\
 https://www.nytimes.com/2026/12/14/arts/music/handel-messiah-spanish-mesias-san-diego-tijuana.html
 
-**Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit**\
-`President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.`\
-https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html
+**G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit**\
+`President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.`\
+https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit
 
