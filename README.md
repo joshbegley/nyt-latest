@@ -1,3 +1,11 @@
+**Best Music of 2026**\
+`Hear tracks from Tinashe, Star Moles and more that made our critics’ year-end lists.`\
+https://www.nytimes.com/2026/12/15/arts/music/amplifier-newsletter-best-music-of-the-year.html
+
+**The F.D.A. Has Approved a Cancer-Detecting Blood Test. Should You Get One?**\
+`Here’s what Grail’s Galleri test can and can’t do.`\
+https://www.nytimes.com/2026/12/15/well/fda-cancer-blood-test.html
+
 **U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo**\
 `The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.`\
 https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html
@@ -185,16 +193,4 @@ https://www.nytimes.com/2026/12/15/crosswords/wordle-review-2006.html
 **David Letterman’s State of the Union**\
 `The late-night legend surveys the landscape of entertainment, including ESPN and Aaron Rodgers; Nathan Fielder; and the joy of not covering Trump.`\
 https://www.nytimes.com/2026/12/15/podcasts/david-lettermans-state-of-the-union.html
-
-**Solve a Special Crossword That was Co-Constructed by Natasha Rothwell**\
-`Natasha Rothwell, an actress best known for her role as Belinda on “The White Lotus” and Kelli on “Insecure,” co-constructed this puzzle.`\
-https://www.nytimes.com/2026/12/15/crosswords/special-crossword-comedy.html
-
-**Corrections: Dec. 15, 2026**\
-`Corrections that appeared in print on Tuesday, Dec. 15, 2026.`\
-https://www.nytimes.com/2026/12/15/pageoneplus/corrections-dec-15-2026.html
-
-**A.I. Discovers Possible Errors or Fraud in Hundreds of Science Papers**\
-`Researchers once feared A.I. would enable greater deception in research. Now it is helping to ferret out inaccuracies and raising concerns about the quality of published findings.`\
-https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html
 
