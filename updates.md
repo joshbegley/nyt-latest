@@ -1,3 +1,7 @@
+**A New York Times visual analysis revealed flawed and fatal decisions in the shooting of Pretti.**\
+`Mr. Pretti suffered 10 gunshot wounds, according to charges filed by prosecutors on Tuesday.`\
+https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html
+
 **When the Nazis Stole Our Photo Trove**\
 `Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.`\
 https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html

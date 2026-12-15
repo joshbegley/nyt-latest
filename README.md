@@ -1,3 +1,7 @@
+**Why This G20 Summit Is Unprecedented**\
+`The G20 summit is being held on President Trump’s private properties, in an untraditional arrangement. Our White House correspondent Katie Rogers describes the scene in Florida.`\
+https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html
+
 **A New York Times visual analysis revealed flawed and fatal decisions in the shooting of Pretti.**\
 `Mr. Pretti suffered 10 gunshot wounds, according to charges filed by prosecutors on Tuesday.`\
 https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian
 **F.D.A. Approves Blood Test to Detect Multiple Cancers**\
 `The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.`\
 https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
-
-**Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
-`Eric Ulrich, who served under Mayor Eric Adams in New York, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
-https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
 
 **G20 Live Updates: Trump Answering Questions After Summit Ends**\
 `Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.`\
