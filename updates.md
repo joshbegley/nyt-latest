@@ -1,3 +1,7 @@
+**Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight**\
+`As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.`\
+https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html
+
 **An Italian Artisan Creates Elaborate Displays in Glass**\
 `Complex centerpieces and unusual chandeliers are just a few of Simone Crestani’s creations.`\
 https://www.nytimes.com/2026/12/15/fashion/craftsmanship-glass-simone-crestani-italy.html

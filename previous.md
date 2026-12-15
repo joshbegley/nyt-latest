@@ -1,3 +1,7 @@
+**Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight**\
+`As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.`\
+https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html
+
 **An Italian Artisan Creates Elaborate Displays in Glass**\
 `Complex centerpieces and unusual chandeliers are just a few of Simone Crestani’s creations.`\
 https://www.nytimes.com/2026/12/15/fashion/craftsmanship-glass-simone-crestani-italy.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.ht
 **In Florence, a Magnificent Reunion of Medici Treasures**\
 `A new exhibition at the Pitti Palace shows how Lorenzo de’ Medici used art masterpieces and curiosities from around the world to project power.`\
 https://www.nytimes.com/2026/12/15/arts/design/florence-medici-magnifico-1492-palazzo-pitti.html
-
-**How to End Hamas’s Rule in Gaza**\
-`There is already an effective plan. Now there’s an Israeli government to back it up.`\
-https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
 

@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/12/15/fashion/craftsmanship-glass-simone-crestani-i
 `Don’t underestimate the element of surprise.`\
 https://www.nytimes.com/2026/12/15/style/carson-nobel-most-stylish.html
 
-**A Former Tesla Executive Could Succeed Mary Barra at G.M.**\
+**Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM**\
 `General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.`\
 https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html
 
@@ -42,8 +42,8 @@ https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-st
 `A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.`\
 https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html
 
-**F.D.A. Approves Blood Test to Detect a Range of Cancers**\
-`The test, Galleri, is already sold in the United States, but the approval could open the door for wider use and insurance coverage.`\
+**F.D.A. Approves Blood Test to Detect Multiple Cancers**\
+`The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.`\
 https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
 
 **Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
@@ -114,8 +114,8 @@ https://www.nytimes.com/2026/12/15/us/steven-mylrea-canadian-pilot-cuba-arrested
 `President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.`\
 https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html
 
-**G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day**\
-`Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.`\
+**G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
+`Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
 https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 
 **Is Oracle’s Good News Enough to Bolster the A.I. Rally?**\
