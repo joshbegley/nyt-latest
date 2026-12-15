@@ -1,3 +1,7 @@
+**Buildings Commissioner Under Mayor Adams Convicted of Taking Bribes**\
+`Eric Ulrich, who served briefly under Mayor Eric Adams, was found guilty of three felony charges. Prosecutors say he used his position in city government to benefit friends and associates.`\
+https://www.nytimes.com/2026/12/15/nyregion/eric-ulrich-bribery-trial-nyc.html
+
 **Italian Coastal Cooking Docks in SoHo**\
 `Levanto offers the flavors of the Ligurian Coast, Satoru Tanaka brings a trio of Japanese restaurants to TriBeCa and more food news.`\
 https://www.nytimes.com/2026/12/15/dining/italian-coastal-cooking-docks-in-soho.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/insider/100000011329981/our-new-media-columnist-lo
 **The Christmas Music Playlist Never Seems to Change**\
 `You can expect to hear “Last Christmas” next Christmas while newer songs seldom enter the seasonal canon.`\
 https://www.nytimes.com/2026/12/15/arts/music/why-no-new-holiday-song-hits.html
-
-**Word of the Day: aerie**\
-`This word has appeared in 16 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/15/learning/word-of-the-day-aerie.html
 
