@@ -1,3 +1,7 @@
+**Trump to Be Deposed in BBC Case in January**\
+`The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.`\
+https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html
+
 **Why This G20 Summit Is Unprecedented**\
 `The G20 summit is being held on President Trump’s private properties, in an untraditional arrangement. Our White House correspondent Katie Rogers describes the scene in Florida.`\
 https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-st
 **Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea**\
 `A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.`\
 https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html
-
-**F.D.A. Approves Blood Test to Detect Multiple Cancers**\
-`The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.`\
-https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\

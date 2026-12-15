@@ -1,3 +1,7 @@
+**Trump to Be Deposed in BBC Case in January**\
+`The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.`\
+https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html
+
 **Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey**\
 `It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.`\
 https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html
