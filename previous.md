@@ -34,9 +34,9 @@ https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-mu
 `Minnesota prosecutors said the immigration agent they charged with second-degree murder fired eight shots at Alex Pretti, striking him at least twice in the back.`\
 https://www.nytimes.com/2026/12/15/us/jesus-ochoa-agent-minnesota.html
 
-**Alex Pretti was a nurse and legal gun owner who had protested ICE.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/15/us/alex-pretti-was-a-nurse-and-legal-gun-owner-who-had-protested-ice.html
+**Alex Pretti Was a Nurse and Legal Gun Owner Who Had Protested ICE**\
+`Mr. Pretti, a U.S. citizen raised in Wisconsin, was fatally shot by federal agents in January in Minneapolis. “He was a happy guy,” a colleague said shortly after the killing.`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-nurse-ice-protest.html
 
 **‘Housing First’ Can Be Deadly for Addicted Homeless People**\
 `Treatment is crucial.`\
@@ -63,7 +63,7 @@ https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-rati
 https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html
 
 **Live Updates: Minnesota Charges Immigration Agent With Murder in Pretti Shooting**\
-`Alex Pretti, a nurse, was killed during the Minneapolis crackdown in January. The Trump administration is expected to resist a state trial. Watch prosecutors discuss the charges.`\
+`Alex Pretti, a nurse, was killed during the Minneapolis crackdown in January. The Justice Department is expected to resist a trial in state court on the second-degree murder charges.`\
 https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
 
 **Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth**\
@@ -194,7 +194,7 @@ https://www.nytimes.com/2026/12/15/dining/classic-tiramisu-for-you.html
 `Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.`\
 https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html
 
-**G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit**\
-`Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.`\
+**G20 Live Updates: Trump to Answer Questions After Summit Ends**\
+`Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.`\
 https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 

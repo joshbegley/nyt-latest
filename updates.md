@@ -1,3 +1,15 @@
+**Alex Pretti Was a Nurse and Legal Gun Owner Who Had Protested ICE**\
+`Mr. Pretti, a U.S. citizen raised in Wisconsin, was fatally shot by federal agents in January in Minneapolis. “He was a happy guy,” a colleague said shortly after the killing.`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-nurse-ice-protest.html
+
+**Live Updates: Minnesota Charges Immigration Agent With Murder in Pretti Shooting**\
+`Alex Pretti, a nurse, was killed during the Minneapolis crackdown in January. The Justice Department is expected to resist a trial in state court on the second-degree murder charges.`\
+https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
+
+**G20 Live Updates: Trump to Answer Questions After Summit Ends**\
+`Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.`\
+https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
+
 **US Soldier Says He Used Public Information for Polymarket Bet on Maduro’s Capture**\
 `The army sergeant took the unusual step of testifying in his own defense and said he used public, not classified, information in betting on Nicolás Maduro’s ouster from Venezuela.`\
 https://www.nytimes.com/2026/12/15/nyregion/nicolas-maduro-polymarket-bet-soldier.html
