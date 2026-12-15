@@ -1,3 +1,7 @@
+**Justice Dept. Says It Continues to Investigate Pretti’s Killing**\
+`The investigation, which the department announced in January, has so far yielded few results, and officials have sought to downplay its significance.`\
+https://www.nytimes.com/2026/12/15/us/minnesota-charges-doj.html
+
 **Trump to Be Deposed in BBC Case in January**\
 `The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.`\
 https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/us/100000011345797/jfk-plane-collision-injuries.ht
 **A Delicate Question for G20 Leaders: Where to Stay in Florida?**\
 `The G20 summit is taking place at the Trump National Doral in Florida, President Trump’s golf resort near Miami. That has put some visiting leaders on the spot.`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html
-
-**Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea**\
-`A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.`\
-https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\

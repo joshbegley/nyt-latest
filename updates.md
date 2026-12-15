@@ -1,3 +1,7 @@
+**Justice Dept. Says It Continues to Investigate Pretti’s Killing**\
+`The investigation, which the department announced in January, has so far yielded few results, and officials have sought to downplay its significance.`\
+https://www.nytimes.com/2026/12/15/us/minnesota-charges-doj.html
+
 **Trump to Be Deposed in BBC Case in January**\
 `The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.`\
 https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html
