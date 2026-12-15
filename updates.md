@@ -1,3 +1,7 @@
+**2027 Will Be Europe’s Crucible Year**\
+`Europe’s crises are magnified by Trump but won’t end with him.`\
+https://www.nytimes.com/2026/12/15/opinion/europe-putin-serbia-ukraine.html
+
 **Quote of the Day: In Explosion, Serbs Beheld End of World**\
 `Quotation of the Day for Tuesday, December 15, 2026.`\
 https://www.nytimes.com/2026/12/15/pageoneplus/quote-of-the-day-in-explosion-serbs-beheld-end-of-world.html
