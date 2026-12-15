@@ -1,3 +1,11 @@
+**What Comes Next in the Case Against Jesus Ochoa?**\
+`Two other cases filed by Hennepin County prosecutors against federal agents offer potential clues.`\
+https://www.nytimes.com/2026/12/15/us/what-comes-next-in-the-case-against-jesus-ochoa.html
+
+**Left-Wing Democrats Who Opposed Jeffries Say They Will Now Back Him**\
+`Seven ultraprogressive incoming lawmakers said they had changed their minds about Representative Hakeem Jeffries, despite having won no concessions from him since his nomination to be speaker.`\
+https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html
+
 **‘Avengers: Doomsday’ Review: The Gang’s All Here**\
 `The film is a two-and-a-half-hour-long hodgepodge of collisions: planets colliding, timelines colliding, franchises colliding.`\
 https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mar
 **Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump**\
 `Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html
-
-**With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates**\
-`A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.`\
-https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html
-
-**In Finland, Lace Making Takes Unusual Forms**\
-`Tarmo Thorstrom, a master craftsman in the bobbin technique, has created everything from graffiti to erotica.`\
-https://www.nytimes.com/2026/12/15/fashion/craftsmanship-lace-tarmo-thorstrom-finland.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
