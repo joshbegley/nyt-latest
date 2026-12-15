@@ -1,3 +1,163 @@
+**Solve a Special Crossword That was Co-Constructed by Natasha Rothwell**\
+`Natasha Rothwell, an actress best known for her role as Belinda on “The White Lotus” and Kelli on “Insecure,” co-constructed this puzzle.`\
+https://www.nytimes.com/2026/12/15/crosswords/special-crossword-comedy.html
+
+**Corrections: Dec. 15, 2026**\
+`Corrections that appeared in print on Tuesday, Dec. 15, 2026.`\
+https://www.nytimes.com/2026/12/15/pageoneplus/corrections-dec-15-2026.html
+
+**A.I. Discovers Possible Errors or Fraud in Hundreds of Science Papers**\
+`Researchers once feared A.I. would enable greater deception in research. Now it is helping to ferret out inaccuracies and raising concerns about the quality of published findings.`\
+https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html
+
+**We Bought Diamonds on TikTok Shop … for Journalism**\
+`Lab-grown diamonds are upending the gemstone market. Here’s how to shop smarter.`\
+https://www.nytimes.com/2026/12/15/podcasts/we-bought-diamonds-on-tiktok-shop-for-journalism.html
+
+**How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister**\
+`Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.`\
+https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html
+
+**He Went to All 472 Subway Stations in the City**\
+`And he did it in 21 hours 14 minutes and 42 seconds.`\
+https://www.nytimes.com/2026/12/15/nyregion/he-went-to-all-472-subway-stations-in-the-city.html
+
+**Data Center Wars Coming to the Early States of 2028 Democratic Primary**\
+`Opposition to data centers animated the midterm elections, but those who view the industry as an economic development boon are planning to get that message across, starting in just a few days.`\
+https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html
+
+**Is There a Limit to What We Should Do for Our Pets?**\
+`Cat cabins. Catios. Bunk beds for dogs. What is your reaction to the growing trend of dedicated pet spaces?`\
+https://www.nytimes.com/2026/12/15/learning/is-there-a-limit-to-what-we-should-do-for-our-pets.html
+
+**Restaurant Review: Wilde’s in Los Angeles**\
+`At Wilde’s in the Los Feliz neighborhood, the alchemy of English cooking and Mediterranean sensibilities is perfectly at home in Southern California.`\
+https://www.nytimes.com/2026/12/15/dining/wildes-pub-los-angeles-review.html
+
+**Why Homeless People in This Twin City Are Going Into Hiding**\
+`As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.`\
+https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html
+
+**In Florence, a Magnificent Reunion of Medici Treasures**\
+`A new exhibition at the Pitti Palace shows how Lorenzo de’ Medici used art masterpieces and curiosities from around the world to project power.`\
+https://www.nytimes.com/2026/12/15/arts/design/florence-medici-magnifico-1492-palazzo-pitti.html
+
+**How to End Hamas’s Rule in Gaza**\
+`There is already an effective plan. Now there’s an Israeli government to back it up.`\
+https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
+
+**In Haiti, the Gangs Are Finally on the Run**\
+`After years of gang warfare, Haitians finally have cause for hope.`\
+https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
+
+**Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
+`Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
+https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html
+
+**Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms**\
+`More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.`\
+https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html
+
+**Why Are Republicans Standing By This Wildly Unpopular School Policy?**\
+`Jan. 1 is going to be a big day.`\
+https://www.nytimes.com/2026/12/15/opinion/republicans-public-schools-tax.html
+
+**Airport Strikes in Europe: What to Know About Potential Delays and Cancellations**\
+`Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.`\
+https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html
+
+**A Czech Home Designed by, and for, an Artist**\
+`Lucie Jindrak Skrivankova and her creative cohort designed every aspect of her sub-1,000-square-foot second home not far from Prague.`\
+https://www.nytimes.com/2026/12/15/realestate/a-czech-home-designed-by-and-for-an-artist.html
+
+**Hochul’s Child Care Plan Bets on a Tax Loophole Washington Aims to Close**\
+`New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated — for now.`\
+https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html
+
+**Listen Up. Is That the Growl of a V8 Returning to F1?**\
+`The sport used to roar with 8-cylinder power units, but the hybrid V6s changed that. Drivers are thrilled.`\
+https://www.nytimes.com/2026/12/15/sports/f1-engine-cars.html
+
+**Small Factories Struggle to Meet Defense Department Cyber Standards**\
+`Manufacturers are prime targets for hackers. The Pentagon has paused a cybersecurity certification mandate because it was too costly for suppliers.`\
+https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html
+
+**Our New Media Columnist Looks to the Future**\
+`As Michael Hirschorn steps into the role of media columnist for The New York Times, he shares his perspective on the column and his interest in helping readers navigate a fractured media landscape.`\
+https://www.nytimes.com/video/insider/100000011329981/our-new-media-columnist-looks-to-the-future.html
+
+**The Christmas Music Playlist Never Seems to Change**\
+`You can expect to hear “Last Christmas” next Christmas while newer songs seldom enter the seasonal canon.`\
+https://www.nytimes.com/2026/12/15/arts/music/why-no-new-holiday-song-hits.html
+
+**Word of the Day: aerie**\
+`This word has appeared in 16 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/15/learning/word-of-the-day-aerie.html
+
+**How to Help Students Fall in Love With Reading**\
+`To make a meaningful contribution to our nation’s young people, we encourage you to donate to First Book.`\
+https://www.nytimes.com/2026/12/15/opinion/editorials/communities-fund-reading-first-book.html
+
+**Book Review: ‘Fabrications,’ by Zachary Mason**\
+`“Fabrications,” by Zachary Mason, considers the ways artificial intelligence might shape existence, from the mundane to the absurd.`\
+https://www.nytimes.com/2026/12/15/books/review/fabrications-zachary-mason.html
+
+**Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.**\
+`Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.`\
+https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html
+
+**A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.**\
+`Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?`\
+https://www.nytimes.com/2026/12/15/travel/ai-booking.html
+
+**The Best Breakup Lines of 2026**\
+`Looking for a fresh start in the New Year? Here are 52 ways to leave your lover, provided by people from around the world — one for each week of the year.`\
+https://www.nytimes.com/2026/12/15/style/modern-love-the-best-breakup-lines-of-2026.html
+
+**Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy**\
+`Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.`\
+https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html
+
+**Our Favorite Hidden Gem Books of 2026**\
+`The staff of the Book Review recommends unforgettable books that made our personal best-of-the-year lists.`\
+https://www.nytimes.com/2026/12/15/books/hidden-gems-books-favorites.html
+
+**Street Style Look of the Week: A Pop of Color on the Steps of the Met**\
+`A 24-year-old nursing student doesn’t often get a chance to dress up, but a recent visit to the Costume Institute’s latest exhibition called a bit of panache.`\
+https://www.nytimes.com/2026/12/15/style/street-style-look-knitted-scarf-quilted-jacket.html
+
+**How Pop Culture Turned El Niño into America’s Favorite Punchline**\
+`The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over.`\
+https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html
+
+**Matt Damon and David Letterman Walk Onto ‘The Gilded Age’**\
+`Damon and Letterman make a six-second cameo together in the HBO series — a moment that the television host has waited his whole life for.`\
+https://www.nytimes.com/2026/12/15/style/matt-damon-david-letterman-gilded-age-cameo.html
+
+**How Bird Flu on a Utah Mink Farm Could Turn Into a Deadly ‘Experiment’**\
+`Minks have airways ominously similar to those in people — which makes them more likely than other species to incubate an airborne human pandemic.`\
+https://www.nytimes.com/2026/12/15/science/mink-farm-bird-flu-outbreak.html
+
+**In Tennis, It Was a Time of Transition and Tension**\
+`Some familiar players continued to win, but a few succumbed to injuries and shut down.`\
+https://www.nytimes.com/2026/12/15/sports/tennis/tennis-year-end-players.html
+
+**The Breakout Stars of 2026: Ella Langley, Inde Navarrette, Connor Storrie and More**\
+`Unfiltered, self-made, impossible to ignore: the artists who reshaped the conversation this year.`\
+https://www.nytimes.com/2026/12/15/arts/breakout-stars-2026-music-tv-movies.html
+
+**A Diagnosis Can Be a Blessing or a Curse**\
+`We often treat a diagnosis as a prelude to medical intervention, but the diagnosis itself is an intervention, with its own risks and benefits.`\
+https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html
+
+**The Songwriter Who Hurried Her Way to the Grammys**\
+`Sarah Aarons has served as a “pop doctor” for artists including Gracie Abrams and Tame Impala. But when she first chased success, she saw it as a race against the clock.`\
+https://www.nytimes.com/2026/12/15/arts/music/sarah-aarons-songwriter-dracula-grammy-awards.html
+
+**What Causes Déjà Vu?**\
+`This spooky feeling is challenging to study, but scientists have found some notable patterns.`\
+https://www.nytimes.com/2026/12/15/well/mind/biology-deja-vu.html
+
 **South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone**\
 `Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.`\
 https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html
@@ -37,160 +197,4 @@ https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-
 **From the Front Page: Carter Announces Diplomatic Ties With China on Dec. 15, 1978**\
 `The agreement with Beijing would take effect Jan. 1, 1979, ending Washington’s formal diplomatic recognition of Taiwan’s government.`\
 https://www.nytimes.com/2026/12/15/learning/from-the-front-page-carter-announces-diplomatic-ties-with-china-on-dec-15-1978.html
-
-**From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban**\
-`Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.`\
-https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html
-
-**NYT Crossword Answers for Dec. 15, 2026**\
-`Kiran Pandey holds it in.`\
-https://www.nytimes.com/2026/12/14/crosswords/daily-puzzle-2026-12-15.html
-
-**Michelin Awards New Stars for New York, Chicago and Washington**\
-`Philadelphia and Boston received no new stars as the restaurant guide announced its 2026 ratings for the five cities.`\
-https://www.nytimes.com/2026/12/14/dining/michelin-star-awards-new-york-chicago-washington-dc.html
-
-**Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will**\
-`Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.`\
-https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html
-
-**States Sue Federal Regulator Over New Prediction Market Rule**\
-`In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.`\
-https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html
-
-**China Wants to Encourage Spending, but Consumers Are Holding Back**\
-`The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.`\
-https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html
-
-**Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang**\
-`Some on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr. Liang’s murder.`\
-https://www.nytimes.com/2026/12/14/nyregion/jacky-liang-subway-attack-black-asian.html
-
-**Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans**\
-`Cans of cream of onion soup disappeared from store shelves this fall after the company discontinued the product in September, a change shoppers recently began to notice.`\
-https://www.nytimes.com/2026/12/14/us/campbells-cream-of-onion-soup-discontinued.html
-
-**A.O.C. Doesn’t Need the White House**\
-`Representative Alexandria Ocasio-Cortez’s decision to run for the Senate, rather than the White House, has disappointed some on the left. Michelle Cottle argues on “The Opinions” that Ocasio-Cortez has plenty of time to run for president. “Compared to the geriatric parade of people we’ve had running for president, she can just sit in the Senate for decades, and it still will be better,” she says.`\
-https://www.nytimes.com/video/opinion/100000011335500/aoc-doesnt-need-the-white-house.html
-
-**Jamelle Bouie Crowns Politics’ Biggest Loser**\
-`Who had the worst year in politics? For the columnist Jamelle Bouie, it’s Defense Secretary Pete Hegseth. On “The Opinions,” he argues that Hegseth helped push the country into a disastrous war with Iran, hurt Republicans in the midterms and drove away allies in Congress and the Pentagon. “I wouldn’t trust this guy to be dogcatcher,” Jamelle says.`\
-https://www.nytimes.com/video/opinion/100000011344371/jamelle-bouie-crowns-politics-biggest-loser.html
-
-**Four of Ben Egbert’s Brothers Got Cancer. Now It’s His Turn.**\
-`For generations, cancer followed the Egbert family, killing one person after another. After his own diagnosis, can Ben Egbert beat the odds?`\
-https://www.nytimes.com/interactive/2026/12/14/well/cancer-family-history-genetics-egbert.html
-
-**The Universities Coming Out Ahead Under Trump**\
-`The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.`\
-https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html
-
-**New Species of Shrew Discovered in Colorado**\
-`Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.`\
-https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html
-
-**17-Year-Old in Subway Murder Case to Face Trial in Adult Court**\
-`Naizaya Gaddist, one of three teenagers accused in the Nov. 25 fatal beating of Liang Jiecai, will be tried as an adult if the case goes to trial, a Brooklyn judge ruled on Monday. Mr. Gaddist has pleaded not guilty.`\
-https://www.nytimes.com/video/nyregion/100000011344997/teenager-adult-trial-subway-murder.html
-
-**Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump**\
-`The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.`\
-https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html
-
-**Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats**\
-`The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.`\
-https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html
-
-**A Collaborative Student Art Exhibition That Brought 12 Schools Together**\
-`Inspired by our annual Coming of Age contest, a cohort of New England schools hosted a student-curated exhibit of work that addressed the question, “What’s it like to be a teenager in 2026?”`\
-https://www.nytimes.com/2026/12/14/learning/a-collaborative-student-art-exhibition-that-brought-12-schools-together.html
-
-**2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang**\
-`Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.`\
-https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html
-
-**Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.**\
-`Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.`\
-https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html
-
-**Remains of 28 People Are Found in Stolen Moving Truck in California**\
-`The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police said.`\
-https://www.nytimes.com/2026/12/14/us/human-remains-stolen-truck-torrance-california.html
-
-**Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans**\
-`She’s leaving the Senate just as Democrats claim a big majority.`\
-https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html
-
-**Leaders at G20 Summit Call on Russia to End War in Ukraine**\
-`European leaders called on President Vladimir Putin of Russia to end the war in Ukraine at the G20 Summit on Monday. President Trump hosted the event at his golf resort in Doral, Fla.`\
-https://www.nytimes.com/video/us/100000011344714/g20-summit-putin-russia-ukraine-war.html
-
-**Justices Let Stand Laws Requiring Ten Commandments in Schools**\
-`Also, divisions over Ukraine war show at the G20 summit. Here’s the latest at the end of Monday.`\
-https://www.nytimes.com/2026/12/14/briefing/supreme-court-ten-commandments.html
-
-**On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education**\
-`The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.`\
-https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html
-
-**New Head-Covering Rules in New York for Driver’s License Photos**\
-`The changes stem from an Orthodox Jewish woman’s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.M.V. office.`\
-https://www.nytimes.com/2026/12/14/nyregion/drivers-license-photos-head-coverings-protocol.html
-
-**As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry**\
-`Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions.`\
-https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html
-
-**The Internet Is Losing Its Mind Over This Bucket**\
-`It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.`\
-https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html
-
-**Golden Trump Statue Greets G20 Dignitaries**\
-`The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.`\
-https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html
-
-**The Psychiatrist Who Bolstered John Hinckley’s Insanity Defense Has Died**\
-`William T. Carpenter took the witness stand to describe his diagnosis of the man who tried to assassinate President Ronald Reagan. He was 90.`\
-https://www.nytimes.com/2026/12/14/obituaries/william-carpenter-dead.html
-
-**Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks**\
-`By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.`\
-https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html
-
-**José E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died**\
-`The longest-serving Hispanic and Puerto Rican member of the House, he fought for federal funds to help revive his district. He died at 83.`\
-https://www.nytimes.com/2026/12/14/nyregion/jose-e-serrano-dead.html
-
-**Trump Administration Halts Disaster Aid to Minnesota**\
-`The decision follows months of accusations by the president and his top officials that the Democratic-led state has tolerated rampant abuse of federal programs.`\
-https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html
-
-**Videos Show ICE Keeps Chasing Cars. The Agency Keeps Denying It.**\
-`A New York Times visual investigation finds White House pressure has unleashed a surge of dangerous pursuits that ICE does not allow or train officers to do.`\
-https://www.nytimes.com/video/us/100000011318941/videos-ice-car-chase.html
-
-**Congress Votes to Legalize Supersonic Flight Over U.S.**\
-`The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.`\
-https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html
-
-**Egypt’s Journalists on Trial**\
-`More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.`\
-https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html
-
-**Ponche Navideño (Warm Spiced Christmas Punch)**\
-`Ponche is the undisputed drink of posadas, the Mexican Christmas party circuit, and it’s impossible to walk past a steaming pot of it without pausing to inhale its spiced, citrusy fragrance.`\
-https://www.nytimes.com/video/dining/100000011344266/ponche-navideno-warm-spiced-christmas-punch.html
-
-**Charred Green Beans With Olive-Herb Relish**\
-`Elegant and striking, this recipe transforms humble green beans into the star of the table.`\
-https://www.nytimes.com/video/dining/100000011344260/charred-green-beans-with-olive-herb-relish.html
-
-**Shrimp Fra Diavolo**\
-`This rich, spicy tomato sauce is traditionally studded with lobster, but this version becomes easier and less expensive with shrimp.`\
-https://www.nytimes.com/video/dining/100000011344217/shrimp-fra-diavolo.html
-
-**Maple Cardamom Sticky Buns**\
-`With their spiced filling and buttery maple glaze, these pillowy sticky buns are the chic older cousins of a classic cinnamon roll.`\
-https://www.nytimes.com/video/dining/100000011344194/maple-cardamom-sticky-buns.html
 
