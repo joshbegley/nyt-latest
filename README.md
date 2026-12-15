@@ -1,3 +1,7 @@
+**How Russian Operators Used AI to Lure Foreigners Into War in Ukraine**\
+`Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.`\
+https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html
+
 **Planes Collide at J.F.K. Airport, Leaving 3 Injured**\
 `Two planes collided on a taxiway at John F. Kennedy International Airport after midnight on Tuesday. Officials said that three people sustained minor injuries and passengers on both planes were evacuated and taken back to the terminal.`\
 https://www.nytimes.com/video/us/100000011345797/jfk-plane-collision-injuries.html
@@ -166,13 +170,13 @@ https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.ht
 `A new exhibition at the Pitti Palace shows how Lorenzo de’ Medici used art masterpieces and curiosities from around the world to project power.`\
 https://www.nytimes.com/2026/12/15/arts/design/florence-medici-magnifico-1492-palazzo-pitti.html
 
-**How to End Hamas’s Rule in Gaza**\
-`There is already an effective plan. Now there’s an Israeli government to back it up.`\
-https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
-
 **In Haiti, the Gangs Are Finally on the Run**\
 `After years of gang warfare, Haitians finally have cause for hope.`\
 https://www.nytimes.com/2026/12/15/opinion/haiti-bukele-gangs.html
+
+**How to End Hamas’s Rule in Gaza**\
+`There is already an effective plan. Now there’s an Israeli government to back it up.`\
+https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html
 
 **Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause**\
 `Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/realestate/a-czech-home-designed-by-and-for-a
 **Airport Strikes in Europe: What to Know About Potential Delays and Cancellations**\
 `Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.`\
 https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html
-
-**Universal Child Care in New York May Depend on a ‘Volatile Source of Money’**\
-`New York Gov. Kathy Hochul’s latest plan for raising state revenue relies on businesses using a tax maneuver that Washington has tolerated but may aim to close.`\
-https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html
 
