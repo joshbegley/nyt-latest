@@ -1,3 +1,7 @@
+**House Revives College Sports Bill, but Its Fate Remains Uncertain**\
+`Backers of the measure are trying to win approval of sweeping regulation of college athletics before time expires on Congress. But the path in the Senate is murky.`\
+https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html
+
 **Trump Brings the G20 Into His World, on His Terms, and With His Brand**\
 `President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html
