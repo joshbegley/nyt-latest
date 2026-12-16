@@ -1,3 +1,11 @@
+**Why the Agent Who Shot Alex Pretti Was Charged With Murder**\
+`On Tuesday, Minnesota state prosecutors charged a Border Patrol agent, Jesus Ochoa, with two counts of second-degree murder. The case comes amid Trump administration efforts to limit investigations into federal agents. Our reporter Devlin Barrett explains.`\
+https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html
+
+**Thousands Flee by Sea as Haiti Gang Raid Unravels**\
+`A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.`\
+https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html
+
 **Why Are El Salvador’s Troops Fighting Gangs in Haiti?**\
 `An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.`\
 https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html
