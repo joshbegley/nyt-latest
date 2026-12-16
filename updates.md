@@ -1,3 +1,183 @@
+**On Trump’s G20 Stage, Europe Remained in the Wings**\
+`The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.`\
+https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
+
+**Trump Can Still Shock the Conscience**\
+`There is a bully in the bully pulpit.`\
+https://www.nytimes.com/2026/12/16/opinion/trump-declaration-equality-genetics.html
+
+**Five Takeaways From The Times’s Report on AIPAC’s Declining Influence**\
+`Inside the collapse of AIPAC’s longstanding power in American politics.`\
+https://www.nytimes.com/2026/12/16/magazine/aipac-israel-elections-congress-influence.html
+
+**Our Favorite Desserts in America for 2026**\
+`We hope you saved room. …`\
+https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html
+
+**Some States Require Public Schools to Display the Ten Commandments in Every Classroom. What Is Your Reaction?**\
+`The Supreme Court declined to hear challenges to laws in Texas and Louisiana that mandate the Ten Commandments in schools.`\
+https://www.nytimes.com/2026/12/16/learning/some-states-require-public-schools-to-display-the-ten-commandments-in-every-classroom-what-is-your-reaction.html
+
+**Corrections: Dec. 16, 2026**\
+`Corrections that appeared in print on Wednesday, Dec. 16, 2026.`\
+https://www.nytimes.com/2026/12/16/pageoneplus/corrections-dec-16-2026.html
+
+**‘Give Me Some Sugah’ Review: Holiday Cheer and Tears**\
+`Taraji P. Henson rises to a melodrama’s relentless challenges in this saccharine film, based on the true story of a Chicago bakery owner.`\
+https://www.nytimes.com/2026/12/16/movies/give-me-some-sugah-review.html
+
+**The U.S. Takeover of Cuba’s Economy Has Already Begun**\
+`The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.`\
+https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html
+
+**Why Are Nvidia’s Chips So Important to the A.I. Race?**\
+`In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.`\
+https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html
+
+**Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death**\
+`The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.`\
+https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html
+
+**‘Wild Rose’ Review: A Flat-Footed Jukebox Musical With Sturdy Bones**\
+`The stage version of this “you can’t take the country out of the girl” story makes conceptual sense but lacks the verve and grit of the film.`\
+https://www.nytimes.com/2026/12/16/theater/wild-rose-review-madeline-brewer.html
+
+**How Nvidia’s Chips Transformed A.I. Technology**\
+`Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.`\
+https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html
+
+**Book Review: ‘Why We Can’t Have Nice Things,’ by Nicholas Bagley**\
+`A new book argues that rules and regulations intended to protect Americans from harm have made needed development — from housing to wind farms — impossible.`\
+https://www.nytimes.com/2026/12/16/books/review/why-we-cant-have-nice-things-nicholas-bagley.html
+
+**A Charleston Home That Tells a Love Story**\
+`Ryan Albert, a former reality  T.V. star, and Eddie Irions, a doctor, revamped a townhouse in the city’s historic French Quarter.`\
+https://www.nytimes.com/2026/12/16/realestate/charleston-french-quarter-historic-renovation.html
+
+**The Unlikely Coalition and Wild Deals That Beat Netanyahu**\
+`The pollster and political analyst Dahlia Scheindlin explains what happened in the Israeli election and what to expect from the new government.`\
+https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html
+
+**I’m Not the Mom I Thought I’d Be**\
+`Kate Maupin tried everything to help her son thrive. Then she let him pretend to be a cat.`\
+https://www.nytimes.com/2026/12/16/podcasts/mom-son-needs.html
+
+**Christmas Camels Send PETA and Radio City A-Quarreling**\
+`After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.`\
+https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-rockettes-christmas.html
+
+**Howard Lutnick Failed the Country. He Should Answer These Five Questions.**\
+`The Lutnick hearing should be merely the next step in the federal investigation of Nvidia.`\
+https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html
+
+**A Seaweed Garden Near a Superfund Site**\
+`Seaweed City, a nonprofit, plants kelp in unlikely places, including Bushwick Inlet Park in Brooklyn.`\
+https://www.nytimes.com/2026/12/16/nyregion/seaweed-city-kelp-brooklyn.html
+
+**Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away**\
+`Susie Buffett was married to the “Oracle of Omaha” for 52 years, through affairs and homes in different cities. Her influence is seen in the way the bulk of his $160 billion fortune will be given away.`\
+https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html
+
+**These Are Our Best Dishes in America for 2026**\
+`From small-town Maine to the shores of the Pacific Northwest, the dishes that delighted us this year.`\
+https://www.nytimes.com/2026/12/16/dining/best-dishes-america-2026.html
+
+**The Best Dishes in New York in 2026**\
+`Our critics report back from a year of magical dining.`\
+https://www.nytimes.com/2026/12/16/dining/best-dishes-new-york-2026.html
+
+**Word of the Day: beguiled**\
+`This word has appeared in 23 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/16/learning/word-of-the-day-beguiled.html
+
+**The 6 Onscreen Moments That Made (and Nearly Broke) Marvel**\
+`The biggest battles, the most egregious crossovers and the other defining turning points in pop culture’s most sprawling and successful universe.`\
+https://www.nytimes.com/2026/12/16/arts/marvel-mcu-moments-doomsday.html
+
+**In South Africa, High-Design Cabins Put the ‘Wild’ in Wilderness**\
+`Caves, tree houses and eco-pods with luxurious amenities and outrageous designs provide a new way to experience the country’s vast natural beauty.`\
+https://www.nytimes.com/2026/12/16/travel/south-africa-cabins-treehouses.html
+
+**Todrick Hall Made a Musical About Love and Slavery. Now He Has to Defend It.**\
+`“Midnight” has been called reckless, but Todrick Hall stands by his vision. “I’m no historian,” he said. “I’m just a person with a vivid imagination.”`\
+https://www.nytimes.com/2026/12/16/theater/todrick-hall-midnight.html
+
+**How to Protect Your Private Information From Hackers**\
+`You can’t prevent data breaches, but you can try to limit your exposure.`\
+https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html
+
+**Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home**\
+`Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.`\
+https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html
+
+**Avril Lavigne Can’t Get Enough of the ‘I’m With You’ TikToks**\
+`Fire fighters, celebrities and many others have recreated the moody, slow-motion music video for “I’m With You,” the Canadian singer’s 2002 hit.`\
+https://www.nytimes.com/2026/12/16/style/avril-lavigne-im-with-you-tiktok.html
+
+**Which $600,000 Home Would You Pick?**\
+`For sale this week: a bungalow in Nokomis, Fla., a condo in Salem, Mass., and a Tudor Revival in Indianapolis.`\
+https://www.nytimes.com/2026/12/16/realestate/which-600000-home-would-you-pick.html
+
+**Where to See Art in Memphis**\
+`The new Memphis Art Museum is only Round 1. Save room for spiritual folk art, anguished New Deal murals, French Impressionism and decoy birds.`\
+https://www.nytimes.com/2026/12/16/arts/design/memphis-art-galleries.html
+
+**Memphis Bets Big on Art, Architecture and an Archive of Black Life**\
+`Three years and $220 million later, the Memphis Art Museum aims to be an immediate destination for tourists and locals alike, and a bellwether of the populist turn in museums.`\
+https://www.nytimes.com/2026/12/16/arts/design/memphis-art-museum.html
+
+**Is Turning Point USA at Its Own Turning Point?**\
+`As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.`\
+https://www.nytimes.com/2026/12/16/us/politics/is-turning-point-usa-at-its-own-turning-point.html
+
+**Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died**\
+`A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.`\
+https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html
+
+**What Should Democrats Do Now? Look to the Pelosi Model.**\
+`Democrats need to relearn the patient art of legislating.`\
+https://www.nytimes.com/2026/12/16/opinion/democrats-congress-midterms-promise.html
+
+**Mitch McConnell Ruined the Senate He Adored**\
+`Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next election.`\
+https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html
+
+**Roseblud Wanted Actors for a Music Video. He Got a Real Marching Band.**\
+`The artist Roseblud put out a call for extras to be in a fake marching band. He ended up leading a real, volunteer music ensemble across the Brooklyn Bridge.`\
+https://www.nytimes.com/2026/12/16/nyregion/marching-band-roseblud-brooklyn-bridge.html
+
+**The Best Poetry of 2026**\
+`Here are the year’s most notable collections of verse as chosen by our poetry columnist.`\
+https://www.nytimes.com/2026/12/16/books/review/the-best-poetry-of-2026.html
+
+**How AIPAC Lost Washington**\
+`Inside the rise and fall of the pro-Israel lobby’s power in American politics.`\
+https://www.nytimes.com/2026/12/16/magazine/aipac-israel-democrats-congress.html
+
+**How Hackers Are Stealing Your Deepest Secrets**\
+`They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.`\
+https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html
+
+**The Best New Restaurants in New York for 2026**\
+`Our critics picked their favorite newcomers from a dining scene that never sleeps.`\
+https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.html
+
+**Anchorage: From Railroad Town to Downtown Revival**\
+`The city is prioritizing housing, commercial and infrastructural projects.`\
+https://www.nytimes.com/2026/12/16/realestate/anchorage-from-railroad-town-to-downtown-revival.html
+
+**Face-Lift ‘Journeys’ Show the Mess Between Before and After**\
+`Plastic surgery patients are posting through the recovery process — sutures, drains, swelling and all.`\
+https://www.nytimes.com/2026/12/16/style/face-lift-journeys-social-media-posting.html
+
+**In Doris Salcedo’s Art, Mourning Becomes Enchantment**\
+`An ethereal house of hair illuminates the suffering caused by the wartime razing of homes. The artist says her loss of eyesight “caused me to be more ambitious, not less.”`\
+https://www.nytimes.com/2026/12/16/arts/in-doris-salcedos-art-mourning-becomes-enchantment.html
+
+**How We Spoke With Hackers on the Dark Web**\
+`Reporting out a story on hackers who are using A.I. meant speaking with anonymous people involved in criminal activity. Tawnell D. Hobbs, an investigative reporter for The New York Times, shares how she did it.`\
+https://www.nytimes.com/video/insider/100000011273620/how-we-spoke-with-hackers-on-the-dark-web.html
+
 **China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality**\
 `Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.`\
 https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html

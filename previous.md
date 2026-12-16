@@ -1,3 +1,183 @@
+**On Trump’s G20 Stage, Europe Remained in the Wings**\
+`The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.`\
+https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
+
+**Trump Can Still Shock the Conscience**\
+`There is a bully in the bully pulpit.`\
+https://www.nytimes.com/2026/12/16/opinion/trump-declaration-equality-genetics.html
+
+**Five Takeaways From The Times’s Report on AIPAC’s Declining Influence**\
+`Inside the collapse of AIPAC’s longstanding power in American politics.`\
+https://www.nytimes.com/2026/12/16/magazine/aipac-israel-elections-congress-influence.html
+
+**Our Favorite Desserts in America for 2026**\
+`We hope you saved room. …`\
+https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html
+
+**Some States Require Public Schools to Display the Ten Commandments in Every Classroom. What Is Your Reaction?**\
+`The Supreme Court declined to hear challenges to laws in Texas and Louisiana that mandate the Ten Commandments in schools.`\
+https://www.nytimes.com/2026/12/16/learning/some-states-require-public-schools-to-display-the-ten-commandments-in-every-classroom-what-is-your-reaction.html
+
+**Corrections: Dec. 16, 2026**\
+`Corrections that appeared in print on Wednesday, Dec. 16, 2026.`\
+https://www.nytimes.com/2026/12/16/pageoneplus/corrections-dec-16-2026.html
+
+**‘Give Me Some Sugah’ Review: Holiday Cheer and Tears**\
+`Taraji P. Henson rises to a melodrama’s relentless challenges in this saccharine film, based on the true story of a Chicago bakery owner.`\
+https://www.nytimes.com/2026/12/16/movies/give-me-some-sugah-review.html
+
+**The U.S. Takeover of Cuba’s Economy Has Already Begun**\
+`The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.`\
+https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html
+
+**Why Are Nvidia’s Chips So Important to the A.I. Race?**\
+`In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.`\
+https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html
+
+**Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death**\
+`The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.`\
+https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html
+
+**‘Wild Rose’ Review: A Flat-Footed Jukebox Musical With Sturdy Bones**\
+`The stage version of this “you can’t take the country out of the girl” story makes conceptual sense but lacks the verve and grit of the film.`\
+https://www.nytimes.com/2026/12/16/theater/wild-rose-review-madeline-brewer.html
+
+**How Nvidia’s Chips Transformed A.I. Technology**\
+`Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.`\
+https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html
+
+**Book Review: ‘Why We Can’t Have Nice Things,’ by Nicholas Bagley**\
+`A new book argues that rules and regulations intended to protect Americans from harm have made needed development — from housing to wind farms — impossible.`\
+https://www.nytimes.com/2026/12/16/books/review/why-we-cant-have-nice-things-nicholas-bagley.html
+
+**A Charleston Home That Tells a Love Story**\
+`Ryan Albert, a former reality  T.V. star, and Eddie Irions, a doctor, revamped a townhouse in the city’s historic French Quarter.`\
+https://www.nytimes.com/2026/12/16/realestate/charleston-french-quarter-historic-renovation.html
+
+**The Unlikely Coalition and Wild Deals That Beat Netanyahu**\
+`The pollster and political analyst Dahlia Scheindlin explains what happened in the Israeli election and what to expect from the new government.`\
+https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html
+
+**I’m Not the Mom I Thought I’d Be**\
+`Kate Maupin tried everything to help her son thrive. Then she let him pretend to be a cat.`\
+https://www.nytimes.com/2026/12/16/podcasts/mom-son-needs.html
+
+**Christmas Camels Send PETA and Radio City A-Quarreling**\
+`After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.`\
+https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-rockettes-christmas.html
+
+**Howard Lutnick Failed the Country. He Should Answer These Five Questions.**\
+`The Lutnick hearing should be merely the next step in the federal investigation of Nvidia.`\
+https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html
+
+**A Seaweed Garden Near a Superfund Site**\
+`Seaweed City, a nonprofit, plants kelp in unlikely places, including Bushwick Inlet Park in Brooklyn.`\
+https://www.nytimes.com/2026/12/16/nyregion/seaweed-city-kelp-brooklyn.html
+
+**Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away**\
+`Susie Buffett was married to the “Oracle of Omaha” for 52 years, through affairs and homes in different cities. Her influence is seen in the way the bulk of his $160 billion fortune will be given away.`\
+https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html
+
+**These Are Our Best Dishes in America for 2026**\
+`From small-town Maine to the shores of the Pacific Northwest, the dishes that delighted us this year.`\
+https://www.nytimes.com/2026/12/16/dining/best-dishes-america-2026.html
+
+**The Best Dishes in New York in 2026**\
+`Our critics report back from a year of magical dining.`\
+https://www.nytimes.com/2026/12/16/dining/best-dishes-new-york-2026.html
+
+**Word of the Day: beguiled**\
+`This word has appeared in 23 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/16/learning/word-of-the-day-beguiled.html
+
+**The 6 Onscreen Moments That Made (and Nearly Broke) Marvel**\
+`The biggest battles, the most egregious crossovers and the other defining turning points in pop culture’s most sprawling and successful universe.`\
+https://www.nytimes.com/2026/12/16/arts/marvel-mcu-moments-doomsday.html
+
+**In South Africa, High-Design Cabins Put the ‘Wild’ in Wilderness**\
+`Caves, tree houses and eco-pods with luxurious amenities and outrageous designs provide a new way to experience the country’s vast natural beauty.`\
+https://www.nytimes.com/2026/12/16/travel/south-africa-cabins-treehouses.html
+
+**Todrick Hall Made a Musical About Love and Slavery. Now He Has to Defend It.**\
+`“Midnight” has been called reckless, but Todrick Hall stands by his vision. “I’m no historian,” he said. “I’m just a person with a vivid imagination.”`\
+https://www.nytimes.com/2026/12/16/theater/todrick-hall-midnight.html
+
+**How to Protect Your Private Information From Hackers**\
+`You can’t prevent data breaches, but you can try to limit your exposure.`\
+https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html
+
+**Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home**\
+`Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.`\
+https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html
+
+**Avril Lavigne Can’t Get Enough of the ‘I’m With You’ TikToks**\
+`Fire fighters, celebrities and many others have recreated the moody, slow-motion music video for “I’m With You,” the Canadian singer’s 2002 hit.`\
+https://www.nytimes.com/2026/12/16/style/avril-lavigne-im-with-you-tiktok.html
+
+**Which $600,000 Home Would You Pick?**\
+`For sale this week: a bungalow in Nokomis, Fla., a condo in Salem, Mass., and a Tudor Revival in Indianapolis.`\
+https://www.nytimes.com/2026/12/16/realestate/which-600000-home-would-you-pick.html
+
+**Where to See Art in Memphis**\
+`The new Memphis Art Museum is only Round 1. Save room for spiritual folk art, anguished New Deal murals, French Impressionism and decoy birds.`\
+https://www.nytimes.com/2026/12/16/arts/design/memphis-art-galleries.html
+
+**Memphis Bets Big on Art, Architecture and an Archive of Black Life**\
+`Three years and $220 million later, the Memphis Art Museum aims to be an immediate destination for tourists and locals alike, and a bellwether of the populist turn in museums.`\
+https://www.nytimes.com/2026/12/16/arts/design/memphis-art-museum.html
+
+**Is Turning Point USA at Its Own Turning Point?**\
+`As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.`\
+https://www.nytimes.com/2026/12/16/us/politics/is-turning-point-usa-at-its-own-turning-point.html
+
+**Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died**\
+`A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.`\
+https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html
+
+**What Should Democrats Do Now? Look to the Pelosi Model.**\
+`Democrats need to relearn the patient art of legislating.`\
+https://www.nytimes.com/2026/12/16/opinion/democrats-congress-midterms-promise.html
+
+**Mitch McConnell Ruined the Senate He Adored**\
+`Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next election.`\
+https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html
+
+**Roseblud Wanted Actors for a Music Video. He Got a Real Marching Band.**\
+`The artist Roseblud put out a call for extras to be in a fake marching band. He ended up leading a real, volunteer music ensemble across the Brooklyn Bridge.`\
+https://www.nytimes.com/2026/12/16/nyregion/marching-band-roseblud-brooklyn-bridge.html
+
+**The Best Poetry of 2026**\
+`Here are the year’s most notable collections of verse as chosen by our poetry columnist.`\
+https://www.nytimes.com/2026/12/16/books/review/the-best-poetry-of-2026.html
+
+**How AIPAC Lost Washington**\
+`Inside the rise and fall of the pro-Israel lobby’s power in American politics.`\
+https://www.nytimes.com/2026/12/16/magazine/aipac-israel-democrats-congress.html
+
+**How Hackers Are Stealing Your Deepest Secrets**\
+`They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.`\
+https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html
+
+**The Best New Restaurants in New York for 2026**\
+`Our critics picked their favorite newcomers from a dining scene that never sleeps.`\
+https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.html
+
+**Anchorage: From Railroad Town to Downtown Revival**\
+`The city is prioritizing housing, commercial and infrastructural projects.`\
+https://www.nytimes.com/2026/12/16/realestate/anchorage-from-railroad-town-to-downtown-revival.html
+
+**Face-Lift ‘Journeys’ Show the Mess Between Before and After**\
+`Plastic surgery patients are posting through the recovery process — sutures, drains, swelling and all.`\
+https://www.nytimes.com/2026/12/16/style/face-lift-journeys-social-media-posting.html
+
+**In Doris Salcedo’s Art, Mourning Becomes Enchantment**\
+`An ethereal house of hair illuminates the suffering caused by the wartime razing of homes. The artist says her loss of eyesight “caused me to be more ambitious, not less.”`\
+https://www.nytimes.com/2026/12/16/arts/in-doris-salcedos-art-mourning-becomes-enchantment.html
+
+**How We Spoke With Hackers on the Dark Web**\
+`Reporting out a story on hackers who are using A.I. meant speaking with anonymous people involved in criminal activity. Tawnell D. Hobbs, an investigative reporter for The New York Times, shares how she did it.`\
+https://www.nytimes.com/video/insider/100000011273620/how-we-spoke-with-hackers-on-the-dark-web.html
+
 **China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality**\
 `Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.`\
 https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html
@@ -17,184 +197,4 @@ https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contract
 **NYT Spelling Bee Answers for December 16, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html
-
-**What to Know About Luigi Mangione’s Federal Sentencing**\
-`Mr. Mangione faces life in prison for the death of Brian Thompson, a health care executive, when he is sentenced on Friday.`\
-https://www.nytimes.com/article/luigi-mangione-sentencing-murder-case.html
-
-**These Were the 8 People Killed in the NYC Subway This Year**\
-`The number of people killed on the subway this year has doubled compared to the previous year, setting off fear and anger among New Yorkers.`\
-https://www.nytimes.com/2026/12/16/nyregion/subway-8-men-killed.html
-
-**Autistic Teen Repeatedly Abused at Residential Home, Lawsuit Says**\
-`Kimberly and Ivory Greenfield claim their son was neglected and assaulted by employees at a private facility for people with special needs in Westchester.`\
-https://www.nytimes.com/2026/12/16/nyregion/ferncliff-manor-lawsuit-abuse-neglect.html
-
-**Stolen Nvidia Chips Worth $200 Million Are Recovered in California**\
-`The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.`\
-https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html
-
-**Late Night Pokes Fun at Trump’s Hometown Hospitality**\
-`Hosting the summit in Florida was convenient for Trump, Jimmy Kimmel said, “because usually he has to fly thousands of miles” to embarrass himself in front of world leaders.`\
-https://www.nytimes.com/2026/12/16/arts/television/late-night-trump-mar-a-lago-summit.html
-
-**Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis**\
-`Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.`\
-https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html
-
-**One Couple’s Fight for Same-Sex Marriage Recognition in Japan**\
-`A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.`\
-https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html
-
-**From the Front Page: Truman Declares a National Emergency on Dec. 16, 1950**\
-`The president called for stronger military and civilian defenses against what he called “Communist imperialism” after China’s intervention in the Korean War forced U.S.-led troops into retreat.`\
-https://www.nytimes.com/2026/12/16/learning/from-the-front-page-truman-declares-a-national-emergency-on-dec-16-1950.html
-
-**Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later**\
-`A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.`\
-https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html
-
-**MacKenzie Scott Gives Record $1 Billion to Feeding America**\
-`The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.`\
-https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html
-
-**5 Takeaways on the Charges in Alex Pretti’s Death**\
-`Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the fatal January shooting of Mr. Pretti, a nurse and U.S. citizen.`\
-https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html
-
-**Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms**\
-`Gov. Andy Beshear of Kentucky, a Democrat expected to run for president, gathered more than 100 potential supporters for a strategy session this week in his home state.`\
-https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html
-
-**Pretti Case Will Be a Battle Over State vs. Federal Rights**\
-`The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.`\
-https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html
-
-**The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China**\
-`For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.`\
-https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html
-
-**NYT Crossword Answers for Dec. 16, 2026**\
-`Barbara Lin makes a shameless plug for today’s crossword.`\
-https://www.nytimes.com/2026/12/15/crosswords/daily-puzzle-2026-12-16.html
-
-**Hiker Survives a Frigid Night Lost on Colorado’s Tallest Mountain**\
-`When he awoke the next morning, surprised to be alive, Aidan Albidrez made his way to a home, broke in and called for help.`\
-https://www.nytimes.com/2026/12/15/us/colorado-lost-hiker-survives-mount-elbert.html
-
-**Alex Pretti’s Fatal Encounter With Immigration Agents: A Second-by-Second Account**\
-`The criminal complaint against Jesus Ochoa, one of the agents who shot Alex Pretti in January, details the cascade of events that unfolded over a short period of time.`\
-https://www.nytimes.com/2026/12/15/us/alex-pretti-jesus-ochoa-shooting-timeline.html
-
-**5 Takeaways From the G20 Summit**\
-`President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”`\
-https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html
-
-**As G20 Summit Ends, Trump Blames Zelensky for Ukraine War**\
-`His assertion came after world leaders said in no uncertain terms at the event that ending the war was the Russian president’s decision to make.`\
-https://www.nytimes.com/2026/12/15/us/trump-zelensky-ukraine-war-russia-g20.html
-
-**F.B.I. Is Investigating Tasering of 70-Year-Old Woman in Oklahoma**\
-`Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.`\
-https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html
-
-**Minnesota Announces Charges Against Federal Agent in Alex Pretti Shooting**\
-`Minnesota state prosecutors announced second-degree murder charges on Tuesday against Jesus Ochoa, one of the two federal agents accused of fatally shooting Alex Pretti in January.`\
-https://www.nytimes.com/video/us/politics/100000011347878/alex-pretti-minnesota-ice-charges.html
-
-**House Revives College Sports Bill, but Its Fate Remains Uncertain**\
-`Backers of the measure are trying to win approval of sweeping regulation of college athletics before time expires on Congress. But the path in the Senate is murky.`\
-https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html
-
-**Trump Brings the G20 Into His World, on His Terms, and With His Brand**\
-`President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”`\
-https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html
-
-**Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting**\
-`The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas.`\
-https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html
-
-**Prosecutors Refile Child Sexual Abuse Charges Against Timothy Busfield**\
-`A judge in New Mexico had dismissed the charges against the actor and director after finding flaws in how the case had been presented to a grand jury.`\
-https://www.nytimes.com/2026/12/15/arts/television/timothy-busfield-child-sexual-abuse-charges.html
-
-**2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash**\
-`The Transportation Department said the two were not at work as they should have been when a plane and a fire truck collided, killing two people.`\
-https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html
-
-**Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns**\
-`The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.`\
-https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html
-
-**State Prosecutions of Federal Agents Face Legal and Practical Hurdles**\
-`Shootings by federal agents during the immigration crackdown have prompted outrage, but no agent has been charged by the Justice Department with unlawful use of force.`\
-https://www.nytimes.com/2026/12/15/us/federal-agents-ice-prosecutions.html
-
-**Justice Dept. Opposes Ethics Inquiry in East Potomac Golf Course Case**\
-`In a filing on Tuesday, lawyers representing the Trump administration insisted they had not willfully misled a federal judge about plans to transform the park.`\
-https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html
-
-**ICE Deportation Flight Carrying Iranians Heads to Oman**\
-`A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.`\
-https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html
-
-**Infant Dies After Raccoon Attack at Unregistered Day Care Center in Florida**\
-`The child, a 4-month-old girl, had just been fed and was left alone in a bedroom when she was attacked by the raccoon, who was kept as a pet.`\
-https://www.nytimes.com/2026/12/15/us/baby-dead-raccoon-attack-florida.html
-
-**Minnesotans React to Murder Charges in Alex Pretti Shooting**\
-`Minneapolis residents expressed relief and raised questions about accountability after a federal agent was charged in the fatal shooting of Alex Pretti.`\
-https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html
-
-**What Comes Next in the Case Against Jesus Ochoa?**\
-`Two other cases filed by Hennepin County prosecutors against federal agents offer potential clues.`\
-https://www.nytimes.com/2026/12/15/us/jesus-ochoa-pretti-shooting-case.html
-
-**Left-Wing Democrats Who Opposed Jeffries Say They Will Now Back Him**\
-`Seven ultraprogressive incoming lawmakers said they had changed their minds about Representative Hakeem Jeffries, despite having won no concessions from him since his nomination to be speaker.`\
-https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html
-
-**‘Avengers: Doomsday’ Review: The Gang’s All Here**\
-`The film is a two-and-a-half-hour-long hodgepodge of collisions: planets colliding, timelines colliding, franchises colliding.`\
-https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html
-
-**What Are Your 2027 Anti-Resolutions?**\
-`We want to know.`\
-https://www.nytimes.com/2026/12/15/briefing/what-are-your-2027-anti-resolutions.html
-
-**Minnesota Charges Immigration Agent With Murder**\
-`Also, the F.D.A. approves a blood test to detect multiple cancers. Here’s the latest at the end of Tuesday.`\
-https://www.nytimes.com/2026/12/15/briefing/minnesota-immigration-agent-charges.html
-
-**Justice Dept. Says It Continues to Investigate Pretti’s Killing**\
-`The investigation, which the department announced in January, has so far yielded few results, and officials have sought to downplay its significance.`\
-https://www.nytimes.com/2026/12/15/us/minnesota-charges-doj.html
-
-**Trump to Be Deposed in BBC Case in January**\
-`The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.`\
-https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html
-
-**Why This G20 Summit Is Unprecedented**\
-`The G20 summit is being held on President Trump’s private properties, in an untraditional arrangement. Our White House correspondent Katie Rogers describes the scene in Florida.`\
-https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html
-
-**A Visual Analysis Revealed Fatal Decisions in the Pretti Shooting**\
-`Alex Pretti suffered 10 gunshot wounds when he was killed by federal agents in January, according to charges filed by prosecutors.`\
-https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html
-
-**When the Nazis Stole Our Photo Trove**\
-`Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.`\
-https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html
-
-**Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power**\
-`President Trump is racing to get some of his favored projects through bureaucratic hoops before the new year, when Democrats will take over the House and Senate.`\
-https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html
-
-**Why Haven’t There Been Charges in the Shooting of Renee Good?**\
-`State officials said Tuesday that their investigation of the killing of Ms. Good during immigration protests in January was not complete.`\
-https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html
-
-**Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey**\
-`It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.`\
-https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html
 
