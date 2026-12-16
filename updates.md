@@ -1,3 +1,7 @@
+**Supreme Court Will Review Bans on High-Capacity Gun Magazines**\
+`The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.`\
+https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html
+
 **Is it a Mystery Virus, or Are You Taking Your Covid Test Wrong?**\
 `If you’re feeling sick but getting a negative result, it’s possible you’re making one of these common testing mistakes.`\
 https://www.nytimes.com/2026/12/16/well/covid-tests.html

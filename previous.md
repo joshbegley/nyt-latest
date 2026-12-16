@@ -1,3 +1,7 @@
+**Supreme Court Will Review Bans on High-Capacity Gun Magazines**\
+`The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.`\
+https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html
+
 **Is it a Mystery Virus, or Are You Taking Your Covid Test Wrong?**\
 `If you’re feeling sick but getting a negative result, it’s possible you’re making one of these common testing mistakes.`\
 https://www.nytimes.com/2026/12/16/well/covid-tests.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html
 **These Are Our Best Dishes in America for 2026**\
 `From small-town Maine to the shores of the Pacific Northwest, the dishes that delighted us this year.`\
 https://www.nytimes.com/2026/12/16/dining/best-dishes-america-2026.html
-
-**The Best Dishes in New York in 2026**\
-`Our critics report back from a year of magical dining.`\
-https://www.nytimes.com/2026/12/16/dining/best-dishes-new-york-2026.html
 
