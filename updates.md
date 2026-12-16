@@ -1,3 +1,19 @@
+**NYT Crossword Answers for Dec. 16, 2026**\
+`Barbara Lin makes a shameless plug for today’s crossword.`\
+https://www.nytimes.com/2026/12/15/crosswords/daily-puzzle-2026-12-16.html
+
+**Hiker Survives a Frigid Night Lost on Colorado’s Tallest Mountain**\
+`When he awoke the next morning, surprised to be alive, Aidan Albidrez made his way to a home, broke in and called for help.`\
+https://www.nytimes.com/2026/12/15/us/colorado-lost-hiker-survives-mount-elbert.html
+
+**Alex Pretti’s Fatal Encounter With Immigration Agents: A Second-by-Second Account**\
+`The criminal complaint against Jesus Ochoa, one of the agents who shot Alex Pretti in January, details the cascade of events that unfolded over a short period of time.`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-jesus-ochoa-shooting-timeline.html
+
+**Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage**\
+`A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in Ms. Quinn’s death.`\
+https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html
+
 **5 Takeaways From the G20 Summit**\
 `President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”`\
 https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html
