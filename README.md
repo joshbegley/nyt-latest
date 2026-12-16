@@ -130,7 +130,7 @@ https://www.nytimes.com/video/podcasts/100000011346403/why-you-shouldnt-judge-a-
 `The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.`\
 https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html
 
-**NYPD to Deploy 200 Additional Officers to Subway, Addressing Fears After Jacky Liang’s Killing**\
+**NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing**\
 `The announcement follows renewed fears about safety in the subway after several fatal attacks.`\
 https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html
 
