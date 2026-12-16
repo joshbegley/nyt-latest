@@ -1,3 +1,7 @@
+**Another Jensen Huang Bombshell**\
+`Jensen Huang, Nvidia’s chief executive, has admitted in closed-door testimony to more affairs. The revelation could keep the pressure on him and his allies.`\
+https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html
+
 **Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk**\
 `Flowers Foods, the owner of brands including Dave’s Killer Bread, Great Value and Nature’s Own, issued recalls covering 36 of it products after pieces of aluminum were found in some loaves.`\
 https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html

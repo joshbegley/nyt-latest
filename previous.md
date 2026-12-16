@@ -1,3 +1,7 @@
+**Another Jensen Huang Bombshell**\
+`Jensen Huang, Nvidia’s chief executive, has admitted in closed-door testimony to more affairs. The revelation could keep the pressure on him and his allies.`\
+https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html
+
 **Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk**\
 `Flowers Foods, the owner of brands including Dave’s Killer Bread, Great Value and Nature’s Own, issued recalls covering 36 of it products after pieces of aluminum were found in some loaves.`\
 https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/arts/design/memphis-art-museum.html
 **Is Turning Point USA at Its Own Turning Point?**\
 `As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.`\
 https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html
-
-**Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died**\
-`A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.`\
-https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html
 
