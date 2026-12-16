@@ -1,3 +1,11 @@
+**New Legislation Would Prohibit Betting on Drug Trials and Approvals**\
+`A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.`\
+https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html
+
+**I’ve Been Dodging People to Avoid Telling Them That My Son Died. Help!**\
+`Two years after a family tragedy, a grieving mother asks for advice on how to avoid intrusive questions from acquaintances.`\
+https://www.nytimes.com/2026/12/16/style/suicide-loss-survivors-conversation.html
+
 **Kushner and Witkoff Land in Belarus for Russia-Ukraine Prisoner Swap**\
 `President Trump’s special envoys, Jared Kushner and Steve Witkoff, arrived in Belarus to observe what was being billed as the largest prisoner exchange between Russia and Ukraine since the war began.`\
 https://www.nytimes.com/video/world/europe/100000011348690/kushner-witkoff-belarus-russia-ukraine-prisoners.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/16/style/avril-lavigne-im-with-you-tiktok.html
 **Which $600,000 Home Would You Pick?**\
 `For sale this week: a bungalow in Nokomis, Fla., a condo in Salem, Mass., and a Tudor Revival in Indianapolis.`\
 https://www.nytimes.com/2026/12/16/realestate/which-600000-home-would-you-pick.html
-
-**Where to See Art in Memphis**\
-`The new Memphis Art Museum is only Round 1. Save room for spiritual folk art, anguished New Deal murals, French Impressionism and decoy birds.`\
-https://www.nytimes.com/2026/12/16/arts/design/memphis-art-galleries.html
-
-**Memphis Bets Big on Art, Architecture and an Archive of Black Life**\
-`Three years and $220 million later, the Memphis Art Museum aims to be an immediate destination for tourists and locals alike, and a bellwether of the populist turn in museums.`\
-https://www.nytimes.com/2026/12/16/arts/design/memphis-art-museum.html
 

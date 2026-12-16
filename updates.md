@@ -1,3 +1,11 @@
+**New Legislation Would Prohibit Betting on Drug Trials and Approvals**\
+`A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.`\
+https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html
+
+**I’ve Been Dodging People to Avoid Telling Them That My Son Died. Help!**\
+`Two years after a family tragedy, a grieving mother asks for advice on how to avoid intrusive questions from acquaintances.`\
+https://www.nytimes.com/2026/12/16/style/suicide-loss-survivors-conversation.html
+
 **Kushner and Witkoff Land in Belarus for Russia-Ukraine Prisoner Swap**\
 `President Trump’s special envoys, Jared Kushner and Steve Witkoff, arrived in Belarus to observe what was being billed as the largest prisoner exchange between Russia and Ukraine since the war began.`\
 https://www.nytimes.com/video/world/europe/100000011348690/kushner-witkoff-belarus-russia-ukraine-prisoners.html
