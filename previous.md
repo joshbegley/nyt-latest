@@ -1,3 +1,7 @@
+**UK Announces New Household Fee for BBC as Viewers Head Elsewhere**\
+`Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.`\
+https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html
+
 **New Legislation Would Prohibit Betting on Drug Trials and Approvals**\
 `A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.`\
 https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-
 **Avril Lavigne Can’t Get Enough of the ‘I’m With You’ TikToks**\
 `Fire fighters, celebrities and many others have recreated the moody, slow-motion music video for “I’m With You,” the Canadian singer’s 2002 hit.`\
 https://www.nytimes.com/2026/12/16/style/avril-lavigne-im-with-you-tiktok.html
-
-**Which $600,000 Home Would You Pick?**\
-`For sale this week: a bungalow in Nokomis, Fla., a condo in Salem, Mass., and a Tudor Revival in Indianapolis.`\
-https://www.nytimes.com/2026/12/16/realestate/which-600000-home-would-you-pick.html
 

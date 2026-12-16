@@ -1,3 +1,7 @@
+**UK Announces New Household Fee for BBC as Viewers Head Elsewhere**\
+`Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.`\
+https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html
+
 **Amazingly, Trump Can Still Shock the Conscience**\
 `There is a bully in the bully pulpit.`\
 https://www.nytimes.com/2026/12/16/opinion/trump-declaration-equality-genetics.html
