@@ -1,3 +1,7 @@
+**What to Know Before Lutnick’s Senate Hearing**\
+`In this episode of “The Call,” the host Natalie Kitroeff calls The Times’s White House Reporter Jonathan Swan to preview Howard Lutnick’s congressional hearing on his involvement in the Nvidia scandal.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011350320/what-to-know-before-lutnicks-senate-hearing.html
+
 **JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law**\
 `Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.`\
 https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html
