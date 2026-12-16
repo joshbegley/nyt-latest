@@ -1,3 +1,63 @@
+**On Trump’s G20 Stage, Europe Remained in the Wings**\
+`The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.`\
+https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
+
+**Trump Can Still Shock the Conscience**\
+`There is a bully in the bully pulpit.`\
+https://www.nytimes.com/2026/12/16/opinion/trump-declaration-equality-genetics.html
+
+**Five Takeaways From The Times’s Report on AIPAC’s Declining Influence**\
+`Inside the collapse of AIPAC’s longstanding power in American politics.`\
+https://www.nytimes.com/2026/12/16/magazine/aipac-israel-elections-congress-influence.html
+
+**Our Favorite Desserts in America for 2026**\
+`We hope you saved room. …`\
+https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html
+
+**Some States Require Public Schools to Display the Ten Commandments in Every Classroom. What Is Your Reaction?**\
+`The Supreme Court declined to hear challenges to laws in Texas and Louisiana that mandate the Ten Commandments in schools.`\
+https://www.nytimes.com/2026/12/16/learning/some-states-require-public-schools-to-display-the-ten-commandments-in-every-classroom-what-is-your-reaction.html
+
+**Corrections: Dec. 16, 2026**\
+`Corrections that appeared in print on Wednesday, Dec. 16, 2026.`\
+https://www.nytimes.com/2026/12/16/pageoneplus/corrections-dec-16-2026.html
+
+**‘Give Me Some Sugah’ Review: Holiday Cheer and Tears**\
+`Taraji P. Henson rises to a melodrama’s relentless challenges in this saccharine film, based on the true story of a Chicago bakery owner.`\
+https://www.nytimes.com/2026/12/16/movies/give-me-some-sugah-review.html
+
+**The U.S. Takeover of Cuba’s Economy Has Already Begun**\
+`The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.`\
+https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html
+
+**Why Are Nvidia’s Chips So Important to the A.I. Race?**\
+`In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.`\
+https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html
+
+**Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death**\
+`The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.`\
+https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html
+
+**‘Wild Rose’ Review: A Flat-Footed Jukebox Musical With Sturdy Bones**\
+`The stage version of this “you can’t take the country out of the girl” story makes conceptual sense but lacks the verve and grit of the film.`\
+https://www.nytimes.com/2026/12/16/theater/wild-rose-review-madeline-brewer.html
+
+**How Nvidia’s Chips Transformed A.I. Technology**\
+`Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.`\
+https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html
+
+**Book Review: ‘Why We Can’t Have Nice Things,’ by Nicholas Bagley**\
+`A new book argues that rules and regulations intended to protect Americans from harm have made needed development — from housing to wind farms — impossible.`\
+https://www.nytimes.com/2026/12/16/books/review/why-we-cant-have-nice-things-nicholas-bagley.html
+
+**A Charleston Home That Tells a Love Story**\
+`Ryan Albert, a former reality  T.V. star, and Eddie Irions, a doctor, revamped a townhouse in the city’s historic French Quarter.`\
+https://www.nytimes.com/2026/12/16/realestate/charleston-french-quarter-historic-renovation.html
+
+**The Unlikely Coalition and Wild Deals That Beat Netanyahu**\
+`The pollster and political analyst Dahlia Scheindlin explains what happened in the Israeli election and what to expect from the new government.`\
+https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html
+
 **I’m Not the Mom I Thought I’d Be**\
 `Kate Maupin tried everything to help her son thrive. Then she let him pretend to be a cat.`\
 https://www.nytimes.com/2026/12/16/podcasts/mom-son-needs.html
@@ -137,64 +197,4 @@ https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contract
 **NYT Spelling Bee Answers for December 16, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html
-
-**What to Know About Luigi Mangione’s Federal Sentencing**\
-`Mr. Mangione faces life in prison for the death of Brian Thompson, a health care executive, when he is sentenced on Friday.`\
-https://www.nytimes.com/article/luigi-mangione-sentencing-murder-case.html
-
-**These Were the 8 People Killed in the NYC Subway This Year**\
-`The number of people killed on the subway this year has doubled compared to the previous year, setting off fear and anger among New Yorkers.`\
-https://www.nytimes.com/2026/12/16/nyregion/subway-8-men-killed.html
-
-**Autistic Teen Repeatedly Abused at Residential Home, Lawsuit Says**\
-`Kimberly and Ivory Greenfield claim their son was neglected and assaulted by employees at a private facility for people with special needs in Westchester.`\
-https://www.nytimes.com/2026/12/16/nyregion/ferncliff-manor-lawsuit-abuse-neglect.html
-
-**Stolen Nvidia Chips Worth $200 Million Are Recovered in California**\
-`The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.`\
-https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html
-
-**Late Night Pokes Fun at Trump’s Hometown Hospitality**\
-`Hosting the summit in Florida was convenient for Trump, Jimmy Kimmel said, “because usually he has to fly thousands of miles” to embarrass himself in front of world leaders.`\
-https://www.nytimes.com/2026/12/16/arts/television/late-night-trump-mar-a-lago-summit.html
-
-**Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis**\
-`Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.`\
-https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html
-
-**One Couple’s Fight for Same-Sex Marriage Recognition in Japan**\
-`A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.`\
-https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html
-
-**From the Front Page: Truman Declares a National Emergency on Dec. 16, 1950**\
-`The president called for stronger military and civilian defenses against what he called “Communist imperialism” after China’s intervention in the Korean War forced U.S.-led troops into retreat.`\
-https://www.nytimes.com/2026/12/16/learning/from-the-front-page-truman-declares-a-national-emergency-on-dec-16-1950.html
-
-**Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later**\
-`A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.`\
-https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html
-
-**MacKenzie Scott Gives Record $1 Billion to Feeding America**\
-`The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.`\
-https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html
-
-**5 Takeaways on the Charges in Alex Pretti’s Death**\
-`Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the fatal January shooting of Mr. Pretti, a nurse and U.S. citizen.`\
-https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html
-
-**Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms**\
-`Gov. Andy Beshear of Kentucky, a Democrat expected to run for president, gathered more than 100 potential supporters for a strategy session this week in his home state.`\
-https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html
-
-**Pretti Case Will Be a Battle Over State vs. Federal Rights**\
-`The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.`\
-https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html
-
-**The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China**\
-`For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.`\
-https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html
-
-**NYT Crossword Answers for Dec. 16, 2026**\
-`Barbara Lin makes a shameless plug for today’s crossword.`\
-https://www.nytimes.com/2026/12/15/crosswords/daily-puzzle-2026-12-16.html
 
