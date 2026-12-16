@@ -1,3 +1,11 @@
+**Elected Officials Call on State to Stop Funding Troubled Queens Hospital**\
+`St. John’s Episcopal Hospital has twice received “immediate jeopardy” citations from regulators this year, indicating patients had been put at risk.`\
+https://www.nytimes.com/2026/12/16/nyregion/queens-hospital-funds-withhold-.html
+
+**A New Test Screens for Cancer in the Blood, but Will It Save Lives?**\
+`The F.D.A. approved a cancer test that is popular among longevity enthusiasts, but that doesn’t mean that it saves lives.`\
+https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html
+
 **Resy Service Is Crippled as Company Fights ‘Suspicious Activity’**\
 `Restaurants and diners with reservations were scrambling to deal with the unexpected outage on Wednesday.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
