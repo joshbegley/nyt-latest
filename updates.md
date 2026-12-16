@@ -1,3 +1,7 @@
+**One Couple’s Fight for Same-Sex Marriage Recognition in Japan**\
+`A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.`\
+https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html
+
 **Stolen Nvidia Chips Worth $200 Million Are Recovered in California**\
 `The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.`\
 https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html
