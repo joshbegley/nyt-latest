@@ -1,3 +1,7 @@
+**Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later**\
+`A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.`\
+https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html
+
 **MacKenzie Scott Gives Record $1 Billion to Feeding America**\
 `The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.`\
 https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html
