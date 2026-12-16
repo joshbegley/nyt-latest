@@ -1,3 +1,7 @@
+**House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests**\
+`An ethics subcommittee charged Representative Henry Cuellar, Democrat of Texas, with House rules violations. President Trump had pardoned him of bribery charges in the matter.`\
+https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html
+
 **Elected Officials Call on State to Stop Funding Troubled Queens Hospital**\
 `St. John’s Episcopal Hospital has twice received “immediate jeopardy” citations from regulators this year, indicating patients had been put at risk.`\
 https://www.nytimes.com/2026/12/16/nyregion/queens-hospital-funds-withhold-.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/briefing/vibeschooling.html
 **New York City Wants to Crack Down on Amazon. This Could Be Seismic.**\
 `New York wants the online giant to take responsibility for delivery workers employed by its subcontractors.`\
 https://www.nytimes.com/2026/12/16/opinion/amazon-delivery-new-york-city.html
-
-**Supreme Court Will Review Bans on High-Capacity Gun Magazines**\
-`The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.`\
-https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html
 
