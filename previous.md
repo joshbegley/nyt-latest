@@ -1,3 +1,7 @@
+**At Least 18 Killed and Dozens Still Missing From Mine Collapse in India**\
+`Families worried for loved ones three days after a government-owned mine collapsed in India on Sunday. At least 18 people were killed and dozens were trapped, officials said.`\
+https://www.nytimes.com/video/world/asia/100000011349184/india-mine-explosion-fatalities-west-bengal.html
+
 **No Trump Official Has Faced the Grilling Lutnick Is About to Get**\
 `The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.`\
 https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html
@@ -90,7 +94,7 @@ https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs
 `Readers respond to two front-page articles about U.S. pressure on Cuba. Also: President Trump the outlandish; exposing the president’s enablers.`\
 https://www.nytimes.com/2026/12/16/opinion/cuba-blockade-hunger.html
 
-**Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says**\
+**Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says**\
 `The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html
 
@@ -126,7 +130,7 @@ https://www.nytimes.com/video/podcasts/100000011346403/why-you-shouldnt-judge-a-
 `The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.`\
 https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html
 
-**NYPD to Deploy 200 Additional Officers to Subway, Addressing Fears After Jacky Liang’s Killing**\
+**NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing**\
 `The announcement follows renewed fears about safety in the subway after several fatal attacks.`\
 https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/video/world/europe/100000011348690/kushner-witkoff-belar
 **Another Jensen Huang Bombshell**\
 `Jensen Huang, Nvidia’s chief executive, has admitted in closed-door testimony to more affairs. The revelation could keep the pressure on him and his allies.`\
 https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html
-
-**Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk**\
-`Flowers Foods, the owner of brands including Dave’s Killer Bread, Great Value and Nature’s Own, issued recalls covering 36 of its products after pieces of aluminum were found in some loaves.`\
-https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html
 
