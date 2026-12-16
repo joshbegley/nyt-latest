@@ -1,3 +1,19 @@
+**Federal Prosecutors Narrow Mark Walter Investigation**\
+`Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But they do not appear to have sent a similar letter to his investment conglomerate, which owns a stake in two insurers that had come under scrutiny.`\
+https://www.nytimes.com/2026/12/16/business/federal-prosecutors-narrow-mark-walter-investigation.html
+
+**NYC Landlords Move to Revive Lawsuit Challenging Mamdani’s Rent Freeze**\
+`On Wednesday, landlords in New York City filed an appeal of a November ruling that had upheld the freeze on nearly one million apartments.`\
+https://www.nytimes.com/2026/12/16/nyregion/rent-stabilized-freeze-nyc-apartments.html
+
+**My Grandchild’s Bad Behavior Is Enabled by Her Parents. Can I Tell Them So?**\
+`Is there any tactful way I can approach this without being a meddling grandmother?`\
+https://www.nytimes.com/2026/12/16/magazine/grandchild-tantrum-parenting-ethics.html
+
+**China Fends Off Another Push to Curb Its Cheap Exports**\
+`President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.`\
+https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html
+
 **Why You Shouldn’t Judge a Tantrum**\
 `Kate Maupin used to judge parents when their children misbehaved in public. When she became the mother of a neurodivergent son, her perspective shifted.`\
 https://www.nytimes.com/video/podcasts/100000011346403/why-you-shouldnt-judge-a-tantrum.html
