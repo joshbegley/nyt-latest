@@ -1,3 +1,11 @@
+**The Local: What’s next in Alex Pretti murder case**\
+`Also, FEMA freezes aid to Minnesota.`\
+https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html
+
+**German Far Right, in First Move Since Taking Power, Targets Public TV**\
+`The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.`\
+https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html
+
 **Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer**\
 `Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop.`\
 https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html
@@ -11,7 +19,7 @@ https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restri
 https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html
 
 **Mike Johnson’s Tumultuous Run as House Speaker Concludes**\
-`The outgoing House speaker, whose tenure has been marked by dysfunction, division, and ceding of congressional power, presided over chaos in his chamber right until the bitter end.`\
+`The outgoing House speaker, whose tenure has been marked by dysfunction, division and ceding of congressional power, presided over chaos in his chamber right until the bitter end.`\
 https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html
 
 **Why the Agent Who Shot Alex Pretti Was Charged With Murder**\
@@ -24,7 +32,7 @@ https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evac
 
 **Why Are El Salvador’s Troops Fighting Gangs in Haiti?**\
 `An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.`\
-https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html
+https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html
 
 **In Cuba: A Blockade, Hunger and Fear**\
 `Readers respond to two front-page articles about U.S. pressure on Cuba. Also: President Trump the outlandish; exposing the president’s enablers.`\
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/16/crosswords/connections-companion-1285.html
 **NYT Strands Hints for December 17, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
 https://www.nytimes.com/2026/12/16/crosswords/strands-sidekick-1019.html
-
-**Today’s Wordle Hints for December 17, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
-https://www.nytimes.com/2026/12/16/crosswords/wordle-review-2007.html
-
-**Italy Joins the List of Countries Trying to Keep Children Off Social Media**\
-`Italy has barred anyone under 13 from using social media as other nations make similar efforts. Whether the bans will work is not yet clear.`\
-https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
 
