@@ -1,3 +1,11 @@
+**Supreme Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment**\
+`In 2024, a federal jury in Manhattan awarded the magazine writer E. Jean Carroll $83.3 million after finding that President Trump defamed her.`\
+https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
+
+**China Fends Off Another Push to Curb Its Cheap Exports**\
+`President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and couched himself as a free trade evangelist.`\
+https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html
+
 **UK Announces New Household Fee for BBC as Viewers Head Elsewhere**\
 `Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.`\
 https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html

@@ -1,3 +1,11 @@
+**Supreme Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment**\
+`In 2024, a federal jury in Manhattan awarded the magazine writer E. Jean Carroll $83.3 million after finding that President Trump defamed her.`\
+https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
+
+**China Fends Off Another Push to Curb Its Cheap Exports**\
+`President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and couched himself as a free trade evangelist.`\
+https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html
+
 **UK Announces New Household Fee for BBC as Viewers Head Elsewhere**\
 `Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.`\
 https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/16/theater/todrick-hall-midnight.html
 **How to Protect Your Private Information From Hackers**\
 `You can’t prevent data breaches, but you can try to limit your exposure.`\
 https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html
-
-**Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home**\
-`Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.`\
-https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html
-
-**Avril Lavigne Can’t Get Enough of the ‘I’m With You’ TikToks**\
-`Fire fighters, celebrities and many others have recreated the moody, slow-motion music video for “I’m With You,” the Canadian singer’s 2002 hit.`\
-https://www.nytimes.com/2026/12/16/style/avril-lavigne-im-with-you-tiktok.html
 
