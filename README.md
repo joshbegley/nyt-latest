@@ -1,3 +1,7 @@
+**The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China**\
+`For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html
+
 **NYT Crossword Answers for Dec. 16, 2026**\
 `Barbara Lin makes a shameless plug for today’s crossword.`\
 https://www.nytimes.com/2026/12/15/crosswords/daily-puzzle-2026-12-16.html
@@ -127,7 +131,7 @@ https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.h
 https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html
 
 **Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage**\
-`A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in Ms. Quinn’s death.`\
+`The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.`\
 https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html
 
 **US Soldier Says He Used Public Information for Polymarket Bet on Maduro’s Capture**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-rati
 **Minneapolis Prosecutor Has Pushed for Answers in Immigration Crackdown Cases**\
 `Mary Moriarty has brought cases against federal agents that could test the bounds of legal immunity for immigration officials.`\
 https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html
-
-**Live Updates: Minnesota Seeks Arrest of Agent Charged With Murder in Alex Pretti Shooting**\
-`The charges in state court set up a possible standoff with the Trump administration over attempts to prosecute the Border Patrol agent, who is based in Texas.`\
-https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
 
