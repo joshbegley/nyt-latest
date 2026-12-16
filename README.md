@@ -1,3 +1,11 @@
+**F.B.I. Investigating Tasering of 70-Year-Old Woman in Oklahoma**\
+`Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.`\
+https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html
+
+**Minnesota Announces Charges Against Federal Agent in Alex Pretti Shooting**\
+`Minnesota state prosecutors announced second-degree murder charges on Tuesday against Jesus Ochoa, one of the two federal agents accused of fatally shooting Alex Pretti in January.`\
+https://www.nytimes.com/video/us/politics/100000011347878/alex-pretti-minnesota-ice-charges.html
+
 **House Revives College Sports Bill, but Its Fate Remains Uncertain**\
 `Backers of the measure are trying to win approval of sweeping regulation of college athletics before time expires on Congress. But the path in the Senate is murky.`\
 https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html
@@ -99,7 +107,7 @@ https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.h
 https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html
 
 **Dashcam Video Recorded Slain Driver Olivia Kim Quinn’s Rage**\
-`A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in her death.`\
+`A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in Ms. Quinn’s death.`\
 https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html
 
 **US Soldier Says He Used Public Information for Polymarket Bet on Maduro’s Capture**\
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/15/arts/music/amplifier-newsletter-best-music-of
 **The F.D.A. Has Approved a Cancer-Detecting Blood Test. Should You Get One?**\
 `Here’s what Grail’s Galleri test can and can’t do.`\
 https://www.nytimes.com/2026/12/15/well/fda-cancer-blood-test.html
-
-**U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo**\
-`The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.`\
-https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html
-
-**The Supreme Court’s Silence on the Ten Commandments Cases**\
-`Readers respond to a decision about court cases involving religion in public schools. Also: What is America’s moral code?`\
-https://www.nytimes.com/2026/12/15/opinion/supreme-court-ten-commandments.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
