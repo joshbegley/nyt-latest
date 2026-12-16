@@ -1,3 +1,7 @@
+**Charges in Pretti Killing Signal Democrats’ New Fight on Immigration**\
+`Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.`\
+https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html
+
 **Mike Johnson Never Promised You It Would Be Pretty**\
 `The outgoing House speaker, whose tenure has been marked by dysfunction, division, and ceding of congressional power, presided over chaos in his chamber right until the bitter end.`\
 https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html
@@ -185,12 +189,4 @@ https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
 **Amazingly, Trump Can Still Shock the Conscience**\
 `There is a bully in the bully pulpit.`\
 https://www.nytimes.com/2026/12/16/opinion/trump-declaration-equality-genetics.html
-
-**Five Takeaways From The Times’s Report on AIPAC’s Declining Influence**\
-`Inside the collapse of AIPAC’s longstanding power in American politics.`\
-https://www.nytimes.com/2026/12/16/magazine/aipac-israel-elections-congress-influence.html
-
-**Our Favorite Desserts in America for 2026**\
-`We hope you saved room. …`\
-https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html
 
