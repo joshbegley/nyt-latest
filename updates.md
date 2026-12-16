@@ -1,3 +1,7 @@
+**Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists**\
+`The anti-immigrant agitator, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.`\
+https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html
+
 **Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’**\
 `Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.`\
 https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html
