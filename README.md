@@ -131,7 +131,7 @@ https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.
 https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html
 
 **Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists**\
-`The anti-immigrant agitator, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.`\
+`Tommy Robinson, an anti-immigrant agitator whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.`\
 https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html
 
 **Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’**\
