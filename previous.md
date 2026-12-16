@@ -1,3 +1,7 @@
+**Donald Kaufman Has Died. He Created Paint Colors You Couldn’t Pin Down.**\
+`While painting houses to survive as an artist, he was irked by the quality of commercial paint, so he mixed his own and fell into a new career. He was 90.`\
+https://www.nytimes.com/2026/12/16/arts/design/donald-kaufman-dead.html
+
 **An Instagram Post for a Fake Marching Band Led to a Real One**\
 `Roseblud, a musician from the Bronx, posted on social media asking for volunteers to assemble as a fake band for his music video. His message went viral, leading to the creation of a real marching band called the Supernovas.`\
 https://www.nytimes.com/video/nyregion/100000011349098/fake-band-casting-call-real-band.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/style/nancy-pelosi-power-dressing-legacy.html
 **Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll**\
 `The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.`\
 https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
-
-**China Fends Off Another Push to Curb Its Cheap Exports**\
-`President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.`\
-https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html
 
