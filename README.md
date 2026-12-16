@@ -1,3 +1,11 @@
+**Federal Prosecutors Narrow Mark Walter Investigation**\
+`Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But they do not appear to have sent a similar letter to his investment conglomerate, which owns a stake in two insurers that had come under scrutiny.`\
+https://www.nytimes.com/2026/12/16/business/federal-prosecutors-narrow-mark-walter-investigation.html
+
+**NYC Landlords Move to Revive Lawsuit Challenging Mamdani’s Rent Freeze**\
+`On Wednesday, landlords in New York City filed an appeal of a November ruling that had upheld the freeze on nearly one million apartments.`\
+https://www.nytimes.com/2026/12/16/nyregion/rent-stabilized-freeze-nyc-apartments.html
+
 **My Grandchild’s Bad Behavior Is Enabled by Her Parents. Can I Tell Them So?**\
 `Is there any tactful way I can approach this without being a meddling grandmother?`\
 https://www.nytimes.com/2026/12/16/magazine/grandchild-tantrum-parenting-ethics.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html
 **Book Review: ‘Why We Can’t Have Nice Things,’ by Nicholas Bagley**\
 `A new book argues that rules and regulations intended to protect Americans from harm have made needed development — from housing to wind farms — impossible.`\
 https://www.nytimes.com/2026/12/16/books/review/why-we-cant-have-nice-things-nicholas-bagley.html
-
-**A Charleston Home That Tells a Love Story**\
-`Ryan Albert, a former reality  T.V. star, and Eddie Irions, a doctor, revamped a townhouse in the city’s historic French Quarter.`\
-https://www.nytimes.com/2026/12/16/realestate/charleston-french-quarter-historic-renovation.html
-
-**The Unlikely Coalition and Wild Deals That Beat Netanyahu**\
-`The pollster and political analyst Dahlia Scheindlin explains what happened in the Israeli election and what to expect from the new government.`\
-https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html
 
