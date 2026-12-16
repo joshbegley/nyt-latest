@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 16, 2026**\
+`Barbara Lin makes a shameless plug for today’s crossword.`\
+https://www.nytimes.com/2026/12/15/crosswords/daily-puzzle-2026-12-16.html
+
 **Hiker Survives a Frigid Night Lost on Colorado’s Tallest Mountain**\
 `When he awoke the next morning, surprised to be alive, Aidan Albidrez made his way to a home, broke in and called for help.`\
 https://www.nytimes.com/2026/12/15/us/colorado-lost-hiker-survives-mount-elbert.html
@@ -122,9 +126,9 @@ https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.h
 `The president’s son-in-law, Jared Kushner, and a top diplomat, Steve Witkoff, insist Russia wants peace, setting them apart from some in the Trump administration.`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html
 
-**Dashcam Video Recorded Slain Driver Olivia Kim Quinn’s Rage**\
+**Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage**\
 `A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in Ms. Quinn’s death.`\
-https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html
+https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html
 
 **US Soldier Says He Used Public Information for Polymarket Bet on Maduro’s Capture**\
 `The army sergeant took the unusual step of testifying in his own defense and said he used public, not classified, information in betting on Nicolás Maduro’s ouster from Venezuela.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.
 **Live Updates: Minnesota Seeks Arrest of Agent Charged With Murder in Alex Pretti Shooting**\
 `The charges in state court set up a possible standoff with the Trump administration over attempts to prosecute the Border Patrol agent, who is based in Texas.`\
 https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
-
-**Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth**\
-`The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.`\
-https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html
 
