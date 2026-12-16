@@ -1,9 +1,13 @@
+**Kushner and Witkoff Land in Belarus for Russia-Ukraine Prisoner Swap**\
+`President Trump’s special envoys, Jared Kushner and Steve Witkoff, arrived in Belarus to observe what was being billed as the largest prisoner exchange between Russia and Ukraine since the war began.`\
+https://www.nytimes.com/video/world/europe/100000011348690/kushner-witkoff-belarus-russia-ukraine-prisoners.html
+
 **Another Jensen Huang Bombshell**\
 `Jensen Huang, Nvidia’s chief executive, has admitted in closed-door testimony to more affairs. The revelation could keep the pressure on him and his allies.`\
 https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html
 
 **Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk**\
-`Flowers Foods, the owner of brands including Dave’s Killer Bread, Great Value and Nature’s Own, issued recalls covering 36 of it products after pieces of aluminum were found in some loaves.`\
+`Flowers Foods, the owner of brands including Dave’s Killer Bread, Great Value and Nature’s Own, issued recalls covering 36 of its products after pieces of aluminum were found in some loaves.`\
 https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html
 
 **Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/arts/design/memphis-art-galleries.html
 **Memphis Bets Big on Art, Architecture and an Archive of Black Life**\
 `Three years and $220 million later, the Memphis Art Museum aims to be an immediate destination for tourists and locals alike, and a bellwether of the populist turn in museums.`\
 https://www.nytimes.com/2026/12/16/arts/design/memphis-art-museum.html
-
-**Is Turning Point USA at Its Own Turning Point?**\
-`As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.`\
-https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html
 
