@@ -1,3 +1,11 @@
+**5 Takeaways From the G20 Summit**\
+`President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”`\
+https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html
+
+**As G20 Summit Ends, Trump Blames Zelensky for Ukraine War**\
+`His assertion came after world leaders said in no uncertain terms at the event that ending the war was the Russian president’s decision to make.`\
+https://www.nytimes.com/2026/12/15/us/trump-zelensky-ukraine-war-russia-g20.html
+
 **F.B.I. Investigating Tasering of 70-Year-Old Woman in Oklahoma**\
 `Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.`\
 https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confu
 **Best Music of 2026**\
 `Hear tracks from Tinashe, Star Moles and more that made our critics’ year-end lists.`\
 https://www.nytimes.com/2026/12/15/arts/music/amplifier-newsletter-best-music-of-the-year.html
-
-**The F.D.A. Has Approved a Cancer-Detecting Blood Test. Should You Get One?**\
-`Here’s what Grail’s Galleri test can and can’t do.`\
-https://www.nytimes.com/2026/12/15/well/fda-cancer-blood-test.html
-
-**G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
-`President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
-https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit
 
