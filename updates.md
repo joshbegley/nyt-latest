@@ -1,3 +1,19 @@
+**6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand**\
+`Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.`\
+https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html
+
+**The Good List: 6 Things to Add Joy to Your Day**\
+`Bird census, niche museums and the best of the best-ofs.`\
+https://www.nytimes.com/2026/12/16/briefing/16-the-good-list-dreams-book-subscription.html
+
+**The Resurgence of Hamas**\
+`Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.`\
+https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html
+
+**Meta Rolls Out New Teen Safety Features After Landmark Settlement**\
+`Under the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.`\
+https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html
+
 **Meta Rolls Out New Teen Safety Features After Landmark Settlement**\
 `After the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.`\
 https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html
