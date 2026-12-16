@@ -1,3 +1,11 @@
+**China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality**\
+`Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.`\
+https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html
+
+**Mayor, Chancellor to Unveil Blueprint for NYC Schools**\
+`The administration says it will expand access to a wide range of more rigorous coursework and return full-length books to classrooms.`\
+https://www.nytimes.com/2026/12/16/nyregion/nyc-school-blueprint-mamdani.html
+
 **Trump Ends G20 Summit With Dinner With Xi**\
 `President Trump capped the Group of 20 summit with a private dinner with China’s leader, Xi Jinping, on Tuesday.`\
 https://www.nytimes.com/video/us/100000011348222/trump-xi-g20-summit.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html
 **Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey**\
 `It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.`\
 https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html
-
-**Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine**\
-`The president’s son-in-law, Jared Kushner, and a top diplomat, Steve Witkoff, insist Russia wants peace, setting them apart from some in the Trump administration.`\
-https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html
-
-**Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage**\
-`The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.`\
-https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html
 
