@@ -1,3 +1,7 @@
+**Tommy Robinson, Far-Right Activist, Spared Prison After Harassing Journalists**\
+`The anti-immigrant agitator, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.`\
+https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html
+
 **Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’**\
 `Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.`\
 https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/opinion/democrats-congress-midterms-promise.h
 **Mitch McConnell Ruined the Senate He Adored**\
 `Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next election.`\
 https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html
-
-**Roseblud Wanted Actors for a Music Video. He Got a Real Marching Band.**\
-`The artist Roseblud put out a call for extras to be in a fake marching band. He ended up leading a real, volunteer music ensemble across the Brooklyn Bridge.`\
-https://www.nytimes.com/2026/12/16/nyregion/marching-band-roseblud-brooklyn-bridge.html
 
