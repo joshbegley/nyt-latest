@@ -1,3 +1,7 @@
+**These Countries Are Trying to Keep Children Off Social Media**\
+`Italy has barred anyone under 13 from using social media, joining other nations making similar efforts. Whether the bans will work is not yet clear.`\
+https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
+
 **On Trump’s G20 Stage, Europe Remained in the Wings**\
 `The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.`\
 https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/us/100000011348222/trump-xi-g20-summit.html
 **Subcontractor in Brooklyn Building Collapse Was Fined in Earlier Death**\
 `A construction worker in Brooklyn died when rubble rained down. Then, nearly nine months later, it happened again elsewhere, killing eight people.`\
 https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contractor.html
-
-**NYT Spelling Bee Answers for December 16, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html
 
