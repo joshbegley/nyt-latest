@@ -1,3 +1,7 @@
+**Stolen Nvidia Chips Worth $200 Million Are Recovered in California**\
+`The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.`\
+https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html
+
 **Late Night Pokes Fun at Trump’s Hometown Hospitality**\
 `Hosting the summit in Florida was convenient for Trump, Jimmy Kimmel said, “because usually he has to fly thousands of miles” to embarrass himself in front of world leaders.`\
 https://www.nytimes.com/2026/12/16/arts/television/late-night-trump-mar-a-lago-summit.html
