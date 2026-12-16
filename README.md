@@ -1,3 +1,7 @@
+**Trump Brings the G20 Into His World, on His Terms, and With His Brand**\
+`President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html
+
 **Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting**\
 `The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas.`\
 https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html
@@ -7,7 +11,7 @@ https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.htm
 https://www.nytimes.com/2026/12/15/arts/television/timothy-busfield-child-sexual-abuse-charges.html
 
 **2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash**\
-`The Transportation Department said the two left before the end of their shifts on the night that a plane and a fire truck collided.`\
+`The Transportation Department said the two were not at work as they should have been when a plane and a fire truck collided, killing two people.`\
 https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html
 
 **Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns**\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/opinion/supreme-court-ten-commandments.html
 **Filming of ‘Beast Games’ at Colosseum in Rome Irks Italian Officials**\
 `The finale of the third season of MrBeast’s reality competition show was filmed at the ancient arena over two days this summer.`\
 https://www.nytimes.com/2026/12/15/arts/television/beast-games-colosseum-rome.html
-
-**Russia and Ukraine Swap Record Number of POWs**\
-`The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.`\
-https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
