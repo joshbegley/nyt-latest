@@ -1,3 +1,11 @@
+**Senate Bids Farewell to Mitch McConnell After Historic Tenure**\
+`The longest-serving leader drove a reshaping of the Supreme Court and used arcane rules to partisan advantage, crafting a disputed legacy in an institution he revered.`\
+https://www.nytimes.com/2026/12/16/us/politics/senate-bids-farewell-to-mitch-mcconnell.html
+
+**Witnessing a Russia-Ukraine Prisoner Swap**\
+`Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.`\
+https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html
+
 **Trump Media Explores Spinning Off Truth Social, Again**\
 `Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.`\
 https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html

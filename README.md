@@ -1,3 +1,11 @@
+**Senate Unveils McConnell Portrait During Farewell**\
+`The Senate bid farewell to Senator Mitch McConnell with the unveiling of his official portrait on Wednesday. The Kentucky Republican was the longest-serving Senate leader in history.`\
+https://www.nytimes.com/video/us/politics/100000011349862/mitch-mcconnell-retires-senate-portrait.html
+
+**Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’**\
+`In reviewing the past year, Prime Minister Mark Carney said that he is working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.`\
+https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html
+
 **Senate Bids Farewell to Mitch McConnell After Historic Tenure**\
 `The longest-serving leader drove a reshaping of the Supreme Court and used arcane rules to partisan advantage, crafting a disputed legacy in an institution he revered.`\
 https://www.nytimes.com/2026/12/16/us/politics/senate-bids-farewell-to-mitch-mcconnell.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/16/nyregion/rent-stabilized-freeze-nyc-apartment
 **My Grandchild’s Bad Behavior Is Enabled by Her Parents. Can I Tell Them So?**\
 `Is there any tactful way I can approach this without being a meddling grandmother?`\
 https://www.nytimes.com/2026/12/16/magazine/grandchild-tantrum-parenting-ethics.html
-
-**Why You Shouldn’t Judge a Tantrum**\
-`Kate Maupin used to judge parents when their children misbehaved in public. When she became the mother of a neurodivergent son, her perspective shifted.`\
-https://www.nytimes.com/video/podcasts/100000011346403/why-you-shouldnt-judge-a-tantrum.html
-
-**Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo**\
-`The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.`\
-https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html
 
