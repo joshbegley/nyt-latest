@@ -82,7 +82,7 @@ https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
 `The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.`\
 https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
 
-**Trump Can Still Shock the Conscience**\
+**Amazingly, Trump Can Still Shock the Conscience**\
 `There is a bully in the bully pulpit.`\
 https://www.nytimes.com/2026/12/16/opinion/trump-declaration-equality-genetics.html
 
@@ -146,7 +146,7 @@ https://www.nytimes.com/2026/12/16/podcasts/mom-son-needs.html
 `After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.`\
 https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-rockettes-christmas.html
 
-**Howard Lutnick Failed the Country. He Should Answer These Five Questions.**\
+**Howard Lutnick, Why Did You Fail America?**\
 `The Lutnick hearing should be merely the next step in the federal investigation of Nvidia.`\
 https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html
 

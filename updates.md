@@ -1,3 +1,11 @@
+**Amazingly, Trump Can Still Shock the Conscience**\
+`There is a bully in the bully pulpit.`\
+https://www.nytimes.com/2026/12/16/opinion/trump-declaration-equality-genetics.html
+
+**Howard Lutnick, Why Did You Fail America?**\
+`The Lutnick hearing should be merely the next step in the federal investigation of Nvidia.`\
+https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html
+
 **New Legislation Would Prohibit Betting on Drug Trials and Approvals**\
 `A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.`\
 https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html
