@@ -156,7 +156,7 @@ https://www.nytimes.com/2026/12/16/arts/design/memphis-art-museum.html
 
 **Is Turning Point USA at Its Own Turning Point?**\
 `As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.`\
-https://www.nytimes.com/2026/12/16/us/politics/is-turning-point-usa-at-its-own-turning-point.html
+https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html
 
 **Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died**\
 `A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.`\
