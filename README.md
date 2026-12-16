@@ -1,3 +1,7 @@
+**What to Know Before Lutnick’s Senate Hearing**\
+`In this episode of “The Call,” the host Natalie Kitroeff calls The Times’s White House Reporter Jonathan Swan to preview Howard Lutnick’s congressional hearing on his involvement in the Nvidia scandal.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011350320/what-to-know-before-lutnicks-senate-hearing.html
+
 **JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law**\
 `Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.`\
 https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-
 **Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals**\
 `A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.`\
 https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html
-
-**I’ve Been Dodging People to Avoid Telling Them That My Son Died. Help!**\
-`Two years after a family tragedy, a grieving mother asks for advice on how to avoid intrusive questions from acquaintances.`\
-https://www.nytimes.com/2026/12/16/style/suicide-loss-survivors-conversation.html
 

@@ -1,3 +1,11 @@
+**JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law**\
+`Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.`\
+https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html
+
+**The Year in Pictures 2026: Capturing the Moments That Matter**\
+`Capturing the Moments That Matter`\
+https://www.nytimes.com/interactive/2026/world/year-in-pictures.html
+
 **At Least 18 Killed and Dozens Still Missing From Mine Collapse in India**\
 `Families worried for loved ones three days after a government-owned mine collapsed in India on Sunday. At least 18 people were killed and dozens were trapped, officials said.`\
 https://www.nytimes.com/video/world/asia/100000011349184/india-mine-explosion-fatalities-west-bengal.html
