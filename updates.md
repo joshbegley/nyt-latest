@@ -1,3 +1,7 @@
+**Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion**\
+`The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.`\
+https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html
+
 **What to Know Before Lutnick’s Senate Hearing**\
 `In this episode of “The Call,” the host Natalie Kitroeff calls The Times’s White House Reporter Jonathan Swan to preview Howard Lutnick’s congressional hearing on his involvement in the Nvidia scandal.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011350320/what-to-know-before-lutnicks-senate-hearing.html
