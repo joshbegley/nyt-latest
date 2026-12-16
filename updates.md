@@ -1,3 +1,7 @@
+**Tiny Love Stories: ‘Can It Be Pink?’**\
+`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
+https://www.nytimes.com/2026/12/16/style/tiny-modern-love-stories-can-it-be-pink.html
+
 **The Local: What’s next in Alex Pretti murder case**\
 `Also, FEMA freezes aid to Minnesota.`\
 https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html
