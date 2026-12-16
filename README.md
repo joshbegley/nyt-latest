@@ -1,3 +1,7 @@
+**Meta Rolls Out New Teen Safety Features After Landmark Settlement**\
+`After the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.`\
+https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html
+
 **Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan**\
 `A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.`\
 https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-di
 **Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial**\
 `Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.`\
 https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html
-
-**Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap**\
-`The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.`\
-https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html
 
