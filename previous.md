@@ -1,3 +1,11 @@
+**Why Are El Salvador’s Troops Fighting Gangs in Haiti?**\
+`An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.`\
+https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html
+
+**In Cuba: A Blockade, Hunger and Fear**\
+`Readers respond to two front-page articles about U.S. pressure on Cuba. Also: President Trump the outlandish; exposing the president’s enablers.`\
+https://www.nytimes.com/2026/12/16/opinion/cuba-blockade-hunger.html
+
 **Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says**\
 `The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html
@@ -14,9 +22,9 @@ https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollu
 `Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.`\
 https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html
 
-**Federal Prosecutors Narrow Mark Walter Investigation**\
+**Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter**\
 `Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.`\
-https://www.nytimes.com/2026/12/16/business/federal-prosecutors-narrow-mark-walter-investigation.html
+https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html
 
 **NYC Landlords Move to Revive Lawsuit Challenging Mamdani’s Rent Freeze**\
 `On Wednesday, landlords in New York City filed an appeal of a November ruling that had upheld the freeze on nearly one million apartments.`\
@@ -78,7 +86,7 @@ https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html
 `Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.`\
 https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html
 
-**New Legislation Would Prohibit Betting on Drug Trials and Approvals**\
+**Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals**\
 `A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.`\
 https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html
 
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/16/pageoneplus/corrections-dec-16-2026.html
 **‘Give Me Some Sugah’ Review: Holiday Cheer and Tears**\
 `Taraji P. Henson rises to a melodrama’s relentless challenges in this saccharine film, based on the true story of a Chicago bakery owner.`\
 https://www.nytimes.com/2026/12/16/movies/give-me-some-sugah-review.html
-
-**The U.S. Takeover of Cuba’s Economy Has Already Begun**\
-`The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.`\
-https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html
-
-**Why Are Nvidia’s Chips So Important to the A.I. Race?**\
-`In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.`\
-https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html
 

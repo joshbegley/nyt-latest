@@ -1,3 +1,19 @@
+**Why Are El Salvador’s Troops Fighting Gangs in Haiti?**\
+`An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.`\
+https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html
+
+**In Cuba: A Blockade, Hunger and Fear**\
+`Readers respond to two front-page articles about U.S. pressure on Cuba. Also: President Trump the outlandish; exposing the president’s enablers.`\
+https://www.nytimes.com/2026/12/16/opinion/cuba-blockade-hunger.html
+
+**Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter**\
+`Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.`\
+https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html
+
+**Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals**\
+`A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.`\
+https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html
+
 **Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says**\
 `The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html
