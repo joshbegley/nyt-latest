@@ -1,3 +1,7 @@
+**Italy Joins the List of Countries Trying to Keep Children Off Social Media**\
+`Italy has barred anyone under 13 from using social media as other nations make similar efforts. Whether the bans will work is not yet clear.`\
+https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
+
 **Is Turning Point USA at Its Own Turning Point?**\
 `As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.`\
 https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html

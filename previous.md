@@ -23,7 +23,7 @@ https://www.nytimes.com/2026/12/16/crosswords/strands-sidekick-1019.html
 https://www.nytimes.com/2026/12/16/crosswords/wordle-review-2007.html
 
 **Italy Joins the List of Countries Trying to Keep Children Off Social Media**\
-`Italy has barred anyone under 13 from using social media, joining other nations making similar efforts. Whether the bans will work is not yet clear.`\
+`Italy has barred anyone under 13 from using social media as other nations make similar efforts. Whether the bans will work is not yet clear.`\
 https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
 
 **On Trump’s G20 Stage, Europe Remained in the Wings**\
