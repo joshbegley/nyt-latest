@@ -1,3 +1,7 @@
+**Justice Dept. Opposes Ethics Inquiry in East Potomac Golf Course Case**\
+`In a filing on Tuesday, lawyers representing the Trump administration insisted they had not willfully misled a federal judge about plans to transform the park.`\
+https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html
+
 **ICE Deportation Flight Carrying Iranians Heads to Oman**\
 `A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.`\
 https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-sc
 **Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight**\
 `As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.`\
 https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html
-
-**An Italian Artisan Creates Elaborate Displays in Glass**\
-`Complex centerpieces and unusual chandeliers are just a few of Simone Crestani’s creations.`\
-https://www.nytimes.com/2026/12/15/fashion/craftsmanship-glass-simone-crestani-italy.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
