@@ -1,3 +1,7 @@
+**Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms**\
+`Gov. Andy Beshear of Kentucky, a Democrat expected to run for president, gathered more than 100 potential supporters for a strategy session this week in his home state.`\
+https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html
+
 **Pretti Case Will Be a Battle Over State vs. Federal Rights**\
 `The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.`\
 https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html
 **Two Agents Shot Alex Pretti. Why Has Only One Been Charged?**\
 `State officials have cited missing evidence and a lack of cooperation from the Justice Department as the central reason prosecutors have yet to charge the second agent.`\
 https://www.nytimes.com/2026/12/15/us/agents-raymundo-gutierrez-alex-pretti.html
-
-**Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’**\
-`Ratings are down from last season, and a survey by Skydance, CBS’s owner, showed some viewers disapproved of the news division’s direction under Bari Weiss and David Ellison.`\
-https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html
 
