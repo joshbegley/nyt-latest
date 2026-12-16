@@ -22,7 +22,7 @@ https://www.nytimes.com/2026/12/16/crosswords/strands-sidekick-1019.html
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
 https://www.nytimes.com/2026/12/16/crosswords/wordle-review-2007.html
 
-**These Countries Are Trying to Keep Children Off Social Media**\
+**Italy Joins the List of Countries Trying to Keep Children Off Social Media**\
 `Italy has barred anyone under 13 from using social media, joining other nations making similar efforts. Whether the bans will work is not yet clear.`\
 https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
 

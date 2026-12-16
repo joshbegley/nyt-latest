@@ -1,3 +1,7 @@
+**Italy Joins the List of Countries Trying to Keep Children Off Social Media**\
+`Italy has barred anyone under 13 from using social media, joining other nations making similar efforts. Whether the bans will work is not yet clear.`\
+https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
+
 **A New, Fragile Coalition Takes Power in Israel**\
 `Some Israelis and Palestinians are cautiously hopeful as Israel’s new prime minister, Gadi Eisenkot, promises a reset after Benjamin Netanyahu’s ouster.`\
 https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html
