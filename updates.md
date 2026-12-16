@@ -1,3 +1,7 @@
+**Prosecutors Refile Child Sexual Abuse Charges Against Timothy Busfield**\
+`A judge in New Mexico had dismissed the charges against the actor and director after finding flaws in how the case had been presented to a grand jury.`\
+https://www.nytimes.com/2026/12/15/arts/television/timothy-busfield-child-sexual-abuse-charges.html
+
 **Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns**\
 `The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.`\
 https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html
