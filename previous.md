@@ -1,3 +1,7 @@
+**Eisenkot Condemns Attacks on Arabs in Anti-Government Protests**\
+`Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.`\
+https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html
+
 **A New, Fragile Coalition Takes Power in Israel**\
 `Some Israelis and Palestinians are cautiously hopeful as Israel’s new prime minister, Gadi Eisenkot, promises a reset after Benjamin Netanyahu’s ouster.`\
 https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.htm
 **Anchorage: From Railroad Town to Downtown Revival**\
 `The city is prioritizing housing, commercial and infrastructural projects.`\
 https://www.nytimes.com/2026/12/16/realestate/anchorage-from-railroad-town-to-downtown-revival.html
-
-**Face-Lift ‘Journeys’ Show the Mess Between Before and After**\
-`Plastic surgery patients are posting through the recovery process — sutures, drains, swelling and all.`\
-https://www.nytimes.com/2026/12/16/style/face-lift-journeys-social-media-posting.html
 

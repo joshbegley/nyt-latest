@@ -1,3 +1,7 @@
+**States Sue A.I. Companies Over ‘Ultrahazardous Activity’**\
+`A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.`\
+https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html
+
 **Eisenkot Condemns Attacks on Arabs in Anti-Government Protests**\
 `Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html
 **The Best New Restaurants in New York for 2026**\
 `Our critics picked their favorite newcomers from a dining scene that never sleeps.`\
 https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.html
-
-**Anchorage: From Railroad Town to Downtown Revival**\
-`The city is prioritizing housing, commercial and infrastructural projects.`\
-https://www.nytimes.com/2026/12/16/realestate/anchorage-from-railroad-town-to-downtown-revival.html
 

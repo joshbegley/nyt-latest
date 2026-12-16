@@ -1,3 +1,7 @@
+**Eisenkot Condemns Attacks on Arabs in Anti-Government Protests**\
+`Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.`\
+https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html
+
 **Italy Joins the List of Countries Trying to Keep Children Off Social Media**\
 `Italy has barred anyone under 13 from using social media as other nations make similar efforts. Whether the bans will work is not yet clear.`\
 https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
