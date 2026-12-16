@@ -1,4 +1,8 @@
 **Federal Prosecutors Narrow Mark Walter Investigation**\
+`Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.`\
+https://www.nytimes.com/2026/12/16/business/federal-prosecutors-narrow-mark-walter-investigation.html
+
+**Federal Prosecutors Narrow Mark Walter Investigation**\
 `Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But they do not appear to have sent a similar letter to his investment conglomerate, which owns a stake in two insurers that had come under scrutiny.`\
 https://www.nytimes.com/2026/12/16/business/federal-prosecutors-narrow-mark-walter-investigation.html
 
