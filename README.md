@@ -1,3 +1,7 @@
+**Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion**\
+`The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.`\
+https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html
+
 **What to Know Before Lutnick’s Senate Hearing**\
 `In this episode of “The Call,” the host Natalie Kitroeff calls The Times’s White House Reporter Jonathan Swan to preview Howard Lutnick’s congressional hearing on his involvement in the Nvidia scandal.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011350320/what-to-know-before-lutnicks-senate-hearing.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html
 **UK Announces New Household Fee for BBC as Viewers Head Elsewhere**\
 `Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.`\
 https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html
-
-**Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals**\
-`A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.`\
-https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html
 
