@@ -1,3 +1,11 @@
+**The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China**\
+`For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html
+
+**Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage**\
+`The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.`\
+https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html
+
 **NYT Crossword Answers for Dec. 16, 2026**\
 `Barbara Lin makes a shameless plug for today’s crossword.`\
 https://www.nytimes.com/2026/12/15/crosswords/daily-puzzle-2026-12-16.html

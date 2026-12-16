@@ -1,3 +1,7 @@
+**Pretti Case Will Be a Battle Over State vs. Federal Rights**\
+`The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.`\
+https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html
+
 **The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China**\
 `For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/us/agents-raymundo-gutierrez-alex-pretti.html
 **Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’**\
 `Ratings are down from last season, and a survey by Skydance, CBS’s owner, showed some viewers disapproved of the news division’s direction under Bari Weiss and David Ellison.`\
 https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html
-
-**Minneapolis Prosecutor Has Pushed for Answers in Immigration Crackdown Cases**\
-`Mary Moriarty has brought cases against federal agents that could test the bounds of legal immunity for immigration officials.`\
-https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html
 
