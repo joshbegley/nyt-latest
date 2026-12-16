@@ -1,3 +1,35 @@
+**Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan**\
+`A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.`\
+https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html
+
+**Crime and Mass Incarceration Are Shifting for Surprising Reasons**\
+`There’s a big shift happening, and it goes beyond crime and punishment.`\
+https://www.nytimes.com/2026/12/16/opinion/crime-incarceration-youth.html
+
+**Video May Bolster Agent’s Self-Defense Claim in Shooting of Olivia Kim Quinn**\
+`Dashcam video showing a woman driving erratically and screaming seemed to have quieted some voices demanding charges against the off-duty agent who killed her in San Francisco.`\
+https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html
+
+**ABC Extends ‘Jimmy Kimmel Live!’ for Another Year**\
+`The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.`\
+https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html
+
+**The Jarring AI Chatbot Safety PSA That Has Parents Talking**\
+`A series of videos that dramatize chatbot conversations with children, putting A.I.’s words in parents’ mouths, recalls attention-grabbing P.S.A.s of the past.`\
+https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html
+
+**Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration**\
+`Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.`\
+https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html
+
+**Hochul Moves to Weaken Ban on Surveillance Pricing in New York State**\
+`Gov. Kathy Hochul has proposed major changes and exemptions to a bill aimed at preventing companies from charging customers different prices based on their personal data.`\
+https://www.nytimes.com/2026/12/16/nyregion/hochul-ny-surveillance-pricing-ban.html
+
+**Letitia James, NY Attorney General, Opens Nvidia Investigation**\
+`The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.`\
+https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html
+
 **The Unlikely Coalition and Wild Deals That Beat Netanyahu**\
 `The pollster and political analyst Dahlia Scheindlin explains what happened in the Israeli election and what to expect from the new government.`\
 https://www.nytimes.com/video/opinion/100000011344536/the-unlikely-coalition-and-wild-deals-that-beat-netanyahu.html

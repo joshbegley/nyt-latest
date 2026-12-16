@@ -1,3 +1,23 @@
+**Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan**\
+`A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.`\
+https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html
+
+**Crime and Mass Incarceration Are Shifting for Surprising Reasons**\
+`There’s a big shift happening, and it goes beyond crime and punishment.`\
+https://www.nytimes.com/2026/12/16/opinion/crime-incarceration-youth.html
+
+**Video May Bolster Agent’s Self-Defense Claim in Shooting of Olivia Kim Quinn**\
+`Dashcam video showing a woman driving erratically and screaming seemed to have quieted some voices demanding charges against the off-duty agent who killed her in San Francisco.`\
+https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html
+
+**ABC Extends ‘Jimmy Kimmel Live!’ for Another Year**\
+`The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.`\
+https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html
+
+**The Jarring AI Chatbot Safety PSA That Has Parents Talking**\
+`A series of videos that dramatize chatbot conversations with children, putting A.I.’s words in parents’ mouths, recalls attention-grabbing P.S.A.s of the past.`\
+https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html
+
 **The Unlikely Coalition and Wild Deals That Beat Netanyahu**\
 `The pollster and political analyst Dahlia Scheindlin explains what happened in the Israeli election and what to expect from the new government.`\
 https://www.nytimes.com/video/opinion/100000011344536/the-unlikely-coalition-and-wild-deals-that-beat-netanyahu.html
@@ -26,7 +46,7 @@ https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-te
 `The suit suggested that the Trump administration would try to prevent changes to immigration enforcement as Democrats take power in Texas.`\
 https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restrictions.html
 
-**Charges in Pretti Killing Signal Democrats’ New Fight on Immigration**\
+**Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration**\
 `Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.`\
 https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html
 
@@ -106,11 +126,11 @@ https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-m
 `If you’re feeling sick but getting a negative result, it’s possible you’re making one of these common testing mistakes.`\
 https://www.nytimes.com/2026/12/16/well/covid-tests.html
 
-**Hochul Moves to Weaken N.Y. State Ban on Surveillance Pricing**\
+**Hochul Moves to Weaken Ban on Surveillance Pricing in New York State**\
 `Gov. Kathy Hochul has proposed major changes and exemptions to a bill aimed at preventing companies from charging customers different prices based on their personal data.`\
 https://www.nytimes.com/2026/12/16/nyregion/hochul-ny-surveillance-pricing-ban.html
 
-**New York’s Attorney General Opens Investigation Into Nvidia**\
+**Letitia James, NY Attorney General, Opens Nvidia Investigation**\
 `The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.`\
 https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html
 
@@ -169,24 +189,4 @@ https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachme
 **Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap**\
 `The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.`\
 https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html
-
-**At the G20 Summit**\
-`A look at the two-day assembly of world leaders.`\
-https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html
-
-**States Sue A.I. Companies Over ‘Ultrahazardous Activity’**\
-`A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.`\
-https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html
-
-**Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel**\
-`Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.`\
-https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html
-
-**A New, Fragile Coalition Takes Power in Israel**\
-`Some Israelis and Palestinians are cautiously hopeful as Israel’s new prime minister, Gadi Eisenkot, promises a reset after Benjamin Netanyahu’s ouster.`\
-https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html
-
-**Did a Free-Speech Furor Make a Film Festival Stronger? Its Director Thinks So.**\
-`After the last edition of the Berlin Film Festival, it looked like its leader would be fired. She held on — but can she still attract big-name talent?`\
-https://www.nytimes.com/2026/12/16/movies/berlin-film-festival-tricia-tuttle.html
 
