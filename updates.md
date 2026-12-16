@@ -1,3 +1,7 @@
+**Minnesotans React to Murder Charges in Alex Pretti Shooting**\
+`Minneapolis residents expressed relief and raised questions about accountability after a federal agent was charged in the fatal shooting of Alex Pretti.`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html
+
 **Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns**\
 `The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.`\
 https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html

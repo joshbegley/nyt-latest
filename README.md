@@ -1,3 +1,7 @@
+**2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash**\
+`The Transportation Department said the two left before the end of their shifts on the night that a plane and a fire truck collided.`\
+https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html
+
 **Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns**\
 `The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.`\
 https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html
 **Karen Read, Acquitted in Boyfriend’s Death, Settles Suits Against Police**\
 `Ms. Read argued at her criminal trial that investigators had conspired to frame her for murder in the death of John O’Keefe.`\
 https://www.nytimes.com/2026/12/15/us/karen-read-police-lawsuit-settlement.html
-
-**Pennsylvania Will Join the National Voucher Program Dividing Democrats**\
-`Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.`\
-https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\

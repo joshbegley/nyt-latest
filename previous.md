@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman
 `The child, a 4-month-old girl, had just been fed and was left alone in a bedroom when she was attacked by the raccoon, who was kept as a pet.`\
 https://www.nytimes.com/2026/12/15/us/baby-dead-raccoon-attack-florida.html
 
-**‘What Took So Long?’: Minnesotans React to Charges in Pretti Shooting**\
+**Minnesotans React to Murder Charges in Alex Pretti Shooting**\
 `Minneapolis residents expressed relief and raised questions about accountability after a federal agent was charged in the fatal shooting of Alex Pretti.`\
 https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html
 
