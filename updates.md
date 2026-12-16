@@ -1,3 +1,7 @@
+**Hochul Moves to Weaken N.Y. State Ban on Surveillance Pricing**\
+`Gov. Kathy Hochul has proposed major changes and exemptions to a bill aimed at preventing companies from charging customers different prices based on their personal data.`\
+https://www.nytimes.com/2026/12/16/nyregion/hochul-ny-surveillance-pricing-ban.html
+
 **New York’s Attorney General Opens Investigation Into Nvidia**\
 `The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.`\
 https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html

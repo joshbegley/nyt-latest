@@ -1,3 +1,7 @@
+**Hochul Moves to Weaken N.Y. State Ban on Surveillance Pricing**\
+`Gov. Kathy Hochul has proposed major changes and exemptions to a bill aimed at preventing companies from charging customers different prices based on their personal data.`\
+https://www.nytimes.com/2026/12/16/nyregion/hochul-ny-surveillance-pricing-ban.html
+
 **New York’s Attorney General Opens Investigation Into Nvidia**\
 `The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.`\
 https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html
@@ -189,12 +193,4 @@ https://www.nytimes.com/2026/12/16/dining/best-dishes-new-york-2026.html
 **Word of the Day: beguiled**\
 `This word has appeared in 23 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/16/learning/word-of-the-day-beguiled.html
-
-**The 6 Onscreen Moments That Made (and Nearly Broke) Marvel**\
-`The biggest battles, the most egregious crossovers and the other defining turning points in pop culture’s most sprawling and successful universe.`\
-https://www.nytimes.com/2026/12/16/arts/marvel-mcu-moments-doomsday.html
-
-**In South Africa, High-Design Cabins Put the ‘Wild’ in Wilderness**\
-`Caves, tree houses and eco-pods with luxurious amenities and outrageous designs provide a new way to experience the country’s vast natural beauty.`\
-https://www.nytimes.com/2026/12/16/travel/south-africa-cabins-treehouses.html
 
