@@ -1,3 +1,7 @@
+**The Unlikely Coalition and Wild Deals That Beat Netanyahu**\
+`The pollster and political analyst Dahlia Scheindlin explains what happened in the Israeli election and what to expect from the new government.`\
+https://www.nytimes.com/video/opinion/100000011344536/the-unlikely-coalition-and-wild-deals-that-beat-netanyahu.html
+
 **‘You’d Be Silly Not to Use A.I.’: Fortnite’s Creators Push Back**\
 `After criticism from players, Epic Games is forcefully defending its use of artificial intelligence in game design, animation and art.`\
 https://www.nytimes.com/2026/12/16/arts/epic-games-artificial-intelligence.html
