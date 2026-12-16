@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html
 `A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.`\
 https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html
 
-**Eisenkot Condemns Attacks on Arabs in Anti-Government Protests**\
+**Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel**\
 `Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html
 
