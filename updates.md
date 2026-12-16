@@ -1,3 +1,7 @@
+**Late Night Pokes Fun at Trump’s Hometown Hospitality**\
+`Hosting the summit in Florida was convenient for Trump, Jimmy Kimmel said, “because usually he has to fly thousands of miles” to embarrass himself in front of world leaders.`\
+https://www.nytimes.com/2026/12/16/arts/television/late-night-trump-mar-a-lago-summit.html
+
 **Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis**\
 `Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html
