@@ -1,3 +1,7 @@
+**Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk**\
+`Flowers Foods, the owner of brands including Dave’s Killer Bread, Great Value and Nature’s Own, issued recalls covering 36 of it products after pieces of aluminum were found in some loaves.`\
+https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html
+
 **Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’**\
 `With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.`\
 https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.htm
 **Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died**\
 `A pioneering cardiologist, Dr. Jay N. Cohn was known as the “father of heart failure” for his work that revolutionized cardiovascular care.`\
 https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html
-
-**What Should Democrats Do Now? Look to the Pelosi Model.**\
-`Democrats need to relearn the patient art of legislating.`\
-https://www.nytimes.com/2026/12/16/opinion/democrats-congress-midterms-promise.html
 
