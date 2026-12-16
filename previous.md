@@ -1,3 +1,7 @@
+**An Instagram Post for a Fake Marching Band Led to a Real One**\
+`Roseblud, a musician from the Bronx, posted on social media asking for volunteers to assemble as a fake band for his music video. His message went viral, leading to the creation of a real marching band called the Supernovas.`\
+https://www.nytimes.com/video/nyregion/100000011349098/fake-band-casting-call-real-band.html
+
 **Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion**\
 `The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.`\
 https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html
@@ -79,7 +83,7 @@ https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html
 https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html
 
 **Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer**\
-`Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop.`\
+`Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop in Austin, Texas.`\
 https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html
 
 **Justice Department Sues Houston Over Limits on ICE Cooperation**\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trum
 **China Fends Off Another Push to Curb Its Cheap Exports**\
 `President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.`\
 https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html
-
-**UK Announces New Household Fee for BBC as Viewers Head Elsewhere**\
-`Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.`\
-https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html
 

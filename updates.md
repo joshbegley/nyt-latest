@@ -1,3 +1,11 @@
+**An Instagram Post for a Fake Marching Band Led to a Real One**\
+`Roseblud, a musician from the Bronx, posted on social media asking for volunteers to assemble as a fake band for his music video. His message went viral, leading to the creation of a real marching band called the Supernovas.`\
+https://www.nytimes.com/video/nyregion/100000011349098/fake-band-casting-call-real-band.html
+
+**Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer**\
+`Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop in Austin, Texas.`\
+https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html
+
 **Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion**\
 `The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.`\
 https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html
