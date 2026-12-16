@@ -1,3 +1,7 @@
+**Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting**\
+`The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas.`\
+https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html
+
 **Prosecutors Refile Child Sexual Abuse Charges Against Timothy Busfield**\
 `A judge in New Mexico had dismissed the charges against the actor and director after finding flaws in how the case had been presented to a grand jury.`\
 https://www.nytimes.com/2026/12/15/arts/television/timothy-busfield-child-sexual-abuse-charges.html
