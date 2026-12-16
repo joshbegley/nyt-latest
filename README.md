@@ -1,3 +1,7 @@
+**Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting**\
+`The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas.`\
+https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html
+
 **Prosecutors Refile Child Sexual Abuse Charges Against Timothy Busfield**\
 `A judge in New Mexico had dismissed the charges against the actor and director after finding flaws in how the case had been presented to a grand jury.`\
 https://www.nytimes.com/2026/12/15/arts/television/timothy-busfield-child-sexual-abuse-charges.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/arts/television/beast-games-colosseum-rome.ht
 **Russia and Ukraine Swap Record Number of POWs**\
 `The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.`\
 https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html
-
-**Ken Paff Has Died. A Lifelong Labor Organizer, He Sought to Reform the Teamsters.**\
-`College educated with a degree in physics, Mr. Paff joined the blue-collar work force and organized others to oust old-guard union leaders. He died at 80.`\
-https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
