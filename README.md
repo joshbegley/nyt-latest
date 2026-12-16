@@ -1,3 +1,27 @@
+**A New, Fragile Coalition Takes Power in Israel**\
+`Some Israelis and Palestinians are cautiously hopeful as Israel’s new prime minister, Gadi Eisenkot, promises a reset after Benjamin Netanyahu’s ouster.`\
+https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html
+
+**Did a Free-Speech Furor Make a Film Festival Stronger? Its Director Thinks So.**\
+`After the last edition of the Berlin Film Festival, it looked like its leader would be fired. She held on — but can she still attract big-name talent?`\
+https://www.nytimes.com/2026/12/16/movies/berlin-film-festival-tricia-tuttle.html
+
+**Minnesota Charges Agent in Alex Pretti Killing, and an Emotional Return in Ukraine**\
+`Plus, America has a new mammal.`\
+https://www.nytimes.com/2026/12/16/podcasts/the-headlines/minnesota-alex-pretti-killing-charges-ukraine-russia-prisoner-exchange-shrew-species.html
+
+**NYT Connections Answers for December 17, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
+https://www.nytimes.com/2026/12/16/crosswords/connections-companion-1285.html
+
+**NYT Strands Hints for December 17, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
+https://www.nytimes.com/2026/12/16/crosswords/strands-sidekick-1019.html
+
+**Today’s Wordle Hints for December 17, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
+https://www.nytimes.com/2026/12/16/crosswords/wordle-review-2007.html
+
 **These Countries Are Trying to Keep Children Off Social Media**\
 `Italy has barred anyone under 13 from using social media, joining other nations making similar efforts. Whether the bans will work is not yet clear.`\
 https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
@@ -173,28 +197,4 @@ https://www.nytimes.com/2026/12/16/realestate/anchorage-from-railroad-town-to-do
 **Face-Lift ‘Journeys’ Show the Mess Between Before and After**\
 `Plastic surgery patients are posting through the recovery process — sutures, drains, swelling and all.`\
 https://www.nytimes.com/2026/12/16/style/face-lift-journeys-social-media-posting.html
-
-**In Doris Salcedo’s Art, Mourning Becomes Enchantment**\
-`An ethereal house of hair illuminates the suffering caused by the wartime razing of homes. The artist says her loss of eyesight “caused me to be more ambitious, not less.”`\
-https://www.nytimes.com/2026/12/16/arts/in-doris-salcedos-art-mourning-becomes-enchantment.html
-
-**How We Spoke With Hackers on the Dark Web**\
-`Reporting out a story on hackers who are using A.I. meant speaking with anonymous people involved in criminal activity. Tawnell D. Hobbs, an investigative reporter for The New York Times, shares how she did it.`\
-https://www.nytimes.com/video/insider/100000011273620/how-we-spoke-with-hackers-on-the-dark-web.html
-
-**China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality**\
-`Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.`\
-https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html
-
-**Mayor, Chancellor to Unveil Blueprint for NYC Schools**\
-`The administration says it will expand access to a wide range of more rigorous coursework and return full-length books to classrooms.`\
-https://www.nytimes.com/2026/12/16/nyregion/nyc-school-blueprint-mamdani.html
-
-**Trump Ends G20 Summit With Dinner With Xi**\
-`President Trump capped the Group of 20 summit with a private dinner with China’s leader, Xi Jinping, on Tuesday.`\
-https://www.nytimes.com/video/us/100000011348222/trump-xi-g20-summit.html
-
-**Subcontractor in Brooklyn Building Collapse Was Fined in Earlier Death**\
-`A construction worker in Brooklyn died when rubble rained down. Then, nearly nine months later, it happened again elsewhere, killing eight people.`\
-https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contractor.html
 
