@@ -1,3 +1,11 @@
+**Crime and Mass Incarceration Are Shifting for Surprising Reasons**\
+`There’s a big shift happening, and it goes beyond crime and punishment.`\
+https://www.nytimes.com/2026/12/16/opinion/crime-incarceration-youth.html
+
+**Video May Bolster Agent’s Self-Defense Claim in Shooting of Olivia Kim Quinn**\
+`Dashcam video showing a woman driving erratically and screaming seemed to have quieted some voices demanding charges against the off-duty agent who killed her in San Francisco.`\
+https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html
+
 **ABC Extends ‘Jimmy Kimmel Live!’ for Another Year**\
 `The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.`\
 https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html
@@ -114,11 +122,11 @@ https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-m
 `If you’re feeling sick but getting a negative result, it’s possible you’re making one of these common testing mistakes.`\
 https://www.nytimes.com/2026/12/16/well/covid-tests.html
 
-**Hochul Moves to Weaken N.Y. State Ban on Surveillance Pricing**\
+**Hochul Moves to Weaken Ban on Surveillance Pricing in New York State**\
 `Gov. Kathy Hochul has proposed major changes and exemptions to a bill aimed at preventing companies from charging customers different prices based on their personal data.`\
 https://www.nytimes.com/2026/12/16/nyregion/hochul-ny-surveillance-pricing-ban.html
 
-**New York’s Attorney General Opens Investigation Into Nvidia**\
+**Letitia James, NY Attorney General, Opens Nvidia Investigation**\
 `The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.`\
 https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html
 
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-wit
 **At the G20 Summit**\
 `A look at the two-day assembly of world leaders.`\
 https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html
-
-**States Sue A.I. Companies Over ‘Ultrahazardous Activity’**\
-`A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.`\
-https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html
-
-**Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel**\
-`Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.`\
-https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html
 
