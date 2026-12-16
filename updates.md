@@ -1,3 +1,7 @@
+**Meta Rolls Out New Teen Safety Features After Landmark Settlement**\
+`After the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.`\
+https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html
+
 **Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan**\
 `A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.`\
 https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html

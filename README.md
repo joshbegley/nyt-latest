@@ -1,5 +1,17 @@
+**6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand**\
+`Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.`\
+https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html
+
+**The Good List: 6 Things to Add Joy to Your Day**\
+`Bird census, niche museums and the best of the best-ofs.`\
+https://www.nytimes.com/2026/12/16/briefing/16-the-good-list-dreams-book-subscription.html
+
+**The Resurgence of Hamas**\
+`Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.`\
+https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html
+
 **Meta Rolls Out New Teen Safety Features After Landmark Settlement**\
-`After the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.`\
+`Under the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.`\
 https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html
 
 **Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan**\
@@ -177,16 +189,4 @@ https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.
 **Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’**\
 `With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.`\
 https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html
-
-**Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists**\
-`Tommy Robinson, an anti-immigrant agitator whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.`\
-https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html
-
-**Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’**\
-`Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.`\
-https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html
-
-**Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial**\
-`Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.`\
-https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html
 
