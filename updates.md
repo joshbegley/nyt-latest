@@ -1,3 +1,11 @@
+**Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns**\
+`The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.`\
+https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html
+
+**State Prosecutions of Federal Agents Face Legal and Practical Hurdles**\
+`Shootings by federal agents during the immigration crackdown have prompted outrage, but no agent has been charged by the Justice Department with unlawful use of force.`\
+https://www.nytimes.com/2026/12/15/us/federal-agents-ice-prosecutions.html
+
 **Justice Dept. Opposes Ethics Inquiry in East Potomac Golf Course Case**\
 `In a filing on Tuesday, lawyers representing the Trump administration insisted they had not willfully misled a federal judge about plans to transform the park.`\
 https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html
