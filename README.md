@@ -194,7 +194,3 @@ https://www.nytimes.com/2026/12/16/learning/word-of-the-day-beguiled.html
 `The biggest battles, the most egregious crossovers and the other defining turning points in pop culture’s most sprawling and successful universe.`\
 https://www.nytimes.com/2026/12/16/arts/marvel-mcu-moments-doomsday.html
 
-**In South Africa, High-Design Cabins Put the ‘Wild’ in Wilderness**\
-`Caves, tree houses and eco-pods with luxurious amenities and outrageous designs provide a new way to experience the country’s vast natural beauty.`\
-https://www.nytimes.com/2026/12/16/travel/south-africa-cabins-treehouses.html
-

@@ -1,8 +1,12 @@
+**New York’s Attorney General Opens Investigation Into Nvidia**\
+`The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.`\
+https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html
+
 **How Nancy Pelosi Changed Power Dressing**\
 `As the congresswoman prepares to retire, a look at how her style reflected her substance.`\
 https://www.nytimes.com/2026/12/16/style/nancy-pelosi-power-dressing-legacy.html
 
-**Supreme Court Will Hear Appeal of $83 Million E. Jean Carroll Payment**\
+**Supreme Court to Hear Appeal of $83 Million E. Jean Carroll Verdict Against Trump**\
 `In 2024, a federal jury in Manhattan awarded the magazine writer E. Jean Carroll $83.3 million after finding that President Trump defamed her.`\
 https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/arts/marvel-mcu-moments-doomsday.html
 **In South Africa, High-Design Cabins Put the ‘Wild’ in Wilderness**\
 `Caves, tree houses and eco-pods with luxurious amenities and outrageous designs provide a new way to experience the country’s vast natural beauty.`\
 https://www.nytimes.com/2026/12/16/travel/south-africa-cabins-treehouses.html
-
-**Todrick Hall Made a Musical About Love and Slavery. Now He Has to Defend It.**\
-`“Midnight” has been called reckless, but Todrick Hall stands by his vision. “I’m no historian,” he said. “I’m just a person with a vivid imagination.”`\
-https://www.nytimes.com/2026/12/16/theater/todrick-hall-midnight.html
 
