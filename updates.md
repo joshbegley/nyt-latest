@@ -1,3 +1,7 @@
+**MacKenzie Scott Gives Record $1 Billion to Feeding America**\
+`The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.`\
+https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html
+
 **5 Takeaways on the Charges in Alex Pretti’s Death**\
 `Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the fatal January shooting of Mr. Pretti, a nurse and U.S. citizen.`\
 https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html
