@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/12/16/arts/television/late-night-trump-mar-a-lago-s
 `Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html
 
-**She Married in France. Will Japan Recognize Her Wife?**\
+**One Couple’s Fight for Same-Sex Marriage Recognition in Japan**\
 `A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.`\
 https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html
 
