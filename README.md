@@ -8,7 +8,7 @@ https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html
 
 **Senate Bids Farewell to Mitch McConnell After Historic Tenure**\
 `The longest-serving leader drove a reshaping of the Supreme Court and used arcane rules to partisan advantage, crafting a disputed legacy in an institution he revered.`\
-https://www.nytimes.com/2026/12/16/us/politics/senate-bids-farewell-to-mitch-mcconnell.html
+https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html
 
 **Witnessing a Russia-Ukraine Prisoner Swap**\
 `Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.`\
@@ -38,7 +38,7 @@ https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-a
 `Also, Google agrees to allow students to search online without A.I. Here’s the latest at the end of Wednesday.`\
 https://www.nytimes.com/2026/12/16/briefing/supreme-court-trump-carroll-ai-hackers.html
 
-**They’re No Longer Bowing Before Trump at Home or Abroad**\
+**World Leaders Push Back on Trump Policies at G20 Summit**\
 `There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.`\
 https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html
 
