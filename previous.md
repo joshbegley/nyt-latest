@@ -1,3 +1,23 @@
+**Subcontractor in Brooklyn Building Collapse Was Fined in Earlier Death**\
+`A construction worker in Brooklyn died when rubble rained down. Then, nearly nine months later, it happened again elsewhere, killing eight people.`\
+https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contractor.html
+
+**NYT Spelling Bee Answers for December 16, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html
+
+**What to Know About Luigi Mangione’s Federal Sentencing**\
+`Mr. Mangione faces life in prison for the death of Brian Thompson, a health care executive, when he is sentenced on Friday.`\
+https://www.nytimes.com/article/luigi-mangione-sentencing-murder-case.html
+
+**These Were the 8 People Killed in the NYC Subway This Year**\
+`The number of people killed on the subway this year has doubled compared to the previous year, setting off fear and anger among New Yorkers.`\
+https://www.nytimes.com/2026/12/16/nyregion/subway-8-men-killed.html
+
+**Autistic Teen Repeatedly Abused at Residential Home, Lawsuit Says**\
+`Kimberly and Ivory Greenfield claim their son was neglected and assaulted by employees at a private facility for people with special needs in Westchester.`\
+https://www.nytimes.com/2026/12/16/nyregion/ferncliff-manor-lawsuit-abuse-neglect.html
+
 **Stolen Nvidia Chips Worth $200 Million Are Recovered in California**\
 `The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.`\
 https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn
 **US Soldier Says He Used Public Information for Polymarket Bet on Maduro’s Capture**\
 `The army sergeant took the unusual step of testifying in his own defense and said he used public, not classified, information in betting on Nicolás Maduro’s ouster from Venezuela.`\
 https://www.nytimes.com/2026/12/15/nyregion/nicolas-maduro-polymarket-bet-soldier.html
-
-**Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas**\
-`In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.`\
-https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html
-
-**Broadway’s ‘Galileo’ Musical Will Close After Brief Run**\
-`The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10.`\
-https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html
-
-**‘The Odyssey,’ Taylor Swift Make the Oscar Shortlists**\
-`Christopher Nolan’s epic made the cut in seven categories, while the singer-songwriter’s “Toy Story 5” tune and “Michael” also got some love.`\
-https://www.nytimes.com/2026/12/15/movies/oscar-shortlist-odyssey-taylor-swift.html
-
-**Have High Costs Damped Your Holiday Plans?**\
-`A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are embracing.`\
-https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html
-
-**For Alex Pretti’s Parents, a Moment That Took Months to Arrive**\
-`Michael and Susan Pretti, who live in Colorado, had long sought from the authorities details of their son’s death.`\
-https://www.nytimes.com/2026/12/15/us/alex-pretti-family-minnesota.html
 

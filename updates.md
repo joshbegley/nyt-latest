@@ -1,3 +1,23 @@
+**Subcontractor in Brooklyn Building Collapse Was Fined in Earlier Death**\
+`A construction worker in Brooklyn died when rubble rained down. Then, nearly nine months later, it happened again elsewhere, killing eight people.`\
+https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contractor.html
+
+**NYT Spelling Bee Answers for December 16, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/16/crosswords/spelling-bee-forum.html
+
+**What to Know About Luigi Mangione’s Federal Sentencing**\
+`Mr. Mangione faces life in prison for the death of Brian Thompson, a health care executive, when he is sentenced on Friday.`\
+https://www.nytimes.com/article/luigi-mangione-sentencing-murder-case.html
+
+**These Were the 8 People Killed in the NYC Subway This Year**\
+`The number of people killed on the subway this year has doubled compared to the previous year, setting off fear and anger among New Yorkers.`\
+https://www.nytimes.com/2026/12/16/nyregion/subway-8-men-killed.html
+
+**Autistic Teen Repeatedly Abused at Residential Home, Lawsuit Says**\
+`Kimberly and Ivory Greenfield claim their son was neglected and assaulted by employees at a private facility for people with special needs in Westchester.`\
+https://www.nytimes.com/2026/12/16/nyregion/ferncliff-manor-lawsuit-abuse-neglect.html
+
 **One Couple’s Fight for Same-Sex Marriage Recognition in Japan**\
 `A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.`\
 https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html
