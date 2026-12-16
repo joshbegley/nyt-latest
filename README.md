@@ -1,3 +1,7 @@
+**Mike Johnson Never Promised You It Would Be Pretty**\
+`The outgoing House speaker, whose tenure has been marked by dysfunction, division, and ceding of congressional power, presided over chaos in his chamber right until the bitter end.`\
+https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html
+
 **Why the Agent Who Shot Alex Pretti Was Charged With Murder**\
 `On Tuesday, Minnesota state prosecutors charged a Border Patrol agent, Jesus Ochoa, with two counts of second-degree murder. The case comes amid Trump administration efforts to limit investigations into federal agents. Our reporter Devlin Barrett explains.`\
 https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/magazine/aipac-israel-elections-congress-infl
 **Our Favorite Desserts in America for 2026**\
 `We hope you saved room. …`\
 https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html
-
-**Some States Require Public Schools to Display the Ten Commandments in Every Classroom. What Is Your Reaction?**\
-`The Supreme Court declined to hear challenges to laws in Texas and Louisiana that mandate the Ten Commandments in schools.`\
-https://www.nytimes.com/2026/12/16/learning/some-states-require-public-schools-to-display-the-ten-commandments-in-every-classroom-what-is-your-reaction.html
 
