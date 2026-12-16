@@ -1,3 +1,7 @@
+**Is it a Mystery Virus, or Are You Taking Your Covid Test Wrong?**\
+`If you’re feeling sick but getting a negative result, it’s possible you’re making one of these common testing mistakes.`\
+https://www.nytimes.com/2026/12/16/well/covid-tests.html
+
 **Hochul Moves to Weaken N.Y. State Ban on Surveillance Pricing**\
 `Gov. Kathy Hochul has proposed major changes and exemptions to a bill aimed at preventing companies from charging customers different prices based on their personal data.`\
 https://www.nytimes.com/2026/12/16/nyregion/hochul-ny-surveillance-pricing-ban.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/dining/best-dishes-america-2026.html
 **The Best Dishes in New York in 2026**\
 `Our critics report back from a year of magical dining.`\
 https://www.nytimes.com/2026/12/16/dining/best-dishes-new-york-2026.html
-
-**Word of the Day: beguiled**\
-`This word has appeared in 23 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/16/learning/word-of-the-day-beguiled.html
 
