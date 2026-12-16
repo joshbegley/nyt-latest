@@ -1,3 +1,7 @@
+**N.Y.P.D. to Deploy 200 Additional Transit Officers to Subway**\
+`The announcement follows renewed fears about safety in the subway after several fatal attacks.`\
+https://www.nytimes.com/2026/12/16/nyregion/nypd-to-deploy-200-additional-transit-officers-to-subway.html
+
 **Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll**\
 `The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.`\
 https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
