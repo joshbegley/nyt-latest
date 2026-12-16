@@ -1,3 +1,7 @@
+**Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap**\
+`The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.`\
+https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html
+
 **Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel**\
 `Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html

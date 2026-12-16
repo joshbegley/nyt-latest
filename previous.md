@@ -1,3 +1,7 @@
+**Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap**\
+`The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.`\
+https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html
+
 **At the G20 Summit**\
 `A look at the two-day assembly of world leaders.`\
 https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/books/review/the-best-poetry-of-2026.html
 **How AIPAC Lost Washington**\
 `Inside the rise and fall of the pro-Israel lobby’s power in American politics.`\
 https://www.nytimes.com/2026/12/16/magazine/aipac-israel-democrats-congress.html
-
-**How Hackers Are Stealing Your Deepest Secrets**\
-`They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.`\
-https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html
 
