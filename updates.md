@@ -1,3 +1,15 @@
+**Justices Will Consider Appeal of Verdict Against Trump**\
+`Also, Google agrees to allow students to search online without A.I. Here’s the latest at the end of Wednesday.`\
+https://www.nytimes.com/2026/12/16/briefing/supreme-court-trump-carroll-ai-hackers.html
+
+**They’re No Longer Bowing Before Trump at Home or Abroad**\
+`There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.`\
+https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html
+
+**ABC Extends ‘Jimmy Kimmel Live!’ for Another Year**\
+`The host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.`\
+https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html
+
 **Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings**\
 `Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.`\
 https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html

@@ -1,3 +1,11 @@
+**Justices Will Consider Appeal of Verdict Against Trump**\
+`Also, Google agrees to allow students to search online without A.I. Here’s the latest at the end of Wednesday.`\
+https://www.nytimes.com/2026/12/16/briefing/supreme-court-trump-carroll-ai-hackers.html
+
+**They’re No Longer Bowing Before Trump at Home or Abroad**\
+`There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.`\
+https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html
+
 **Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings**\
 `Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.`\
 https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html
@@ -63,7 +71,7 @@ https://www.nytimes.com/2026/12/16/opinion/crime-incarceration-youth.html
 https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html
 
 **ABC Extends ‘Jimmy Kimmel Live!’ for Another Year**\
-`The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.`\
+`The host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.`\
 https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html
 
 **The Jarring AI Chatbot Safety PSA That Has Parents Talking**\
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/16/well/covid-tests.html
 **Hochul Moves to Weaken Ban on Surveillance Pricing in New York State**\
 `Gov. Kathy Hochul has proposed major changes and exemptions to a bill aimed at preventing companies from charging customers different prices based on their personal data.`\
 https://www.nytimes.com/2026/12/16/nyregion/hochul-ny-surveillance-pricing-ban.html
-
-**Letitia James, NY Attorney General, Opens Nvidia Investigation**\
-`The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.`\
-https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html
-
-**How Nancy Pelosi Changed Power Dressing**\
-`As the congresswoman prepares to retire, a look at how her style reflected her substance.`\
-https://www.nytimes.com/2026/12/16/style/nancy-pelosi-power-dressing-legacy.html
 
