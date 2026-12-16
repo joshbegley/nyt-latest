@@ -86,7 +86,7 @@ https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html
 `His assertion came after world leaders said in no uncertain terms at the event that ending the war was the Russian president’s decision to make.`\
 https://www.nytimes.com/2026/12/15/us/trump-zelensky-ukraine-war-russia-g20.html
 
-**F.B.I. Investigating Tasering of 70-Year-Old Woman in Oklahoma**\
+**F.B.I. Is Investigating Tasering of 70-Year-Old Woman in Oklahoma**\
 `Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.`\
 https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html
 

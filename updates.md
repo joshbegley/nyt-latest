@@ -1,3 +1,7 @@
+**F.B.I. Is Investigating Tasering of 70-Year-Old Woman in Oklahoma**\
+`Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.`\
+https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html
+
 **Trump Ends G20 Summit With Dinner With Xi**\
 `President Trump capped the Group of 20 summit with a private dinner with China’s leader, Xi Jinping, on Tuesday.`\
 https://www.nytimes.com/video/us/100000011348222/trump-xi-g20-summit.html
