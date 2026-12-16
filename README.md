@@ -1,3 +1,7 @@
+**Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’**\
+`With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.`\
+https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html
+
 **Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists**\
 `The anti-immigrant agitator, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.`\
 https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html
 **What Should Democrats Do Now? Look to the Pelosi Model.**\
 `Democrats need to relearn the patient art of legislating.`\
 https://www.nytimes.com/2026/12/16/opinion/democrats-congress-midterms-promise.html
-
-**Mitch McConnell Ruined the Senate He Adored**\
-`Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next election.`\
-https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html
 
