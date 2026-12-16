@@ -1,3 +1,7 @@
+**Tiny Love Stories: ‘Can It Be Pink?’**\
+`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
+https://www.nytimes.com/2026/12/16/style/tiny-modern-love-stories-can-it-be-pink.html
+
 **The Local: What’s next in Alex Pretti murder case**\
 `Also, FEMA freezes aid to Minnesota.`\
 https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/podcasts/the-headlines/minnesota-alex-pretti-
 **NYT Connections Answers for December 17, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
 https://www.nytimes.com/2026/12/16/crosswords/connections-companion-1285.html
-
-**NYT Strands Hints for December 17, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
-https://www.nytimes.com/2026/12/16/crosswords/strands-sidekick-1019.html
 
