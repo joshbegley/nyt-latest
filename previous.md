@@ -1,3 +1,11 @@
+**Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’**\
+`Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.`\
+https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html
+
+**Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial**\
+`Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.`\
+https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html
+
 **Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap**\
 `The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.`\
 https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html
 **Roseblud Wanted Actors for a Music Video. He Got a Real Marching Band.**\
 `The artist Roseblud put out a call for extras to be in a fake marching band. He ended up leading a real, volunteer music ensemble across the Brooklyn Bridge.`\
 https://www.nytimes.com/2026/12/16/nyregion/marching-band-roseblud-brooklyn-bridge.html
-
-**The Best Poetry of 2026**\
-`Here are the year’s most notable collections of verse as chosen by our poetry columnist.`\
-https://www.nytimes.com/2026/12/16/books/review/the-best-poetry-of-2026.html
-
-**How AIPAC Lost Washington**\
-`Inside the rise and fall of the pro-Israel lobby’s power in American politics.`\
-https://www.nytimes.com/2026/12/16/magazine/aipac-israel-democrats-congress.html
 
