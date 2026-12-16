@@ -1,3 +1,7 @@
+**N.Y.P.D. to Deploy 200 Additional Transit Officers to Subway**\
+`The announcement follows renewed fears about safety in the subway after several fatal attacks.`\
+https://www.nytimes.com/2026/12/16/nyregion/nypd-to-deploy-200-additional-transit-officers-to-subway.html
+
 **Vibeschooling**\
 `Some students are reverse commuting for finals.`\
 https://www.nytimes.com/2026/12/16/briefing/vibeschooling.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-ro
 **Howard Lutnick, Why Did You Fail America?**\
 `The Lutnick hearing should be merely the next step in the federal investigation of Nvidia.`\
 https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html
-
-**A Seaweed Garden Near a Superfund Site**\
-`Seaweed City, a nonprofit, plants kelp in unlikely places, including Bushwick Inlet Park in Brooklyn.`\
-https://www.nytimes.com/2026/12/16/nyregion/seaweed-city-kelp-brooklyn.html
 

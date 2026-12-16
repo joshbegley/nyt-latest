@@ -1,3 +1,7 @@
+**Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll**\
+`The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.`\
+https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
+
 **Vibeschooling**\
 `Some students are reverse commuting for finals.`\
 https://www.nytimes.com/2026/12/16/briefing/vibeschooling.html

@@ -26,8 +26,8 @@ https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai
 `As the congresswoman prepares to retire, a look at how her style reflected her substance.`\
 https://www.nytimes.com/2026/12/16/style/nancy-pelosi-power-dressing-legacy.html
 
-**Supreme Court to Hear Appeal of $83 Million E. Jean Carroll Verdict Against Trump**\
-`In 2024, a federal jury in Manhattan awarded the magazine writer E. Jean Carroll $83.3 million after finding that President Trump defamed her.`\
+**Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll**\
+`The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.`\
 https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
 
 **China Fends Off Another Push to Curb Its Cheap Exports**\
