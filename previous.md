@@ -1,3 +1,7 @@
+**Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings**\
+`Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.`\
+https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html
+
 **Donald Kaufman Has Died. He Created Paint Colors You Couldn’t Pin Down.**\
 `While painting houses to survive as an artist, he was irked by the quality of commercial paint, so he mixed his own and fell into a new career. He was 90.`\
 https://www.nytimes.com/2026/12/16/arts/design/donald-kaufman-dead.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai
 **How Nancy Pelosi Changed Power Dressing**\
 `As the congresswoman prepares to retire, a look at how her style reflected her substance.`\
 https://www.nytimes.com/2026/12/16/style/nancy-pelosi-power-dressing-legacy.html
-
-**Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll**\
-`The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.`\
-https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
 
