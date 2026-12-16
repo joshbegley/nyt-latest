@@ -1,3 +1,7 @@
+**Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns**\
+`The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.`\
+https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html
+
 **2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash**\
 `The Transportation Department said the two left before the end of their shifts on the night that a plane and a fire truck collided.`\
 https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html
