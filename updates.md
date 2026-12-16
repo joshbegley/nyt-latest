@@ -1,3 +1,7 @@
+**Resy Service Is Crippled as Company Fights ‘Suspicious Activity’**\
+`Restaurants and diners with reservations were scrambling to deal with the unexpected outage on Wednesday.`\
+https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
+
 **Justices Will Consider Appeal of Verdict Against Trump**\
 `Also, Google agrees to allow students to search online without A.I. Here’s the latest at the end of Wednesday.`\
 https://www.nytimes.com/2026/12/16/briefing/supreme-court-trump-carroll-ai-hackers.html
