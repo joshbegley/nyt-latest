@@ -1,3 +1,11 @@
+**Vibeschooling**\
+`Some students are reverse commuting for finals.`\
+https://www.nytimes.com/2026/12/16/briefing/vibeschooling.html
+
+**New York City Wants to Crack Down on Amazon. This Could Be Seismic.**\
+`New York wants the online giant to take responsibility for delivery workers employed by its subcontractors.`\
+https://www.nytimes.com/2026/12/16/opinion/amazon-delivery-new-york-city.html
+
 **Supreme Court Will Review Bans on High-Capacity Gun Magazines**\
 `The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.`\
 https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html

@@ -1,3 +1,11 @@
+**Vibeschooling**\
+`Some students are reverse commuting for finals.`\
+https://www.nytimes.com/2026/12/16/briefing/vibeschooling.html
+
+**New York City Wants to Crack Down on Amazon. This Could Be Seismic.**\
+`New York wants the online giant to take responsibility for delivery workers employed by its subcontractors.`\
+https://www.nytimes.com/2026/12/16/opinion/amazon-delivery-new-york-city.html
+
 **Supreme Court Will Review Bans on High-Capacity Gun Magazines**\
 `The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.`\
 https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html
 **A Seaweed Garden Near a Superfund Site**\
 `Seaweed City, a nonprofit, plants kelp in unlikely places, including Bushwick Inlet Park in Brooklyn.`\
 https://www.nytimes.com/2026/12/16/nyregion/seaweed-city-kelp-brooklyn.html
-
-**Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away**\
-`Susie Buffett was married to the “Oracle of Omaha” for 52 years, through affairs and homes in different cities. Her influence is seen in the way the bulk of his $160 billion fortune will be given away.`\
-https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html
-
-**These Are Our Best Dishes in America for 2026**\
-`From small-town Maine to the shores of the Pacific Northwest, the dishes that delighted us this year.`\
-https://www.nytimes.com/2026/12/16/dining/best-dishes-america-2026.html
 
