@@ -1,3 +1,11 @@
+**China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality**\
+`Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.`\
+https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html
+
+**Mayor, Chancellor to Unveil Blueprint for NYC Schools**\
+`The administration says it will expand access to a wide range of more rigorous coursework and return full-length books to classrooms.`\
+https://www.nytimes.com/2026/12/16/nyregion/nyc-school-blueprint-mamdani.html
+
 **F.B.I. Is Investigating Tasering of 70-Year-Old Woman in Oklahoma**\
 `Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.`\
 https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html
