@@ -1,3 +1,11 @@
+**Hiker Survives a Frigid Night Lost on Colorado’s Tallest Mountain**\
+`When he awoke the next morning, surprised to be alive, Aidan Albidrez made his way to a home, broke in and called for help.`\
+https://www.nytimes.com/2026/12/15/us/colorado-lost-hiker-survives-mount-elbert.html
+
+**Alex Pretti’s Fatal Encounter With Immigration Agents: A Second-by-Second Account**\
+`The criminal complaint against Jesus Ochoa, one of the agents who shot Alex Pretti in January, details the cascade of events that unfolded over a short period of time.`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-jesus-ochoa-shooting-timeline.html
+
 **5 Takeaways From the G20 Summit**\
 `President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”`\
 https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice
 **Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth**\
 `The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.`\
 https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html
-
-**Blood Test Risks Fruitless Hunts for Cancer, Experts Warn**\
-`A newly approved cancer-detection test could lead to confusion and huge demand for follow-up testing.`\
-https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html
-
-**Best Music of 2026**\
-`Hear tracks from Tinashe, Star Moles and more that made our critics’ year-end lists.`\
-https://www.nytimes.com/2026/12/15/arts/music/amplifier-newsletter-best-music-of-the-year.html
 
