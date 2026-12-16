@@ -1,3 +1,7 @@
+**2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash**\
+`The Transportation Department said the two left before the end of their shifts on the night that a plane and a fire truck collided.`\
+https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html
+
 **Minnesotans React to Murder Charges in Alex Pretti Shooting**\
 `Minneapolis residents expressed relief and raised questions about accountability after a federal agent was charged in the fatal shooting of Alex Pretti.`\
 https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html
