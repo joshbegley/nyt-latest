@@ -1,3 +1,7 @@
+**Witnessing a Russia-Ukraine Prisoner Swap**\
+`Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.`\
+https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html
+
 **Trump Media Explores Spinning Off Truth Social, Again**\
 `Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.`\
 https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-tr
 **NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing**\
 `The announcement follows renewed fears about safety in the subway after several fatal attacks.`\
 https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html
-
-**Vibeschooling**\
-`Some students are reverse commuting for finals.`\
-https://www.nytimes.com/2026/12/16/briefing/vibeschooling.html
 

@@ -1,3 +1,7 @@
+**Trump Media Explores Spinning Off Truth Social, Again**\
+`Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.`\
+https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html
+
 **Resy Service Is Crippled as Company Fights ‘Suspicious Activity’**\
 `Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
