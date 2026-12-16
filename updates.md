@@ -1,3 +1,11 @@
+**Justice Department Sues Houston Over Limits on ICE Cooperation**\
+`The suit suggested that the Trump administration would try to prevent changes to immigration enforcement as Democrats take power in Texas.`\
+https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restrictions.html
+
+**Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists**\
+`Tommy Robinson, an anti-immigrant agitator whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.`\
+https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html
+
 **Charges in Pretti Killing Signal Democrats’ New Fight on Immigration**\
 `Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.`\
 https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html
