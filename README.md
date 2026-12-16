@@ -1,3 +1,7 @@
+**Prosecutors Refile Child Sexual Abuse Charges Against Timothy Busfield**\
+`A judge in New Mexico had dismissed the charges against the actor and director after finding flaws in how the case had been presented to a grand jury.`\
+https://www.nytimes.com/2026/12/15/arts/television/timothy-busfield-child-sexual-abuse-charges.html
+
 **2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash**\
 `The Transportation Department said the two left before the end of their shifts on the night that a plane and a fire truck collided.`\
 https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exch
 **Ken Paff Has Died. A Lifelong Labor Organizer, He Sought to Reform the Teamsters.**\
 `College educated with a degree in physics, Mr. Paff joined the blue-collar work force and organized others to oust old-guard union leaders. He died at 80.`\
 https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html
-
-**Karen Read, Acquitted in Boyfriend’s Death, Settles Suits Against Police**\
-`Ms. Read argued at her criminal trial that investigators had conspired to frame her for murder in the death of John O’Keefe.`\
-https://www.nytimes.com/2026/12/15/us/karen-read-police-lawsuit-settlement.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
