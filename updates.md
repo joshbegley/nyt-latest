@@ -1,3 +1,19 @@
+**Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says**\
+`The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.`\
+https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html
+
+**Elaine Heffner, Who Helped Save ‘The Open Mind’ TV Show, Has Died**\
+`When she was in her 80s, Dr. Heffner found a new career as the executive producer of “The Open Mind,” a long-running interview show. She died at 98.`\
+https://www.nytimes.com/2026/12/16/nyregion/elaine-heffner-dead.html
+
+**Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished**\
+`The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.`\
+https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html
+
+**Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.**\
+`Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.`\
+https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html
+
 **Federal Prosecutors Narrow Mark Walter Investigation**\
 `Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.`\
 https://www.nytimes.com/2026/12/16/business/federal-prosecutors-narrow-mark-walter-investigation.html

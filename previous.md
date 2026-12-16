@@ -1,3 +1,19 @@
+**Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says**\
+`The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.`\
+https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html
+
+**Elaine Heffner, Who Helped Save ‘The Open Mind’ TV Show, Has Died**\
+`When she was in her 80s, Dr. Heffner found a new career as the executive producer of “The Open Mind,” a long-running interview show. She died at 98.`\
+https://www.nytimes.com/2026/12/16/nyregion/elaine-heffner-dead.html
+
+**Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished**\
+`The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.`\
+https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html
+
+**Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.**\
+`Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.`\
+https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html
+
 **Federal Prosecutors Narrow Mark Walter Investigation**\
 `Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.`\
 https://www.nytimes.com/2026/12/16/business/federal-prosecutors-narrow-mark-walter-investigation.html
@@ -177,20 +193,4 @@ https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html
 **Why Are Nvidia’s Chips So Important to the A.I. Race?**\
 `In a sense, the turmoil around the company all stems from one curious fact: Its chips, designed for gaming, turned out to be crucial for training artificial intelligence.`\
 https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html
-
-**Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death**\
-`The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.`\
-https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html
-
-**‘Wild Rose’ Review: A Flat-Footed Jukebox Musical With Sturdy Bones**\
-`The stage version of this “you can’t take the country out of the girl” story makes conceptual sense but lacks the verve and grit of the film.`\
-https://www.nytimes.com/2026/12/16/theater/wild-rose-review-madeline-brewer.html
-
-**How Nvidia’s Chips Transformed A.I. Technology**\
-`Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.`\
-https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html
-
-**Book Review: ‘Why We Can’t Have Nice Things,’ by Nicholas Bagley**\
-`A new book argues that rules and regulations intended to protect Americans from harm have made needed development — from housing to wind farms — impossible.`\
-https://www.nytimes.com/2026/12/16/books/review/why-we-cant-have-nice-things-nicholas-bagley.html
 
