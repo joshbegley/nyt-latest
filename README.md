@@ -1,3 +1,11 @@
+**ABC Extends ‘Jimmy Kimmel Live!’ for Another Year**\
+`The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.`\
+https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html
+
+**The Jarring AI Chatbot Safety PSA That Has Parents Talking**\
+`A series of videos that dramatize chatbot conversations with children, putting A.I.’s words in parents’ mouths, recalls attention-grabbing P.S.A.s of the past.`\
+https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html
+
 **The Unlikely Coalition and Wild Deals That Beat Netanyahu**\
 `The pollster and political analyst Dahlia Scheindlin explains what happened in the Israeli election and what to expect from the new government.`\
 https://www.nytimes.com/video/opinion/100000011344536/the-unlikely-coalition-and-wild-deals-that-beat-netanyahu.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html
 **Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel**\
 `Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html
-
-**A New, Fragile Coalition Takes Power in Israel**\
-`Some Israelis and Palestinians are cautiously hopeful as Israel’s new prime minister, Gadi Eisenkot, promises a reset after Benjamin Netanyahu’s ouster.`\
-https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html
-
-**Did a Free-Speech Furor Make a Film Festival Stronger? Its Director Thinks So.**\
-`After the last edition of the Berlin Film Festival, it looked like its leader would be fired. She held on — but can she still attract big-name talent?`\
-https://www.nytimes.com/2026/12/16/movies/berlin-film-festival-tricia-tuttle.html
 
