@@ -1,3 +1,7 @@
+**‘You’d Be Silly Not to Use A.I.’: Fortnite’s Creators Push Back**\
+`After criticism from players, Epic Games is forcefully defending its use of artificial intelligence in game design, animation and art.`\
+https://www.nytimes.com/2026/12/16/arts/epic-games-artificial-intelligence.html
+
 **Tiny Love Stories: ‘Can It Be Pink?’**\
 `Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
 https://www.nytimes.com/2026/12/16/style/tiny-modern-love-stories-can-it-be-pink.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/movies/berlin-film-festival-tricia-tuttle.htm
 **Minnesota Charges Agent in Alex Pretti Killing, and an Emotional Return in Ukraine**\
 `Plus, America has a new mammal.`\
 https://www.nytimes.com/2026/12/16/podcasts/the-headlines/minnesota-alex-pretti-killing-charges-ukraine-russia-prisoner-exchange-shrew-species.html
-
-**NYT Connections Answers for December 17, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
-https://www.nytimes.com/2026/12/16/crosswords/connections-companion-1285.html
 
