@@ -1,3 +1,7 @@
+**Resy Service Is Crippled as Company Fights ‘Suspicious Activity’**\
+`Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.`\
+https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
+
 **House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests**\
 `An ethics subcommittee charged Representative Henry Cuellar, Democrat of Texas, with House rules violations. President Trump had pardoned him of bribery charges in the matter.`\
 https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html

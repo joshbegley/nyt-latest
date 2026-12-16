@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/16/nyregion/queens-hospital-funds-withhold-.html
 https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html
 
 **Resy Service Is Crippled as Company Fights ‘Suspicious Activity’**\
-`Restaurants and diners with reservations were scrambling to deal with the unexpected outage on Wednesday.`\
+`Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
 
 **Justices Will Consider Appeal of Verdict Against Trump**\

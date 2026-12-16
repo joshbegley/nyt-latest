@@ -1,3 +1,7 @@
+**Trump Media Explores Spinning Off Truth Social, Again**\
+`Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.`\
+https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html
+
 **House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests**\
 `An ethics subcommittee charged Representative Henry Cuellar, Democrat of Texas, with House rules violations. President Trump had pardoned him of bribery charges in the matter.`\
 https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang
 **Vibeschooling**\
 `Some students are reverse commuting for finals.`\
 https://www.nytimes.com/2026/12/16/briefing/vibeschooling.html
-
-**New York City Wants to Crack Down on Amazon. This Could Be Seismic.**\
-`New York wants the online giant to take responsibility for delivery workers employed by its subcontractors.`\
-https://www.nytimes.com/2026/12/16/opinion/amazon-delivery-new-york-city.html
 
