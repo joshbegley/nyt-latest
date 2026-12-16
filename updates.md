@@ -1,3 +1,7 @@
+**‘You’d Be Silly Not to Use A.I.’: Fortnite’s Creators Push Back**\
+`After criticism from players, Epic Games is forcefully defending its use of artificial intelligence in game design, animation and art.`\
+https://www.nytimes.com/2026/12/16/arts/epic-games-artificial-intelligence.html
+
 **Tiny Love Stories: ‘Can It Be Pink?’**\
 `Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
 https://www.nytimes.com/2026/12/16/style/tiny-modern-love-stories-can-it-be-pink.html
