@@ -1,3 +1,15 @@
+**Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis**\
+`Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.`\
+https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html
+
+**She Married in France. Will Japan Recognize Her Wife?**\
+`A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.`\
+https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html
+
+**From the Front Page: Truman Declares a National Emergency on Dec. 16, 1950**\
+`The president called for stronger military and civilian defenses against what he called “Communist imperialism” after China’s intervention in the Korean War forced U.S.-led troops into retreat.`\
+https://www.nytimes.com/2026/12/16/learning/from-the-front-page-truman-declares-a-national-emergency-on-dec-16-1950.html
+
 **Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later**\
 `A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.`\
 https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html
