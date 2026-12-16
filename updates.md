@@ -1,3 +1,7 @@
+**Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo**\
+`The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.`\
+https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html
+
 **N.Y.P.D. to Deploy 200 Additional Transit Officers to Subway**\
 `The announcement follows renewed fears about safety in the subway after several fatal attacks.`\
 https://www.nytimes.com/2026/12/16/nyregion/nypd-to-deploy-200-additional-transit-officers-to-subway.html
