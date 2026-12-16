@@ -1,3 +1,11 @@
+**Elected Officials Call on State to Stop Funding Troubled Queens Hospital**\
+`St. John’s Episcopal Hospital has twice received “immediate jeopardy” citations from regulators this year, indicating patients had been put at risk.`\
+https://www.nytimes.com/2026/12/16/nyregion/queens-hospital-funds-withhold-.html
+
+**A New Test Screens for Cancer in the Blood, but Will It Save Lives?**\
+`The F.D.A. approved a cancer test that is popular among longevity enthusiasts, but that doesn’t mean that it saves lives.`\
+https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html
+
 **Resy Service Is Crippled as Company Fights ‘Suspicious Activity’**\
 `Restaurants and diners with reservations were scrambling to deal with the unexpected outage on Wednesday.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/16/opinion/amazon-delivery-new-york-city.html
 **Supreme Court Will Review Bans on High-Capacity Gun Magazines**\
 `The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.`\
 https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html
-
-**Is it a Mystery Virus, or Are You Taking Your Covid Test Wrong?**\
-`If you’re feeling sick but getting a negative result, it’s possible you’re making one of these common testing mistakes.`\
-https://www.nytimes.com/2026/12/16/well/covid-tests.html
-
-**Hochul Moves to Weaken Ban on Surveillance Pricing in New York State**\
-`Gov. Kathy Hochul has proposed major changes and exemptions to a bill aimed at preventing companies from charging customers different prices based on their personal data.`\
-https://www.nytimes.com/2026/12/16/nyregion/hochul-ny-surveillance-pricing-ban.html
 
