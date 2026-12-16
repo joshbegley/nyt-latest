@@ -1,3 +1,7 @@
+**Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan**\
+`A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.`\
+https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html
+
 **Crime and Mass Incarceration Are Shifting for Surprising Reasons**\
 `There’s a big shift happening, and it goes beyond crime and punishment.`\
 https://www.nytimes.com/2026/12/16/opinion/crime-incarceration-youth.html
@@ -42,7 +46,7 @@ https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-te
 `The suit suggested that the Trump administration would try to prevent changes to immigration enforcement as Democrats take power in Texas.`\
 https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restrictions.html
 
-**Charges in Pretti Killing Signal Democrats’ New Fight on Immigration**\
+**Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration**\
 `Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.`\
 https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachme
 **Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap**\
 `The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.`\
 https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html
-
-**At the G20 Summit**\
-`A look at the two-day assembly of world leaders.`\
-https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html
 
