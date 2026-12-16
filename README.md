@@ -1,3 +1,11 @@
+**Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns**\
+`The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.`\
+https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html
+
+**State Prosecutions of Federal Agents Face Legal and Practical Hurdles**\
+`Shootings by federal agents during the immigration crackdown have prompted outrage, but no agent has been charged by the Justice Department with unlawful use of force.`\
+https://www.nytimes.com/2026/12/15/us/federal-agents-ice-prosecutions.html
+
 **Justice Dept. Opposes Ethics Inquiry in East Potomac Golf Course Case**\
 `In a filing on Tuesday, lawyers representing the Trump administration insisted they had not willfully misled a federal judge about plans to transform the park.`\
 https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/15/us/karen-read-police-lawsuit-settlement.html
 **Pennsylvania Will Join the National Voucher Program Dividing Democrats**\
 `Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.`\
 https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html
-
-**Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal**\
-`The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.`\
-https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html
-
-**Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight**\
-`As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.`\
-https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\

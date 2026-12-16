@@ -1,6 +1,22 @@
+**Justice Dept. Opposes Ethics Inquiry in East Potomac Golf Course Case**\
+`In a filing on Tuesday, lawyers representing the Trump administration insisted they had not willfully misled a federal judge about plans to transform the park.`\
+https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html
+
+**ICE Deportation Flight Carrying Iranians Heads to Oman**\
+`A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.`\
+https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html
+
+**Infant Dies After Raccoon Attack at Unregistered Day Care Center in Florida**\
+`The child, a 4-month-old girl, had just been fed and was left alone in a bedroom when she was attacked by the raccoon, who was kept as a pet.`\
+https://www.nytimes.com/2026/12/15/us/baby-dead-raccoon-attack-florida.html
+
+**‘What Took So Long?’: Minnesotans React to Charges in Pretti Shooting**\
+`Minneapolis residents expressed relief and raised questions about accountability after a federal agent was charged in the fatal shooting of Alex Pretti.`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html
+
 **What Comes Next in the Case Against Jesus Ochoa?**\
 `Two other cases filed by Hennepin County prosecutors against federal agents offer potential clues.`\
-https://www.nytimes.com/2026/12/15/us/what-comes-next-in-the-case-against-jesus-ochoa.html
+https://www.nytimes.com/2026/12/15/us/jesus-ochoa-pretti-shooting-case.html
 
 **Left-Wing Democrats Who Opposed Jeffries Say They Will Now Back Him**\
 `Seven ultraprogressive incoming lawmakers said they had changed their minds about Representative Hakeem Jeffries, despite having won no concessions from him since his nomination to be speaker.`\
@@ -177,22 +193,6 @@ https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-sc
 **Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight**\
 `As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.`\
 https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html
-
-**An Italian Artisan Creates Elaborate Displays in Glass**\
-`Complex centerpieces and unusual chandeliers are just a few of Simone Crestani’s creations.`\
-https://www.nytimes.com/2026/12/15/fashion/craftsmanship-glass-simone-crestani-italy.html
-
-**Anne Carson Accepted Her Nobel Prize in Cowboy Boots and Tails**\
-`A look that nodded at tradition and added a spritz of surprise.`\
-https://www.nytimes.com/2026/12/15/style/anne-carson-nobel-prize-most-stylish.html
-
-**Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM**\
-`General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.`\
-https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html
-
-**Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump**\
-`Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.`\
-https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\

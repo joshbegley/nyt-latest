@@ -1,3 +1,23 @@
+**Justice Dept. Opposes Ethics Inquiry in East Potomac Golf Course Case**\
+`In a filing on Tuesday, lawyers representing the Trump administration insisted they had not willfully misled a federal judge about plans to transform the park.`\
+https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html
+
+**ICE Deportation Flight Carrying Iranians Heads to Oman**\
+`A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.`\
+https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html
+
+**Infant Dies After Raccoon Attack at Unregistered Day Care Center in Florida**\
+`The child, a 4-month-old girl, had just been fed and was left alone in a bedroom when she was attacked by the raccoon, who was kept as a pet.`\
+https://www.nytimes.com/2026/12/15/us/baby-dead-raccoon-attack-florida.html
+
+**‘What Took So Long?’: Minnesotans React to Charges in Pretti Shooting**\
+`Minneapolis residents expressed relief and raised questions about accountability after a federal agent was charged in the fatal shooting of Alex Pretti.`\
+https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html
+
+**What Comes Next in the Case Against Jesus Ochoa?**\
+`Two other cases filed by Hennepin County prosecutors against federal agents offer potential clues.`\
+https://www.nytimes.com/2026/12/15/us/jesus-ochoa-pretti-shooting-case.html
+
 **What Comes Next in the Case Against Jesus Ochoa?**\
 `Two other cases filed by Hennepin County prosecutors against federal agents offer potential clues.`\
 https://www.nytimes.com/2026/12/15/us/what-comes-next-in-the-case-against-jesus-ochoa.html
