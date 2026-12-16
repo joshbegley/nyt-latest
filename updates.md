@@ -1,3 +1,15 @@
+**F.B.I. Investigating Tasering of 70-Year-Old Woman in Oklahoma**\
+`Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.`\
+https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html
+
+**Minnesota Announces Charges Against Federal Agent in Alex Pretti Shooting**\
+`Minnesota state prosecutors announced second-degree murder charges on Tuesday against Jesus Ochoa, one of the two federal agents accused of fatally shooting Alex Pretti in January.`\
+https://www.nytimes.com/video/us/politics/100000011347878/alex-pretti-minnesota-ice-charges.html
+
+**Dashcam Video Recorded Slain Driver Olivia Kim Quinn’s Rage**\
+`A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in Ms. Quinn’s death.`\
+https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html
+
 **House Revives College Sports Bill, but Its Fate Remains Uncertain**\
 `Backers of the measure are trying to win approval of sweeping regulation of college athletics before time expires on Congress. But the path in the Senate is murky.`\
 https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html
