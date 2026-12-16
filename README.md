@@ -1,3 +1,7 @@
+**Justice Department Sues Houston Over Limits on ICE Cooperation**\
+`The suit suggested that the Trump administration would try to prevent changes to immigration enforcement as Democrats take power in Texas.`\
+https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restrictions.html
+
 **Charges in Pretti Killing Signal Democrats’ New Fight on Immigration**\
 `Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.`\
 https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
 **On Trump’s G20 Stage, Europe Remained in the Wings**\
 `The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.`\
 https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
-
-**Amazingly, Trump Can Still Shock the Conscience**\
-`There is a bully in the bully pulpit.`\
-https://www.nytimes.com/2026/12/16/opinion/trump-declaration-equality-genetics.html
 
