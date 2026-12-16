@@ -1,3 +1,7 @@
+**House Revives College Sports Bill, but Its Fate Remains Uncertain**\
+`Backers of the measure are trying to win approval of sweeping regulation of college athletics before time expires on Congress. But the path in the Senate is murky.`\
+https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html
+
 **Trump Brings the G20 Into His World, on His Terms, and With His Brand**\
 `President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”`\
 https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.ht
 **The Supreme Court’s Silence on the Ten Commandments Cases**\
 `Readers respond to a decision about court cases involving religion in public schools. Also: What is America’s moral code?`\
 https://www.nytimes.com/2026/12/15/opinion/supreme-court-ten-commandments.html
-
-**Filming of ‘Beast Games’ at Colosseum in Rome Irks Italian Officials**\
-`The finale of the third season of MrBeast’s reality competition show was filmed at the ancient arena over two days this summer.`\
-https://www.nytimes.com/2026/12/15/arts/television/beast-games-colosseum-rome.html
 
 **G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner**\
 `President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.`\
