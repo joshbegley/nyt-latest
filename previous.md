@@ -1,3 +1,7 @@
+**5 Takeaways on the Charges in Alex Pretti’s Death**\
+`Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the fatal January shooting of Mr. Pretti, a nurse and U.S. citizen.`\
+https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html
+
 **Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms**\
 `Gov. Andy Beshear of Kentucky, a Democrat expected to run for president, gathered more than 100 potential supporters for a strategy session this week in his home state.`\
 https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/us/times-papers-archive-175.html
 **When Disaster Aid Suddenly Stops**\
 `The Trump administration has halted assistance to Minnesota, and more news.`\
 https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html
-
-**Two Agents Shot Alex Pretti. Why Has Only One Been Charged?**\
-`State officials have cited missing evidence and a lack of cooperation from the Justice Department as the central reason prosecutors have yet to charge the second agent.`\
-https://www.nytimes.com/2026/12/15/us/agents-raymundo-gutierrez-alex-pretti.html
 
