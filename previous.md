@@ -1,4 +1,8 @@
-**Supreme Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment**\
+**How Nancy Pelosi Changed Power Dressing**\
+`As the congresswoman prepares to retire, a look at how her style reflected her substance.`\
+https://www.nytimes.com/2026/12/16/style/nancy-pelosi-power-dressing-legacy.html
+
+**Supreme Court Will Hear Appeal of $83 Million E. Jean Carroll Payment**\
 `In 2024, a federal jury in Manhattan awarded the magazine writer E. Jean Carroll $83.3 million after finding that President Trump defamed her.`\
 https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/travel/south-africa-cabins-treehouses.html
 **Todrick Hall Made a Musical About Love and Slavery. Now He Has to Defend It.**\
 `“Midnight” has been called reckless, but Todrick Hall stands by his vision. “I’m no historian,” he said. “I’m just a person with a vivid imagination.”`\
 https://www.nytimes.com/2026/12/16/theater/todrick-hall-midnight.html
-
-**How to Protect Your Private Information From Hackers**\
-`You can’t prevent data breaches, but you can try to limit your exposure.`\
-https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html
 

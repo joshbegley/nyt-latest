@@ -1,3 +1,11 @@
+**How Nancy Pelosi Changed Power Dressing**\
+`As the congresswoman prepares to retire, a look at how her style reflected her substance.`\
+https://www.nytimes.com/2026/12/16/style/nancy-pelosi-power-dressing-legacy.html
+
+**Supreme Court Will Hear Appeal of $83 Million E. Jean Carroll Payment**\
+`In 2024, a federal jury in Manhattan awarded the magazine writer E. Jean Carroll $83.3 million after finding that President Trump defamed her.`\
+https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
+
 **Supreme Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment**\
 `In 2024, a federal jury in Manhattan awarded the magazine writer E. Jean Carroll $83.3 million after finding that President Trump defamed her.`\
 https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html
