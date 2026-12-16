@@ -1,10 +1,14 @@
+**Why You Shouldn’t Judge a Tantrum**\
+`Kate Maupin used to judge parents when their children misbehaved in public. When she became the mother of a neurodivergent son, her perspective shifted.`\
+https://www.nytimes.com/video/podcasts/100000011346403/why-you-shouldnt-judge-a-tantrum.html
+
 **Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo**\
 `The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.`\
 https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html
 
-**N.Y.P.D. to Deploy 200 Additional Transit Officers to Subway**\
+**NYPD to Deploy 200 Additional Officers to Subway, Addressing Fears After Jacky Liang’s Killing**\
 `The announcement follows renewed fears about safety in the subway after several fatal attacks.`\
-https://www.nytimes.com/2026/12/16/nyregion/nypd-to-deploy-200-additional-transit-officers-to-subway.html
+https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html
 
 **Vibeschooling**\
 `Some students are reverse commuting for finals.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.
 **I’m Not the Mom I Thought I’d Be**\
 `Kate Maupin tried everything to help her son thrive. Then she let him pretend to be a cat.`\
 https://www.nytimes.com/2026/12/16/podcasts/mom-son-needs.html
-
-**Christmas Camels Send PETA and Radio City A-Quarreling**\
-`After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.`\
-https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-rockettes-christmas.html
 
