@@ -1,3 +1,7 @@
+**Trump Ends G20 Summit With Dinner With Xi**\
+`President Trump capped the Group of 20 summit with a private dinner with China’s leader, Xi Jinping, on Tuesday.`\
+https://www.nytimes.com/video/us/100000011348222/trump-xi-g20-summit.html
+
 **Subcontractor in Brooklyn Building Collapse Was Fined in Earlier Death**\
 `A construction worker in Brooklyn died when rubble rained down. Then, nearly nine months later, it happened again elsewhere, killing eight people.`\
 https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contractor.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html
 **Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage**\
 `The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.`\
 https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html
-
-**US Soldier Says He Used Public Information for Polymarket Bet on Maduro’s Capture**\
-`The army sergeant took the unusual step of testifying in his own defense and said he used public, not classified, information in betting on Nicolás Maduro’s ouster from Venezuela.`\
-https://www.nytimes.com/2026/12/15/nyregion/nicolas-maduro-polymarket-bet-soldier.html
 

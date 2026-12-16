@@ -1,3 +1,7 @@
+**Trump Ends G20 Summit With Dinner With Xi**\
+`President Trump capped the Group of 20 summit with a private dinner with China’s leader, Xi Jinping, on Tuesday.`\
+https://www.nytimes.com/video/us/100000011348222/trump-xi-g20-summit.html
+
 **Subcontractor in Brooklyn Building Collapse Was Fined in Earlier Death**\
 `A construction worker in Brooklyn died when rubble rained down. Then, nearly nine months later, it happened again elsewhere, killing eight people.`\
 https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contractor.html
