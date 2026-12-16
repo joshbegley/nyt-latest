@@ -1,3 +1,7 @@
+**Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer**\
+`Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop.`\
+https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html
+
 **Mike Johnson’s Tumultuous Run as House Speaker Concludes**\
 `The outgoing House speaker, whose tenure has been marked by dysfunction, division, and ceding of congressional power, presided over chaos in his chamber right until the bitter end.`\
 https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html

@@ -1,3 +1,7 @@
+**Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer**\
+`Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop.`\
+https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html
+
 **Justice Department Sues Houston Over Limits on ICE Cooperation**\
 `The suit suggested that the Trump administration would try to prevent changes to immigration enforcement as Democrats take power in Texas.`\
 https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restrictions.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/crosswords/wordle-review-2007.html
 **Italy Joins the List of Countries Trying to Keep Children Off Social Media**\
 `Italy has barred anyone under 13 from using social media as other nations make similar efforts. Whether the bans will work is not yet clear.`\
 https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
-
-**On Trump’s G20 Stage, Europe Remained in the Wings**\
-`The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.`\
-https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
 
