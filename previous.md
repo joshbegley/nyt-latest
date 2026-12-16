@@ -1,3 +1,7 @@
+**At the G20 Summit**\
+`A look at the two-day assembly of world leaders.`\
+https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html
+
 **States Sue A.I. Companies Over ‘Ultrahazardous Activity’**\
 `A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.`\
 https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/magazine/aipac-israel-democrats-congress.html
 **How Hackers Are Stealing Your Deepest Secrets**\
 `They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.`\
 https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html
-
-**The Best New Restaurants in New York for 2026**\
-`Our critics picked their favorite newcomers from a dining scene that never sleeps.`\
-https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.html
 

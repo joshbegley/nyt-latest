@@ -1,3 +1,7 @@
+**At the G20 Summit**\
+`A look at the two-day assembly of world leaders.`\
+https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html
+
 **States Sue A.I. Companies Over ‘Ultrahazardous Activity’**\
 `A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.`\
 https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html
