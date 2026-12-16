@@ -1,3 +1,31 @@
+**A New, Fragile Coalition Takes Power in Israel**\
+`Some Israelis and Palestinians are cautiously hopeful as Israel’s new prime minister, Gadi Eisenkot, promises a reset after Benjamin Netanyahu’s ouster.`\
+https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html
+
+**Did a Free-Speech Furor Make a Film Festival Stronger? Its Director Thinks So.**\
+`After the last edition of the Berlin Film Festival, it looked like its leader would be fired. She held on — but can she still attract big-name talent?`\
+https://www.nytimes.com/2026/12/16/movies/berlin-film-festival-tricia-tuttle.html
+
+**Minnesota Charges Agent in Alex Pretti Killing, and an Emotional Return in Ukraine**\
+`Plus, America has a new mammal.`\
+https://www.nytimes.com/2026/12/16/podcasts/the-headlines/minnesota-alex-pretti-killing-charges-ukraine-russia-prisoner-exchange-shrew-species.html
+
+**NYT Connections Answers for December 17, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
+https://www.nytimes.com/2026/12/16/crosswords/connections-companion-1285.html
+
+**NYT Strands Hints for December 17, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
+https://www.nytimes.com/2026/12/16/crosswords/strands-sidekick-1019.html
+
+**Today’s Wordle Hints for December 17, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
+https://www.nytimes.com/2026/12/16/crosswords/wordle-review-2007.html
+
+**These Countries Are Trying to Keep Children Off Social Media**\
+`Italy has barred anyone under 13 from using social media, joining other nations making similar efforts. Whether the bans will work is not yet clear.`\
+https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html
+
 **On Trump’s G20 Stage, Europe Remained in the Wings**\
 `The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.`\
 https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html
