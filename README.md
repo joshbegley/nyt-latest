@@ -1,3 +1,7 @@
+**The Local: What’s next in Alex Pretti murder case**\
+`Also, FEMA freezes aid to Minnesota.`\
+https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html
+
 **German Far Right, in First Move Since Taking Power, Targets Public TV**\
 `The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.`\
 https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html
@@ -28,7 +32,7 @@ https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evac
 
 **Why Are El Salvador’s Troops Fighting Gangs in Haiti?**\
 `An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.`\
-https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html
+https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html
 
 **In Cuba: A Blockade, Hunger and Fear**\
 `Readers respond to two front-page articles about U.S. pressure on Cuba. Also: President Trump the outlandish; exposing the president’s enablers.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/crosswords/connections-companion-1285.html
 **NYT Strands Hints for December 17, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
 https://www.nytimes.com/2026/12/16/crosswords/strands-sidekick-1019.html
-
-**Today’s Wordle Hints for December 17, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 17, 2026.`\
-https://www.nytimes.com/2026/12/16/crosswords/wordle-review-2007.html
 
