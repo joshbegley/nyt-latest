@@ -1,3 +1,7 @@
+**No Trump Official Has Faced the Grilling Lutnick Is About to Get**\
+`The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.`\
+https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html
+
 **6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand**\
 `Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.`\
 https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html
@@ -22,7 +26,7 @@ https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-pel
 `There’s a big shift happening, and it goes beyond crime and punishment.`\
 https://www.nytimes.com/2026/12/16/opinion/crime-incarceration-youth.html
 
-**Video May Bolster Agent’s Self-Defense Claim in Shooting of Olivia Kim Quinn**\
+**Dashcam Video of Olivia Kim Quinn May Bolster Agent’s Self-Defense Claim**\
 `Dashcam video showing a woman driving erratically and screaming seemed to have quieted some voices demanding charges against the off-duty agent who killed her in San Francisco.`\
 https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs
 **Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk**\
 `Flowers Foods, the owner of brands including Dave’s Killer Bread, Great Value and Nature’s Own, issued recalls covering 36 of its products after pieces of aluminum were found in some loaves.`\
 https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html
-
-**Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’**\
-`With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.`\
-https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html
 

@@ -1,3 +1,11 @@
+**No Trump Official Has Faced the Grilling Lutnick Is About to Get**\
+`The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.`\
+https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html
+
+**Dashcam Video of Olivia Kim Quinn May Bolster Agent’s Self-Defense Claim**\
+`Dashcam video showing a woman driving erratically and screaming seemed to have quieted some voices demanding charges against the off-duty agent who killed her in San Francisco.`\
+https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html
+
 **6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand**\
 `Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.`\
 https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html
