@@ -1,3 +1,11 @@
+**Trump Brings the G20 Into His World, on His Terms, and With His Brand**\
+`President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”`\
+https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html
+
+**2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash**\
+`The Transportation Department said the two were not at work as they should have been when a plane and a fire truck collided, killing two people.`\
+https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html
+
 **Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting**\
 `The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas.`\
 https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html
