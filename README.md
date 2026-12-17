@@ -14,8 +14,8 @@ https://www.nytimes.com/2026/12/17/dining/a-vegetarian-holiday-showstopper-from-
 `Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
 
-**U.S. Population Grows at Slowest Rate in History, Census Numbers Show**\
-`The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.`\
+**Immigration in Outright Decline, for First Time Since 1930s**\
+`More people left the country than arrived in the last year, according to the U.S. Census Bureau.`\
 https://www.nytimes.com/2026/12/17/us/census-us-population.html
 
 **A Memory Palace Saved Me From Doomscrolling**\
