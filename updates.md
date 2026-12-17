@@ -1,3 +1,7 @@
+**Burnham Lays Out a 10-Year Plan for Britain**\
+`Prime Minister Andy Burnham will outline a long-term policy agenda that could reshape the country if voters give him the time in office.`\
+https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html
+
 **Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down**\
 `The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html

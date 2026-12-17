@@ -27,7 +27,7 @@ https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-forei
 https://www.nytimes.com/video/world/asia/100000011350933/meloni-korea-g20-drawing.html
 
 **Philippine Vice President Sara Duterte Awaits Impeachment Verdict**\
-`Sara Duterte, a front-runner for the presidential election in 2028, could be ousted if the Senate convicts her of amassing unexplained wealth.`\
+`Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.`\
 https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html
 
 **Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation**\
