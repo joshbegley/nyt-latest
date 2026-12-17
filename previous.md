@@ -1,6 +1,6 @@
 **Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic**\
 `The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.`\
-https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-us-journalist-imprisoned-in-russia-joins-the-atlantic.html
+https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html
 
 **Trump Fires Tammy Bruce as Deputy U.N. Ambassador**\
 `Ms. Bruce, a former Fox News contributor, was dismissed after less than a year on the job following reports of infighting among top officials at the U.S. mission to the United Nations.`\

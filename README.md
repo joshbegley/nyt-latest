@@ -1,3 +1,11 @@
+**Books Our Editors Love This Week**\
+`Reading recommendations from critics and editors at The New York Times.`\
+https://www.nytimes.com/2026/12/17/books/review/new-recommended-books.html
+
+**Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers**\
+`Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.`\
+https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html
+
 **Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic**\
 `The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.`\
 https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-t
 **Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force**\
 `Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.`\
 https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html
-
-**Behind the Blockade**\
-`We look at the dire situation in Cuba.`\
-https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html
-
-**An mRNA Vaccine Shows Promise for Bladder Cancer**\
-`Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.`\
-https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html
 
