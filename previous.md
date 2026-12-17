@@ -1,3 +1,7 @@
+**What to Know About December’s King Tides in California**\
+`December’s king tides will peak around Christmas.`\
+https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
+
 **Live Updates: Lutnick to Testify Before Senators on Nvidia and Jensen Huang**\
 `Commerce Secretary Howard Lutnick is likely to face sharp questions from the Senate Banking Committee. Both parties are examining the Trump administration’s support for Mr. Huang despite national security concerns.`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
@@ -62,7 +66,7 @@ https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 `The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
 https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
 
-**JD Vance Is the Chameleon in Chief**\
+**Tucker Carlson Minus the Wit**\
 `Another makeover will not improve his chances of becoming president.`\
 https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/17/movies/the-day-she-returns-review.html
 **‘Spring Awakening’ Review: A Revival That’s More Elegy Than Rebellion**\
 `The rock musical, with book and lyrics by Steven Sater and music by Duncan Sheik, should be an ode to youth breaking free, not a look-back at teen angst.`\
 https://www.nytimes.com/2026/12/17/theater/spring-awakening-review.html
-
-**Why Are Taffeta Pants Everywhere?**\
-`A ubiquitous style of shiny, colorful trousers has some women worried they’re dressed like everyone else.`\
-https://www.nytimes.com/2026/12/17/style/taffeta-pants-trend-reformation-donni-anthropologie.html
 

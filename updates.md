@@ -1,3 +1,11 @@
+**What to Know About December’s King Tides in California**\
+`December’s king tides will peak around Christmas.`\
+https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
+
+**Tucker Carlson Minus the Wit**\
+`Another makeover will not improve his chances of becoming president.`\
+https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
+
 **Live Updates: Lutnick to Testify Before Senators on Nvidia and Jensen Huang**\
 `Commerce Secretary Howard Lutnick is likely to face sharp questions from the Senate Banking Committee. Both parties are examining the Trump administration’s support for Mr. Huang despite national security concerns.`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
