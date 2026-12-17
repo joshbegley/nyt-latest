@@ -1,3 +1,7 @@
+**Congress Votes to Override Trump’s Veto of Epstein Files Bill**\
+`The vote was 98 to 1 in the Senate and 415 to 5 in the House, a decisive rebuke by a Republican-controlled Congress that forced the measure into law.`\
+https://www.nytimes.com/video/us/politics/100000011351790/congress-epstein-files-trump-veto.html
+
 **Andy Ogles Likely Violated Campaign Finance Laws, House Ethics Panel Finds**\
 `The House Ethics Committee referred evidence against outgoing Representative Andy Ogles, a hard-right Trump ally, to the Justice Department for potential prosecution.`\
 https://www.nytimes.com/2026/12/17/us/politics/andy-ogles-house-ethics-committee.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html
 **When Everything Else Is Hard, Make Breakfast for Dinner**\
 `These frittatas, Dutch babies, omelets and more use up that carton of eggs in your fridge in delicious (and easy) fashion.`\
 https://www.nytimes.com/2026/12/17/dining/when-everything-else-is-hard-make-breakfast-for-dinner.html
-
-**A Maligned Gen Z Speaks Out. Pay Attention.**\
-`Readers respond to an Opinion guest essay by Lauren Dominguez Chan, a member of Generation Z. Also: Passing the torch.`\
-https://www.nytimes.com/2026/12/17/opinion/gen-z.html
 
