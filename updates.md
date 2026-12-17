@@ -1,3 +1,7 @@
+**Live Updates: House Is Set to Vote on Overriding Trump’s Veto of Epstein Bill**\
+`Speaker Mike Johnson scheduled a vote for Thursday morning that would force the release of more Epstein files, over President Trump’s last-minute veto.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **Howard Lutnick in the Hot Seat**\
 `Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.`\
 https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html

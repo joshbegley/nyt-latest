@@ -1,3 +1,7 @@
+**Live Updates: House Is Set to Vote on Overriding Trump’s Veto of Epstein Bill**\
+`Speaker Mike Johnson scheduled a vote for Thursday morning that would force the release of more Epstein files, over President Trump’s last-minute veto.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **Howard Lutnick in the Hot Seat**\
 `Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.`\
 https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html
@@ -106,13 +110,13 @@ https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-mil
 `The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.`\
 https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html
 
-**How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
-`Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
-https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
-
 **Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
 `Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
 https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
+
+**How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
+`Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
+https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
 
 **Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms**\
 `Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of about 17 million people. But their efforts are faltering.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html
 **The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar**\
 `Post-9/11 security tools were designed to detect transactions to terrorists and blacklisted governments. But the program is not built to track gold.`\
 https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html
-
-**‘Tutu’ Review: A Warrior Against Apartheid With a Forgiving Heart**\
-`This documentary is the fruit of decades of close contact with a South African leader who spoke out for equality amid a cacophony of racial hatred.`\
-https://www.nytimes.com/2026/12/17/movies/tutu-review-a-warrior-against-apartheid-with-a-forgiving-heart.html
 
