@@ -78,7 +78,7 @@ https://www.nytimes.com/2026/12/17/pageoneplus/corrections-dec-17-2026.html
 `A City Council vote on Thursday could force Amazon to change its relationships with the firms that use vans and e-cargo bikes to deliver its packages.`\
 https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html
 
-**Nearly 2 Million Exposed to ‘Forever Chemicals’ From U.S. Bases in Okinawa, Study Finds**\
+**U.S. Forces Among Nearly 2 Million Exposed to ‘Forever Chemicals’ in Japan, Study Says**\
 `The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.`\
 https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html
 
