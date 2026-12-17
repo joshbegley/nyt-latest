@@ -1,3 +1,15 @@
+**How Every House Member Voted to Override Trump’s Veto on the Epstein Bill**\
+`Nearly all members voted to override Mr. Trump’s veto.`\
+https://www.nytimes.com/interactive/2026/12/17/us/house-epstein-veto-override.html
+
+**Lutnick Blames Everyone but Himself (and Trump) for Chip Sales to China**\
+`Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
+https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
+
+**What to Know About Trump’s Epstein Files Veto and a Possible Override**\
+`The House voted on Thursday morning to override President Trump’s decision to block the release of more files on the sex offender Jeffrey Epstein, sending the matter to the Senate.`\
+https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html
+
 **Don’t Bail**\
 `Do R.S.V.P.s mean anything anymore?`\
 https://www.nytimes.com/2026/12/17/briefing/dont-bail.html
