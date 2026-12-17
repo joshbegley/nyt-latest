@@ -1,3 +1,7 @@
+**Read Trump’s Message Vetoing the Epstein Files Bill**\
+`President Trump sent his veto late Wednesday night, minutes before the bill was to become law.`\
+https://www.nytimes.com/interactive/2026/12/17/us/politics/trump-epstein-veto.html
+
 **Late Night Can’t Keep Up With Jensen Huang’s Foreign Affairs**\
 `The Nvidia C.E.O. came in for more ribbing after he admitted to more dalliances with foreigners.`\
 https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html
@@ -50,7 +54,7 @@ https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html
 `The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.`\
 https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html
 
-**Congress Passes Sweeping Bill to Prevent Midair Collisions**\
+**Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions**\
 `The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.`\
 https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/opinion/crime-incarceration-youth.html
 **Dashcam Video of Olivia Kim Quinn May Bolster Agent’s Self-Defense Claim**\
 `Dashcam video showing a woman driving erratically and screaming seemed to have quieted some voices demanding charges against the off-duty agent who killed her in San Francisco.`\
 https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html
-
-**ABC Extends ‘Jimmy Kimmel Live!’ for Another Year**\
-`The host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.`\
-https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html
 
