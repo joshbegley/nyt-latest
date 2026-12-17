@@ -1,3 +1,11 @@
+**Epstein Files Live Updates: House Debates Before Vote on Overriding Trump’s Veto**\
+`Speaker Mike Johnson scheduled a vote for Thursday morning that would force the release of more Epstein files, over President Trump’s last-minute veto.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
+**Live Updates: Lutnick Testifies Before Senators Over Nvidia and China**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
+
 **What’s in the Epstein Bill Trump Vetoed?**\
 `The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html
