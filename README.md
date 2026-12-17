@@ -46,13 +46,13 @@ https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html
 `Quotation of the Day for Thursday, December 17, 2026.`\
 https://www.nytimes.com/2026/12/17/pageoneplus/quote-of-the-day-with-help-of-ai-little-is-safe-from-hackers.html
 
-**Fake Field Hockey Players Had One Goal: Getting to Arizona**\
-`After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.`\
-https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html
-
 **Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times**\
 `As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.`\
 https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html
+
+**Fake Field Hockey Players Had One Goal: Getting to Arizona**\
+`After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.`\
+https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html
 
 **From the Front Page: The Wright Brothers Take Flight on Dec. 17, 1903**\
 `Orville and Wilbur Wright made the first sustained, controlled, powered airplane flights near Kitty Hawk, N.C.`\
