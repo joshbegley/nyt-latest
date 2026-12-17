@@ -1,3 +1,23 @@
+**The Killing of Jacky Liang and the Reckoning It Provoked**\
+`An Asian American listener reflects on her experiences with subway harassment, the shame over it in her community and how Mr. Liang’s story opened space for others to speak.`\
+https://www.nytimes.com/2026/12/17/podcasts/the-daily/jacky-liang-killing-asian-american-community.html
+
+**NYT Connections Answers for December 18, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
+https://www.nytimes.com/2026/12/17/crosswords/connections-companion-1286.html
+
+**Trump Vetoes Epstein Files Bill, and Google Reverses Course on A.I. in Schools**\
+`Plus, the rise of the golden kiwi.`\
+https://www.nytimes.com/2026/12/17/podcasts/the-headlines/trump-veto-epstein-files-bill-google-ai-schools-golden-kiwi.html
+
+**Today’s Wordle Hints for December 18, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
+https://www.nytimes.com/2026/12/17/crosswords/wordle-review-2008.html
+
+**NYT Strands Hints for December 18, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
+https://www.nytimes.com/2026/12/17/crosswords/strands-sidekick-1020.html
+
 **France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor**\
 `The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.`\
 https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html

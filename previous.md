@@ -1,3 +1,23 @@
+**The Killing of Jacky Liang and the Reckoning It Provoked**\
+`An Asian American listener reflects on her experiences with subway harassment, the shame over it in her community and how Mr. Liang’s story opened space for others to speak.`\
+https://www.nytimes.com/2026/12/17/podcasts/the-daily/jacky-liang-killing-asian-american-community.html
+
+**NYT Connections Answers for December 18, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
+https://www.nytimes.com/2026/12/17/crosswords/connections-companion-1286.html
+
+**Trump Vetoes Epstein Files Bill, and Google Reverses Course on A.I. in Schools**\
+`Plus, the rise of the golden kiwi.`\
+https://www.nytimes.com/2026/12/17/podcasts/the-headlines/trump-veto-epstein-files-bill-google-ai-schools-golden-kiwi.html
+
+**Today’s Wordle Hints for December 18, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
+https://www.nytimes.com/2026/12/17/crosswords/wordle-review-2008.html
+
+**NYT Strands Hints for December 18, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
+https://www.nytimes.com/2026/12/17/crosswords/strands-sidekick-1020.html
+
 **France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor**\
 `The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.`\
 https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/17/learning/word-of-the-day-facsimile.html
 **A Prominent Doctor, State Troopers and an Arrest Caught on Camera**\
 `An obstetrician in Hudson, N.Y., walked a careful line for years, guarding the trust of patients while working with law enforcement. But then she accused two troopers of lying.`\
 https://www.nytimes.com/2026/12/17/nyregion/tanya-mays-hudson-doctor-troopers-arrest.html
-
-**7 NYC Art Museum Shows to Catch This Holiday Season Before They Close**\
-`The following must-see exhibitions include a pairing of fashions with Met masterworks and a reflection on art’s Pop phase.`\
-https://www.nytimes.com/2026/12/17/arts/last-chance-art-shows.html
-
-**Ask the Therapist’s Best Advice from 2026**\
-`Columnist Lori Gottlieb looks back at some of her favorite letters from 2026.`\
-https://www.nytimes.com/2026/12/17/well/mind/ask-the-therapist-best-letters-2026.html
-
-**Inside the Arrest of a Prominent Local Doctor**\
-`The arrest of a prominent obstetrician in Hudson, N.Y, left her hospitalized. Our investigative reporter Andrea Elliott walks through the encounter with the police.`\
-https://www.nytimes.com/video/us/100000011312605/inside-the-arrest-of-a-prominent-local-doctor.html
-
-**Sophie Rain Made $120 Million on OnlyFans. Will AI Take Her Job?**\
-`Sophie Rain is perhaps the most successful adult content creator of her generation. But a new breed of sex bots may render performers like her obsolete.`\
-https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html
-
-**How Worried Should We Be About Mispronouncing Names?**\
-`It seems like we should be able to reach consensus. But every language is always in flux.`\
-https://www.nytimes.com/2026/12/17/magazine/mispronouncing-names.html
 
