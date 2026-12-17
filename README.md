@@ -1,3 +1,7 @@
+**Behind the Blockade**\
+`We look at the dire situation in Cuba.`\
+https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html
+
 **An mRNA Vaccine Shows Promise for Bladder Cancer**\
 `Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.`\
 https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/learning/what-foods-do-you-enjoy-most.html
 **Why Influencers Keep Prompting People to Post Code Words**\
 `In Instagram or TikTok captions, influencers or brands “code-bait:” They write a prompt, and a cascade of key words, reflecting thirst for exclusive access, ensues.`\
 https://www.nytimes.com/2026/12/17/style/commenting-code-words-instagram-influencers.html
-
-**How Long Will It Take to Save Up a Down Payment for a Home?**\
-`Gathering the upfront costs of a home can take a household twice as long as it did just before the pandemic.`\
-https://www.nytimes.com/2026/12/17/realestate/down-payments-homes.html
 
