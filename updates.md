@@ -1,3 +1,11 @@
+**Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation**\
+`The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html
+
+**Trump Announces Veto of Epstein Files Bill, Minutes Before It Was to Become Law**\
+`The measure would compel the release of new files from the Jeffrey Epstein investigation. Congressional leaders vowed to immediately override the veto.`\
+https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
+
 **Trump Vetoes Epstein Files Bill Minutes Before It Was to Become Law**\
 `The measure would compel the release of new files from the Jeffrey Epstein investigation. Congressional leaders vowed to immediately override the veto.`\
 https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html

@@ -1,3 +1,7 @@
+**Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation**\
+`The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html
+
 **Iran War Pushed Global Coal Use to a Record High**\
 `Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.`\
 https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html
@@ -22,7 +26,7 @@ https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.h
 `Orville and Wilbur Wright made the first sustained, controlled, powered airplane flights near Kitty Hawk, N.C.`\
 https://www.nytimes.com/2026/12/17/learning/from-the-front-page-the-wright-brothers-take-flight-on-dec-17-1903.html
 
-**Trump Vetoes Epstein Files Bill Minutes Before It Was to Become Law**\
+**Trump Announces Veto of Epstein Files Bill, Minutes Before It Was to Become Law**\
 `The measure would compel the release of new files from the Jeffrey Epstein investigation. Congressional leaders vowed to immediately override the veto.`\
 https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/opinion/100000011344536/the-unlikely-coalition-and
 **‘You’d Be Silly Not to Use A.I.’: Fortnite’s Creators Push Back**\
 `After criticism from players, Epic Games is forcefully defending its use of artificial intelligence in game design, animation and art.`\
 https://www.nytimes.com/2026/12/16/arts/epic-games-artificial-intelligence.html
-
-**Tiny Love Stories: ‘Can It Be Pink?’**\
-`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
-https://www.nytimes.com/2026/12/16/style/tiny-modern-love-stories-can-it-be-pink.html
 
