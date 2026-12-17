@@ -1,3 +1,7 @@
+**Trump Vetoes Epstein Files Bill Minutes Before Deadline**\
+`President Trump vetoed a bill that would compel the Justice Department to release more files from the Jeffrey Epstein investigation. Lawmakers vowed to override the veto.`\
+https://www.nytimes.com/video/us/politics/100000011351233/trump-veto-epstein-files-bill.html
+
 **European Central Bank Raises Rates for Third Time This Year**\
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
