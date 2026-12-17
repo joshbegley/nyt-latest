@@ -30,6 +30,10 @@ https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensi
 `Plus: Resy goes down, a seven fishes pizza and 2026’s best new N.Y.C. restaurants.`\
 https://www.nytimes.com/2026/12/17/dining/a-persian-feast.html
 
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/17/us/politics/the-latest.html
+
 **Half a Century of Punk**\
 `Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.`\
 https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html
 **Projects Left Unfinished by Gloria Steinem, Dolores Huerta, Bobby Weir and Others We Lost This Year**\
 `A set of bolo ties, a personal essay, a new sculpture series and other passion projects that will never be completed.`\
 https://www.nytimes.com/interactive/2026/12/17/magazine/unfinished-projects-2026.html
-
-**Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
-`The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
-https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
