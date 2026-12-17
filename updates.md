@@ -1,3 +1,11 @@
+**Read Trump’s Message Vetoing the Epstein Files Bill**\
+`President Trump sent his veto late Wednesday night, minutes before the bill was to become law.`\
+https://www.nytimes.com/interactive/2026/12/17/us/politics/trump-epstein-veto.html
+
+**Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions**\
+`The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.`\
+https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html
+
 **Philippine Vice President Sara Duterte Awaits Impeachment Verdict**\
 `Sara Duterte, a front-runner for the presidential election in 2028, could be ousted if the Senate convicts her of amassing unexplained wealth.`\
 https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html
