@@ -1,3 +1,7 @@
+**Delightfully Nonessential Tabletop Objects You Might, In Fact, Need**\
+`To bring extra fanfare to a special meal, try eggcups, cake stands and other items that nod to tradition.`\
+https://www.nytimes.com/2026/12/16/t-magazine/nonessential-tabletop-objects.html
+
 **Newsom Vows to Commute 166 Death Sentences After Court Setback**\
 `The governor wants to clear all death row sentences in California, which set off an unprecedented legal battle. He said he would move ahead with commutations that don’t require court approval.`\
 https://www.nytimes.com/2026/12/16/us/newsom-death-row-commutations.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/nyregion/elaine-heffner-dead.html
 **Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished**\
 `The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.`\
 https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html
-
-**Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.**\
-`Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.`\
-https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html
 
