@@ -1,3 +1,7 @@
+**Congress Sends Trump a Bipartisan Public Lands Bill**\
+`The America the Beautiful Act would provide up to $3.6 billion over two years for maintenance projects at national parks and other public sites.`\
+https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html
+
 **‘La Gradiva’ Review: Voyage to Italy, Past and Present**\
 `In this luminous, touching debut feature from Marine Atlan, a group of French high-school students visit Pompeii, a trip to Italy with deeply moving consequences.`\
 https://www.nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-con
 **Shots and Prayers**\
 `Religious liberty has American enemies.`\
 https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
-
-**Tucker Carlson Minus the Wit**\
-`Another makeover will not improve his chances of becoming president.`\
-https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
 
