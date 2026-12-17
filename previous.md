@@ -16,7 +16,7 @@ https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.
 
 **Lutnick’s latest strategy: Blame the Biden administration.**\
 `The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
-https://www.nytimes.com/2026/12/17/technology/lutnicks-nvidia-china-raimondo-export-biden-trump.html
+https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html
 
 **Philippine Vice President Sara Duterte Ousted in Impeachment Vote**\
 `Sara Duterte, the vice president of the Philippines and the daughter of former President Rodrigo Duterte, was removed from office after Philippine senators convicted her of amassing unexplained wealth.`\
@@ -118,16 +118,16 @@ https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-mil
 `The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.`\
 https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html
 
-**How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
-`Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
-https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
-
 **Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
 `Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
 https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
 
+**How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
+`Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
+https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
+
 **Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms**\
-`Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of about 17 million people. But their efforts are faltering.`\
+`Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.`\
 https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html
 
 **Meet the Oscar Whisperer Who’s in It for the Sheer Love of Movies**\

@@ -1,3 +1,11 @@
+**Lutnick’s latest strategy: Blame the Biden administration.**\
+`The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
+https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html
+
+**Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms**\
+`Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.`\
+https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html
+
 **Trump Vetoes Epstein Files Bill Minutes Before Deadline**\
 `President Trump vetoed a bill that would compel the Justice Department to release more files from the Jeffrey Epstein investigation. Lawmakers vowed to override the veto.`\
 https://www.nytimes.com/video/us/politics/100000011351233/trump-veto-epstein-files-bill.html
