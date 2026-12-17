@@ -1,3 +1,7 @@
+**If Scaring People on Climate Change Didn’t Work, What Will?**\
+`We stopped talking about climate change. Politics can — and should — fix that.`\
+https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html
+
 **The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?**\
 `The court’s chief justice wants a grand jury to examine a bar exam rigging scandal. Her move raises the question: Who should investigate when a state’s highest legal authority is involved?`\
 https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.htm
 **Trump Vetoes Epstein Files Bill Minutes Before Deadline**\
 `President Trump vetoed a bill that would compel the Justice Department to release more files from the Jeffrey Epstein investigation. Lawmakers vowed to override the veto.`\
 https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
-
-**European Central Bank Raises Rates for Third Time This Year**\
-`The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
-https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 

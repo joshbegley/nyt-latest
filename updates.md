@@ -1,3 +1,15 @@
+**The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?**\
+`The court’s chief justice wants a grand jury to examine a bar exam rigging scandal. Her move raises the question: Who should investigate when a state’s highest legal authority is involved?`\
+https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html
+
+**Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal**\
+`Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.`\
+https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html
+
+**Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity**\
+`A federal judge heard arguments on Thursday about the contention from Nicolás Maduro, the former leader of Venezuela, that his case should be dismissed.`\
+https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-immunity.html
+
 **Is the Drummer Curse From ‘Spinal Tap’ Real? The Science Says No.**\
 `Bizarre gardening accidents aside, a new study found that vocalists have the highest mortality rate in rock bands.`\
 https://www.nytimes.com/2026/12/17/arts/music/drummer-deaths-study-spinal-tap.html
