@@ -1,3 +1,11 @@
+**Meloni Gives Daughter’s Drawings to South Korean and Japanese Leaders**\
+`During the Group of 20 summit, Prime Minister Giorgia Meloni of Italy gifted illustrations featuring the Asian countries’ flags and languages.`\
+https://www.nytimes.com/video/world/asia/100000011350933/meloni-korea-g20-drawing.html
+
+**Philippine Senate Votes in Vice President Sara Duterte’s Impeachment Trial**\
+`Sara Duterte, a front-runner for the presidential election in 2028, could be ousted if the Senate convicts her of amassing unexplained wealth.`\
+https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html
+
 **Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation**\
 `The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.h
 **The Jarring AI Chatbot Safety PSA That Has Parents Talking**\
 `A series of videos that dramatize chatbot conversations with children, putting A.I.’s words in parents’ mouths, recalls attention-grabbing P.S.A.s of the past.`\
 https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html
-
-**The Unlikely Coalition and Wild Deals That Beat Netanyahu**\
-`The pollster and political analyst Dahlia Scheindlin explains what happened in the Israeli election and what to expect from the new government.`\
-https://www.nytimes.com/video/opinion/100000011344536/the-unlikely-coalition-and-wild-deals-that-beat-netanyahu.html
-
-**‘You’d Be Silly Not to Use A.I.’: Fortnite’s Creators Push Back**\
-`After criticism from players, Epic Games is forcefully defending its use of artificial intelligence in game design, animation and art.`\
-https://www.nytimes.com/2026/12/16/arts/epic-games-artificial-intelligence.html
 
