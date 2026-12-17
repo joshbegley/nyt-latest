@@ -1,3 +1,11 @@
+**Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’**\
+`The son of the chief justice, Karen R. Baker, had potentially benefited in a bar exam rigging scheme that has rocked the state’s legal system.`\
+https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html
+
+**Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers**\
+`The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.`\
+https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html
+
 **Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage**\
 `Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.`\
 https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html
