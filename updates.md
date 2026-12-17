@@ -1,3 +1,7 @@
+**House Rejects Defense Bill as Senate Grasps for a Deal**\
+`It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.`\
+https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html
+
 **Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash**\
 `The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.`\
 https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html

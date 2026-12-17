@@ -7,7 +7,7 @@ https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.htm
 https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html
 
 **House Rejects Defense Bill as Senate Grasps for a Deal**\
-`It was the latest setback for the annual defense policy bill, which is at risk of expiring within days. It would be the first time in six and a half decades that the measure did not pass.`\
+`It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.`\
 https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html
 
 **NYT Crossword Answers for Dec. 17, 2026**\
