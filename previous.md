@@ -1,3 +1,7 @@
+**Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack**\
+`The girl was held in detention after her arrest in connection with the assault on Liang Jiecai. She faces a fact-finding hearing, the equivalent of a trial, in family court at a later date.`\
+https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html
+
 **Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’**\
 `The son of the chief justice, Karen R. Baker, had potentially benefited in a bar exam rigging scheme that has rocked the state’s legal system.`\
 https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html
 **Projects Left Unfinished by Gloria Steinem, Dolores Huerta, Bobby Weir and Others We Lost This Year**\
 `A set of bolo ties, a personal essay, a new sculpture series and other passion projects that will never be completed.`\
 https://www.nytimes.com/interactive/2026/12/17/magazine/unfinished-projects-2026.html
-
-**Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say**\
-`The plane, heading from Texas to the Bahamas, crashed in early November in stormy weather, killing nine people on board.`\
-https://www.nytimes.com/2026/12/17/us/learjet-plane-crash-florida-ntsb-report.html
 
 **Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
 `The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
