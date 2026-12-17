@@ -1,3 +1,11 @@
+**Philippine Vice President Sara Duterte Ousted in Impeachment Vote**\
+`Sara Duterte, the vice president of the Philippines and the daughter of former President Rodrigo Duterte, was removed from office after Philippine senators convicted her of amassing unexplained wealth.`\
+https://www.nytimes.com/video/world/asia/100000011351030/sara-duterte-impeachment-philippines.html
+
+**Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says**\
+`The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.`\
+https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html
+
 **Cantor Fitzgerald Gets Defensive on Ties to Howard Lutnick**\
 `The Commerce Secretary is expected to face lawmaker questions about whether his role in the administration helped his former firm — and his sons — to profit.`\
 https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html
 **‘Magic Hour’ Review: She’s Hot for Filmmaking**\
 `Harriet Peterson (a terrific Miriam Shor) leads this jumbled comedy-drama about a mother in her 40s who decides to go back to film school.`\
 https://www.nytimes.com/2026/12/17/movies/magic-hour-review-shes-hot-for-filmmaking.html
-
-**The Ideas, Moments and Memes That Shaped the Year**\
-`From Jensen Huang’s jackets to Taylor Swift’s wedding, Times Opinion contributors help you make sense of it all.`\
-https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html
-
-**‘The Day She Returns’ Review: A Woman in Between Chapters**\
-`The latest from the prolific filmmaker Hong Sang-soo is a bemusing work about a middle-age actress returning to the screen and spending an afternoon doing press interviews.`\
-https://www.nytimes.com/2026/12/17/movies/the-day-she-returns-review.html
 
