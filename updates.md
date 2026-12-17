@@ -1,3 +1,7 @@
+**Resy Service Is Crippled as Company Fights ‘Suspicious Activity’**\
+`Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.`\
+https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
+
 **Restaurants and Diners in Limbo Tonight as Online Reservation System Goes Dark**\
 `The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
