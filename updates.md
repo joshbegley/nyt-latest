@@ -1,3 +1,7 @@
+**Restaurants and Diners in Limbo Tonight as Online Reservation System Goes Dark**\
+`The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.`\
+https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
+
 **Newsom Vows to Commute 166 Death Sentences After Court Setback**\
 `The governor wants to clear all death row sentences in California, which set off an unprecedented legal battle. He said he would move ahead with commutations that don’t require court approval.`\
 https://www.nytimes.com/2026/12/16/us/newsom-death-row-commutations.html
