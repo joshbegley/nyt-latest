@@ -1,3 +1,11 @@
+**Books Our Editors Love This Week**\
+`Reading recommendations from critics and editors at The New York Times.`\
+https://www.nytimes.com/2026/12/17/books/review/new-recommended-books.html
+
+**Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers**\
+`Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.`\
+https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html
+
 **Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic**\
 `The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.`\
 https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html

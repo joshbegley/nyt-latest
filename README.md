@@ -1,3 +1,19 @@
+**Who Is Ahead in the Kentucky Governor's Race? Latest 2027 Election Polls**\
+`Track the latest polls in the Kentucky governor election.`\
+https://www.nytimes.com/interactive/polls/kentucky-governor-election-polls-2027.html
+
+**Epstein Victims Sue Justice Department to Slow Down Release of More Files**\
+`The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump’s veto.`\
+https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html
+
+**Who Is Ahead in the Louisiana Governor's Race? Latest 2027 Election Polls**\
+`Track the latest polls in the Louisiana governor election.`\
+https://www.nytimes.com/interactive/polls/louisiana-governor-election-polls-2027.html
+
+**What to Know About the Historic Decline in U.S. Immigration**\
+`For the first time since the 1930s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.`\
+https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html
+
 **Books Our Editors Love This Week**\
 `Reading recommendations from critics and editors at The New York Times.`\
 https://www.nytimes.com/2026/12/17/books/review/new-recommended-books.html
@@ -154,8 +170,8 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 
-**Epstein Files Live Updates: Senate Votes on Overriding Trump’s Veto**\
-`House lawmakers already voted overwhelmingly to reject President Trump’s last-minute veto of legislation that would force the release of more Epstein files.`\
+**Epstein Files Live Updates: Senate Votes Overwhelmingly to Override Trump’s Veto**\
+`The vote was 98 to 1 with one abstention. The House already voted 415 to 5 to reject President Trump’s veto of the bill, which is intended to compel the release more Epstein files. The attorney general has vowed to fight the law in court.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
 **Howard Lutnick in the Hot Seat**\
@@ -178,15 +194,7 @@ https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html
 `The Commerce Secretary is expected to face lawmaker questions about whether his role in the administration helped his former firm — and his sons — to profit.`\
 https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html
 
-**What to Know About December’s King Tides in California**\
-`December’s king tides will peak around Christmas.`\
-https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
-
 **Live Updates: Lutnick Defiant and Defensive in Testimony on Nvidia and Chip Smuggling**\
 `As senators of both parties pressed Commerce Secretary Howard Lutnick about the smuggling of advanced A.I. chips to China, he blamed other Trump administration officials.`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
-
-**Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force**\
-`Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.`\
-https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html
 
