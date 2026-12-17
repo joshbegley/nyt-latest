@@ -1,3 +1,7 @@
+**Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash**\
+`The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.`\
+https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html
+
 **Restaurants and Diners in Limbo as Online Reservation System Goes Dark**\
 `The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html

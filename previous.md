@@ -1,3 +1,7 @@
+**Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash**\
+`The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.`\
+https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html
+
 **Congress Passes Sweeping Bill to Prevent Midair Collisions**\
 `The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.`\
 https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html
 **Why the Agent Who Shot Alex Pretti Was Charged With Murder**\
 `On Tuesday, Minnesota state prosecutors charged a Border Patrol agent, Jesus Ochoa, with two counts of second-degree murder. The case comes amid Trump administration efforts to limit investigations into federal agents. Our reporter Devlin Barrett explains.`\
 https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html
-
-**Thousands Flee by Sea as Haiti Gang Raid Unravels**\
-`A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.`\
-https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html
 
