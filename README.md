@@ -1,3 +1,7 @@
+**Nathan Leftenant, Part of Cameo’s ‘Word Up!’ Hit, Has Died**\
+`A founding member of the hit-making group, he was a trumpeter, songwriter and vocalist. He died at 73.`\
+https://www.nytimes.com/2026/12/17/arts/music/nathan-leftenant-dead.html
+
 **Stocks Rally After Months of Steep Losses**\
 `The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.`\
 https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/arts/design/smithsonian-christopher-browne-ac
 **Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine**\
 `A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.`\
 https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html
-
-**Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity**\
-`A federal judge heard arguments on Thursday about the contention from Nicolás Maduro, the former leader of Venezuela, that his case should be dismissed.`\
-https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-immunity.html
 
