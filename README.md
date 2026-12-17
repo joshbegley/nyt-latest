@@ -1,3 +1,7 @@
+**Trump Vetoes Epstein Files Bill Minutes Before Deadline**\
+`President Trump vetoed a bill that would compel the Justice Department to release more files from the Jeffrey Epstein investigation. Lawmakers vowed to override the veto.`\
+https://www.nytimes.com/video/us/politics/100000011351233/trump-veto-epstein-files-bill.html
+
 **European Central Bank Raises Rates for Third Time This Year**\
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html
 **Arm Race: Inside the Labs Trying to Build Intelligent Robots**\
 `Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.`\
 https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html
-
-**Chimp Once Rescued From a Lab Is First to Receive a Pacemaker**\
-`Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.`\
-https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html
 
