@@ -1,3 +1,11 @@
+**Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic**\
+`The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.`\
+https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-us-journalist-imprisoned-in-russia-joins-the-atlantic.html
+
+**Trump Fires Tammy Bruce as Deputy U.N. Ambassador**\
+`Ms. Bruce, a former Fox News contributor, was dismissed after less than a year on the job following reports of infighting among top officials at the U.S. mission to the United Nations.`\
+https://www.nytimes.com/2026/12/17/us/trump-fires-deputy-un-ambassador-tammy-bruce.html
+
 **Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden**\
 `Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or require specific actions by the Justice Department.`\
 https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html
