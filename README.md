@@ -1,3 +1,7 @@
+**Scholastic Publishing Names Sasha Quinton as Its Next CEO**\
+`Sasha Quinton, the president of Scholastic’s children’s book group, will become the first woman to lead the company since its founding in 1920.`\
+https://www.nytimes.com/2026/12/17/books/scholastic-publisher-sasha-quinton.html
+
 **Your Algorithm Loves a Face Lift Recovery**\
 `Hiding out after a procedure, or posting right through it?`\
 https://www.nytimes.com/2026/12/17/style/your-algorithm-loves-a-face-lift-recovery.html
@@ -38,7 +42,7 @@ https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html
 `A founding member of the hit-making group, he was a trumpeter, songwriter and vocalist. He died at 73.`\
 https://www.nytimes.com/2026/12/17/arts/music/nathan-leftenant-dead.html
 
-**Stocks Rally After Months of Steep Losses**\
+**Stocks Rally After Weeks of Steep Losses**\
 `The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.`\
 https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html
 
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/17/t-magazine/to-my-ships-deodorant-london.html
 **Congress Sends Bill Banning Chinese Cars to Trump**\
 `The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.`\
 https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html
-
-**Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal**\
-`Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.`\
-https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html
 
 **Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
 `The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\

@@ -1,3 +1,11 @@
+**Your Algorithm Loves a Face Lift Recovery**\
+`Hiding out after a procedure, or posting right through it?`\
+https://www.nytimes.com/2026/12/17/style/your-algorithm-loves-a-face-lift-recovery.html
+
+**Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress**\
+`Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html
+
 **Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview**\
 `The two prospective presidential candidates traded criticism this week over an immigration detention center in Florida.`\
 https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html

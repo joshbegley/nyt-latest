@@ -1,3 +1,7 @@
+**Your Algorithm Loves a Face Lift Recovery**\
+`Hiding out after a procedure, or posting right through it?`\
+https://www.nytimes.com/2026/12/17/style/your-algorithm-loves-a-face-lift-recovery.html
+
 **Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview**\
 `The two prospective presidential candidates traded criticism this week over an immigration detention center in Florida.`\
 https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html
@@ -12,7 +16,7 @@ https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html
 
 **Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress**\
 `Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.`\
-https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-congress.html
+https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html
 
 **National Park Passes Will Not Feature Trump’s Face in 2027**\
 `The 2027 “America the Beautiful” pass will show a photograph of a fire lookout tower rising above a forested mountaintop.`\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html
 **Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal**\
 `Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.`\
 https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html
-
-**Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run**\
-`The former vice president also called for “universal health care” and urged Democrats in Congress to be “ruthless.”`\
-https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html
 
 **Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
 `The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
