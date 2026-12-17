@@ -1,3 +1,19 @@
+**Quote of the Day: With Help of A.I., Little Is Safe From Hackers**\
+`Quotation of the Day for Thursday, December 17, 2026.`\
+https://www.nytimes.com/2026/12/17/pageoneplus/quote-of-the-day-with-help-of-ai-little-is-safe-from-hackers.html
+
+**Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times**\
+`As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.`\
+https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html
+
+**Fake Field Hockey Players Had One Goal: Getting to Arizona**\
+`After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.`\
+https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html
+
+**From the Front Page: The Wright Brothers Take Flight on Dec. 17, 1903**\
+`Orville and Wilbur Wright made the first sustained, controlled, powered airplane flights near Kitty Hawk, N.C.`\
+https://www.nytimes.com/2026/12/17/learning/from-the-front-page-the-wright-brothers-take-flight-on-dec-17-1903.html
+
 **Trump Vetoes Epstein Files Bill**\
 `The legislation was passed with overwhelming support in Congress.`\
 https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
@@ -181,16 +197,4 @@ https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html
 **German Far Right, in First Move Since Taking Power, Targets Public TV**\
 `The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.`\
 https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html
-
-**Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer**\
-`Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop in Austin, Texas.`\
-https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html
-
-**Justice Department Sues Houston Over Limits on ICE Cooperation**\
-`The suit suggested that the Trump administration would try to prevent changes to immigration enforcement as Democrats take power in Texas.`\
-https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restrictions.html
-
-**Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration**\
-`Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.`\
-https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html
 
