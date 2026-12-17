@@ -1,3 +1,7 @@
+**National Park Passes Will Not Feature Trump’s Face in 2027**\
+`The 2027 “America the Beautiful” pass will show a photograph of a fire lookout tower rising above a forested mountaintop.`\
+https://www.nytimes.com/2026/12/17/climate/trump-national-park-passes.html
+
 **Trump’s Push to Install White House Ally at Watchdog Agency Collapses**\
 `Senators left Eric Ueland, the president’s pick to head the Government Accountability Office, off a list of nominees headed for end-of-year confirmation votes.`\
 https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html

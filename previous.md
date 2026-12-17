@@ -1,3 +1,7 @@
+**National Park Passes Will Not Feature Trump’s Face in 2027**\
+`The 2027 “America the Beautiful” pass will show a photograph of a fire lookout tower rising above a forested mountaintop.`\
+https://www.nytimes.com/2026/12/17/climate/trump-national-park-passes.html
+
 **Trump’s Push to Install White House Ally at Watchdog Agency Collapses**\
 `Senators left Eric Ueland, the president’s pick to head the Government Accountability Office, off a list of nominees headed for end-of-year confirmation votes.`\
 https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips
 **Immigration in Outright Decline, for First Time Since 1930s**\
 `More people left the country than arrived in the last year, according to the U.S. Census Bureau.`\
 https://www.nytimes.com/2026/12/17/us/census-us-population.html
-
-**A Memory Palace Saved Me From Doomscrolling**\
-`The author Mary Harrington explains how an ancient memory technique can help us escape from the prison of the internet.`\
-https://www.nytimes.com/video/opinion/100000011349172/a-memory-palace-saved-me-from-doomscrolling.html
 
