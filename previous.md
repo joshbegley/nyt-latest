@@ -1,3 +1,7 @@
+**Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress**\
+`Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-congress.html
+
 **National Park Passes Will Not Feature Trump’s Face in 2027**\
 `The 2027 “America the Beautiful” pass will show a photograph of a fire lookout tower rising above a forested mountaintop.`\
 https://www.nytimes.com/2026/12/17/climate/trump-national-park-passes.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/dining/a-vegetarian-holiday-showstopper-from-
 **Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China**\
 `Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
-
-**Immigration in Outright Decline, for First Time Since 1930s**\
-`More people left the country than arrived in the last year, according to the U.S. Census Bureau.`\
-https://www.nytimes.com/2026/12/17/us/census-us-population.html
 

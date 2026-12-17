@@ -1,3 +1,7 @@
+**Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress**\
+`Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-congress.html
+
 **National Park Passes Will Not Feature Trump’s Face in 2027**\
 `The 2027 “America the Beautiful” pass will show a photograph of a fire lookout tower rising above a forested mountaintop.`\
 https://www.nytimes.com/2026/12/17/climate/trump-national-park-passes.html
