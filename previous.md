@@ -1,3 +1,7 @@
+**Trump Vetoes Epstein Files Bill**\
+`The legislation was passed with overwhelming support in Congress.`\
+https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
+
 **Congress Clears Veterans Bill After Bitter Funding Fight**\
 `Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.`\
 https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restri
 **Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration**\
 `Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.`\
 https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html
-
-**Mike Johnson’s Tumultuous Run as House Speaker Concludes**\
-`The outgoing House speaker, whose tenure has been marked by dysfunction, division and ceding of congressional power, presided over chaos in his chamber right until the bitter end.`\
-https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html
 

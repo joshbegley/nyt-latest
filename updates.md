@@ -1,3 +1,7 @@
+**Trump Vetoes Epstein Files Bill**\
+`The legislation was passed with overwhelming support in Congress.`\
+https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
+
 **Congress Clears Veterans Bill After Bitter Funding Fight**\
 `Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.`\
 https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html
