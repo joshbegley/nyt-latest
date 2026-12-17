@@ -1,3 +1,11 @@
+**Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’**\
+`The son of the chief justice, Karen R. Baker, had potentially benefited in a bar exam rigging scheme that has rocked the state’s legal system.`\
+https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html
+
+**Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers**\
+`The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.`\
+https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html
+
 **Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage**\
 `Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.`\
 https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/interactive/2026/12/17/magazine/unfinished-projects-2026
 **Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say**\
 `The plane, heading from Texas to the Bahamas, crashed in early November in stormy weather, killing nine people on board.`\
 https://www.nytimes.com/2026/12/17/us/learjet-plane-crash-florida-ntsb-report.html
-
-**The Joe Rogan Effect**\
-`Trust in him, among men, is high. Trust in legacy media has wavered. What gives?`\
-https://www.nytimes.com/2026/12/17/insider/the-joe-rogan-effect.html
-
-**A Deodorant Brand Inspired by ‘The Iliad’ Opens a London Shop**\
-`Plus: antique indigo cushions, an exhibition that’s part sound bath and more from T Magazine.`\
-https://www.nytimes.com/2026/12/17/t-magazine/to-my-ships-deodorant-london.html
 
 **Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
 `The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
