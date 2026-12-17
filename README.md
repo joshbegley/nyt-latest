@@ -1,3 +1,7 @@
+**What to Know About December’s King Tides in California**\
+`December’s king tides will peak around Christmas.`\
+https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
+
 **Live Updates: Lutnick to Testify Before Senators on Nvidia and Jensen Huang**\
 `Commerce Secretary Howard Lutnick is likely to face sharp questions from the Senate Banking Committee. Both parties are examining the Trump administration’s support for Mr. Huang despite national security concerns.`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
@@ -82,13 +86,13 @@ https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-mil
 `The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.`\
 https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html
 
-**Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
-`Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
-https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
-
 **How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
 `Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
 https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
+
+**Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
+`Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
+https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
 
 **Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms**\
 `Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of about 17 million people. But their efforts are faltering.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/17/movies/the-day-she-returns-review.html
 **‘Spring Awakening’ Review: A Revival That’s More Elegy Than Rebellion**\
 `The rock musical, with book and lyrics by Steven Sater and music by Duncan Sheik, should be an ode to youth breaking free, not a look-back at teen angst.`\
 https://www.nytimes.com/2026/12/17/theater/spring-awakening-review.html
-
-**Why Are Taffeta Pants Everywhere?**\
-`A ubiquitous style of shiny, colorful trousers has some women worried they’re dressed like everyone else.`\
-https://www.nytimes.com/2026/12/17/style/taffeta-pants-trend-reformation-donni-anthropologie.html
 
