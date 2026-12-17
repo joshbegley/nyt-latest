@@ -1,3 +1,7 @@
+**Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips**\
+`The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.`\
+https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html
+
 **America’s Population Is Shrinking. What Happens Next?**\
 `What does this mean for a country premised on constant expansion?`\
 https://www.nytimes.com/2026/12/17/opinion/population-census-america.html
