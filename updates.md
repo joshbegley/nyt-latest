@@ -1,3 +1,11 @@
+**Meloni Gives Daughter’s Drawings to South Korean and Japanese Leaders**\
+`During the Group of 20 summit, Prime Minister Giorgia Meloni of Italy gifted illustrations featuring the Asian countries’ flags and languages.`\
+https://www.nytimes.com/video/world/asia/100000011350933/meloni-korea-g20-drawing.html
+
+**Philippine Senate Votes in Vice President Sara Duterte’s Impeachment Trial**\
+`Sara Duterte, a front-runner for the presidential election in 2028, could be ousted if the Senate convicts her of amassing unexplained wealth.`\
+https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html
+
 **Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law**\
 `The measure would compel the release of new files from the Jeffrey Epstein investigation. Congressional leaders vowed to immediately override the veto.`\
 https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
