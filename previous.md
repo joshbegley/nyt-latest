@@ -1,3 +1,7 @@
+**France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor**\
+`The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.`\
+https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html
+
 **Abdul El-Sayed on the Weaponization of Bros and the Monetization of Everything**\
 `“There is a moment of a lot of crisis among young men.”`\
 https://www.nytimes.com/2026/12/17/podcasts/abdul-el-sayed-on-the-weaponization-of-bros-and-the-monetization-of-everything.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html
 **How Worried Should We Be About Mispronouncing Names?**\
 `It seems like we should be able to reach consensus. But every language is always in flux.`\
 https://www.nytimes.com/2026/12/17/magazine/mispronouncing-names.html
-
-**Kool DJ Red Alert Signs Off**\
-`The disc jockey was a kingmaker of early hip-hop, breaking records and artists like A Tribe Called Quest on New York radio. He looks back after 43 years on air.`\
-https://www.nytimes.com/2026/12/17/arts/music/kool-dj-red-alert-radio-retirement.html
 
