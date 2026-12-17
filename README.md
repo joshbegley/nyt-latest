@@ -190,7 +190,3 @@ https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-financ
 `This documentary is the fruit of decades of close contact with a South African leader who spoke out for equality amid a cacophony of racial hatred.`\
 https://www.nytimes.com/2026/12/17/movies/tutu-review-a-warrior-against-apartheid-with-a-forgiving-heart.html
 
-**Why Women at the Top of Europe’s Central Bank Are a Rare Sight**\
-`As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender imbalance in its leadership council.`\
-https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html
-
