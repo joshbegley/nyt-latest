@@ -1,3 +1,7 @@
+**Trump Vetoes Epstein Files Bill Minutes Before It Was to Become Law**\
+`The measure would compel the release of new files from the Jeffrey Epstein investigation. Congressional leaders vowed to immediately override the veto.`\
+https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
+
 **Iran War Pushed Global Coal Use to a Record High**\
 `Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.`\
 https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html

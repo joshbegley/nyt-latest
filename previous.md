@@ -22,8 +22,8 @@ https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.h
 `Orville and Wilbur Wright made the first sustained, controlled, powered airplane flights near Kitty Hawk, N.C.`\
 https://www.nytimes.com/2026/12/17/learning/from-the-front-page-the-wright-brothers-take-flight-on-dec-17-1903.html
 
-**Trump Vetoes Epstein Files Bill**\
-`The legislation was passed with overwhelming support in Congress.`\
+**Trump Vetoes Epstein Files Bill Minutes Before It Was to Become Law**\
+`The measure would compel the release of new files from the Jeffrey Epstein investigation. Congressional leaders vowed to immediately override the veto.`\
 https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
 
 **Congress Clears Veterans Bill After Bitter Funding Fight**\
