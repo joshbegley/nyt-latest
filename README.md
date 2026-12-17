@@ -1,3 +1,7 @@
+**Abdul El-Sayed on the Weaponization of Bros and the Monetization of Everything**\
+`“There is a moment of a lot of crisis among young men.”`\
+https://www.nytimes.com/2026/12/17/podcasts/abdul-el-sayed-on-the-weaponization-of-bros-and-the-monetization-of-everything.html
+
 **Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang**\
 `Commerce Secretary Howard Lutnick will face a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales to China.`\
 https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html
