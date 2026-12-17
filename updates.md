@@ -1,3 +1,7 @@
+**Trump Faces a Festivus of Republican Grievances**\
+`For years, Republicans have done everything he wanted. No longer.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-republicans.html
+
 **Congress Votes to Override Trump’s Veto of Epstein Files Bill**\
 `The vote was 98 to 1 in the Senate and 415 to 5 in the House, a decisive rebuke by a Republican-controlled Congress that forced the measure into law.`\
 https://www.nytimes.com/video/us/politics/100000011351790/congress-epstein-files-trump-veto.html
