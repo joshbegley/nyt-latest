@@ -1,3 +1,7 @@
+**Here’s the latest.**\
+`(No description)`\
+https://www.nytimes.com/2026/12/17/us/politics/the-latest.html
+
 **Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack**\
 `The girl was held in detention after her arrest in connection with the assault on Liang Jiecai. She faces a fact-finding hearing, the equivalent of a trial, in family court at a later date.`\
 https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html
