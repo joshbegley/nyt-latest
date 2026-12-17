@@ -1,3 +1,15 @@
+**NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries**\
+`The City Council is expected to approve a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that would regulate the company’s delivery practices.`\
+https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html
+
+**Elite NYC Private School Ignored Signs of Sexual Abuse by Teacher, Lawsuit Says**\
+`Parents of a former Packer Collegiate Institute student say their son, who died of a drug overdose at 27, had told friends he’d been sexually assaulted in the eighth grade.`\
+https://www.nytimes.com/2026/12/17/nyregion/private-school-sexual-assault.html
+
+**NYT Spelling Bee Answers for December 17, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/17/crosswords/spelling-bee-forum.html
+
 **Read Trump’s Message Vetoing the Epstein Files Bill**\
 `President Trump sent his veto late Wednesday night, minutes before the bill was to become law.`\
 https://www.nytimes.com/interactive/2026/12/17/us/politics/trump-epstein-veto.html
@@ -30,13 +42,13 @@ https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html
 `Quotation of the Day for Thursday, December 17, 2026.`\
 https://www.nytimes.com/2026/12/17/pageoneplus/quote-of-the-day-with-help-of-ai-little-is-safe-from-hackers.html
 
-**Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times**\
-`As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.`\
-https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html
-
 **Fake Field Hockey Players Had One Goal: Getting to Arizona**\
 `After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.`\
 https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html
+
+**Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times**\
+`As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.`\
+https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html
 
 **From the Front Page: The Wright Brothers Take Flight on Dec. 17, 1903**\
 `Orville and Wilbur Wright made the first sustained, controlled, powered airplane flights near Kitty Hawk, N.C.`\
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html
 **Meta Rolls Out New Teen Safety Features After Landmark Settlement**\
 `Under the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.`\
 https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html
-
-**Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan**\
-`A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.`\
-https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html
-
-**Crime and Mass Incarceration Are Shifting for Surprising Reasons**\
-`There’s a big shift happening, and it goes beyond crime and punishment.`\
-https://www.nytimes.com/2026/12/16/opinion/crime-incarceration-youth.html
-
-**Dashcam Video of Olivia Kim Quinn May Bolster Agent’s Self-Defense Claim**\
-`Dashcam video showing a woman driving erratically and screaming seemed to have quieted some voices demanding charges against the off-duty agent who killed her in San Francisco.`\
-https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html
 

@@ -1,3 +1,15 @@
+**NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries**\
+`The City Council is expected to approve a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that would regulate the company’s delivery practices.`\
+https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html
+
+**Elite NYC Private School Ignored Signs of Sexual Abuse by Teacher, Lawsuit Says**\
+`Parents of a former Packer Collegiate Institute student say their son, who died of a drug overdose at 27, had told friends he’d been sexually assaulted in the eighth grade.`\
+https://www.nytimes.com/2026/12/17/nyregion/private-school-sexual-assault.html
+
+**NYT Spelling Bee Answers for December 17, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/17/crosswords/spelling-bee-forum.html
+
 **Read Trump’s Message Vetoing the Epstein Files Bill**\
 `President Trump sent his veto late Wednesday night, minutes before the bill was to become law.`\
 https://www.nytimes.com/interactive/2026/12/17/us/politics/trump-epstein-veto.html
