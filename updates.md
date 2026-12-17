@@ -1,3 +1,7 @@
+**Delightfully Nonessential Tabletop Objects You Might, In Fact, Need**\
+`To bring extra fanfare to a special meal, try eggcups, cake stands and other items that nod to tradition.`\
+https://www.nytimes.com/2026/12/16/t-magazine/nonessential-tabletop-objects.html
+
 **Resy Service Is Crippled as Company Fights ‘Suspicious Activity’**\
 `Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
