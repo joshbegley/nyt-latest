@@ -1,3 +1,11 @@
+**Andy Ogles Likely Violated Campaign Finance Laws, House Ethics Panel Finds**\
+`The House Ethics Committee referred evidence against outgoing Representative Andy Ogles, a hard-right Trump ally, to the Justice Department for potential prosecution.`\
+https://www.nytimes.com/2026/12/17/us/politics/andy-ogles-house-ethics-committee.html
+
+**America’s Loss Is the World’s Climate Gain**\
+`Ten years ago, the United States saw clean energy as a huge profit-making opportunity. But that enthusiasm faded once China won the race, argues David Wallace-Wells on “The Opinions.” Even if we didn’t win, he says, we should be celebrating China’s E.V. and solar achievements — because they’re a huge gain for the world.`\
+https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html
+
 **Britain’s Prime Minister Vows to Abolish House of Lords**\
 `Prime Minister Andy Burnham of Britain pledged to eliminate the House of Lords, a chamber of 800 unelected members that dates back to the 14th century. He proposed replacing it with an elected senate.`\
 https://www.nytimes.com/video/world/europe/100000011351884/burnham-house-lords-elected-senate.html
