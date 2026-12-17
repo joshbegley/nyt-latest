@@ -7,7 +7,7 @@ https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.
 https://www.nytimes.com/video/us/politics/100000011349862/mitch-mcconnell-retires-senate-portrait.html
 
 **Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’**\
-`In reviewing the past year, Prime Minister Mark Carney of Canada said that he is working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.`\
+`In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.`\
 https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html
 
 **Senate Bids Farewell to Mitch McConnell After Historic Tenure**\
@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.ht
 `Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.`\
 https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html
 
-**Trump Media Explores Spinning Off Truth Social, Again**\
+**Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger**\
 `Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.`\
 https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html
 
