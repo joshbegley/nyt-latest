@@ -1,3 +1,7 @@
+**Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down**\
+`The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.`\
+https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
+
 **NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries**\
 `The City Council is expected to approve a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that would regulate the company’s delivery practices.`\
 https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html
