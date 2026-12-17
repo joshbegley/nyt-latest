@@ -1,3 +1,11 @@
+**Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden**\
+`Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or require specific actions by the Justice Department.`\
+https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html
+
+**Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed**\
+`The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.`\
+https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html
+
 **Takeaways From Howard Lutnick’s Senate Testimony**\
 `The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.`\
 https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html

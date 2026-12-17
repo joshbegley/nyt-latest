@@ -1,3 +1,11 @@
+**Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic**\
+`The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.`\
+https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-us-journalist-imprisoned-in-russia-joins-the-atlantic.html
+
+**Trump Fires Tammy Bruce as Deputy U.N. Ambassador**\
+`Ms. Bruce, a former Fox News contributor, was dismissed after less than a year on the job following reports of infighting among top officials at the U.S. mission to the United Nations.`\
+https://www.nytimes.com/2026/12/17/us/trump-fires-deputy-un-ambassador-tammy-bruce.html
+
 **Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden**\
 `Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or require specific actions by the Justice Department.`\
 https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html
 **An mRNA Vaccine Shows Promise for Bladder Cancer**\
 `Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.`\
 https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html
-
-**What to Know About Trump’s Epstein Files Veto and a Possible Override**\
-`The House voted on Thursday morning to override President Trump’s decision to block the release of more files on the sex offender Jeffrey Epstein, sending the matter to the Senate.`\
-https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html
-
-**TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’**\
-`The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.`\
-https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html
 
