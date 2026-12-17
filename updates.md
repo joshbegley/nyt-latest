@@ -1,3 +1,7 @@
+**U.S. Forces Among Nearly 2 Million Exposed to ‘Forever Chemicals’ in Japan, Study Says**\
+`The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.`\
+https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html
+
 **Josh Hawley: Republicans Need to Change Course**\
 `If Republicans don’t recalibrate our priorities, we’ll have no path to regaining the majority.`\
 https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html
