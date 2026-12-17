@@ -1,3 +1,7 @@
+**Epstein Files Live Updates: House Votes on Overriding Trump’s Veto**\
+`Lawmakers spoke overwhelmingly in favor of rejecting President Trump’s last-minute veto of legislation that would force the release of more Epstein files.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **U.S. Population Grows at Lowest Rate in History, Census Numbers Show**\
 `The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.`\
 https://www.nytimes.com/2026/12/17/us/census-us-population.html

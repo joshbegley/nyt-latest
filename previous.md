@@ -34,8 +34,8 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 
-**Epstein Files Live Updates: House Debates Before Vote on Overriding Trump’s Veto**\
-`Speaker Mike Johnson scheduled a vote for Thursday morning that would force the release of more Epstein files, over President Trump’s last-minute veto.`\
+**Epstein Files Live Updates: House Votes on Overriding Trump’s Veto**\
+`Lawmakers spoke overwhelmingly in favor of rejecting President Trump’s last-minute veto of legislation that would force the release of more Epstein files.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
 **Howard Lutnick in the Hot Seat**\
@@ -122,13 +122,13 @@ https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-con
 `Religious liberty has American enemies.`\
 https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 
-**Tucker Carlson Minus the Wit**\
-`Another makeover will not improve his chances of becoming president.`\
-https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
-
 **Brian Wilson’s Los Angeles Estate Is for Sale**\
 `The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
 https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
+
+**Tucker Carlson Minus the Wit**\
+`Another makeover will not improve his chances of becoming president.`\
+https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
 
 **Corrections: Dec. 17, 2026**\
 `Corrections that appeared in print on Thursday, Dec. 17, 2026.`\
@@ -146,13 +146,13 @@ https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-mil
 `The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.`\
 https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html
 
-**Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
-`Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
-https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
-
 **How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
 `Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
 https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
+
+**Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
+`Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
+https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
 
 **Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms**\
 `Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.`\
