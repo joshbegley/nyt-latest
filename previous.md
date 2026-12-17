@@ -1,200 +1,196 @@
-**While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair**\
-`Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.`\
-https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html
+**Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang**\
+`Commerce Secretary Howard Lutnick will face a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales to China.`\
+https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html
 
-**A Closer Look at Robin Williams’s Dance Number in ‘The Birdcage,’ 30 Years On**\
-`Thirty years ago, Vincent Paterson created a miniature spectacle for Robin Williams in “The Birdcage.” It merits a fresh round of applause — and a closer look.`\
-https://www.nytimes.com/2026/12/17/arts/dance/the-birdcage-dance-robin-williams-fosse.html
+**Shots and Prayers**\
+`Religious liberty has American enemies.`\
+https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 
-**She Crossed a Continent to Be Closer to Family. What Would $400,000 Buy Her in Queens?**\
-`Aiming to live within 10 minutes of her daughter, an Alaskan searched Woodside and Sunnyside for a one-bedroom she could retire in.`\
-https://www.nytimes.com/quiz/2026/12/17/realestate/queens-sunnyside-woodside-new-york-city-homes-sale.html
+**Brian Wilson’s Los Angeles Estate Is for Sale**\
+`The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
+https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
 
-**Andy Burnham Lays Out 10 Year Plan for UK**\
-`Prime Minister Andy Burnham will outline a long-term policy agenda that could reshape the country if voters give him the time in office.`\
-https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html
+**JD Vance Is the Chameleon in Chief**\
+`Another makeover will not improve his chances of becoming president.`\
+https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
 
-**NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries**\
-`The City Council is expected to approve a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that would regulate the company’s delivery practices.`\
-https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html
+**Corrections: Dec. 17, 2026**\
+`Corrections that appeared in print on Thursday, Dec. 17, 2026.`\
+https://www.nytimes.com/2026/12/17/pageoneplus/corrections-dec-17-2026.html
 
-**Elite NYC Private School Ignored Signs of Sexual Abuse by Teacher, Lawsuit Says**\
-`Parents of a former Packer Collegiate Institute student say their son, who died of a drug overdose at 27, had told friends he’d been sexually assaulted in the eighth grade.`\
-https://www.nytimes.com/2026/12/17/nyregion/private-school-sexual-assault.html
+**How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.**\
+`A City Council vote on Thursday could force Amazon to change its relationships with the firms that use vans and e-cargo bikes to deliver its packages.`\
+https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html
 
-**NYT Spelling Bee Answers for December 17, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/17/crosswords/spelling-bee-forum.html
+**Nearly 2 Million Exposed to ‘Forever Chemicals’ From U.S. Bases in Okinawa, Study Finds**\
+`The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.`\
+https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html
 
-**Read Trump’s Message Vetoing the Epstein Files Bill**\
-`President Trump sent his veto late Wednesday night, minutes before the bill was to become law.`\
-https://www.nytimes.com/interactive/2026/12/17/us/politics/trump-epstein-veto.html
+**Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States**\
+`The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.`\
+https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html
 
-**Late Night Can’t Keep Up With Jensen Huang’s Foreign Affairs**\
-`The Nvidia C.E.O. came in for more ribbing after he admitted to more dalliances with foreigners.`\
-https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html
+**Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
+`Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
+https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
 
-**Meloni Gives Daughter’s Drawings to South Korean and Japanese Leaders**\
-`During the Group of 20 summit, Prime Minister Giorgia Meloni of Italy gifted illustrations featuring the Asian countries’ flags and languages.`\
-https://www.nytimes.com/video/world/asia/100000011350933/meloni-korea-g20-drawing.html
+**How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
+`Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
+https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
 
-**Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote**\
-`Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.`\
-https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html
+**Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms**\
+`Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of about 17 million people. But their efforts are faltering.`\
+https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html
 
-**Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation**\
-`The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.`\
-https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html
+**Meet the Oscar Whisperer Who’s in It for the Sheer Love of Movies**\
+`Colleen Camp has a memorable turn in “Club Kid,” but her biggest role may be offscreen as an influential voice during awards season. Just ask Alexander Payne.`\
+https://www.nytimes.com/2026/12/17/movies/oscar-colleen-camp-club-kid.html
 
-**Iran War Pushed Global Coal Use to a Record High**\
-`Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.`\
-https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html
+**Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?**\
+`The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.`\
+https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html
 
-**The First Lady Has Done Something Remarkable**\
-`Melania Trump is quietly transforming the parameters of the first lady’s role.`\
-https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html
+**36 Hours in Zagreb, Croatia: Things to Do and See**\
+`Nearly seven years after a devastating earthquake, the resilient capital is once again glittering brightly — just in time for its biggest annual celebration.`\
+https://www.nytimes.com/interactive/2026/12/17/travel/things-to-do-zagreb-croatia.html
 
-**Quote of the Day: With Help of A.I., Little Is Safe From Hackers**\
-`Quotation of the Day for Thursday, December 17, 2026.`\
-https://www.nytimes.com/2026/12/17/pageoneplus/quote-of-the-day-with-help-of-ai-little-is-safe-from-hackers.html
+**5 Cultural Moments That Helped Us Survive 2026**\
+`“MobLand,” Raye and messy ancestors. It may have been a ”tough year,” but the Opinion columnist Tressie McMillan Cottom doesn’t think it was all bad. These are Tressie’s top five cultural moments that helped her get through 2026.`\
+https://www.nytimes.com/video/opinion/100000011344193/5-cultural-moments-that-helped-us-survive-2026.html
 
-**Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times**\
-`As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.`\
-https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html
+**Five Ways the World Made No Sense**\
+`Before the last gasp of 2026, the satirist Frankie McNamara stares into the abyss and tries to make sense of a year full of contradictions. For Opinion’s 26 Lists That Explain 2026, he bristles at a culture that says one thing and does another.`\
+https://www.nytimes.com/video/opinion/100000011344190/five-ways-the-world-made-no-sense.html
 
-**Fake Field Hockey Players Had One Goal: Getting to Arizona**\
-`After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.`\
-https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html
+**How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules**\
+`Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.`\
+https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html
 
-**From the Front Page: The Wright Brothers Take Flight on Dec. 17, 1903**\
-`Orville and Wilbur Wright made the first sustained, controlled, powered airplane flights near Kitty Hawk, N.C.`\
-https://www.nytimes.com/2026/12/17/learning/from-the-front-page-the-wright-brothers-take-flight-on-dec-17-1903.html
+**3 Things A.I. Can’t Take Away From Us**\
+`Similar to Grand Theft Auto VI, Pablo Torre wants you to find freedom and go on a side quest. For Opinion’s 26 Lists That Explain 2026, he shares a few activities that A.I. can’t ruin, including “the premise of surprise.”`\
+https://www.nytimes.com/video/opinion/100000011344177/3-things-ai-cant-take-away-from-us.html
 
-**Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law**\
-`The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.`\
-https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
+**Is a Gun Control Law Making This Synagogue Less Safe?**\
+`At a time of spreading antisemitism, members of a volunteer security team at a Maryland synagogue carried guns while walking to Sabbath services until a new county law was passed.`\
+https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html
 
-**Congress Clears Veterans Bill After Bitter Funding Fight**\
-`Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.`\
-https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html
+**At the Apollo, a New Look and a New Chapter**\
+`The storied theater on 125th Street has had an $80 million renovation. Its president says it “is taking us from a place of reverence to a place of relevance.”`\
+https://www.nytimes.com/2026/12/17/nyregion/apollo-theater-renovation-harlem.html
 
-**Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash**\
-`The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.`\
-https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html
+**A German Museum Confronts the Toll, and Its Role, in Nazi-Looted Art**\
+`In Leipzig and other cities in Europe, art museums are recognizing the work of Jewish collectors whose art was looted in the Holocaust, not just returning it to their heirs.`\
+https://www.nytimes.com/2026/12/17/arts/design/leipzig-museum-stolen-nazi-art.html
 
-**Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions**\
-`The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.`\
-https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html
+**Homes for Sale in Manhattan and Brooklyn**\
+`This week’s properties are in the East Village, Kips Bay and Windsor Terrace.`\
+https://www.nytimes.com/2026/12/17/realestate/housing-market-nyc.html
 
-**House Rejects Defense Bill and Reaches Deal on FISA Extension**\
-`It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.`\
-https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html
+**Homes for Sale in New York and Connecticut**\
+`This week’s properties are a three-bedroom house in Mount Kisco, N.Y., and a six-bedroom house in Ridgefield, Conn.`\
+https://www.nytimes.com/2026/12/17/realestate/homes-for-sale-near-nyc.html
 
-**NYT Crossword Answers for Dec. 17, 2026**\
-`Daniel Bodily’s puzzle has our number.`\
-https://www.nytimes.com/2026/12/16/crosswords/daily-puzzle-2026-12-17.html
+**‘From Dust We Spin’ Review: Tearing Through Figure Eights**\
+`A teenage girl trains to become a car spinner in Julia Jansch’s documentary about the South African motor sport.`\
+https://www.nytimes.com/2026/12/17/movies/from-dust-we-spin-review.html
 
-**National Park Service Allows Visitors to Bring Guns Into Public Facilities**\
-`The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, the service said.`\
-https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html
+**Josh Hawley: We Got a Lot Wrong This Year. Republicans Need to Admit It.**\
+`If Republicans don’t recalibrate our priorities, we’ll have no path to regaining the majority.`\
+https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html
 
-**The Democrats’ Midterm Wave Was Even Bigger Than It Appeared**\
-`By one measure, it was the biggest wave on record, and it burst the  assumption that close elections are inevitable because of a divided nation.`\
-https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html
+**Arm Race: Inside the Labs Trying to Build Intelligent Robots**\
+`Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.`\
+https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html
 
-**Delightfully Nonessential Tabletop Objects You Might, In Fact, Need**\
-`To bring extra fanfare to a special meal, try eggcups, cake stands and other items that nod to tradition.`\
-https://www.nytimes.com/2026/12/16/t-magazine/nonessential-tabletop-objects.html
+**Chimp Once Rescued From a Lab Is First to Receive a Pacemaker**\
+`Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.`\
+https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html
 
-**Newsom Vows to Commute 166 Death Sentences After Court Setback**\
-`The governor wants to clear all death row sentences in California, which set off an unprecedented legal battle. He said he would move ahead with commutations that don’t require court approval.`\
-https://www.nytimes.com/2026/12/16/us/newsom-death-row-commutations.html
+**The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar**\
+`Post-9/11 security tools were designed to detect transactions to terrorists and blacklisted governments. But the program is not built to track gold.`\
+https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html
 
-**‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand**\
-`Timothée Chalamet stars in a brutal cautionary tale about power, Denis Villeneuve’s final contribution to this science-fiction cycle.`\
-https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html
+**‘Tutu’ Review: A Warrior Against Apartheid With a Forgiving Heart**\
+`This documentary is the fruit of decades of close contact with a South African leader who spoke out for equality amid a cacophony of racial hatred.`\
+https://www.nytimes.com/2026/12/17/movies/tutu-review-a-warrior-against-apartheid-with-a-forgiving-heart.html
 
-**Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death**\
-`Police Commissioner Jessica Tisch, along with federal officials, announced the charges on Wednesday amid growing concerns about safety in the subway system.`\
-https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html
+**Why Women at the Top of Europe’s Central Bank Are a Rare Sight**\
+`As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender imbalance in its leadership council.`\
+https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html
 
-**Senate Unveils McConnell Portrait During Farewell**\
-`The Senate bid farewell to Senator Mitch McConnell with the unveiling of his official portrait on Wednesday. The Kentucky Republican was the longest-serving Senate leader in history.`\
-https://www.nytimes.com/video/us/politics/100000011349862/mitch-mcconnell-retires-senate-portrait.html
+**‘Ray Gunn’ Review: Welcome to the Future**\
+`Brad Bird’s animated tech noir is set in a world where entertainment executives want to replace humans and everyone’s suspicious of one another.`\
+https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html
 
-**Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’**\
-`In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.`\
-https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html
+**‘Magic Hour’ Review: She’s Hot for Filmmaking**\
+`Harriet Peterson (a terrific Miriam Shor) leads this jumbled comedy-drama about a mother in her 40s who decides to go back to film school.`\
+https://www.nytimes.com/2026/12/17/movies/magic-hour-review-shes-hot-for-filmmaking.html
 
-**Senate Bids Farewell to Mitch McConnell After Historic Tenure**\
-`The longest-serving leader drove a reshaping of the Supreme Court and used arcane rules to partisan advantage, crafting a disputed legacy in an institution he revered.`\
-https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html
+**The Ideas, Moments and Memes That Shaped the Year**\
+`From Jensen Huang’s jackets to Taylor Swift’s wedding, Times Opinion contributors help you make sense of it all.`\
+https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html
 
-**Witnessing a Russia-Ukraine Prisoner Swap**\
-`Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.`\
-https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html
+**‘The Day She Returns’ Review: A Woman in Between Chapters**\
+`The latest from the prolific filmmaker Hong Sang-soo is a bemusing work about a middle-age actress returning to the screen and spending an afternoon doing press interviews.`\
+https://www.nytimes.com/2026/12/17/movies/the-day-she-returns-review.html
 
-**Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger**\
-`Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.`\
-https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html
+**‘Spring Awakening’ Review: A Revival That’s More Elegy Than Rebellion**\
+`The rock musical, with book and lyrics by Steven Sater and music by Duncan Sheik, should be an ode to youth breaking free, not a look-back at teen angst.`\
+https://www.nytimes.com/2026/12/17/theater/spring-awakening-review.html
 
-**House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests**\
-`An ethics subcommittee charged Representative Henry Cuellar, Democrat of Texas, with House rules violations. President Trump had pardoned him of bribery charges in the matter.`\
-https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html
+**Why Are Taffeta Pants Everywhere?**\
+`A ubiquitous style of shiny, colorful trousers has some women worried they’re dressed like everyone else.`\
+https://www.nytimes.com/2026/12/17/style/taffeta-pants-trend-reformation-donni-anthropologie.html
 
-**Elected Officials Call on State to Stop Funding Troubled Queens Hospital**\
-`St. John’s Episcopal Hospital has twice received “immediate jeopardy” citations from regulators this year, indicating patients had been put at risk.`\
-https://www.nytimes.com/2026/12/16/nyregion/queens-hospital-funds-withhold-.html
+**Does RSVPing Yes Mean Anything Anymore?**\
+`Does R.S.V.P.ing yes mean anything? Online, people are venting about events where a large portion of the guest list never shows.`\
+https://www.nytimes.com/2026/12/17/style/rsvp-yes-party-flaky.html
 
-**A New Test Screens for Cancer in the Blood, but Will It Save Lives?**\
-`The F.D.A. approved a cancer test that is popular among longevity enthusiasts, but that doesn’t mean that it saves lives.`\
-https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html
+**What Foods Do You Enjoy Most?**\
+`Are there dishes and treats that bring you comfort and joy during the holidays or any time of year?`\
+https://www.nytimes.com/2026/12/17/learning/what-foods-do-you-enjoy-most.html
 
-**Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down**\
-`The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.`\
-https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
+**Why Influencers Keep Prompting People to Post Code Words**\
+`In Instagram or TikTok captions, influencers or brands “code-bait:” They write a prompt, and a cascade of key words, reflecting thirst for exclusive access, ensues.`\
+https://www.nytimes.com/2026/12/17/style/commenting-code-words-instagram-influencers.html
 
-**Justices Will Consider Appeal of Verdict Against Trump**\
-`Also, Google agrees to allow students to search online without A.I. Here’s the latest at the end of Wednesday.`\
-https://www.nytimes.com/2026/12/16/briefing/supreme-court-trump-carroll-ai-hackers.html
+**How Long Will It Take to Save Up a Down Payment for a Home?**\
+`Gathering the upfront costs of a home can take a household twice as long as it did just before the pandemic.`\
+https://www.nytimes.com/2026/12/17/realestate/down-payments-homes.html
 
-**World Leaders Push Back on Trump Policies at G20 Summit**\
-`There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.`\
-https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html
+**Going Above and Beyond for New York Families**\
+`The work that Children’s Aid does can be life-changing.`\
+https://www.nytimes.com/2026/12/17/opinion/communities-fund-childrens-aid.html
 
-**Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings**\
-`Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.`\
-https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html
+**Word of the Day: facsimile**\
+`This word has appeared in 46 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/17/learning/word-of-the-day-facsimile.html
 
-**Donald Kaufman Has Died. He Created Paint Colors You Couldn’t Pin Down.**\
-`While painting houses to survive as an artist, he was irked by the quality of commercial paint, so he mixed his own and fell into a new career. He was 90.`\
-https://www.nytimes.com/2026/12/16/arts/design/donald-kaufman-dead.html
+**A Prominent Doctor, State Troopers and an Arrest Caught on Camera**\
+`An obstetrician in Hudson, N.Y., walked a careful line for years, guarding the trust of patients while working with law enforcement. But then she accused two troopers of lying.`\
+https://www.nytimes.com/2026/12/17/nyregion/tanya-mays-hudson-doctor-troopers-arrest.html
 
-**An Instagram Post for a Fake Marching Band Led to a Real One**\
-`Roseblud, a musician from the Bronx, posted on social media asking for volunteers to assemble as a fake band for his music video. His message went viral, leading to the creation of a real marching band called the Supernovas.`\
-https://www.nytimes.com/video/nyregion/100000011349098/fake-band-casting-call-real-band.html
+**7 NYC Art Museum Shows to Catch This Holiday Season Before They Close**\
+`The following must-see exhibitions include a pairing of fashions with Met masterworks and a reflection on art’s Pop phase.`\
+https://www.nytimes.com/2026/12/17/arts/last-chance-art-shows.html
 
-**Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion**\
-`The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.`\
-https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html
+**Ask the Therapist’s Best Advice from 2026**\
+`Columnist Lori Gottlieb looks back at some of her favorite letters from 2026.`\
+https://www.nytimes.com/2026/12/17/well/mind/ask-the-therapist-best-letters-2026.html
 
-**What to Know Before Lutnick’s Senate Hearing**\
-`In this episode of “The Call,” the host Natalie Kitroeff calls The Times’s White House Reporter Jonathan Swan to preview Howard Lutnick’s congressional hearing on his involvement in the Nvidia scandal.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011350320/what-to-know-before-lutnicks-senate-hearing.html
+**Inside the Arrest of a Prominent Local Doctor**\
+`The arrest of a prominent obstetrician in Hudson, N.Y, left her hospitalized. Our investigative reporter Andrea Elliott walks through the encounter with the police.`\
+https://www.nytimes.com/video/us/100000011312605/inside-the-arrest-of-a-prominent-local-doctor.html
 
-**JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law**\
-`Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.`\
-https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html
+**Sophie Rain Made $120 Million on OnlyFans. Will AI Take Her Job?**\
+`Sophie Rain is perhaps the most successful adult content creator of her generation. But a new breed of sex bots may render performers like her obsolete.`\
+https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html
 
-**The Year in Pictures 2026: Capturing the Moments That Matter**\
-`Capturing the Moments That Matter`\
-https://www.nytimes.com/interactive/2026/world/year-in-pictures.html
+**How Worried Should We Be About Mispronouncing Names?**\
+`It seems like we should be able to reach consensus. But every language is always in flux.`\
+https://www.nytimes.com/2026/12/17/magazine/mispronouncing-names.html
 
-**At Least 18 Killed and Dozens Still Missing From Mine Collapse in India**\
-`Families worried for loved ones three days after a government-owned mine collapsed in India on Sunday. At least 18 people were killed and dozens were trapped, officials said.`\
-https://www.nytimes.com/video/world/asia/100000011349184/india-mine-explosion-fatalities-west-bengal.html
-
-**No Trump Official Has Faced the Grilling Lutnick Is About to Get**\
-`The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.`\
-https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html
+**Kool DJ Red Alert Signs Off**\
+`The disc jockey was a kingmaker of early hip-hop, breaking records and artists like A Tribe Called Quest on New York radio. He looks back after 43 years on air.`\
+https://www.nytimes.com/2026/12/17/arts/music/kool-dj-red-alert-radio-retirement.html
 
