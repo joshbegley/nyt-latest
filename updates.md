@@ -1,3 +1,7 @@
+**Restaurants and Diners in Limbo as Online Reservation System Goes Dark**\
+`The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.`\
+https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
+
 **Congress Passes Sweeping Bill to Prevent Midair Collisions**\
 `The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.`\
 https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html
