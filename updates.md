@@ -1,3 +1,7 @@
+**‘La Gradiva’ Review: Voyage to Italy, Past and Present**\
+`In this luminous, touching debut feature from Marine Atlan, a group of French high-school students visit Pompeii, a trip to Italy with deeply moving consequences.`\
+https://www.nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html
+
 **Trump Said He’d Keep Vetoing the Epstein Bill. That’s Not How It Works.**\
 `Lawmakers offered a civics lesson as the House voted to override the president.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html
