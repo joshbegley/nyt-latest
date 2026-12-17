@@ -1,6 +1,6 @@
 **Lutnick Blames Everyone but Himself for Advanced Chips Being Sold to China**\
 `Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
-https://www.nytimes.com/2026/12/17/technology/lutnick-blames-everyone-but-himself-for-advanced-chips-being-sold-to-china.html
+https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
 
 **U.S. Population Grows at Slowest Rate in History, Census Numbers Show**\
 `The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.`\
@@ -39,7 +39,7 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 
 **Epstein Files Live Updates: House Votes to Override Trump’s Veto**\
-`Lawmakers voted 415 to 5 in favor of rejecting President Trump’s last-minute veto of legislation that would force the release of more Epstein files.`\
+`Lawmakers voted 415 to 5 in favor of rejecting President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
 **Howard Lutnick in the Hot Seat**\
