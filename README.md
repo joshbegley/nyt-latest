@@ -1,4 +1,8 @@
-**Takeaways From Howard Lutnick’s Senate Testimony**\
+**Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden**\
+`Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or require specific actions by the Justice Department.`\
+https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html
+
+**Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed**\
 `The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.`\
 https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-con
 **TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’**\
 `The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.`\
 https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html
-
-**The Killing of Jacky Liang and the Reckoning It Provoked**\
-`An Asian American listener reflects on her experiences with subway harassment, the shame over it in her community and how Mr. Liang’s story opened space for others to speak.`\
-https://www.nytimes.com/2026/12/17/podcasts/the-daily/jacky-liang-killing-asian-american-community.html
 
