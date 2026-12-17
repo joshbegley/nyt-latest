@@ -1,3 +1,7 @@
+**A Maligned Gen Z Speaks Out. Pay Attention.**\
+`Readers respond to an Opinion guest essay by Lauren Dominguez Chan, a member of Generation Z. Also: Passing the torch.`\
+https://www.nytimes.com/2026/12/17/opinion/gen-z.html
+
 **Senators Ask Nvidia’s Board and Others to Testify**\
 `Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.`\
 https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/podcasts/the-headlines/trump-veto-epstein-fil
 **Today’s Wordle Hints for December 18, 2026**\
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
 https://www.nytimes.com/2026/12/17/crosswords/wordle-review-2008.html
-
-**NYT Strands Hints for December 18, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
-https://www.nytimes.com/2026/12/17/crosswords/strands-sidekick-1020.html
 

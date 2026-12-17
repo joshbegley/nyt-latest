@@ -122,8 +122,8 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 
-**Epstein Files Live Updates: House Votes 415 to 5 to Override Trump’s Veto**\
-`Lawmakers voted overwhelmingly to override President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
+**Epstein Files Live Updates: Senate to Vote on Overriding Trump’s Veto**\
+`House lawmakers voted overwhelmingly to override President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
 **Howard Lutnick in the Hot Seat**\

@@ -1,3 +1,7 @@
+**A Maligned Gen Z Speaks Out. Pay Attention.**\
+`Readers respond to an Opinion guest essay by Lauren Dominguez Chan, a member of Generation Z. Also: Passing the torch.`\
+https://www.nytimes.com/2026/12/17/opinion/gen-z.html
+
 **Senators Ask Nvidia’s Board and Others to Testify**\
 `Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.`\
 https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html
