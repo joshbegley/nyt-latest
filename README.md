@@ -1,3 +1,11 @@
+**Iran War Pushed Global Coal Use to a Record High**\
+`Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.`\
+https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html
+
+**The First Lady Has Done Something Remarkable**\
+`Melania Trump is quietly transforming the parameters of the first lady’s role.`\
+https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html
+
 **Quote of the Day: With Help of A.I., Little Is Safe From Hackers**\
 `Quotation of the Day for Thursday, December 17, 2026.`\
 https://www.nytimes.com/2026/12/17/pageoneplus/quote-of-the-day-with-help-of-ai-little-is-safe-from-hackers.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/16/arts/epic-games-artificial-intelligence.html
 **Tiny Love Stories: ‘Can It Be Pink?’**\
 `Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
 https://www.nytimes.com/2026/12/16/style/tiny-modern-love-stories-can-it-be-pink.html
-
-**The Local: What’s next in Alex Pretti murder case**\
-`Also, FEMA freezes aid to Minnesota.`\
-https://www.nytimes.com/2026/12/16/briefing/jesus-ochoa-pretti-charges.html
-
-**German Far Right, in First Move Since Taking Power, Targets Public TV**\
-`The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.`\
-https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html
 
