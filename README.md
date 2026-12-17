@@ -1,3 +1,11 @@
+**Newsom Vows to Commute 166 Death Sentences After Court Setback**\
+`The governor wants to clear all death row sentences in California, which set off an unprecedented legal battle. He said he would move ahead with commutations that don’t require court approval.`\
+https://www.nytimes.com/2026/12/16/us/newsom-death-row-commutations.html
+
+**‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand**\
+`Timothée Chalamet stars in a brutal cautionary tale about power, Denis Villeneuve’s final contribution to this science-fiction cycle.`\
+https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html
+
 **Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death**\
 `Police Commissioner Jessica Tisch, along with federal officials, announced the charges on Wednesday amid growing concerns about safety in the subway system.`\
 https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollu
 **Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.**\
 `Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.`\
 https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html
-
-**Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter**\
-`Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.`\
-https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html
-
-**NYC Landlords Move to Revive Lawsuit Challenging Mamdani’s Rent Freeze**\
-`On Wednesday, landlords in New York City filed an appeal of a November ruling that had upheld the freeze on nearly one million apartments.`\
-https://www.nytimes.com/2026/12/16/nyregion/rent-stabilized-freeze-nyc-apartments.html
 
