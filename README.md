@@ -1,3 +1,11 @@
+**ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials**\
+`The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.`\
+https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html
+
+**Trump Keeps Siding With Russia. Zelensky Is Fed Up.**\
+`President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.`\
+https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html
+
 **Congress Sends Trump a Bipartisan Public Lands Bill**\
 `The America the Beautiful Act would provide up to $3.6 billion over two years for maintenance projects at national parks and other public sites.`\
 https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-rig
 **Abdul El-Sayed on the Weaponization of Bros and the Monetization of Everything**\
 `“There is a moment of a lot of crisis among young men.”`\
 https://www.nytimes.com/2026/12/17/podcasts/abdul-el-sayed-on-the-weaponization-of-bros-and-the-monetization-of-everything.html
-
-**Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang**\
-`Commerce Secretary Howard Lutnick will face a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales to China.`\
-https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html
-
-**Shots and Prayers**\
-`Religious liberty has American enemies.`\
-https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 
