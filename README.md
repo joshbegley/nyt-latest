@@ -1,3 +1,11 @@
+**Head of NYC Juvenile Jails to Step Down After Death of 15-Year-Old Omari Harrell**\
+`Nancy Ginsburg will leave on Jan. 1, the city’s child welfare agency said. Omari Harrell, a boy who had been stabbed days earlier, died at a detention center in Brooklyn last month.`\
+https://www.nytimes.com/2026/12/17/nyregion/omari-harrell-juvenile-detention-center-death.html
+
+**Who Is Ahead in the Mississippi Governor's Race? Latest 2027 Election Polls**\
+`Track the latest polls in the Mississippi governor election.`\
+https://www.nytimes.com/interactive/polls/mississippi-governor-election-polls-2027.html
+
 **Who Is Ahead in the Kentucky Governor's Race? Latest 2027 Election Polls**\
 `Track the latest polls in the Kentucky governor election.`\
 https://www.nytimes.com/interactive/polls/kentucky-governor-election-polls-2027.html
@@ -130,7 +138,7 @@ https://www.nytimes.com/2026/12/17/briefing/dont-bail.html
 `Stuffed cabbage wedges with buttered chestnuts, a fantastic seasonal stunner.`\
 https://www.nytimes.com/2026/12/17/dining/a-vegetarian-holiday-showstopper-from-yotam-ottolenghi.html
 
-**Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China**\
+**Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China**\
 `Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
 
@@ -171,7 +179,7 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 
 **Epstein Files Live Updates: Senate Votes Overwhelmingly to Override Trump’s Veto**\
-`The vote was 98 to 1 with one abstention. The House already voted 415 to 5 to reject President Trump’s veto of the bill, which is intended to compel the release more Epstein files. The attorney general has vowed to fight the law in court.`\
+`The vote was 98 to 1 with one abstention. The House already voted 415 to 5 to reject President Trump’s veto of the bill, which is intended to compel the release of more Epstein files. The attorney general has vowed to fight the law in court.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
 **Howard Lutnick in the Hot Seat**\
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html
 **Philippine Vice President Sara Duterte Ousted in Impeachment Vote**\
 `Sara Duterte, the vice president of the Philippines and the daughter of former President Rodrigo Duterte, was removed from office after Philippine senators convicted her of amassing unexplained wealth.`\
 https://www.nytimes.com/video/world/asia/100000011351030/sara-duterte-impeachment-philippines.html
-
-**Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says**\
-`The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.`\
-https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html
-
-**Cantor Fitzgerald Gets Defensive on Ties to Howard Lutnick**\
-`The Commerce Secretary is expected to face lawmaker questions about whether his role in the administration helped his former firm — and his sons — to profit.`\
-https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html
 
 **Live Updates: Lutnick Defiant and Defensive in Testimony on Nvidia and Chip Smuggling**\
 `As senators of both parties pressed Commerce Secretary Howard Lutnick about the smuggling of advanced A.I. chips to China, he blamed other Trump administration officials.`\
