@@ -1,3 +1,11 @@
+**Missing New Hampshire Pilot Has Left the U.S., Police Say**\
+`After a two-day search in the woods, the New Hampshire State Police said the pilot, who was under federal supervision for wire and passport fraud convictions, had left the country.`\
+https://www.nytimes.com/2026/12/17/us/new-hampshire-pilot-missing-andrew-mahn.html
+
+**Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns**\
+`The reason remained unclear, but Senator Thom Tillis of North Carolina told one news outlet that Dan Bishop had “refused to move forward with a matter he felt was not justified.”`\
+https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html
+
 **How Pedro Pascal Got Cello Playing Right**\
 `Pedro Pascal spent three months learning the cello for “Behemoth!” Joshua Barone, our classical music editor and critic, describes what makes his performance so convincing.`\
 https://www.nytimes.com/video/arts/music/100000011327054/how-pedro-pascal-got-cello-playing-right.html

@@ -1,3 +1,7 @@
+**Congress Overrides Trump’s Epstein Veto**\
+`Also, the U.S. population grows at slowest rate in history. Here’s the latest at the end of Thursday.`\
+https://www.nytimes.com/2026/12/17/briefing/congress-overrides-trumps-epstein-veto.html
+
 **Missing New Hampshire Pilot Has Left the U.S., Police Say**\
 `After a two-day search in the woods, the New Hampshire State Police said the pilot, who was under federal supervision for wire and passport fraud convictions, had left the country.`\
 https://www.nytimes.com/2026/12/17/us/new-hampshire-pilot-missing-andrew-mahn.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html
 **Congress Sends Trump a Bipartisan Public Lands Bill**\
 `The America the Beautiful Act would provide up to $3.6 billion over two years for maintenance projects at national parks and other public sites.`\
 https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html
-
-**‘La Gradiva’ Review: Voyage to Italy, Past and Present**\
-`In this luminous, touching debut feature from Marine Atlan, a group of French high-school students visit Pompeii, a trip to Italy with deeply moving consequences.`\
-https://www.nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html
 

@@ -1,9 +1,13 @@
+**Missing New Hampshire Pilot Has Left the U.S., Police Say**\
+`After a two-day search in the woods, the New Hampshire State Police said the pilot, who was under federal supervision for wire and passport fraud convictions, had left the country.`\
+https://www.nytimes.com/2026/12/17/us/new-hampshire-pilot-missing-andrew-mahn.html
+
 **How Pedro Pascal Got Cello Playing Right**\
 `Pedro Pascal spent three months learning the cello for “Behemoth!” Joshua Barone, our classical music editor and critic, describes what makes his performance so convincing.`\
 https://www.nytimes.com/video/arts/music/100000011327054/how-pedro-pascal-got-cello-playing-right.html
 
-**Dan Bishop, Who Led Sweeping Election Fraud Inquiry, Resigns**\
-`The reason remained unclear, but Senator Thom Tillis of North Carolina told one news outlet that Mr. Bishop had “refused to move forward with a matter he felt was not justified.”`\
+**Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns**\
+`The reason remained unclear, but Senator Thom Tillis of North Carolina told one news outlet that Dan Bishop had “refused to move forward with a matter he felt was not justified.”`\
 https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html
 
 **James Taylor Says Fire at Massachusetts Home Was Most Likely Electrical**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.h
 **‘La Gradiva’ Review: Voyage to Italy, Past and Present**\
 `In this luminous, touching debut feature from Marine Atlan, a group of French high-school students visit Pompeii, a trip to Italy with deeply moving consequences.`\
 https://www.nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html
-
-**Trump Said He’d Keep Vetoing the Epstein Bill. That’s Not How It Works.**\
-`Lawmakers offered a civics lesson as the House voted to override the president.`\
-https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html
 
