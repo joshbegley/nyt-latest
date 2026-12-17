@@ -1,3 +1,11 @@
+**Lutnick’s Strategy on Chips Is to Blame the Biden Administration**\
+`The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
+https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html
+
+**Live Updates: Lutnick to Testify Before Senators on Nvidia and Jensen Huang**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
+
 **Lutnick’s latest strategy: Blame the Biden administration.**\
 `The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html
