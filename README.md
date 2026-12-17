@@ -1,4 +1,4 @@
-**U.S. Population Grows atLowest Rate in History, Census Says**\
+**U.S. Population Grows at Lowest Rate in History, Census Numbers Show**\
 `The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.`\
 https://www.nytimes.com/2026/12/17/us/census-us-population.html
 
@@ -122,13 +122,13 @@ https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-con
 `Religious liberty has American enemies.`\
 https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 
-**Brian Wilson’s Los Angeles Estate Is for Sale**\
-`The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
-https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
-
 **Tucker Carlson Minus the Wit**\
 `Another makeover will not improve his chances of becoming president.`\
 https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
+
+**Brian Wilson’s Los Angeles Estate Is for Sale**\
+`The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
+https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
 
 **Corrections: Dec. 17, 2026**\
 `Corrections that appeared in print on Thursday, Dec. 17, 2026.`\
