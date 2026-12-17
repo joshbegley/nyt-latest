@@ -1,3 +1,7 @@
+**Late Night Can’t Keep Up With Jensen Huang’s Foreign Affairs**\
+`The Nvidia C.E.O. came in for more ribbing after he admitted to more dalliances with foreigners.`\
+https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html
+
 **Meloni Gives Daughter’s Drawings to South Korean and Japanese Leaders**\
 `During the Group of 20 summit, Prime Minister Giorgia Meloni of Italy gifted illustrations featuring the Asian countries’ flags and languages.`\
 https://www.nytimes.com/video/world/asia/100000011350933/meloni-korea-g20-drawing.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges
 **ABC Extends ‘Jimmy Kimmel Live!’ for Another Year**\
 `The host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.`\
 https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html
-
-**The Jarring AI Chatbot Safety PSA That Has Parents Talking**\
-`A series of videos that dramatize chatbot conversations with children, putting A.I.’s words in parents’ mouths, recalls attention-grabbing P.S.A.s of the past.`\
-https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html
 

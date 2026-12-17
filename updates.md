@@ -1,3 +1,7 @@
+**Late Night Can’t Keep Up With Jensen Huang’s Foreign Affairs**\
+`The Nvidia C.E.O. came in for more ribbing after he admitted to more dalliances with foreigners.`\
+https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html
+
 **Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law**\
 `The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.`\
 https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
