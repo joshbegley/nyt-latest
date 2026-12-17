@@ -1,3 +1,11 @@
+**Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run**\
+`The former vice president also called for “universal health care” and urged Democrats in Congress to be “ruthless.”`\
+https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html
+
+**Immigration in Outright Decline, for First Time Since 1930s**\
+`More people left the country than arrived in the last year, according to the U.S. Census Bureau.`\
+https://www.nytimes.com/2026/12/17/us/census-us-population.html
+
 **How Every House Member Voted to Override Trump’s Veto on the Epstein Bill**\
 `Nearly all members voted to override Mr. Trump’s veto.`\
 https://www.nytimes.com/interactive/2026/12/17/us/house-epstein-veto-override.html

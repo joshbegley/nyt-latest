@@ -1,3 +1,7 @@
+**Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run**\
+`The former vice president also called for “universal health care” and urged Democrats in Congress to be “ruthless.”`\
+https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html
+
 **How Every House Member Voted to Override Trump’s Veto on the Epstein Bill**\
 `Nearly all members voted to override Mr. Trump’s veto.`\
 https://www.nytimes.com/interactive/2026/12/17/us/house-epstein-veto-override.html
@@ -14,8 +18,8 @@ https://www.nytimes.com/2026/12/17/dining/a-vegetarian-holiday-showstopper-from-
 `Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
 
-**U.S. Population Grows at Slowest Rate in History, Census Numbers Show**\
-`The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.`\
+**Immigration in Outright Decline, for First Time Since 1930s**\
+`More people left the country than arrived in the last year, according to the U.S. Census Bureau.`\
 https://www.nytimes.com/2026/12/17/us/census-us-population.html
 
 **A Memory Palace Saved Me From Doomscrolling**\
@@ -162,13 +166,13 @@ https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-mil
 `The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.`\
 https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html
 
-**How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
-`Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
-https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
-
 **Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
 `Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
 https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
+
+**How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
+`Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
+https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
 
 **Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms**\
 `Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.ht
 **36 Hours in Zagreb, Croatia: Things to Do and See**\
 `Nearly seven years after a devastating earthquake, the resilient capital is once again glittering brightly — just in time for its biggest annual celebration.`\
 https://www.nytimes.com/interactive/2026/12/17/travel/things-to-do-zagreb-croatia.html
-
-**5 Cultural Moments That Helped Us Survive 2026**\
-`“MobLand,” Raye and messy ancestors. It may have been a ”tough year,” but the Opinion columnist Tressie McMillan Cottom doesn’t think it was all bad. These are Tressie’s top five cultural moments that helped her get through 2026.`\
-https://www.nytimes.com/video/opinion/100000011344193/5-cultural-moments-that-helped-us-survive-2026.html
 
