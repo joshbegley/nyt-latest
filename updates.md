@@ -1,3 +1,19 @@
+**Don’t Bail**\
+`Do R.S.V.P.s mean anything anymore?`\
+https://www.nytimes.com/2026/12/17/briefing/dont-bail.html
+
+**A Vegetarian Holiday Showstopper From Yotam Ottolenghi**\
+`Stuffed cabbage wedges with buttered chestnuts, a fantastic seasonal stunner.`\
+https://www.nytimes.com/2026/12/17/dining/a-vegetarian-holiday-showstopper-from-yotam-ottolenghi.html
+
+**Lutnick Blames Everyone but Himself for Advanced Chips Being Sold to China**\
+`Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
+https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
+
+**Epstein Files Live Updates: House Votes to Override Trump’s Veto**\
+`Lawmakers voted 415 to 5 in favor of rejecting President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **Lutnick Blames Everyone but Himself for Advanced Chips Being Sold to China**\
 `Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-blames-everyone-but-himself-for-advanced-chips-being-sold-to-china.html

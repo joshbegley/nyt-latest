@@ -1,3 +1,7 @@
+**How Every House Member Voted to Override Trump’s Veto on the Epstein Bill**\
+`Nearly all members voted to override Mr. Trump’s veto.`\
+https://www.nytimes.com/interactive/2026/12/17/us/house-epstein-veto-override.html
+
 **Don’t Bail**\
 `Do R.S.V.P.s mean anything anymore?`\
 https://www.nytimes.com/2026/12/17/briefing/dont-bail.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/2026/12/17/briefing/dont-bail.html
 `Stuffed cabbage wedges with buttered chestnuts, a fantastic seasonal stunner.`\
 https://www.nytimes.com/2026/12/17/dining/a-vegetarian-holiday-showstopper-from-yotam-ottolenghi.html
 
-**Lutnick Blames Everyone but Himself for Advanced Chips Being Sold to China**\
+**Lutnick Blames Everyone but Himself (and Trump) for Chip Sales to China**\
 `Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
 
@@ -91,7 +95,7 @@ https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html
 https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html
 
 **What to Know About Trump’s Epstein Files Veto and a Possible Override**\
-`President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.`\
+`The House voted on Thursday morning to override President Trump’s decision to block the release of more files on the sex offender Jeffrey Epstein, sending the matter to the Senate.`\
 https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html
 
 **TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’**\
@@ -185,8 +189,4 @@ https://www.nytimes.com/interactive/2026/12/17/travel/things-to-do-zagreb-croati
 **5 Cultural Moments That Helped Us Survive 2026**\
 `“MobLand,” Raye and messy ancestors. It may have been a ”tough year,” but the Opinion columnist Tressie McMillan Cottom doesn’t think it was all bad. These are Tressie’s top five cultural moments that helped her get through 2026.`\
 https://www.nytimes.com/video/opinion/100000011344193/5-cultural-moments-that-helped-us-survive-2026.html
-
-**Five Ways the World Made No Sense**\
-`Before the last gasp of 2026, the satirist Frankie McNamara stares into the abyss and tries to make sense of a year full of contradictions. For Opinion’s 26 Lists That Explain 2026, he bristles at a culture that says one thing and does another.`\
-https://www.nytimes.com/video/opinion/100000011344190/five-ways-the-world-made-no-sense.html
 
