@@ -1,3 +1,11 @@
+**Don’t Bail**\
+`Do R.S.V.P.s mean anything anymore?`\
+https://www.nytimes.com/2026/12/17/briefing/dont-bail.html
+
+**A Vegetarian Holiday Showstopper From Yotam Ottolenghi**\
+`Stuffed cabbage wedges with buttered chestnuts, a fantastic seasonal stunner.`\
+https://www.nytimes.com/2026/12/17/dining/a-vegetarian-holiday-showstopper-from-yotam-ottolenghi.html
+
 **Lutnick Blames Everyone but Himself for Advanced Chips Being Sold to China**\
 `Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/video/opinion/100000011344193/5-cultural-moments-that-he
 **Five Ways the World Made No Sense**\
 `Before the last gasp of 2026, the satirist Frankie McNamara stares into the abyss and tries to make sense of a year full of contradictions. For Opinion’s 26 Lists That Explain 2026, he bristles at a culture that says one thing and does another.`\
 https://www.nytimes.com/video/opinion/100000011344190/five-ways-the-world-made-no-sense.html
-
-**How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules**\
-`Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.`\
-https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html
-
-**3 Things A.I. Can’t Take Away From Us**\
-`Similar to Grand Theft Auto VI, Pablo Torre wants you to find freedom and go on a side quest. For Opinion’s 26 Lists That Explain 2026, he shares a few activities that A.I. can’t ruin, including “the premise of surprise.”`\
-https://www.nytimes.com/video/opinion/100000011344177/3-things-ai-cant-take-away-from-us.html
 
