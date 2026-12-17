@@ -1,3 +1,11 @@
+**The Democrats’ Midterm Wave Was Even Bigger Than It Appeared**\
+`By one measure, it was the biggest wave on record, and it burst the  assumption that close elections are inevitable because of a divided nation.`\
+https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html
+
+**Restaurants and Diners in Limbo as Online Reservation System Goes Dark**\
+`The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.`\
+https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
+
 **Delightfully Nonessential Tabletop Objects You Might, In Fact, Need**\
 `To bring extra fanfare to a special meal, try eggcups, cake stands and other items that nod to tradition.`\
 https://www.nytimes.com/2026/12/16/t-magazine/nonessential-tabletop-objects.html

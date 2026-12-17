@@ -1,3 +1,7 @@
+**The Democrats’ Midterm Wave Was Even Bigger Than It Appeared**\
+`By one measure, it was the biggest wave on record, and it burst the  assumption that close elections are inevitable because of a divided nation.`\
+https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html
+
 **Delightfully Nonessential Tabletop Objects You Might, In Fact, Need**\
 `To bring extra fanfare to a special meal, try eggcups, cake stands and other items that nod to tradition.`\
 https://www.nytimes.com/2026/12/16/t-magazine/nonessential-tabletop-objects.html
@@ -46,8 +50,8 @@ https://www.nytimes.com/2026/12/16/nyregion/queens-hospital-funds-withhold-.html
 `The F.D.A. approved a cancer test that is popular among longevity enthusiasts, but that doesn’t mean that it saves lives.`\
 https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html
 
-**Resy Service Is Crippled as Company Fights ‘Suspicious Activity’**\
-`Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.`\
+**Restaurants and Diners in Limbo as Online Reservation System Goes Dark**\
+`The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
 
 **Justices Will Consider Appeal of Verdict Against Trump**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria
 **Elaine Heffner, Who Helped Save ‘The Open Mind’ TV Show, Has Died**\
 `When she was in her 80s, Dr. Heffner found a new career as the executive producer of “The Open Mind,” a long-running interview show. She died at 98.`\
 https://www.nytimes.com/2026/12/16/nyregion/elaine-heffner-dead.html
-
-**Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished**\
-`The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.`\
-https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html
 
