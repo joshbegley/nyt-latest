@@ -1,3 +1,7 @@
+**Britain’s Prime Minister Vows to Abolish House of Lords**\
+`Prime Minister Andy Burnham of Britain pledged to eliminate the House of Lords, a chamber of 800 unelected members that dates back to the 14th century. He proposed replacing it with an elected senate.`\
+https://www.nytimes.com/video/world/europe/100000011351884/burnham-house-lords-elected-senate.html
+
 **F.D.A. Approves Another Powerful GLP-1 for Weight Loss**\
 `The medication, called Glemway, offers another option for patients.`\
 https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html

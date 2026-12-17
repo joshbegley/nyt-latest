@@ -1,3 +1,7 @@
+**Britain’s Prime Minister Vows to Abolish House of Lords**\
+`Prime Minister Andy Burnham of Britain pledged to eliminate the House of Lords, a chamber of 800 unelected members that dates back to the 14th century. He proposed replacing it with an elected senate.`\
+https://www.nytimes.com/video/world/europe/100000011351884/burnham-house-lords-elected-senate.html
+
 **F.D.A. Approves Another Powerful GLP-1 for Weight Loss**\
 `The medication, called Glemway, offers another option for patients.`\
 https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html
 **Assisted Living Home Owner Charged With Manslaughter After Deadly Fire**\
 `A devastating blaze killed 10 people at Gabriel House in Fall River, Mass., last year. The owner plans to plead not guilty, his lawyer said.`\
 https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-charges.html
-
-**ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials**\
-`The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.`\
-https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html
 
