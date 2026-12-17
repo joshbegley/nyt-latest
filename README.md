@@ -1,3 +1,7 @@
+**When Will New Epstein Files Be Released? It Could Take Awhile.**\
+`The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.`\
+https://www.nytimes.com/2026/12/17/us/epstein-files-release.html
+
 **Head of NYC Juvenile Jails to Step Down After Death of 15-Year-Old Omari Harrell**\
 `Nancy Ginsburg will leave on Jan. 1, the city’s child welfare agency said. Omari Harrell, a boy who had been stabbed days earlier, died at a detention center in Brooklyn last month.`\
 https://www.nytimes.com/2026/12/17/nyregion/omari-harrell-juvenile-detention-center-death.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.
 **Lutnick’s Strategy on Chips Is to Blame the Biden Administration**\
 `The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html
-
-**Philippine Vice President Sara Duterte Ousted in Impeachment Vote**\
-`Sara Duterte, the vice president of the Philippines and the daughter of former President Rodrigo Duterte, was removed from office after Philippine senators convicted her of amassing unexplained wealth.`\
-https://www.nytimes.com/video/world/asia/100000011351030/sara-duterte-impeachment-philippines.html
 
 **Live Updates: Lutnick Defiant and Defensive in Testimony on Nvidia and Chip Smuggling**\
 `As senators of both parties pressed Commerce Secretary Howard Lutnick about the smuggling of advanced A.I. chips to China, he blamed other Trump administration officials.`\

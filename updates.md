@@ -1,3 +1,19 @@
+**Head of NYC Juvenile Jails to Step Down After Death of 15-Year-Old Omari Harrell**\
+`Nancy Ginsburg will leave on Jan. 1, the city’s child welfare agency said. Omari Harrell, a boy who had been stabbed days earlier, died at a detention center in Brooklyn last month.`\
+https://www.nytimes.com/2026/12/17/nyregion/omari-harrell-juvenile-detention-center-death.html
+
+**Who Is Ahead in the Mississippi Governor's Race? Latest 2027 Election Polls**\
+`Track the latest polls in the Mississippi governor election.`\
+https://www.nytimes.com/interactive/polls/mississippi-governor-election-polls-2027.html
+
+**Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China**\
+`Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
+https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
+
+**Epstein Files Live Updates: Senate Votes Overwhelmingly to Override Trump’s Veto**\
+`The vote was 98 to 1 with one abstention. The House already voted 415 to 5 to reject President Trump’s veto of the bill, which is intended to compel the release of more Epstein files. The attorney general has vowed to fight the law in court.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **Who Is Ahead in the Kentucky Governor's Race? Latest 2027 Election Polls**\
 `Track the latest polls in the Kentucky governor election.`\
 https://www.nytimes.com/interactive/polls/kentucky-governor-election-polls-2027.html
