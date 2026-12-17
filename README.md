@@ -1,6 +1,6 @@
 **Stocks Rally After Months of Steep Losses**\
 `The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.`\
-https://www.nytimes.com/2026/12/17/business/stocks-rally-after-months-of-steep-losses.html
+https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html
 
 **If Scaring People on Climate Change Didn’t Work, What Will?**\
 `We stopped talking about climate change. Politics can — and should — fix that.`\
