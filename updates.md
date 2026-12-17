@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 17, 2026**\
+`Daniel Bodily’s puzzle has our number.`\
+https://www.nytimes.com/2026/12/16/crosswords/daily-puzzle-2026-12-17.html
+
 **National Park Service Allows Visitors to Bring Guns Into Public Facilities**\
 `The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, service said.`\
 https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html

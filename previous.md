@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 17, 2026**\
+`Daniel Bodily’s puzzle has our number.`\
+https://www.nytimes.com/2026/12/16/crosswords/daily-puzzle-2026-12-17.html
+
 **National Park Service Allows Visitors to Bring Guns Into Public Facilities**\
 `The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, service said.`\
 https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs
 **In Cuba: A Blockade, Hunger and Fear**\
 `Readers respond to two front-page articles about U.S. pressure on Cuba. Also: President Trump the outlandish; exposing the president’s enablers.`\
 https://www.nytimes.com/2026/12/16/opinion/cuba-blockade-hunger.html
-
-**Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says**\
-`The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.`\
-https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html
 
