@@ -1,3 +1,7 @@
+**Takeaways From Howard Lutnick’s Senate Testimony**\
+`The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.`\
+https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html
+
 **Inside Google’s Decision to Roll Out A.I. for Kids**\
 `The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.`\
 https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html
@@ -130,8 +134,8 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 
-**Epstein Files Live Updates: Senate to Vote on Overriding Trump’s Veto**\
-`House lawmakers voted overwhelmingly to override President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
+**Epstein Files Live Updates: Senate Votes on Overriding Trump’s Veto**\
+`House lawmakers already voted overwhelmingly to reject President Trump’s last-minute veto of legislation that would force the release of more Epstein files.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
 **Howard Lutnick in the Hot Seat**\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.
 **The Killing of Jacky Liang and the Reckoning It Provoked**\
 `An Asian American listener reflects on her experiences with subway harassment, the shame over it in her community and how Mr. Liang’s story opened space for others to speak.`\
 https://www.nytimes.com/2026/12/17/podcasts/the-daily/jacky-liang-killing-asian-american-community.html
-
-**NYT Connections Answers for December 18, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
-https://www.nytimes.com/2026/12/17/crosswords/connections-companion-1286.html
 

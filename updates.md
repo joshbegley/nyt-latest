@@ -1,3 +1,11 @@
+**Takeaways From Howard Lutnick’s Senate Testimony**\
+`The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.`\
+https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html
+
+**Epstein Files Live Updates: Senate Votes on Overriding Trump’s Veto**\
+`House lawmakers already voted overwhelmingly to reject President Trump’s last-minute veto of legislation that would force the release of more Epstein files.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **Inside Google’s Decision to Roll Out A.I. for Kids**\
 `The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.`\
 https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html
