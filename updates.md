@@ -1,3 +1,15 @@
+**Congress Sends Trump a Bipartisan Public Lands Bill**\
+`The America the Beautiful Act would provide up to $3.6 billion over two years for maintenance projects at national parks and other public sites.`\
+https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html
+
+**Projects Left Unfinished by Gloria Steinem, Dolores Huerta, Bobby Weir and Others We Lost This Year**\
+`A set of bolo ties, a personal essay, a new sculpture series and other passion projects that will never be completed.`\
+https://www.nytimes.com/interactive/2026/12/17/magazine/unfinished-projects-2026.html
+
+**Live Updates: Lutnick Defiant and Defensive in Testimony on Nvidia and Chip Smuggling**\
+`As senators of both parties pressed Commerce Secretary Howard Lutnick about the smuggling of advanced A.I. chips to China, he blamed other Trump administration officials.`\
+https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
+
 **‘La Gradiva’ Review: Voyage to Italy, Past and Present**\
 `In this luminous, touching debut feature from Marine Atlan, a group of French high-school students visit Pompeii, a trip to Italy with deeply moving consequences.`\
 https://www.nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html
