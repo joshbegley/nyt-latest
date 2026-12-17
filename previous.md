@@ -38,7 +38,7 @@ https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.h
 `December’s king tides will peak around Christmas.`\
 https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
 
-**Live Updates: Lutnick Testifies Before Senators Over Nvidia and China**\
+**Live Updates: Lutnick Is Defiant in Testimony Before Senators**\
 `(No description)`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
 

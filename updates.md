@@ -1,3 +1,7 @@
+**Live Updates: Lutnick Is Defiant in Testimony Before Senators**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
+
 **Epstein Files Live Updates: House Debates Before Vote on Overriding Trump’s Veto**\
 `Speaker Mike Johnson scheduled a vote for Thursday morning that would force the release of more Epstein files, over President Trump’s last-minute veto.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
