@@ -1,3 +1,7 @@
+**Josh Hawley: Republicans Need to Change Course**\
+`If Republicans don’t recalibrate our priorities, we’ll have no path to regaining the majority.`\
+https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html
+
 **What to Know About December’s King Tides in California**\
 `December’s king tides will peak around Christmas.`\
 https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
