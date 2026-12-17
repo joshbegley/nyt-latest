@@ -62,13 +62,13 @@ https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-con
 `Religious liberty has American enemies.`\
 https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 
-**Brian Wilson’s Los Angeles Estate Is for Sale**\
-`The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
-https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
-
 **Tucker Carlson Minus the Wit**\
 `Another makeover will not improve his chances of becoming president.`\
 https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
+
+**Brian Wilson’s Los Angeles Estate Is for Sale**\
+`The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
+https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
 
 **Corrections: Dec. 17, 2026**\
 `Corrections that appeared in print on Thursday, Dec. 17, 2026.`\
@@ -150,7 +150,7 @@ https://www.nytimes.com/2026/12/17/realestate/homes-for-sale-near-nyc.html
 `A teenage girl trains to become a car spinner in Julia Jansch’s documentary about the South African motor sport.`\
 https://www.nytimes.com/2026/12/17/movies/from-dust-we-spin-review.html
 
-**Josh Hawley: We Got a Lot Wrong This Year. Republicans Need to Admit It.**\
+**Josh Hawley: Republicans Need to Change Course**\
 `If Republicans don’t recalibrate our priorities, we’ll have no path to regaining the majority.`\
 https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html
 
