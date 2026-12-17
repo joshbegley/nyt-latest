@@ -1,3 +1,11 @@
+**America’s Population Is Shrinking. What Happens Next?**\
+`What does this mean for a country premised on constant expansion?`\
+https://www.nytimes.com/2026/12/17/opinion/population-census-america.html
+
+**Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
+`The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **When Will New Epstein Files Be Released? It Could Take Awhile.**\
 `The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.`\
 https://www.nytimes.com/2026/12/17/us/epstein-files-release.html

@@ -1,3 +1,7 @@
+**Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips**\
+`The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.`\
+https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html
+
 **America’s Population Is Shrinking. What Happens Next?**\
 `What does this mean for a country premised on constant expansion?`\
 https://www.nytimes.com/2026/12/17/opinion/population-census-america.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates
 **Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
 `The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
-
-**Howard Lutnick in the Hot Seat**\
-`Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.`\
-https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html
 
 **Live Updates: Lutnick Defiant and Defensive in Testimony on Nvidia and Chip Smuggling**\
 `As senators of both parties pressed Commerce Secretary Howard Lutnick about the smuggling of advanced A.I. chips to China, he blamed other Trump administration officials.`\

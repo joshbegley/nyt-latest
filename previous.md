@@ -1,3 +1,7 @@
+**America’s Population Is Shrinking. What Happens Next?**\
+`What does this mean for a country premised on constant expansion?`\
+https://www.nytimes.com/2026/12/17/opinion/population-census-america.html
+
 **When Will New Epstein Files Be Released? It Could Take Awhile.**\
 `The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.`\
 https://www.nytimes.com/2026/12/17/us/epstein-files-release.html
@@ -182,17 +186,13 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 
-**Epstein Files Live Updates: Senate Votes Overwhelmingly to Override Trump’s Veto**\
-`The vote was 98 to 1 with one abstention. The House already voted 415 to 5 to reject President Trump’s veto of the bill, which is intended to compel the release of more Epstein files. The attorney general has vowed to fight the law in court.`\
+**Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
+`The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
 **Howard Lutnick in the Hot Seat**\
 `Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.`\
 https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html
-
-**Lutnick’s Strategy on Chips Is to Blame the Biden Administration**\
-`The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
-https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html
 
 **Live Updates: Lutnick Defiant and Defensive in Testimony on Nvidia and Chip Smuggling**\
 `As senators of both parties pressed Commerce Secretary Howard Lutnick about the smuggling of advanced A.I. chips to China, he blamed other Trump administration officials.`\
