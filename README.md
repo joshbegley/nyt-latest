@@ -1,5 +1,9 @@
 **If Scaring People on Climate Change Didn’t Work, What Will?**\
 `We stopped talking about climate change. Politics can — and should — fix that.`\
+https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html
+
+**If Scaring People on Climate Change Didn’t Work, What Will?**\
+`We stopped talking about climate change. Politics can — and should — fix that.`\
 https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html
 
 **The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-i
 **What’s in the Epstein Bill Trump Vetoed?**\
 `The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html
-
-**Trump Vetoes Epstein Files Bill Minutes Before Deadline**\
-`President Trump vetoed a bill that would compel the Justice Department to release more files from the Jeffrey Epstein investigation. Lawmakers vowed to override the veto.`\
-https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 

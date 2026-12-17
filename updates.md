@@ -1,3 +1,7 @@
+**If Scaring People on Climate Change Didn’t Work, What Will?**\
+`We stopped talking about climate change. Politics can — and should — fix that.`\
+https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html
+
 **The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?**\
 `The court’s chief justice wants a grand jury to examine a bar exam rigging scandal. Her move raises the question: Who should investigate when a state’s highest legal authority is involved?`\
 https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html
