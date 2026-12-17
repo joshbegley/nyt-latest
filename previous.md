@@ -1,3 +1,7 @@
+**Lutnick’s latest strategy: Blame the Biden administration.**\
+`The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
+https://www.nytimes.com/2026/12/17/technology/lutnicks-nvidia-china-raimondo-export-biden-trump.html
+
 **Philippine Vice President Sara Duterte Ousted in Impeachment Vote**\
 `Sara Duterte, the vice president of the Philippines and the daughter of former President Rodrigo Duterte, was removed from office after Philippine senators convicted her of amassing unexplained wealth.`\
 https://www.nytimes.com/video/world/asia/100000011351030/sara-duterte-impeachment-philippines.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.h
 **‘Ray Gunn’ Review: Welcome to the Future**\
 `Brad Bird’s animated tech noir is set in a world where entertainment executives want to replace humans and everyone’s suspicious of one another.`\
 https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html
-
-**‘Magic Hour’ Review: She’s Hot for Filmmaking**\
-`Harriet Peterson (a terrific Miriam Shor) leads this jumbled comedy-drama about a mother in her 40s who decides to go back to film school.`\
-https://www.nytimes.com/2026/12/17/movies/magic-hour-review-shes-hot-for-filmmaking.html
 

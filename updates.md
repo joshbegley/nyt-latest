@@ -1,3 +1,7 @@
+**Lutnick’s latest strategy: Blame the Biden administration.**\
+`The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
+https://www.nytimes.com/2026/12/17/technology/lutnicks-nvidia-china-raimondo-export-biden-trump.html
+
 **Philippine Vice President Sara Duterte Ousted in Impeachment Vote**\
 `Sara Duterte, the vice president of the Philippines and the daughter of former President Rodrigo Duterte, was removed from office after Philippine senators convicted her of amassing unexplained wealth.`\
 https://www.nytimes.com/video/world/asia/100000011351030/sara-duterte-impeachment-philippines.html
