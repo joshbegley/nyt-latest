@@ -1,3 +1,11 @@
+**Senators Ask Nvidia’s Board and Others to Testify**\
+`Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.`\
+https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html
+
+**Assisted Living Home Owner Charged With Manslaughter After Deadly Fire**\
+`A devastating blaze killed 10 people at Gabriel House in Fall River, Mass., last year. The owner plans to plead not guilty, his lawyer said.`\
+https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-charges.html
+
 **ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials**\
 `The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.`\
 https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/17/crosswords/wordle-review-2008.html
 **NYT Strands Hints for December 18, 2026**\
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
 https://www.nytimes.com/2026/12/17/crosswords/strands-sidekick-1020.html
-
-**France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor**\
-`The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.`\
-https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html
-
-**Abdul El-Sayed on the Weaponization of Bros and the Monetization of Everything**\
-`“There is a moment of a lot of crisis among young men.”`\
-https://www.nytimes.com/2026/12/17/podcasts/abdul-el-sayed-on-the-weaponization-of-bros-and-the-monetization-of-everything.html
 
