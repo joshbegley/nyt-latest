@@ -1,3 +1,11 @@
+**Newsom Vows to Commute 166 Death Sentences After Court Setback**\
+`The governor wants to clear all death row sentences in California, which set off an unprecedented legal battle. He said he would move ahead with commutations that don’t require court approval.`\
+https://www.nytimes.com/2026/12/16/us/newsom-death-row-commutations.html
+
+**‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand**\
+`Timothée Chalamet stars in a brutal cautionary tale about power, Denis Villeneuve’s final contribution to this science-fiction cycle.`\
+https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html
+
 **Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’**\
 `In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.`\
 https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html
