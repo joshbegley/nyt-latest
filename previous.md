@@ -1,3 +1,11 @@
+**Trump’s Push to Install White House Ally at Watchdog Agency Collapses**\
+`Senators left Eric Ueland, the president’s pick to head the Government Accountability Office, off a list of nominees headed for end-of-year confirmation votes.`\
+https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html
+
+**Girl, 9, Dies After Being Found in St. Louis School’s HVAC System**\
+`The student died at a hospital after she was found unconscious in the public school’s heating, ventilation and cooling system, the authorities said.`\
+https://www.nytimes.com/2026/12/17/us/girl-dies-hvac-st-louis-elementary-school.html
+
 **How Polluters Have Gone Unpunished Under Trump**\
 `The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.`\
 https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/17/us/census-us-population.html
 **A Memory Palace Saved Me From Doomscrolling**\
 `The author Mary Harrington explains how an ancient memory technique can help us escape from the prison of the internet.`\
 https://www.nytimes.com/video/opinion/100000011349172/a-memory-palace-saved-me-from-doomscrolling.html
-
-**Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device**\
-`The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a phone at anything.`\
-https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html
-
-**Smithsonian Taps Head of Its Air and Space Museum as Acting Secretary**\
-`Christopher U. Browne will direct the institution, which is under fire from the Trump administration, as it works to replace its departing leader, Lonnie G. Bunch.`\
-https://www.nytimes.com/2026/12/17/arts/design/smithsonian-christopher-browne-acting-secretary.html
 

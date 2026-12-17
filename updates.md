@@ -1,3 +1,11 @@
+**Trump’s Push to Install White House Ally at Watchdog Agency Collapses**\
+`Senators left Eric Ueland, the president’s pick to head the Government Accountability Office, off a list of nominees headed for end-of-year confirmation votes.`\
+https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html
+
+**Girl, 9, Dies After Being Found in St. Louis School’s HVAC System**\
+`The student died at a hospital after she was found unconscious in the public school’s heating, ventilation and cooling system, the authorities said.`\
+https://www.nytimes.com/2026/12/17/us/girl-dies-hvac-st-louis-elementary-school.html
+
 **How Polluters Have Gone Unpunished Under Trump**\
 `The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.`\
 https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html
