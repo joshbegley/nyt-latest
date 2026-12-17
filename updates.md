@@ -1,3 +1,15 @@
+**F.D.A. Approves Another Powerful GLP-1 for Weight Loss**\
+`The medication, called Glemway, offers another option for patients.`\
+https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html
+
+**Hochul Signs Law Adding Safeguards to NY Child-Custody Procedures**\
+`Kyra’s Law requires family courts to consider allegations of abuse and domestic violence when making child custody and visitation decisions.`\
+https://www.nytimes.com/2026/12/17/nyregion/ny-custody-safety-reform-hochul.html
+
+**Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick**\
+`Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html
+
 **Congress Overrides Trump’s Epstein Veto**\
 `Also, the U.S. population grows at slowest rate in history. Here’s the latest at the end of Thursday.`\
 https://www.nytimes.com/2026/12/17/briefing/congress-overrides-trumps-epstein-veto.html

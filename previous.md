@@ -1,3 +1,11 @@
+**F.D.A. Approves Another Powerful GLP-1 for Weight Loss**\
+`The medication, called Glemway, offers another option for patients.`\
+https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html
+
+**Hochul Signs Law Adding Safeguards to NY Child-Custody Procedures**\
+`Kyra’s Law requires family courts to consider allegations of abuse and domestic violence when making child custody and visitation decisions.`\
+https://www.nytimes.com/2026/12/17/nyregion/ny-custody-safety-reform-hochul.html
+
 **Congress Overrides Trump’s Epstein Veto**\
 `Also, the U.S. population grows at slowest rate in history. Here’s the latest at the end of Thursday.`\
 https://www.nytimes.com/2026/12/17/briefing/congress-overrides-trumps-epstein-veto.html
@@ -63,7 +71,7 @@ https://www.nytimes.com/2026/12/17/us/politics/the-latest.html
 https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html
 
 **Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick**\
-`Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.`\
+`Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html
 
 **National Park Passes Will Not Feature Trump’s Face in 2027**\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-cha
 **ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials**\
 `The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.`\
 https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html
-
-**Trump Keeps Siding With Russia. Zelensky Is Fed Up.**\
-`President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.`\
-https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html
-
-**Congress Sends Trump a Bipartisan Public Lands Bill**\
-`The America the Beautiful Act would provide up to $3.6 billion over two years for maintenance projects at national parks and other public sites.`\
-https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html
 
