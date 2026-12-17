@@ -1,3 +1,19 @@
+**Congress Sends Bill Banning Chinese Cars to Trump**\
+`The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.`\
+https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html
+
+**Lutnick Says Indictments Coming for Alice Huang and Kang Wei**\
+`During a Senate hearing, the commerce department secretary said that the Department of Justice would soon indict the woman at the center of a scandal embroiling Nvidia.`\
+https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html
+
+**Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China**\
+`Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
+https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
+
+**Epstein Files Live Updates: House Votes 415 to 5 to Override Trump’s Veto**\
+`Lawmakers voted overwhelmingly to override President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run**\
 `The former vice president also called for “universal health care” and urged Democrats in Congress to be “ruthless.”`\
 https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html

@@ -1,3 +1,11 @@
+**Congress Sends Bill Banning Chinese Cars to Trump**\
+`The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.`\
+https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html
+
+**Lutnick Says Indictments Coming for Alice Huang and Kang Wei**\
+`During a Senate hearing, the commerce department secretary said that the Department of Justice would soon indict the woman at the center of a scandal embroiling Nvidia.`\
+https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html
+
 **Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run**\
 `The former vice president also called for “universal health care” and urged Democrats in Congress to be “ruthless.”`\
 https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html
@@ -14,7 +22,7 @@ https://www.nytimes.com/2026/12/17/briefing/dont-bail.html
 `Stuffed cabbage wedges with buttered chestnuts, a fantastic seasonal stunner.`\
 https://www.nytimes.com/2026/12/17/dining/a-vegetarian-holiday-showstopper-from-yotam-ottolenghi.html
 
-**Lutnick Blames Everyone but Himself (and Trump) for Chip Sales to China**\
+**Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China**\
 `Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
 
@@ -54,8 +62,8 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 
-**Epstein Files Live Updates: House Votes to Override Trump’s Veto**\
-`Lawmakers voted 415 to 5 in favor of rejecting President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
+**Epstein Files Live Updates: House Votes 415 to 5 to Override Trump’s Veto**\
+`Lawmakers voted overwhelmingly to override President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
 **Howard Lutnick in the Hot Seat**\
@@ -142,13 +150,13 @@ https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-con
 `Religious liberty has American enemies.`\
 https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 
-**Tucker Carlson Minus the Wit**\
-`Another makeover will not improve his chances of becoming president.`\
-https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
-
 **Brian Wilson’s Los Angeles Estate Is for Sale**\
 `The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
 https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
+
+**Tucker Carlson Minus the Wit**\
+`Another makeover will not improve his chances of becoming president.`\
+https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
 
 **Corrections: Dec. 17, 2026**\
 `Corrections that appeared in print on Thursday, Dec. 17, 2026.`\
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.ht
 **Meet the Oscar Whisperer Who’s in It for the Sheer Love of Movies**\
 `Colleen Camp has a memorable turn in “Club Kid,” but her biggest role may be offscreen as an influential voice during awards season. Just ask Alexander Payne.`\
 https://www.nytimes.com/2026/12/17/movies/oscar-colleen-camp-club-kid.html
-
-**Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?**\
-`The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.`\
-https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html
-
-**36 Hours in Zagreb, Croatia: Things to Do and See**\
-`Nearly seven years after a devastating earthquake, the resilient capital is once again glittering brightly — just in time for its biggest annual celebration.`\
-https://www.nytimes.com/interactive/2026/12/17/travel/things-to-do-zagreb-croatia.html
 
