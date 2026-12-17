@@ -1,3 +1,15 @@
+**While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair**\
+`Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.`\
+https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html
+
+**A Closer Look at Robin Williams’s Dance Number in ‘The Birdcage,’ 30 Years On**\
+`Thirty years ago, Vincent Paterson created a miniature spectacle for Robin Williams in “The Birdcage.” It merits a fresh round of applause — and a closer look.`\
+https://www.nytimes.com/2026/12/17/arts/dance/the-birdcage-dance-robin-williams-fosse.html
+
+**She Crossed a Continent to Be Closer to Family. What Would $400,000 Buy Her in Queens?**\
+`Aiming to live within 10 minutes of her daughter, an Alaskan searched Woodside and Sunnyside for a one-bedroom she could retire in.`\
+https://www.nytimes.com/quiz/2026/12/17/realestate/queens-sunnyside-woodside-new-york-city-homes-sale.html
+
 **Andy Burnham Lays Out 10 Year Plan for UK**\
 `Prime Minister Andy Burnham will outline a long-term policy agenda that could reshape the country if voters give him the time in office.`\
 https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html

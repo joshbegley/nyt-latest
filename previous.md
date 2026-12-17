@@ -1,3 +1,15 @@
+**While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair**\
+`Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.`\
+https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html
+
+**A Closer Look at Robin Williams’s Dance Number in ‘The Birdcage,’ 30 Years On**\
+`Thirty years ago, Vincent Paterson created a miniature spectacle for Robin Williams in “The Birdcage.” It merits a fresh round of applause — and a closer look.`\
+https://www.nytimes.com/2026/12/17/arts/dance/the-birdcage-dance-robin-williams-fosse.html
+
+**She Crossed a Continent to Be Closer to Family. What Would $400,000 Buy Her in Queens?**\
+`Aiming to live within 10 minutes of her daughter, an Alaskan searched Woodside and Sunnyside for a one-bedroom she could retire in.`\
+https://www.nytimes.com/quiz/2026/12/17/realestate/queens-sunnyside-woodside-new-york-city-homes-sale.html
+
 **Andy Burnham Lays Out 10 Year Plan for UK**\
 `Prime Minister Andy Burnham will outline a long-term policy agenda that could reshape the country if voters give him the time in office.`\
 https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html
@@ -46,13 +58,13 @@ https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html
 `Quotation of the Day for Thursday, December 17, 2026.`\
 https://www.nytimes.com/2026/12/17/pageoneplus/quote-of-the-day-with-help-of-ai-little-is-safe-from-hackers.html
 
-**Fake Field Hockey Players Had One Goal: Getting to Arizona**\
-`After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.`\
-https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html
-
 **Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times**\
 `As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.`\
 https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html
+
+**Fake Field Hockey Players Had One Goal: Getting to Arizona**\
+`After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.`\
+https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html
 
 **From the Front Page: The Wright Brothers Take Flight on Dec. 17, 1903**\
 `Orville and Wilbur Wright made the first sustained, controlled, powered airplane flights near Kitty Hawk, N.C.`\
@@ -185,16 +197,4 @@ https://www.nytimes.com/video/world/asia/100000011349184/india-mine-explosion-fa
 **No Trump Official Has Faced the Grilling Lutnick Is About to Get**\
 `The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.`\
 https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html
-
-**6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand**\
-`Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.`\
-https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html
-
-**The Good List: 6 Things to Add Joy to Your Day**\
-`Bird census, niche museums and the best of the best-ofs.`\
-https://www.nytimes.com/2026/12/16/briefing/16-the-good-list-dreams-book-subscription.html
-
-**The Resurgence of Hamas**\
-`Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.`\
-https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html
 
