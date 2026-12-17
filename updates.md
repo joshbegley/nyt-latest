@@ -1,3 +1,11 @@
+**Inside Google’s Decision to Roll Out A.I. for Kids**\
+`The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.`\
+https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html
+
+**When Everything Else Is Hard, Make Breakfast for Dinner**\
+`These frittatas, Dutch babies, omelets and more use up that carton of eggs in your fridge in delicious (and easy) fashion.`\
+https://www.nytimes.com/2026/12/17/dining/when-everything-else-is-hard-make-breakfast-for-dinner.html
+
 **Epstein Files Live Updates: Senate to Vote on Overriding Trump’s Veto**\
 `House lawmakers voted overwhelmingly to override President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
