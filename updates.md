@@ -1,3 +1,19 @@
+**What’s in the Epstein Bill Trump Vetoed?**\
+`The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html
+
+**Trump Vetoes Epstein Files Bill Minutes Before Deadline**\
+`President Trump vetoed a bill that would compel the Justice Department to release more files from the Jeffrey Epstein investigation. Lawmakers vowed to override the veto.`\
+https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
+
+**Live Updates: Lutnick Faces Grilling Over Nvidia and China**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
+
+**Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms**\
+`Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.`\
+https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html
+
 **Live Updates: Lutnick Faces Critical Senate as Nvidia and China Concerns Mount**\
 `(No description)`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony

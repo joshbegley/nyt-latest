@@ -1,6 +1,10 @@
+**What’s in the Epstein Bill Trump Vetoed?**\
+`The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html
+
 **Trump Vetoes Epstein Files Bill Minutes Before Deadline**\
 `President Trump vetoed a bill that would compel the Justice Department to release more files from the Jeffrey Epstein investigation. Lawmakers vowed to override the veto.`\
-https://www.nytimes.com/video/us/politics/100000011351233/trump-veto-epstein-files-bill.html
+https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 
 **European Central Bank Raises Rates for Third Time This Year**\
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
@@ -34,7 +38,7 @@ https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.h
 `December’s king tides will peak around Christmas.`\
 https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
 
-**Live Updates: Lutnick Faces Critical Senate as Nvidia and China Concerns Mount**\
+**Live Updates: Lutnick Faces Grilling Over Nvidia and China**\
 `(No description)`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
 
@@ -126,9 +130,9 @@ https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdo
 `Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
 https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
 
-**Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms**\
+**Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms**\
 `Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.`\
-https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html
+https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html
 
 **Meet the Oscar Whisperer Who’s in It for the Sheer Love of Movies**\
 `Colleen Camp has a memorable turn in “Club Kid,” but her biggest role may be offscreen as an influential voice during awards season. Just ask Alexander Payne.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/movies/from-dust-we-spin-review.html
 **Josh Hawley: Republicans Need to Change Course**\
 `If Republicans don’t recalibrate our priorities, we’ll have no path to regaining the majority.`\
 https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html
-
-**Arm Race: Inside the Labs Trying to Build Intelligent Robots**\
-`Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.`\
-https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html
 
