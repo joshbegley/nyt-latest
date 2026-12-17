@@ -1,3 +1,7 @@
+**Epstein Files Live Updates: Senate to Vote on Overriding Trump’s Veto**\
+`House lawmakers voted overwhelmingly to override President Trump’s last-minute veto of legislation that would force the release of more Epstein files. The measure now goes to the Senate for a vote.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **A Maligned Gen Z Speaks Out. Pay Attention.**\
 `Readers respond to an Opinion guest essay by Lauren Dominguez Chan, a member of Generation Z. Also: Passing the torch.`\
 https://www.nytimes.com/2026/12/17/opinion/gen-z.html

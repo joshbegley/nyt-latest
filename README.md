@@ -1,3 +1,7 @@
+**When Everything Else Is Hard, Make Breakfast for Dinner**\
+`These frittatas, Dutch babies, omelets and more use up that carton of eggs in your fridge in delicious (and easy) fashion.`\
+https://www.nytimes.com/2026/12/17/dining/when-everything-else-is-hard-make-breakfast-for-dinner.html
+
 **A Maligned Gen Z Speaks Out. Pay Attention.**\
 `Readers respond to an Opinion guest essay by Lauren Dominguez Chan, a member of Generation Z. Also: Passing the torch.`\
 https://www.nytimes.com/2026/12/17/opinion/gen-z.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/crosswords/connections-companion-1286.html
 **Trump Vetoes Epstein Files Bill, and Google Reverses Course on A.I. in Schools**\
 `Plus, the rise of the golden kiwi.`\
 https://www.nytimes.com/2026/12/17/podcasts/the-headlines/trump-veto-epstein-files-bill-google-ai-schools-golden-kiwi.html
-
-**Today’s Wordle Hints for December 18, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 18, 2026.`\
-https://www.nytimes.com/2026/12/17/crosswords/wordle-review-2008.html
 
