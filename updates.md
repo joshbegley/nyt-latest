@@ -1,3 +1,11 @@
+**Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage**\
+`Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.`\
+https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html
+
+**Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick**\
+`Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html
+
 **Scholastic Publishing Names Sasha Quinton as Its Next CEO**\
 `Sasha Quinton, the president of Scholastic’s children’s book group, will become the first woman to lead the company since its founding in 1920.`\
 https://www.nytimes.com/2026/12/17/books/scholastic-publisher-sasha-quinton.html
