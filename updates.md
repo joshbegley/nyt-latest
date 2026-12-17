@@ -1,3 +1,11 @@
+**Iran War Pushed Global Coal Use to a Record High**\
+`Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.`\
+https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html
+
+**The First Lady Has Done Something Remarkable**\
+`Melania Trump is quietly transforming the parameters of the first lady’s role.`\
+https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html
+
 **Quote of the Day: With Help of A.I., Little Is Safe From Hackers**\
 `Quotation of the Day for Thursday, December 17, 2026.`\
 https://www.nytimes.com/2026/12/17/pageoneplus/quote-of-the-day-with-help-of-ai-little-is-safe-from-hackers.html
