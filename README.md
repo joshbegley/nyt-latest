@@ -1,3 +1,7 @@
+**An mRNA Vaccine Shows Promise for Bladder Cancer**\
+`Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.`\
+https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html
+
 **What to Know About Trump’s Epstein Files Veto and a Possible Override**\
 `President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.`\
 https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/style/commenting-code-words-instagram-influen
 **How Long Will It Take to Save Up a Down Payment for a Home?**\
 `Gathering the upfront costs of a home can take a household twice as long as it did just before the pandemic.`\
 https://www.nytimes.com/2026/12/17/realestate/down-payments-homes.html
-
-**Going Above and Beyond for New York Families**\
-`The work that Children’s Aid does can be life-changing.`\
-https://www.nytimes.com/2026/12/17/opinion/communities-fund-childrens-aid.html
 
