@@ -1,3 +1,7 @@
+**Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage**\
+`Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.`\
+https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html
+
 **Scholastic Publishing Names Sasha Quinton as Its Next CEO**\
 `Sasha Quinton, the president of Scholastic’s children’s book group, will become the first woman to lead the company since its founding in 1920.`\
 https://www.nytimes.com/2026/12/17/books/scholastic-publisher-sasha-quinton.html
@@ -18,7 +22,7 @@ https://www.nytimes.com/2026/12/17/dining/a-persian-feast.html
 `Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.`\
 https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html
 
-**Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress**\
+**Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick**\
 `Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html
 
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/17/insider/the-joe-rogan-effect.html
 **A Deodorant Brand Inspired by ‘The Iliad’ Opens a London Shop**\
 `Plus: antique indigo cushions, an exhibition that’s part sound bath and more from T Magazine.`\
 https://www.nytimes.com/2026/12/17/t-magazine/to-my-ships-deodorant-london.html
-
-**Congress Sends Bill Banning Chinese Cars to Trump**\
-`The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.`\
-https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html
 
 **Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
 `The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\

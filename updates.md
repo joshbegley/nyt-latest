@@ -1,3 +1,11 @@
+**Scholastic Publishing Names Sasha Quinton as Its Next CEO**\
+`Sasha Quinton, the president of Scholastic’s children’s book group, will become the first woman to lead the company since its founding in 1920.`\
+https://www.nytimes.com/2026/12/17/books/scholastic-publisher-sasha-quinton.html
+
+**Stocks Rally After Weeks of Steep Losses**\
+`The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.`\
+https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html
+
 **Your Algorithm Loves a Face Lift Recovery**\
 `Hiding out after a procedure, or posting right through it?`\
 https://www.nytimes.com/2026/12/17/style/your-algorithm-loves-a-face-lift-recovery.html
