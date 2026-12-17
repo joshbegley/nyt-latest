@@ -1,3 +1,7 @@
+**Lutnick Blames Everyone but Himself for Advanced Chips Being Sold to China**\
+`Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
+https://www.nytimes.com/2026/12/17/technology/lutnick-blames-everyone-but-himself-for-advanced-chips-being-sold-to-china.html
+
 **U.S. Population Grows at Slowest Rate in History, Census Numbers Show**\
 `The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.`\
 https://www.nytimes.com/2026/12/17/us/census-us-population.html
@@ -34,8 +38,8 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
 
-**Epstein Files Live Updates: House Votes on Overriding Trump’s Veto**\
-`Lawmakers spoke overwhelmingly in favor of rejecting President Trump’s last-minute veto of legislation that would force the release of more Epstein files.`\
+**Epstein Files Live Updates: House Votes to Override Trump’s Veto**\
+`Lawmakers voted 415 to 5 in favor of rejecting President Trump’s last-minute veto of legislation that would force the release of more Epstein files.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
 **Howard Lutnick in the Hot Seat**\
@@ -62,7 +66,7 @@ https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.h
 `December’s king tides will peak around Christmas.`\
 https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
 
-**Live Updates: Lutnick Defiant in Senate Testimony on Nvidia and China**\
+**Live Updates: Senators Grill Defiant Lutnick on Nvidia and China**\
 `(No description)`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
 
@@ -146,13 +150,13 @@ https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-mil
 `The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.`\
 https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html
 
-**Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
-`Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
-https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
-
 **How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
 `Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
 https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
+
+**Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
+`Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
+https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
 
 **Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms**\
 `Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campai
 **3 Things A.I. Can’t Take Away From Us**\
 `Similar to Grand Theft Auto VI, Pablo Torre wants you to find freedom and go on a side quest. For Opinion’s 26 Lists That Explain 2026, he shares a few activities that A.I. can’t ruin, including “the premise of surprise.”`\
 https://www.nytimes.com/video/opinion/100000011344177/3-things-ai-cant-take-away-from-us.html
-
-**Is a Gun Control Law Making This Synagogue Less Safe?**\
-`At a time of spreading antisemitism, members of a volunteer security team at a Maryland synagogue carried guns while walking to Sabbath services until a new county law was passed.`\
-https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html
 
