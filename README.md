@@ -30,7 +30,7 @@ https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sale
 `What does this mean for a country premised on constant expansion?`\
 https://www.nytimes.com/2026/12/17/opinion/population-census-america.html
 
-**When Will New Epstein Files Be Released? It Could Take a While.**\
+**When Will New Epstein Files Be Released? It Could Take Awhile.**\
 `The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.`\
 https://www.nytimes.com/2026/12/17/us/epstein-files-release.html
 
@@ -54,7 +54,7 @@ https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-releas
 `Track the latest polls in the Louisiana governor election.`\
 https://www.nytimes.com/interactive/polls/louisiana-governor-election-polls-2027.html
 
-**What to Know About the Historic Decline in U.S. Immigration**\
+**Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration**\
 `For the first time since the 1930s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.`\
 https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html
 

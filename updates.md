@@ -1,3 +1,7 @@
+**Nathan Leftenant, Part of Cameo’s ‘Word Up!’ Hit, Has Died**\
+`A founding member of the hit-making group, he was a trumpeter, songwriter and vocalist. He died at 73.`\
+https://www.nytimes.com/2026/12/17/arts/music/nathan-leftenant-dead.html
+
 **Stocks Rally After Months of Steep Losses**\
 `The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.`\
 https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html
