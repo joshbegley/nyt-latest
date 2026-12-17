@@ -1,4 +1,4 @@
-**U.S. Population Grows at Lowest Rate in History, Census Numbers Show**\
+**U.S. Population Grows at Slowest Rate in History, Census Numbers Show**\
 `The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.`\
 https://www.nytimes.com/2026/12/17/us/census-us-population.html
 
