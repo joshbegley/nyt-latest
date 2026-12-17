@@ -1,9 +1,13 @@
+**Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death**\
+`Police Commissioner Jessica Tisch, along with federal officials, announced the charges on Wednesday amid growing concerns about safety in the subway system.`\
+https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html
+
 **Senate Unveils McConnell Portrait During Farewell**\
 `The Senate bid farewell to Senator Mitch McConnell with the unveiling of his official portrait on Wednesday. The Kentucky Republican was the longest-serving Senate leader in history.`\
 https://www.nytimes.com/video/us/politics/100000011349862/mitch-mcconnell-retires-senate-portrait.html
 
 **Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’**\
-`In reviewing the past year, Prime Minister Mark Carney said that he is working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.`\
+`In reviewing the past year, Prime Minister Mark Carney of Canada said that he is working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.`\
 https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html
 
 **Senate Bids Farewell to Mitch McConnell After Historic Tenure**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investi
 **NYC Landlords Move to Revive Lawsuit Challenging Mamdani’s Rent Freeze**\
 `On Wednesday, landlords in New York City filed an appeal of a November ruling that had upheld the freeze on nearly one million apartments.`\
 https://www.nytimes.com/2026/12/16/nyregion/rent-stabilized-freeze-nyc-apartments.html
-
-**My Grandchild’s Bad Behavior Is Enabled by Her Parents. Can I Tell Them So?**\
-`Is there any tactful way I can approach this without being a meddling grandmother?`\
-https://www.nytimes.com/2026/12/16/magazine/grandchild-tantrum-parenting-ethics.html
 

@@ -1,3 +1,11 @@
+**Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death**\
+`Police Commissioner Jessica Tisch, along with federal officials, announced the charges on Wednesday amid growing concerns about safety in the subway system.`\
+https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html
+
+**Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’**\
+`In reviewing the past year, Prime Minister Mark Carney of Canada said that he is working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.`\
+https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html
+
 **Senate Unveils McConnell Portrait During Farewell**\
 `The Senate bid farewell to Senator Mitch McConnell with the unveiling of his official portrait on Wednesday. The Kentucky Republican was the longest-serving Senate leader in history.`\
 https://www.nytimes.com/video/us/politics/100000011349862/mitch-mcconnell-retires-senate-portrait.html
