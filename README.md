@@ -1,3 +1,11 @@
+**How Pedro Pascal Got Cello Playing Right**\
+`Pedro Pascal spent three months learning the cello for “Behemoth!” Joshua Barone, our classical music editor and critic, describes what makes his performance so convincing.`\
+https://www.nytimes.com/video/arts/music/100000011327054/how-pedro-pascal-got-cello-playing-right.html
+
+**Dan Bishop, Who Led Sweeping Election Fraud Inquiry, Resigns**\
+`The reason remained unclear, but Senator Thom Tillis of North Carolina told one news outlet that Mr. Bishop had “refused to move forward with a matter he felt was not justified.”`\
+https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html
+
 **James Taylor Says Fire at Massachusetts Home Was Most Likely Electrical**\
 `A blaze destroyed the Berkshires home of the Grammy-winning singer last week. He said he and his family were helping host a holiday party in Boston at the time.`\
 https://www.nytimes.com/2026/12/17/us/james-taylor-massachusetts-house-electrical-fire.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html
 **Trump Said He’d Keep Vetoing the Epstein Bill. That’s Not How It Works.**\
 `Lawmakers offered a civics lesson as the House voted to override the president.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html
-
-**What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?**\
-`Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.`\
-https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html
-
-**Christmas at the Supreme Court Has Not Always Been Merry**\
-`Its holiday party has a surprisingly contentious history.`\
-https://www.nytimes.com/2026/12/17/us/politics/the-docket-supreme-court-christmas.html
 

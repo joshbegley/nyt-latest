@@ -1,3 +1,11 @@
+**James Taylor Says Fire at Massachusetts Home Was Most Likely Electrical**\
+`A blaze destroyed the Berkshires home of the Grammy-winning singer last week. He said he and his family were helping host a holiday party in Boston at the time.`\
+https://www.nytimes.com/2026/12/17/us/james-taylor-massachusetts-house-electrical-fire.html
+
+**Republicans and Democrats Press Lutnick Over Nvidia Scandal**\
+`Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on Thursday, over concerns that advanced A.I. chips were smuggled to China.`\
+https://www.nytimes.com/video/us/100000011351575/lutnick-nvidia-huang-senate-testimony.html
+
 **Here’s the latest.**\
 `(No description)`\
 https://www.nytimes.com/2026/12/17/us/politics/the-latest.html
