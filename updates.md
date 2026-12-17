@@ -1,3 +1,15 @@
+**Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device**\
+`The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a phone at anything.`\
+https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html
+
+**Smithsonian Taps Head of Its Air and Space Museum as Acting Secretary**\
+`Christopher U. Browne will direct the institution, which is under fire from the Trump administration, as it works to replace its departing leader, Lonnie G. Bunch.`\
+https://www.nytimes.com/2026/12/17/arts/design/smithsonian-christopher-browne-acting-secretary.html
+
+**Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine**\
+`A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.`\
+https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html
+
 **Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity**\
 `A federal judge will hear arguments Thursday about the contention by Nicolás Maduro, the former leader of Venezuela, that his case should be dismissed.`\
 https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-immunity.html

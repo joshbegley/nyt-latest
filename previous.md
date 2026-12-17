@@ -1,3 +1,15 @@
+**Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device**\
+`The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a phone at anything.`\
+https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html
+
+**Smithsonian Taps Head of Its Air and Space Museum as Acting Secretary**\
+`Christopher U. Browne will direct the institution, which is under fire from the Trump administration, as it works to replace its departing leader, Lonnie G. Bunch.`\
+https://www.nytimes.com/2026/12/17/arts/design/smithsonian-christopher-browne-acting-secretary.html
+
+**Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine**\
+`A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.`\
+https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html
+
 **Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity**\
 `A federal judge will hear arguments Thursday about the contention by Nicolás Maduro, the former leader of Venezuela, that his case should be dismissed.`\
 https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-immunity.html
@@ -102,13 +114,13 @@ https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-con
 `Religious liberty has American enemies.`\
 https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 
-**Tucker Carlson Minus the Wit**\
-`Another makeover will not improve his chances of becoming president.`\
-https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
-
 **Brian Wilson’s Los Angeles Estate Is for Sale**\
 `The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
 https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
+
+**Tucker Carlson Minus the Wit**\
+`Another makeover will not improve his chances of becoming president.`\
+https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
 
 **Corrections: Dec. 17, 2026**\
 `Corrections that appeared in print on Thursday, Dec. 17, 2026.`\
@@ -177,16 +189,4 @@ https://www.nytimes.com/2026/12/17/nyregion/apollo-theater-renovation-harlem.htm
 **A German Museum Confronts the Toll, and Its Role, in Nazi-Looted Art**\
 `In Leipzig and other cities in Europe, art museums are recognizing the work of Jewish collectors whose art was looted in the Holocaust, not just returning it to their heirs.`\
 https://www.nytimes.com/2026/12/17/arts/design/leipzig-museum-stolen-nazi-art.html
-
-**Homes for Sale in Manhattan and Brooklyn**\
-`This week’s properties are in the East Village, Kips Bay and Windsor Terrace.`\
-https://www.nytimes.com/2026/12/17/realestate/housing-market-nyc.html
-
-**Homes for Sale in New York and Connecticut**\
-`This week’s properties are a three-bedroom house in Mount Kisco, N.Y., and a six-bedroom house in Ridgefield, Conn.`\
-https://www.nytimes.com/2026/12/17/realestate/homes-for-sale-near-nyc.html
-
-**‘From Dust We Spin’ Review: Tearing Through Figure Eights**\
-`A teenage girl trains to become a car spinner in Julia Jansch’s documentary about the South African motor sport.`\
-https://www.nytimes.com/2026/12/17/movies/from-dust-we-spin-review.html
 
