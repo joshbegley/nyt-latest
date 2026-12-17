@@ -134,8 +134,8 @@ https://www.nytimes.com/2026/12/16/nyregion/queens-hospital-funds-withhold-.html
 `The F.D.A. approved a cancer test that is popular among longevity enthusiasts, but that doesn’t mean that it saves lives.`\
 https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html
 
-**Restaurants and Diners in Limbo as Online Reservation System Goes Dark**\
-`The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.`\
+**Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down**\
+`The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
 
 **Justices Will Consider Appeal of Verdict Against Trump**\
