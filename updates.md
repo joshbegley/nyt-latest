@@ -1,3 +1,19 @@
+**Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview**\
+`The two prospective presidential candidates traded criticism this week over an immigration detention center in Florida.`\
+https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html
+
+**A Persian Feast**\
+`Plus: Resy goes down, a seven fishes pizza and 2026’s best new N.Y.C. restaurants.`\
+https://www.nytimes.com/2026/12/17/dining/a-persian-feast.html
+
+**Half a Century of Punk**\
+`Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.`\
+https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html
+
+**Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
+`The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
+
 **Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress**\
 `Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-congress.html

@@ -1,3 +1,15 @@
+**Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview**\
+`The two prospective presidential candidates traded criticism this week over an immigration detention center in Florida.`\
+https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html
+
+**A Persian Feast**\
+`Plus: Resy goes down, a seven fishes pizza and 2026’s best new N.Y.C. restaurants.`\
+https://www.nytimes.com/2026/12/17/dining/a-persian-feast.html
+
+**Half a Century of Punk**\
+`Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.`\
+https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html
+
 **Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress**\
 `Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. And few Republicans expressed concern about incurring his wrath.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-congress.html
@@ -182,19 +194,7 @@ https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lut
 `The former vice president also called for “universal health care” and urged Democrats in Congress to be “ruthless.”`\
 https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html
 
-**How Every House Member Voted to Override Trump’s Veto on the Epstein Bill**\
-`Nearly all members voted to override Mr. Trump’s veto.`\
-https://www.nytimes.com/interactive/2026/12/17/us/house-epstein-veto-override.html
-
-**Don’t Bail**\
-`Do R.S.V.P.s mean anything anymore?`\
-https://www.nytimes.com/2026/12/17/briefing/dont-bail.html
-
-**A Vegetarian Holiday Showstopper From Yotam Ottolenghi**\
-`Stuffed cabbage wedges with buttered chestnuts, a fantastic seasonal stunner.`\
-https://www.nytimes.com/2026/12/17/dining/a-vegetarian-holiday-showstopper-from-yotam-ottolenghi.html
-
-**Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China**\
-`Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.`\
-https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html
+**Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
+`The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
+https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 
