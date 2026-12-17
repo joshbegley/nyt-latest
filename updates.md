@@ -1,3 +1,11 @@
+**Is the Drummer Curse From ‘Spinal Tap’ Real? The Science Says No.**\
+`Bizarre gardening accidents aside, a new study found that vocalists have the highest mortality rate in rock bands.`\
+https://www.nytimes.com/2026/12/17/arts/music/drummer-deaths-study-spinal-tap.html
+
+**When Will New Epstein Files Be Released? It Could Take a While.**\
+`The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.`\
+https://www.nytimes.com/2026/12/17/us/epstein-files-release.html
+
 **Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips**\
 `The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html

@@ -1,3 +1,7 @@
+**The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?**\
+`The court’s chief justice wants a grand jury to examine a bar exam rigging scandal. Her move raises the question: Who should investigate when a state’s highest legal authority is involved?`\
+https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html
+
 **Is the Drummer Curse From ‘Spinal Tap’ Real? The Science Says No.**\
 `Bizarre gardening accidents aside, a new study found that vocalists have the highest mortality rate in rock bands.`\
 https://www.nytimes.com/2026/12/17/arts/music/drummer-deaths-study-spinal-tap.html
@@ -135,8 +139,8 @@ https://www.nytimes.com/2026/12/17/t-magazine/to-my-ships-deodorant-london.html
 https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html
 
 **Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal**\
-`During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.`\
-https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html
+`Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.`\
+https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html
 
 **Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run**\
 `The former vice president also called for “universal health care” and urged Democrats in Congress to be “ruthless.”`\
@@ -179,7 +183,7 @@ https://www.nytimes.com/2026/12/17/arts/design/smithsonian-christopher-browne-ac
 https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html
 
 **Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity**\
-`A federal judge will hear arguments Thursday about the contention by Nicolás Maduro, the former leader of Venezuela, that his case should be dismissed.`\
+`A federal judge heard arguments on Thursday about the contention from Nicolás Maduro, the former leader of Venezuela, that his case should be dismissed.`\
 https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-immunity.html
 
 **What’s in the Epstein Bill Trump Vetoed?**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/us/politics/trump-veto-epstein-files-bill.html
 **European Central Bank Raises Rates for Third Time This Year**\
 `The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
 https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
-
-**Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
-`The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
-https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
 

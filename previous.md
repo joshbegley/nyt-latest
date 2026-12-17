@@ -1,3 +1,7 @@
+**Is the Drummer Curse From ‘Spinal Tap’ Real? The Science Says No.**\
+`Bizarre gardening accidents aside, a new study found that vocalists have the highest mortality rate in rock bands.`\
+https://www.nytimes.com/2026/12/17/arts/music/drummer-deaths-study-spinal-tap.html
+
 **Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips**\
 `The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.`\
 https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sale
 `What does this mean for a country premised on constant expansion?`\
 https://www.nytimes.com/2026/12/17/opinion/population-census-america.html
 
-**When Will New Epstein Files Be Released? It Could Take Awhile.**\
+**When Will New Epstein Files Be Released? It Could Take a While.**\
 `The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.`\
 https://www.nytimes.com/2026/12/17/us/epstein-files-release.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates
 **Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto**\
 `The House and Senate rejected President Trump’s last-minute veto of a bill intended to compel the release of more Epstein files. The vote was 98 to 1 in the Senate, and 415 to 5 in the House.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
-
-**Live Updates: Lutnick Defiant and Defensive in Testimony on Nvidia and Chip Smuggling**\
-`As senators of both parties pressed Commerce Secretary Howard Lutnick about the smuggling of advanced A.I. chips to China, he blamed other Trump administration officials.`\
-https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
 
