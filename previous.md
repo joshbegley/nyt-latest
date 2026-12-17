@@ -1,3 +1,7 @@
+**Congress Clears Veterans Bill After Bitter Funding Fight**\
+`Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.`\
+https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html
+
 **Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash**\
 `The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.`\
 https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immig
 **Mike Johnson’s Tumultuous Run as House Speaker Concludes**\
 `The outgoing House speaker, whose tenure has been marked by dysfunction, division and ceding of congressional power, presided over chaos in his chamber right until the bitter end.`\
 https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html
-
-**Why the Agent Who Shot Alex Pretti Was Charged With Murder**\
-`On Tuesday, Minnesota state prosecutors charged a Border Patrol agent, Jesus Ochoa, with two counts of second-degree murder. The case comes amid Trump administration efforts to limit investigations into federal agents. Our reporter Devlin Barrett explains.`\
-https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html
 

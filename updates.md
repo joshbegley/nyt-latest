@@ -1,3 +1,7 @@
+**Congress Clears Veterans Bill After Bitter Funding Fight**\
+`Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.`\
+https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html
+
 **House Rejects Defense Bill as Senate Grasps for a Deal**\
 `It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.`\
 https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html
