@@ -1,9 +1,13 @@
+**House Rejects Defense Bill as Senate Grasps for a Deal**\
+`It was the latest setback for the annual defense policy bill, which is at risk of expiring within days. It would be the first time in six and a half decades that the measure did not pass.`\
+https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html
+
 **NYT Crossword Answers for Dec. 17, 2026**\
 `Daniel Bodily’s puzzle has our number.`\
 https://www.nytimes.com/2026/12/16/crosswords/daily-puzzle-2026-12-17.html
 
 **National Park Service Allows Visitors to Bring Guns Into Public Facilities**\
-`The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, service said.`\
+`The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, the service said.`\
 https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html
 
 **The Democrats’ Midterm Wave Was Even Bigger Than It Appeared**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evac
 **Why Are El Salvador’s Troops Fighting Gangs in Haiti?**\
 `An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.`\
 https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html
-
-**In Cuba: A Blockade, Hunger and Fear**\
-`Readers respond to two front-page articles about U.S. pressure on Cuba. Also: President Trump the outlandish; exposing the president’s enablers.`\
-https://www.nytimes.com/2026/12/16/opinion/cuba-blockade-hunger.html
 

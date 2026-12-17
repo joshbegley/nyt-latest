@@ -1,3 +1,11 @@
+**House Rejects Defense Bill as Senate Grasps for a Deal**\
+`It was the latest setback for the annual defense policy bill, which is at risk of expiring within days. It would be the first time in six and a half decades that the measure did not pass.`\
+https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html
+
+**National Park Service Allows Visitors to Bring Guns Into Public Facilities**\
+`The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, the service said.`\
+https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html
+
 **NYT Crossword Answers for Dec. 17, 2026**\
 `Daniel Bodily’s puzzle has our number.`\
 https://www.nytimes.com/2026/12/16/crosswords/daily-puzzle-2026-12-17.html

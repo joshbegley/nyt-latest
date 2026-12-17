@@ -1,3 +1,7 @@
+**Congress Passes Sweeping Bill to Prevent Midair Collisions**\
+`The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.`\
+https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html
+
 **House Rejects Defense Bill as Senate Grasps for a Deal**\
 `It was the latest setback for the annual defense policy bill, which is at risk of expiring within days. It would be the first time in six and a half decades that the measure did not pass.`\
 https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pre
 **Thousands Flee by Sea as Haiti Gang Raid Unravels**\
 `A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.`\
 https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html
-
-**Why Are El Salvador’s Troops Fighting Gangs in Haiti?**\
-`An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.`\
-https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html
 
