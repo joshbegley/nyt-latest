@@ -1,3 +1,11 @@
+**U.S. Population Grows at Lowest Rate in History, Census Numbers Show**\
+`The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.`\
+https://www.nytimes.com/2026/12/17/us/census-us-population.html
+
+**A Memory Palace Saved Me From Doomscrolling**\
+`The author Mary Harrington explains how an ancient memory technique can help us escape from the prison of the internet.`\
+https://www.nytimes.com/video/opinion/100000011349172/a-memory-palace-saved-me-from-doomscrolling.html
+
 **Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device**\
 `The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a phone at anything.`\
 https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html

@@ -1,3 +1,11 @@
+**U.S. Population Grows at Lowest Rate in History, Census Numbers Show**\
+`The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.`\
+https://www.nytimes.com/2026/12/17/us/census-us-population.html
+
+**A Memory Palace Saved Me From Doomscrolling**\
+`The author Mary Harrington explains how an ancient memory technique can help us escape from the prison of the internet.`\
+https://www.nytimes.com/video/opinion/100000011349172/a-memory-palace-saved-me-from-doomscrolling.html
+
 **Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device**\
 `The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a phone at anything.`\
 https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html
@@ -114,13 +122,13 @@ https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-con
 `Religious liberty has American enemies.`\
 https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 
-**Brian Wilson’s Los Angeles Estate Is for Sale**\
-`The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
-https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
-
 **Tucker Carlson Minus the Wit**\
 `Another makeover will not improve his chances of becoming president.`\
 https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
+
+**Brian Wilson’s Los Angeles Estate Is for Sale**\
+`The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
+https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
 
 **Corrections: Dec. 17, 2026**\
 `Corrections that appeared in print on Thursday, Dec. 17, 2026.`\
@@ -181,12 +189,4 @@ https://www.nytimes.com/video/opinion/100000011344177/3-things-ai-cant-take-away
 **Is a Gun Control Law Making This Synagogue Less Safe?**\
 `At a time of spreading antisemitism, members of a volunteer security team at a Maryland synagogue carried guns while walking to Sabbath services until a new county law was passed.`\
 https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html
-
-**At the Apollo, a New Look and a New Chapter**\
-`The storied theater on 125th Street has had an $80 million renovation. Its president says it “is taking us from a place of reverence to a place of relevance.”`\
-https://www.nytimes.com/2026/12/17/nyregion/apollo-theater-renovation-harlem.html
-
-**A German Museum Confronts the Toll, and Its Role, in Nazi-Looted Art**\
-`In Leipzig and other cities in Europe, art museums are recognizing the work of Jewish collectors whose art was looted in the Holocaust, not just returning it to their heirs.`\
-https://www.nytimes.com/2026/12/17/arts/design/leipzig-museum-stolen-nazi-art.html
 
