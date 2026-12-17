@@ -1,3 +1,7 @@
+**Congress Passes Sweeping Bill to Prevent Midair Collisions**\
+`The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.`\
+https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html
+
 **House Rejects Defense Bill as Senate Grasps for a Deal**\
 `It was the latest setback for the annual defense policy bill, which is at risk of expiring within days. It would be the first time in six and a half decades that the measure did not pass.`\
 https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html
