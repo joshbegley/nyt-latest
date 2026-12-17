@@ -1,3 +1,7 @@
+**National Park Service Allows Visitors to Bring Guns Into Public Facilities**\
+`The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, service said.`\
+https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html
+
 **The Democrats’ Midterm Wave Was Even Bigger Than It Appeared**\
 `By one measure, it was the biggest wave on record, and it burst the  assumption that close elections are inevitable because of a divided nation.`\
 https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html
