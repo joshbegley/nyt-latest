@@ -1,3 +1,11 @@
+**What to Know About Trump’s Epstein Files Veto and a Possible Override**\
+`President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.`\
+https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html
+
+**TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’**\
+`The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.`\
+https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html
+
 **The Killing of Jacky Liang and the Reckoning It Provoked**\
 `An Asian American listener reflects on her experiences with subway harassment, the shame over it in her community and how Mr. Liang’s story opened space for others to speak.`\
 https://www.nytimes.com/2026/12/17/podcasts/the-daily/jacky-liang-killing-asian-american-community.html

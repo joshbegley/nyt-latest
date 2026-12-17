@@ -1,3 +1,11 @@
+**What to Know About Trump’s Epstein Files Veto and a Possible Override**\
+`President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.`\
+https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html
+
+**TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’**\
+`The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.`\
+https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html
+
 **The Killing of Jacky Liang and the Reckoning It Provoked**\
 `An Asian American listener reflects on her experiences with subway harassment, the shame over it in her community and how Mr. Liang’s story opened space for others to speak.`\
 https://www.nytimes.com/2026/12/17/podcasts/the-daily/jacky-liang-killing-asian-american-community.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/17/realestate/down-payments-homes.html
 **Going Above and Beyond for New York Families**\
 `The work that Children’s Aid does can be life-changing.`\
 https://www.nytimes.com/2026/12/17/opinion/communities-fund-childrens-aid.html
-
-**Word of the Day: facsimile**\
-`This word has appeared in 46 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/17/learning/word-of-the-day-facsimile.html
-
-**A Prominent Doctor, State Troopers and an Arrest Caught on Camera**\
-`An obstetrician in Hudson, N.Y., walked a careful line for years, guarding the trust of patients while working with law enforcement. But then she accused two troopers of lying.`\
-https://www.nytimes.com/2026/12/17/nyregion/tanya-mays-hudson-doctor-troopers-arrest.html
 
