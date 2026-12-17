@@ -1,3 +1,11 @@
+**Andy Ogles Likely Violated Campaign Finance Laws, House Ethics Panel Finds**\
+`The House Ethics Committee referred evidence against outgoing Representative Andy Ogles, a hard-right Trump ally, to the Justice Department for potential prosecution.`\
+https://www.nytimes.com/2026/12/17/us/politics/andy-ogles-house-ethics-committee.html
+
+**America’s Loss Is the World’s Climate Gain**\
+`Ten years ago, the United States saw clean energy as a huge profit-making opportunity. But that enthusiasm faded once China won the race, argues David Wallace-Wells on “The Opinions.” Even if we didn’t win, he says, we should be celebrating China’s E.V. and solar achievements — because they’re a huge gain for the world.`\
+https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html
+
 **Britain’s Prime Minister Vows to Abolish House of Lords**\
 `Prime Minister Andy Burnham of Britain pledged to eliminate the House of Lords, a chamber of 800 unelected members that dates back to the 14th century. He proposed replacing it with an elected senate.`\
 https://www.nytimes.com/video/world/europe/100000011351884/burnham-house-lords-elected-senate.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/17/dining/when-everything-else-is-hard-make-brea
 **A Maligned Gen Z Speaks Out. Pay Attention.**\
 `Readers respond to an Opinion guest essay by Lauren Dominguez Chan, a member of Generation Z. Also: Passing the torch.`\
 https://www.nytimes.com/2026/12/17/opinion/gen-z.html
-
-**Senators Ask Nvidia’s Board and Others to Testify**\
-`Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.`\
-https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html
-
-**Assisted Living Home Owner Charged With Manslaughter After Deadly Fire**\
-`A devastating blaze killed 10 people at Gabriel House in Fall River, Mass., last year. The owner plans to plead not guilty, his lawyer said.`\
-https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-charges.html
 
