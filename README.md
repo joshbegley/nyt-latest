@@ -1,3 +1,7 @@
+**National Park Service Allows Visitors to Bring Guns Into Public Facilities**\
+`The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, service said.`\
+https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html
+
 **The Democrats’ Midterm Wave Was Even Bigger Than It Appeared**\
 `By one measure, it was the biggest wave on record, and it burst the  assumption that close elections are inevitable because of a divided nation.`\
 https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/16/opinion/cuba-blockade-hunger.html
 **Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says**\
 `The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.`\
 https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html
-
-**Elaine Heffner, Who Helped Save ‘The Open Mind’ TV Show, Has Died**\
-`When she was in her 80s, Dr. Heffner found a new career as the executive producer of “The Open Mind,” a long-running interview show. She died at 98.`\
-https://www.nytimes.com/2026/12/16/nyregion/elaine-heffner-dead.html
 
