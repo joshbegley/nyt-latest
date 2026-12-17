@@ -1,3 +1,7 @@
+**Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal**\
+`During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.`\
+https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html
+
 **Congress Sends Bill Banning Chinese Cars to Trump**\
 `The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.`\
 https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html
