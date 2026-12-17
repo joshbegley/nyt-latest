@@ -1,3 +1,11 @@
+**Live Updates: Lutnick to Testify Before Senators on Nvidia and Jensen Huang**\
+`Commerce Secretary Howard Lutnick is likely to face sharp questions from the Senate Banking Committee. Both parties are examining the Trump administration’s support for Mr. Huang despite national security concerns.`\
+https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
+
+**Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force**\
+`Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.`\
+https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html
+
 **Behind the Blockade**\
 `We look at the dire situation in Cuba.`\
 https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html
@@ -185,16 +193,4 @@ https://www.nytimes.com/2026/12/17/theater/spring-awakening-review.html
 **Why Are Taffeta Pants Everywhere?**\
 `A ubiquitous style of shiny, colorful trousers has some women worried they’re dressed like everyone else.`\
 https://www.nytimes.com/2026/12/17/style/taffeta-pants-trend-reformation-donni-anthropologie.html
-
-**Does RSVPing Yes Mean Anything Anymore?**\
-`Does R.S.V.P.ing yes mean anything? Online, people are venting about events where a large portion of the guest list never shows.`\
-https://www.nytimes.com/2026/12/17/style/rsvp-yes-party-flaky.html
-
-**What Foods Do You Enjoy Most?**\
-`Are there dishes and treats that bring you comfort and joy during the holidays or any time of year?`\
-https://www.nytimes.com/2026/12/17/learning/what-foods-do-you-enjoy-most.html
-
-**Why Influencers Keep Prompting People to Post Code Words**\
-`In Instagram or TikTok captions, influencers or brands “code-bait:” They write a prompt, and a cascade of key words, reflecting thirst for exclusive access, ensues.`\
-https://www.nytimes.com/2026/12/17/style/commenting-code-words-instagram-influencers.html
 
