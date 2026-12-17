@@ -1,3 +1,11 @@
+**Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity**\
+`A federal judge will hear arguments Thursday about the contention by Nicolás Maduro, the former leader of Venezuela, that his case should be dismissed.`\
+https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-immunity.html
+
+**Live Updates: Lutnick Defiant in Senate Testimony on Nvidia and China**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
+
 **Live Updates: Lutnick Is Defiant in Testimony Before Senators**\
 `(No description)`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony

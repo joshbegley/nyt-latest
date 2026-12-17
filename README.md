@@ -1,3 +1,11 @@
+**Smithsonian Taps Head of Its Air and Space Museum as Acting Secretary**\
+`Christopher U. Browne will direct the institution, which is under fire from the Trump administration, as it works to replace its departing leader, Lonnie G. Bunch.`\
+https://www.nytimes.com/2026/12/17/arts/design/smithsonian-christopher-browne-acting-secretary.html
+
+**Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine**\
+`A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.`\
+https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html
+
 **Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity**\
 `A federal judge will hear arguments Thursday about the contention by Nicolás Maduro, the former leader of Venezuela, that his case should be dismissed.`\
 https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-immunity.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/17/arts/design/leipzig-museum-stolen-nazi-art.ht
 **Homes for Sale in Manhattan and Brooklyn**\
 `This week’s properties are in the East Village, Kips Bay and Windsor Terrace.`\
 https://www.nytimes.com/2026/12/17/realestate/housing-market-nyc.html
-
-**Homes for Sale in New York and Connecticut**\
-`This week’s properties are a three-bedroom house in Mount Kisco, N.Y., and a six-bedroom house in Ridgefield, Conn.`\
-https://www.nytimes.com/2026/12/17/realestate/homes-for-sale-near-nyc.html
-
-**‘From Dust We Spin’ Review: Tearing Through Figure Eights**\
-`A teenage girl trains to become a car spinner in Julia Jansch’s documentary about the South African motor sport.`\
-https://www.nytimes.com/2026/12/17/movies/from-dust-we-spin-review.html
 
