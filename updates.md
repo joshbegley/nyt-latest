@@ -1,3 +1,7 @@
+**Congress Overrides Trump’s Epstein Veto**\
+`Also, the U.S. population grows at slowest rate in history. Here’s the latest at the end of Thursday.`\
+https://www.nytimes.com/2026/12/17/briefing/congress-overrides-trumps-epstein-veto.html
+
 **Missing New Hampshire Pilot Has Left the U.S., Police Say**\
 `After a two-day search in the woods, the New Hampshire State Police said the pilot, who was under federal supervision for wire and passport fraud convictions, had left the country.`\
 https://www.nytimes.com/2026/12/17/us/new-hampshire-pilot-missing-andrew-mahn.html
