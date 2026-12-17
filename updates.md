@@ -1,5 +1,9 @@
 **If Scaring People on Climate Change Didn’t Work, What Will?**\
 `We stopped talking about climate change. Politics can — and should — fix that.`\
+https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html
+
+**If Scaring People on Climate Change Didn’t Work, What Will?**\
+`We stopped talking about climate change. Politics can — and should — fix that.`\
 https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html
 
 **The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?**\

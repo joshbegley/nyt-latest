@@ -1,3 +1,7 @@
+**Stocks Rally After Months of Steep Losses**\
+`The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.`\
+https://www.nytimes.com/2026/12/17/business/stocks-rally-after-months-of-steep-losses.html
+
 **If Scaring People on Climate Change Didn’t Work, What Will?**\
 `We stopped talking about climate change. Politics can — and should — fix that.`\
 https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html
 **Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity**\
 `A federal judge heard arguments on Thursday about the contention from Nicolás Maduro, the former leader of Venezuela, that his case should be dismissed.`\
 https://www.nytimes.com/2026/12/17/nyregion/nicolas-maduro-venezuela-sovereign-immunity.html
-
-**What’s in the Epstein Bill Trump Vetoed?**\
-`The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.`\
-https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html
 
