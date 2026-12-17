@@ -1,3 +1,7 @@
+**Howard Lutnick in the Hot Seat**\
+`Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.`\
+https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html
+
 **Lutnick’s latest strategy: Blame the Biden administration.**\
 `The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
 https://www.nytimes.com/2026/12/17/technology/lutnicks-nvidia-china-raimondo-export-biden-trump.html
@@ -102,13 +106,13 @@ https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-mil
 `The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.`\
 https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html
 
-**Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
-`Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
-https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
-
 **How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
 `Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
 https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
+
+**Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
+`Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
+https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
 
 **Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms**\
 `Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of about 17 million people. But their efforts are faltering.`\
@@ -185,12 +189,4 @@ https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-financ
 **‘Tutu’ Review: A Warrior Against Apartheid With a Forgiving Heart**\
 `This documentary is the fruit of decades of close contact with a South African leader who spoke out for equality amid a cacophony of racial hatred.`\
 https://www.nytimes.com/2026/12/17/movies/tutu-review-a-warrior-against-apartheid-with-a-forgiving-heart.html
-
-**Why Women at the Top of Europe’s Central Bank Are a Rare Sight**\
-`As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender imbalance in its leadership council.`\
-https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html
-
-**‘Ray Gunn’ Review: Welcome to the Future**\
-`Brad Bird’s animated tech noir is set in a world where entertainment executives want to replace humans and everyone’s suspicious of one another.`\
-https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html
 

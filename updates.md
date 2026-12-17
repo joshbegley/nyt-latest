@@ -1,3 +1,7 @@
+**Howard Lutnick in the Hot Seat**\
+`Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.`\
+https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html
+
 **Lutnick’s latest strategy: Blame the Biden administration.**\
 `The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China`\
 https://www.nytimes.com/2026/12/17/technology/lutnicks-nvidia-china-raimondo-export-biden-trump.html
