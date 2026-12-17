@@ -1,3 +1,7 @@
+**Trump Faces a Festivus of Republican Grievances**\
+`For years, Republicans have done everything he wanted. No longer.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-republicans.html
+
 **Congress Votes to Override Trump’s Veto of Epstein Files Bill**\
 `The vote was 98 to 1 in the Senate and 415 to 5 in the House, a decisive rebuke by a Republican-controlled Congress that forced the measure into law.`\
 https://www.nytimes.com/video/us/politics/100000011351790/congress-epstein-files-trump-veto.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-te
 **Inside Google’s Decision to Roll Out A.I. for Kids**\
 `The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.`\
 https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html
-
-**When Everything Else Is Hard, Make Breakfast for Dinner**\
-`These frittatas, Dutch babies, omelets and more use up that carton of eggs in your fridge in delicious (and easy) fashion.`\
-https://www.nytimes.com/2026/12/17/dining/when-everything-else-is-hard-make-breakfast-for-dinner.html
 
