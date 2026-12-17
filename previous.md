@@ -35,7 +35,7 @@ https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.h
 https://www.nytimes.com/2026/12/17/learning/from-the-front-page-the-wright-brothers-take-flight-on-dec-17-1903.html
 
 **Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law**\
-`The measure would compel the release of new files from the Jeffrey Epstein investigation. Congressional leaders vowed to immediately override the veto.`\
+`The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.`\
 https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html
 
 **Congress Clears Veterans Bill After Bitter Funding Fight**\
@@ -50,7 +50,7 @@ https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.htm
 `The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.`\
 https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html
 
-**House Rejects Defense Bill as Senate Grasps for a Deal**\
+**House Rejects Defense Bill and Reaches Deal on FISA Extension**\
 `It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.`\
 https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html
 
