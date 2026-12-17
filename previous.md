@@ -1,4 +1,4 @@
-**Burnham Lays Out a 10-Year Plan for Britain**\
+**Andy Burnham Lays Out 10 Year Plan for Britain**\
 `Prime Minister Andy Burnham will outline a long-term policy agenda that could reshape the country if voters give him the time in office.`\
 https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html
 
