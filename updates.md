@@ -1,3 +1,7 @@
+**Cantor Fitzgerald Gets Defensive on Ties to Howard Lutnick**\
+`The Commerce Secretary is expected to face lawmaker questions about whether his role in the administration helped his former firm — and his sons — to profit.`\
+https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html
+
 **U.S. Forces Among Nearly 2 Million Exposed to ‘Forever Chemicals’ in Japan, Study Says**\
 `The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.`\
 https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html

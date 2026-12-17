@@ -1,3 +1,7 @@
+**Cantor Fitzgerald Gets Defensive on Ties to Howard Lutnick**\
+`The Commerce Secretary is expected to face lawmaker questions about whether his role in the administration helped his former firm — and his sons — to profit.`\
+https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html
+
 **What to Know About December’s King Tides in California**\
 `December’s king tides will peak around Christmas.`\
 https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html
 **‘The Day She Returns’ Review: A Woman in Between Chapters**\
 `The latest from the prolific filmmaker Hong Sang-soo is a bemusing work about a middle-age actress returning to the screen and spending an afternoon doing press interviews.`\
 https://www.nytimes.com/2026/12/17/movies/the-day-she-returns-review.html
-
-**‘Spring Awakening’ Review: A Revival That’s More Elegy Than Rebellion**\
-`The rock musical, with book and lyrics by Steven Sater and music by Duncan Sheik, should be an ode to youth breaking free, not a look-back at teen angst.`\
-https://www.nytimes.com/2026/12/17/theater/spring-awakening-review.html
 
