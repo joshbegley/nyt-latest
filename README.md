@@ -1,3 +1,7 @@
+**Burnham Lays Out a 10-Year Plan for Britain**\
+`Prime Minister Andy Burnham will outline a long-term policy agenda that could reshape the country if voters give him the time in office.`\
+https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html
+
 **NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries**\
 `The City Council is expected to approve a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that would regulate the company’s delivery practices.`\
 https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/16/briefing/16-the-good-list-dreams-book-subscri
 **The Resurgence of Hamas**\
 `Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.`\
 https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html
-
-**Meta Rolls Out New Teen Safety Features After Landmark Settlement**\
-`Under the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.`\
-https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html
 
