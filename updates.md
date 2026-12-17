@@ -1,3 +1,7 @@
+**When Will New Epstein Files Be Released? It Could Take Awhile.**\
+`The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.`\
+https://www.nytimes.com/2026/12/17/us/epstein-files-release.html
+
 **Head of NYC Juvenile Jails to Step Down After Death of 15-Year-Old Omari Harrell**\
 `Nancy Ginsburg will leave on Jan. 1, the city’s child welfare agency said. Omari Harrell, a boy who had been stabbed days earlier, died at a detention center in Brooklyn last month.`\
 https://www.nytimes.com/2026/12/17/nyregion/omari-harrell-juvenile-detention-center-death.html
