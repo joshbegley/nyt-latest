@@ -1,3 +1,7 @@
+**Philippine Vice President Sara Duterte Awaits Impeachment Verdict**\
+`Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.`\
+https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html
+
 **Burnham Lays Out a 10-Year Plan for Britain**\
 `Prime Minister Andy Burnham will outline a long-term policy agenda that could reshape the country if voters give him the time in office.`\
 https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html
