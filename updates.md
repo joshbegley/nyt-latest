@@ -1,3 +1,11 @@
+**How Polluters Have Gone Unpunished Under Trump**\
+`The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.`\
+https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html
+
+**Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration**\
+`For the first time since the 1930s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.`\
+https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html
+
 **Nathan Leftenant, Part of Cameo’s ‘Word Up!’ Hit, Has Died**\
 `A founding member of the hit-making group, he was a trumpeter, songwriter and vocalist. He died at 73.`\
 https://www.nytimes.com/2026/12/17/arts/music/nathan-leftenant-dead.html

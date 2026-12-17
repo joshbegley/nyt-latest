@@ -1,3 +1,7 @@
+**How Polluters Have Gone Unpunished Under Trump**\
+`The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.`\
+https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html
+
 **Nathan Leftenant, Part of Cameo’s ‘Word Up!’ Hit, Has Died**\
 `A founding member of the hit-making group, he was a trumpeter, songwriter and vocalist. He died at 73.`\
 https://www.nytimes.com/2026/12/17/arts/music/nathan-leftenant-dead.html
@@ -54,7 +58,7 @@ https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-releas
 `Track the latest polls in the Louisiana governor election.`\
 https://www.nytimes.com/interactive/polls/louisiana-governor-election-polls-2027.html
 
-**What to Know About the Historic Decline in U.S. Immigration**\
+**Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration**\
 `For the first time since the 1930s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.`\
 https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.ht
 **Smithsonian Taps Head of Its Air and Space Museum as Acting Secretary**\
 `Christopher U. Browne will direct the institution, which is under fire from the Trump administration, as it works to replace its departing leader, Lonnie G. Bunch.`\
 https://www.nytimes.com/2026/12/17/arts/design/smithsonian-christopher-browne-acting-secretary.html
-
-**Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine**\
-`A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.`\
-https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html
 
