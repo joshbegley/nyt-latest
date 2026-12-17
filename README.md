@@ -1,3 +1,11 @@
+**Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say**\
+`The plane, heading from Texas to the Bahamas, crashed in early November in stormy weather, killing nine people on board.`\
+https://www.nytimes.com/2026/12/17/us/learjet-plane-crash-florida-ntsb-report.html
+
+**The Joe Rogan Effect**\
+`Trust in him, among men, is high. Trust in legacy media has wavered. What gives?`\
+https://www.nytimes.com/2026/12/17/insider/the-joe-rogan-effect.html
+
 **A Deodorant Brand Inspired by ‘The Iliad’ Opens a London Shop**\
 `Plus: antique indigo cushions, an exhibition that’s part sound bath and more from T Magazine.`\
 https://www.nytimes.com/2026/12/17/t-magazine/to-my-ships-deodorant-london.html
@@ -94,7 +102,7 @@ https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.h
 `December’s king tides will peak around Christmas.`\
 https://www.nytimes.com/2026/12/17/weather/december-king-tides-california-when.html
 
-**Live Updates: Senators Grill Defiant Lutnick on Nvidia and China**\
+**Live Updates: Senators Attack Lutnick’s Testimony on Nvidia and China**\
 `(No description)`\
 https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony
 
@@ -154,13 +162,13 @@ https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-con
 `Religious liberty has American enemies.`\
 https://www.nytimes.com/2026/12/17/opinion/shots-and-prayers.html
 
-**Brian Wilson’s Los Angeles Estate Is for Sale**\
-`The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
-https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
-
 **Tucker Carlson Minus the Wit**\
 `Another makeover will not improve his chances of becoming president.`\
 https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html
+
+**Brian Wilson’s Los Angeles Estate Is for Sale**\
+`The Mulholland Estates home of the Beach Boys musician is listed at $11.35 million.`\
+https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html
 
 **Corrections: Dec. 17, 2026**\
 `Corrections that appeared in print on Thursday, Dec. 17, 2026.`\
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-
 **Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal**\
 `Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.`\
 https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html
-
-**How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails**\
-`Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.`\
-https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html
-
-**Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms**\
-`Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.`\
-https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html
 

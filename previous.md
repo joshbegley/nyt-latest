@@ -1,3 +1,7 @@
+**A Deodorant Brand Inspired by ‘The Iliad’ Opens a London Shop**\
+`Plus: antique indigo cushions, an exhibition that’s part sound bath and more from T Magazine.`\
+https://www.nytimes.com/2026/12/17/t-magazine/to-my-ships-deodorant-london.html
+
 **Congress Sends Bill Banning Chinese Cars to Trump**\
 `The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.`\
 https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag
 **Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms**\
 `Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.`\
 https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html
-
-**Meet the Oscar Whisperer Who’s in It for the Sheer Love of Movies**\
-`Colleen Camp has a memorable turn in “Club Kid,” but her biggest role may be offscreen as an influential voice during awards season. Just ask Alexander Payne.`\
-https://www.nytimes.com/2026/12/17/movies/oscar-colleen-camp-club-kid.html
 

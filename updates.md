@@ -1,3 +1,7 @@
+**A Deodorant Brand Inspired by ‘The Iliad’ Opens a London Shop**\
+`Plus: antique indigo cushions, an exhibition that’s part sound bath and more from T Magazine.`\
+https://www.nytimes.com/2026/12/17/t-magazine/to-my-ships-deodorant-london.html
+
 **Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal**\
 `During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.`\
 https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html
