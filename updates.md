@@ -1,3 +1,7 @@
+**Philippine Vice President Sara Duterte Awaits Impeachment Verdict**\
+`Sara Duterte, a front-runner for the presidential election in 2028, could be ousted if the Senate convicts her of amassing unexplained wealth.`\
+https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html
+
 **Late Night Can’t Keep Up With Jensen Huang’s Foreign Affairs**\
 `The Nvidia C.E.O. came in for more ribbing after he admitted to more dalliances with foreigners.`\
 https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html
