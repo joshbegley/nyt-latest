@@ -67,7 +67,7 @@ https://www.nytimes.com/2026/12/16/nyregion/queens-hospital-funds-withhold-.html
 https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html
 
 **Restaurants and Diners in Limbo as Online Reservation System Goes Dark**\
-`The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.`\
+`The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.`\
 https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html
 
 **Justices Will Consider Appeal of Verdict Against Trump**\
