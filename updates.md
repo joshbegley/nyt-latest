@@ -1,3 +1,7 @@
+**European Central Bank Raises Rates for Third Time This Year**\
+`The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.`\
+https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html
+
 **Live Updates: House Is Set to Vote on Overriding Trump’s Veto of Epstein Bill**\
 `Speaker Mike Johnson scheduled a vote for Thursday morning that would force the release of more Epstein files, over President Trump’s last-minute veto.`\
 https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto
