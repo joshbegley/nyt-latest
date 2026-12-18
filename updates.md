@@ -1,3 +1,11 @@
+**U.S. Measles Cases Are Surging**\
+`The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.`\
+https://www.nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html
+
+**Live Updates: Sentencing Hearing Begins for Luigi Mangione in C.E.O.’s Killing**\
+`Luigi Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder trial in February, in which he has pleaded not guilty.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
+
 **What Israel’s Election Was Actually About**\
 `What were the central issues for Israeli voters in this election? On “The Ezra Klein Show,” the political analyst Dahlia Scheindlin explains why accountability for Oct. 7 dominated Israeli politics.`\
 https://www.nytimes.com/video/opinion/100000011344565/what-israels-election-was-actually-about.html
