@@ -1,3 +1,7 @@
+**Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots**\
+`Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.`\
+https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html
+
 **Why the Great Lakes Could See Less Snow This Winter**\
 `A region known for frigid temperatures and heavy snow looks a lot different this year.`\
 https://www.nytimes.com/2026/12/18/weather/el-nino-great-lakes-winter-snow.html
