@@ -1,3 +1,7 @@
+**Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance**\
+`After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.`\
+https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html
+
 **Edith Eva Eger Hid Her Holocaust Past Until She Couldn’t Any Longer**\
 `For years, she never spoke of her experience at Auschwitz. Then a book changed her life.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/edith-eva-eger-psychologist.html
@@ -10,7 +14,7 @@ https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-clima
 `In letters submitted as part of a federal filing last week, Brian Thompson’s wife, brother and sons remembered the man they loved.`\
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html
 
-**Barons, Earls and Boris’ Assistant: The Dying Days of the House of Lords?**\
+**The UK’s House of Lords Survived Centuries. Is This The Way It Ends?**\
 `The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.`\
 https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
 
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/18/nyregion/mangione-to-be-sentenced-in-storied-
 **Nice Sweater. Horrifying Backstory.**\
 `A story that starts half a world away is closer than it seems.`\
 https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-bangladesh.html
-
-**Gary Gulman’s New Special ‘Grandiloquent’ Explores Family, Belonging and Trauma**\
-`In his new special “Grandiloquent,” he explores family, belonging and the childhood traumas we never really escape.`\
-https://www.nytimes.com/2026/12/18/well/mind/gary-gulman-grandiloquent.html
 
