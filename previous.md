@@ -1,3 +1,7 @@
+**D.C. Files Suit to Block Last-Minute Approvals of Trump Projects**\
+`In a lawsuit filed Thursday, the city aimed to block a federal planning board from rushing votes authorizing three projects.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html
+
 **Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction**\
 `The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.`\
 https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html
@@ -30,10 +34,6 @@ https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.
 `As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
 https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
-`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
-
 **The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
@@ -41,6 +41,10 @@ https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
 **The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
 `See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
+`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
 
 **The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
 `See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/opinion/population-census-america.html
 **When Will New Epstein Files Be Released? It Could Take a While.**\
 `The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.`\
 https://www.nytimes.com/2026/12/17/us/epstein-files-release.html
-
-**Head of NYC Juvenile Jails to Step Down After Death of 15-Year-Old Omari Harrell**\
-`Nancy Ginsburg will leave on Jan. 1, the city’s child welfare agency said. Omari Harrell, a boy who had been stabbed days earlier, died at a detention center in Brooklyn last month.`\
-https://www.nytimes.com/2026/12/17/nyregion/omari-harrell-juvenile-detention-center-death.html
 

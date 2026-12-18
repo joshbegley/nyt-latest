@@ -1,3 +1,7 @@
+**D.C. Files Suit to Block Last-Minute Approvals of Trump Projects**\
+`In a lawsuit filed Thursday, the city aimed to block a federal planning board from rushing votes authorizing three projects.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html
+
 **Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction**\
 `The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.`\
 https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html
