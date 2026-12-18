@@ -1,3 +1,7 @@
+**Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension**\
+`It was the latest turn in a scandal over an alleged bar exam rigging scheme that has thrown the state’s legal system into chaos and divided its highest court.`\
+https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html
+
 **Santa Teresa, the Costa Rican Beach Town Obsessed With Surfing and Sunsets**\
 `Santa Teresa, nestled between the jungle and the Pacific, is at its peak this time of year. Here, four experts share their favorite spots.`\
 https://www.nytimes.com/2026/12/18/t-magazine/santa-teresa-costa-rica-guide-restaurants-travel.html
