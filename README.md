@@ -1,4 +1,4 @@
-**Giant Insurer UnitedHealthcare Remains a Target of Consumer Outrage**\
+**Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage**\
 `Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.`\
 https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html
 
