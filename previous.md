@@ -1,3 +1,7 @@
+**Fans Flock to Theaters for ‘Dunesday’**\
+`“Avengers: Doomsday” and “Dune: Part Three,” called “Dunesday” by many fans, arrived in theaters this week.`\
+https://www.nytimes.com/video/movies/100000011353475/avengers-doomsday-dune-part-three-release-dunesday.html
+
 **With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion**\
 `Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.`\
 https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html
@@ -130,6 +134,10 @@ https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.
 `As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
 https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
 
+**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
+`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
+
 **The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
@@ -141,10 +149,6 @@ https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.h
 **The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
 `See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
-
-**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
-`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
 
 **Trump Faces a Festivus of Republican Grievances**\
 `For years, Republicans have done everything he wanted. No longer.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-
 **James Taylor Says Fire at Massachusetts Home Was Most Likely Electrical**\
 `A blaze destroyed the Berkshires home of the Grammy-winning singer last week. He said he and his family were helping host a holiday party in Boston at the time.`\
 https://www.nytimes.com/2026/12/17/us/james-taylor-massachusetts-house-electrical-fire.html
-
-**Republicans and Democrats Press Lutnick Over Nvidia Scandal**\
-`Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on Thursday, over concerns that advanced A.I. chips were smuggled to China.`\
-https://www.nytimes.com/video/us/100000011351575/lutnick-nvidia-huang-senate-testimony.html
 

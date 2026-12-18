@@ -1,3 +1,7 @@
+**Fans Flock to Theaters for ‘Dunesday’**\
+`“Avengers: Doomsday” and “Dune: Part Three,” called “Dunesday” by many fans, arrived in theaters this week.`\
+https://www.nytimes.com/video/movies/100000011353475/avengers-doomsday-dune-part-three-release-dunesday.html
+
 **With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion**\
 `Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.`\
 https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html
