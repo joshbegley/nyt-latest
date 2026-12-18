@@ -1,3 +1,7 @@
+**Giant Insurer UnitedHealthcare Remains a Target of Consumer Outrage**\
+`Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.`\
+https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-luigi-mangione-thompson-cost.html
+
 **Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028**\
 `In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.`\
 https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html
@@ -146,8 +150,8 @@ https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-bl
 `The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.`\
 https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html
 
-**Live Updates: ‘We Are Jacky’ Family and Officials Proclaim at Liang’s Funeral**\
-`Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani`\
+**Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
+`Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
 
 **‘The Headlines’ News Quiz: Dec. 18, 2026**\
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/18/podcasts/inside-the-mind-of-joe-burrow.html
 **NYT Connections Answers for December 19, 2026**\
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
 https://www.nytimes.com/2026/12/18/crosswords/connections-companion-1287.html
-
-**Republicans Push Back on Trump, and Immigration Drops to Lowest Level Since 1950s**\
-`Plus, the Friday news quiz.`\
-https://www.nytimes.com/2026/12/18/podcasts/the-headlines/republicans-rebellion-trump-immigration-falls-1950s-friday-quiz.html
 
