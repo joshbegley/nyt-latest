@@ -1,3 +1,15 @@
+**Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul**\
+`Mr. Liang’s wife, son, brother and sister are also expected to attend the services in Brooklyn. The 42-year-old chef was fatally beaten on the subway last month.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-subway-attack.html
+
+**In a City of Art-House Theaters, Why Did Locals Rally to Save an AMC?**\
+`AMC Kips Bay will close in January and its audience is bereft.`\
+https://www.nytimes.com/2026/12/18/nyregion/amc-theater-closing.html
+
+**NYT Spelling Bee Answer for December 18, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/18/crosswords/spelling-bee-forum.html
+
 **Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files**\
 `Jimmy Kimmel said that the president was trying to “distance himself from his B.F.-Jeff.”`\
 https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html

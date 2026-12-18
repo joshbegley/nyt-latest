@@ -1,3 +1,15 @@
+**Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul**\
+`Mr. Liang’s wife, son, brother and sister are also expected to attend the services in Brooklyn. The 42-year-old chef was fatally beaten on the subway last month.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-subway-attack.html
+
+**In a City of Art-House Theaters, Why Did Locals Rally to Save an AMC?**\
+`AMC Kips Bay will close in January and its audience is bereft.`\
+https://www.nytimes.com/2026/12/18/nyregion/amc-theater-closing.html
+
+**NYT Spelling Bee Answer for December 18, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/18/crosswords/spelling-bee-forum.html
+
 **Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files**\
 `Jimmy Kimmel said that the president was trying to “distance himself from his B.F.-Jeff.”`\
 https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/video/us/100000011351575/lutnick-nvidia-huang-senate-tes
 **Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack**\
 `The girl had been held in detention after her arrest in connection with the assault on Liang Jiecai. She faces a fact-finding hearing, the equivalent of a trial, at a later date.`\
 https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html
-
-**Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’**\
-`The son of the chief justice, Karen R. Baker, had potentially benefited in a bar exam rigging scheme that has rocked the state’s legal system.`\
-https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html
-
-**Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers**\
-`The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.`\
-https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html
-
-**Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage**\
-`Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.`\
-https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html
 
