@@ -1,3 +1,7 @@
+**California Church Leader Spent $2 Million in Donations on Himself, U.S. Says**\
+`Federal prosecutors said a Southern California preacher who called himself the New Age Moses paid for Teslas, Las Vegas hotels and luxury rentals while preaching a modest lifestyle.`\
+https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html
+
 **Japan Declares Its Deflationary Days Over**\
 `The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.`\
 https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html
