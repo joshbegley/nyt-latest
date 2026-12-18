@@ -54,6 +54,10 @@ https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.
 `As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
 https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
 
+**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
+`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
+
 **The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
@@ -61,10 +65,6 @@ https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
 **The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
 `See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
-
-**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
-`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
 
 **The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
 `See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
