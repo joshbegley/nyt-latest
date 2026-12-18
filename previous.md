@@ -1,3 +1,7 @@
+**A ‘Rude Awakening’ for the Tech Right**\
+`The events of 2026 proved that tech leaders like Elon Musk are “not bigger than politics,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork.” She joins Max Read to discuss what surprised her most about this year in tech.`\
+https://www.nytimes.com/video/podcasts/100000011354656/a-rude-awakening-for-the-tech-right.html
+
 **9 Ways Science Is Under Siege**\
 `President Trump has shaken the American research engine to its core.`\
 https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html
@@ -33,6 +37,10 @@ https://www.nytimes.com/video/podcasts/100000011354741/data-center-backlash-a-tr
 **Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture**\
 `Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.`\
 https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
+
+**At Jacky Liang Funeral,**\
+`(No description)`\
+https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html
 
 **Water Main Break Causes Large Sinkhole in Brooklyn**\
 `A sinkhole opened at the intersection of Fourth Avenue and 49th Street in Sunset Park, prompting evacuations and suspending subway service, causing other disruptions.`\
@@ -177,10 +185,6 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/edith-eva-eger-psycholog
 **What Happened to the Climate Coalition?**\
 `The coalition that led to the Inflation Reduction Act of 2022 was an incredibly diverse, powerful and idealistic one, says the Opinion writer David Wallace-Wells on “The Opinions.” But even as the climate crisis has become more acute than ever, that momentum has faded. Can the world come together to find a climate solution again?`\
 https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-climate-coalition.html
-
-**Ahead of Luigi Mangione Sentence, Brian Thompson Family Writes to Court**\
-`In letters submitted as part of a federal filing last week, Brian Thompson’s wife, brother and sons remembered the man they loved.`\
-https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\

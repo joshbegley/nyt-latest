@@ -1,3 +1,11 @@
+**A ‘Rude Awakening’ for the Tech Right**\
+`The events of 2026 proved that tech leaders like Elon Musk are “not bigger than politics,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork.” She joins Max Read to discuss what surprised her most about this year in tech.`\
+https://www.nytimes.com/video/podcasts/100000011354656/a-rude-awakening-for-the-tech-right.html
+
+**At Jacky Liang Funeral,**\
+`(No description)`\
+https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html
+
 **9 Ways Science Is Under Siege**\
 `President Trump has shaken the American research engine to its core.`\
 https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html
