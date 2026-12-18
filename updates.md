@@ -1,3 +1,7 @@
+**Trump Isn’t the Only President That Jensen Huang Pushed on China**\
+`New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.`\
+https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html
+
 **Appeals Court Dismisses Harvard International Students Case**\
 `President Trump sought to block Harvard from hosting students from abroad. A federal appeals court said the matter was moot because the president’s order, signed in 2025, had expired.`\
 https://www.nytimes.com/2026/12/18/us/harvard-international-students.html

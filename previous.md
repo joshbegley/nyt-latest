@@ -1,3 +1,7 @@
+**Trump Isn’t the Only President That Jensen Huang Pushed on China**\
+`New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.`\
+https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html
+
 **Appeals Court Dismisses Harvard International Students Case**\
 `President Trump sought to block Harvard from hosting students from abroad. A federal appeals court said the matter was moot because the president’s order, signed in 2025, had expired.`\
 https://www.nytimes.com/2026/12/18/us/harvard-international-students.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html
 **The Perfect Response to ‘Why Are You Still Single?’**\
 `The sociologist Kris Marsh tells Anna Martin, host of the “Modern Love” podcast, what to say during the holidays when people ask about your relationship status.`\
 https://www.nytimes.com/video/podcasts/100000011354616/the-perfect-response-to-why-are-you-still-single.html
-
-**What to Do if You’re Single During the Holidays**\
-`Glynnis MacNicol, a writer, tells Anna Martin, host of the “Modern Love” podcast, what to do if you don’t want to spend the holidays alone.`\
-https://www.nytimes.com/video/podcasts/100000011354631/what-to-do-if-youre-single-during-the-holidays.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
