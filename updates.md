@@ -1,3 +1,15 @@
+**2026 in Pictures**\
+`New York Times photographers showcase some of their most powerful images of 2026.`\
+https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html
+
+**Live Updates: Thompson’s Wife Offers Tearful Statement at Mangione Sentencing**\
+`Paulette Thompson was the first witness to speak at Luigi Mangione’s sentencing. Mr. Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
+
+**Live Updates: Mourners Gather at Liang Jiecai’s Funeral as Family and Officials Speak**\
+`Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. “We stand with Jacky,” said Gov. Kathy Hochul.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
+
 **Who Should Have Stopped Nvidia Chips From Reaching China?**\
 `At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.`\
 https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html
