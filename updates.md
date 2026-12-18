@@ -1,3 +1,7 @@
+**Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files**\
+`Jimmy Kimmel said that the president was trying to “distance himself from his B.F.-Jeff.”`\
+https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html
+
 **What to Know About the Air India Flight 171 Crash Investigation**\
 `More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.`\
 https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html

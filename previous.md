@@ -1,3 +1,7 @@
+**Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files**\
+`Jimmy Kimmel said that the president was trying to “distance himself from his B.F.-Jeff.”`\
+https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html
+
 **What to Know About the Air India Flight 171 Crash Investigation**\
 `More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.`\
 https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html
@@ -118,13 +122,13 @@ https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
-`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
-
 **The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
 `See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
+`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
 
 **Trump Faces a Festivus of Republican Grievances**\
 `For years, Republicans have done everything he wanted. No longer.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politi
 **Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage**\
 `Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.`\
 https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html
-
-**Scholastic Publishing Names Sasha Quinton as Its Next CEO**\
-`Sasha Quinton, the president of Scholastic’s children’s book group, will become the first woman to lead the company since its founding in 1920.`\
-https://www.nytimes.com/2026/12/17/books/scholastic-publisher-sasha-quinton.html
 
