@@ -1,3 +1,7 @@
+**What to Cook**\
+`Here’s some advice just before the holidays.`\
+https://www.nytimes.com/2026/12/18/briefing/cooking-holidays-christmas.html
+
 **For Trump, the Reckoning Is Almost Here**\
 `Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.`\
 https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html
