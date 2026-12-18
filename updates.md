@@ -1,3 +1,35 @@
+**Jacky Liang’s Immigrant Story Resonates for Funeral Mourners**\
+`The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jie-cai-funeral-crowd.html
+
+**Brad Bird on the Influences Behind ‘Ray Gunn’**\
+`The film’s director, Brad Bird, discusses the visual influences for his retro-futuristic animated film.`\
+https://www.nytimes.com/2026/12/18/movies/brad-bird-interview-ray-gunn.html
+
+**Do You Recognize These People?**\
+`Plus, it’s “DunesDay.”`\
+https://www.nytimes.com/2026/12/18/briefing/do-you-recognize-these-people.html
+
+**Five Science Fiction Movies to Stream Now**\
+`This month’s picks involve hive-mind schools, telepathic family secrets and midair terror.`\
+https://www.nytimes.com/2026/12/18/movies/science-fiction-movies-streaming.html
+
+**Lessons from the Heart of the Measles Outbreak**\
+`If America is going to get measles under control, public health institutions will need to reach communities like the Amish in Lancaster, Pa.`\
+https://www.nytimes.com/2026/12/18/opinion/amish-measles-outbreak-pennsylvania.html
+
+**This Vegan, Dairy-Free Chocolate Pudding Is ‘Bonkers Excellent’**\
+`And more popular recipes from the week.`\
+https://www.nytimes.com/2026/12/18/dining/this-vegan-dairy-free-chocolate-pudding-is-bonkers-excellent.html
+
+**The UK’s House of Lords Survived Centuries. Is This How It Ends?**\
+`The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.`\
+https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
+
+**Live Updates: Mangione to Be Sentenced for Stalking in C.E.O. Killing**\
+`Luigi Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder case in February, in which he has pleaded not guilty.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
+
 **Ron Kolm Has Died. He Poked Fun at the Literary Establishment.**\
 `His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.`\
 https://www.nytimes.com/2026/12/18/books/ron-kolm-dead.html
