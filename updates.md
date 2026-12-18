@@ -1,3 +1,7 @@
+**What to Know About the Air India Flight 171 Crash Investigation**\
+`More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.`\
+https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html
+
 **Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms**\
 `The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.`\
 https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html
