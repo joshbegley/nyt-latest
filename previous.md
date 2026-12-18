@@ -1,3 +1,7 @@
+**How Carl Icahn’s $25 Billion Fortune Practically Vanished**\
+`His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.`\
+https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html
+
 **Can You Bring Berries to a Hotel Buffet?**\
 `A ruling on a travel-etiquette dispute.`\
 https://www.nytimes.com/quiz/2026/12/18/magazine/berries-hotel-buffet-hodgman-quiz.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.
 **Utah Did It. Could California Lower Its D.U.I. Limit, Too?**\
 `A new bill proposes lowering California’s legal limit to .05 from .08. Previous efforts in other states have failed amid pushback from the hospitality and alcohol industries.`\
 https://www.nytimes.com/2026/12/18/us/california-blood-alcohol-limit.html
-
-**Five Stunning Prices Approved by Medical Arbitrators**\
-`Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.`\
-https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html
 

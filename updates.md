@@ -1,3 +1,7 @@
+**How Carl Icahn’s $25 Billion Fortune Practically Vanished**\
+`His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.`\
+https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html
+
 **Can You Bring Berries to a Hotel Buffet?**\
 `A ruling on a travel-etiquette dispute.`\
 https://www.nytimes.com/quiz/2026/12/18/magazine/berries-hotel-buffet-hodgman-quiz.html
