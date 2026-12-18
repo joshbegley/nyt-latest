@@ -1,3 +1,11 @@
+**Water Main Break Causes Large Sinkhole in Brooklyn**\
+`A sinkhole opened at the intersection of Fourth Avenue and 49th Street in Sunset Park, prompting evacuations and suspending subway service, causing other disruptions.`\
+https://www.nytimes.com/video/nyregion/100000011354790/brooklyn-sinkhole.html
+
+**Large Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break**\
+`The sinkhole opened up after a water main break around 3 a.m. Friday  in Sunset Park.`\
+https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html
+
 **Congress Defied Trump on Epstein Veto by a Historic Margin**\
 `The margins of the override votes in the House and the Senate surpassed those of any other veto in modern times, reflecting the breadth of Congress’s repudiation of his move.`\
 https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html
@@ -177,8 +185,4 @@ https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
-
-**‘The Headlines’ News Quiz: Dec. 18, 2026**\
-`Following the news? Tracy Mumford has some questions for you.`\
-https://www.nytimes.com/2026/12/18/podcasts/the-headlines/the-headlines-news-quiz-dec-15-2026.html
 
