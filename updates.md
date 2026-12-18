@@ -1,3 +1,7 @@
+**Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction**\
+`The entrepreneur, who founded the blood testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.`\
+https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html
+
 **Justin Timberlake Says He Was Abused as a Young Child**\
 `The singer publicly disclosed the allegations in a new documentary. His parents said the abuse happened at a day care center linked to a Baptist church when he was 3.`\
 https://www.nytimes.com/2026/12/17/arts/music/justin-timberlake-abuse-documentary.html
