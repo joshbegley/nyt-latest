@@ -1,3 +1,15 @@
+**The New Anti-Netanyahu Coalition**\
+`While American politics is dominated by two parties, Israel’s recent election featured 36. On “The Ezra Klein Show,” the political analyst Dahlia Scheindlin breaks down the unlikely coalition that beat Benjamin Netanyahu.`\
+https://www.nytimes.com/video/opinion/100000011344571/the-new-anti-netanyahu-coalition.html
+
+**Vote for the Best Metropolitan Diary Entry of 2026**\
+`We will have published 250 Diary entries this year by the end of December. We need your help choosing the best. New York Times editors narrowed the field to five finalists. Now it’s up to you to vote for your favorite.`\
+https://www.nytimes.com/interactive/2026/nyregion/metropolitan-diary-contest-2026.html
+
+**Commerce Secretary Tells Senators: Nvidia Scandal Isn’t My Fault**\
+`Commerce Secretary Howard Lutnick faced a bipartisan grilling from senators on Thursday over his department’s treatment of the Nvidia scandal. Maggie Haberman, a White House correspondent for The New York Times, joined Natalie Kitroeff on “The Daily” to discuss Lutnick’s often defiant and deflective remarks.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011351462/commerce-secretary-tells-senators-nvidia-scandal-isnt-my-fault.html
+
 **Navy Employees Are Charged With Selling Top-Secret Security Clearances**\
 `Some 240 people who bought the secret and top-secret clearances were still using them this week, prosecutors said.`\
 https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html
@@ -95,7 +107,7 @@ https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-bl
 https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html
 
 **Live Updates: Mourners Gather at Liang Jiecai’s Funeral as Mamdani and Hochul Speak**\
-`Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. Mayor Zohran Mamdani and Gov. Kathy Hochul are among the speakers.`\
+`Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. “We stand with Jacky,” said Gov. Kathy Hochul, evoking the slain man’s nickname.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
 
 **‘The Headlines’ News Quiz: Dec. 18, 2026**\
@@ -173,16 +185,4 @@ https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-ta
 **Five Free Movies to Stream Now**\
 `Todd Haynes’s “Carol.” James Gray’s debut. “Black Christmas.” It’s a cold, cruel world in this month’s entries, though a few glimmers of love prevail.`\
 https://www.nytimes.com/2026/12/18/movies/free-streaming-movies.html
-
-**For Trump, the Reckoning Is Almost Here**\
-`Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.`\
-https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html
-
-**IMAX or Infinity Vision? A Guide for Moviegoers Seeing ‘Avengers’ or ‘Dune’**\
-`As the latest installments of “Avengers” and “Dune” come to theaters, Hollywood has found more ways to supersize your viewing options.`\
-https://www.nytimes.com/interactive/2026/12/18/business/media/avengers-dune-imax-infinity-vision.html
-
-**Three Easy Steps for Winterizing Your Home**\
-`Increased comfort and lower energy bills can be had for less than $100 at the hardware store, and in many cases the work takes only a few minutes.`\
-https://www.nytimes.com/2026/12/18/realestate/three-easy-steps-for-winterizing-your-home.html
 

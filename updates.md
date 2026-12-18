@@ -1,3 +1,11 @@
+**Navy Employees Are Charged With Selling Top-Secret Security Clearances**\
+`Some 240 people who bought the secret and top-secret clearances were still using them this week, prosecutors said.`\
+https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html
+
+**Jacky Liang’s Immigrant Story Resonates for Funeral Mourners**\
+`The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html
+
 **U.S. Measles Cases Hit Another High**\
 `The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.`\
 https://www.nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html
