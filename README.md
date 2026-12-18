@@ -182,10 +182,6 @@ https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html
 `The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.`\
 https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
 
-**How Carl Icahn’s $25 Billion Fortune Practically Vanished**\
-`His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.`\
-https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html
-
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
