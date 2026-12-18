@@ -1,3 +1,7 @@
+**Justin Timberlake Says He Was Abused as a Young Child**\
+`The singer publicly disclosed the allegations in a new documentary. His parents said the abuse happened at a day care center linked to a Baptist church when he was 3.`\
+https://www.nytimes.com/2026/12/17/arts/music/justin-timberlake-abuse-documentary.html
+
 **California Adopts Ban on Quartz Countertop Production**\
 `The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.`\
 https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/nyregion/omari-harrell-juvenile-detention-cen
 **Who Is Ahead in the Mississippi Governor's Race? Latest 2027 Election Polls**\
 `Track the latest polls in the Mississippi governor election.`\
 https://www.nytimes.com/interactive/polls/mississippi-governor-election-polls-2027.html
-
-**Who Is Ahead in the Kentucky Governor's Race? Latest 2027 Election Polls**\
-`Track the latest polls in the Kentucky governor election.`\
-https://www.nytimes.com/interactive/polls/kentucky-governor-election-polls-2027.html
 

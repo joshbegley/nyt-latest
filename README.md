@@ -1,3 +1,7 @@
+**Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction**\
+`The entrepreneur, who founded the blood testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.`\
+https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html
+
 **Justin Timberlake Says He Was Abused as a Young Child**\
 `The singer publicly disclosed the allegations in a new documentary. His parents said the abuse happened at a day care center linked to a Baptist church when he was 3.`\
 https://www.nytimes.com/2026/12/17/arts/music/justin-timberlake-abuse-documentary.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/us/epstein-files-release.html
 **Head of NYC Juvenile Jails to Step Down After Death of 15-Year-Old Omari Harrell**\
 `Nancy Ginsburg will leave on Jan. 1, the city’s child welfare agency said. Omari Harrell, a boy who had been stabbed days earlier, died at a detention center in Brooklyn last month.`\
 https://www.nytimes.com/2026/12/17/nyregion/omari-harrell-juvenile-detention-center-death.html
-
-**Who Is Ahead in the Mississippi Governor's Race? Latest 2027 Election Polls**\
-`Track the latest polls in the Mississippi governor election.`\
-https://www.nytimes.com/interactive/polls/mississippi-governor-election-polls-2027.html
 
