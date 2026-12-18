@@ -190,7 +190,3 @@ https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonst
 `A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.`\
 https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html
 
-**In ‘To Hold a Mountain,’ an Unforgettable Way of Life Under Threat**\
-`A family bond makes for riveting viewing in this film about a farmer and her niece in Montenegro, where military plans may upend their world.`\
-https://www.nytimes.com/2026/12/18/movies/in-to-hold-a-mountain-review.html
-
