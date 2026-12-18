@@ -1,3 +1,7 @@
+**Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.**\
+`A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.`\
+https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html
+
 **What’s Your Gifting Personality?**\
 `Not all givers are the same.`\
 https://www.nytimes.com/interactive/2026/12/18/style/gift-giving-personality-quiz.html

@@ -1,3 +1,7 @@
+**Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.**\
+`A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.`\
+https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html
+
 **What’s Your Gifting Personality?**\
 `Not all givers are the same.`\
 https://www.nytimes.com/interactive/2026/12/18/style/gift-giving-personality-quiz.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
 **How Carl Icahn’s $25 Billion Fortune Practically Vanished**\
 `His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.`\
 https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html
-
-**Live Updates: Tears and Fury as Thompson Family Asks for Life Sentence for Mangione**\
-`Brian Thompson’s family, including his wife, mother and brother, spoke to the court. The judge is preparing to sentence Luigi Mangione, who faces decades in prison, for the death of Mr. Thompson.`\
-https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
