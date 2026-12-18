@@ -1,3 +1,7 @@
+**Mamdani Offered Free Tattoos. New Yorkers Took Him Up On It.**\
+`As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
+https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
+
 **Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration**\
 `For the first time since the 1950s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.`\
 https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html

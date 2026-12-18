@@ -1,3 +1,7 @@
+**Mamdani Offered Free Tattoos. New Yorkers Took Him Up On It.**\
+`As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
+https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
+
 **The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
 `See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/books/review/new-recommended-books.html
 **Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers**\
 `Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.`\
 https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html
-
-**Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic**\
-`The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.`\
-https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html
 
