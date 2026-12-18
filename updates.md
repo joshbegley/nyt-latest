@@ -1,3 +1,7 @@
+**Appeals Court Dismisses Harvard International Students Case**\
+`President Trump sought to block Harvard from hosting students from abroad. A federal appeals court said the matter was moot because the president’s order, signed in 2025, had expired.`\
+https://www.nytimes.com/2026/12/18/us/harvard-international-students.html
+
 **U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes**\
 `Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.`\
 https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html

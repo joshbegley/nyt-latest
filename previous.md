@@ -1,3 +1,7 @@
+**Appeals Court Dismisses Harvard International Students Case**\
+`President Trump sought to block Harvard from hosting students from abroad. A federal appeals court said the matter was moot because the president’s order, signed in 2025, had expired.`\
+https://www.nytimes.com/2026/12/18/us/harvard-international-students.html
+
 **U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes**\
 `Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.`\
 https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/podcasts/100000011354616/the-perfect-response-to-w
 **What to Do if You’re Single During the Holidays**\
 `Glynnis MacNicol, a writer, tells Anna Martin, host of the “Modern Love” podcast, what to do if you don’t want to spend the holidays alone.`\
 https://www.nytimes.com/video/podcasts/100000011354631/what-to-do-if-youre-single-during-the-holidays.html
-
-**Data Center Backlash: ‘A Triumph of Democracy’ in 2026**\
-`The backlash against data center construction across the U.S. was a “triumph of democracy,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork” as she reflects on the most surprising tech stories of 2026.`\
-https://www.nytimes.com/video/podcasts/100000011354741/data-center-backlash-a-triumph-of-democracy-in-2026.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
