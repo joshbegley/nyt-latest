@@ -1,3 +1,7 @@
+**Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs**\
+`Representative Hakeem Jeffries, the incoming speaker, said his party’s first three bills will roll back Medicaid cuts, repeal President Trump’s tariffs and direct him to end the war.`\
+https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html
+
 **Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls**\
 `The Indiana Court of Appeals ordered a new trial for Richard Allen, who was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.`\
 https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html
