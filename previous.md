@@ -66,7 +66,7 @@ https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-ta
 `Todd Haynes’s “Carol.” James Gray’s debut. “Black Christmas.” It’s a cold, cruel world in this month’s entries, though a few glimmers of love prevail.`\
 https://www.nytimes.com/2026/12/18/movies/free-streaming-movies.html
 
-**‘How Do We Get the Money Back?’ Inside the Quiet Planning to Hold Trump Accountable.**\
+**For Trump, the Reckoning Is Almost Here**\
 `Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.`\
 https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html
 

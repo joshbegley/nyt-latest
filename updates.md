@@ -1,3 +1,7 @@
+**For Trump, the Reckoning Is Almost Here**\
+`Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.`\
+https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html
+
 **Defiance and Blame: The Commerce Secretary Goes Before Congress**\
 `Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.`\
 https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html
