@@ -1,3 +1,11 @@
+**Wendell Berry Believed in Innovation That Did Not Rely on Computers**\
+`The writer championed a radical idea: community as powerful technology.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/wendell-berry-writer.html
+
+**Annie Dillard Was a Transcendent Writer With Rough Edges**\
+`Her fervent vision of nature changed our literary culture.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/annie-dillard-writer.html
+
 **Lindsey Graham Wanted to Be Relevant at All Costs**\
 `The Republican senator from South Carolina thrived on proximity to power.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/lindsey-graham-senator.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-n
 **College Students Search for Spouses at Turning Point USA’s Speed-Dating Event**\
 `Some conservatives want the G.O.P. to become “the party of the family.” At Turning Point USA’s annual conference in Phoenix, students grilled each other to find a like-minded life partner.`\
 https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html
-
-**Flashback: Your Weekly History Quiz, Dec. 19, 2026**\
-`Can you sort 8 historical events?`\
-https://www.nytimes.com/interactive/2026/12/18/upshot/flashback.html
-
-**How Fashion Become Obsessed with the Niche**\
-`A way of thinking about clothes spread more widely than any one shoe or silhouette.`\
-https://www.nytimes.com/2026/12/18/style/niche-designers-2026-trends-giovanna-flores-jake-burt.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
