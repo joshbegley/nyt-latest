@@ -1,3 +1,7 @@
+**What to Cook**\
+`Here’s some advice just before the holidays.`\
+https://www.nytimes.com/2026/12/18/briefing/cooking-holidays-christmas.html
+
 **Defiance and Blame: The Commerce Secretary Goes Before Congress**\
 `Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.`\
 https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/18/learning/word-of-the-day-cordially.html
 **What Howard Lutnick Won’t Say About Sending Chips to China**\
 `Export controls help policymakers balance commercial and national security interests. How well do they work?`\
 https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html
-
-**Choose Your Favorite Home in Italy**\
-`Amid the rolling hills of Italy’s northwest Piedmont region, buyers can find an Art Nouveau villa, part of a historic castle estate, and a modern home with a pool.`\
-https://www.nytimes.com/2026/12/18/realestate/italy-piedmont-homes-for-sale.html
 
