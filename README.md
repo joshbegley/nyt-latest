@@ -1,3 +1,7 @@
+**Congress Clears First Long-Term Farm Bill in Nearly a Decade**\
+`Lawmakers struck a bipartisan deal that included increased price guarantees to farmers and a two-year pause on food stamp cuts stemming from President Trump’s tax legislation.`\
+https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html
+
 **Jacky Liang’s Immigrant Story Resonates for Funeral Mourners**\
 `The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death.`\
 https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jie-cai-funeral-crowd.html
