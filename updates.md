@@ -1,3 +1,7 @@
+**Can You Bring Berries to a Hotel Buffet?**\
+`A ruling on a travel-etiquette dispute.`\
+https://www.nytimes.com/quiz/2026/12/18/magazine/berries-hotel-buffet-hodgman-quiz.html
+
 **Live Updates: Mangione to Be Sentenced for Stalking in C.E.O. Killing**\
 `Luigi Mangione pleaded guilty to federal stalking charges in the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder case in February, in which he has pleaded not guilty.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson

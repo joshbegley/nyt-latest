@@ -1,3 +1,7 @@
+**Can You Bring Berries to a Hotel Buffet?**\
+`A ruling on a travel-etiquette dispute.`\
+https://www.nytimes.com/quiz/2026/12/18/magazine/berries-hotel-buffet-hodgman-quiz.html
+
 **Who Was Brian Thompson, the UnitedHealthcare CEO Fatally Shot by Luigi Mangione?**\
 `The UnitedHealthcare chief executive who was fatally shot by Luigi Mangione ran a company whose practices generated a bitter national debate.`\
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-
 **Hezbollah Demonstrations Shut Down Beirut Streets**\
 `Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.`\
 https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html
-
-**Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.**\
-`A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.`\
-https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html
 
