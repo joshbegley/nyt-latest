@@ -1,3 +1,7 @@
+**Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028**\
+`In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.`\
+https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html
+
 **2026 in Pictures**\
 `New York Times photographers showcase some of their most powerful images of 2026.`\
 https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/18/podcasts/the-headlines/republicans-rebellion-
 **Today’s Wordle Hints for December 19, 2026**\
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
 https://www.nytimes.com/2026/12/18/crosswords/wordle-review-2009.html
-
-**NYT Strands Hints for December 19, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
-https://www.nytimes.com/2026/12/18/crosswords/strands-sidekick-1021.html
 
