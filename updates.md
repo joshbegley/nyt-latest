@@ -1,3 +1,7 @@
+**Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms**\
+`The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.`\
+https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html
+
 **Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms**\
 `House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”`\
 https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html
