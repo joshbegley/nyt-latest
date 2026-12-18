@@ -1,3 +1,11 @@
+**Giant Insurer UnitedHealthcare Remains a Target of Consumer Outrage**\
+`Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.`\
+https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-luigi-mangione-thompson-cost.html
+
+**Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
+`Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
+
 **Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028**\
 `In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.`\
 https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html
