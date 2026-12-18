@@ -2,7 +2,7 @@
 `The UnitedHealthcare chief executive who was fatally shot by Luigi Mangione ran a company whose practices generated a bitter national debate.`\
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html
 
-**Live Updates: Mangione to Be Sentenced for Stalking in N.Y.C. Killing**\
+**Live Updates: Mangione to Be Sentenced for Stalking in C.E.O. Killing**\
 `Luigi Mangione pleaded guilty to federal stalking charges in the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder case in February, in which he has pleaded not guilty.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
 
