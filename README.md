@@ -1,3 +1,15 @@
+**Hayden Panettiere's Onscreen Traumas Blurred With Her Own**\
+`She was a child star whose life unraveled.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/hayden-panettiere-actress.html
+
+**Senate Panel Demands Intelligence Reports on Chip Diversion to China**\
+`Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.`\
+https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html
+
+**Frederick Wiseman Captured How Absurd and Beautiful the World Can Be**\
+`His documentaries could make for bewildering viewing, but he understood the incoherence of real life.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/frederick-wiseman-director-documentaries.html
+
 **Judith Rapoport Helped the World Better Understand O.C.D.**\
 `The psychiatrist redefined the neurological origins of the disorder.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/judith-rapoport-psychiatry-ocd.html
@@ -177,18 +189,6 @@ https://www.nytimes.com/2026/12/18/movies/brad-bird-interview-ray-gunn.html
 **Do You Recognize These People?**\
 `Plus, it’s “DunesDay.”`\
 https://www.nytimes.com/2026/12/18/briefing/do-you-recognize-these-people.html
-
-**Five Science Fiction Movies to Stream Now**\
-`This month’s picks involve hive-mind schools, telepathic family secrets and midair terror.`\
-https://www.nytimes.com/2026/12/18/movies/science-fiction-movies-streaming.html
-
-**Lessons from the Heart of the Measles Outbreak**\
-`If America is going to get measles under control, public health institutions will need to reach communities like the Amish in Lancaster, Pa.`\
-https://www.nytimes.com/2026/12/18/opinion/amish-measles-outbreak-pennsylvania.html
-
-**This Vegan, Dairy-Free Chocolate Pudding Is ‘Bonkers Excellent’**\
-`And more popular recipes from the week.`\
-https://www.nytimes.com/2026/12/18/dining/this-vegan-dairy-free-chocolate-pudding-is-bonkers-excellent.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
