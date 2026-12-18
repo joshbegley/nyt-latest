@@ -1,9 +1,17 @@
+**Data Center Backlash: ‘A Triumph of Democracy’ in 2026**\
+`The backlash against data center construction across the U.S. was a “triumph of democracy,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork” as she reflects on the most surprising tech stories of 2026.`\
+https://www.nytimes.com/video/podcasts/100000011354741/data-center-backlash-a-triumph-of-democracy-in-2026.html
+
+**Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture**\
+`Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.`\
+https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
+
 **Water Main Break Causes Large Sinkhole in Brooklyn**\
 `A sinkhole opened at the intersection of Fourth Avenue and 49th Street in Sunset Park, prompting evacuations and suspending subway service, causing other disruptions.`\
 https://www.nytimes.com/video/nyregion/100000011354790/brooklyn-sinkhole.html
 
-**Large Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break**\
-`The sinkhole opened up after a water main break around 3 a.m. Friday  in Sunset Park.`\
+**Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break**\
+`The sinkhole opened up after a water main break around 3 a.m. Friday in Sunset Park.`\
 https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html
 
 **Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin**\
@@ -169,14 +177,6 @@ https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thomp
 **The Deadline to Spend Your F.S.A. Money May Be Looming**\
 `Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.`\
 https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html
-
-**Book Club: Let’s Talk About ‘The End of Everything’**\
-`M. John Harrison’s sci-fi novel about an alien invasion won this year’s Booker Prize.`\
-https://www.nytimes.com/2026/12/18/books/review/podcast-bookclub-end-of-everything.html
-
-**The Costs of Lutnick’s Blame-Game Defense**\
-`Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.`\
-https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
