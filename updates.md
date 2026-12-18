@@ -1,3 +1,7 @@
+**Conservatives at Turning Point Gathering Say They are Disappointed with Trump**\
+`The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.`\
+https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html
+
 **D.C. Files Suit to Block Last-Minute Approvals of Trump Projects**\
 `In a lawsuit filed Thursday, the city aimed to block a federal planning board from rushing votes authorizing three projects.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html
