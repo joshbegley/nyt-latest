@@ -1,3 +1,15 @@
+**3 Are Injured on a Ride at Irn-Bru Carnival in Scotland**\
+`A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.`\
+https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
+
+**Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him**\
+`Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
+
+**Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
+`Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
+
 **Wendell Berry Believed in Innovation That Did Not Rely on Computers**\
 `The writer championed a radical idea: community as powerful technology.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/wendell-berry-writer.html

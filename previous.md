@@ -1,3 +1,7 @@
+**3 Are Injured on a Ride at Irn-Bru Carnival in Scotland**\
+`A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.`\
+https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
+
 **Wendell Berry Believed in Innovation That Did Not Rely on Computers**\
 `The writer championed a radical idea: community as powerful technology.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/wendell-berry-writer.html
@@ -91,7 +95,7 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/benjamin-alire-saenz-wri
 https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html
 
 **Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him**\
-`Hundreds of mourners joined family members and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
+`Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
 https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
 
 **A ‘Rude Awakening’ for the Tech Right**\
@@ -186,11 +190,7 @@ https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html
 `At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.`\
 https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html
 
-**College Students Search for Spouses at Turning Point USA’s Speed-Dating Event**\
-`Some conservatives want the G.O.P. to become “the party of the family.” At Turning Point USA’s annual conference in Phoenix, students grilled each other to find a like-minded life partner.`\
-https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html
-
-**Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
+**Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
 
