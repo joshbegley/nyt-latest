@@ -1,6 +1,30 @@
+**Jacky Liang’s Immigrant Story Resonates for Funeral Mourners**\
+`The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jie-cai-funeral-crowd.html
+
 **Ron Kolm Has Died. He Poked Fun at the Literary Establishment.**\
 `His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.`\
 https://www.nytimes.com/2026/12/18/books/ron-kolm-dead.html
+
+**Brad Bird on the Influences Behind ‘Ray Gunn’**\
+`The film’s director, Brad Bird, discusses the visual influences for his retro-futuristic animated film.`\
+https://www.nytimes.com/2026/12/18/movies/brad-bird-interview-ray-gunn.html
+
+**Do You Recognize These People?**\
+`Plus, it’s “DunesDay.”`\
+https://www.nytimes.com/2026/12/18/briefing/do-you-recognize-these-people.html
+
+**Five Science Fiction Movies to Stream Now**\
+`This month’s picks involve hive-mind schools, telepathic family secrets and midair terror.`\
+https://www.nytimes.com/2026/12/18/movies/science-fiction-movies-streaming.html
+
+**Lessons from the Heart of the Measles Outbreak**\
+`If America is going to get measles under control, public health institutions will need to reach communities like the Amish in Lancaster, Pa.`\
+https://www.nytimes.com/2026/12/18/opinion/amish-measles-outbreak-pennsylvania.html
+
+**This Vegan, Dairy-Free Chocolate Pudding Is ‘Bonkers Excellent’**\
+`And more popular recipes from the week.`\
+https://www.nytimes.com/2026/12/18/dining/this-vegan-dairy-free-chocolate-pudding-is-bonkers-excellent.html
 
 **Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance**\
 `After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.`\
@@ -18,7 +42,7 @@ https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-clima
 `In letters submitted as part of a federal filing last week, Brian Thompson’s wife, brother and sons remembered the man they loved.`\
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html
 
-**The UK’s House of Lords Survived Centuries. Is This The Way It Ends?**\
+**The UK’s House of Lords Survived Centuries. Is This How It Ends?**\
 `The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.`\
 https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
 
@@ -35,7 +59,7 @@ https://www.nytimes.com/quiz/2026/12/18/magazine/berries-hotel-buffet-hodgman-qu
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html
 
 **Live Updates: Mangione to Be Sentenced for Stalking in C.E.O. Killing**\
-`Luigi Mangione pleaded guilty to federal stalking charges in the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder case in February, in which he has pleaded not guilty.`\
+`Luigi Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder case in February, in which he has pleaded not guilty.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
 
 **The Deadline to Spend Your F.S.A. Money May Be Looming**\
@@ -157,28 +181,4 @@ https://www.nytimes.com/2026/12/18/learning/how-will-you-spend-your-winter-break
 **‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists**\
 `Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.`\
 https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html
-
-**The Science Behind California’s Extraordinary Year of Flooding**\
-`Remarkably high tides and waves have inundated the California coast for the past few months, and El Niño is just part of the problem. Amy Graff, our weather reporter, breaks down the science and why this is likely to happen more and more as the weather becomes more extreme.`\
-https://www.nytimes.com/video/us/100000011345643/floods-california-weather-el-nino.html
-
-**7 New Movies Our Critics Are Talking About This Week**\
-`Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
-https://www.nytimes.com/2026/12/18/movies/new-movies-this-week-critics.html
-
-**Jim McDermott, Unbending Progressive of the House, Has Died**\
-`Mocked as “Baghdad Jim” by Republicans for his skepticism of the Bush administration’s Iraq claims, he was ultimately vindicated. He was 89.`\
-https://www.nytimes.com/2026/12/18/us/politics/jim-mcdermott-dead.html
-
-**The Tug of War Between A.I. and Interest Rates**\
-`Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.`\
-https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html
-
-**Book Club: Read ‘Cool Machine,’ by Colson Whitehead, With the Book Review**\
-`In January, the Book Review Book Club will read and discuss Whitehead’s latest novel, the conclusion to his Harlem trilogy.`\
-https://www.nytimes.com/2026/12/18/books/review/cool-machine-colson-whitehead-book-club.html
-
-**Mangione to Be Sentenced in Storied Courtroom 110**\
-`Luigi Mangione, who pleaded guilty to federal charges in the killing of Brian Thompson, will be in court today to hear his sentence.`\
-https://www.nytimes.com/2026/12/18/nyregion/mangione-to-be-sentenced-in-storied-courtroom-110.html
 
