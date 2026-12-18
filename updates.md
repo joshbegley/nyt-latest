@@ -1,3 +1,7 @@
+**Book Club: Let’s Talk About ‘The End of Everything’**\
+`M. John Harrison’s sci-fi novel about an alien invasion won this year’s Booker Prize.`\
+https://www.nytimes.com/2026/12/18/books/review/podcast-bookclub-end-of-everything.html
+
 **The Costs of Lutnick’s Blame-Game Defense**\
 `Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.`\
 https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html
