@@ -1,3 +1,7 @@
+**With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion**\
+`Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.`\
+https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html
+
 **Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul**\
 `Mr. Liang’s wife, son, brother and sister are also expected to attend the services in Brooklyn. The 42-year-old chef was fatally beaten on the subway last month.`\
 https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-subway-attack.html
@@ -126,21 +130,21 @@ https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.
 `As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
 https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
 
+**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
+`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
+
 **The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
-
-**The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
-`See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
 
 **The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
 `See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
-`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
+**The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
+`See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
 
 **Trump Faces a Festivus of Republican Grievances**\
 `For years, Republicans have done everything he wanted. No longer.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/us/james-taylor-massachusetts-house-electrica
 **Republicans and Democrats Press Lutnick Over Nvidia Scandal**\
 `Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on Thursday, over concerns that advanced A.I. chips were smuggled to China.`\
 https://www.nytimes.com/video/us/100000011351575/lutnick-nvidia-huang-senate-testimony.html
-
-**Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack**\
-`The girl had been held in detention after her arrest in connection with the assault on Liang Jiecai. She faces a fact-finding hearing, the equivalent of a trial, at a later date.`\
-https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html
 
