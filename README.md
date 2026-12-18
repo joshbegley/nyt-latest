@@ -30,13 +30,13 @@ https://www.nytimes.com/2026/12/18/podcasts/inside-the-mind-of-joe-burrow.html
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
 https://www.nytimes.com/2026/12/18/crosswords/connections-companion-1287.html
 
-**Today’s Wordle Hints for December 19, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
-https://www.nytimes.com/2026/12/18/crosswords/wordle-review-2009.html
-
 **Republicans Push Back on Trump, and Immigration Drops to Lowest Level Since 1950s**\
 `Plus, the Friday news quiz.`\
 https://www.nytimes.com/2026/12/18/podcasts/the-headlines/republicans-rebellion-trump-immigration-falls-1950s-friday-quiz.html
+
+**Today’s Wordle Hints for December 19, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
+https://www.nytimes.com/2026/12/18/crosswords/wordle-review-2009.html
 
 **NYT Strands Hints for December 19, 2026**\
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
