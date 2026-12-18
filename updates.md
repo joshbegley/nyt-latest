@@ -1,3 +1,7 @@
+**Poland, U.K. Hacks by Secretive Russian Agency Signal Shift**\
+`The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.`\
+https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html
+
 **Why Europe Struggles to Stop Russia’s Shadow War**\
 `Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.`\
 https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html

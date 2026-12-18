@@ -1,200 +1,196 @@
-**Poland, U.K. Hacks by Secretive Russian Agency Signal Shift**\
-`The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.`\
-https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html
+**Is Venting Actually Helping You Solve That Problem?**\
+`Everyone complains about their life. But don’t get stuck in grievance mode.`\
+https://www.nytimes.com/2026/12/18/well/venting-helpful-problem-solving.html
 
-**Why Europe Struggles to Stop Russia’s Shadow War**\
-`Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.`\
-https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html
+**The Best Kid-Approved Gifts This Year**\
+`Our kids’ gift expert has ideas for children of all ages and interests, from art supplies to STEM kits.`\
+https://www.nytimes.com/2026/12/18/podcasts/best-kid-approved-gifts-holidays-2026.html
 
-**Fans Flock to Theaters for ‘Dunesday’**\
-`“Avengers: Doomsday” and “Dune: Part Three,” called “Dunesday” by many fans, arrived in theaters this week.`\
-https://www.nytimes.com/video/movies/100000011353475/avengers-doomsday-dune-part-three-release-dunesday.html
+**Corrections: Dec. 18, 2026**\
+`Corrections that appeared in print on Friday, Dec. 18,  2026.`\
+https://www.nytimes.com/2026/12/18/pageoneplus/corrections-dec-18-2026.html
 
-**With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion**\
-`Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.`\
-https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html
+**How Trump’s Immigration Policies Slowed U.S. Population Growth**\
+`His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.`\
+https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html
 
-**Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul**\
-`Mr. Liang’s wife, son, brother and sister are also expected to attend the services in Brooklyn. The 42-year-old chef was fatally beaten on the subway last month.`\
-https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-subway-attack.html
+**Takeaways From The Times’s Investigation of Colossal Biosciences**\
+`Our reporting revealed a company that has overstated its achievements and sidestepped rules.`\
+https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html
 
-**In a City of Art-House Theaters, Why Did Locals Rally to Save an AMC?**\
-`AMC Kips Bay will close in January and its audience is bereft.`\
-https://www.nytimes.com/2026/12/18/nyregion/amc-theater-closing.html
+**Five Free Movies to Stream Now**\
+`Todd Haynes’s “Carol.” James Gray’s debut. “Black Christmas.” It’s a cold, cruel world in this month’s entries, though a few glimmers of love prevail.`\
+https://www.nytimes.com/2026/12/18/movies/free-streaming-movies.html
 
-**NYT Spelling Bee Answer for December 18, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/18/crosswords/spelling-bee-forum.html
+**‘How Do We Get the Money Back?’ Inside the Quiet Planning to Hold Trump Accountable.**\
+`Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.`\
+https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html
 
-**Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files**\
-`Jimmy Kimmel said that the president was trying to “distance himself from his B.F.-Jeff.”`\
-https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html
+**IMAX or Infinity Vision? A Guide for Moviegoers Seeing ‘Avengers’ or ‘Dune’**\
+`As the latest installments of “Avengers” and “Dune” come to theaters, Hollywood has found more ways to supersize your viewing options.`\
+https://www.nytimes.com/interactive/2026/12/18/business/media/avengers-dune-imax-infinity-vision.html
 
-**What to Know About the Air India Flight 171 Crash Investigation**\
-`More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.`\
-https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html
+**Three Easy Steps for Winterizing Your Home**\
+`Increased comfort and lower energy bills can be had for less than $100 at the hardware store, and in many cases the work takes only a few minutes.`\
+https://www.nytimes.com/2026/12/18/realestate/three-easy-steps-for-winterizing-your-home.html
 
-**Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms**\
-`The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.`\
-https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html
+**A.I. Is About to Expose Just How Much Scientific Research Is Fraudulent**\
+`With the rise of A.I., scientists can no longer afford to ignore the growing problems that have plagued research for decades.`\
+https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html
 
-**Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms**\
-`House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”`\
-https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html
+**How Will You Spend Your Winter Break?**\
+`What are you most looking forward to doing, eating, watching, reading and more during your time off from school?`\
+https://www.nytimes.com/2026/12/18/learning/how-will-you-spend-your-winter-break.html
 
-**What Does the AfD Really Believe? We Asked.**\
-`It’s bad, but not in the way some people fear.`\
-https://www.nytimes.com/2026/12/18/opinion/germany-afd-foreign-policy.html
+**So Many Protested Liang Death, Even Asian American Activists Are Stunned**\
+`Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.`\
+https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html
 
-**Scrolling for Love as the Missiles Fall in Ukraine**\
-`In Ukraine, dating apps are the best distraction from the war.`\
-https://www.nytimes.com/2026/12/18/style/modern-love-scrolling-for-love-as-the-missiles-fall.html
+**The Science Behind California’s Extraordinary Year of Flooding**\
+`Remarkably high tides and waves have inundated the California coast for the past few months, and El Niño is just part of the problem. Amy Graff, our weather reporter, breaks down the science and why this is likely to happen more and more as the weather becomes more extreme.`\
+https://www.nytimes.com/video/us/100000011345643/floods-california-weather-el-nino.html
 
-**Quote of the Day: In Rarity for U.S., More People Left Than Arrived**\
-`Quotation of the Day for Friday, December 18, 2026.`\
-https://www.nytimes.com/2026/12/18/pageoneplus/quote-of-the-day-in-rarity-for-us-more-people-left-than-arrived.html
+**Jim McDermott, Unbending Progressive of the House, Has Died**\
+`Mocked as “Baghdad Jim” by Republicans for his skepticism of the Bush administration’s Iraq claims, he was ultimately vindicated. He was 89.`\
+https://www.nytimes.com/2026/12/18/us/politics/jim-mcdermott-dead.html
 
-**Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset**\
-`Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.`\
-https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html
+**7 New Movies Our Critics Are Talking About This Week**\
+`Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
+https://www.nytimes.com/2026/12/18/movies/new-movies-this-week-critics.html
 
-**Luigi Mangione Faces Federal Sentencing Friday**\
-`Luigi Mangione could face up to life in prison for the 2024 fatal shooting of the United Healthcare chief executive Brian Thompson.`\
-https://www.nytimes.com/video/us/100000011346434/luigi-mangione-sentence-shooting-trial.html
+**The Tug of War Between A.I. and Interest Rates**\
+`Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.`\
+https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html
 
-**She Dreamed Their Wedding Was a Musical. So a Musical it Was.**\
-`For their nuptials, Alice Yepremyan and Alex Tran, both engineers, combined their love of music with their Armenian and Vietnamese cultures.`\
-https://www.nytimes.com/2026/12/18/style/alice-yepremyan-alex-tran-wedding.html
+**Book Club: Read ‘Cool Machine,’ by Colson Whitehead, With the Book Review**\
+`In January, the Book Review Book Club will read and discuss Whitehead’s latest novel, the conclusion to his Harlem trilogy.`\
+https://www.nytimes.com/2026/12/18/books/review/cool-machine-colson-whitehead-book-club.html
 
-**In the Same Spaces, but Not Yet in Each Other’s Lives**\
-`Thanks to their shared creative passions (and, they believe, a little help from their grandmothers in heaven), Amanda Haynes and Isaiah Tate crossed paths for years before matching on a dating app.`\
-https://www.nytimes.com/2026/12/18/style/amanda-haynes-isaiah-tate-wedding.html
+**Mangione to Be Sentenced in Storied Courtroom 110**\
+`Luigi Mangione, who pleaded guilty to federal charges in the killing of Brian Thompson, will be in court today to hear his sentence.`\
+https://www.nytimes.com/2026/12/18/nyregion/mangione-to-be-sentenced-in-storied-courtroom-110.html
 
-**Germany Is Set to Give Vast New Powers to Intelligence Agencies**\
-`A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.`\
-https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html
+**Nice Sweater. Horrifying Backstory.**\
+`A story that starts half a world away is closer than it seems.`\
+https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-bangladesh.html
 
-**A Relationship Coach Finally Took Her Own Advice on Finding Love**\
-`Stacii Johnson built a career teaching women how to take chances on love. When she met Jayson Clifton, a shy businessman, at an Atlanta party, she took a page out of her own playbook.`\
-https://www.nytimes.com/2026/12/18/style/stacii-johnson-jayson-clifton-wedding.html
+**Gary Gulman’s New Special ‘Grandiloquent’ Explores Family, Belonging and Trauma**\
+`In his new special “Grandiloquent,” he explores family, belonging and the childhood traumas we never really escape.`\
+https://www.nytimes.com/2026/12/18/well/mind/gary-gulman-grandiloquent.html
 
-**He Fell in Love With the City Again Through ‘Mr. New York’**\
-`Peter Chao thought about moving back to the Los Angeles area, then Jeffrey Trachtman came back into his life.`\
-https://www.nytimes.com/2026/12/18/style/peter-chao-jeffrey-trachtman-wedding.html
+**5,000 Years of London History in 12 Objects**\
+`A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.`\
+https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html
 
-**From the Front Page: The Shippingport Atomic Power Station Begins Service on Dec. 18, 1957**\
-`The first large-scale civilian nuclear power plant in the United States began generating electricity for the Pittsburgh area.`\
-https://www.nytimes.com/2026/12/18/learning/from-the-front-page-the-shippingport-atomic-power-station-begins-service-on-dec-18-1957.html
+**The Riskiest TV Episode of the Year**\
+`The streaming series “East of Eden,” adapted from a John Steinbeck novel, offers a more complex interpretation of the character Cathy Ames. Caroline Darya Framke, a New York Times TV critic, discusses why the “Cathy” episode is one of her best of the year. This video contains spoilers.`\
+https://www.nytimes.com/video/arts/television/100000011337891/the-riskiest-tv-episode-of-the-year.html
 
-**Suspect Asked ChatGPT for Help Before Rihanna Shooting, Court Records Say**\
-`A woman accused of opening fire on the singer’s home turned to the chatbot for directions and help finding a vest and a helmet, according to unsealed grand jury testimony.`\
-https://www.nytimes.com/2026/12/17/arts/music/rihanna-shooting-chatgpt-suspect.html
+**Nvidia Is Eroding Our Faith in Capitalism**\
+`Nvidia’s stumbles is accelerating a loss of American faith in corporations and capitalism itself.`\
+https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html
 
-**California Church Leader Spent $2 Million in Donations on Himself, U.S. Says**\
-`Federal prosecutors said a Southern California preacher who called himself the New Age Moses paid for Teslas, Las Vegas hotels and luxury rentals while preaching a modest lifestyle.`\
-https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html
+**Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’**\
+`The director narrates a sequence featuring Robert Pattinson and Zendaya.`\
+https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html
 
-**Japan Declares Its Deflationary Days Over**\
-`The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.`\
-https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html
+**Five Stunning Prices Approved by Medical Arbitrators**\
+`Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.`\
+https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html
 
-**NYT Crossword Answers for Dec. 18, 2026**\
-`Hoang-Kim Vu returns to open our solving weekend.`\
-https://www.nytimes.com/2026/12/17/crosswords/daily-puzzle-2026-12-18.html
+**Utah Did It. Could California Lower Its D.U.I. Limit, Too?**\
+`A new bill proposes lowering California’s legal limit to .05 from .08. Previous efforts in other states have failed amid pushback from the hospitality and alcohol industries.`\
+https://www.nytimes.com/2026/12/18/us/california-blood-alcohol-limit.html
 
-**Conservatives at Turning Point Gathering Say They are Disappointed with Trump**\
-`The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.`\
-https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html
+**Hezbollah Demonstrations Shut Down Beirut Streets**\
+`Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.`\
+https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html
 
-**D.C. Files Suit to Block Last-Minute Approvals of Trump Projects**\
-`In a lawsuit filed Thursday, the city aimed to block a federal planning board from rushing votes authorizing three projects.`\
-https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html
+**Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.**\
+`A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.`\
+https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html
 
-**Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction**\
-`The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.`\
-https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html
+**In ‘To Hold a Mountain,’ an Unforgettable Way of Life Under Threat**\
+`A family bond makes for riveting viewing in this film about a farmer and her niece in Montenegro, where military plans may upend their world.`\
+https://www.nytimes.com/2026/12/18/movies/in-to-hold-a-mountain-review.html
 
-**Justin Timberlake Says He Was Abused as a Young Child**\
-`The singer publicly disclosed the allegations in a new documentary. His parents said the abuse happened at a day care center linked to a Baptist church when he was 3.`\
-https://www.nytimes.com/2026/12/17/arts/music/justin-timberlake-abuse-documentary.html
+**Broadway Shows Closing in January: ‘& Juliet,’ ‘A Few Good Men’ and More**\
+`Seasonal productions are wrapping up in a few weeks, as are longer-running favorites like “Six” and “Stranger Things.”`\
+https://www.nytimes.com/2026/12/18/theater/broadway-shows-closing-january.html
 
-**California Adopts Ban on Quartz Countertop Production**\
-`The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.`\
-https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html
+**How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?**\
+`Chefs and owners have long wondered about the guide’s secret practices. Former employees shed some light.`\
+https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html
 
-**Nigeria Faces Second Widespread Blackout in 24 Hours**\
-`Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.`\
-https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html
+**Book Review: ‘Night on the Galactic Railroad,’ by Kenji Miyazawa, illustrated by Osamu Tsukasa**\
+`“Night on the Galactic Railroad,” by Kenji Miyazawa, influenced Hayao Miyazaki’s “Spirited Away” and prefigured C.S. Lewis’s Narnia novels.`\
+https://www.nytimes.com/2026/12/18/books/review/night-on-the-galactic-railroad-kenji-miyazawa-osamu-tsukasa.html
 
-**How A.I. Is Threatening Encryption**\
-`Recent A.I. breakthroughs could make it easier to crack the systems that safeguard our digital privacy. We show you how much easier.`\
-https://www.nytimes.com/interactive/2026/12/17/technology/ai-encryption-cybersecurity-anthropic-openai.html
+**It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home**\
+`A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.`\
+https://www.nytimes.com/2026/12/18/realestate/turning-a-doctors-office-into-a-home-demands-major-surgery.html
 
-**The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway**\
-`Videos taken from multiple angles show the moments that led from adolescent horsing around to the murder of Liang Jiecai.`\
-https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html
+**The Surprising Prices of Medical Procedures**\
+`A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high payments. Our health reporter Sarah Kliff explains her and her colleague Margot Sanger-Katz’s new investigation.`\
+https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medical-procedures.html
 
-**Richard Glossip, Former Death Row Inmate, Gets Time Served and Probation**\
-`An Oklahoma judge credited Mr. Glossip for the years he already served in the killing of a motel owner in 1997 and suspended the rest of a 35-year sentence, ensuring he will not return to prison.`\
-https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.html
+**Best TV Episodes of 2026**\
+`Our critics picked their favorite episodes of the year, including installments from “The Bear,” “East of Eden,” “Widow’s Bay” and Stephen Colbert (but not the show you think).`\
+https://www.nytimes.com/2026/12/18/arts/television/best-tv-episodes-of-2026.html
 
-**Mamdani Offered Free Tattoos. New Yorkers Took Him Up On It.**\
-`As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
-https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
+**Word of the Day: cordially**\
+`This word has appeared in 13 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/18/learning/word-of-the-day-cordially.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
-`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
+**What Howard Lutnick Won’t Say About Sending Chips to China**\
+`Export controls help policymakers balance commercial and national security interests. How well do they work?`\
+https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
-`See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
+**Choose Your Favorite Home in Italy**\
+`Amid the rolling hills of Italy’s northwest Piedmont region, buyers can find an Art Nouveau villa, part of a historic castle estate, and a modern home with a pool.`\
+https://www.nytimes.com/2026/12/18/realestate/italy-piedmont-homes-for-sale.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
-`See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
+**Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations**\
+`Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.`\
+https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
-`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
+**Rosalía on Bringing ‘Lux’ From Arenas to Our Office**\
+`… for the premiere episode of “Popcast: Encore,” The New York Times’s new live series.`\
+https://www.nytimes.com/2026/12/18/arts/music/rosalia-lux-popcast-encore-interview.html
 
-**Trump Faces a Festivus of Republican Grievances**\
-`For years, Republicans have done everything he wanted. No longer.`\
-https://www.nytimes.com/2026/12/17/us/politics/trump-republicans.html
+**Behind the Scenes of Rosalía’s First Acoustic ‘Lux’ Performance at NYT**\
+`After her “Popcast: Encore” performance in The New York Times newsroom, Rosalía sat down with Jon Caramanica and Joe Coscarelli for a follow-up conversation. Edited excerpts from the interview are below.`\
+https://www.nytimes.com/video/podcasts/100000011350112/behind-the-scenes-of-rosalias-first-acoustic-lux-performance-at-nyt.html
 
-**Congress Votes to Override Trump’s Veto of Epstein Files Bill**\
-`The vote was 98 to 1 in the Senate and 415 to 5 in the House, a decisive rebuke by a Republican-controlled Congress that forced the measure into law.`\
-https://www.nytimes.com/video/us/politics/100000011351790/congress-epstein-files-trump-veto.html
+**Inside Colossal Biosciences’ Push to Revive Extinct Species**\
+`Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.`\
+https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html
 
-**Andy Ogles Likely Violated Campaign Finance Laws, House Ethics Panel Finds**\
-`The House Ethics Committee referred evidence against outgoing Representative Andy Ogles, a hard-right Trump ally, to the Justice Department for potential prosecution.`\
-https://www.nytimes.com/2026/12/17/us/politics/andy-ogles-house-ethics-committee.html
+**How ‘Einstein on the Beach’ Made Tradition Feel Radically New**\
+`Fifty years ago, a monumental collaboration between Philip Glass and Robert Wilson ruptured opera using devices that have been around for centuries.`\
+https://www.nytimes.com/2026/12/18/arts/music/einstein-on-the-beach-philip-glass-robert-wilson-lucinda-childs.html
 
-**America’s Loss Is the World’s Climate Gain**\
-`Ten years ago, the United States saw clean energy as a huge profit-making opportunity. But that enthusiasm faded once China won the race, argues David Wallace-Wells on “The Opinions.” Even if we didn’t win, he says, we should be celebrating China’s E.V. and solar achievements — because they’re a huge gain for the world.`\
-https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html
+**Denis Villeneuve Returns to the Desert for ‘Dune: Part Three’**\
+`Denis Villeneuve, the director of “Dune: Part Three,” breaks down his photographic influences, from war reports to desert documentarians.`\
+https://www.nytimes.com/video/movies/100000011297089/dune-part-three-scene.html
 
-**Britain’s Prime Minister Vows to Abolish House of Lords**\
-`Prime Minister Andy Burnham of Britain pledged to eliminate the House of Lords, a chamber of 800 unelected members that dates back to the 14th century. He proposed replacing it with an elected senate.`\
-https://www.nytimes.com/video/world/europe/100000011351884/burnham-house-lords-elected-senate.html
+**How Arbitration Firms Are Setting Sky-High Prices for Medical Care**\
+`Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found.`\
+https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html
 
-**F.D.A. Approves Another Powerful GLP-1 for Weight Loss**\
-`The medication, called Glemway, offers another option for patients.`\
-https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html
+**‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’**\
+`Paul Atreides is now emperor, there’s a holy war underway and — wait, why did Chani leave, again?`\
+https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html
 
-**Hochul Signs Law Adding Safeguards to NY Child-Custody Procedures**\
-`Kyra’s Law requires family courts to consider allegations of abuse and domestic violence when making child custody and visitation decisions.`\
-https://www.nytimes.com/2026/12/17/nyregion/ny-custody-safety-reform-hochul.html
+**15 Style Trends That Stood Out in 2026**\
+`Not everything’s a “psyop.” Here’s what we noticed on runways, red carpets and subway commutes this year.`\
+https://www.nytimes.com/2026/12/18/style/best-style-fashion-trends-2026.html
 
-**Congress Overrides Trump’s Epstein Veto**\
-`Also, the U.S. population grows at slowest rate in history. Here’s the latest at the end of Thursday.`\
-https://www.nytimes.com/2026/12/17/briefing/congress-overrides-trumps-epstein-veto.html
+**CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?**\
+`CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.`\
+https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html
 
-**Missing New Hampshire Pilot Has Left the U.S., Police Say**\
-`After a two-day search in the woods, the New Hampshire State Police said the pilot, who was under federal supervision for wire and passport fraud convictions, had left the country.`\
-https://www.nytimes.com/2026/12/17/us/new-hampshire-pilot-missing-andrew-mahn.html
-
-**How Pedro Pascal Got Cello Playing Right**\
-`Pedro Pascal spent three months learning the cello for “Behemoth!” Joshua Barone, our classical music editor and critic, describes what makes his performance so convincing.`\
-https://www.nytimes.com/video/arts/music/100000011327054/how-pedro-pascal-got-cello-playing-right.html
+**Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.**\
+`Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.`\
+https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html
 
