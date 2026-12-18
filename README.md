@@ -1,3 +1,7 @@
+**Where Leon Bridges Stays in New Orleans and Shops in Tucson**\
+`The musician, fresh off an album release and a run of touring, reflects on the trips he took in 2026.`\
+https://www.nytimes.com/2026/12/18/t-magazine/leon-bridges-year-in-travel.html
+
 **Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects**\
 `The killing of Mr. Liang, who was brutally beaten on the subway last month, has drawn an outpouring of emotion across the country and in New York, where his funeral was held.`\
 https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/18/opinion/congress-trump-epstein-files.html
 **German States Vote to Explore a Ban on the Far-Right AfD Party**\
 `It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.`\
 https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html
-
-**Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage**\
-`Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.`\
-https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\

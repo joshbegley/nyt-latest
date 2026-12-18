@@ -1,3 +1,7 @@
+**Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects**\
+`The killing of Mr. Liang, who was brutally beaten on the subway last month, has drawn an outpouring of emotion across the country and in New York, where his funeral was held.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html
+
 **Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs**\
 `Representative Hakeem Jeffries, the incoming speaker, said his party’s first three bills will roll back Medicaid cuts, repeal President Trump’s tariffs and direct him to end the war.`\
 https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html
