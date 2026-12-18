@@ -1,3 +1,7 @@
+**Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls**\
+`The Indiana Court of Appeals ordered a new trial for Richard Allen, who was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.`\
+https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html
+
 **Mamdani Joins Mourners at Liang Jiecai’s Funeral**\
 `Hundreds of people, including Mayor Zohran Mamdani, turned out on Friday to memorialize Liang Jiecai, an immigrant chef who was fatally attacked on a subway platform in November.`\
 https://www.nytimes.com/video/nyregion/100000011354634/jacky-liang-funeral-mamdani-hochul.html
