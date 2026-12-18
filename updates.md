@@ -1,3 +1,11 @@
+**Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms**\
+`House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”`\
+https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html
+
+**What Does the AfD Really Believe? We Asked.**\
+`It’s bad, but not in the way some people fear.`\
+https://www.nytimes.com/2026/12/18/opinion/germany-afd-foreign-policy.html
+
 **Scrolling for Love as the Missiles Fall in Ukraine**\
 `In Ukraine, dating apps are the best distraction from the war.`\
 https://www.nytimes.com/2026/12/18/style/modern-love-scrolling-for-love-as-the-missiles-fall.html
