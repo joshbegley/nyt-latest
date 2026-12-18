@@ -1,3 +1,7 @@
+**Suspect Asked ChatGPT for Help Before Rihanna Shooting, Court Records Say**\
+`A woman accused of opening fire on the singer’s home turned to the chatbot for directions and help finding a vest and a helmet, according to unsealed grand jury testimony.`\
+https://www.nytimes.com/2026/12/17/arts/music/rihanna-shooting-chatgpt-suspect.html
+
 **California Church Leader Spent $2 Million in Donations on Himself, U.S. Says**\
 `Federal prosecutors said a Southern California preacher who called himself the New Age Moses paid for Teslas, Las Vegas hotels and luxury rentals while preaching a modest lifestyle.`\
 https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html
