@@ -182,7 +182,3 @@ https://www.nytimes.com/2026/12/18/crosswords/connections-companion-1287.html
 `Plus, the Friday news quiz.`\
 https://www.nytimes.com/2026/12/18/podcasts/the-headlines/republicans-rebellion-trump-immigration-falls-1950s-friday-quiz.html
 
-**Today’s Wordle Hints for December 19, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
-https://www.nytimes.com/2026/12/18/crosswords/wordle-review-2009.html
-
