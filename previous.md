@@ -1,3 +1,35 @@
+**Defiance and Blame: The Commerce Secretary Goes Before Congress**\
+`Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.`\
+https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html
+
+**2026: The Most Surprising Year Ever in Tech**\
+`“This time last year, the Riemann theorem was merely a hypothesis.”`\
+https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html
+
+**2026: The Most Surprising Year Ever in Tech**\
+`Max Read is joined by Erin Griffith, Cory Weinberg and Jasmine Sun to rank 2026’s biggest tech stories. Plus Max and Jonathan Swan break down Commerce Secretary Howard Lutnick’s appearance in front of the Senate Banking Committee and what it means for Nvidia.`\
+https://www.nytimes.com/video/podcasts/100000011353621/2026-the-most-surprising-year-ever-in-tech.html
+
+**Inside the Mind of Joe Burrow**\
+`Plus, a breakdown of trade scenarios for Anthony Davis.`\
+https://www.nytimes.com/2026/12/18/podcasts/inside-the-mind-of-joe-burrow.html
+
+**NYT Connections Answers for December 19, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
+https://www.nytimes.com/2026/12/18/crosswords/connections-companion-1287.html
+
+**Today’s Wordle Hints for December 19, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
+https://www.nytimes.com/2026/12/18/crosswords/wordle-review-2009.html
+
+**Republicans Push Back on Trump, and Immigration Drops to Lowest Level Since 1950s**\
+`Plus, the Friday news quiz.`\
+https://www.nytimes.com/2026/12/18/podcasts/the-headlines/republicans-rebellion-trump-immigration-falls-1950s-friday-quiz.html
+
+**NYT Strands Hints for December 19, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
+https://www.nytimes.com/2026/12/18/crosswords/strands-sidekick-1021.html
+
 **Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots**\
 `Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.`\
 https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html
@@ -161,36 +193,4 @@ https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html
 **Choose Your Favorite Home in Italy**\
 `Amid the rolling hills of Italy’s northwest Piedmont region, buyers can find an Art Nouveau villa, part of a historic castle estate, and a modern home with a pool.`\
 https://www.nytimes.com/2026/12/18/realestate/italy-piedmont-homes-for-sale.html
-
-**Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations**\
-`Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.`\
-https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html
-
-**Rosalía on Bringing ‘Lux’ From Arenas to Our Office**\
-`… for the premiere episode of “Popcast: Encore,” The New York Times’s new live series.`\
-https://www.nytimes.com/2026/12/18/arts/music/rosalia-lux-popcast-encore-interview.html
-
-**Behind the Scenes of Rosalía’s First Acoustic ‘Lux’ Performance at NYT**\
-`After her “Popcast: Encore” performance in The New York Times newsroom, Rosalía sat down with Jon Caramanica and Joe Coscarelli for a follow-up conversation. Edited excerpts from the interview are below.`\
-https://www.nytimes.com/video/podcasts/100000011350112/behind-the-scenes-of-rosalias-first-acoustic-lux-performance-at-nyt.html
-
-**Inside Colossal Biosciences’ Push to Revive Extinct Species**\
-`Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.`\
-https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html
-
-**How ‘Einstein on the Beach’ Made Tradition Feel Radically New**\
-`Fifty years ago, a monumental collaboration between Philip Glass and Robert Wilson ruptured opera using devices that have been around for centuries.`\
-https://www.nytimes.com/2026/12/18/arts/music/einstein-on-the-beach-philip-glass-robert-wilson-lucinda-childs.html
-
-**Denis Villeneuve Returns to the Desert for ‘Dune: Part Three’**\
-`Denis Villeneuve, the director of “Dune: Part Three,” breaks down his photographic influences, from war reports to desert documentarians.`\
-https://www.nytimes.com/video/movies/100000011297089/dune-part-three-scene.html
-
-**How Arbitration Firms Are Setting Sky-High Prices for Medical Care**\
-`Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found.`\
-https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html
-
-**‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’**\
-`Paul Atreides is now emperor, there’s a holy war underway and — wait, why did Chani leave, again?`\
-https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html
 

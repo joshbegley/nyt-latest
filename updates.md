@@ -1,3 +1,35 @@
+**Defiance and Blame: The Commerce Secretary Goes Before Congress**\
+`Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.`\
+https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html
+
+**2026: The Most Surprising Year Ever in Tech**\
+`“This time last year, the Riemann theorem was merely a hypothesis.”`\
+https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html
+
+**2026: The Most Surprising Year Ever in Tech**\
+`Max Read is joined by Erin Griffith, Cory Weinberg and Jasmine Sun to rank 2026’s biggest tech stories. Plus Max and Jonathan Swan break down Commerce Secretary Howard Lutnick’s appearance in front of the Senate Banking Committee and what it means for Nvidia.`\
+https://www.nytimes.com/video/podcasts/100000011353621/2026-the-most-surprising-year-ever-in-tech.html
+
+**Inside the Mind of Joe Burrow**\
+`Plus, a breakdown of trade scenarios for Anthony Davis.`\
+https://www.nytimes.com/2026/12/18/podcasts/inside-the-mind-of-joe-burrow.html
+
+**NYT Connections Answers for December 19, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
+https://www.nytimes.com/2026/12/18/crosswords/connections-companion-1287.html
+
+**Today’s Wordle Hints for December 19, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
+https://www.nytimes.com/2026/12/18/crosswords/wordle-review-2009.html
+
+**Republicans Push Back on Trump, and Immigration Drops to Lowest Level Since 1950s**\
+`Plus, the Friday news quiz.`\
+https://www.nytimes.com/2026/12/18/podcasts/the-headlines/republicans-rebellion-trump-immigration-falls-1950s-friday-quiz.html
+
+**NYT Strands Hints for December 19, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
+https://www.nytimes.com/2026/12/18/crosswords/strands-sidekick-1021.html
+
 **Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots**\
 `Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.`\
 https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html
