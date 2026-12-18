@@ -1,3 +1,7 @@
+**Why Europe Struggles to Stop Russia’s Shadow War**\
+`Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.`\
+https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html
+
 **Fans Flock to Theaters for ‘Dunesday’**\
 `“Avengers: Doomsday” and “Dune: Part Three,” called “Dunesday” by many fans, arrived in theaters this week.`\
 https://www.nytimes.com/video/movies/100000011353475/avengers-doomsday-dune-part-three-release-dunesday.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/arts/music/100000011327054/how-pedro-pascal-got-ce
 **Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns**\
 `The reason remained unclear, but Senator Thom Tillis of North Carolina told one news outlet that Dan Bishop had “refused to move forward with a matter he felt was not justified.”`\
 https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html
-
-**James Taylor Says Fire at Massachusetts Home Was Most Likely Electrical**\
-`A blaze destroyed the Berkshires home of the Grammy-winning singer last week. He said he and his family were helping host a holiday party in Boston at the time.`\
-https://www.nytimes.com/2026/12/17/us/james-taylor-massachusetts-house-electrical-fire.html
 

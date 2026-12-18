@@ -1,3 +1,7 @@
+**Why Europe Struggles to Stop Russia’s Shadow War**\
+`Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.`\
+https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html
+
 **Fans Flock to Theaters for ‘Dunesday’**\
 `“Avengers: Doomsday” and “Dune: Part Three,” called “Dunesday” by many fans, arrived in theaters this week.`\
 https://www.nytimes.com/video/movies/100000011353475/avengers-doomsday-dune-part-three-release-dunesday.html
