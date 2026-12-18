@@ -1,6 +1,6 @@
 **Giant Insurer UnitedHealthcare Remains a Target of Consumer Outrage**\
 `Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.`\
-https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-luigi-mangione-thompson-cost.html
+https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html
 
 **Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028**\
 `In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.`\
