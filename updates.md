@@ -1,3 +1,7 @@
+**Santa Teresa, the Costa Rican Beach Town Obsessed With Surfing and Sunsets**\
+`Santa Teresa, nestled between the jungle and the Pacific, is at its peak this time of year. Here, four experts share their favorite spots.`\
+https://www.nytimes.com/2026/12/18/t-magazine/santa-teresa-costa-rica-guide-restaurants-travel.html
+
 **The Local: Where will St. Paul’s homeless residents go?**\
 `Also, Hollywood comes to the Omnitheater.`\
 https://www.nytimes.com/2026/12/18/briefing/st-paul-homeless-camps.html

@@ -1,3 +1,7 @@
+**Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension**\
+`It was the latest turn in a scandal over an alleged bar exam rigging scheme that has thrown the state’s legal system into chaos and divided its highest court.`\
+https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html
+
 **Santa Teresa, the Costa Rican Beach Town Obsessed With Surfing and Sunsets**\
 `Santa Teresa, nestled between the jungle and the Pacific, is at its peak this time of year. Here, four experts share their favorite spots.`\
 https://www.nytimes.com/2026/12/18/t-magazine/santa-teresa-costa-rica-guide-restaurants-travel.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/18/podcasts/the-headlines/the-headlines-news-qui
 **What to Cook**\
 `Here’s some advice just before the holidays.`\
 https://www.nytimes.com/2026/12/18/briefing/cooking-holidays-christmas.html
-
-**Defiance and Blame: The Commerce Secretary Goes Before Congress**\
-`Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.`\
-https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html
 
