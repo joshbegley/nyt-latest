@@ -1,3 +1,7 @@
+**9 Ways Science Is Under Siege**\
+`President Trump has shaken the American research engine to its core.`\
+https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html
+
 **Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.**\
 `A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.`\
 https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html
