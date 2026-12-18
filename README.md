@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspect
 `Also, mourners say a painful goodbye to Liang Jiecai. Here’s the latest at the end of Friday.`\
 https://www.nytimes.com/2026/12/18/briefing/mangione-sentenced-prison-liang-jiecai.html
 
-**A Wood Engraving Master, Who Illustrated the Bible and Alice inWonderland, Has Died**\
+**A Wood Engraving Master, Who Illustrated the Bible and ‘Alice’s Adventures in Wonderland,’ Has Died**\
 `Barry Moser used the centuries-old craft for classics like “Alice’s Adventures in Wonderland” but turned mainly to watercolors for his imagery in children’s books.`\
 https://www.nytimes.com/2026/12/18/books/barry-moser-dead.html
 

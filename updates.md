@@ -1,3 +1,7 @@
+**Thousands of Artworks Suspected as Forgeries Seized in Europe**\
+`Three European countries are investigating a network suspected of forging works by Picasso, Salvador Dalí and Henri Matisse.`\
+https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html
+
 **Mangione Sentenced to 35 Years in Prison**\
 `Also, mourners say a painful goodbye to Liang Jiecai. Here’s the latest at the end of Friday.`\
 https://www.nytimes.com/2026/12/18/briefing/mangione-sentenced-prison-liang-jiecai.html
