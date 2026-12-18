@@ -1,3 +1,7 @@
+**Navy Employees Are Charged With Selling Top-Secret Security Clearances**\
+`Some 240 people who bought the secret and top-secret clearances were still using them this week, prosecutors said.`\
+https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html
+
 **U.S. Measles Cases Hit Another High**\
 `The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.`\
 https://www.nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html
@@ -12,7 +16,7 @@ https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html
 
 **Jacky Liang’s Immigrant Story Resonates for Funeral Mourners**\
 `The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death.`\
-https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jie-cai-funeral-crowd.html
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html
 
 **Ron Kolm Has Died. He Poked Fun at the Literary Establishment.**\
 `His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.`\
@@ -181,8 +185,4 @@ https://www.nytimes.com/interactive/2026/12/18/business/media/avengers-dune-imax
 **Three Easy Steps for Winterizing Your Home**\
 `Increased comfort and lower energy bills can be had for less than $100 at the hardware store, and in many cases the work takes only a few minutes.`\
 https://www.nytimes.com/2026/12/18/realestate/three-easy-steps-for-winterizing-your-home.html
-
-**A.I. Is About to Expose Just How Much Scientific Research Is Fraudulent**\
-`With the rise of A.I., scientists can no longer afford to ignore the growing problems that have plagued research for decades.`\
-https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html
 
