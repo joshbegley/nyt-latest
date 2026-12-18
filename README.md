@@ -138,8 +138,8 @@ https://www.nytimes.com/quiz/2026/12/18/magazine/berries-hotel-buffet-hodgman-qu
 `The UnitedHealthcare chief executive who was fatally shot by Luigi Mangione ran a company whose practices generated a bitter national debate.`\
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html
 
-**Live Updates: Thompson’s Wife Offers Tearful Statement at Mangione Sentencing**\
-`Paulette Thompson was the first witness to speak at Luigi Mangione’s sentencing. Mr. Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive.`\
+**Live Updates: Tears and Fury as Thompson Family Asks for Life Sentence for Mangione**\
+`Brian Thompson’s family, including his wife, mother and brother, spoke to the court. The judge is preparing to sentence Luigi Mangione, who faces decades in prison, for the death of Mr. Thompson.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
 
 **The Deadline to Spend Your F.S.A. Money May Be Looming**\
