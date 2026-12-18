@@ -1,3 +1,11 @@
+**Warby Parker’s Next Big Bet: Smart Glasses**\
+`The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.`\
+https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html
+
+**‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists**\
+`Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.`\
+https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html
+
 **Live Updates: Mamdani and Hochul to Speak at Liang Jiecai’s Funeral**\
 `Crowds are turning out in Brooklyn to mourn the 42-year-old chef, who died after being fatally beaten on a subway platform last month.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral

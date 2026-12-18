@@ -1,3 +1,7 @@
+**Warby Parker’s Next Big Bet: Smart Glasses**\
+`The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.`\
+https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html
+
 **Live Updates: Mamdani and Hochul to Speak at Liang Jiecai’s Funeral**\
 `Crowds are turning out in Brooklyn to mourn the 42-year-old chef, who died after being fatally beaten on a subway platform last month.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
@@ -98,7 +102,7 @@ https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html
 `What are you most looking forward to doing, eating, watching, reading and more during your time off from school?`\
 https://www.nytimes.com/2026/12/18/learning/how-will-you-spend-your-winter-break.html
 
-**So Many Protested Liang Death, Even Asian American Activists Are Stunned**\
+**‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists**\
 `Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.`\
 https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/18/realestate/turning-a-doctors-office-into-a-ho
 **The Surprising Prices of Medical Procedures**\
 `A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high payments. Our health reporter Sarah Kliff explains her and her colleague Margot Sanger-Katz’s new investigation.`\
 https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medical-procedures.html
-
-**Best TV Episodes of 2026**\
-`Our critics picked their favorite episodes of the year, including installments from “The Bear,” “East of Eden,” “Widow’s Bay” and Stephen Colbert (but not the show you think).`\
-https://www.nytimes.com/2026/12/18/arts/television/best-tv-episodes-of-2026.html
 

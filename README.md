@@ -1,3 +1,7 @@
+**The Costs of Lutnick’s Blame-Game Defense**\
+`Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.`\
+https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html
+
 **Warby Parker’s Next Big Bet: Smart Glasses**\
 `The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.`\
 https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/18/books/review/night-on-the-galactic-railroad-k
 **It Takes a Lot of Red Tape and Renovation to Turn This Doctor’s Office Into a Home**\
 `A Manhattan family found an apartment with more room than they ever imagined. To make it work required a gut renovation, a slew of approvals — and a lot of patience.`\
 https://www.nytimes.com/2026/12/18/realestate/turning-a-doctors-office-into-a-home-demands-major-surgery.html
-
-**The Surprising Prices of Medical Procedures**\
-`A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high payments. Our health reporter Sarah Kliff explains her and her colleague Margot Sanger-Katz’s new investigation.`\
-https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medical-procedures.html
 
