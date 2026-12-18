@@ -1,3 +1,43 @@
+**Scrolling for Love as the Missiles Fall in Ukraine**\
+`In Ukraine, dating apps are the best distraction from the war.`\
+https://www.nytimes.com/2026/12/18/style/modern-love-scrolling-for-love-as-the-missiles-fall.html
+
+**Quote of the Day: In Rarity for U.S., More People Left Than Arrived**\
+`Quotation of the Day for Friday, December 18, 2026.`\
+https://www.nytimes.com/2026/12/18/pageoneplus/quote-of-the-day-in-rarity-for-us-more-people-left-than-arrived.html
+
+**Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset**\
+`Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.`\
+https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html
+
+**Luigi Mangione Faces Federal Sentencing Friday**\
+`Luigi Mangione could face up to life in prison for the 2024 fatal shooting of the United Healthcare chief executive Brian Thompson.`\
+https://www.nytimes.com/video/us/100000011346434/luigi-mangione-sentence-shooting-trial.html
+
+**She Dreamed Their Wedding Was a Musical. So a Musical it Was.**\
+`For their nuptials, Alice Yepremyan and Alex Tran, both engineers, combined their love of music with their Armenian and Vietnamese cultures.`\
+https://www.nytimes.com/2026/12/18/style/alice-yepremyan-alex-tran-wedding.html
+
+**In the Same Spaces, but Not Yet in Each Other’s Lives**\
+`Thanks to their shared creative passions (and, they believe, a little help from their grandmothers in heaven), Amanda Haynes and Isaiah Tate crossed paths for years before matching on a dating app.`\
+https://www.nytimes.com/2026/12/18/style/amanda-haynes-isaiah-tate-wedding.html
+
+**Germany Is Set to Give Vast New Powers to Intelligence Agencies**\
+`A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.`\
+https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html
+
+**A Relationship Coach Finally Took Her Own Advice on Finding Love**\
+`Stacii Johnson built a career teaching women how to take chances on love. When she met Jayson Clifton, a shy businessman, at an Atlanta party, she took a page out of her own playbook.`\
+https://www.nytimes.com/2026/12/18/style/stacii-johnson-jayson-clifton-wedding.html
+
+**He Fell in Love With the City Again Through ‘Mr. New York’**\
+`Peter Chao thought about moving back to the Los Angeles area, then Jeffrey Trachtman came back into his life.`\
+https://www.nytimes.com/2026/12/18/style/peter-chao-jeffrey-trachtman-wedding.html
+
+**From the Front Page: The Shippingport Atomic Power Station Begins Service on Dec. 18, 1957**\
+`The first large-scale civilian nuclear power plant in the United States began generating electricity for the Pittsburgh area.`\
+https://www.nytimes.com/2026/12/18/learning/from-the-front-page-the-shippingport-atomic-power-station-begins-service-on-dec-18-1957.html
+
 **Suspect Asked ChatGPT for Help Before Rihanna Shooting, Court Records Say**\
 `A woman accused of opening fire on the singer’s home turned to the chatbot for directions and help finding a vest and a helmet, according to unsealed grand jury testimony.`\
 https://www.nytimes.com/2026/12/17/arts/music/rihanna-shooting-chatgpt-suspect.html
@@ -54,10 +94,6 @@ https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.
 `As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
 https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
-`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
-
 **The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
@@ -65,6 +101,10 @@ https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
 **The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
 `See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
+`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
 
 **The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
 `See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
@@ -157,44 +197,4 @@ https://www.nytimes.com/2026/12/17/dining/a-persian-feast.html
 **Here’s the latest.**\
 `(No description)`\
 https://www.nytimes.com/2026/12/17/us/politics/the-latest.html
-
-**Half a Century of Punk**\
-`Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.`\
-https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html
-
-**Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick**\
-`Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.`\
-https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html
-
-**National Park Passes Will Not Feature Trump’s Face in 2027**\
-`The 2027 “America the Beautiful” pass will show a photograph of a fire lookout tower rising above a forested mountaintop.`\
-https://www.nytimes.com/2026/12/17/climate/trump-national-park-passes.html
-
-**Trump’s Push to Install White House Ally at Watchdog Agency Collapses**\
-`Senators left Eric Ueland, the president’s pick to head the Government Accountability Office, off a list of nominees headed for end-of-year confirmation votes.`\
-https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html
-
-**Girl, 9, Dies After Being Found in St. Louis School’s HVAC System**\
-`The student died at a hospital after she was found unconscious in the public school’s heating, ventilation and cooling system, the authorities said.`\
-https://www.nytimes.com/2026/12/17/us/girl-dies-hvac-st-louis-elementary-school.html
-
-**How Polluters Have Gone Unpunished Under Trump**\
-`The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.`\
-https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html
-
-**Nathan Leftenant, Part of Cameo’s ‘Word Up!’ Hit, Has Died**\
-`A founding member of the hit-making group, he was a trumpeter, songwriter and vocalist. He died at 73.`\
-https://www.nytimes.com/2026/12/17/arts/music/nathan-leftenant-dead.html
-
-**Stocks Rally After Weeks of Steep Losses**\
-`The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.`\
-https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html
-
-**If Scaring People on Climate Change Didn’t Work, What Will?**\
-`We stopped talking about climate change. Politics can — and should — fix that.`\
-https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html
-
-**If Scaring People on Climate Change Didn’t Work, What Will?**\
-`We stopped talking about climate change. Politics can — and should — fix that.`\
-https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html
 

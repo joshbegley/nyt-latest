@@ -1,3 +1,43 @@
+**Scrolling for Love as the Missiles Fall in Ukraine**\
+`In Ukraine, dating apps are the best distraction from the war.`\
+https://www.nytimes.com/2026/12/18/style/modern-love-scrolling-for-love-as-the-missiles-fall.html
+
+**Quote of the Day: In Rarity for U.S., More People Left Than Arrived**\
+`Quotation of the Day for Friday, December 18, 2026.`\
+https://www.nytimes.com/2026/12/18/pageoneplus/quote-of-the-day-in-rarity-for-us-more-people-left-than-arrived.html
+
+**Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset**\
+`Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.`\
+https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html
+
+**Luigi Mangione Faces Federal Sentencing Friday**\
+`Luigi Mangione could face up to life in prison for the 2024 fatal shooting of the United Healthcare chief executive Brian Thompson.`\
+https://www.nytimes.com/video/us/100000011346434/luigi-mangione-sentence-shooting-trial.html
+
+**She Dreamed Their Wedding Was a Musical. So a Musical it Was.**\
+`For their nuptials, Alice Yepremyan and Alex Tran, both engineers, combined their love of music with their Armenian and Vietnamese cultures.`\
+https://www.nytimes.com/2026/12/18/style/alice-yepremyan-alex-tran-wedding.html
+
+**In the Same Spaces, but Not Yet in Each Other’s Lives**\
+`Thanks to their shared creative passions (and, they believe, a little help from their grandmothers in heaven), Amanda Haynes and Isaiah Tate crossed paths for years before matching on a dating app.`\
+https://www.nytimes.com/2026/12/18/style/amanda-haynes-isaiah-tate-wedding.html
+
+**Germany Is Set to Give Vast New Powers to Intelligence Agencies**\
+`A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.`\
+https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html
+
+**A Relationship Coach Finally Took Her Own Advice on Finding Love**\
+`Stacii Johnson built a career teaching women how to take chances on love. When she met Jayson Clifton, a shy businessman, at an Atlanta party, she took a page out of her own playbook.`\
+https://www.nytimes.com/2026/12/18/style/stacii-johnson-jayson-clifton-wedding.html
+
+**He Fell in Love With the City Again Through ‘Mr. New York’**\
+`Peter Chao thought about moving back to the Los Angeles area, then Jeffrey Trachtman came back into his life.`\
+https://www.nytimes.com/2026/12/18/style/peter-chao-jeffrey-trachtman-wedding.html
+
+**From the Front Page: The Shippingport Atomic Power Station Begins Service on Dec. 18, 1957**\
+`The first large-scale civilian nuclear power plant in the United States began generating electricity for the Pittsburgh area.`\
+https://www.nytimes.com/2026/12/18/learning/from-the-front-page-the-shippingport-atomic-power-station-begins-service-on-dec-18-1957.html
+
 **Suspect Asked ChatGPT for Help Before Rihanna Shooting, Court Records Say**\
 `A woman accused of opening fire on the singer’s home turned to the chatbot for directions and help finding a vest and a helmet, according to unsealed grand jury testimony.`\
 https://www.nytimes.com/2026/12/17/arts/music/rihanna-shooting-chatgpt-suspect.html
