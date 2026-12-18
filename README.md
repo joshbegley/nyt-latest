@@ -1,3 +1,7 @@
+**Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms**\
+`The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.`\
+https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html
+
 **Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms**\
 `House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”`\
 https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html
@@ -110,13 +114,13 @@ https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
-`See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
-
 **The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
 `See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
+`See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
 
 **Trump Faces a Festivus of Republican Grievances**\
 `For years, Republicans have done everything he wanted. No longer.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/books/scholastic-publisher-sasha-quinton.html
 **Your Algorithm Loves a Face Lift Recovery**\
 `Hiding out after a procedure, or posting right through it?`\
 https://www.nytimes.com/2026/12/17/style/your-algorithm-loves-a-face-lift-recovery.html
-
-**Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview**\
-`The two prospective presidential candidates traded criticism this week over an immigration detention center in Florida.`\
-https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html
 
