@@ -1,3 +1,7 @@
+**Congress Defied Trump on Epstein Veto by a Historic Margin**\
+`The margins of the override votes in the House and the Senate surpassed those of any other veto in modern times, reflecting the breadth of Congress’s repudiation of his move.`\
+https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html
+
 **Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension**\
 `It was the latest turn in a scandal over an alleged bar exam rigging scheme that has thrown the state’s legal system into chaos and divided its highest court.`\
 https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html
