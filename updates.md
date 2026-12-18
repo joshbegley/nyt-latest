@@ -1,3 +1,7 @@
+**Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration**\
+`For the first time since the 1950s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.`\
+https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html
+
 **The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
