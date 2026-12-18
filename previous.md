@@ -1,3 +1,11 @@
+**The Lives They Lived: Remembering Those Who Died in 2026.**\
+`Remembering some of the artists, innovators and thinkers we lost in the past year.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html
+
+**Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him**\
+`Hundreds of mourners joined family members and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
+
 **A ‘Rude Awakening’ for the Tech Right**\
 `The events of 2026 proved that tech leaders like Elon Musk are “not bigger than politics,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork.” She joins Max Read to discuss what surprised her most about this year in tech.`\
 https://www.nytimes.com/video/podcasts/100000011354656/a-rude-awakening-for-the-tech-right.html
@@ -38,8 +46,8 @@ https://www.nytimes.com/video/podcasts/100000011354741/data-center-backlash-a-tr
 `Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.`\
 https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
 
-**At Jacky Liang Funeral,**\
-`(No description)`\
+**At Jacky Liang Funeral, Mamdani Navigates Tense Political Moment**\
+`Mr. Mamdani has faced concerns that he did not respond with enough urgency or empathy after the attack on Mr. Liang.`\
 https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html
 
 **Water Main Break Causes Large Sinkhole in Brooklyn**\
@@ -181,10 +189,6 @@ https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html
 **Edith Eva Eger Hid Her Holocaust Past Until She Couldn’t Any Longer**\
 `For years, she never spoke of her experience at Auschwitz. Then a book changed her life.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/edith-eva-eger-psychologist.html
-
-**What Happened to the Climate Coalition?**\
-`The coalition that led to the Inflation Reduction Act of 2022 was an incredibly diverse, powerful and idealistic one, says the Opinion writer David Wallace-Wells on “The Opinions.” But even as the climate crisis has become more acute than ever, that momentum has faded. Can the world come together to find a climate solution again?`\
-https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-climate-coalition.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\

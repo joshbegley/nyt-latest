@@ -1,3 +1,15 @@
+**The Lives They Lived: Remembering Those Who Died in 2026.**\
+`Remembering some of the artists, innovators and thinkers we lost in the past year.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html
+
+**Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him**\
+`Hundreds of mourners joined family members and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
+
+**At Jacky Liang Funeral, Mamdani Navigates Tense Political Moment**\
+`Mr. Mamdani has faced concerns that he did not respond with enough urgency or empathy after the attack on Mr. Liang.`\
+https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html
+
 **A ‘Rude Awakening’ for the Tech Right**\
 `The events of 2026 proved that tech leaders like Elon Musk are “not bigger than politics,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork.” She joins Max Read to discuss what surprised her most about this year in tech.`\
 https://www.nytimes.com/video/podcasts/100000011354656/a-rude-awakening-for-the-tech-right.html
