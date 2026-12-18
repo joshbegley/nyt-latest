@@ -38,8 +38,8 @@ https://www.nytimes.com/video/podcasts/100000011354741/data-center-backlash-a-tr
 `Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.`\
 https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
 
-**At Jacky Liang Funeral,**\
-`(No description)`\
+**At Jacky Liang Funeral, Mamdani Navigates Tense Political Moment**\
+`Mr. Mamdani has faced concerns that he did not respond with enough urgency or empathy after the attack on Mr. Liang.`\
 https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html
 
 **Water Main Break Causes Large Sinkhole in Brooklyn**\
