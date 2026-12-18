@@ -1,3 +1,7 @@
+**Santa Teresa, the Costa Rican Beach Town Obsessed With Surfing and Sunsets**\
+`Santa Teresa, nestled between the jungle and the Pacific, is at its peak this time of year. Here, four experts share their favorite spots.`\
+https://www.nytimes.com/2026/12/18/t-magazine/santa-teresa-costa-rica-guide-restaurants-travel.html
+
 **The Local: Where will St. Paul’s homeless residents go?**\
 `Also, Hollywood comes to the Omnitheater.`\
 https://www.nytimes.com/2026/12/18/briefing/st-paul-homeless-camps.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/18/briefing/cooking-holidays-christmas.html
 **Defiance and Blame: The Commerce Secretary Goes Before Congress**\
 `Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.`\
 https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html
-
-**2026: The Most Surprising Year Ever in Tech**\
-`“This time last year, the Riemann theorem was merely a hypothesis.”`\
-https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html
 

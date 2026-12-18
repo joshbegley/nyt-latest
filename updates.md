@@ -1,3 +1,7 @@
+**The Local: Where will St. Paul’s homeless residents go?**\
+`Also, Hollywood comes to the Omnitheater.`\
+https://www.nytimes.com/2026/12/18/briefing/st-paul-homeless-camps.html
+
 **Congress Stands Up to Trump on the Epstein Files**\
 `Readers respond to the congressional override of President Trump’s veto of the Epstein files bill. Also: Subway fare beaters.`\
 https://www.nytimes.com/2026/12/18/opinion/congress-trump-epstein-files.html

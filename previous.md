@@ -1,3 +1,7 @@
+**The Local: Where will St. Paul’s homeless residents go?**\
+`Also, Hollywood comes to the Omnitheater.`\
+https://www.nytimes.com/2026/12/18/briefing/st-paul-homeless-camps.html
+
 **Congress Stands Up to Trump on the Epstein Files**\
 `Readers respond to the congressional override of President Trump’s veto of the Epstein files bill. Also: Subway fare beaters.`\
 https://www.nytimes.com/2026/12/18/opinion/congress-trump-epstein-files.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-tes
 **2026: The Most Surprising Year Ever in Tech**\
 `“This time last year, the Riemann theorem was merely a hypothesis.”`\
 https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html
-
-**2026: The Most Surprising Year Ever in Tech**\
-`Max Read is joined by Erin Griffith, Cory Weinberg and Jasmine Sun to rank 2026’s biggest tech stories. Plus Max and Jonathan Swan break down Commerce Secretary Howard Lutnick’s appearance in front of the Senate Banking Committee and what it means for Nvidia.`\
-https://www.nytimes.com/video/podcasts/100000011353621/2026-the-most-surprising-year-ever-in-tech.html
 
