@@ -1,3 +1,7 @@
+**Betye Saar Used Castoff Objects to Assemble Stories of Black Womanhood**\
+`She wanted to show how women made do with how little the world gave them.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/betye-saar-artist.html
+
 **Hayden Panettiere's Onscreen Traumas Blurred With Her Own**\
 `She was a child star whose life unraveled.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/hayden-panettiere-actress.html
