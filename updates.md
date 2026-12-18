@@ -1,3 +1,23 @@
+**Who Should Have Stopped Nvidia Chips From Reaching China?**\
+`At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.`\
+https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html
+
+**College Students Search for Spouses at Turning Point USA’s Speed-Dating Event**\
+`Some conservatives want the G.O.P. to become “the party of the family.” At Turning Point USA’s annual conference in Phoenix, students grilled each other to find a like-minded life partner.`\
+https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html
+
+**Flashback: Your Weekly History Quiz, Dec. 19, 2026**\
+`Can you sort 8 historical events?`\
+https://www.nytimes.com/interactive/2026/12/18/upshot/flashback.html
+
+**How Fashion Become Obsessed with the Niche**\
+`A way of thinking about clothes spread more widely than any one shoe or silhouette.`\
+https://www.nytimes.com/2026/12/18/style/niche-designers-2026-trends-giovanna-flores-jake-burt.html
+
+**Live Updates: Thompson’s Wife Offers Tearful Statement At Mangione Sentencing**\
+`Paulette Thompson was the first witness to speak at Luigi Mangione’s sentencing. Mr. Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
+
 **Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back**\
 `In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.`\
 https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html
