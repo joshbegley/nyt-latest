@@ -1,3 +1,7 @@
+**Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges**\
+`The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.`\
+https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
+
 **Rosalía’s Leadership Lessons**\
 `Rosalía discusses how she led the ensemble of musicians — many of whom she had never performed with before — for her acoustic arrangement of “LUX” on “Popcast: Encore.”`\
 https://www.nytimes.com/video/podcasts/100000011350133/rosalias-leadership-lessons.html

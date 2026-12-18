@@ -1,3 +1,7 @@
+**U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes**\
+`Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.`\
+https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html
+
 **Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges**\
 `The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.`\
 https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/podcasts/100000011354631/what-to-do-if-youre-singl
 **Data Center Backlash: ‘A Triumph of Democracy’ in 2026**\
 `The backlash against data center construction across the U.S. was a “triumph of democracy,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork” as she reflects on the most surprising tech stories of 2026.`\
 https://www.nytimes.com/video/podcasts/100000011354741/data-center-backlash-a-triumph-of-democracy-in-2026.html
-
-**Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture**\
-`Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.`\
-https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
