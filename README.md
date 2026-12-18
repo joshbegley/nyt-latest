@@ -1,3 +1,7 @@
+**The Deadline to Spend Your F.S.A. Money May Be Looming**\
+`Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.`\
+https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html
+
 **Book Club: Let’s Talk About ‘The End of Everything’**\
 `M. John Harrison’s sci-fi novel about an alien invasion won this year’s Booker Prize.`\
 https://www.nytimes.com/2026/12/18/books/review/podcast-bookclub-end-of-everything.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/18/theater/broadway-shows-closing-january.html
 **How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?**\
 `Chefs and owners have long wondered about the guide’s secret practices. Former employees shed some light.`\
 https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html
-
-**Book Review: ‘Night on the Galactic Railroad,’ by Kenji Miyazawa, illustrated by Osamu Tsukasa**\
-`“Night on the Galactic Railroad,” by Kenji Miyazawa, influenced Hayao Miyazaki’s “Spirited Away” and prefigured C.S. Lewis’s Narnia novels.`\
-https://www.nytimes.com/2026/12/18/books/review/night-on-the-galactic-railroad-kenji-miyazawa-osamu-tsukasa.html
 
