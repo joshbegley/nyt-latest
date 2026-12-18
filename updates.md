@@ -1,3 +1,11 @@
+**Hinojosa Vows to Cooperate on Extradition of Agent in Pretti Killing**\
+`Governor-elect Gina Hinojosa of Texas, a Democrat, said she would work with Minnesota if the federal agent charged with murdering Alex Pretti is arrested in her state.`\
+https://www.nytimes.com/2026/12/18/us/hinojosa-ice-agent-extradition-alex-pretti.html
+
+**Where Leon Bridges Stays in New Orleans and Shops in Tucson**\
+`The musician, fresh off an album release and a run of touring, reflects on the trips he took in 2026.`\
+https://www.nytimes.com/2026/12/18/t-magazine/leon-bridges-tour-new-orleans-tucson.html
+
 **Where Leon Bridges Stays in New Orleans and Shops in Tucson**\
 `The musician, fresh off an album release and a run of touring, reflects on the trips he took in 2026.`\
 https://www.nytimes.com/2026/12/18/t-magazine/leon-bridges-year-in-travel.html

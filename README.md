@@ -1,3 +1,7 @@
+**Four Buildings Evacuated After Sinkhole Opens in Brooklyn**\
+`A sinkhole caused by a broken water main in the Sunset Park neighborhood in Brooklyn has led to evacuations, the suspension of some subway service and other disruptions.`\
+https://www.nytimes.com/video/nyregion/100000011355358/brooklyn-sinkhol-evacuation.html
+
 **Hinojosa Vows to Cooperate on Extradition of Agent in Pretti Killing**\
 `Governor-elect Gina Hinojosa of Texas, a Democrat, said she would work with Minnesota if the federal agent charged with murdering Alex Pretti is arrested in her state.`\
 https://www.nytimes.com/2026/12/18/us/hinojosa-ice-agent-extradition-alex-pretti.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/18/t-magazine/santa-teresa-costa-rica-guide-rest
 **The Local: Where will St. Paul’s homeless residents go?**\
 `Also, Hollywood comes to the Omnitheater.`\
 https://www.nytimes.com/2026/12/18/briefing/st-paul-homeless-camps.html
-
-**Congress Stands Up to Trump on the Epstein Files**\
-`Readers respond to the congressional override of President Trump’s veto of the Epstein files bill. Also: Subway fare beaters.`\
-https://www.nytimes.com/2026/12/18/opinion/congress-trump-epstein-files.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
