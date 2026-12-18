@@ -1,3 +1,11 @@
+**Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms**\
+`House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”`\
+https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html
+
+**What Does the AfD Really Believe? We Asked.**\
+`It’s bad, but not in the way some people fear.`\
+https://www.nytimes.com/2026/12/18/opinion/germany-afd-foreign-policy.html
+
 **Scrolling for Love as the Missiles Fall in Ukraine**\
 `In Ukraine, dating apps are the best distraction from the war.`\
 https://www.nytimes.com/2026/12/18/style/modern-love-scrolling-for-love-as-the-missiles-fall.html
@@ -94,21 +102,21 @@ https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.
 `As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
 https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
 
+**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
+`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
+
 **The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
-
-**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
-`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
 
 **The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
 `See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
-`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
+**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
+`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
 
 **Trump Faces a Festivus of Republican Grievances**\
 `For years, Republicans have done everything he wanted. No longer.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/17/style/your-algorithm-loves-a-face-lift-recove
 **Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview**\
 `The two prospective presidential candidates traded criticism this week over an immigration detention center in Florida.`\
 https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html
-
-**A Persian Feast**\
-`Plus: Resy goes down, a seven fishes pizza and 2026’s best new N.Y.C. restaurants.`\
-https://www.nytimes.com/2026/12/17/dining/a-persian-feast.html
-
-**Here’s the latest.**\
-`(No description)`\
-https://www.nytimes.com/2026/12/17/us/politics/the-latest.html
 
