@@ -2,7 +2,7 @@
 `Crowds are expected to turn out in Brooklyn to mourn the 42-year-old chef, who died after being fatally beaten on a subway platform last month.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
 
-**‘The Headlines’ News Quiz: Dec. 15, 2026**\
+**‘The Headlines’ News Quiz: Dec. 18, 2026**\
 `Following the news? Tracy Mumford has some questions for you.`\
 https://www.nytimes.com/2026/12/18/podcasts/the-headlines/the-headlines-news-quiz-dec-15-2026.html
 
@@ -142,7 +142,7 @@ https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html
 `The streaming series “East of Eden,” adapted from a John Steinbeck novel, offers a more complex interpretation of the character Cathy Ames. Caroline Darya Framke, a New York Times TV critic, discusses why the “Cathy” episode is one of her best of the year. This video contains spoilers.`\
 https://www.nytimes.com/video/arts/television/100000011337891/the-riskiest-tv-episode-of-the-year.html
 
-**Nvidia Is Eroding Our Faith in Capitalism**\
+**The Corroding Foundations of American Capitalism**\
 `Nvidia’s stumbles is accelerating a loss of American faith in corporations and capitalism itself.`\
 https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html
 

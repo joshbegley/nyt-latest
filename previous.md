@@ -1,3 +1,11 @@
+**Live Updates: Mamdani and Hochul to Speak at Liang Jiecai’s Funeral**\
+`Crowds are expected to turn out in Brooklyn to mourn the 42-year-old chef, who died after being fatally beaten on a subway platform last month.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
+
+**‘The Headlines’ News Quiz: Dec. 15, 2026**\
+`Following the news? Tracy Mumford has some questions for you.`\
+https://www.nytimes.com/2026/12/18/podcasts/the-headlines/the-headlines-news-quiz-dec-15-2026.html
+
 **What to Cook**\
 `Here’s some advice just before the holidays.`\
 https://www.nytimes.com/2026/12/18/briefing/cooking-holidays-christmas.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medica
 **Best TV Episodes of 2026**\
 `Our critics picked their favorite episodes of the year, including installments from “The Bear,” “East of Eden,” “Widow’s Bay” and Stephen Colbert (but not the show you think).`\
 https://www.nytimes.com/2026/12/18/arts/television/best-tv-episodes-of-2026.html
-
-**Word of the Day: cordially**\
-`This word has appeared in 13 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/18/learning/word-of-the-day-cordially.html
-
-**What Howard Lutnick Won’t Say About Sending Chips to China**\
-`Export controls help policymakers balance commercial and national security interests. How well do they work?`\
-https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html
 
