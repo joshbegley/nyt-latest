@@ -1,3 +1,7 @@
+**Where Leon Bridges Stays in New Orleans and Shops in Tucson**\
+`The musician, fresh off an album release and a run of touring, reflects on the trips he took in 2026.`\
+https://www.nytimes.com/2026/12/18/t-magazine/leon-bridges-year-in-travel.html
+
 **Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects**\
 `The killing of Mr. Liang, who was brutally beaten on the subway last month, has drawn an outpouring of emotion across the country and in New York, where his funeral was held.`\
 https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html
