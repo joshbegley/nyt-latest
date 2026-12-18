@@ -1,3 +1,7 @@
+**Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin**\
+`The margins of the override votes in the House and the Senate surpassed those of any other veto in modern times, reflecting the breadth of Congress’s repudiation of his move.`\
+https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html
+
 **Water Main Break Causes Large Sinkhole in Brooklyn**\
 `A sinkhole opened at the intersection of Fourth Avenue and 49th Street in Sunset Park, prompting evacuations and suspending subway service, causing other disruptions.`\
 https://www.nytimes.com/video/nyregion/100000011354790/brooklyn-sinkhole.html
