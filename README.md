@@ -1,3 +1,11 @@
+**Congress Stands Up to Trump on the Epstein Files**\
+`Readers respond to the congressional override of President Trump’s veto of the Epstein files bill. Also: Subway fare beaters.`\
+https://www.nytimes.com/2026/12/18/opinion/congress-trump-epstein-files.html
+
+**German States Vote to Explore a Ban on the Far-Right AfD Party**\
+`It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.`\
+https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html
+
 **Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage**\
 `Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.`\
 https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html
@@ -173,12 +181,4 @@ https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html
 **2026: The Most Surprising Year Ever in Tech**\
 `Max Read is joined by Erin Griffith, Cory Weinberg and Jasmine Sun to rank 2026’s biggest tech stories. Plus Max and Jonathan Swan break down Commerce Secretary Howard Lutnick’s appearance in front of the Senate Banking Committee and what it means for Nvidia.`\
 https://www.nytimes.com/video/podcasts/100000011353621/2026-the-most-surprising-year-ever-in-tech.html
-
-**Inside the Mind of Joe Burrow**\
-`Plus, a breakdown of trade scenarios for Anthony Davis.`\
-https://www.nytimes.com/2026/12/18/podcasts/inside-the-mind-of-joe-burrow.html
-
-**NYT Connections Answers for December 19, 2026**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
-https://www.nytimes.com/2026/12/18/crosswords/connections-companion-1287.html
 
