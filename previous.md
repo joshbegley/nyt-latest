@@ -1,3 +1,19 @@
+**The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
+`See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
+`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
+`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
+`See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
+
 **Trump Faces a Festivus of Republican Grievances**\
 `For years, Republicans have done everything he wanted. No longer.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-republicans.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-s
 **Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic**\
 `The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.`\
 https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html
-
-**Trump Fires Tammy Bruce as Deputy U.N. Ambassador**\
-`Ms. Bruce, a former Fox News contributor, was dismissed after less than a year on the job following reports of infighting among top officials at the U.S. mission to the United Nations.`\
-https://www.nytimes.com/2026/12/17/us/trump-fires-deputy-un-ambassador-tammy-bruce.html
-
-**Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden**\
-`Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or require specific actions by the Justice Department.`\
-https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html
-
-**Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed**\
-`The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.`\
-https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html
-
-**Inside Google’s Decision to Roll Out A.I. for Kids**\
-`The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.`\
-https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html
 
