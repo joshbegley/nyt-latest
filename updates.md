@@ -1,3 +1,7 @@
+**U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes**\
+`Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.`\
+https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html
+
 **Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges**\
 `The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.`\
 https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
