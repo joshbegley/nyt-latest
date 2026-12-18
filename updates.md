@@ -1,3 +1,7 @@
+**Live Updates: Mamdani and Hochul to Speak at Liang Jiecai’s Funeral**\
+`Crowds are turning out in Brooklyn to mourn the 42-year-old chef, who died after being fatally beaten on a subway platform last month.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
+
 **‘The Headlines’ News Quiz: Dec. 18, 2026**\
 `Following the news? Tracy Mumford has some questions for you.`\
 https://www.nytimes.com/2026/12/18/podcasts/the-headlines/the-headlines-news-quiz-dec-15-2026.html
