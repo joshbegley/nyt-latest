@@ -1,3 +1,11 @@
+**Japan Declares Its Deflationary Days Over**\
+`The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.`\
+https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html
+
+**NYT Crossword Answers for Dec. 18, 2026**\
+`Hoang-Kim Vu returns to open our solving weekend.`\
+https://www.nytimes.com/2026/12/17/crosswords/daily-puzzle-2026-12-18.html
+
 **Conservatives at Turning Point Gathering Say They are Disappointed with Trump**\
 `The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html

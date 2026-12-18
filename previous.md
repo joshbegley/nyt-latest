@@ -1,3 +1,11 @@
+**Japan Declares Its Deflationary Days Over**\
+`The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.`\
+https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html
+
+**NYT Crossword Answers for Dec. 18, 2026**\
+`Hoang-Kim Vu returns to open our solving weekend.`\
+https://www.nytimes.com/2026/12/17/crosswords/daily-puzzle-2026-12-18.html
+
 **Conservatives at Turning Point Gathering Say They are Disappointed with Trump**\
 `The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.`\
 https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html
@@ -38,10 +46,6 @@ https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.
 `As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
 https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
-`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
-
 **The 2026 Faces Quiz: Do You Recognize These Notable People of 2025?**\
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
@@ -49,6 +53,10 @@ https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
 **The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
 `See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
+`See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
 
 **The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
 `See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigat
 **Is the Drummer Curse From ‘Spinal Tap’ Real? The Science Says No.**\
 `Bizarre gardening accidents aside, a new study found that vocalists have the highest mortality rate in rock bands.`\
 https://www.nytimes.com/2026/12/17/arts/music/drummer-deaths-study-spinal-tap.html
-
-**Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips**\
-`The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.`\
-https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html
-
-**America’s Population Is Shrinking. What Happens Next?**\
-`What does this mean for a country premised on constant expansion?`\
-https://www.nytimes.com/2026/12/17/opinion/population-census-america.html
 
