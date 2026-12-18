@@ -1,3 +1,15 @@
+**Who Was Brian Thompson, the UnitedHealthcare CEO Fatally Shot by Luigi Mangione?**\
+`The UnitedHealthcare chief executive who was fatally shot by Luigi Mangione ran a company whose practices generated a bitter national debate.`\
+https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html
+
+**Live Updates: Mangione to Be Sentenced for Stalking in N.Y.C. Killing**\
+`Luigi Mangione pleaded guilty to federal stalking charges in the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder case in February, in which he has pleaded not guilty.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
+
+**The Deadline to Spend Your F.S.A. Money May Be Looming**\
+`Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.`\
+https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html
+
 **Book Club: Let’s Talk About ‘The End of Everything’**\
 `M. John Harrison’s sci-fi novel about an alien invasion won this year’s Booker Prize.`\
 https://www.nytimes.com/2026/12/18/books/review/podcast-bookclub-end-of-everything.html
