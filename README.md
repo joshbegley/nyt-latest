@@ -91,7 +91,7 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/benjamin-alire-saenz-wri
 https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html
 
 **Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him**\
-`Hundreds of mourners joined family members and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
+`Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
 https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
 
 **A ‘Rude Awakening’ for the Tech Right**\

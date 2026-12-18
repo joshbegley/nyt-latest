@@ -1,3 +1,23 @@
+**Wendell Berry Believed in Innovation That Did Not Rely on Computers**\
+`The writer championed a radical idea: community as powerful technology.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/wendell-berry-writer.html
+
+**Annie Dillard Was a Transcendent Writer With Rough Edges**\
+`Her fervent vision of nature changed our literary culture.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/annie-dillard-writer.html
+
+**Lindsey Graham Wanted to Be Relevant at All Costs**\
+`The Republican senator from South Carolina thrived on proximity to power.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/lindsey-graham-senator.html
+
+**Jerry Koosman Was Overshadowed by His Mets Teammate, but He Was OK With That**\
+`The pitcher had a reputation for being affable but unserious. Then he helped the Miracle Mets win the 1969 World Series.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/jerry-koosman-pitcher-mets.html
+
+**Peabo Bryson Was a Singer Who Made You Desperate to Be in Love**\
+`He and Regina Belle sang the duet “A Whole New World” maybe 50 times a year.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/peabo-bryson-singer.html
+
 **Bill Harris, the Man Who Kidnapped Patty Hearst, Just ‘Wanted to Inspire’**\
 `He joined a fringe militant group and came up with the idea to nab a millionaire’s granddaughter.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/bill-harris-sla-patty-hearst.html
