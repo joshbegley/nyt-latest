@@ -1,3 +1,7 @@
+**Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges**\
+`The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.`\
+https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
+
 **Rosalía’s Leadership Lessons**\
 `Rosalía discusses how she led the ensemble of musicians — many of whom she had never performed with before — for her acoustic arrangement of “LUX” on “Popcast: Encore.”`\
 https://www.nytimes.com/video/podcasts/100000011350133/rosalias-leadership-lessons.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/podcasts/100000011354741/data-center-backlash-a-tr
 **Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture**\
 `Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.`\
 https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
-
-**At Jacky Liang Funeral, Mamdani Navigates Tense Political Moment**\
-`Mr. Mamdani has faced concerns that he did not respond with enough urgency or empathy after the attack on Mr. Liang.`\
-https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
