@@ -1,3 +1,7 @@
+**Mamdani Joins Mourners at Liang Jiecai’s Funeral**\
+`Hundreds of people, including Mayor Zohran Mamdani, turned out on Friday to memorialize Liang Jiecai, an immigrant chef who was fatally attacked on a subway platform in November.`\
+https://www.nytimes.com/video/nyregion/100000011354634/jacky-liang-funeral-mamdani-hochul.html
+
 **3 Are Injured on a Ride at Irn-Bru Carnival in Scotland**\
 `A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.`\
 https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html
 **2026 in Pictures**\
 `New York Times photographers showcase some of their most powerful images of 2026.`\
 https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html
-
-**Who Should Have Stopped Nvidia Chips From Reaching China?**\
-`At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.`\
-https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\

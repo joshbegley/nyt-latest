@@ -1,3 +1,7 @@
+**Mamdani Joins Mourners at Liang Jiecai’s Funeral**\
+`Hundreds of people, including Mayor Zohran Mamdani, turned out on Friday to memorialize Liang Jiecai, an immigrant chef who was fatally attacked on a subway platform in November.`\
+https://www.nytimes.com/video/nyregion/100000011354634/jacky-liang-funeral-mamdani-hochul.html
+
 **3 Are Injured on a Ride at Irn-Bru Carnival in Scotland**\
 `A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.`\
 https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
