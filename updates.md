@@ -1,3 +1,15 @@
+**Data Center Backlash: ‘A Triumph of Democracy’ in 2026**\
+`The backlash against data center construction across the U.S. was a “triumph of democracy,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork” as she reflects on the most surprising tech stories of 2026.`\
+https://www.nytimes.com/video/podcasts/100000011354741/data-center-backlash-a-triumph-of-democracy-in-2026.html
+
+**Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture**\
+`Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.`\
+https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html
+
+**Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break**\
+`The sinkhole opened up after a water main break around 3 a.m. Friday in Sunset Park.`\
+https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html
+
 **Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin**\
 `The margins of the override votes in the House and the Senate surpassed those of any other veto in modern times, reflecting the breadth of Congress’s repudiation of his move.`\
 https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html
