@@ -150,13 +150,13 @@ https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.ht
 `Remarkably high tides and waves have inundated the California coast for the past few months, and El Niño is just part of the problem. Amy Graff, our weather reporter, breaks down the science and why this is likely to happen more and more as the weather becomes more extreme.`\
 https://www.nytimes.com/video/us/100000011345643/floods-california-weather-el-nino.html
 
-**Jim McDermott, Unbending Progressive of the House, Has Died**\
-`Mocked as “Baghdad Jim” by Republicans for his skepticism of the Bush administration’s Iraq claims, he was ultimately vindicated. He was 89.`\
-https://www.nytimes.com/2026/12/18/us/politics/jim-mcdermott-dead.html
-
 **7 New Movies Our Critics Are Talking About This Week**\
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
 https://www.nytimes.com/2026/12/18/movies/new-movies-this-week-critics.html
+
+**Jim McDermott, Unbending Progressive of the House, Has Died**\
+`Mocked as “Baghdad Jim” by Republicans for his skepticism of the Bush administration’s Iraq claims, he was ultimately vindicated. He was 89.`\
+https://www.nytimes.com/2026/12/18/us/politics/jim-mcdermott-dead.html
 
 **The Tug of War Between A.I. and Interest Rates**\
 `Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.`\

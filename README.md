@@ -1,3 +1,7 @@
+**Edith Eva Eger Hid Her Holocaust Past Until She Couldn’t Any Longer**\
+`For years, she never spoke of her experience at Auschwitz. Then a book changed her life.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/edith-eva-eger-psychologist.html
+
 **What Happened to the Climate Coalition?**\
 `The coalition that led to the Inflation Reduction Act of 2022 was an incredibly diverse, powerful and idealistic one, says the Opinion writer David Wallace-Wells on “The Opinions.” But even as the climate crisis has become more acute than ever, that momentum has faded. Can the world come together to find a climate solution again?`\
 https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-climate-coalition.html
@@ -8,7 +12,7 @@ https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html
 
 **Barons, Earls and Boris’ Assistant: The Dying Days of the House of Lords?**\
 `The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.`\
-https://www.nytimes.com/2026/12/18/world/europe/britain-house-of-lords-burnham.html
+https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
 
 **How Carl Icahn’s $25 Billion Fortune Practically Vanished**\
 `His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.`\
@@ -110,7 +114,7 @@ https://www.nytimes.com/2026/12/18/podcasts/best-kid-approved-gifts-holidays-202
 `Corrections that appeared in print on Friday, Dec. 18,  2026.`\
 https://www.nytimes.com/2026/12/18/pageoneplus/corrections-dec-18-2026.html
 
-**How Trump’s Immigration Policies Slowed U.S. Population Growth**\
+**The Biggest Trump Moves That Have Slowed U.S. Population Growth**\
 `His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.`\
 https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html
 
@@ -177,12 +181,4 @@ https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-ba
 **Gary Gulman’s New Special ‘Grandiloquent’ Explores Family, Belonging and Trauma**\
 `In his new special “Grandiloquent,” he explores family, belonging and the childhood traumas we never really escape.`\
 https://www.nytimes.com/2026/12/18/well/mind/gary-gulman-grandiloquent.html
-
-**5,000 Years of London History in 12 Objects**\
-`A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.`\
-https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html
-
-**The Riskiest TV Episode of the Year**\
-`The streaming series “East of Eden,” adapted from a John Steinbeck novel, offers a more complex interpretation of the character Cathy Ames. Caroline Darya Framke, a New York Times TV critic, discusses why the “Cathy” episode is one of her best of the year. This video contains spoilers.`\
-https://www.nytimes.com/video/arts/television/100000011337891/the-riskiest-tv-episode-of-the-year.html
 
