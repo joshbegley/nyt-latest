@@ -1,3 +1,7 @@
+**Nigeria Faces Second Widespread Blackout in 24 Hours**\
+`Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.`\
+https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html
+
 **How A.I. Is Threatening Encryption**\
 `Recent A.I. breakthroughs could make it easier to crack the systems that safeguard our digital privacy. We show you how much easier.`\
 https://www.nytimes.com/interactive/2026/12/17/technology/ai-encryption-cybersecurity-anthropic-openai.html
