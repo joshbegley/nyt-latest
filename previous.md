@@ -1,3 +1,47 @@
+**Bill Harris, the Man Who Kidnapped Patty Hearst, Just ‘Wanted to Inspire’**\
+`He joined a fringe militant group and came up with the idea to nab a millionaire’s granddaughter.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/bill-harris-sla-patty-hearst.html
+
+**Yayoi Kusama Painted the World With Polka Dots. Her Inner World Was Far Darker.**\
+`Creating her immersive, avant-garde art helped her cope with a reality that was too hard to bear.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/yayoi-kusama-artist.html
+
+**In Anthony Head, Fans Saw the Surrogate Father They’d Always Wanted**\
+`The actor played more than one unforgettable paternal figure — including for his own daughters.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/anthony-head-actor.html
+
+**Barney Frank Was Impatient. But Not About the Political Process.**\
+`The 16-term Massachusetts congressman was routinely voted the smartest and funniest member of the House.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/barney-frank-congressman.html
+
+**Robert Mueller Wanted to Stay Out of the Spotlight. He Couldn’t Escape It.**\
+`The former F.B.I. director was revered across the government. Then he was named special counsel to investigate the 2016 election.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/robert-mueller-fbi-director.html
+
+**Virginia Oliver Fished Lobster Past the Age of 100**\
+`Her secret to a long fulfilling life: work.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/virginia-oliver-lobster-lady.html
+
+**Shirley Raines Helped the Homeless of Skid Row Feel Beautiful**\
+`Haunted by the loss of her first son, she found a purpose helping those who needed it the most.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/shirley-raines-activist.html
+
+**Claudine Longet, the French Singer and Actress Who Ended Up on Trial for Murder**\
+`A fixture on “The Andy Williams Christmas Show," she burnished her wholesome image until she couldn't.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/claudine-longet-singer.html
+
+**Dolly Parton Took On the World Without Leaving Appalachia Behind**\
+`The singer and songwriter made her working-class upbringing universal.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/dolly-parton-singer.html
+
+**He Was a Pioneer in Evolutionary Psychology. Then His Life Unraveled.**\
+`His belief in a connection between promiscuity and biology drove his work — and his own behavior.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/robert-trivers-biologist.html
+
+**Feeling Trapped by a Hit Record, Duncan Sheik Found a Home on Broadway**\
+`As a creator of the Tony-winning “Spring Awakening,” he turned darkness into song.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/duncan-sheik-musician.html
+
 **Betye Saar Used Castoff Objects to Assemble Stories of Black Womanhood**\
 `She wanted to show how women made do with how little the world gave them.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/betye-saar-artist.html
@@ -145,50 +189,6 @@ https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-d
 **What Israel’s Election Was Actually About**\
 `What were the central issues for Israeli voters in this election? On “The Ezra Klein Show,” the political analyst Dahlia Scheindlin explains why accountability for Oct. 7 dominated Israeli politics.`\
 https://www.nytimes.com/video/opinion/100000011344565/what-israels-election-was-actually-about.html
-
-**Fed Vote on Bank Rules Shows Trump’s Influence**\
-`A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over rule-making.`\
-https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html
-
-**The New Anti-Netanyahu Coalition**\
-`While American politics is dominated by two parties, Israel’s recent election featured 36. On “The Ezra Klein Show,” the political analyst Dahlia Scheindlin breaks down the unlikely coalition that beat Benjamin Netanyahu.`\
-https://www.nytimes.com/video/opinion/100000011344571/the-new-anti-netanyahu-coalition.html
-
-**Vote for the Best Metropolitan Diary Entry of 2026**\
-`We will have published 250 Diary entries this year by the end of December. We need your help choosing the best. New York Times editors narrowed the field to five finalists. Now it’s up to you to vote for your favorite.`\
-https://www.nytimes.com/interactive/2026/nyregion/metropolitan-diary-contest-2026.html
-
-**Commerce Secretary Tells Senators: Nvidia Scandal Isn’t My Fault**\
-`Commerce Secretary Howard Lutnick faced a bipartisan grilling from senators on Thursday over his department’s treatment of the Nvidia scandal. Maggie Haberman, a White House correspondent for The New York Times, joined Natalie Kitroeff on “The Daily” to discuss Lutnick’s often defiant and deflective remarks.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011351462/commerce-secretary-tells-senators-nvidia-scandal-isnt-my-fault.html
-
-**Navy Employees Are Charged With Selling Top-Secret Security Clearances**\
-`Some 240 people who bought the secret and top-secret clearances were still using them this week, prosecutors said.`\
-https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html
-
-**U.S. Measles Cases Are Surging**\
-`The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.`\
-https://www.nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html
-
-**Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear**\
-`France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.`\
-https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html
-
-**Congress Clears First Long-Term Farm Bill in Nearly a Decade**\
-`Lawmakers struck a bipartisan deal that included increased price guarantees to farmers and a two-year pause on food stamp cuts stemming from President Trump’s tax legislation.`\
-https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html
-
-**Jacky Liang’s Immigrant Story Resonates for Funeral Mourners**\
-`The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death.`\
-https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html
-
-**Ron Kolm Has Died. He Poked Fun at the Literary Establishment.**\
-`His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.`\
-https://www.nytimes.com/2026/12/18/books/ron-kolm-dead.html
-
-**Brad Bird on the Influences Behind ‘Ray Gunn’**\
-`The film’s director, Brad Bird, discusses the visual influences for his retro-futuristic animated film.`\
-https://www.nytimes.com/2026/12/18/movies/brad-bird-interview-ray-gunn.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\

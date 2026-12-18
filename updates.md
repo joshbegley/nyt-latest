@@ -1,3 +1,47 @@
+**Bill Harris, the Man Who Kidnapped Patty Hearst, Just ‘Wanted to Inspire’**\
+`He joined a fringe militant group and came up with the idea to nab a millionaire’s granddaughter.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/bill-harris-sla-patty-hearst.html
+
+**Yayoi Kusama Painted the World With Polka Dots. Her Inner World Was Far Darker.**\
+`Creating her immersive, avant-garde art helped her cope with a reality that was too hard to bear.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/yayoi-kusama-artist.html
+
+**In Anthony Head, Fans Saw the Surrogate Father They’d Always Wanted**\
+`The actor played more than one unforgettable paternal figure — including for his own daughters.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/anthony-head-actor.html
+
+**Barney Frank Was Impatient. But Not About the Political Process.**\
+`The 16-term Massachusetts congressman was routinely voted the smartest and funniest member of the House.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/barney-frank-congressman.html
+
+**Robert Mueller Wanted to Stay Out of the Spotlight. He Couldn’t Escape It.**\
+`The former F.B.I. director was revered across the government. Then he was named special counsel to investigate the 2016 election.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/robert-mueller-fbi-director.html
+
+**Virginia Oliver Fished Lobster Past the Age of 100**\
+`Her secret to a long fulfilling life: work.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/virginia-oliver-lobster-lady.html
+
+**Shirley Raines Helped the Homeless of Skid Row Feel Beautiful**\
+`Haunted by the loss of her first son, she found a purpose helping those who needed it the most.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/shirley-raines-activist.html
+
+**Claudine Longet, the French Singer and Actress Who Ended Up on Trial for Murder**\
+`A fixture on “The Andy Williams Christmas Show," she burnished her wholesome image until she couldn't.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/claudine-longet-singer.html
+
+**Dolly Parton Took On the World Without Leaving Appalachia Behind**\
+`The singer and songwriter made her working-class upbringing universal.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/dolly-parton-singer.html
+
+**He Was a Pioneer in Evolutionary Psychology. Then His Life Unraveled.**\
+`His belief in a connection between promiscuity and biology drove his work — and his own behavior.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/robert-trivers-biologist.html
+
+**Feeling Trapped by a Hit Record, Duncan Sheik Found a Home on Broadway**\
+`As a creator of the Tony-winning “Spring Awakening,” he turned darkness into song.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/duncan-sheik-musician.html
+
 **Betye Saar Used Castoff Objects to Assemble Stories of Black Womanhood**\
 `She wanted to show how women made do with how little the world gave them.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/betye-saar-artist.html

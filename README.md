@@ -1,3 +1,15 @@
+**Lindsey Graham Wanted to Be Relevant at All Costs**\
+`The Republican senator from South Carolina thrived on proximity to power.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/lindsey-graham-senator.html
+
+**Jerry Koosman Was Overshadowed by His Mets Teammate, but He Was OK With That**\
+`The pitcher had a reputation for being affable but unserious. Then he helped the Miracle Mets win the 1969 World Series.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/jerry-koosman-pitcher-mets.html
+
+**Peabo Bryson Was a Singer Who Made You Desperate to Be in Love**\
+`He and Regina Belle sang the duet “A Whole New World” maybe 50 times a year.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/peabo-bryson-singer.html
+
 **Bill Harris, the Man Who Kidnapped Patty Hearst, Just ‘Wanted to Inspire’**\
 `He joined a fringe militant group and came up with the idea to nab a millionaire’s granddaughter.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/bill-harris-sla-patty-hearst.html
@@ -177,18 +189,6 @@ https://www.nytimes.com/interactive/2026/12/18/upshot/flashback.html
 **How Fashion Become Obsessed with the Niche**\
 `A way of thinking about clothes spread more widely than any one shoe or silhouette.`\
 https://www.nytimes.com/2026/12/18/style/niche-designers-2026-trends-giovanna-flores-jake-burt.html
-
-**Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back**\
-`In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.`\
-https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html
-
-**Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens**\
-`Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.`\
-https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html
-
-**What Israel’s Election Was Actually About**\
-`What were the central issues for Israeli voters in this election? On “The Ezra Klein Show,” the political analyst Dahlia Scheindlin explains why accountability for Oct. 7 dominated Israeli politics.`\
-https://www.nytimes.com/video/opinion/100000011344565/what-israels-election-was-actually-about.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
