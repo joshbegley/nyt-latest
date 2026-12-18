@@ -1,3 +1,15 @@
+**Mangione Sentenced to 35 Years in Prison**\
+`Also, mourners say a painful goodbye to Liang Jiecai. Here’s the latest at the end of Friday.`\
+https://www.nytimes.com/2026/12/18/briefing/mangione-sentenced-prison-liang-jiecai.html
+
+**A Wood Engraving Master, Who Illustrated the Bible and Alice inWonderland, Has Died**\
+`Barry Moser used the centuries-old craft for classics like “Alice’s Adventures in Wonderland” but turned mainly to watercolors for his imagery in children’s books.`\
+https://www.nytimes.com/2026/12/18/books/barry-moser-dead.html
+
+**Waymo Mounts Renewed Push to Legalize Robotaxis in New York**\
+`The company is urging state leaders to reconsider a proposal to allow autonomous for-hire vehicles to operate outside New York City, months after Gov. Kathy Hochul shelved it.`\
+https://www.nytimes.com/2026/12/18/nyregion/waymo-robotaxis-new-york.html
+
 **Four Buildings Evacuated After Sinkhole Opens in Brooklyn**\
 `A sinkhole caused by a broken water main in the Sunset Park neighborhood in Brooklyn has led to evacuations, the suspension of some subway service and other disruptions.`\
 https://www.nytimes.com/video/nyregion/100000011355358/brooklyn-sinkhol-evacuation.html
@@ -181,18 +193,6 @@ https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-
 **Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin**\
 `The margins of the override votes in the House and the Senate surpassed those of any other veto in modern times, reflecting the breadth of Congress’s repudiation of his move.`\
 https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html
-
-**Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension**\
-`It was the latest turn in a scandal over an alleged bar exam rigging scheme that has thrown the state’s legal system into chaos and divided its highest court.`\
-https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html
-
-**Santa Teresa, the Costa Rican Beach Town Obsessed With Surfing and Sunsets**\
-`Santa Teresa, nestled between the jungle and the Pacific, is at its peak this time of year. Here, four experts share their favorite spots.`\
-https://www.nytimes.com/2026/12/18/t-magazine/santa-teresa-costa-rica-guide-restaurants-travel.html
-
-**The Local: Where will St. Paul’s homeless residents go?**\
-`Also, Hollywood comes to the Omnitheater.`\
-https://www.nytimes.com/2026/12/18/briefing/st-paul-homeless-camps.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\

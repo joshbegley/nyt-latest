@@ -1,3 +1,7 @@
+**Thousands of Artworks Suspected as Forgeries Seized in Europe**\
+`Three European countries are investigating a network suspected of forging works by Picasso, Salvador Dalí and Henri Matisse.`\
+https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html
+
 **Mangione Sentenced to 35 Years in Prison**\
 `Also, mourners say a painful goodbye to Liang Jiecai. Here’s the latest at the end of Friday.`\
 https://www.nytimes.com/2026/12/18/briefing/mangione-sentenced-prison-liang-jiecai.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/nyregion/100000011354790/brooklyn-sinkhole.html
 **Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break**\
 `The sinkhole opened up after a water main break around 3 a.m. Friday in Sunset Park.`\
 https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html
-
-**Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin**\
-`The margins of the override votes in the House and the Senate surpassed those of any other veto in modern times, reflecting the breadth of Congress’s repudiation of his move.`\
-https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\

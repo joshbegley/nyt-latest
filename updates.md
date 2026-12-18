@@ -1,3 +1,15 @@
+**Mangione Sentenced to 35 Years in Prison**\
+`Also, mourners say a painful goodbye to Liang Jiecai. Here’s the latest at the end of Friday.`\
+https://www.nytimes.com/2026/12/18/briefing/mangione-sentenced-prison-liang-jiecai.html
+
+**A Wood Engraving Master, Who Illustrated the Bible and Alice inWonderland, Has Died**\
+`Barry Moser used the centuries-old craft for classics like “Alice’s Adventures in Wonderland” but turned mainly to watercolors for his imagery in children’s books.`\
+https://www.nytimes.com/2026/12/18/books/barry-moser-dead.html
+
+**Waymo Mounts Renewed Push to Legalize Robotaxis in New York**\
+`The company is urging state leaders to reconsider a proposal to allow autonomous for-hire vehicles to operate outside New York City, months after Gov. Kathy Hochul shelved it.`\
+https://www.nytimes.com/2026/12/18/nyregion/waymo-robotaxis-new-york.html
+
 **Four Buildings Evacuated After Sinkhole Opens in Brooklyn**\
 `A sinkhole caused by a broken water main in the Sunset Park neighborhood in Brooklyn has led to evacuations, the suspension of some subway service and other disruptions.`\
 https://www.nytimes.com/video/nyregion/100000011355358/brooklyn-sinkhol-evacuation.html
