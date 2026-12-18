@@ -1,3 +1,11 @@
+**Why the Great Lakes Could See Less Snow This Winter**\
+`A region known for frigid temperatures and heavy snow looks a lot different this year.`\
+https://www.nytimes.com/2026/12/18/weather/el-nino-great-lakes-winter-snow.html
+
+**Inside Michigan Football’s ‘Year from Hell’**\
+`David Covucci, and Jessica Smetana join Pablo for a tour of college football‘s scandals.`\
+https://www.nytimes.com/2026/12/18/podcasts/inside-michigan-footballs-year-from-hell.html
+
 **Is Venting Actually Helping You Solve That Problem?**\
 `Everyone complains about their life. But don’t get stuck in grievance mode.`\
 https://www.nytimes.com/2026/12/18/well/venting-helpful-problem-solving.html
@@ -94,13 +102,13 @@ https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal
 `The director narrates a sequence featuring Robert Pattinson and Zendaya.`\
 https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html
 
-**Five Stunning Prices Approved by Medical Arbitrators**\
-`Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.`\
-https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html
-
 **Utah Did It. Could California Lower Its D.U.I. Limit, Too?**\
 `A new bill proposes lowering California’s legal limit to .05 from .08. Previous efforts in other states have failed amid pushback from the hospitality and alcohol industries.`\
 https://www.nytimes.com/2026/12/18/us/california-blood-alcohol-limit.html
+
+**Five Stunning Prices Approved by Medical Arbitrators**\
+`Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.`\
+https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html
 
 **Hezbollah Demonstrations Shut Down Beirut Streets**\
 `Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.`\
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html
 **15 Style Trends That Stood Out in 2026**\
 `Not everything’s a “psyop.” Here’s what we noticed on runways, red carpets and subway commutes this year.`\
 https://www.nytimes.com/2026/12/18/style/best-style-fashion-trends-2026.html
-
-**CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?**\
-`CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.`\
-https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html
-
-**Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.**\
-`Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.`\
-https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html
 
