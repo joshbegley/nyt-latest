@@ -1,3 +1,11 @@
+**Who Was Brian Thompson, the UnitedHealthcare CEO Fatally Shot by Luigi Mangione?**\
+`The UnitedHealthcare chief executive who was fatally shot by Luigi Mangione ran a company whose practices generated a bitter national debate.`\
+https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html
+
+**Live Updates: Mangione to Be Sentenced for Stalking in N.Y.C. Killing**\
+`Luigi Mangione pleaded guilty to federal stalking charges in the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder case in February, in which he has pleaded not guilty.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
+
 **The Deadline to Spend Your F.S.A. Money May Be Looming**\
 `Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.`\
 https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefight
 **In ‘To Hold a Mountain,’ an Unforgettable Way of Life Under Threat**\
 `A family bond makes for riveting viewing in this film about a farmer and her niece in Montenegro, where military plans may upend their world.`\
 https://www.nytimes.com/2026/12/18/movies/in-to-hold-a-mountain-review.html
-
-**Broadway Shows Closing in January: ‘& Juliet,’ ‘A Few Good Men’ and More**\
-`Seasonal productions are wrapping up in a few weeks, as are longer-running favorites like “Six” and “Stranger Things.”`\
-https://www.nytimes.com/2026/12/18/theater/broadway-shows-closing-january.html
-
-**How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?**\
-`Chefs and owners have long wondered about the guide’s secret practices. Former employees shed some light.`\
-https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html
 
