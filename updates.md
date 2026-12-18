@@ -1,3 +1,19 @@
+**What Happened to the Climate Coalition?**\
+`The coalition that led to the Inflation Reduction Act of 2022 was an incredibly diverse, powerful and idealistic one, says the Opinion writer David Wallace-Wells on “The Opinions.” But even as the climate crisis has become more acute than ever, that momentum has faded. Can the world come together to find a climate solution again?`\
+https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-climate-coalition.html
+
+**Ahead of Luigi Mangione Sentence, Brian Thompson Family Writes to Court**\
+`In letters submitted as part of a federal filing last week, Brian Thompson’s wife, brother and sons remembered the man they loved.`\
+https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html
+
+**Barons, Earls and Boris’ Assistant: The Dying Days of the House of Lords?**\
+`The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.`\
+https://www.nytimes.com/2026/12/18/world/europe/britain-house-of-lords-burnham.html
+
+**Live Updates: Mamdani and Hochul Attend Liang Jiecai’s Funeral**\
+`Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. Mayor Zohran Mamdani and Gov. Kathy Hochul were expected to speak.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
+
 **How Carl Icahn’s $25 Billion Fortune Practically Vanished**\
 `His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.`\
 https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html
