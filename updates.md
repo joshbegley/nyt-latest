@@ -1,3 +1,11 @@
+**Why the Great Lakes Could See Less Snow This Winter**\
+`A region known for frigid temperatures and heavy snow looks a lot different this year.`\
+https://www.nytimes.com/2026/12/18/weather/el-nino-great-lakes-winter-snow.html
+
+**Inside Michigan Football’s ‘Year from Hell’**\
+`David Covucci, and Jessica Smetana join Pablo for a tour of college football‘s scandals.`\
+https://www.nytimes.com/2026/12/18/podcasts/inside-michigan-footballs-year-from-hell.html
+
 **Is Venting Actually Helping You Solve That Problem?**\
 `Everyone complains about their life. But don’t get stuck in grievance mode.`\
 https://www.nytimes.com/2026/12/18/well/venting-helpful-problem-solving.html
