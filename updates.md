@@ -1,3 +1,23 @@
+**What’s Your Gifting Personality?**\
+`Not all givers are the same.`\
+https://www.nytimes.com/interactive/2026/12/18/style/gift-giving-personality-quiz.html
+
+**What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’**\
+`The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.`\
+https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html
+
+**E.P.A. Weakens Limits on Pollution From Trucks**\
+`A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.`\
+https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html
+
+**The Perfect Response to ‘Why Are You Still Single?’**\
+`The sociologist Kris Marsh tells Anna Martin, host of the “Modern Love” podcast, what to say during the holidays when people ask about your relationship status.`\
+https://www.nytimes.com/video/podcasts/100000011354616/the-perfect-response-to-why-are-you-still-single.html
+
+**What to Do if You’re Single During the Holidays**\
+`Glynnis MacNicol, a writer, tells Anna Martin, host of the “Modern Love” podcast, what to do if you don’t want to spend the holidays alone.`\
+https://www.nytimes.com/video/podcasts/100000011354631/what-to-do-if-youre-single-during-the-holidays.html
+
 **Data Center Backlash: ‘A Triumph of Democracy’ in 2026**\
 `The backlash against data center construction across the U.S. was a “triumph of democracy,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork” as she reflects on the most surprising tech stories of 2026.`\
 https://www.nytimes.com/video/podcasts/100000011354741/data-center-backlash-a-triumph-of-democracy-in-2026.html
