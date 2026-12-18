@@ -1,3 +1,7 @@
+**9 Ways Science Is Under Siege**\
+`President Trump has shaken the American research engine to its core.`\
+https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html
+
 **Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.**\
 `A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.`\
 https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html
@@ -177,10 +181,6 @@ https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-clima
 **Ahead of Luigi Mangione Sentence, Brian Thompson Family Writes to Court**\
 `In letters submitted as part of a federal filing last week, Brian Thompson’s wife, brother and sons remembered the man they loved.`\
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html
-
-**The UK’s House of Lords Survived Centuries. Is This How It Ends?**\
-`The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.`\
-https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
