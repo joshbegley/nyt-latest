@@ -1,3 +1,7 @@
+**Suspect Asked ChatGPT for Help Before Rihanna Shooting, Court Records Say**\
+`A woman accused of opening fire on the singer’s home turned to the chatbot for directions and help finding a vest and a helmet, according to unsealed grand jury testimony.`\
+https://www.nytimes.com/2026/12/17/arts/music/rihanna-shooting-chatgpt-suspect.html
+
 **California Church Leader Spent $2 Million in Donations on Himself, U.S. Says**\
 `Federal prosecutors said a Southern California preacher who called himself the New Age Moses paid for Teslas, Las Vegas hotels and luxury rentals while preaching a modest lifestyle.`\
 https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html
@@ -58,13 +62,13 @@ https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.
 `See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
-`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
-
 **The 2026 Faces Quiz: Do You Recognize These Notable Athletes?**\
 `See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
+`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
 
 **Trump Faces a Festivus of Republican Grievances**\
 `For years, Republicans have done everything he wanted. No longer.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.htm
 **If Scaring People on Climate Change Didn’t Work, What Will?**\
 `We stopped talking about climate change. Politics can — and should — fix that.`\
 https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html
-
-**The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?**\
-`The court’s chief justice wants a grand jury to examine a bar exam rigging scandal. Her move raises the question: Who should investigate when a state’s highest legal authority is involved?`\
-https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html
 
