@@ -1,3 +1,7 @@
+**With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion**\
+`Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.`\
+https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html
+
 **Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul**\
 `Mr. Liang’s wife, son, brother and sister are also expected to attend the services in Brooklyn. The 42-year-old chef was fatally beaten on the subway last month.`\
 https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-subway-attack.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/us/james-taylor-massachusetts-house-electrica
 **Republicans and Democrats Press Lutnick Over Nvidia Scandal**\
 `Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on Thursday, over concerns that advanced A.I. chips were smuggled to China.`\
 https://www.nytimes.com/video/us/100000011351575/lutnick-nvidia-huang-senate-testimony.html
-
-**Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack**\
-`The girl had been held in detention after her arrest in connection with the assault on Liang Jiecai. She faces a fact-finding hearing, the equivalent of a trial, at a later date.`\
-https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html
 
