@@ -1,3 +1,11 @@
+**Rosalía’s Leadership Lessons**\
+`Rosalía discusses how she led the ensemble of musicians — many of whom she had never performed with before — for her acoustic arrangement of “LUX” on “Popcast: Encore.”`\
+https://www.nytimes.com/video/podcasts/100000011350133/rosalias-leadership-lessons.html
+
+**How Rosalía Prepares to Sing in 13 Languages**\
+`Rosalía breaks down her approach to performing the multilingual lyrics on her album “LUX,” which incorporates more than a dozen languages`\
+https://www.nytimes.com/video/podcasts/100000011350144/how-rosalia-prepares-to-sing-in-13-languages.html
+
 **Thousands of Artworks Suspected as Forgeries Seized in Europe**\
 `Three European countries are investigating a network suspected of forging works by Picasso, Salvador Dalí and Henri Matisse.`\
 https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-se
 **At Jacky Liang Funeral, Mamdani Navigates Tense Political Moment**\
 `Mr. Mamdani has faced concerns that he did not respond with enough urgency or empathy after the attack on Mr. Liang.`\
 https://www.nytimes.com/2026/12/18/nyregion/mamdani-jacky-liang-funeral-politics.html
-
-**Water Main Break Causes Large Sinkhole in Brooklyn**\
-`A sinkhole opened at the intersection of Fourth Avenue and 49th Street in Sunset Park, prompting evacuations and suspending subway service, causing other disruptions.`\
-https://www.nytimes.com/video/nyregion/100000011354790/brooklyn-sinkhole.html
-
-**Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break**\
-`The sinkhole opened up after a water main break around 3 a.m. Friday in Sunset Park.`\
-https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\

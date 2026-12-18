@@ -1,3 +1,11 @@
+**Rosalía’s Leadership Lessons**\
+`Rosalía discusses how she led the ensemble of musicians — many of whom she had never performed with before — for her acoustic arrangement of “LUX” on “Popcast: Encore.”`\
+https://www.nytimes.com/video/podcasts/100000011350133/rosalias-leadership-lessons.html
+
+**How Rosalía Prepares to Sing in 13 Languages**\
+`Rosalía breaks down her approach to performing the multilingual lyrics on her album “LUX,” which incorporates more than a dozen languages`\
+https://www.nytimes.com/video/podcasts/100000011350144/how-rosalia-prepares-to-sing-in-13-languages.html
+
 **A Wood Engraving Master, Who Illustrated the Bible and ‘Alice’s Adventures in Wonderland,’ Has Died**\
 `Barry Moser used the centuries-old craft for classics like “Alice’s Adventures in Wonderland” but turned mainly to watercolors for his imagery in children’s books.`\
 https://www.nytimes.com/2026/12/18/books/barry-moser-dead.html
