@@ -1,3 +1,11 @@
+**U.S. Adds Dozens of Companies to Trade Blacklist**\
+`The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.`\
+https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html
+
+**Judge Bars Trump’s Use of Guantánamo to Hold Immigration Detainees**\
+`Fewer than 1,000 migrants were held there over nearly two years, many in a prison built for wartime detainees. The administration had recently emptied it.`\
+https://www.nytimes.com/2026/12/18/us/guantanamo-immigration-jail.html
+
 **Trump Isn’t the Only President That Jensen Huang Pushed on China**\
 `New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.`\
 https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/interactive/2026/12/18/style/gift-giving-personality-qui
 **What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’**\
 `The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.`\
 https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html
-
-**E.P.A. Weakens Limits on Pollution From Trucks**\
-`A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.`\
-https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html
-
-**The Perfect Response to ‘Why Are You Still Single?’**\
-`The sociologist Kris Marsh tells Anna Martin, host of the “Modern Love” podcast, what to say during the holidays when people ask about your relationship status.`\
-https://www.nytimes.com/video/podcasts/100000011354616/the-perfect-response-to-why-are-you-still-single.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
