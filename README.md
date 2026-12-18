@@ -186,7 +186,3 @@ https://www.nytimes.com/2026/12/18/us/california-blood-alcohol-limit.html
 `Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.`\
 https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html
 
-**Hezbollah Demonstrations Shut Down Beirut Streets**\
-`Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.`\
-https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html
-
