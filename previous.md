@@ -1,3 +1,23 @@
+**Hayden Panettiere's Onscreen Traumas Blurred With Her Own**\
+`She was a child star whose life unraveled.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/hayden-panettiere-actress.html
+
+**Senate Panel Demands Intelligence Reports on Chip Diversion to China**\
+`Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.`\
+https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html
+
+**Frederick Wiseman Captured How Absurd and Beautiful the World Can Be**\
+`His documentaries could make for bewildering viewing, but he understood the incoherence of real life.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/frederick-wiseman-director-documentaries.html
+
+**Judith Rapoport Helped the World Better Understand O.C.D.**\
+`The psychiatrist redefined the neurological origins of the disorder.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/judith-rapoport-psychiatry-ocd.html
+
+**The Ex-Priest Who Became a Hero to Young Queer Readers**\
+`He came out in his 50s and became the ‘James Joyce for El Paso.’`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/benjamin-alire-saenz-writer.html
+
 **The Lives They Lived: Remembering Those Who Died in 2026.**\
 `Remembering some of the artists, innovators and thinkers we lost in the past year.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html
@@ -169,26 +189,6 @@ https://www.nytimes.com/2026/12/18/movies/brad-bird-interview-ray-gunn.html
 **Do You Recognize These People?**\
 `Plus, it’s “DunesDay.”`\
 https://www.nytimes.com/2026/12/18/briefing/do-you-recognize-these-people.html
-
-**Five Science Fiction Movies to Stream Now**\
-`This month’s picks involve hive-mind schools, telepathic family secrets and midair terror.`\
-https://www.nytimes.com/2026/12/18/movies/science-fiction-movies-streaming.html
-
-**Lessons from the Heart of the Measles Outbreak**\
-`If America is going to get measles under control, public health institutions will need to reach communities like the Amish in Lancaster, Pa.`\
-https://www.nytimes.com/2026/12/18/opinion/amish-measles-outbreak-pennsylvania.html
-
-**This Vegan, Dairy-Free Chocolate Pudding Is ‘Bonkers Excellent’**\
-`And more popular recipes from the week.`\
-https://www.nytimes.com/2026/12/18/dining/this-vegan-dairy-free-chocolate-pudding-is-bonkers-excellent.html
-
-**Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance**\
-`After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.`\
-https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html
-
-**Edith Eva Eger Hid Her Holocaust Past Until She Couldn’t Any Longer**\
-`For years, she never spoke of her experience at Auschwitz. Then a book changed her life.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/edith-eva-eger-psychologist.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\

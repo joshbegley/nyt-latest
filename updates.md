@@ -1,3 +1,23 @@
+**Hayden Panettiere's Onscreen Traumas Blurred With Her Own**\
+`She was a child star whose life unraveled.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/hayden-panettiere-actress.html
+
+**Senate Panel Demands Intelligence Reports on Chip Diversion to China**\
+`Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.`\
+https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html
+
+**Frederick Wiseman Captured How Absurd and Beautiful the World Can Be**\
+`His documentaries could make for bewildering viewing, but he understood the incoherence of real life.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/frederick-wiseman-director-documentaries.html
+
+**Judith Rapoport Helped the World Better Understand O.C.D.**\
+`The psychiatrist redefined the neurological origins of the disorder.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/judith-rapoport-psychiatry-ocd.html
+
+**The Ex-Priest Who Became a Hero to Young Queer Readers**\
+`He came out in his 50s and became the ‘James Joyce for El Paso.’`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/benjamin-alire-saenz-writer.html
+
 **The Lives They Lived: Remembering Those Who Died in 2026.**\
 `Remembering some of the artists, innovators and thinkers we lost in the past year.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html

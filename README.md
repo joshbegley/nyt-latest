@@ -1,3 +1,7 @@
+**Betye Saar Used Castoff Objects to Assemble Stories of Black Womanhood**\
+`She wanted to show how women made do with how little the world gave them.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/betye-saar-artist.html
+
 **Hayden Panettiere's Onscreen Traumas Blurred With Her Own**\
 `She was a child star whose life unraveled.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/hayden-panettiere-actress.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/18/books/ron-kolm-dead.html
 **Brad Bird on the Influences Behind ‘Ray Gunn’**\
 `The film’s director, Brad Bird, discusses the visual influences for his retro-futuristic animated film.`\
 https://www.nytimes.com/2026/12/18/movies/brad-bird-interview-ray-gunn.html
-
-**Do You Recognize These People?**\
-`Plus, it’s “DunesDay.”`\
-https://www.nytimes.com/2026/12/18/briefing/do-you-recognize-these-people.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
