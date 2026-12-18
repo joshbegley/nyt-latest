@@ -102,13 +102,13 @@ https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html
 `See how well you know the athletes of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html
 
-**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
-`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
-https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
-
 **The 2026 Faces Quiz: Do You Recognize These Notable Entertainment Stars?**\
 `See how well you know the television, movie, music and literary figures of 2026 with The New York Times Faces Quiz.`\
 https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html
+
+**The 2026 Faces Quiz: Do You Recognize These Notable Politicians?**\
+`See how well you know the politicians of 2026 with The New York Times Faces Quiz.`\
+https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html
 
 **Trump Faces a Festivus of Republican Grievances**\
 `For years, Republicans have done everything he wanted. No longer.`\
