@@ -1,3 +1,11 @@
+**How A.I. Is Threatening Encryption**\
+`Recent A.I. breakthroughs could make it easier to crack the systems that safeguard our digital privacy. We show you how much easier.`\
+https://www.nytimes.com/interactive/2026/12/17/technology/ai-encryption-cybersecurity-anthropic-openai.html
+
+**The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway**\
+`Videos taken from multiple angles show the moments that led from adolescent horsing around to the murder of Liang Jiecai.`\
+https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html
+
 **Richard Glossip, Former Death Row Inmate, Gets Time Served and Probation**\
 `An Oklahoma judge credited Mr. Glossip for the years he already served in the killing of a motel owner in 1997 and suspended the rest of a 35-year sentence, ensuring he will not return to prison.`\
 https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-releas
 **Who Is Ahead in the Louisiana Governor's Race? Latest 2027 Election Polls**\
 `Track the latest polls in the Louisiana governor election.`\
 https://www.nytimes.com/interactive/polls/louisiana-governor-election-polls-2027.html
-
-**Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration**\
-`For the first time since the 1950s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.`\
-https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html
-
-**Books Our Editors Love This Week**\
-`Reading recommendations from critics and editors at The New York Times.`\
-https://www.nytimes.com/2026/12/17/books/review/new-recommended-books.html
 

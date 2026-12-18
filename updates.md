@@ -1,3 +1,11 @@
+**How A.I. Is Threatening Encryption**\
+`Recent A.I. breakthroughs could make it easier to crack the systems that safeguard our digital privacy. We show you how much easier.`\
+https://www.nytimes.com/interactive/2026/12/17/technology/ai-encryption-cybersecurity-anthropic-openai.html
+
+**The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway**\
+`Videos taken from multiple angles show the moments that led from adolescent horsing around to the murder of Liang Jiecai.`\
+https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html
+
 **Richard Glossip, Former Death Row Inmate, Gets Time Served and Probation**\
 `An Oklahoma judge credited Mr. Glossip for the years he already served in the killing of a motel owner in 1997 and suspended the rest of a 35-year sentence, ensuring he will not return to prison.`\
 https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.html
