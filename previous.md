@@ -1,3 +1,7 @@
+**Ron Kolm Has Died. He Poked Fun at the Literary Establishment.**\
+`His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.`\
+https://www.nytimes.com/2026/12/18/books/ron-kolm-dead.html
+
 **Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance**\
 `After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.`\
 https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html
@@ -177,8 +181,4 @@ https://www.nytimes.com/2026/12/18/books/review/cool-machine-colson-whitehead-bo
 **Mangione to Be Sentenced in Storied Courtroom 110**\
 `Luigi Mangione, who pleaded guilty to federal charges in the killing of Brian Thompson, will be in court today to hear his sentence.`\
 https://www.nytimes.com/2026/12/18/nyregion/mangione-to-be-sentenced-in-storied-courtroom-110.html
-
-**Nice Sweater. Horrifying Backstory.**\
-`A story that starts half a world away is closer than it seems.`\
-https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-bangladesh.html
 

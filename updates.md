@@ -1,3 +1,7 @@
+**Ron Kolm Has Died. He Poked Fun at the Literary Establishment.**\
+`His treasure trove of manuscripts and artifacts from the downtown literary scene found a home at a university library. He was 79.`\
+https://www.nytimes.com/2026/12/18/books/ron-kolm-dead.html
+
 **Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance**\
 `After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.`\
 https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html
