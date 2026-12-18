@@ -1,3 +1,11 @@
+**Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back**\
+`In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.`\
+https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html
+
+**Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens**\
+`Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.`\
+https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html
+
 **What Israel’s Election Was Actually About**\
 `What were the central issues for Israeli voters in this election? On “The Ezra Klein Show,” the political analyst Dahlia Scheindlin explains why accountability for Oct. 7 dominated Israeli politics.`\
 https://www.nytimes.com/video/opinion/100000011344565/what-israels-election-was-actually-about.html
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/18/well/venting-helpful-problem-solving.html
 **The Best Kid-Approved Gifts This Year**\
 `Our kids’ gift expert has ideas for children of all ages and interests, from art supplies to STEM kits.`\
 https://www.nytimes.com/2026/12/18/podcasts/best-kid-approved-gifts-holidays-2026.html
-
-**Corrections: Dec. 18, 2026**\
-`Corrections that appeared in print on Friday, Dec. 18,  2026.`\
-https://www.nytimes.com/2026/12/18/pageoneplus/corrections-dec-18-2026.html
-
-**The Biggest Trump Moves That Have Slowed U.S. Population Growth**\
-`His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.`\
-https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html
 

@@ -1,3 +1,11 @@
+**Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back**\
+`In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.`\
+https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html
+
+**Guggenheim Slashes New York Staff After Abu Dhabi Museum Opens**\
+`Nearly 14 percent of New York employees will lose their jobs, affecting 36 people. The Guggenheim’s finances are in precarious shape despite its bet on the Middle East.`\
+https://www.nytimes.com/2026/12/18/arts/design/guggenheim-layoffs-new-york-abu-dhabi-museum.html
+
 **U.S. Measles Cases Are Surging**\
 `The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.`\
 https://www.nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html

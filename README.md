@@ -1,3 +1,19 @@
+**Who Should Have Stopped Nvidia Chips From Reaching China?**\
+`At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.`\
+https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html
+
+**College Students Search for Spouses at Turning Point USA’s Speed-Dating Event**\
+`Some conservatives want the G.O.P. to become “the party of the family.” At Turning Point USA’s annual conference in Phoenix, students grilled each other to find a like-minded life partner.`\
+https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html
+
+**Flashback: Your Weekly History Quiz, Dec. 19, 2026**\
+`Can you sort 8 historical events?`\
+https://www.nytimes.com/interactive/2026/12/18/upshot/flashback.html
+
+**How Fashion Become Obsessed with the Niche**\
+`A way of thinking about clothes spread more widely than any one shoe or silhouette.`\
+https://www.nytimes.com/2026/12/18/style/niche-designers-2026-trends-giovanna-flores-jake-burt.html
+
 **Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back**\
 `In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.`\
 https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html
@@ -102,8 +118,8 @@ https://www.nytimes.com/quiz/2026/12/18/magazine/berries-hotel-buffet-hodgman-qu
 `The UnitedHealthcare chief executive who was fatally shot by Luigi Mangione ran a company whose practices generated a bitter national debate.`\
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html
 
-**Live Updates: Sentencing Hearing Begins for Luigi Mangione in C.E.O.’s Killing**\
-`Luigi Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder trial in February, in which he has pleaded not guilty.`\
+**Live Updates: Thompson’s Wife Offers Tearful Statement At Mangione Sentencing**\
+`Paulette Thompson was the first witness to speak at Luigi Mangione’s sentencing. Mr. Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
 
 **The Deadline to Spend Your F.S.A. Money May Be Looming**\
@@ -169,20 +185,4 @@ https://www.nytimes.com/2026/12/18/crosswords/strands-sidekick-1021.html
 **Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots**\
 `Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.`\
 https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html
-
-**Why the Great Lakes Could See Less Snow This Winter**\
-`A region known for frigid temperatures and heavy snow looks a lot different this year.`\
-https://www.nytimes.com/2026/12/18/weather/el-nino-great-lakes-winter-snow.html
-
-**Inside Michigan Football’s ‘Year from Hell’**\
-`David Covucci, and Jessica Smetana join Pablo for a tour of college football‘s scandals.`\
-https://www.nytimes.com/2026/12/18/podcasts/inside-michigan-footballs-year-from-hell.html
-
-**Is Venting Actually Helping You Solve That Problem?**\
-`Everyone complains about their life. But don’t get stuck in grievance mode.`\
-https://www.nytimes.com/2026/12/18/well/venting-helpful-problem-solving.html
-
-**The Best Kid-Approved Gifts This Year**\
-`Our kids’ gift expert has ideas for children of all ages and interests, from art supplies to STEM kits.`\
-https://www.nytimes.com/2026/12/18/podcasts/best-kid-approved-gifts-holidays-2026.html
 
