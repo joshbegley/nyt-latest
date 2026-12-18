@@ -1,3 +1,7 @@
+**California Adopts Ban on Quartz Countertop Production**\
+`The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.`\
+https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html
+
 **Nigeria Faces Second Widespread Blackout in 24 Hours**\
 `Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.`\
 https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/polls/mississippi-governor-election-polls-20
 **Who Is Ahead in the Kentucky Governor's Race? Latest 2027 Election Polls**\
 `Track the latest polls in the Kentucky governor election.`\
 https://www.nytimes.com/interactive/polls/kentucky-governor-election-polls-2027.html
-
-**Epstein Victims Sue Justice Department to Slow Down Release of More Files**\
-`The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump’s veto.`\
-https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html
 

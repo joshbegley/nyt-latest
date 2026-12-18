@@ -1,3 +1,7 @@
+**California Adopts Ban on Quartz Countertop Production**\
+`The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.`\
+https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html
+
 **Nigeria Faces Second Widespread Blackout in 24 Hours**\
 `Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.`\
 https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html
