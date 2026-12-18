@@ -1,3 +1,7 @@
+**Japan Declares Its Deflationary Days Over**\
+`The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.`\
+https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html
+
 **NYT Crossword Answers for Dec. 18, 2026**\
 `Hoang-Kim Vu returns to open our solving weekend.`\
 https://www.nytimes.com/2026/12/17/crosswords/daily-puzzle-2026-12-18.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigat
 **Is the Drummer Curse From ‘Spinal Tap’ Real? The Science Says No.**\
 `Bizarre gardening accidents aside, a new study found that vocalists have the highest mortality rate in rock bands.`\
 https://www.nytimes.com/2026/12/17/arts/music/drummer-deaths-study-spinal-tap.html
-
-**Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips**\
-`The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.`\
-https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html
 
