@@ -1,3 +1,15 @@
+**Congress Stands Up to Trump on the Epstein Files**\
+`Readers respond to the congressional override of President Trump’s veto of the Epstein files bill. Also: Subway fare beaters.`\
+https://www.nytimes.com/2026/12/18/opinion/congress-trump-epstein-files.html
+
+**German States Vote to Explore a Ban on the Far-Right AfD Party**\
+`It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.`\
+https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html
+
+**Live Updates: Tears and Fury as Thompson Family Asks for Life Sentence for Mangione**\
+`Brian Thompson’s family, including his wife, mother and brother, spoke to the court. The judge is preparing to sentence Luigi Mangione, who faces decades in prison, for the death of Mr. Thompson.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
+
 **Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage**\
 `Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.`\
 https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html
