@@ -1,3 +1,7 @@
+**Richard Glossip, Former Death Row Inmate, Gets Time Served and Probation**\
+`An Oklahoma judge credited Mr. Glossip for the years he already served in the killing of a motel owner in 1997 and suspended the rest of a 35-year sentence, ensuring he will not return to prison.`\
+https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.html
+
 **Mamdani Offered Free Tattoos. New Yorkers Took Him Up On It.**\
 `As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.`\
 https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states
 **Books Our Editors Love This Week**\
 `Reading recommendations from critics and editors at The New York Times.`\
 https://www.nytimes.com/2026/12/17/books/review/new-recommended-books.html
-
-**Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers**\
-`Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.`\
-https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html
 
