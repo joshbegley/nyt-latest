@@ -1,3 +1,7 @@
+**The Costs of Lutnick’s Blame-Game Defense**\
+`Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.`\
+https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html
+
 **Warby Parker’s Next Big Bet: Smart Glasses**\
 `The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.`\
 https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html
