@@ -1,3 +1,7 @@
+**Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls**\
+`The Indiana Court of Appeals ordered a new trial for Richard Allen, who was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.`\
+https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html
+
 **Mamdani Joins Mourners at Liang Jiecai’s Funeral**\
 `Hundreds of people, including Mayor Zohran Mamdani, turned out on Friday to memorialize Liang Jiecai, an immigrant chef who was fatally attacked on a subway platform in November.`\
 https://www.nytimes.com/video/nyregion/100000011354634/jacky-liang-funeral-mamdani-hochul.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thomp
 **Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028**\
 `In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.`\
 https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html
-
-**2026 in Pictures**\
-`New York Times photographers showcase some of their most powerful images of 2026.`\
-https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
