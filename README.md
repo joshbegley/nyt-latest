@@ -1,3 +1,7 @@
+**2026 in Pictures**\
+`New York Times photographers showcase some of their most powerful images of 2026.`\
+https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html
+
 **Who Should Have Stopped Nvidia Chips From Reaching China?**\
 `At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.`\
 https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html
@@ -118,7 +122,7 @@ https://www.nytimes.com/quiz/2026/12/18/magazine/berries-hotel-buffet-hodgman-qu
 `The UnitedHealthcare chief executive who was fatally shot by Luigi Mangione ran a company whose practices generated a bitter national debate.`\
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html
 
-**Live Updates: Thompson’s Wife Offers Tearful Statement At Mangione Sentencing**\
+**Live Updates: Thompson’s Wife Offers Tearful Statement at Mangione Sentencing**\
 `Paulette Thompson was the first witness to speak at Luigi Mangione’s sentencing. Mr. Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
 
@@ -138,8 +142,8 @@ https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-bl
 `The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.`\
 https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html
 
-**Live Updates: Mourners Gather at Liang Jiecai’s Funeral as Mamdani and Hochul Speak**\
-`Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. “We stand with Jacky,” said Gov. Kathy Hochul, evoking the slain man’s nickname.`\
+**Live Updates: Mourners Gather at Liang Jiecai’s Funeral as Family and Officials Speak**\
+`Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. “We stand with Jacky,” said Gov. Kathy Hochul.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
 
 **‘The Headlines’ News Quiz: Dec. 18, 2026**\
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/18/crosswords/wordle-review-2009.html
 **NYT Strands Hints for December 19, 2026**\
 `Scroll down for hints and conversation about the puzzle for Saturday, Dec. 19, 2026.`\
 https://www.nytimes.com/2026/12/18/crosswords/strands-sidekick-1021.html
-
-**Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots**\
-`Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.`\
-https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html
 
