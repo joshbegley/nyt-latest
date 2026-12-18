@@ -1,3 +1,11 @@
+**What Israel’s Election Was Actually About**\
+`What were the central issues for Israeli voters in this election? On “The Ezra Klein Show,” the political analyst Dahlia Scheindlin explains why accountability for Oct. 7 dominated Israeli politics.`\
+https://www.nytimes.com/video/opinion/100000011344565/what-israels-election-was-actually-about.html
+
+**Fed Vote on Bank Rules Shows Trump’s Influence**\
+`A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over rule-making.`\
+https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html
+
 **The New Anti-Netanyahu Coalition**\
 `While American politics is dominated by two parties, Israel’s recent election featured 36. On “The Ezra Klein Show,” the political analyst Dahlia Scheindlin breaks down the unlikely coalition that beat Benjamin Netanyahu.`\
 https://www.nytimes.com/video/opinion/100000011344571/the-new-anti-netanyahu-coalition.html

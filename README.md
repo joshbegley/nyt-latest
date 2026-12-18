@@ -22,7 +22,7 @@ https://www.nytimes.com/video/podcasts/the-daily/100000011351462/commerce-secret
 `Some 240 people who bought the secret and top-secret clearances were still using them this week, prosecutors said.`\
 https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html
 
-**U.S. Measles Cases Hit Another High**\
+**U.S. Measles Cases Are Surging**\
 `The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.`\
 https://www.nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html
 
@@ -94,8 +94,8 @@ https://www.nytimes.com/quiz/2026/12/18/magazine/berries-hotel-buffet-hodgman-qu
 `The UnitedHealthcare chief executive who was fatally shot by Luigi Mangione ran a company whose practices generated a bitter national debate.`\
 https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-unitedhealthcare-ceo-mangione.html
 
-**Live Updates: Mangione to Be Sentenced for Stalking in C.E.O. Killing**\
-`Luigi Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder case in February, in which he has pleaded not guilty.`\
+**Live Updates: Sentencing Hearing Begins for Luigi Mangione in C.E.O.’s Killing**\
+`Luigi Mangione pleaded guilty to federal stalking charges leading to the death of Brian Thompson, the UnitedHealthcare chief executive. He faces a separate state murder trial in February, in which he has pleaded not guilty.`\
 https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson
 
 **The Deadline to Spend Your F.S.A. Money May Be Looming**\
