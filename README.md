@@ -6,7 +6,7 @@ https://www.nytimes.com/video/nyregion/100000011354790/brooklyn-sinkhole.html
 `The sinkhole opened up after a water main break around 3 a.m. Friday  in Sunset Park.`\
 https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html
 
-**Congress Defied Trump on Epstein Veto by a Historic Margin**\
+**Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin**\
 `The margins of the override votes in the House and the Senate surpassed those of any other veto in modern times, reflecting the breadth of Congress’s repudiation of his move.`\
 https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html
 
@@ -177,10 +177,6 @@ https://www.nytimes.com/2026/12/18/books/review/podcast-bookclub-end-of-everythi
 **The Costs of Lutnick’s Blame-Game Defense**\
 `Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.`\
 https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html
-
-**Warby Parker’s Next Big Bet: Smart Glasses**\
-`The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.`\
-https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html
 
 **Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
