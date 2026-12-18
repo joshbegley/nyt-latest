@@ -1,3 +1,7 @@
+**Live Updates: ‘We Are Jacky’ Family and Officials Proclaim at Liang’s Funeral**\
+`Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani`\
+https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
+
 **2026 in Pictures**\
 `New York Times photographers showcase some of their most powerful images of 2026.`\
 https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html

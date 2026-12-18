@@ -142,8 +142,8 @@ https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-bl
 `The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.`\
 https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html
 
-**Live Updates: Mourners Gather at Liang Jiecai’s Funeral as Family and Officials Speak**\
-`Crowds turned out in Brooklyn to mourn the 42-year-old chef, who was fatally beaten on a subway platform last month. “We stand with Jacky,” said Gov. Kathy Hochul.`\
+**Live Updates: ‘We Are Jacky’ Family and Officials Proclaim at Liang’s Funeral**\
+`Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani`\
 https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
 
 **‘The Headlines’ News Quiz: Dec. 18, 2026**\
