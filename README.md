@@ -75,7 +75,7 @@ https://www.nytimes.com/2026/12/19/pageoneplus/corrections-dec-19-2026.html
 https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html
 
 **In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.**\
-`In the shooting of Olivia Kim Quinn,  opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.`\
+`In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.`\
 https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html
 
 **At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.**\
