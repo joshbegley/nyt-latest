@@ -1,3 +1,7 @@
+**Judge Orders Trump Administration to Restore Billions in Grants to Blue States**\
+`The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.`\
+https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html
+
 **Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time**\
 `India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.`\
 https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/shirley-raines-activist.
 **Claudine Longet, the French Singer and Actress Who Ended Up on Trial for Murder**\
 `A fixture on “The Andy Williams Christmas Show," she burnished her wholesome image until she couldn't.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/claudine-longet-singer.html
-
-**Dolly Parton Took On the World Without Leaving Appalachia Behind**\
-`The singer and songwriter made her working-class upbringing universal.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/dolly-parton-singer.html
 
