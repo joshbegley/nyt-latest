@@ -1,3 +1,7 @@
+**Thousands of Netanyahu Supporters Protested Israel’s New Government in Tel Aviv**\
+`Thousands of right-wing Israelis took to the streets of Tel Aviv to demonstrate against Israel’s new government on Saturday.`\
+https://www.nytimes.com/video/world/middleeast/100000011356470/israel-netanyahu-protest-eisenkot.html
+
 **Holiday Bonus**\
 `Daniel Grinberg’s latest Sunday puzzle is more than generous.`\
 https://www.nytimes.com/2026/12/19/crosswords/daily-puzzle-2026-12-20.html
