@@ -1,3 +1,7 @@
+**F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties**\
+`In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.`\
+https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html
+
 **Cheerful Greeting**\
 `A collaboration between Rafael Musa and Brian Callahan presents a happy challenge.`\
 https://www.nytimes.com/2026/12/18/crosswords/daily-puzzle-2026-12-19.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/hayden-panettiere-actres
 **Senate Panel Demands Intelligence Reports on Chip Diversion to China**\
 `Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.`\
 https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html
-
-**Frederick Wiseman Captured How Absurd and Beautiful the World Can Be**\
-`His documentaries could make for bewildering viewing, but he understood the incoherence of real life.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/frederick-wiseman-director-documentaries.html
 

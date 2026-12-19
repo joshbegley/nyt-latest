@@ -1,3 +1,7 @@
+**F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties**\
+`In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.`\
+https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html
+
 **Cheerful Greeting**\
 `A collaboration between Rafael Musa and Brian Callahan presents a happy challenge.`\
 https://www.nytimes.com/2026/12/18/crosswords/daily-puzzle-2026-12-19.html
