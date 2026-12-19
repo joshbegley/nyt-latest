@@ -1,3 +1,27 @@
+**An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death**\
+`He left a Chinese village known for its radishes and found work in Brooklyn restaurants. His fatal beating spurred a protest movement by Asian Americans.`\
+https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html
+
+**As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing**\
+`Commissioner Jessica Tisch’s embrace of federal involvement in two subway crime cases might seem to run counter to the wishes of Mayor Zohran Mamdani, but he has reasons to support her.`\
+https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html
+
+**NYT Spelling Bee Answers for December 19, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/19/crosswords/spelling-bee-forum.html
+
+**Inside Jim Henson’s Creature Shop, Where Muppets and Sesame Street Puppets Are Made**\
+`The creative director of Jim Henson’s Creature Shop has been creating and repairing puppets since the 1980s. He still likes to get his hands blue.`\
+https://www.nytimes.com/interactive/2026/12/19/nyregion/jim-henson-creature-shop-muppets-puppets.html
+
+**At Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing**\
+`Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.`\
+https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html
+
+**Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened**\
+`The iconoclastic Manhattan university, which has already closed, overhauled or merged dozens of programs and majors, braces for another round of belt-tightening.`\
+https://www.nytimes.com/2026/12/19/nyregion/the-new-school-program-cuts.html
+
 **Judge Orders Trump Administration to Restore Billions in Grants to Blue States**\
 `The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.`\
 https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html
@@ -173,28 +197,4 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/bill-harris-sla-patty-he
 **Yayoi Kusama Painted the World With Polka Dots. Her Inner World Was Far Darker.**\
 `Creating her immersive, avant-garde art helped her cope with a reality that was too hard to bear.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/yayoi-kusama-artist.html
-
-**In Anthony Head, Fans Saw the Surrogate Father They’d Always Wanted**\
-`The actor played more than one unforgettable paternal figure — including for his own daughters.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/anthony-head-actor.html
-
-**Barney Frank Was Impatient. But Not About the Political Process.**\
-`The 16-term Massachusetts congressman was routinely voted the smartest and funniest member of the House.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/barney-frank-congressman.html
-
-**Robert Mueller Wanted to Stay Out of the Spotlight. He Couldn’t Escape It.**\
-`The former F.B.I. director was revered across the government. Then he was named special counsel to investigate the 2016 election.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/robert-mueller-fbi-director.html
-
-**Virginia Oliver Fished Lobster Past the Age of 100**\
-`Her secret to a long fulfilling life: work.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/virginia-oliver-lobster-lady.html
-
-**Shirley Raines Helped the Homeless of Skid Row Feel Beautiful**\
-`Haunted by the loss of her first son, she found a purpose helping those who needed it the most.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/shirley-raines-activist.html
-
-**Claudine Longet, the French Singer and Actress Who Ended Up on Trial for Murder**\
-`A fixture on “The Andy Williams Christmas Show," she burnished her wholesome image until she couldn't.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/claudine-longet-singer.html
 
