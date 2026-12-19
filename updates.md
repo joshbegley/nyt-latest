@@ -1,3 +1,7 @@
+**Joe Westmoreland Has Died. His Novel Has Been Called the Gay ‘On the Road.’**\
+`“Tramps Like Us,” his only book, is a blend of fact and fiction that follows a young man as he explores post-Stonewall, pre-AIDS America. Mr. Westmoreland was 70.`\
+https://www.nytimes.com/2026/12/19/books/joe-westmoreland-dead.html
+
 **Hochul Intends to Veto Ban on Surveillance Pricing in New York**\
 `Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
 https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html
