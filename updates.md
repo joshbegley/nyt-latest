@@ -1,3 +1,7 @@
+**U.S. Assesses Russian Spies Caused Deadly Serbian Factory Explosions**\
+`The U.S. intelligence community assessed that Russia’s military spy service caused the deadly Serbian factory explosions last week. News of the assessment comes from American officials and an allied intelligence official with knowledge of the investigation.`\
+https://www.nytimes.com/video/world/europe/100000011356393/serbian-factory-explosion-russian-spies.html
+
 **JD Vance Is Jeered During Speech at Conservative Conference**\
 `Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.`\
 https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html
