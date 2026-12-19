@@ -1,3 +1,7 @@
+**In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.**\
+`In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.`\
+https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html
+
 **The Man Standing Between Trump and His Judges**\
 `The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.`\
 https://www.nytimes.com/2026/12/19/opinion/sheldon-whitehouse-senate-judiciary.html
