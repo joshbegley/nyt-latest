@@ -1,3 +1,7 @@
+**Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’**\
+`During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.`\
+https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html
+
 **Gov. Kathy Hochul to Veto Bill Requiring Conductors on NYC Subway Trains, Again**\
 `The move, opposed by the subway workers’ union, could eventually allow more trains to run with only one crew member on board.`\
 https://www.nytimes.com/2026/12/18/nyregion/hochul-subway-trains-conductors-veto-mta.html
