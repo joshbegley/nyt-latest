@@ -1,3 +1,7 @@
+**Cheerful Greeting**\
+`A collaboration between Rafael Musa and Brian Callahan presents a happy challenge.`\
+https://www.nytimes.com/2026/12/18/crosswords/daily-puzzle-2026-12-19.html
+
 **San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes**\
 `The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.`\
 https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.h
 **Frederick Wiseman Captured How Absurd and Beautiful the World Can Be**\
 `His documentaries could make for bewildering viewing, but he understood the incoherence of real life.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/frederick-wiseman-director-documentaries.html
-
-**Judith Rapoport Helped the World Better Understand O.C.D.**\
-`The psychiatrist redefined the neurological origins of the disorder.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/judith-rapoport-psychiatry-ocd.html
 
