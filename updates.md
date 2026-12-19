@@ -1,3 +1,7 @@
+**U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
+`The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.`\
+https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
+
 **Relationships, Investing and Stripping**\
 `For Julie financial stability comes with a complex set of pressures.`\
 https://www.nytimes.com/2026/12/19/opinion/gen-z-economy-stripper.html

@@ -15,7 +15,7 @@ https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-th
 https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
 
 **U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
-`The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.`\
+`The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.`\
 https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
 
 **Stephen and Katie Miller Host the Trump Elite Behind the Gates**\
