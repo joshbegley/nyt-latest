@@ -1,3 +1,7 @@
+**A Lame-Duck Trump Faces a Changing World**\
+`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
+https://www.nytimes.com/video/opinion/100000011351405/a-lame-duck-trump-faces-a-changing-world.html
+
 **Short Story**\
 `The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.`\
 https://www.nytimes.com/2026/12/19/briefing/short-story.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html
 **Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time**\
 `India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.`\
 https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html
-
-**Quote of the Day: ‘Spinal Tap’ Suggests Drummers Are Cursed. Cue (Real Life) Study.**\
-`Quotation of the Day for Saturday, December 19, 2026.`\
-https://www.nytimes.com/2026/12/19/pageoneplus/quote-of-the-day-spinal-tap-suggests-drummers-are-cursed-cue-real-life-study.html
 

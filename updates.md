@@ -1,3 +1,7 @@
+**A Lame-Duck Trump Faces a Changing World**\
+`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
+https://www.nytimes.com/video/opinion/100000011351405/a-lame-duck-trump-faces-a-changing-world.html
+
 **Short Story**\
 `The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.`\
 https://www.nytimes.com/2026/12/19/briefing/short-story.html
