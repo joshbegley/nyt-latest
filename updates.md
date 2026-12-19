@@ -1,3 +1,11 @@
+**Lake Superior Shipwreck From 1880 Is Found Intact**\
+`The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.`\
+https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html
+
+**China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama**\
+`“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.`\
+https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html
+
 **China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama**\
 `“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan leader whom China views as a separatist.`\
 https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html
