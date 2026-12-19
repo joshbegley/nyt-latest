@@ -1,3 +1,7 @@
+**U.S. Assesses Russian Spies Caused Deadly Serbian Factory Explosions**\
+`The U.S. intelligence community assessed that Russia’s military spy service caused the deadly Serbian factory explosions last week. News of the assessment comes from American officials and an allied intelligence official with knowledge of the investigation.`\
+https://www.nytimes.com/video/world/europe/100000011356393/serbian-factory-explosion-russian-spies.html
+
 **JD Vance Is Jeered During Speech at Conservative Conference**\
 `Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.`\
 https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/podcasts/100000011345098/andrew-garfields-amazing-
 **Can My Condo Board Invest the HOA Fees We Pay?**\
 `It may depend on your building’s bylaws. But whatever the case, the board cannot gamble away your money.`\
 https://www.nytimes.com/2026/12/19/realestate/can-my-condo-board-invest-the-hoa-fees-we-pay.html
-
-**F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway**\
-`Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.`\
-https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html
 
