@@ -1,3 +1,7 @@
+**Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO**\
+`Prosecutors had sought a life sentence after Mr. Mangione pleaded guilty to a federal stalking charge. He still faces a murder trial in state court in February.`\
+https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html
+
 **Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel**\
 `The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.`\
 https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-
 **Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him**\
 `Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
 https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
-
-**A ‘Rude Awakening’ for the Tech Right**\
-`The events of 2026 proved that tech leaders like Elon Musk are “not bigger than politics,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork.” She joins Max Read to discuss what surprised her most about this year in tech.`\
-https://www.nytimes.com/video/podcasts/100000011354656/a-rude-awakening-for-the-tech-right.html
 

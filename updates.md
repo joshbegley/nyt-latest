@@ -1,3 +1,7 @@
+**Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO**\
+`Prosecutors had sought a life sentence after Mr. Mangione pleaded guilty to a federal stalking charge. He still faces a murder trial in state court in February.`\
+https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html
+
 **Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel**\
 `The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.`\
 https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html
