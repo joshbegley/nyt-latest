@@ -1,3 +1,7 @@
+**U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
+`The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.`\
+https://www.nytimes.com/2026/12/19/world/europe/us-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosion.html
+
 **Stephen and Katie Miller Host the Trump Elite Behind the Gates**\
 `“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.`\
 https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html
@@ -30,7 +34,7 @@ https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-cal
 `The effects of the climate pattern will continue rippling through the economy well into the new year.`\
 https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html
 
-**A Lame-Duck Trump Faces a Changing World**\
+**Trump’s Way of Doing Things Is Over**\
 `American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
 https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html
 
@@ -42,7 +46,7 @@ https://www.nytimes.com/video/opinion/100000011351408/the-case-for-normie-politi
 `The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.`\
 https://www.nytimes.com/2026/12/19/opinion/sheldon-whitehouse-senate-judiciary.html
 
-**A Conversation About Jesus, Faith and Christmas**\
+**Nicholas Kristof and David French on Jesus, Faith and Christmas**\
 `A conversation with my fellow columnist David French about his Christian faith.`\
 https://www.nytimes.com/2026/12/19/opinion/jesus-christmas-faith.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/us/dallas-mavericks-arena-deal.html
 **Married by Mrs. Claus**\
 `Ellen Terpening has officiated more than 60 weddings as Santa’s spouse, a “caring” role that offers “generational family connection,” she says — which may be why she gets more requests than the big guy.`\
 https://www.nytimes.com/2026/12/19/style/mrs-claus-wedding-officiant-christmas-holidays.html
-
-**A Cartoonist Imagines Very A.I. Christmas**\
-`What if you could optimize holiday traditions, including a rendition of Mariah Carey’s classic that remixes itself until it learns exactly what you want to hear?`\
-https://www.nytimes.com/2026/12/19/arts/to-generate-the-perfect-christmas-use-a-most-wonderful-prompt.html
 

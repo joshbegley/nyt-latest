@@ -1,3 +1,15 @@
+**U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
+`The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.`\
+https://www.nytimes.com/2026/12/19/world/europe/us-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosion.html
+
+**Trump’s Way of Doing Things Is Over**\
+`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
+https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html
+
+**Nicholas Kristof and David French on Jesus, Faith and Christmas**\
+`A conversation with my fellow columnist David French about his Christian faith.`\
+https://www.nytimes.com/2026/12/19/opinion/jesus-christmas-faith.html
+
 **Stephen and Katie Miller Host the Trump Elite Behind the Gates**\
 `“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.`\
 https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html
