@@ -1,3 +1,7 @@
+**Let It Snow on Your Holiday Table**\
+`Stout gingerbread, yule log cookies and traditional stollen to transport you to a winter wonderland.`\
+https://www.nytimes.com/2026/12/19/dining/let-it-snow-on-your-holiday-table.html
+
 **How Randy Villegas Won in California by Defying the Democrats’ Playbook**\
 `Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.`\
 https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html
