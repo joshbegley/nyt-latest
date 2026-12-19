@@ -1,3 +1,7 @@
+**Multiple Storms Expected Across the Washington, Oregon and California Over Christmas Week**\
+`Back-to-back storms will bring a mix of messy winter weather to the Pacific Northwest and Northern California.`\
+https://www.nytimes.com/2026/12/19/weather/king-tides-christmas-storm-oregon-washington-california.html
+
 **What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial**\
 `He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.`\
 https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html

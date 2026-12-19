@@ -1,3 +1,7 @@
+**Multiple Storms Expected Across the Washington, Oregon and California Over Christmas Week**\
+`Back-to-back storms will bring a mix of messy winter weather to the Pacific Northwest and Northern California.`\
+https://www.nytimes.com/2026/12/19/weather/king-tides-christmas-storm-oregon-washington-california.html
+
 **What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial**\
 `He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.`\
 https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/arts/television/darcy-jack-lowden-pride-and-p
 **Andrew Garfield Gets Emotional About the People Who Love Him**\
 `On “The Interview,” the actor Andrew Garfield talked about the gratitude he feels for the people in his life.`\
 https://www.nytimes.com/video/podcasts/100000011345108/andrew-garfield-gets-emotional-about-the-people-who-love-him.html
-
-**Andrew Garfield’s ‘Amazing Journey’ With His Father**\
-`The actor Andrew Garfield talked about a pivotal moment in his relationship with his father on “The Interview.”`\
-https://www.nytimes.com/video/podcasts/100000011345098/andrew-garfields-amazing-journey-with-his-father.html
 
