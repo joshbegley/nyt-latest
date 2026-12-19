@@ -1,3 +1,11 @@
+**A Lame-Duck Trump Faces a Changing World**\
+`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
+https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html
+
+**The Case for ‘Normie’ Politicians**\
+`Christine Rosen, a senior fellow at the American Enterprise Institute, thinks it’s a problem that we’ve made politics “both our religion, entertainment and sport.” On “The Opinions,” Rosen explains why she favors a “normie former accountant” as a political candidate and thinks many Americans do, too.`\
+https://www.nytimes.com/video/opinion/100000011351408/the-case-for-normie-politicians.html
+
 **The Man Standing Between Trump and His Judges**\
 `The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.`\
 https://www.nytimes.com/2026/12/19/opinion/sheldon-white-house-senate-judiciary.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html
 **After ‘Dunesday,’ Test Your Knowledge of Box-Office Showdowns**\
 `(No description)`\
 https://www.nytimes.com/quiz/2026/12/19/movies/dunesday-box-office-quiz.html
-
-**An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death**\
-`He left a Chinese village known for its radishes and found work in Brooklyn restaurants. His fatal beating spurred a protest movement by Asian Americans.`\
-https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html
-
-**As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing**\
-`Commissioner Jessica Tisch’s embrace of federal involvement in two subway crime cases might seem to run counter to the wishes of Mayor Zohran Mamdani, but he has reasons to support her.`\
-https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html
 
