@@ -1,3 +1,7 @@
+**Holiday Bonus**\
+`Daniel Grinberg’s latest Sunday puzzle is more than generous.`\
+https://www.nytimes.com/2026/12/19/crosswords/daily-puzzle-2026-12-20.html
+
 **Multiple Storms Expected Across the Washington, Oregon and California Over Christmas Week**\
 `Back-to-back storms will bring a mix of messy winter weather to the Pacific Northwest and Northern California.`\
 https://www.nytimes.com/2026/12/19/weather/king-tides-christmas-storm-oregon-washington-california.html

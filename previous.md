@@ -1,3 +1,7 @@
+**Holiday Bonus**\
+`Daniel Grinberg’s latest Sunday puzzle is more than generous.`\
+https://www.nytimes.com/2026/12/19/crosswords/daily-puzzle-2026-12-20.html
+
 **Multiple Storms Expected Across the Washington, Oregon and California Over Christmas Week**\
 `Back-to-back storms will bring a mix of messy winter weather to the Pacific Northwest and Northern California.`\
 https://www.nytimes.com/2026/12/19/weather/king-tides-christmas-storm-oregon-washington-california.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html
 **Jack Lowden’s Darcy Holds Back the New “Pride and Prejudice”**\
 `The problem with Jack Lowden’s take on Jane Austen’s classic leading man is that there is no take at all.`\
 https://www.nytimes.com/2026/12/19/arts/television/darcy-jack-lowden-pride-and-prejudice.html
-
-**Andrew Garfield Gets Emotional About the People Who Love Him**\
-`On “The Interview,” the actor Andrew Garfield talked about the gratitude he feels for the people in his life.`\
-https://www.nytimes.com/video/podcasts/100000011345108/andrew-garfield-gets-emotional-about-the-people-who-love-him.html
 
