@@ -1,3 +1,7 @@
+**State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat**\
+`More than 4,400 Somalis without green cards could be forced to leave the country.`\
+https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html
+
 **F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties**\
 `In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.`\
 https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/betye-saar-artist.html
 **Hayden Panettiere's Onscreen Traumas Blurred With Her Own**\
 `She was a child star whose life unraveled.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/hayden-panettiere-actress.html
-
-**Senate Panel Demands Intelligence Reports on Chip Diversion to China**\
-`Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.`\
-https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html
 
