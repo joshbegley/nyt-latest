@@ -1,3 +1,7 @@
+**Let It Snow on Your Holiday Table**\
+`Stout gingerbread, yule log cookies and traditional stollen to transport you to a winter wonderland.`\
+https://www.nytimes.com/2026/12/19/dining/let-it-snow-on-your-holiday-table.html
+
 **How Randy Villegas Won in California by Defying the Democrats’ Playbook**\
 `Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.`\
 https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/us/state-capitol-christmas-trees-michigan.htm
 **Monty Don Said Goodbye to ‘Gardeners’ World,’ Not Gardening**\
 `“I couldn’t imagine life without it. It would be a desperate loss,” said the horticulturist and British TV personality.`\
 https://www.nytimes.com/2026/12/19/arts/television/monty-don-gardeners-world-tv.html
-
-**Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?**\
-`Under Hillary Super, the lingerie brand is attempting a gymnastic feat: returning to its roots while disavowing them.`\
-https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html
 
