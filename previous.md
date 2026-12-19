@@ -1,6 +1,6 @@
 **U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
 `The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.`\
-https://www.nytimes.com/2026/12/19/world/europe/us-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosion.html
+https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
 
 **Stephen and Katie Miller Host the Trump Elite Behind the Gates**\
 `“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.`\
