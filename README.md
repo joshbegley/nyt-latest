@@ -1,3 +1,7 @@
+**Andrew Garfield Feels It All. Including in This Interview.**\
+`The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.`\
+https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html
+
 **‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings**\
 `Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”`\
 https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/18/crosswords/daily-puzzle-2026-12-19.html
 **San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes**\
 `The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.`\
 https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html
-
-**Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario**\
-`The city said in its suit that the president’s executive order renaming the body of water Lake America was illegal.`\
-https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html
 
