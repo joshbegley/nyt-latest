@@ -1,3 +1,7 @@
+**VA Mishandled Care of Man Who Later Killed 8 Children in Shreveport Shooting, Agency Finds**\
+`A 31-year-old Louisiana man had been suffering severe mental health problems, his family said. A new report sheds light on the care he had received through a Veterans Affairs hospital.`\
+https://www.nytimes.com/2026/12/18/us/va-shreveport-louisiana-shooting.html
+
 **Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO**\
 `Prosecutors had sought a life sentence after Mr. Mangione pleaded guilty to a federal stalking charge. He still faces a murder trial in state court in February.`\
 https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/benjamin-alire-saenz-wri
 **The Lives They Lived: Remembering Those Who Died in 2026.**\
 `Remembering some of the artists, innovators and thinkers we lost in the past year.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html
-
-**Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him**\
-`Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
-https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
 

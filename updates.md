@@ -1,3 +1,7 @@
+**VA Mishandled Care of Man Who Later Killed 8 Children in Shreveport Shooting, Agency Finds**\
+`A 31-year-old Louisiana man had been suffering severe mental health problems, his family said. A new report sheds light on the care he had received through a Veterans Affairs hospital.`\
+https://www.nytimes.com/2026/12/18/us/va-shreveport-louisiana-shooting.html
+
 **Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges**\
 `The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.`\
 https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
