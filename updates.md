@@ -1,3 +1,23 @@
+**I Don’t Eat Meat. Can I Ask My Family Not to Cook It in My Home?**\
+`I’m uncomfortable having meat feasts prepared in my kitchen.`\
+https://www.nytimes.com/2026/12/19/magazine/vegetarian-meat-family-ethics.html
+
+**The Canadian Books We Loved in 2026**\
+`From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.`\
+https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html
+
+**NYT Connections Answers for December 20, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/19/crosswords/connections-companion-1288.html
+
+**NYT Strands Hints for December 20, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/19/crosswords/strands-sidekick-1022.html
+
+**Today’s Wordle Hints for December 20, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/19/crosswords/wordle-review-2010.html
+
 **Andrew Garfield Feels It All. Including in This Interview.**\
 `The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.`\
 https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html
