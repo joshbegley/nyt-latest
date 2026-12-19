@@ -1,3 +1,7 @@
+**Short Story**\
+`The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.`\
+https://www.nytimes.com/2026/12/19/briefing/short-story.html
+
 **I Don’t Eat Meat. Can I Ask My Family Not to Cook It in My Home?**\
 `I’m uncomfortable having meat feasts prepared in my kitchen.`\
 https://www.nytimes.com/2026/12/19/magazine/vegetarian-meat-family-ethics.html

@@ -1,3 +1,7 @@
+**Short Story**\
+`The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.`\
+https://www.nytimes.com/2026/12/19/briefing/short-story.html
+
 **I Don’t Eat Meat. Can I Ask My Family Not to Cook It in My Home?**\
 `I’m uncomfortable having meat feasts prepared in my kitchen.`\
 https://www.nytimes.com/2026/12/19/magazine/vegetarian-meat-family-ethics.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriat
 **Quote of the Day: ‘Spinal Tap’ Suggests Drummers Are Cursed. Cue (Real Life) Study.**\
 `Quotation of the Day for Saturday, December 19, 2026.`\
 https://www.nytimes.com/2026/12/19/pageoneplus/quote-of-the-day-spinal-tap-suggests-drummers-are-cursed-cue-real-life-study.html
-
-**France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget**\
-`Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.`\
-https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html
 
