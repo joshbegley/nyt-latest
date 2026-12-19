@@ -1,3 +1,7 @@
+**My Best Wine Substitutes for Your Holiday Dishes**\
+`What if you don’t drink, or you’re cooking for someone who doesn’t? I’ve been getting a lot of emails asking these questions. And I have answers.`\
+https://www.nytimes.com/2026/12/19/dining/my-best-wine-substitutes-for-your-holiday-dishes.html
+
 **Let It Snow on Your Holiday Table**\
 `Stout gingerbread, yule log cookies and traditional stollen to transport you to a winter wonderland.`\
 https://www.nytimes.com/2026/12/19/dining/let-it-snow-on-your-holiday-table.html

@@ -1,3 +1,7 @@
+**My Best Wine Substitutes for Your Holiday Dishes**\
+`What if you don’t drink, or you’re cooking for someone who doesn’t? I’ve been getting a lot of emails asking these questions. And I have answers.`\
+https://www.nytimes.com/2026/12/19/dining/my-best-wine-substitutes-for-your-holiday-dishes.html
+
 **Let It Snow on Your Holiday Table**\
 `Stout gingerbread, yule log cookies and traditional stollen to transport you to a winter wonderland.`\
 https://www.nytimes.com/2026/12/19/dining/let-it-snow-on-your-holiday-table.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/style/whatnot-livestream-shopping.html
 **How States Pick the Showcase Christmas Trees for Their Capitols**\
 `State governments have learned the hard way that choosing the wrong conifer for their capitol can lead to ridicule. Michigan vets its options carefully.`\
 https://www.nytimes.com/2026/12/19/us/state-capitol-christmas-trees-michigan.html
-
-**Monty Don Said Goodbye to ‘Gardeners’ World,’ Not Gardening**\
-`“I couldn’t imagine life without it. It would be a desperate loss,” said the horticulturist and British TV personality.`\
-https://www.nytimes.com/2026/12/19/arts/television/monty-don-gardeners-world-tv.html
 
