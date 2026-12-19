@@ -1,3 +1,7 @@
+**Former ‘Scrubs’ Writer Is Convicted of 11 Felony Sexual Assault Counts**\
+`Eric Weinberg was convicted on Friday on 11 felony counts. Prosecutors said he had lured young women he met in public spaces, like coffee shops, and forced himself on them at his home.`\
+https://www.nytimes.com/2026/12/18/us/eric-weinberg-sexual-assault-conviction-scrubs.html
+
 **Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’**\
 `During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.`\
 https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html

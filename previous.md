@@ -1,3 +1,7 @@
+**Former ‘Scrubs’ Writer Is Convicted of 11 Felony Sexual Assault Counts**\
+`Eric Weinberg was convicted on Friday on 11 felony counts. Prosecutors said he had lured young women he met in public spaces, like coffee shops, and forced himself on them at his home.`\
+https://www.nytimes.com/2026/12/18/us/eric-weinberg-sexual-assault-conviction-scrubs.html
+
 **Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’**\
 `During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.`\
 https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/podcasts/100000011354656/a-rude-awakening-for-the-
 **9 Ways Science Is Under Siege**\
 `President Trump has shaken the American research engine to its core.`\
 https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html
-
-**Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.**\
-`A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.`\
-https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
