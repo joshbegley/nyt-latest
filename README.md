@@ -1,3 +1,23 @@
+**I Don’t Eat Meat. Can I Ask My Family Not to Cook It in My Home?**\
+`I’m uncomfortable having meat feasts prepared in my kitchen.`\
+https://www.nytimes.com/2026/12/19/magazine/vegetarian-meat-family-ethics.html
+
+**The Canadian Books We Loved in 2026**\
+`From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.`\
+https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html
+
+**NYT Connections Answers for December 20, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/19/crosswords/connections-companion-1288.html
+
+**NYT Strands Hints for December 20, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/19/crosswords/strands-sidekick-1022.html
+
+**Today’s Wordle Hints for December 20, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/19/crosswords/wordle-review-2010.html
+
 **Andrew Garfield Feels It All. Including in This Interview.**\
 `The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.`\
 https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/19/pageoneplus/quote-of-the-day-spinal-tap-sugge
 **France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget**\
 `Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.`\
 https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html
-
-**From the Front Page: Bill Clinton Is Impeached on Dec. 19, 1998**\
-`The House of Representatives impeached the president on charges of perjury and obstruction of justice arising from an investigation into his relationship with a former White House intern, and the case was sent to the Senate for trial.`\
-https://www.nytimes.com/2026/12/19/learning/from-the-front-page-bill-clinton-is-impeached-on-dec-19-1998.html
-
-**State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat**\
-`More than 4,400 Somalis without green cards could be forced to leave the country.`\
-https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html
-
-**F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties**\
-`In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.`\
-https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html
-
-**Cheerful Greeting**\
-`A collaboration between Rafael Musa and Brian Callahan presents a happy challenge.`\
-https://www.nytimes.com/2026/12/18/crosswords/daily-puzzle-2026-12-19.html
-
-**San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes**\
-`The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.`\
-https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html
 
