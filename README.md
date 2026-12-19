@@ -1,3 +1,7 @@
+**Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario**\
+`The city said in its suit that the president’s executive order renaming the body of water Lake America was illegal.`\
+https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html
+
 **VA Mishandled Care of Man Who Later Killed 8 Children in Shreveport Shooting, Agency Finds**\
 `A 31-year-old Louisiana man had been suffering severe mental health problems, his family said. A new report sheds light on the care he had received through a Veterans Affairs hospital.`\
 https://www.nytimes.com/2026/12/18/us/va-shreveport-louisiana-shooting.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/judith-rapoport-psychiat
 **The Ex-Priest Who Became a Hero to Young Queer Readers**\
 `He came out in his 50s and became the ‘James Joyce for El Paso.’`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/benjamin-alire-saenz-writer.html
-
-**The Lives They Lived: Remembering Those Who Died in 2026.**\
-`Remembering some of the artists, innovators and thinkers we lost in the past year.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html
 
