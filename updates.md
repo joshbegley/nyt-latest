@@ -1,0 +1,200 @@
+**U.S. Adds Dozens of Companies to Trade Blacklist**\
+`The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.`\
+https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html
+
+**Judge Bars Trump’s Use of Guantánamo to Hold Immigration Detainees**\
+`Fewer than 1,000 migrants were held there over nearly two years, many in a prison built for wartime detainees. The administration had recently emptied it.`\
+https://www.nytimes.com/2026/12/18/us/guantanamo-immigration-jail.html
+
+**Trump Isn’t the Only President That Jensen Huang Pushed on China**\
+`New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.`\
+https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html
+
+**Appeals Court Dismisses Harvard International Students Case**\
+`President Trump sought to block Harvard from hosting students from abroad. A federal appeals court said the matter was moot because the president’s order, signed in 2025, had expired.`\
+https://www.nytimes.com/2026/12/18/us/harvard-international-students.html
+
+**U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes**\
+`Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.`\
+https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html
+
+**Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges**\
+`The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.`\
+https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
+
+**Rosalía’s Leadership Lessons**\
+`Rosalía discusses how she led the ensemble of musicians — many of whom she had never performed with before — for her acoustic arrangement of “LUX” on “Popcast: Encore.”`\
+https://www.nytimes.com/video/podcasts/100000011350133/rosalias-leadership-lessons.html
+
+**How Rosalía Prepares to Sing in 13 Languages**\
+`Rosalía breaks down her approach to performing the multilingual lyrics on her album “LUX,” which incorporates more than a dozen languages`\
+https://www.nytimes.com/video/podcasts/100000011350144/how-rosalia-prepares-to-sing-in-13-languages.html
+
+**Thousands of Artworks Suspected as Forgeries Seized in Europe**\
+`Three European countries are investigating a network suspected of forging works by Picasso, Salvador Dalí and Henri Matisse.`\
+https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html
+
+**Mangione Sentenced to 35 Years in Prison**\
+`Also, mourners say a painful goodbye to Liang Jiecai. Here’s the latest at the end of Friday.`\
+https://www.nytimes.com/2026/12/18/briefing/mangione-sentenced-prison-liang-jiecai.html
+
+**A Wood Engraving Master, Who Illustrated the Bible and ‘Alice’s Adventures in Wonderland,’ Has Died**\
+`Barry Moser used the centuries-old craft for classics like “Alice’s Adventures in Wonderland” but turned mainly to watercolors for his imagery in children’s books.`\
+https://www.nytimes.com/2026/12/18/books/barry-moser-dead.html
+
+**Waymo Mounts Renewed Push to Legalize Robotaxis in New York**\
+`The company is urging state leaders to reconsider a proposal to allow autonomous for-hire vehicles to operate outside New York City, months after Gov. Kathy Hochul shelved it.`\
+https://www.nytimes.com/2026/12/18/nyregion/waymo-robotaxis-new-york.html
+
+**Four Buildings Evacuated After Sinkhole Opens in Brooklyn**\
+`A sinkhole caused by a broken water main in the Sunset Park neighborhood in Brooklyn has led to evacuations, the suspension of some subway service and other disruptions.`\
+https://www.nytimes.com/video/nyregion/100000011355358/brooklyn-sinkhol-evacuation.html
+
+**Hinojosa Vows to Cooperate on Extradition of Agent in Pretti Killing**\
+`Governor-elect Gina Hinojosa of Texas, a Democrat, said she would work with Minnesota if the federal agent charged with murdering Alex Pretti is arrested in her state.`\
+https://www.nytimes.com/2026/12/18/us/hinojosa-ice-agent-extradition-alex-pretti.html
+
+**Where Leon Bridges Stays in New Orleans and Shops in Tucson**\
+`The musician, fresh off an album release and a run of touring, reflects on the trips he took in 2026.`\
+https://www.nytimes.com/2026/12/18/t-magazine/leon-bridges-tour-new-orleans-tucson.html
+
+**Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects**\
+`The killing of Mr. Liang, who was brutally beaten on the subway last month, has drawn an outpouring of emotion across the country and in New York, where his funeral was held.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html
+
+**Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs**\
+`Representative Hakeem Jeffries, the incoming speaker, said his party’s first three bills will roll back Medicaid cuts, repeal President Trump’s tariffs and direct him to end the war.`\
+https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html
+
+**Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls**\
+`The Indiana Court of Appeals ordered a new trial for Richard Allen, who was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.`\
+https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html
+
+**Mamdani Joins Mourners at Liang Jiecai’s Funeral**\
+`Hundreds of people, including Mayor Zohran Mamdani, turned out on Friday to memorialize Liang Jiecai, an immigrant chef who was fatally attacked on a subway platform in November.`\
+https://www.nytimes.com/video/nyregion/100000011354634/jacky-liang-funeral-mamdani-hochul.html
+
+**3 Are Injured on a Ride at Irn-Bru Carnival in Scotland**\
+`A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.`\
+https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
+
+**Wendell Berry Believed in Innovation That Did Not Rely on Computers**\
+`The writer championed a radical idea: community as powerful technology.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/wendell-berry-writer.html
+
+**Annie Dillard Was a Transcendent Writer With Rough Edges**\
+`Her fervent vision of nature changed our literary culture.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/annie-dillard-writer.html
+
+**Lindsey Graham Wanted to Be Relevant at All Costs**\
+`The Republican senator from South Carolina thrived on proximity to power.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/lindsey-graham-senator.html
+
+**Jerry Koosman Was Overshadowed by His Mets Teammate, but He Was OK With That**\
+`The pitcher had a reputation for being affable but unserious. Then he helped the Miracle Mets win the 1969 World Series.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/jerry-koosman-pitcher-mets.html
+
+**Peabo Bryson Was a Singer Who Made You Desperate to Be in Love**\
+`He and Regina Belle sang the duet “A Whole New World” maybe 50 times a year.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/peabo-bryson-singer.html
+
+**Bill Harris, the Man Who Kidnapped Patty Hearst, Just ‘Wanted to Inspire’**\
+`He joined a fringe militant group and came up with the idea to nab a millionaire’s granddaughter.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/bill-harris-sla-patty-hearst.html
+
+**Yayoi Kusama Painted the World With Polka Dots. Her Inner World Was Far Darker.**\
+`Creating her immersive, avant-garde art helped her cope with a reality that was too hard to bear.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/yayoi-kusama-artist.html
+
+**In Anthony Head, Fans Saw the Surrogate Father They’d Always Wanted**\
+`The actor played more than one unforgettable paternal figure — including for his own daughters.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/anthony-head-actor.html
+
+**Barney Frank Was Impatient. But Not About the Political Process.**\
+`The 16-term Massachusetts congressman was routinely voted the smartest and funniest member of the House.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/barney-frank-congressman.html
+
+**Robert Mueller Wanted to Stay Out of the Spotlight. He Couldn’t Escape It.**\
+`The former F.B.I. director was revered across the government. Then he was named special counsel to investigate the 2016 election.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/robert-mueller-fbi-director.html
+
+**Virginia Oliver Fished Lobster Past the Age of 100**\
+`Her secret to a long fulfilling life: work.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/virginia-oliver-lobster-lady.html
+
+**Shirley Raines Helped the Homeless of Skid Row Feel Beautiful**\
+`Haunted by the loss of her first son, she found a purpose helping those who needed it the most.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/shirley-raines-activist.html
+
+**Claudine Longet, the French Singer and Actress Who Ended Up on Trial for Murder**\
+`A fixture on “The Andy Williams Christmas Show," she burnished her wholesome image until she couldn't.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/claudine-longet-singer.html
+
+**Dolly Parton Took On the World Without Leaving Appalachia Behind**\
+`The singer and songwriter made her working-class upbringing universal.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/dolly-parton-singer.html
+
+**He Was a Pioneer in Evolutionary Psychology. Then His Life Unraveled.**\
+`His belief in a connection between promiscuity and biology drove his work — and his own behavior.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/robert-trivers-biologist.html
+
+**Feeling Trapped by a Hit Record, Duncan Sheik Found a Home on Broadway**\
+`As a creator of the Tony-winning “Spring Awakening,” he turned darkness into song.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/duncan-sheik-musician.html
+
+**Betye Saar Used Castoff Objects to Assemble Stories of Black Womanhood**\
+`She wanted to show how women made do with how little the world gave them.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/betye-saar-artist.html
+
+**Hayden Panettiere's Onscreen Traumas Blurred With Her Own**\
+`She was a child star whose life unraveled.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/hayden-panettiere-actress.html
+
+**Senate Panel Demands Intelligence Reports on Chip Diversion to China**\
+`Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.`\
+https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html
+
+**Frederick Wiseman Captured How Absurd and Beautiful the World Can Be**\
+`His documentaries could make for bewildering viewing, but he understood the incoherence of real life.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/frederick-wiseman-director-documentaries.html
+
+**Judith Rapoport Helped the World Better Understand O.C.D.**\
+`The psychiatrist redefined the neurological origins of the disorder.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/judith-rapoport-psychiatry-ocd.html
+
+**The Ex-Priest Who Became a Hero to Young Queer Readers**\
+`He came out in his 50s and became the ‘James Joyce for El Paso.’`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/benjamin-alire-saenz-writer.html
+
+**The Lives They Lived: Remembering Those Who Died in 2026.**\
+`Remembering some of the artists, innovators and thinkers we lost in the past year.`\
+https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html
+
+**Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him**\
+`Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.`\
+https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
+
+**A ‘Rude Awakening’ for the Tech Right**\
+`The events of 2026 proved that tech leaders like Elon Musk are “not bigger than politics,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork.” She joins Max Read to discuss what surprised her most about this year in tech.`\
+https://www.nytimes.com/video/podcasts/100000011354656/a-rude-awakening-for-the-tech-right.html
+
+**9 Ways Science Is Under Siege**\
+`President Trump has shaken the American research engine to its core.`\
+https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html
+
+**Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.**\
+`A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.`\
+https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html
+
+**What’s Your Gifting Personality?**\
+`Not all givers are the same.`\
+https://www.nytimes.com/interactive/2026/12/18/style/gift-giving-personality-quiz.html
+
+**What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’**\
+`The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.`\
+https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html
+
+**Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
+`Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
+https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
+
