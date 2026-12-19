@@ -1,3 +1,7 @@
+**Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario**\
+`The city said in its suit that the president’s executive order renaming the body of water Lake America was illegal.`\
+https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html
+
 **VA Mishandled Care of Man Who Later Killed 8 Children in Shreveport Shooting, Agency Finds**\
 `A 31-year-old Louisiana man had been suffering severe mental health problems, his family said. A new report sheds light on the care he had received through a Veterans Affairs hospital.`\
 https://www.nytimes.com/2026/12/18/us/va-shreveport-louisiana-shooting.html
