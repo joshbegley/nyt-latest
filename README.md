@@ -8,7 +8,7 @@ https://www.nytimes.com/video/opinion/100000011351408/the-case-for-normie-politi
 
 **The Man Standing Between Trump and His Judges**\
 `The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.`\
-https://www.nytimes.com/2026/12/19/opinion/sheldon-white-house-senate-judiciary.html
+https://www.nytimes.com/2026/12/19/opinion/sheldon-whitehouse-senate-judiciary.html
 
 **A Conversation About Jesus, Faith and Christmas**\
 `A conversation with my fellow columnist David French about his Christian faith.`\
