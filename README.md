@@ -1,3 +1,7 @@
+**Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’**\
+`During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.`\
+https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html
+
 **Gov. Kathy Hochul to Veto Bill Requiring Conductors on NYC Subway Trains, Again**\
 `The move, opposed by the subway workers’ union, could eventually allow more trains to run with only one crew member on board.`\
 https://www.nytimes.com/2026/12/18/nyregion/hochul-subway-trains-conductors-veto-mta.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.h
 **Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.**\
 `A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.`\
 https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html
-
-**What’s Your Gifting Personality?**\
-`Not all givers are the same.`\
-https://www.nytimes.com/interactive/2026/12/18/style/gift-giving-personality-quiz.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
