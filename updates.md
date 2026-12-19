@@ -1,3 +1,7 @@
+**Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges**\
+`The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.`\
+https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
+
 **Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO**\
 `Prosecutors had sought a life sentence after Mr. Mangione pleaded guilty to a federal stalking charge. He still faces a murder trial in state court in February.`\
 https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html
