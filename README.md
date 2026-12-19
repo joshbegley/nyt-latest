@@ -1,3 +1,7 @@
+**Joe Westmoreland Has Died. His Novel Has Been Called the Gay ‘On the Road.’**\
+`“Tramps Like Us,” his only book, is a blend of fact and fiction that follows a young man as he explores post-Stonewall, pre-AIDS America. Mr. Westmoreland was 70.`\
+https://www.nytimes.com/2026/12/19/books/joe-westmoreland-dead.html
+
 **Hochul Intends to Veto Ban on Surveillance Pricing in New York**\
 `Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
 https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/arts/to-generate-the-perfect-christmas-use-a-
 **Booker Prize Winner M. John Harrison Isn’t Ready to Be Content**\
 `For 60 years, M. John Harrison has written mind-bending fiction fueled by his rage. Now he’s been welcomed by the literary establishment.`\
 https://www.nytimes.com/2026/12/19/books/review/m-john-harrison-booker-prize-profile.html
-
-**Book Review: ‘Four-Letter Nation,’ by Steven H. Jaffe**\
-`In “Four-Letter Nation,” Steven H. Jaffe presents a colorful history of dirty words.`\
-https://www.nytimes.com/2026/12/19/books/review/steven-h-jaffe-four-letter-nation.html
 
