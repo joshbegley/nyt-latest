@@ -1,3 +1,7 @@
+**A Record El Niño Is Here, and It’s Disrupting Global Markets**\
+`The effects of the climate pattern will continue rippling through the economy well into the new year.`\
+https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html
+
 **A Lame-Duck Trump Faces a Changing World**\
 `American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
 https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-busin
 **How to Avoid Exercise Injuries if You’re Over 40**\
 `We often overestimate how much our bodies can handle. Here’s how to be smart as your expectations outpace your ability.`\
 https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html
-
-**After ‘Dunesday,’ Test Your Knowledge of Box-Office Showdowns**\
-`(No description)`\
-https://www.nytimes.com/quiz/2026/12/19/movies/dunesday-box-office-quiz.html
 

@@ -1,3 +1,7 @@
+**A Record El Niño Is Here, and It’s Disrupting Global Markets**\
+`The effects of the climate pattern will continue rippling through the economy well into the new year.`\
+https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html
+
 **In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.**\
 `In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.`\
 https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html
