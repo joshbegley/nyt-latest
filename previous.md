@@ -1,3 +1,11 @@
+**Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel**\
+`The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.`\
+https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html
+
+**Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey**\
+`A federal judge’s opinion on Friday was the latest twist in an embarrassing saga for the Justice Department, which sought to charge the former F.B.I. director with leaking secret information.`\
+https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html
+
 **Former ‘Scrubs’ Writer Is Convicted of 11 Felony Sexual Assault Counts**\
 `Eric Weinberg was convicted on Friday on 11 felony counts. Prosecutors said he had lured young women he met in public spaces, like coffee shops, and forced himself on them at his home.`\
 https://www.nytimes.com/2026/12/18/us/eric-weinberg-sexual-assault-conviction-scrubs.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html
 **A ‘Rude Awakening’ for the Tech Right**\
 `The events of 2026 proved that tech leaders like Elon Musk are “not bigger than politics,” Jasmine Sun, a Times Opinion writer, explains on “Hard Fork.” She joins Max Read to discuss what surprised her most about this year in tech.`\
 https://www.nytimes.com/video/podcasts/100000011354656/a-rude-awakening-for-the-tech-right.html
-
-**9 Ways Science Is Under Siege**\
-`President Trump has shaken the American research engine to its core.`\
-https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html
-
-**Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
-`Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
-https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral
 

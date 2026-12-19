@@ -1,3 +1,11 @@
+**Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel**\
+`The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.`\
+https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html
+
+**Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey**\
+`A federal judge’s opinion on Friday was the latest twist in an embarrassing saga for the Justice Department, which sought to charge the former F.B.I. director with leaking secret information.`\
+https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html
+
 **Former ‘Scrubs’ Writer Is Convicted of 11 Felony Sexual Assault Counts**\
 `Eric Weinberg was convicted on Friday on 11 felony counts. Prosecutors said he had lured young women he met in public spaces, like coffee shops, and forced himself on them at his home.`\
 https://www.nytimes.com/2026/12/18/us/eric-weinberg-sexual-assault-conviction-scrubs.html
