@@ -1,3 +1,7 @@
+**Doomscroll, Interrupted**\
+`I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.`\
+https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html
+
 **Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti**\
 `The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.`\
 https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
