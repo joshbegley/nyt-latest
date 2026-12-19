@@ -1,3 +1,11 @@
+**Relationships, Investing and Stripping**\
+`For Julie financial stability comes with a complex set of pressures.`\
+https://www.nytimes.com/2026/12/19/opinion/gen-z-economy-stripper.html
+
+**No Angel**\
+`For Julie, 24, financial stability comes with a complex set of pressures.`\
+https://www.nytimes.com/video/opinion/100000011332815/no-angel.html
+
 **‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews**\
 `The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.`\
 https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html

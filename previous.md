@@ -1,3 +1,11 @@
+**Relationships, Investing and Stripping**\
+`For Julie financial stability comes with a complex set of pressures.`\
+https://www.nytimes.com/2026/12/19/opinion/gen-z-economy-stripper.html
+
+**No Angel**\
+`For Julie, 24, financial stability comes with a complex set of pressures.`\
+https://www.nytimes.com/video/opinion/100000011332815/no-angel.html
+
 **‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews**\
 `The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.`\
 https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/podcasts/100000011343724/andrew-garfield-the-inter
 **The U.S. Banned Trichloroethylene, a Toxic Chemical. It’s Still on the Market.**\
 `At least 55 companies sold products this year containing trichloroethylene, which is known to cause cancer, to consumers.`\
 https://www.nytimes.com/2026/12/19/climate/trichloroethylene-chemical-ban-products.html
-
-**Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.**\
-`Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.`\
-https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html
-
-**Sarah Sherman Wears a ‘Junk Drawer’ Around Her Neck**\
-`The “Saturday Night Live” cast member wants to be buried with this necklace a fan made for her.`\
-https://www.nytimes.com/2026/12/19/style/snl-sarah-sherman-jewlery-necklace.html
 
