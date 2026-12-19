@@ -1,3 +1,7 @@
+**San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes**\
+`The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.`\
+https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html
+
 **Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario**\
 `The city said in its suit that the president’s executive order renaming the body of water Lake America was illegal.`\
 https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/18/magazine/frederick-wiseman-direct
 **Judith Rapoport Helped the World Better Understand O.C.D.**\
 `The psychiatrist redefined the neurological origins of the disorder.`\
 https://www.nytimes.com/interactive/2026/12/18/magazine/judith-rapoport-psychiatry-ocd.html
-
-**The Ex-Priest Who Became a Hero to Young Queer Readers**\
-`He came out in his 50s and became the ‘James Joyce for El Paso.’`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/benjamin-alire-saenz-writer.html
 
