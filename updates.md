@@ -1,3 +1,7 @@
+**What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial**\
+`He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.`\
+https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html
+
 **U.S. Assesses Russian Spies Caused Deadly Serbian Factory Explosions**\
 `The U.S. intelligence community assessed that Russia’s military spy service caused the deadly Serbian factory explosions last week. News of the assessment comes from American officials and an allied intelligence official with knowledge of the investigation.`\
 https://www.nytimes.com/video/world/europe/100000011356393/serbian-factory-explosion-russian-spies.html
