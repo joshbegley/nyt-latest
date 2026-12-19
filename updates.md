@@ -1,3 +1,11 @@
+**Hochul Intends to Veto Ban on Surveillance Pricing in New York**\
+`Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
+https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html
+
+**Does the Trump Administration Know It Lost the Midterms?**\
+`You’d be hard-pressed to find much analysis of the true significance of blue Texas.`\
+https://www.nytimes.com/2026/12/19/opinion/blue-texas-midterms.html
+
 **My Best Wine Substitutes for Your Holiday Dishes**\
 `What if you don’t drink, or you’re cooking for someone who doesn’t? I’ve been getting a lot of emails asking these questions. And I have answers.`\
 https://www.nytimes.com/2026/12/19/dining/my-best-wine-substitutes-for-your-holiday-dishes.html
