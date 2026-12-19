@@ -1,3 +1,7 @@
+**Stephen and Katie Miller Host the Trump Elite Behind the Gates**\
+`“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.`\
+https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html
+
 **Joe Westmoreland Has Died. His Novel Has Been Called the Gay ‘On the Road.’**\
 `“Tramps Like Us,” his only book, is a blend of fact and fiction that follows a young man as he explores post-Stonewall, pre-AIDS America. Mr. Westmoreland was 70.`\
 https://www.nytimes.com/2026/12/19/books/joe-westmoreland-dead.html
