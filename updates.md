@@ -1,3 +1,19 @@
+**Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time**\
+`India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.`\
+https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html
+
+**Quote of the Day: ‘Spinal Tap’ Suggests Drummers Are Cursed. Cue (Real Life) Study.**\
+`Quotation of the Day for Saturday, December 19, 2026.`\
+https://www.nytimes.com/2026/12/19/pageoneplus/quote-of-the-day-spinal-tap-suggests-drummers-are-cursed-cue-real-life-study.html
+
+**France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget**\
+`Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.`\
+https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html
+
+**From the Front Page: Bill Clinton Is Impeached on Dec. 19, 1998**\
+`The House of Representatives impeached the president on charges of perjury and obstruction of justice arising from an investigation into his relationship with a former White House intern, and the case was sent to the Senate for trial.`\
+https://www.nytimes.com/2026/12/19/learning/from-the-front-page-bill-clinton-is-impeached-on-dec-19-1998.html
+
 **State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat**\
 `More than 4,400 Somalis without green cards could be forced to leave the country.`\
 https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html
