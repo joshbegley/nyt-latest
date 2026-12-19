@@ -1,3 +1,139 @@
+**‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings**\
+`Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”`\
+https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html
+
+**Corrections: Dec. 19, 2026**\
+`Corrections that appeared in print on Saturday, Dec. 19, 2026.`\
+https://www.nytimes.com/2026/12/19/pageoneplus/corrections-dec-19-2026.html
+
+**The Supreme Court’s Memo to the Department of Justice, Annotated**\
+`Our reporters annotated a Supreme Court memo to the Justice Department about an investigation into who leaked a draft of the court’s 2022 opinion on abortion.`\
+https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html
+
+**In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.**\
+`In the shooting of Olivia Kim Quinn,  opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.`\
+https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html
+
+**At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.**\
+`Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.`\
+https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html
+
+**Wirecutter Dream Jobs: Playing Games and Lounging on Beach Chairs**\
+`Reviewing products that most people use for fun sounds like a dream job. But there’s a lot of drudge work, too.`\
+https://www.nytimes.com/2026/12/19/insider/wirecutter-dream-jobs-testing-products.html
+
+**Raccoons Got Rebranded as Cute Pets. Then One Killed a Baby.**\
+`Interactions between raccoons and people are slowly changing the animals’ genetics. But, experts warn, they remain wild animals.`\
+https://www.nytimes.com/2026/12/19/science/raccoons-pet-baby-killed-genetics.html
+
+**When Andrew Garfield Thought His Face Was a Toilet Seat**\
+`On “The Interview,” the actor Andrew Garfield talked about his experience using hallucinogens.`\
+https://www.nytimes.com/video/podcasts/100000011351524/when-andrew-garfield-thought-his-face-was-a-toilet-seat.html
+
+**Andrew Garfield Talked About His Grief on TV. Then This Happened.**\
+`Five years ago, Andrew Garfield appeared on “The Late Show With Stephen Colbert” and talked about how he felt after his mom’s death. On “The Interview,” he discussed how that moment led to connections with other people.`\
+https://www.nytimes.com/video/podcasts/100000011351523/andrew-garfield-talked-about-his-grief-on-tv-then-this-happened.html
+
+**Andrew Garfield: What Techno-Utopians Miss About the Meaning of Life**\
+`Andrew Garfield stars as Sam Altman, the chief executive of OpenAI, in the new movie “Artificial.” He talked about what human beings need to find meaning in their lives on “The Interview.”`\
+https://www.nytimes.com/video/podcasts/100000011351521/andrew-garfield-interview-sam-altman.html
+
+**Putin’s Vast Overstatements About Russia’s Gains in Ukraine War**\
+`For years, Putin has overstated Russian advancements on the battlefield. But his recent claims have reached new extremes.`\
+https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html
+
+**Holiday Catalogs Don’t Have Prices. Why?**\
+`Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.`\
+https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html
+
+**How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company**\
+`The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.`\
+https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html
+
+**Jack Lowden’s Darcy Holds Back the New “Pride and Prejudice”**\
+`The problem with Jack Lowden’s take on Jane Austen’s classic leading man is that there is no take at all.`\
+https://www.nytimes.com/2026/12/19/arts/television/darcy-jack-lowden-pride-and-prejudice.html
+
+**Andrew Garfield Gets Emotional About the People Who Love Him**\
+`On “The Interview,” the actor Andrew Garfield talked about the gratitude he feels for the people in his life.`\
+https://www.nytimes.com/video/podcasts/100000011345108/andrew-garfield-gets-emotional-about-the-people-who-love-him.html
+
+**Andrew Garfield’s ‘Amazing Journey’ With His Father**\
+`The actor Andrew Garfield talked about a pivotal moment in his relationship with his father on “The Interview.”`\
+https://www.nytimes.com/video/podcasts/100000011345098/andrew-garfields-amazing-journey-with-his-father.html
+
+**Can My Condo Board Invest the HOA Fees We Pay?**\
+`It may depend on your building’s bylaws. But whatever the case, the board cannot gamble away your money.`\
+https://www.nytimes.com/2026/12/19/realestate/can-my-condo-board-invest-the-hoa-fees-we-pay.html
+
+**F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway**\
+`Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.`\
+https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html
+
+**Should All Older People Be Screened for Cognitive Decline?**\
+`With many cases of dementia and mild cognitive impairment going undiagnosed, some advocates are arguing for near-universal screening.`\
+https://www.nytimes.com/2026/12/19/well/mind/alzheimers-cognitive-decline-screening.html
+
+**Andrew Garfield Feels It All. Including in This Interview.**\
+`The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.`\
+https://www.nytimes.com/video/podcasts/100000011343724/andrew-garfield-the-interview.html
+
+**The U.S. Banned Trichloroethylene, a Toxic Chemical. It’s Still on the Market.**\
+`At least 55 companies sold products this year containing trichloroethylene, which is known to cause cancer, to consumers.`\
+https://www.nytimes.com/2026/12/19/climate/trichloroethylene-chemical-ban-products.html
+
+**Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.**\
+`Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.`\
+https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html
+
+**Sarah Sherman Wears a ‘Junk Drawer’ Around Her Neck**\
+`The “Saturday Night Live” cast member wants to be buried with this necklace a fan made for her.`\
+https://www.nytimes.com/2026/12/19/style/snl-sarah-sherman-jewlery-necklace.html
+
+**A Surprise Deal for a New Arena in Dallas Leaves Unanswered Questions**\
+`The Dallas Mavericks and the city of Dallas reached an unexpected agreement to keep the team in downtown. But economists and some city leaders have raised concerns about the proposal.`\
+https://www.nytimes.com/2026/12/19/us/dallas-mavericks-arena-deal.html
+
+**Married by Mrs. Claus**\
+`Ellen Terpening has officiated more than 60 weddings as Santa’s spouse, a “caring” role that offers “generational family connection,” she says — which may be why she gets more requests than the big guy.`\
+https://www.nytimes.com/2026/12/19/style/mrs-claus-wedding-officiant-christmas-holidays.html
+
+**A Cartoonist Imagines Very A.I. Christmas**\
+`What if you could optimize holiday traditions, including a rendition of Mariah Carey’s classic that remixes itself until it learns exactly what you want to hear?`\
+https://www.nytimes.com/2026/12/19/arts/to-generate-the-perfect-christmas-use-a-most-wonderful-prompt.html
+
+**Booker Prize Winner M. John Harrison Isn’t Ready to Be Content**\
+`For 60 years, M. John Harrison has written mind-bending fiction fueled by his rage. Now he’s been welcomed by the literary establishment.`\
+https://www.nytimes.com/2026/12/19/books/review/m-john-harrison-booker-prize-profile.html
+
+**Book Review: ‘Four-Letter Nation,’ by Steven H. Jaffe**\
+`In “Four-Letter Nation,” Steven H. Jaffe presents a colorful history of dirty words.`\
+https://www.nytimes.com/2026/12/19/books/review/steven-h-jaffe-four-letter-nation.html
+
+**What Shoppers Love About Whatnot, a Livestream Shopping App**\
+`On Whatnot, a livestream shopping and auction marketplace, users buy and sell items on real-time video broadcasts. And there is always someone to chat with.`\
+https://www.nytimes.com/2026/12/19/style/whatnot-livestream-shopping.html
+
+**How States Pick the Showcase Christmas Trees for Their Capitols**\
+`State governments have learned the hard way that choosing the wrong conifer for their capitol can lead to ridicule. Michigan vets its options carefully.`\
+https://www.nytimes.com/2026/12/19/us/state-capitol-christmas-trees-michigan.html
+
+**Monty Don Said Goodbye to ‘Gardeners’ World,’ Not Gardening**\
+`“I couldn’t imagine life without it. It would be a desperate loss,” said the horticulturist and British TV personality.`\
+https://www.nytimes.com/2026/12/19/arts/television/monty-don-gardeners-world-tv.html
+
+**Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?**\
+`Under Hillary Super, the lingerie brand is attempting a gymnastic feat: returning to its roots while disavowing them.`\
+https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html
+
+**How to Avoid Exercise Injuries if You’re Over 40**\
+`We often overestimate how much our bodies can handle. Here’s how to be smart as your expectations outpace your ability.`\
+https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html
+
+**After ‘Dunesday,’ Test Your Knowledge of Box-Office Showdowns**\
+`(No description)`\
+https://www.nytimes.com/quiz/2026/12/19/movies/dunesday-box-office-quiz.html
+
 **An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death**\
 `He left a Chinese village known for its radishes and found work in Brooklyn restaurants. His fatal beating spurred a protest movement by Asian Americans.`\
 https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html
@@ -61,140 +197,4 @@ https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html
 **Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario**\
 `The city said in its suit that the president’s executive order renaming the body of water Lake America was illegal.`\
 https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html
-
-**VA Mishandled Care of Man Who Later Killed 8 Children in Shreveport Shooting, Agency Finds**\
-`A 31-year-old Louisiana man had been suffering severe mental health problems, his family said. A new report sheds light on the care he had received through a Veterans Affairs hospital.`\
-https://www.nytimes.com/2026/12/18/us/va-shreveport-louisiana-shooting.html
-
-**Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO**\
-`Prosecutors had sought a life sentence after Mr. Mangione pleaded guilty to a federal stalking charge. He still faces a murder trial in state court in February.`\
-https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html
-
-**Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel**\
-`The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.`\
-https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html
-
-**Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey**\
-`A federal judge’s opinion on Friday was the latest twist in an embarrassing saga for the Justice Department, which sought to charge the former F.B.I. director with leaking secret information.`\
-https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html
-
-**Former ‘Scrubs’ Writer Is Convicted of 11 Felony Sexual Assault Counts**\
-`Eric Weinberg was convicted on Friday on 11 felony counts. Prosecutors said he had lured young women he met in public spaces, like coffee shops, and forced himself on them at his home.`\
-https://www.nytimes.com/2026/12/18/us/eric-weinberg-sexual-assault-conviction-scrubs.html
-
-**Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’**\
-`During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.`\
-https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html
-
-**Gov. Kathy Hochul to Veto Bill Requiring Conductors on NYC Subway Trains, Again**\
-`The move, opposed by the subway workers’ union, could eventually allow more trains to run with only one crew member on board.`\
-https://www.nytimes.com/2026/12/18/nyregion/hochul-subway-trains-conductors-veto-mta.html
-
-**U.S. Adds Dozens of Companies to Trade Blacklist**\
-`The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.`\
-https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html
-
-**Judge Bars Trump’s Use of Guantánamo to Hold Immigration Detainees**\
-`Fewer than 1,000 migrants were held there over nearly two years, many in a prison built for wartime detainees. The administration had recently emptied it.`\
-https://www.nytimes.com/2026/12/18/us/guantanamo-immigration-jail.html
-
-**Trump Isn’t the Only President That Jensen Huang Pushed on China**\
-`New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.`\
-https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html
-
-**Appeals Court Dismisses Harvard International Students Case**\
-`President Trump sought to block Harvard from hosting students from abroad. A federal appeals court said the matter was moot because the president’s order, signed in 2025, had expired.`\
-https://www.nytimes.com/2026/12/18/us/harvard-international-students.html
-
-**U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes**\
-`Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.`\
-https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html
-
-**Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges**\
-`The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.`\
-https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html
-
-**Rosalía’s Leadership Lessons**\
-`Rosalía discusses how she led the ensemble of musicians — many of whom she had never performed with before — for her acoustic arrangement of “LUX” on “Popcast: Encore.”`\
-https://www.nytimes.com/video/podcasts/100000011350133/rosalias-leadership-lessons.html
-
-**How Rosalía Prepares to Sing in 13 Languages**\
-`Rosalía breaks down her approach to performing the multilingual lyrics on her album “LUX,” which incorporates more than a dozen languages`\
-https://www.nytimes.com/video/podcasts/100000011350144/how-rosalia-prepares-to-sing-in-13-languages.html
-
-**Thousands of Artworks Suspected as Forgeries Seized in Europe**\
-`Three European countries are investigating a network suspected of forging works by Picasso, Salvador Dalí and Henri Matisse.`\
-https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html
-
-**Mangione Sentenced to 35 Years in Prison**\
-`Also, mourners say a painful goodbye to Liang Jiecai. Here’s the latest at the end of Friday.`\
-https://www.nytimes.com/2026/12/18/briefing/mangione-sentenced-prison-liang-jiecai.html
-
-**A Wood Engraving Master, Who Illustrated the Bible and ‘Alice’s Adventures in Wonderland,’ Has Died**\
-`Barry Moser used the centuries-old craft for classics like “Alice’s Adventures in Wonderland” but turned mainly to watercolors for his imagery in children’s books.`\
-https://www.nytimes.com/2026/12/18/books/barry-moser-dead.html
-
-**Waymo Mounts Renewed Push to Legalize Robotaxis in New York**\
-`The company is urging state leaders to reconsider a proposal to allow autonomous for-hire vehicles to operate outside New York City, months after Gov. Kathy Hochul shelved it.`\
-https://www.nytimes.com/2026/12/18/nyregion/waymo-robotaxis-new-york.html
-
-**Four Buildings Evacuated After Sinkhole Opens in Brooklyn**\
-`A sinkhole caused by a broken water main in the Sunset Park neighborhood in Brooklyn has led to evacuations, the suspension of some subway service and other disruptions.`\
-https://www.nytimes.com/video/nyregion/100000011355358/brooklyn-sinkhol-evacuation.html
-
-**Hinojosa Vows to Cooperate on Extradition of Agent in Pretti Killing**\
-`Governor-elect Gina Hinojosa of Texas, a Democrat, said she would work with Minnesota if the federal agent charged with murdering Alex Pretti is arrested in her state.`\
-https://www.nytimes.com/2026/12/18/us/hinojosa-ice-agent-extradition-alex-pretti.html
-
-**Where Leon Bridges Stays in New Orleans and Shops in Tucson**\
-`The musician, fresh off an album release and a run of touring, reflects on the trips he took in 2026.`\
-https://www.nytimes.com/2026/12/18/t-magazine/leon-bridges-tour-new-orleans-tucson.html
-
-**Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects**\
-`The killing of Mr. Liang, who was brutally beaten on the subway last month, has drawn an outpouring of emotion across the country and in New York, where his funeral was held.`\
-https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html
-
-**Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs**\
-`Representative Hakeem Jeffries, the incoming speaker, said his party’s first three bills will roll back Medicaid cuts, repeal President Trump’s tariffs and direct him to end the war.`\
-https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html
-
-**Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls**\
-`The Indiana Court of Appeals ordered a new trial for Richard Allen, who was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.`\
-https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html
-
-**Mamdani Joins Mourners at Liang Jiecai’s Funeral**\
-`Hundreds of people, including Mayor Zohran Mamdani, turned out on Friday to memorialize Liang Jiecai, an immigrant chef who was fatally attacked on a subway platform in November.`\
-https://www.nytimes.com/video/nyregion/100000011354634/jacky-liang-funeral-mamdani-hochul.html
-
-**3 Are Injured on a Ride at Irn-Bru Carnival in Scotland**\
-`A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.`\
-https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html
-
-**Wendell Berry Believed in Innovation That Did Not Rely on Computers**\
-`The writer championed a radical idea: community as powerful technology.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/wendell-berry-writer.html
-
-**Annie Dillard Was a Transcendent Writer With Rough Edges**\
-`Her fervent vision of nature changed our literary culture.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/annie-dillard-writer.html
-
-**Lindsey Graham Wanted to Be Relevant at All Costs**\
-`The Republican senator from South Carolina thrived on proximity to power.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/lindsey-graham-senator.html
-
-**Jerry Koosman Was Overshadowed by His Mets Teammate, but He Was OK With That**\
-`The pitcher had a reputation for being affable but unserious. Then he helped the Miracle Mets win the 1969 World Series.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/jerry-koosman-pitcher-mets.html
-
-**Peabo Bryson Was a Singer Who Made You Desperate to Be in Love**\
-`He and Regina Belle sang the duet “A Whole New World” maybe 50 times a year.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/peabo-bryson-singer.html
-
-**Bill Harris, the Man Who Kidnapped Patty Hearst, Just ‘Wanted to Inspire’**\
-`He joined a fringe militant group and came up with the idea to nab a millionaire’s granddaughter.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/bill-harris-sla-patty-hearst.html
-
-**Yayoi Kusama Painted the World With Polka Dots. Her Inner World Was Far Darker.**\
-`Creating her immersive, avant-garde art helped her cope with a reality that was too hard to bear.`\
-https://www.nytimes.com/interactive/2026/12/18/magazine/yayoi-kusama-artist.html
 
