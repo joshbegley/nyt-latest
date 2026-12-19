@@ -1,3 +1,11 @@
+**Hochul Intends to Veto Ban on Surveillance Pricing in New York**\
+`Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
+https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html
+
+**Does the Trump Administration Know It Lost the Midterms?**\
+`You’d be hard-pressed to find much analysis of the true significance of blue Texas.`\
+https://www.nytimes.com/2026/12/19/opinion/blue-texas-midterms.html
+
 **My Best Wine Substitutes for Your Holiday Dishes**\
 `What if you don’t drink, or you’re cooking for someone who doesn’t? I’ve been getting a lot of emails asking these questions. And I have answers.`\
 https://www.nytimes.com/2026/12/19/dining/my-best-wine-substitutes-for-your-holiday-dishes.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/19/books/review/m-john-harrison-booker-prize-pro
 **Book Review: ‘Four-Letter Nation,’ by Steven H. Jaffe**\
 `In “Four-Letter Nation,” Steven H. Jaffe presents a colorful history of dirty words.`\
 https://www.nytimes.com/2026/12/19/books/review/steven-h-jaffe-four-letter-nation.html
-
-**What Shoppers Love About Whatnot, a Livestream Shopping App**\
-`On Whatnot, a livestream shopping and auction marketplace, users buy and sell items on real-time video broadcasts. And there is always someone to chat with.`\
-https://www.nytimes.com/2026/12/19/style/whatnot-livestream-shopping.html
-
-**How States Pick the Showcase Christmas Trees for Their Capitols**\
-`State governments have learned the hard way that choosing the wrong conifer for their capitol can lead to ridicule. Michigan vets its options carefully.`\
-https://www.nytimes.com/2026/12/19/us/state-capitol-christmas-trees-michigan.html
 
