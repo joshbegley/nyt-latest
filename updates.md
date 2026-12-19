@@ -1,3 +1,27 @@
+**An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death**\
+`He left a Chinese village known for its radishes and found work in Brooklyn restaurants. His fatal beating spurred a protest movement by Asian Americans.`\
+https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html
+
+**As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing**\
+`Commissioner Jessica Tisch’s embrace of federal involvement in two subway crime cases might seem to run counter to the wishes of Mayor Zohran Mamdani, but he has reasons to support her.`\
+https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html
+
+**NYT Spelling Bee Answers for December 19, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/19/crosswords/spelling-bee-forum.html
+
+**Inside Jim Henson’s Creature Shop, Where Muppets and Sesame Street Puppets Are Made**\
+`The creative director of Jim Henson’s Creature Shop has been creating and repairing puppets since the 1980s. He still likes to get his hands blue.`\
+https://www.nytimes.com/interactive/2026/12/19/nyregion/jim-henson-creature-shop-muppets-puppets.html
+
+**At Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing**\
+`Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.`\
+https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html
+
+**Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened**\
+`The iconoclastic Manhattan university, which has already closed, overhauled or merged dozens of programs and majors, braces for another round of belt-tightening.`\
+https://www.nytimes.com/2026/12/19/nyregion/the-new-school-program-cuts.html
+
 **Judge Orders Trump Administration to Restore Billions in Grants to Blue States**\
 `The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.`\
 https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html
