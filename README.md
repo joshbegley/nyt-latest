@@ -1,3 +1,7 @@
+**Thousands of Netanyahu Supporters Protested Israel’s New Government in Tel Aviv**\
+`Thousands of right-wing Israelis took to the streets of Tel Aviv to demonstrate against Israel’s new government on Saturday.`\
+https://www.nytimes.com/video/world/middleeast/100000011356470/israel-netanyahu-protest-eisenkot.html
+
 **Holiday Bonus**\
 `Daniel Grinberg’s latest Sunday puzzle is more than generous.`\
 https://www.nytimes.com/2026/12/19/crosswords/daily-puzzle-2026-12-20.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html
 **How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company**\
 `The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.`\
 https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html
-
-**Jack Lowden’s Darcy Holds Back the New “Pride and Prejudice”**\
-`The problem with Jack Lowden’s take on Jane Austen’s classic leading man is that there is no take at all.`\
-https://www.nytimes.com/2026/12/19/arts/television/darcy-jack-lowden-pride-and-prejudice.html
 
