@@ -1,3 +1,7 @@
+**Stephen and Katie Miller Host the Trump Elite Behind the Gates**\
+`“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.`\
+https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html
+
 **Joe Westmoreland Has Died. His Novel Has Been Called the Gay ‘On the Road.’**\
 `“Tramps Like Us,” his only book, is a blend of fact and fiction that follows a young man as he explores post-Stonewall, pre-AIDS America. Mr. Westmoreland was 70.`\
 https://www.nytimes.com/2026/12/19/books/joe-westmoreland-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/style/mrs-claus-wedding-officiant-christmas-h
 **A Cartoonist Imagines Very A.I. Christmas**\
 `What if you could optimize holiday traditions, including a rendition of Mariah Carey’s classic that remixes itself until it learns exactly what you want to hear?`\
 https://www.nytimes.com/2026/12/19/arts/to-generate-the-perfect-christmas-use-a-most-wonderful-prompt.html
-
-**Booker Prize Winner M. John Harrison Isn’t Ready to Be Content**\
-`For 60 years, M. John Harrison has written mind-bending fiction fueled by his rage. Now he’s been welcomed by the literary establishment.`\
-https://www.nytimes.com/2026/12/19/books/review/m-john-harrison-booker-prize-profile.html
 
