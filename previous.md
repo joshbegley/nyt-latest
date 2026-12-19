@@ -38,13 +38,13 @@ https://www.nytimes.com/video/podcasts/100000011351524/when-andrew-garfield-thou
 `Five years ago, Andrew Garfield appeared on “The Late Show With Stephen Colbert” and talked about how he felt after his mom’s death. On “The Interview,” he discussed how that moment led to connections with other people.`\
 https://www.nytimes.com/video/podcasts/100000011351523/andrew-garfield-talked-about-his-grief-on-tv-then-this-happened.html
 
-**Andrew Garfield: What Techno-Utopians Miss About the Meaning of Life**\
-`Andrew Garfield stars as Sam Altman, the chief executive of OpenAI, in the new movie “Artificial.” He talked about what human beings need to find meaning in their lives on “The Interview.”`\
-https://www.nytimes.com/video/podcasts/100000011351521/andrew-garfield-interview-sam-altman.html
-
 **Putin’s Vast Overstatements About Russia’s Gains in Ukraine War**\
 `For years, Putin has overstated Russian advancements on the battlefield. But his recent claims have reached new extremes.`\
 https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html
+
+**Andrew Garfield: What Techno-Utopians Miss About the Meaning of Life**\
+`Andrew Garfield stars as Sam Altman, the chief executive of OpenAI, in the new movie “Artificial.” He talked about what human beings need to find meaning in their lives on “The Interview.”`\
+https://www.nytimes.com/video/podcasts/100000011351521/andrew-garfield-interview-sam-altman.html
 
 **Holiday Catalogs Don’t Have Prices. Why?**\
 `Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.`\
