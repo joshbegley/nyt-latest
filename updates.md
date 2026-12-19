@@ -1,3 +1,7 @@
+**Vance Is Jeered During Speech at Conservative Conference**\
+`Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.`\
+https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html
+
 **Lake Superior Shipwreck From 1880 Is Found Intact**\
 `The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.`\
 https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html
