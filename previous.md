@@ -1,3 +1,7 @@
+**How Randy Villegas Won in California by Defying the Democrats’ Playbook**\
+`Randy Villegas ran for Congress in a California district long held by a Republican and won by 35 points. He has some theories about what worked.`\
+https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html
+
 **A Record El Niño Is Here, and It’s Disrupting Global Markets**\
 `The effects of the climate pattern will continue rippling through the economy well into the new year.`\
 https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/arts/television/monty-don-gardeners-world-tv.
 **Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?**\
 `Under Hillary Super, the lingerie brand is attempting a gymnastic feat: returning to its roots while disavowing them.`\
 https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html
-
-**How to Avoid Exercise Injuries if You’re Over 40**\
-`We often overestimate how much our bodies can handle. Here’s how to be smart as your expectations outpace your ability.`\
-https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html
 

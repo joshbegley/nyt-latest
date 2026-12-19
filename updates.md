@@ -1,3 +1,7 @@
+**How Randy Villegas Won in California by Defying the Democrats’ Playbook**\
+`Randy Villegas ran for Congress in a California district long held by a Republican and won by 35 points. He has some theories about what worked.`\
+https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html
+
 **A Record El Niño Is Here, and It’s Disrupting Global Markets**\
 `The effects of the climate pattern will continue rippling through the economy well into the new year.`\
 https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html
