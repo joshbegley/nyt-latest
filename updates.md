@@ -1,3 +1,11 @@
+**Cheerful Greeting**\
+`A collaboration between Rafael Musa and Brian Callahan presents a happy challenge.`\
+https://www.nytimes.com/2026/12/18/crosswords/daily-puzzle-2026-12-19.html
+
+**San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes**\
+`The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.`\
+https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html
+
 **Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario**\
 `The city said in its suit that the president’s executive order renaming the body of water Lake America was illegal.`\
 https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html
