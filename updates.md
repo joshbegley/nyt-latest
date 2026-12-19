@@ -1,3 +1,7 @@
+**The Man Standing Between Trump and His Judges**\
+`The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.`\
+https://www.nytimes.com/2026/12/19/opinion/sheldon-whitehouse-senate-judiciary.html
+
 **A Lame-Duck Trump Faces a Changing World**\
 `American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
 https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html
