@@ -1,3 +1,7 @@
+**‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews**\
+`The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.`\
+https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html
+
 **Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti**\
 `The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.`\
 https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj
 **Sarah Sherman Wears a ‘Junk Drawer’ Around Her Neck**\
 `The “Saturday Night Live” cast member wants to be buried with this necklace a fan made for her.`\
 https://www.nytimes.com/2026/12/19/style/snl-sarah-sherman-jewlery-necklace.html
-
-**A Surprise Deal for a New Arena in Dallas Leaves Unanswered Questions**\
-`The Dallas Mavericks and the city of Dallas reached an unexpected agreement to keep the team in downtown. But economists and some city leaders have raised concerns about the proposal.`\
-https://www.nytimes.com/2026/12/19/us/dallas-mavericks-arena-deal.html
 
