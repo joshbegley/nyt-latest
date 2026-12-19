@@ -1,3 +1,7 @@
+**‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews**\
+`The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.`\
+https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html
+
 **Doomscroll, Interrupted**\
 `I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.`\
 https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html
