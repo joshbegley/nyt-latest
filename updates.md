@@ -1,3 +1,7 @@
+**China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama**\
+`“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan leader whom China views as a separatist.`\
+https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html
+
 **U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
 `The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.`\
 https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html

@@ -1,3 +1,7 @@
+**China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama**\
+`“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan leader whom China views as a separatist.`\
+https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html
+
 **Relationships, Investing and Stripping**\
 `For Julie financial stability comes with a complex set of pressures.`\
 https://www.nytimes.com/2026/12/19/opinion/gen-z-economy-stripper.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/well/mind/alzheimers-cognitive-decline-screen
 **Andrew Garfield Feels It All. Including in This Interview.**\
 `The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.`\
 https://www.nytimes.com/video/podcasts/100000011343724/andrew-garfield-the-interview.html
-
-**The U.S. Banned Trichloroethylene, a Toxic Chemical. It’s Still on the Market.**\
-`At least 55 companies sold products this year containing trichloroethylene, which is known to cause cancer, to consumers.`\
-https://www.nytimes.com/2026/12/19/climate/trichloroethylene-chemical-ban-products.html
 

@@ -1,5 +1,9 @@
+**Lake Superior Shipwreck From 1880 Is Found Intact**\
+`The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.`\
+https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html
+
 **China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama**\
-`“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan leader whom China views as a separatist.`\
+`“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.`\
 https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html
 
 **Relationships, Investing and Stripping**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html
 **Should All Older People Be Screened for Cognitive Decline?**\
 `With many cases of dementia and mild cognitive impairment going undiagnosed, some advocates are arguing for near-universal screening.`\
 https://www.nytimes.com/2026/12/19/well/mind/alzheimers-cognitive-decline-screening.html
-
-**Andrew Garfield Feels It All. Including in This Interview.**\
-`The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.`\
-https://www.nytimes.com/video/podcasts/100000011343724/andrew-garfield-the-interview.html
 
