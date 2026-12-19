@@ -1,5 +1,37 @@
 **A Lame-Duck Trump Faces a Changing World**\
 `American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
+https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html
+
+**The Case for ‘Normie’ Politicians**\
+`Christine Rosen, a senior fellow at the American Enterprise Institute, thinks it’s a problem that we’ve made politics “both our religion, entertainment and sport.” On “The Opinions,” Rosen explains why she favors a “normie former accountant” as a political candidate and thinks many Americans do, too.`\
+https://www.nytimes.com/video/opinion/100000011351408/the-case-for-normie-politicians.html
+
+**The Man Standing Between Trump and His Judges**\
+`The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.`\
+https://www.nytimes.com/2026/12/19/opinion/sheldon-white-house-senate-judiciary.html
+
+**A Conversation About Jesus, Faith and Christmas**\
+`A conversation with my fellow columnist David French about his Christian faith.`\
+https://www.nytimes.com/2026/12/19/opinion/jesus-christmas-faith.html
+
+**Trump Is Scrooged**\
+`The president doesn’t have a ghost of a chance with Democrats coming into power.`\
+https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html
+
+**Bob Woodward’s Secrets**\
+`They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.`\
+https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html
+
+**My Year of Doomscrolling**\
+`I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.`\
+https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html
+
+**The Ripple Effect of a Girl’s Education**\
+`Since its founding in 1993, CAMFED has supported the education of 9.3 million children, particularly girls, providing tuition, materials and mentorship.`\
+https://www.nytimes.com/2026/12/19/opinion/communities-fund-camfed-education-girls.html
+
+**A Lame-Duck Trump Faces a Changing World**\
+`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
 https://www.nytimes.com/video/opinion/100000011351405/a-lame-duck-trump-faces-a-changing-world.html
 
 **Short Story**\

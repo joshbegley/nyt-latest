@@ -1,5 +1,37 @@
 **A Lame-Duck Trump Faces a Changing World**\
 `American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
+https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html
+
+**The Case for ‘Normie’ Politicians**\
+`Christine Rosen, a senior fellow at the American Enterprise Institute, thinks it’s a problem that we’ve made politics “both our religion, entertainment and sport.” On “The Opinions,” Rosen explains why she favors a “normie former accountant” as a political candidate and thinks many Americans do, too.`\
+https://www.nytimes.com/video/opinion/100000011351408/the-case-for-normie-politicians.html
+
+**The Man Standing Between Trump and His Judges**\
+`The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.`\
+https://www.nytimes.com/2026/12/19/opinion/sheldon-white-house-senate-judiciary.html
+
+**A Conversation About Jesus, Faith and Christmas**\
+`A conversation with my fellow columnist David French about his Christian faith.`\
+https://www.nytimes.com/2026/12/19/opinion/jesus-christmas-faith.html
+
+**Trump Is Scrooged**\
+`The president doesn’t have a ghost of a chance with Democrats coming into power.`\
+https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html
+
+**Bob Woodward’s Secrets**\
+`They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.`\
+https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html
+
+**My Year of Doomscrolling**\
+`I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.`\
+https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html
+
+**The Ripple Effect of a Girl’s Education**\
+`Since its founding in 1993, CAMFED has supported the education of 9.3 million children, particularly girls, providing tuition, materials and mentorship.`\
+https://www.nytimes.com/2026/12/19/opinion/communities-fund-camfed-education-girls.html
+
+**A Lame-Duck Trump Faces a Changing World**\
+`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
 https://www.nytimes.com/video/opinion/100000011351405/a-lame-duck-trump-faces-a-changing-world.html
 
 **Short Story**\
@@ -165,36 +197,4 @@ https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html
 **After ‘Dunesday,’ Test Your Knowledge of Box-Office Showdowns**\
 `(No description)`\
 https://www.nytimes.com/quiz/2026/12/19/movies/dunesday-box-office-quiz.html
-
-**An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death**\
-`He left a Chinese village known for its radishes and found work in Brooklyn restaurants. His fatal beating spurred a protest movement by Asian Americans.`\
-https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html
-
-**As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing**\
-`Commissioner Jessica Tisch’s embrace of federal involvement in two subway crime cases might seem to run counter to the wishes of Mayor Zohran Mamdani, but he has reasons to support her.`\
-https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html
-
-**NYT Spelling Bee Answers for December 19, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/19/crosswords/spelling-bee-forum.html
-
-**Inside Jim Henson’s Creature Shop, Where Muppets and Sesame Street Puppets Are Made**\
-`The creative director of Jim Henson’s Creature Shop has been creating and repairing puppets since the 1980s. He still likes to get his hands blue.`\
-https://www.nytimes.com/interactive/2026/12/19/nyregion/jim-henson-creature-shop-muppets-puppets.html
-
-**At Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing**\
-`Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.`\
-https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html
-
-**Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened**\
-`The iconoclastic Manhattan university, which has already closed, overhauled or merged dozens of programs and majors, braces for another round of belt-tightening.`\
-https://www.nytimes.com/2026/12/19/nyregion/the-new-school-program-cuts.html
-
-**Judge Orders Trump Administration to Restore Billions in Grants to Blue States**\
-`The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.`\
-https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html
-
-**Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time**\
-`India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.`\
-https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html
 
