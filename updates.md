@@ -1,3 +1,7 @@
+**Gov. Kathy Hochul to Veto Bill Requiring Conductors on NYC Subway Trains, Again**\
+`The move, opposed by the subway workers’ union, could eventually allow more trains to run with only one crew member on board.`\
+https://www.nytimes.com/2026/12/18/nyregion/hochul-subway-trains-conductors-veto-mta.html
+
 **U.S. Adds Dozens of Companies to Trade Blacklist**\
 `The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.`\
 https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html

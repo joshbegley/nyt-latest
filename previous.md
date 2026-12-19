@@ -1,3 +1,7 @@
+**Gov. Kathy Hochul to Veto Bill Requiring Conductors on NYC Subway Trains, Again**\
+`The move, opposed by the subway workers’ union, could eventually allow more trains to run with only one crew member on board.`\
+https://www.nytimes.com/2026/12/18/nyregion/hochul-subway-trains-conductors-veto-mta.html
+
 **U.S. Adds Dozens of Companies to Trade Blacklist**\
 `The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.`\
 https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite
 **What’s Your Gifting Personality?**\
 `Not all givers are the same.`\
 https://www.nytimes.com/interactive/2026/12/18/style/gift-giving-personality-quiz.html
-
-**What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’**\
-`The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.`\
-https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html
 
 **Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral**\
 `Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.`\
