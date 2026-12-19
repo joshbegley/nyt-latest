@@ -1,3 +1,7 @@
+**Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti**\
+`The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.`\
+https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
+
 **U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
 `The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.`\
 https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html

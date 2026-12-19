@@ -1,3 +1,7 @@
+**Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti**\
+`The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.`\
+https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
+
 **U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
 `The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.`\
 https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/style/snl-sarah-sherman-jewlery-necklace.html
 **A Surprise Deal for a New Arena in Dallas Leaves Unanswered Questions**\
 `The Dallas Mavericks and the city of Dallas reached an unexpected agreement to keep the team in downtown. But economists and some city leaders have raised concerns about the proposal.`\
 https://www.nytimes.com/2026/12/19/us/dallas-mavericks-arena-deal.html
-
-**Married by Mrs. Claus**\
-`Ellen Terpening has officiated more than 60 weddings as Santa’s spouse, a “caring” role that offers “generational family connection,” she says — which may be why she gets more requests than the big guy.`\
-https://www.nytimes.com/2026/12/19/style/mrs-claus-wedding-officiant-christmas-holidays.html
 
