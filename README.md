@@ -62,7 +62,7 @@ https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.h
 `They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.`\
 https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html
 
-**My Year of Doomscrolling**\
+**Doomscroll, Interrupted**\
 `I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.`\
 https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html
 
