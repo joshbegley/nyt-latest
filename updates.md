@@ -1,3 +1,7 @@
+**Hochul Vetos Bill to Ban Surveillance Pricing in New York**\
+`Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
+https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html
+
 **Hochul Vetos Bill to Pan Surveillance Pricing in New York**\
 `Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
 https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html
