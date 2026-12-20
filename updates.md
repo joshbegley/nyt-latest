@@ -1,3 +1,7 @@
+**Dream Jobs**\
+`What’s it like to test products for a living?`\
+https://www.nytimes.com/2026/12/20/briefing/dream-jobs.html
+
 **We Should Treat Divorce Like the Tragedy It Is**\
 `The case for a solemn breakup.`\
 https://www.nytimes.com/2026/12/20/opinion/divorce-parties-marriage.html
