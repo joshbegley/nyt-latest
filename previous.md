@@ -1,3 +1,7 @@
+**Somali Refugees Feel Fresh Fear After Rubio Deportation Threat**\
+`Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.`\
+https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html
+
 **Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination**\
 `The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.`\
 https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/podcasts/100000011351524/when-andrew-garfield-thou
 **Andrew Garfield Talked About His Grief on TV. Then This Happened.**\
 `Five years ago, Andrew Garfield appeared on “The Late Show With Stephen Colbert” and talked about how he felt after his mom’s death. On “The Interview,” he discussed how that moment led to connections with other people.`\
 https://www.nytimes.com/video/podcasts/100000011351523/andrew-garfield-talked-about-his-grief-on-tv-then-this-happened.html
-
-**Putin’s Vast Overstatements About Russia’s Gains in Ukraine War**\
-`For years, Putin has overstated Russian advancements on the battlefield. But his recent claims have reached new extremes.`\
-https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html
 

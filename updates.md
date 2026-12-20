@@ -1,3 +1,7 @@
+**Somali Refugees Feel Fresh Fear After Rubio Deportation Threat**\
+`Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.`\
+https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html
+
 **Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination**\
 `The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.`\
 https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html
