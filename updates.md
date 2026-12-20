@@ -1,3 +1,7 @@
+**Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again**\
+`Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.`\
+https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html
+
 **Senators Ban Sexual Relationships With Their Employees**\
 `The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.`\
 https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html
