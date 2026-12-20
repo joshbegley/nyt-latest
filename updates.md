@@ -1,3 +1,7 @@
+**A Deadly Virus Nears a Megacity**\
+`Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.`\
+https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html
+
 **Hochul Vetoes Plug-In Solar Bill Over Safety Concerns**\
 `Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.`\
 https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html

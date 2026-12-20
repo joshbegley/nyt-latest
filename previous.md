@@ -1,3 +1,7 @@
+**A Deadly Virus Nears a Megacity**\
+`Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.`\
+https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html
+
 **Hochul Vetoes Plug-In Solar Bill Over Safety Concerns**\
 `Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.`\
 https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/style/astrology-human-design-marriage-advice-
 **Cancer Research Has Been Disrupted Under Trump**\
 `At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.`\
 https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html
-
-**The Rise and Fall of Vending Machines in New York**\
-`New vending machines are popping up in New York City’s subway stations more than a century after they first appeared on train platforms. But how did these once-ubiquitous machines fall out of favor? Anna Kodé, a Metro reporter, explores the history of the vending machine and what it reveals more broadly about our relationship with technology and convenience.`\
-https://www.nytimes.com/video/nyregion/100000011239772/the-rise-and-fall-of-vending-machines-in-new-york.html
 
