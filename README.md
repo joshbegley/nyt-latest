@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html
 
 **How Can A.I. Be Moving So Fast and Changing So Little?**\
-`How can A.I. be advancing so fast and changing so little, all at once?`\
+`The jagged consequences of artificial intelligence.`\
 https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
 
 **India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers**\
