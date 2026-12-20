@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 21, 2026**\
+`Alessandro Zamora debuts in the New York Times Crossword.`\
+https://www.nytimes.com/2026/12/20/crosswords/daily-puzzle-2026-12-21.html
+
 **JD Vance Heckled at Turning Point Conference**\
 `A year after Charlie Kirk’s widow endorsed him for president at Turning Point’s AmericaFest, Vice President JD Vance was met with hecklers and mixed reactions at the event. Our political correspondent Emily Davies was in attendance.`\
 https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oi
 **To Look Military Sharp, ‘A Few Good Men’ Called in Reinforcements**\
 `From haircuts to rolled sleeves, the Broadway production has enlisted a barber and military personnel as consultants to help create a sense of verisimilitude.`\
 https://www.nytimes.com/2026/12/20/theater/a-few-good-men-broadway-barber-military-consultant.html
-
-**Can Meta, Amazon and Google Convince People to Give A.I. Products for Christmas?**\
-`Smart glasses. A.I. keychains. Bracelets that listen to everything you say. Check under the tree, and you may find a debate about tech and privacy.`\
-https://www.nytimes.com/2026/12/20/style/christmas-gifts-ai-products-meta-google-amazon.html
 
