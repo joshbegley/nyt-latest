@@ -1,3 +1,11 @@
+**The Jagged Consequences of Artificial Intelligence**\
+`How can A.I. be advancing so fast and changing so little, all at once?`\
+https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
+
+**India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers**\
+`More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.`\
+https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html
+
 **A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?**\
 `A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.`\
 https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.ht
 **In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.**\
 `In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.`\
 https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html
-
-**At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.**\
-`Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.`\
-https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html
-
-**Wirecutter Dream Jobs: Playing Games and Lounging on Beach Chairs**\
-`Reviewing products that most people use for fun sounds like a dream job. But there’s a lot of drudge work, too.`\
-https://www.nytimes.com/2026/12/19/insider/wirecutter-dream-jobs-testing-products.html
 
