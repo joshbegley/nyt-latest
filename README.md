@@ -1,3 +1,7 @@
+**It’s Time for Tamales**\
+`Rick Martínez’s recipe, made with braised pork and red chile sauce, is a classic example of the form.`\
+https://www.nytimes.com/2026/12/20/dining/its-time-for-tamales.html
+
 **Will the Supreme Court Give Trump License to Slander Anyone He Wants?**\
 `This is no way to run a democracy.`\
 https://www.nytimes.com/2026/12/20/opinion/supreme-court-trump-carroll.html
@@ -14,7 +18,7 @@ https://www.nytimes.com/2026/12/20/t-magazine/favorite-houses.html
 `Readers respond to “It Costs $55,000 for a Family’s Health Care. No Wonder People Are Livid,” an Opinion guest essay by Dr. Aaron E. Carroll.`\
 https://www.nytimes.com/2026/12/20/opinion/health-care-costs.html
 
-**On ‘S.N.L.’, Pete Davidson Says He’d ‘Love to Know What It Is I Do’**\
+**SNL Recap: Timothée Chalamet Shares Candid Remarks About A.I. and Pete Davidson Cameos as Lutnick**\
 `Davidson was the latest “Saturday Night Live” alum to appear in a sketch about the Nvidia scandal. And the host, Timothée Chalamet, had some candid remarks about A.I.`\
 https://www.nytimes.com/2026/12/20/arts/television/snl-pete-davidson-timothee-chalamet-nvidia-ai.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-dee
 **A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers**\
 `Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.`\
 https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html
-
-**A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?**\
-`A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.`\
-https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
 
