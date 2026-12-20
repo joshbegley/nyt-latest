@@ -1,3 +1,7 @@
+**Thousands Demonstrate Against Eisenkot’s Government in Israel**\
+`At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.`\
+https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html
+
 **‘I Really Wasn’t in a Position to Buy an Italian Leather Handbag’**\
 `Not splurging in SoHo, a silent kindness that lingered and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/20/nyregion/metropolitan-diary.html
