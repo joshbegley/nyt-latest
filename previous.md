@@ -1,3 +1,7 @@
+**Congress Gives Final Approval to Landmark College Sports Bill**\
+`The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.`\
+https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html
+
 **The Jagged Consequences of Artificial Intelligence**\
 `How can A.I. be advancing so fast and changing so little, all at once?`\
 https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/pageoneplus/corrections-dec-19-2026.html
 **The Supreme Court’s Memo to the Department of Justice, Annotated**\
 `Our reporters annotated a Supreme Court memo to the Justice Department about an investigation into who leaked a draft of the court’s 2022 opinion on abortion.`\
 https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html
-
-**In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.**\
-`In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.`\
-https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html
 
