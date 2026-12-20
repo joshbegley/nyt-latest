@@ -1,3 +1,11 @@
+**The Jagged Consequences of Artificial Intelligence**\
+`How can A.I. be advancing so fast and changing so little, all at once?`\
+https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
+
+**India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers**\
+`More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.`\
+https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html
+
 **A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?**\
 `A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.`\
 https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
