@@ -1,3 +1,7 @@
+**Hochul Vetoes Plug-In Solar Bill Over Safety Concerns**\
+`Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.`\
+https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html
+
 **Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright**\
 `A team of historians and researchers discovered a cargo ship that sank in Lake Superior nearly 150 years ago.`\
 https://www.nytimes.com/video/us/100000011356456/lake-superior-shipwreck-found.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html
 **The Rise and Fall of Vending Machines in New York**\
 `New vending machines are popping up in New York City’s subway stations more than a century after they first appeared on train platforms. But how did these once-ubiquitous machines fall out of favor? Anna Kodé, a Metro reporter, explores the history of the vending machine and what it reveals more broadly about our relationship with technology and convenience.`\
 https://www.nytimes.com/video/nyregion/100000011239772/the-rise-and-fall-of-vending-machines-in-new-york.html
-
-**How Pride and Politics Contributed to Nepal’s Flood Catastrophe**\
-`A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.`\
-https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html
 

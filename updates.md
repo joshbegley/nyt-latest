@@ -1,3 +1,7 @@
+**Hochul Vetoes Plug-In Solar Bill Over Safety Concerns**\
+`Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.`\
+https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html
+
 **Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright**\
 `A team of historians and researchers discovered a cargo ship that sank in Lake Superior nearly 150 years ago.`\
 https://www.nytimes.com/video/us/100000011356456/lake-superior-shipwreck-found.html
