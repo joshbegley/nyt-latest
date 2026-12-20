@@ -1,3 +1,15 @@
+**A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?**\
+`A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.`\
+https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
+
+**Quote of the Day: Time Runs Short as Ebola Menaces a City of 17 Million**\
+`Quotation of the day for Sunday, December 20, 2026.`\
+https://www.nytimes.com/2026/12/20/pageoneplus/quote-of-the-day-time-runs-short-as-ebola-menaces-a-city-of-17-million.html
+
+**From the Front Page: The U.S. Invades Panama on Dec. 20, 1989**\
+`The offensive, code-named Operation Just Cause, ousted Gen. Manuel Noriega, who ruled Panama as head of its armed forces.`\
+https://www.nytimes.com/2026/12/20/learning/from-the-front-page-the-us-invades-panama-on-dec-20-1989.html
+
 **Hochul Vetos Bill to Ban Surveillance Pricing in New York**\
 `Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
 https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html

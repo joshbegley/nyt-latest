@@ -1,3 +1,15 @@
+**A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?**\
+`A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.`\
+https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
+
+**Quote of the Day: Time Runs Short as Ebola Menaces a City of 17 Million**\
+`Quotation of the day for Sunday, December 20, 2026.`\
+https://www.nytimes.com/2026/12/20/pageoneplus/quote-of-the-day-time-runs-short-as-ebola-menaces-a-city-of-17-million.html
+
+**From the Front Page: The U.S. Invades Panama on Dec. 20, 1989**\
+`The offensive, code-named Operation Just Cause, ousted Gen. Manuel Noriega, who ruled Panama as head of its armed forces.`\
+https://www.nytimes.com/2026/12/20/learning/from-the-front-page-the-us-invades-panama-on-dec-20-1989.html
+
 **Somali Refugees Feel Fresh Fear After Rubio Deportation Threat**\
 `Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.`\
 https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.
 **Wirecutter Dream Jobs: Playing Games and Lounging on Beach Chairs**\
 `Reviewing products that most people use for fun sounds like a dream job. But there’s a lot of drudge work, too.`\
 https://www.nytimes.com/2026/12/19/insider/wirecutter-dream-jobs-testing-products.html
-
-**Raccoons Got Rebranded as Cute Pets. Then One Killed a Baby.**\
-`Interactions between raccoons and people are slowly changing the animals’ genetics. But, experts warn, they remain wild animals.`\
-https://www.nytimes.com/2026/12/19/science/raccoons-pet-baby-killed-genetics.html
-
-**When Andrew Garfield Thought His Face Was a Toilet Seat**\
-`On “The Interview,” the actor Andrew Garfield talked about his experience using hallucinogens.`\
-https://www.nytimes.com/video/podcasts/100000011351524/when-andrew-garfield-thought-his-face-was-a-toilet-seat.html
-
-**Andrew Garfield Talked About His Grief on TV. Then This Happened.**\
-`Five years ago, Andrew Garfield appeared on “The Late Show With Stephen Colbert” and talked about how he felt after his mom’s death. On “The Interview,” he discussed how that moment led to connections with other people.`\
-https://www.nytimes.com/video/podcasts/100000011351523/andrew-garfield-talked-about-his-grief-on-tv-then-this-happened.html
 
