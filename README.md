@@ -47,7 +47,7 @@ https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-sto
 https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html
 
 **Thousands Demonstrate Against Eisenkot’s Government in Israel**\
-`At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.`\
+`At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.`\
 https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html
 
 **Thousands of Netanyahu Supporters Protested Israel’s New Government in Tel Aviv**\
