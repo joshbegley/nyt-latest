@@ -1,3 +1,7 @@
+**South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’**\
+`In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”`\
+https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html
+
 **I Gatekeep All My Favorite Things. Here’s Why You Should, Too.**\
 `When taste is a byproduct of influence, rather than experience, it ultimately says little about us.`\
 https://www.nytimes.com/2026/12/20/opinion/gatekeep-favorite-things-influence-experience.html
