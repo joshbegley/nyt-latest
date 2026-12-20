@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/20/opinion/gilded-age-phylicia-rashad-black.html
 `‘The Good List’ chronicles the small ways we can bring joy to our everyday lives.`\
 https://www.nytimes.com/2026/12/20/podcasts/the-daily/this-list-will-make-your-life-better-in-2027.html
 
-**Enough With the Divorce Parties**\
+**We Should Treat Divorce Like the Tragedy It Is**\
 `The case for a solemn breakup.`\
 https://www.nytimes.com/2026/12/20/opinion/divorce-parties-marriage.html
 
