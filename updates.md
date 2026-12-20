@@ -1,3 +1,7 @@
+**John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming**\
+`At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.`\
+https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html
+
 **A Deadly Virus Nears a Megacity**\
 `Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.`\
 https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html
