@@ -1,3 +1,7 @@
+**As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants**\
+`The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.`\
+https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html
+
 **Dream Jobs**\
 `What’s it like to test products for a living?`\
 https://www.nytimes.com/2026/12/20/briefing/dream-jobs.html

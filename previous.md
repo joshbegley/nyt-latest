@@ -50,7 +50,7 @@ https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.htm
 `The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.`\
 https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html
 
-**As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees**\
+**As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants**\
 `The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.`\
 https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html
 
@@ -66,13 +66,13 @@ https://www.nytimes.com/2026/12/20/arts/design/paintings-almost-sold-for-214-are
 `Plus: Surprise days off and a co-worker who throws herself a party.`\
 https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html
 
-**After Food Stamp Cuts, Everyone Is Asking This Grocer for Help**\
-`As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.`\
-https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html
-
 **Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes**\
 `A study at an outdoor music festival found the insects were more attracted to people who had recently drank beer, smoked weed and “shared their bed.”`\
 https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html
+
+**After Food Stamp Cuts, Everyone Is Asking This Grocer for Help**\
+`As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.`\
+https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html
 
 **Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.**\
 `Chloé and Maud Arnold, who star in a new romantic holiday comedy, are increasingly becoming associated with the Christmas season.`\

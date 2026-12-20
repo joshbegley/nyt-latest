@@ -1,3 +1,7 @@
+**Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again**\
+`Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.`\
+https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html
+
 **Dream Jobs**\
 `What’s it like to test products for a living?`\
 https://www.nytimes.com/2026/12/20/briefing/dream-jobs.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-sto
 **Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84**\
 `She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”`\
 https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html
-
-**Thousands Demonstrate Against Eisenkot’s Government in Israel**\
-`At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.`\
-https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html
 
