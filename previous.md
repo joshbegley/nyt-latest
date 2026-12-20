@@ -154,13 +154,13 @@ https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-t
 `The holidays have become proposal crunchtime, and New York City locales are among the most popular and competitive backdrops for couples.`\
 https://www.nytimes.com/2026/12/20/style/holiday-proposals-new-york.html
 
-**In These Comedian Documentaries, There’s a Price to Pay and It’s in Cash**\
-`Films involving Nathan Fielder, Dane Cook and Maria Bamford make fees for participation an explicit subject, adding layers of complication.`\
-https://www.nytimes.com/2026/12/20/movies/you-can-see-everything-dane-cook-funny-money-maria-bamford.html
-
 **Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.**\
 `A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.`\
 https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html
+
+**In These Comedian Documentaries, There’s a Price to Pay and It’s in Cash**\
+`Films involving Nathan Fielder, Dane Cook and Maria Bamford make fees for participation an explicit subject, adding layers of complication.`\
+https://www.nytimes.com/2026/12/20/movies/you-can-see-everything-dane-cook-funny-money-maria-bamford.html
 
 **How Black Voter Turnout in the Midterm Elections Drove Wins in the South**\
 `Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.`\
