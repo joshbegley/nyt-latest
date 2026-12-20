@@ -1,3 +1,11 @@
+**I Gatekeep All My Favorite Things. Here’s Why You Should, Too.**\
+`When taste is a byproduct of influence, rather than experience, it ultimately says little about us.`\
+https://www.nytimes.com/2026/12/20/opinion/gatekeep-favorite-things-influence-experience.html
+
+**Cancer Research Has Been Disrupted Under Trump**\
+`At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.`\
+https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html
+
 **Hezbollah Supporters Protest Lebanese Government in Beirut**\
 `The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.`\
 https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html
