@@ -1,3 +1,7 @@
+**Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination**\
+`The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.`\
+https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html
+
 **Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84**\
 `She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”`\
 https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html

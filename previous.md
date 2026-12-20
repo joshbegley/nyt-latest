@@ -1,3 +1,7 @@
+**Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination**\
+`The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.`\
+https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html
+
 **Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84**\
 `She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”`\
 https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/podcasts/100000011351523/andrew-garfield-talked-ab
 **Putin’s Vast Overstatements About Russia’s Gains in Ukraine War**\
 `For years, Putin has overstated Russian advancements on the battlefield. But his recent claims have reached new extremes.`\
 https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html
-
-**Andrew Garfield: What Techno-Utopians Miss About the Meaning of Life**\
-`Andrew Garfield stars as Sam Altman, the chief executive of OpenAI, in the new movie “Artificial.” He talked about what human beings need to find meaning in their lives on “The Interview.”`\
-https://www.nytimes.com/video/podcasts/100000011351521/andrew-garfield-interview-sam-altman.html
 
