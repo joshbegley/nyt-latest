@@ -1,3 +1,39 @@
+**The Alex Pretti Case Is the Most Important Murder Case in America**\
+`Can there be justice for Alex Pretti?`\
+https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html
+
+**The Gilded Age is Actually A Black Show**\
+`Phylicia Rashad’s presence in this 1880s world foreshadows the arrival of Clair Huxtable a century later.`\
+https://www.nytimes.com/2026/12/20/opinion/gilded-age-phylicia-rashad-black.html
+
+**‘The Good List’ Will Make Your Life Better in 2027**\
+`‘The Good List’ chronicles the small ways we can bring joy to our everyday lives.`\
+https://www.nytimes.com/2026/12/20/podcasts/the-daily/this-list-will-make-your-life-better-in-2027.html
+
+**Enough With the Divorce Parties**\
+`The case for a solemn breakup.`\
+https://www.nytimes.com/2026/12/20/opinion/divorce-parties-marriage.html
+
+**The Urge to Build Is Not Just a Trump Thing**\
+`Industrial policy has become one of few areas of true bipartisan cooperation.`\
+https://www.nytimes.com/2026/12/20/opinion/trump-republicans-democrats-industrial-policy.html
+
+**NYT Connections Answers for December 21, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
+https://www.nytimes.com/2026/12/20/crosswords/connections-companion-1289.html
+
+**Today’s Wordle Hints for December 21, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
+https://www.nytimes.com/2026/12/20/crosswords/wordle-review-2011.html
+
+**I Have Great Taste. Don’t Let Me Influence Yours.**\
+`When taste is a byproduct of influence, rather than experience, it ultimately says little about us.`\
+https://www.nytimes.com/2026/12/20/opinion/gatekeep-favorite-things-influence-experience.html
+
+**NYT Strands Hints for December 21, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
+https://www.nytimes.com/2026/12/20/crosswords/strands-sidekick-1023.html
+
 **Senate Approves Surveillance Extension, but Defense Bill Stalls**\
 `The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.`\
 https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html
