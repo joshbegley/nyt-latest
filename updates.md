@@ -1,3 +1,7 @@
+**Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes**\
+`A study at an outdoor music festival found the insects were more attracted to people who had recently drunk beer, smoked weed and “shared their bed.”`\
+https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html
+
 **Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.**\
 `Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.`\
 https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html
