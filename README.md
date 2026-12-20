@@ -107,7 +107,7 @@ https://www.nytimes.com/2026/12/20/arts/design/paintings-almost-sold-for-214-are
 https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html
 
 **Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes**\
-`A study at an outdoor music festival found the insects were more attracted to people who had recently drank beer, smoked weed and “shared their bed.”`\
+`A study at an outdoor music festival found the insects were more attracted to people who had recently drunk beer, smoked weed and “shared their bed.”`\
 https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html
 
 **After Food Stamp Cuts, Everyone Is Asking This Grocer for Help**\
