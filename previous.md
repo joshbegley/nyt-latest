@@ -1,3 +1,7 @@
+**Hezbollah Supporters Protest Lebanon’s Government**\
+`Thousands of supporters of the Iran-backed Hezbollah militia turned out for their largest demonstration in weeks as a confrontation over a government push to disarm the group deepens.`\
+https://www.nytimes.com/video/world/middleeast/100000011356983/pro-hezbollah-protests-lebanon.html
+
 **Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.**\
 `Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.`\
 https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/nyregion/metropolitan-diary.html
 **NYC Subway Vending Machines Are Back**\
 `Early versions of the “automatic salesmen” appeared in New York subways more than a century ago. The age of convenience — and tech anxiety — wasn’t far behind.`\
 https://www.nytimes.com/2026/12/20/nyregion/subway-vending-machines.html
-
-**NYT Spelling Bee Answers for December 20, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/20/crosswords/spelling-bee-forum.html
 

@@ -1,3 +1,7 @@
+**Hezbollah Supporters Protest Lebanon’s Government**\
+`Thousands of supporters of the Iran-backed Hezbollah militia turned out for their largest demonstration in weeks as a confrontation over a government push to disarm the group deepens.`\
+https://www.nytimes.com/video/world/middleeast/100000011356983/pro-hezbollah-protests-lebanon.html
+
 **Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes**\
 `A study at an outdoor music festival found the insects were more attracted to people who had recently drunk beer, smoked weed and “shared their bed.”`\
 https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html
