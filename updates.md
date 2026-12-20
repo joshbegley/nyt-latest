@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 21, 2026**\
+`Alessandro Zamora debuts in the New York Times Crossword.`\
+https://www.nytimes.com/2026/12/20/crosswords/daily-puzzle-2026-12-21.html
+
 **JD Vance Heckled at Turning Point Conference**\
 `A year after Charlie Kirk’s widow endorsed him for president at Turning Point’s AmericaFest, Vice President JD Vance was met with hecklers and mixed reactions at the event. Our political correspondent Emily Davies was in attendance.`\
 https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html
