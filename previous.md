@@ -1,3 +1,15 @@
+**‘I Really Wasn’t in a Position to Buy an Italian Leather Handbag’**\
+`Not splurging in SoHo, a silent kindness that lingered and more reader tales of New York City in this week’s Metropolitan Diary.`\
+https://www.nytimes.com/2026/12/20/nyregion/metropolitan-diary.html
+
+**NYC Subway Vending Machines Are Back**\
+`Early versions of the “automatic salesmen” appeared in New York subways more than a century ago. The age of convenience — and tech anxiety — wasn’t far behind.`\
+https://www.nytimes.com/2026/12/20/nyregion/subway-vending-machines.html
+
+**NYT Spelling Bee Answers for December 20, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/20/crosswords/spelling-bee-forum.html
+
 **Congress Gives Final Approval to Landmark College Sports Bill**\
 `The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.`\
 https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/19/crosswords/wordle-review-2010.html
 **Andrew Garfield Feels It All. Including in This Interview.**\
 `The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.`\
 https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html
-
-**‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings**\
-`Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”`\
-https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html
-
-**Corrections: Dec. 19, 2026**\
-`Corrections that appeared in print on Saturday, Dec. 19, 2026.`\
-https://www.nytimes.com/2026/12/19/pageoneplus/corrections-dec-19-2026.html
-
-**The Supreme Court’s Memo to the Department of Justice, Annotated**\
-`Our reporters annotated a Supreme Court memo to the Justice Department about an investigation into who leaked a draft of the court’s 2022 opinion on abortion.`\
-https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html
 

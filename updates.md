@@ -1,3 +1,15 @@
+**‘I Really Wasn’t in a Position to Buy an Italian Leather Handbag’**\
+`Not splurging in SoHo, a silent kindness that lingered and more reader tales of New York City in this week’s Metropolitan Diary.`\
+https://www.nytimes.com/2026/12/20/nyregion/metropolitan-diary.html
+
+**NYC Subway Vending Machines Are Back**\
+`Early versions of the “automatic salesmen” appeared in New York subways more than a century ago. The age of convenience — and tech anxiety — wasn’t far behind.`\
+https://www.nytimes.com/2026/12/20/nyregion/subway-vending-machines.html
+
+**NYT Spelling Bee Answers for December 20, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/20/crosswords/spelling-bee-forum.html
+
 **How Can A.I. Be Moving So Fast and Changing So Little?**\
 `The jagged consequences of artificial intelligence.`\
 https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
