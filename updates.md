@@ -1,3 +1,7 @@
+**Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes**\
+`There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.`\
+https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html
+
 **NYT Crossword Answers for Dec. 21, 2026**\
 `Alessandro Zamora debuts in the New York Times Crossword.`\
 https://www.nytimes.com/2026/12/20/crosswords/daily-puzzle-2026-12-21.html

@@ -1,3 +1,7 @@
+**Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law**\
+`Matthew Zandi, nominated to an Equal Employment Opportunity Commission, had declined to say in written remarks whether it was illegal to fire workers for becoming pregnant.`\
+https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html
+
 **Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes**\
 `There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.`\
 https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html
 **Forced to Take Early Retirement, and Taking a Hit to Their Savings**\
 `Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.`\
 https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html
-
-**Venezuela Gave Trump the Control Over Oil He Has Long Coveted**\
-`President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.`\
-https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html
 
