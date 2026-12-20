@@ -1,3 +1,7 @@
+**JD Vance Heckled at Turning Point Conference**\
+`A year after Charlie Kirk’s widow endorsed him for president at Turning Point’s AmericaFest, Vice President JD Vance was met with hecklers and mixed reactions at the event. Our political correspondent Emily Davies was in attendance.`\
+https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html
+
 **John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming**\
 `At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.`\
 https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/theater/a-few-good-men-broadway-barber-milita
 **Can Meta, Amazon and Google Convince People to Give A.I. Products for Christmas?**\
 `Smart glasses. A.I. keychains. Bracelets that listen to everything you say. Check under the tree, and you may find a debate about tech and privacy.`\
 https://www.nytimes.com/2026/12/20/style/christmas-gifts-ai-products-meta-google-amazon.html
-
-**Some Couples Look to Astrology and Spiritual Practices for Marriage Advice**\
-`From astrology birth charts to human design, some couples are looking beyond traditional counseling to spiritual practitioners for a deeper understanding of themselves and each other.`\
-https://www.nytimes.com/2026/12/20/style/astrology-human-design-marriage-advice-counseling.html
 
