@@ -1,3 +1,7 @@
+**Hochul Vetos Bill to Pan Surveillance Pricing in New York**\
+`Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
+https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html
+
 **Somali Refugees Feel Fresh Fear After Rubio Deportation Threat**\
 `Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.`\
 https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html
