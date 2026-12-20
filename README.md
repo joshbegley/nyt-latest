@@ -1,3 +1,7 @@
+**Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes**\
+`There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.`\
+https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html
+
 **NYT Crossword Answers for Dec. 21, 2026**\
 `Alessandro Zamora debuts in the New York Times Crossword.`\
 https://www.nytimes.com/2026/12/20/crosswords/daily-puzzle-2026-12-21.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html
 **Venezuela Gave Trump the Control Over Oil He Has Long Coveted**\
 `President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.`\
 https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html
-
-**To Look Military Sharp, ‘A Few Good Men’ Called in Reinforcements**\
-`From haircuts to rolled sleeves, the Broadway production has enlisted a barber and military personnel as consultants to help create a sense of verisimilitude.`\
-https://www.nytimes.com/2026/12/20/theater/a-few-good-men-broadway-barber-military-consultant.html
 
