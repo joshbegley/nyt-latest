@@ -1,3 +1,35 @@
+**Senate Approves Surveillance Extension, but Defense Bill Stalls**\
+`The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.`\
+https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html
+
+**Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating College, Police Say**\
+`The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.`\
+https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html
+
+**As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees**\
+`The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.`\
+https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html
+
+**Corrections: Dec. 20, 2026**\
+`Corrections that appeared in print on Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/20/pageoneplus/corrections-dec-20-2026.html
+
+**Paintings Almost Sold for $214 Are Said to Be Nazi-Looted Masterpieces**\
+`The 14th-century works are together expected to fetch $1 million at auction, with some of the proceeds going to the estate of the Jewish businessman from whom they were stolen.`\
+https://www.nytimes.com/2026/12/20/arts/design/paintings-almost-sold-for-214-are-said-to-be-nazi-looted-masterpieces.html
+
+**Do My Colleagues Want to Ruin My Health?**\
+`Plus: Surprise days off and a co-worker who throws herself a party.`\
+https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html
+
+**After Food Stamp Cuts, Everyone Is Asking This Grocer for Help**\
+`As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.`\
+https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html
+
+**Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes**\
+`A study at an outdoor music festival found the insects were more attracted to people who had recently drank beer, smoked weed and “shared their bed.”`\
+https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html
+
 **Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.**\
 `Chloé and Maud Arnold, who star in a new romantic holiday comedy, are increasingly becoming associated with the Christmas season.`\
 https://www.nytimes.com/2026/12/20/arts/dance/two-sisters-built-a-tap-dance-empire-debbie-allen-showed-them-the-way.html
@@ -165,36 +197,4 @@ https://www.nytimes.com/video/opinion/100000011332815/no-angel.html
 **‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews**\
 `The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.`\
 https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html
-
-**Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti**\
-`The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.`\
-https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
-
-**U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
-`The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.`\
-https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
-
-**Stephen and Katie Miller Host the Trump Elite Behind the Gates**\
-`“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.`\
-https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html
-
-**Joe Westmoreland Has Died. His Novel Has Been Called the Gay ‘On the Road.’**\
-`“Tramps Like Us,” his only book, is a blend of fact and fiction that follows a young man as he explores post-Stonewall, pre-AIDS America. Mr. Westmoreland was 70.`\
-https://www.nytimes.com/2026/12/19/books/joe-westmoreland-dead.html
-
-**Hochul Vetos Bill to Ban Surveillance Pricing in New York**\
-`Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
-https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html
-
-**Does the Trump Administration Know It Lost the Midterms?**\
-`You’d be hard-pressed to find much analysis of the true significance of blue Texas.`\
-https://www.nytimes.com/2026/12/19/opinion/blue-texas-midterms.html
-
-**My Best Wine Substitutes for Your Holiday Dishes**\
-`What if you don’t drink, or you’re cooking for someone who doesn’t? I’ve been getting a lot of emails asking these questions. And I have answers.`\
-https://www.nytimes.com/2026/12/19/dining/my-best-wine-substitutes-for-your-holiday-dishes.html
-
-**Let It Snow on Your Holiday Table**\
-`Stout gingerbread, yule log cookies and traditional stollen to transport you to a winter wonderland.`\
-https://www.nytimes.com/2026/12/19/dining/let-it-snow-on-your-holiday-table.html
 
