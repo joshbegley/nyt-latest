@@ -1,3 +1,7 @@
+**Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright**\
+`A team of historians and researchers discovered a cargo ship that sank in Lake Superior nearly 150 years ago.`\
+https://www.nytimes.com/video/us/100000011356456/lake-superior-shipwreck-found.html
+
 **South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’**\
 `In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”`\
 https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html

@@ -1,3 +1,7 @@
+**Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright**\
+`A team of historians and researchers discovered a cargo ship that sank in Lake Superior nearly 150 years ago.`\
+https://www.nytimes.com/video/us/100000011356456/lake-superior-shipwreck-found.html
+
 **South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’**\
 `In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”`\
 https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/nyregion/100000011239772/the-rise-and-fall-of-vend
 **How Pride and Politics Contributed to Nepal’s Flood Catastrophe**\
 `A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.`\
 https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html
-
-**‘I Really Wasn’t in a Position to Buy an Italian Leather Handbag’**\
-`Not splurging in SoHo, a silent kindness that lingered and more reader tales of New York City in this week’s Metropolitan Diary.`\
-https://www.nytimes.com/2026/12/20/nyregion/metropolitan-diary.html
 
