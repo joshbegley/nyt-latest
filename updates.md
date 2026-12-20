@@ -1,3 +1,7 @@
+**Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again**\
+`Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.`\
+https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html
+
 **As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants**\
 `The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.`\
 https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html
