@@ -66,7 +66,7 @@ https://www.nytimes.com/2026/12/20/opinion/gatekeep-favorite-things-influence-ex
 `Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
 https://www.nytimes.com/2026/12/20/crosswords/strands-sidekick-1023.html
 
-**Senate Approves Surveillance Extension, but Defense Bill Stalls**\
+**Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak**\
 `The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.`\
 https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html
 
