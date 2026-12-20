@@ -1,3 +1,11 @@
+**Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84**\
+`She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”`\
+https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html
+
+**Thousands Demonstrate Against Eisenkot’s Government in Israel**\
+`At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.`\
+https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html
+
 **Thousands of Netanyahu Supporters Protested Israel’s New Government in Tel Aviv**\
 `Thousands of right-wing Israelis took to the streets of Tel Aviv to demonstrate against Israel’s new government on Saturday.`\
 https://www.nytimes.com/video/world/middleeast/100000011356470/israel-netanyahu-protest-eisenkot.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine
 **Andrew Garfield: What Techno-Utopians Miss About the Meaning of Life**\
 `Andrew Garfield stars as Sam Altman, the chief executive of OpenAI, in the new movie “Artificial.” He talked about what human beings need to find meaning in their lives on “The Interview.”`\
 https://www.nytimes.com/video/podcasts/100000011351521/andrew-garfield-interview-sam-altman.html
-
-**Holiday Catalogs Don’t Have Prices. Why?**\
-`Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.`\
-https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html
-
-**How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company**\
-`The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.`\
-https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html
 

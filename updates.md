@@ -1,0 +1,200 @@
+**Thousands of Netanyahu Supporters Protested Israel’s New Government in Tel Aviv**\
+`Thousands of right-wing Israelis took to the streets of Tel Aviv to demonstrate against Israel’s new government on Saturday.`\
+https://www.nytimes.com/video/world/middleeast/100000011356470/israel-netanyahu-protest-eisenkot.html
+
+**Holiday Bonus**\
+`Daniel Grinberg’s latest Sunday puzzle is more than generous.`\
+https://www.nytimes.com/2026/12/19/crosswords/daily-puzzle-2026-12-20.html
+
+**Multiple Storms Expected Across the Washington, Oregon and California Over Christmas Week**\
+`Back-to-back storms will bring a mix of messy winter weather to the Pacific Northwest and Northern California.`\
+https://www.nytimes.com/2026/12/19/weather/king-tides-christmas-storm-oregon-washington-california.html
+
+**What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial**\
+`He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.`\
+https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html
+
+**U.S. Assesses Russian Spies Caused Deadly Serbian Factory Explosions**\
+`The U.S. intelligence community assessed that Russia’s military spy service caused the deadly Serbian factory explosions last week. News of the assessment comes from American officials and an allied intelligence official with knowledge of the investigation.`\
+https://www.nytimes.com/video/world/europe/100000011356393/serbian-factory-explosion-russian-spies.html
+
+**JD Vance Is Jeered During Speech at Conservative Conference**\
+`Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.`\
+https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html
+
+**Lake Superior Shipwreck From 1880 Is Found Intact**\
+`The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.`\
+https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html
+
+**China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama**\
+`“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.`\
+https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html
+
+**Relationships, Investing and Stripping**\
+`For Julie financial stability comes with a complex set of pressures.`\
+https://www.nytimes.com/2026/12/19/opinion/gen-z-economy-stripper.html
+
+**No Angel**\
+`For Julie, 24, financial stability comes with a complex set of pressures.`\
+https://www.nytimes.com/video/opinion/100000011332815/no-angel.html
+
+**‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews**\
+`The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.`\
+https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html
+
+**Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti**\
+`The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.`\
+https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html
+
+**U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions**\
+`The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.`\
+https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html
+
+**Stephen and Katie Miller Host the Trump Elite Behind the Gates**\
+`“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.`\
+https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html
+
+**Joe Westmoreland Has Died. His Novel Has Been Called the Gay ‘On the Road.’**\
+`“Tramps Like Us,” his only book, is a blend of fact and fiction that follows a young man as he explores post-Stonewall, pre-AIDS America. Mr. Westmoreland was 70.`\
+https://www.nytimes.com/2026/12/19/books/joe-westmoreland-dead.html
+
+**Hochul Intends to Veto Ban on Surveillance Pricing in New York**\
+`Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.`\
+https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html
+
+**Does the Trump Administration Know It Lost the Midterms?**\
+`You’d be hard-pressed to find much analysis of the true significance of blue Texas.`\
+https://www.nytimes.com/2026/12/19/opinion/blue-texas-midterms.html
+
+**My Best Wine Substitutes for Your Holiday Dishes**\
+`What if you don’t drink, or you’re cooking for someone who doesn’t? I’ve been getting a lot of emails asking these questions. And I have answers.`\
+https://www.nytimes.com/2026/12/19/dining/my-best-wine-substitutes-for-your-holiday-dishes.html
+
+**Let It Snow on Your Holiday Table**\
+`Stout gingerbread, yule log cookies and traditional stollen to transport you to a winter wonderland.`\
+https://www.nytimes.com/2026/12/19/dining/let-it-snow-on-your-holiday-table.html
+
+**How Randy Villegas Won in California by Defying the Democrats’ Playbook**\
+`Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.`\
+https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html
+
+**A Record El Niño Is Here, and It’s Disrupting Global Markets**\
+`The effects of the climate pattern will continue rippling through the economy well into the new year.`\
+https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html
+
+**Trump’s Way of Doing Things Is Over**\
+`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
+https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html
+
+**The Case for ‘Normie’ Politicians**\
+`Christine Rosen, a senior fellow at the American Enterprise Institute, thinks it’s a problem that we’ve made politics “both our religion, entertainment and sport.” On “The Opinions,” Rosen explains why she favors a “normie former accountant” as a political candidate and thinks many Americans do, too.`\
+https://www.nytimes.com/video/opinion/100000011351408/the-case-for-normie-politicians.html
+
+**The Man Standing Between Trump and His Judges**\
+`The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.`\
+https://www.nytimes.com/2026/12/19/opinion/sheldon-whitehouse-senate-judiciary.html
+
+**Nicholas Kristof and David French on Jesus, Faith and Christmas**\
+`A conversation with my fellow columnist David French about his Christian faith.`\
+https://www.nytimes.com/2026/12/19/opinion/jesus-christmas-faith.html
+
+**Trump Is Scrooged**\
+`The president doesn’t have a ghost of a chance with Democrats coming into power.`\
+https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html
+
+**Bob Woodward’s Secrets**\
+`They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.`\
+https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html
+
+**Doomscroll, Interrupted**\
+`I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.`\
+https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html
+
+**The Ripple Effect of a Girl’s Education**\
+`Since its founding in 1993, CAMFED has supported the education of 9.3 million children, particularly girls, providing tuition, materials and mentorship.`\
+https://www.nytimes.com/2026/12/19/opinion/communities-fund-camfed-education-girls.html
+
+**A Lame-Duck Trump Faces a Changing World**\
+`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
+https://www.nytimes.com/video/opinion/100000011351405/a-lame-duck-trump-faces-a-changing-world.html
+
+**Short Story**\
+`The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.`\
+https://www.nytimes.com/2026/12/19/briefing/short-story.html
+
+**I Don’t Eat Meat. Can I Ask My Family Not to Cook It in My Home?**\
+`I’m uncomfortable having meat feasts prepared in my kitchen.`\
+https://www.nytimes.com/2026/12/19/magazine/vegetarian-meat-family-ethics.html
+
+**The Canadian Books We Loved in 2026**\
+`From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.`\
+https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html
+
+**NYT Connections Answers for December 20, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/19/crosswords/connections-companion-1288.html
+
+**NYT Strands Hints for December 20, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/19/crosswords/strands-sidekick-1022.html
+
+**Today’s Wordle Hints for December 20, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
+https://www.nytimes.com/2026/12/19/crosswords/wordle-review-2010.html
+
+**Andrew Garfield Feels It All. Including in This Interview.**\
+`The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.`\
+https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html
+
+**‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings**\
+`Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”`\
+https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html
+
+**Corrections: Dec. 19, 2026**\
+`Corrections that appeared in print on Saturday, Dec. 19, 2026.`\
+https://www.nytimes.com/2026/12/19/pageoneplus/corrections-dec-19-2026.html
+
+**The Supreme Court’s Memo to the Department of Justice, Annotated**\
+`Our reporters annotated a Supreme Court memo to the Justice Department about an investigation into who leaked a draft of the court’s 2022 opinion on abortion.`\
+https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html
+
+**In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.**\
+`In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.`\
+https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html
+
+**At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.**\
+`Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.`\
+https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html
+
+**Wirecutter Dream Jobs: Playing Games and Lounging on Beach Chairs**\
+`Reviewing products that most people use for fun sounds like a dream job. But there’s a lot of drudge work, too.`\
+https://www.nytimes.com/2026/12/19/insider/wirecutter-dream-jobs-testing-products.html
+
+**Raccoons Got Rebranded as Cute Pets. Then One Killed a Baby.**\
+`Interactions between raccoons and people are slowly changing the animals’ genetics. But, experts warn, they remain wild animals.`\
+https://www.nytimes.com/2026/12/19/science/raccoons-pet-baby-killed-genetics.html
+
+**When Andrew Garfield Thought His Face Was a Toilet Seat**\
+`On “The Interview,” the actor Andrew Garfield talked about his experience using hallucinogens.`\
+https://www.nytimes.com/video/podcasts/100000011351524/when-andrew-garfield-thought-his-face-was-a-toilet-seat.html
+
+**Andrew Garfield Talked About His Grief on TV. Then This Happened.**\
+`Five years ago, Andrew Garfield appeared on “The Late Show With Stephen Colbert” and talked about how he felt after his mom’s death. On “The Interview,” he discussed how that moment led to connections with other people.`\
+https://www.nytimes.com/video/podcasts/100000011351523/andrew-garfield-talked-about-his-grief-on-tv-then-this-happened.html
+
+**Putin’s Vast Overstatements About Russia’s Gains in Ukraine War**\
+`For years, Putin has overstated Russian advancements on the battlefield. But his recent claims have reached new extremes.`\
+https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html
+
+**Andrew Garfield: What Techno-Utopians Miss About the Meaning of Life**\
+`Andrew Garfield stars as Sam Altman, the chief executive of OpenAI, in the new movie “Artificial.” He talked about what human beings need to find meaning in their lives on “The Interview.”`\
+https://www.nytimes.com/video/podcasts/100000011351521/andrew-garfield-interview-sam-altman.html
+
+**Holiday Catalogs Don’t Have Prices. Why?**\
+`Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.`\
+https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html
+
+**How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company**\
+`The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.`\
+https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html
+
