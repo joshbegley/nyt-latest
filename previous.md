@@ -1,3 +1,7 @@
+**Senators Ban Sexual Relationships With Their Employees**\
+`The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.`\
+https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html
+
 **It’s Time for Tamales**\
 `Rick Martínez’s recipe, made with braised pork and red chile sauce, is a classic example of the form.`\
 https://www.nytimes.com/2026/12/20/dining/its-time-for-tamales.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.
 **How Can A.I. Be Moving So Fast and Changing So Little?**\
 `The jagged consequences of artificial intelligence.`\
 https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
-
-**A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers**\
-`Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.`\
-https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html
 

@@ -1,3 +1,7 @@
+**Senators Ban Sexual Relationships With Their Employees**\
+`The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.`\
+https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html
+
 **It’s Time for Tamales**\
 `Rick Martínez’s recipe, made with braised pork and red chile sauce, is a classic example of the form.`\
 https://www.nytimes.com/2026/12/20/dining/its-time-for-tamales.html
