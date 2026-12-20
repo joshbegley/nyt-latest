@@ -1,3 +1,7 @@
+**On ‘S.N.L.’, Pete Davidson Says He’d ‘Love to Know What It Is I Do’**\
+`Davidson was the latest “Saturday Night Live” alum to appear in a sketch about the Nvidia scandal. And the host, Timothée Chalamet, had some candid remarks about A.I.`\
+https://www.nytimes.com/2026/12/20/arts/television/snl-pete-davidson-timothee-chalamet-nvidia-ai.html
+
 **Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again**\
 `Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.`\
 https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html
