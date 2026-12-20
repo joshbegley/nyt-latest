@@ -1,3 +1,75 @@
+**Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.**\
+`Chloé and Maud Arnold, who star in a new romantic holiday comedy, are increasingly becoming associated with the Christmas season.`\
+https://www.nytimes.com/2026/12/20/arts/dance/two-sisters-built-a-tap-dance-empire-debbie-allen-showed-them-the-way.html
+
+**President Kennedy’s Crocodile Briefcase, a ‘Constant Companion,’ Is Back on the Auction Block**\
+`A satchel that held confidential memos and private exchanges passed from John F. Kennedy’s personal secretary, Evelyn Lincoln, to a collector who sold it in 1998. Its estimated value now: more than $2 million.`\
+https://www.nytimes.com/2026/12/20/arts/design/president-kennedys-crocodile-briefcase-a-constant-companion-is-back-on-the-auction-block.html
+
+**The MAGA Bubble on the Beach, Where Trumpism Lives On**\
+`Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.`\
+https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html
+
+**Book Review: ‘The City Without Jews,’ by Douglas Smith**\
+`A new book by Douglas Smith delivers a chilling account of how the murderous cruelty directed at the city’s Jews was exported to the rest of the Reich.`\
+https://www.nytimes.com/2026/12/20/books/review/the-city-without-jews-douglas-smith.html
+
+**Under Trump, Efforts to Dispose of Military Explosives Have Stalled**\
+`The controversial decision in Iowa last month to blow up old military explosives raised calls for safer disposal methods. Two such efforts have been delayed.`\
+https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html
+
+**December Is Peak Proposal Season in New York City**\
+`The holidays have become proposal crunchtime, and New York City locales are among the most popular and competitive backdrops for couples.`\
+https://www.nytimes.com/2026/12/20/style/holiday-proposals-new-york.html
+
+**Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.**\
+`A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.`\
+https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html
+
+**In These Comedian Documentaries, There’s a Price to Pay and It’s in Cash**\
+`Films involving Nathan Fielder, Dane Cook and Maria Bamford make fees for participation an explicit subject, adding layers of complication.`\
+https://www.nytimes.com/2026/12/20/movies/you-can-see-everything-dane-cook-funny-money-maria-bamford.html
+
+**How Black Voter Turnout in the Midterm Elections Drove Wins in the South**\
+`Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.`\
+https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html
+
+**Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49**\
+`Her motto was “I can do hard things,” and she did, working long shifts and making remote home visits. On Oct. 31, she went for a run and didn’t return.`\
+https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html
+
+**Forced to Take Early Retirement, and Taking a Hit to Their Savings**\
+`Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.`\
+https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html
+
+**Venezuela Gave Trump the Control Over Oil He Has Long Coveted**\
+`President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.`\
+https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html
+
+**To Look Military Sharp, ‘A Few Good Men’ Called in Reinforcements**\
+`From haircuts to rolled sleeves, the Broadway production has enlisted a barber and military personnel as consultants to help create a sense of verisimilitude.`\
+https://www.nytimes.com/2026/12/20/theater/a-few-good-men-broadway-barber-military-consultant.html
+
+**Can Meta, Amazon and Google Convince People to Give A.I. Products for Christmas?**\
+`Smart glasses. A.I. keychains. Bracelets that listen to everything you say. Check under the tree, and you may find a debate about tech and privacy.`\
+https://www.nytimes.com/2026/12/20/style/christmas-gifts-ai-products-meta-google-amazon.html
+
+**Some Couples Look to Astrology and Spiritual Practices for Marriage Advice**\
+`From astrology birth charts to human design, some couples are looking beyond traditional counseling to spiritual practitioners for a deeper understanding of themselves and each other.`\
+https://www.nytimes.com/2026/12/20/style/astrology-human-design-marriage-advice-counseling.html
+
+**Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump**\
+`At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.`\
+https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html
+
+**The Rise and Fall of Vending Machines in New York**\
+`New vending machines are popping up in New York City’s subway stations more than a century after they first appeared on train platforms. But how did these once-ubiquitous machines fall out of favor? Anna Kodé, a Metro reporter, explores the history of the vending machine and what it reveals more broadly about our relationship with technology and convenience.`\
+https://www.nytimes.com/video/nyregion/100000011239772/the-rise-and-fall-of-vending-machines-in-new-york.html
+
+**How Pride and Politics Contributed to Nepal’s Flood Catastrophe**\
+`A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.`\
+https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html
+
 **‘I Really Wasn’t in a Position to Buy an Italian Leather Handbag’**\
 `Not splurging in SoHo, a silent kindness that lingered and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/20/nyregion/metropolitan-diary.html
@@ -125,76 +197,4 @@ https://www.nytimes.com/2026/12/19/dining/my-best-wine-substitutes-for-your-holi
 **Let It Snow on Your Holiday Table**\
 `Stout gingerbread, yule log cookies and traditional stollen to transport you to a winter wonderland.`\
 https://www.nytimes.com/2026/12/19/dining/let-it-snow-on-your-holiday-table.html
-
-**How Randy Villegas Won in California by Defying the Democrats’ Playbook**\
-`Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.`\
-https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html
-
-**A Record El Niño Is Here, and It’s Disrupting Global Markets**\
-`The effects of the climate pattern will continue rippling through the economy well into the new year.`\
-https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html
-
-**Trump’s Way of Doing Things Is Over**\
-`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
-https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html
-
-**The Case for ‘Normie’ Politicians**\
-`Christine Rosen, a senior fellow at the American Enterprise Institute, thinks it’s a problem that we’ve made politics “both our religion, entertainment and sport.” On “The Opinions,” Rosen explains why she favors a “normie former accountant” as a political candidate and thinks many Americans do, too.`\
-https://www.nytimes.com/video/opinion/100000011351408/the-case-for-normie-politicians.html
-
-**The Man Standing Between Trump and His Judges**\
-`The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.`\
-https://www.nytimes.com/2026/12/19/opinion/sheldon-whitehouse-senate-judiciary.html
-
-**Nicholas Kristof and David French on Jesus, Faith and Christmas**\
-`A conversation with my fellow columnist David French about his Christian faith.`\
-https://www.nytimes.com/2026/12/19/opinion/jesus-christmas-faith.html
-
-**Trump Is Scrooged**\
-`The president doesn’t have a ghost of a chance with Democrats coming into power.`\
-https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html
-
-**Bob Woodward’s Secrets**\
-`They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.`\
-https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html
-
-**Doomscroll, Interrupted**\
-`I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.`\
-https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html
-
-**The Ripple Effect of a Girl’s Education**\
-`Since its founding in 1993, CAMFED has supported the education of 9.3 million children, particularly girls, providing tuition, materials and mentorship.`\
-https://www.nytimes.com/2026/12/19/opinion/communities-fund-camfed-education-girls.html
-
-**A Lame-Duck Trump Faces a Changing World**\
-`American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.`\
-https://www.nytimes.com/video/opinion/100000011351405/a-lame-duck-trump-faces-a-changing-world.html
-
-**Short Story**\
-`The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.`\
-https://www.nytimes.com/2026/12/19/briefing/short-story.html
-
-**I Don’t Eat Meat. Can I Ask My Family Not to Cook It in My Home?**\
-`I’m uncomfortable having meat feasts prepared in my kitchen.`\
-https://www.nytimes.com/2026/12/19/magazine/vegetarian-meat-family-ethics.html
-
-**The Canadian Books We Loved in 2026**\
-`From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.`\
-https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html
-
-**NYT Connections Answers for December 20, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
-https://www.nytimes.com/2026/12/19/crosswords/connections-companion-1288.html
-
-**NYT Strands Hints for December 20, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
-https://www.nytimes.com/2026/12/19/crosswords/strands-sidekick-1022.html
-
-**Today’s Wordle Hints for December 20, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 20, 2026.`\
-https://www.nytimes.com/2026/12/19/crosswords/wordle-review-2010.html
-
-**Andrew Garfield Feels It All. Including in This Interview.**\
-`The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.`\
-https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html
 
