@@ -1,3 +1,19 @@
+**Will the Supreme Court Give Trump License to Slander Anyone He Wants?**\
+`This is no way to run a democracy.`\
+https://www.nytimes.com/2026/12/20/opinion/supreme-court-trump-carroll.html
+
+**We Wish You a Merry Weeknight Dinner**\
+`Classic shrimp scampi, sheet-pan roast chicken and salmon with green beans in red pepper sauce are fast and festive.`\
+https://www.nytimes.com/2026/12/20/dining/we-wish-you-a-merry-weeknight-dinner.html
+
+**T Magazine’s Favorite Homes From 2026**\
+`From a dilapidated English manor to a futuristic home in Mexico City, these properties were hard to forget.`\
+https://www.nytimes.com/2026/12/20/t-magazine/favorite-houses.html
+
+**What’s Driving Health Care Costs So High?**\
+`Readers respond to “It Costs $55,000 for a Family’s Health Care. No Wonder People Are Livid,” an Opinion guest essay by Dr. Aaron E. Carroll.`\
+https://www.nytimes.com/2026/12/20/opinion/health-care-costs.html
+
 **On ‘S.N.L.’, Pete Davidson Says He’d ‘Love to Know What It Is I Do’**\
 `Davidson was the latest “Saturday Night Live” alum to appear in a sketch about the Nvidia scandal. And the host, Timothée Chalamet, had some candid remarks about A.I.`\
 https://www.nytimes.com/2026/12/20/arts/television/snl-pete-davidson-timothee-chalamet-nvidia-ai.html
@@ -74,13 +90,13 @@ https://www.nytimes.com/2026/12/20/arts/design/paintings-almost-sold-for-214-are
 `Plus: Surprise days off and a co-worker who throws herself a party.`\
 https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html
 
-**After Food Stamp Cuts, Everyone Is Asking This Grocer for Help**\
-`As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.`\
-https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html
-
 **Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes**\
 `A study at an outdoor music festival found the insects were more attracted to people who had recently drank beer, smoked weed and “shared their bed.”`\
 https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html
+
+**After Food Stamp Cuts, Everyone Is Asking This Grocer for Help**\
+`As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.`\
+https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html
 
 **Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.**\
 `Chloé and Maud Arnold, who star in a new romantic holiday comedy, are increasingly becoming associated with the Christmas season.`\
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html
 **A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?**\
 `A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.`\
 https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html
-
-**Quote of the Day: Time Runs Short as Ebola Menaces a City of 17 Million**\
-`Quotation of the day for Sunday, December 20, 2026.`\
-https://www.nytimes.com/2026/12/20/pageoneplus/quote-of-the-day-time-runs-short-as-ebola-menaces-a-city-of-17-million.html
-
-**From the Front Page: The U.S. Invades Panama on Dec. 20, 1989**\
-`The offensive, code-named Operation Just Cause, ousted Gen. Manuel Noriega, who ruled Panama as head of its armed forces.`\
-https://www.nytimes.com/2026/12/20/learning/from-the-front-page-the-us-invades-panama-on-dec-20-1989.html
-
-**Somali Refugees Feel Fresh Fear After Rubio Deportation Threat**\
-`Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.`\
-https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html
-
-**Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination**\
-`The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.`\
-https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html
 

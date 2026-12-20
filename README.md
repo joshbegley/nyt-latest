@@ -95,7 +95,7 @@ https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html
 https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html
 
 **After Food Stamp Cuts, Everyone Is Asking This Grocer for Help**\
-`As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.`\
+`As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.`\
 https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html
 
 **Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.**\
@@ -190,8 +190,8 @@ https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.
 `The jagged consequences of artificial intelligence.`\
 https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
 
-**India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers**\
-`More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.`\
+**A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers**\
+`Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.`\
 https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html
 
 **A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?**\

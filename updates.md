@@ -1,3 +1,19 @@
+**Will the Supreme Court Give Trump License to Slander Anyone He Wants?**\
+`This is no way to run a democracy.`\
+https://www.nytimes.com/2026/12/20/opinion/supreme-court-trump-carroll.html
+
+**We Wish You a Merry Weeknight Dinner**\
+`Classic shrimp scampi, sheet-pan roast chicken and salmon with green beans in red pepper sauce are fast and festive.`\
+https://www.nytimes.com/2026/12/20/dining/we-wish-you-a-merry-weeknight-dinner.html
+
+**T Magazine’s Favorite Homes From 2026**\
+`From a dilapidated English manor to a futuristic home in Mexico City, these properties were hard to forget.`\
+https://www.nytimes.com/2026/12/20/t-magazine/favorite-houses.html
+
+**What’s Driving Health Care Costs So High?**\
+`Readers respond to “It Costs $55,000 for a Family’s Health Care. No Wonder People Are Livid,” an Opinion guest essay by Dr. Aaron E. Carroll.`\
+https://www.nytimes.com/2026/12/20/opinion/health-care-costs.html
+
 **On ‘S.N.L.’, Pete Davidson Says He’d ‘Love to Know What It Is I Do’**\
 `Davidson was the latest “Saturday Night Live” alum to appear in a sketch about the Nvidia scandal. And the host, Timothée Chalamet, had some candid remarks about A.I.`\
 https://www.nytimes.com/2026/12/20/arts/television/snl-pete-davidson-timothee-chalamet-nvidia-ai.html
