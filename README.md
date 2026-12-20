@@ -1,3 +1,39 @@
+**The Alex Pretti Case Is the Most Important Murder Case in America**\
+`Can there be justice for Alex Pretti?`\
+https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html
+
+**The Gilded Age is Actually A Black Show**\
+`Phylicia Rashad’s presence in this 1880s world foreshadows the arrival of Clair Huxtable a century later.`\
+https://www.nytimes.com/2026/12/20/opinion/gilded-age-phylicia-rashad-black.html
+
+**‘The Good List’ Will Make Your Life Better in 2027**\
+`‘The Good List’ chronicles the small ways we can bring joy to our everyday lives.`\
+https://www.nytimes.com/2026/12/20/podcasts/the-daily/this-list-will-make-your-life-better-in-2027.html
+
+**Enough With the Divorce Parties**\
+`The case for a solemn breakup.`\
+https://www.nytimes.com/2026/12/20/opinion/divorce-parties-marriage.html
+
+**The Urge to Build Is Not Just a Trump Thing**\
+`Industrial policy has become one of few areas of true bipartisan cooperation.`\
+https://www.nytimes.com/2026/12/20/opinion/trump-republicans-democrats-industrial-policy.html
+
+**NYT Connections Answers for December 21, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
+https://www.nytimes.com/2026/12/20/crosswords/connections-companion-1289.html
+
+**Today’s Wordle Hints for December 21, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
+https://www.nytimes.com/2026/12/20/crosswords/wordle-review-2011.html
+
+**I Have Great Taste. Don’t Let Me Influence Yours.**\
+`When taste is a byproduct of influence, rather than experience, it ultimately says little about us.`\
+https://www.nytimes.com/2026/12/20/opinion/gatekeep-favorite-things-influence-experience.html
+
+**NYT Strands Hints for December 21, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
+https://www.nytimes.com/2026/12/20/crosswords/strands-sidekick-1023.html
+
 **Senate Approves Surveillance Extension, but Defense Bill Stalls**\
 `The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.`\
 https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html
@@ -161,40 +197,4 @@ https://www.nytimes.com/video/world/middleeast/100000011356470/israel-netanyahu-
 **Holiday Bonus**\
 `Daniel Grinberg’s latest Sunday puzzle is more than generous.`\
 https://www.nytimes.com/2026/12/19/crosswords/daily-puzzle-2026-12-20.html
-
-**Multiple Storms Expected Across the Washington, Oregon and California Over Christmas Week**\
-`Back-to-back storms will bring a mix of messy winter weather to the Pacific Northwest and Northern California.`\
-https://www.nytimes.com/2026/12/19/weather/king-tides-christmas-storm-oregon-washington-california.html
-
-**What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial**\
-`He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.`\
-https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html
-
-**U.S. Assesses Russian Spies Caused Deadly Serbian Factory Explosions**\
-`The U.S. intelligence community assessed that Russia’s military spy service caused the deadly Serbian factory explosions last week. News of the assessment comes from American officials and an allied intelligence official with knowledge of the investigation.`\
-https://www.nytimes.com/video/world/europe/100000011356393/serbian-factory-explosion-russian-spies.html
-
-**JD Vance Is Jeered During Speech at Conservative Conference**\
-`Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.`\
-https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html
-
-**Lake Superior Shipwreck From 1880 Is Found Intact**\
-`The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.`\
-https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html
-
-**China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama**\
-`“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.`\
-https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html
-
-**Relationships, Investing and Stripping**\
-`For Julie financial stability comes with a complex set of pressures.`\
-https://www.nytimes.com/2026/12/19/opinion/gen-z-economy-stripper.html
-
-**No Angel**\
-`For Julie, 24, financial stability comes with a complex set of pressures.`\
-https://www.nytimes.com/video/opinion/100000011332815/no-angel.html
-
-**‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews**\
-`The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.`\
-https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html
 
