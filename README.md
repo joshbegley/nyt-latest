@@ -1,3 +1,11 @@
+**Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.**\
+`Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.`\
+https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html
+
+**Ukraine Launches Fresh Strikes on Key Crimean Bridge**\
+`Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.`\
+https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html
+
 **Senators Ban Sexual Relationships With Their Employees**\
 `The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.`\
 https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html
@@ -130,13 +138,13 @@ https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-t
 `The holidays have become proposal crunchtime, and New York City locales are among the most popular and competitive backdrops for couples.`\
 https://www.nytimes.com/2026/12/20/style/holiday-proposals-new-york.html
 
-**Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.**\
-`A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.`\
-https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html
-
 **In These Comedian Documentaries, There’s a Price to Pay and It’s in Cash**\
 `Films involving Nathan Fielder, Dane Cook and Maria Bamford make fees for participation an explicit subject, adding layers of complication.`\
 https://www.nytimes.com/2026/12/20/movies/you-can-see-everything-dane-cook-funny-money-maria-bamford.html
+
+**Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.**\
+`A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.`\
+https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html
 
 **How Black Voter Turnout in the Midterm Elections Drove Wins in the South**\
 `Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/20/nyregion/subway-vending-machines.html
 **NYT Spelling Bee Answers for December 20, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/20/crosswords/spelling-bee-forum.html
-
-**Congress Approves Landmark College Sports Bill, Sending It to Trump**\
-`The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.`\
-https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html
-
-**How Can A.I. Be Moving So Fast and Changing So Little?**\
-`The jagged consequences of artificial intelligence.`\
-https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
 
