@@ -1,3 +1,7 @@
+**Congress Approves Landmark College Sports Bill, Sending It to Trump**\
+`The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.`\
+https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html
+
 **After Food Stamp Cuts, Everyone Is Asking This Grocer for Help**\
 `As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.`\
 https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html
