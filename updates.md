@@ -1,3 +1,11 @@
+**Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.**\
+`Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.`\
+https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html
+
+**Ukraine Launches Fresh Strikes on Key Crimean Bridge**\
+`Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.`\
+https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html
+
 **Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again**\
 `Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.`\
 https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html
