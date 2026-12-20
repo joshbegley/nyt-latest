@@ -2,8 +2,8 @@
 `The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.`\
 https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html
 
-**The Jagged Consequences of Artificial Intelligence**\
-`How can A.I. be advancing so fast and changing so little, all at once?`\
+**How Can A.I. Be Moving So Fast and Changing So Little?**\
+`The jagged consequences of artificial intelligence.`\
 https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
 
 **India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers**\

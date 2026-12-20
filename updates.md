@@ -1,3 +1,7 @@
+**How Can A.I. Be Moving So Fast and Changing So Little?**\
+`The jagged consequences of artificial intelligence.`\
+https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html
+
 **Congress Gives Final Approval to Landmark College Sports Bill**\
 `The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.`\
 https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html
