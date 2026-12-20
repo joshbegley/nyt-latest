@@ -1,3 +1,11 @@
+**After Food Stamp Cuts, Everyone Is Asking This Grocer for Help**\
+`As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.`\
+https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html
+
+**A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers**\
+`Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.`\
+https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html
+
 **Will the Supreme Court Give Trump License to Slander Anyone He Wants?**\
 `This is no way to run a democracy.`\
 https://www.nytimes.com/2026/12/20/opinion/supreme-court-trump-carroll.html
