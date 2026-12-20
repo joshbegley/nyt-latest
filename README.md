@@ -1,3 +1,7 @@
+**Dream Jobs**\
+`What’s it like to test products for a living?`\
+https://www.nytimes.com/2026/12/20/briefing/dream-jobs.html
+
 **Hezbollah Supporters Protest Lebanese Government in Beirut**\
 `The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.`\
 https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html
 **Thousands Demonstrate Against Eisenkot’s Government in Israel**\
 `At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.`\
 https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html
-
-**Thousands of Netanyahu Supporters Protested Israel’s New Government in Tel Aviv**\
-`Thousands of right-wing Israelis took to the streets of Tel Aviv to demonstrate against Israel’s new government on Saturday.`\
-https://www.nytimes.com/video/world/middleeast/100000011356470/israel-netanyahu-protest-eisenkot.html
 
