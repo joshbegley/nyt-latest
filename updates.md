@@ -1,3 +1,7 @@
+**We Should Treat Divorce Like the Tragedy It Is**\
+`The case for a solemn breakup.`\
+https://www.nytimes.com/2026/12/20/opinion/divorce-parties-marriage.html
+
 **Hezbollah Supporters Protest Lebanese Government in Beirut**\
 `The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.`\
 https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html
