@@ -1,3 +1,7 @@
+**South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’**\
+`In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”`\
+https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html
+
 **Hezbollah Supporters Protest Lebanon’s Government**\
 `Thousands of supporters of the Iran-backed Hezbollah militia turned out for their largest demonstration in weeks as a confrontation over a government push to disarm the group deepens.`\
 https://www.nytimes.com/video/world/middleeast/100000011356983/pro-hezbollah-protests-lebanon.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html
 **‘I Really Wasn’t in a Position to Buy an Italian Leather Handbag’**\
 `Not splurging in SoHo, a silent kindness that lingered and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/20/nyregion/metropolitan-diary.html
-
-**NYC Subway Vending Machines Are Back**\
-`Early versions of the “automatic salesmen” appeared in New York subways more than a century ago. The age of convenience — and tech anxiety — wasn’t far behind.`\
-https://www.nytimes.com/2026/12/20/nyregion/subway-vending-machines.html
 
