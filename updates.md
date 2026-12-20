@@ -1,3 +1,7 @@
+**Hezbollah Supporters Protest Lebanese Government in Beirut**\
+`The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.`\
+https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html
+
 **Hezbollah Supporters Protest Lebanon’s Government**\
 `Thousands of supporters of the Iran-backed Hezbollah militia turned out for their largest demonstration in weeks as a confrontation over a government push to disarm the group deepens.`\
 https://www.nytimes.com/video/world/middleeast/100000011356983/pro-hezbollah-protests-lebanon.html
