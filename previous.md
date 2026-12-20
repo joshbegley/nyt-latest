@@ -1,3 +1,7 @@
+**Hezbollah Supporters Protest Lebanese Government in Beirut**\
+`The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.`\
+https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html
+
 **The Alex Pretti Case Is the Most Important Murder Case in America**\
 `Can there be justice for Alex Pretti?`\
 https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eis
 **Thousands of Netanyahu Supporters Protested Israel’s New Government in Tel Aviv**\
 `Thousands of right-wing Israelis took to the streets of Tel Aviv to demonstrate against Israel’s new government on Saturday.`\
 https://www.nytimes.com/video/world/middleeast/100000011356470/israel-netanyahu-protest-eisenkot.html
-
-**Holiday Bonus**\
-`Daniel Grinberg’s latest Sunday puzzle is more than generous.`\
-https://www.nytimes.com/2026/12/19/crosswords/daily-puzzle-2026-12-20.html
 

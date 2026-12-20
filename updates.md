@@ -1,3 +1,7 @@
+**Hezbollah Supporters Protest Lebanese Government in Beirut**\
+`The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.`\
+https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html
+
 **The Alex Pretti Case Is the Most Important Murder Case in America**\
 `Can there be justice for Alex Pretti?`\
 https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html
