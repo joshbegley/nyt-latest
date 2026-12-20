@@ -1,3 +1,15 @@
+**It’s Time for Tamales**\
+`Rick Martínez’s recipe, made with braised pork and red chile sauce, is a classic example of the form.`\
+https://www.nytimes.com/2026/12/20/dining/its-time-for-tamales.html
+
+**SNL Recap: Timothée Chalamet Shares Candid Remarks About A.I. and Pete Davidson Cameos as Lutnick**\
+`Davidson was the latest “Saturday Night Live” alum to appear in a sketch about the Nvidia scandal. And the host, Timothée Chalamet, had some candid remarks about A.I.`\
+https://www.nytimes.com/2026/12/20/arts/television/snl-pete-davidson-timothee-chalamet-nvidia-ai.html
+
+**Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak**\
+`The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.`\
+https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html
+
 **Congress Approves Landmark College Sports Bill, Sending It to Trump**\
 `The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.`\
 https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html
