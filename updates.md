@@ -1,3 +1,7 @@
+**After Two Years and Three Nominees, America Has a Surgeon General**\
+`As part of a last-minute rush to fill health vacancies, Senate Republicans on Sunday confirmed Dr. Nicole Saphier, a radiologist and former Fox News contributor.`\
+https://www.nytimes.com/2026/12/21/health/surgeon-general-nicole-saphier.html
+
 **Hampshire College Closes Down After a Final, Emotional Commencement**\
 `The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.`\
 https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html

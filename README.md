@@ -78,8 +78,8 @@ https://www.nytimes.com/video/world/americas/100000011357894/weather-seattle-air
 `Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.`\
 https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html
 
-**Storm Leaves Nearly 400,000 Without Power Around Seattle**\
-`A pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
+**Storm in Seattle Leaves Travelers Stranded and 300,000 Without Power**\
+`An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
 https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html
 
 **Vote for Your Favorite Movies of 2026**\

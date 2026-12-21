@@ -1,3 +1,7 @@
+**After Two Years and Three Nominees, America Has a Surgeon General**\
+`As part of a last-minute rush to fill health vacancies, Senate Republicans on Sunday confirmed Dr. Nicole Saphier, a radiologist and former Fox News contributor.`\
+https://www.nytimes.com/2026/12/21/health/surgeon-general-nicole-saphier.html
+
 **4 Men Charged After Florida Camper Is Fatally Shot in Tent From 160 Yards Away**\
 `The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida State University student.`\
 https://www.nytimes.com/2026/12/21/us/florida-campsite-shooting-arrests.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html
 **Candice Bergen Bids Farewell to Her Central Park-Facing Home**\
 `Kenneth Griffin sold his Manhattan duplex to Woody Johnson, the football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig’s latest flip flopped.`\
 https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html
-
-**How a Singing Shark Canceled by the Kennedy Center Resurfaced**\
-`Two years after a major setback, “Finn” is getting a full-scale Off Broadway production at Atlantic Theater Company in New York.`\
-https://www.nytimes.com/2026/12/21/theater/finn-musical-kennedy-center-atlantic-theater.html
 
