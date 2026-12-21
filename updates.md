@@ -1,3 +1,11 @@
+**Every Day I Stumble Over My History**\
+`I directed a play about the Holocaust. It brought up questions about today.`\
+https://www.nytimes.com/2026/12/21/opinion/every-day-i-stumble-over-my-history.html
+
+**Christmas Football and 5 More Shows to Watch on TV This Week**\
+`Netflix will air two games, followed by one on Fox. And Harry Potter is returning to the small screen in a new series from HBO Max.`\
+https://www.nytimes.com/2026/12/21/arts/television/christmas-football-and-5-more-shows-to-watch-on-tv-this-week.html
+
 **Frankie Valli, Sky-High Voice of the Four Seasons, Has Died**\
 `His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html

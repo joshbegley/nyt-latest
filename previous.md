@@ -1,3 +1,11 @@
+**Every Day I Stumble Over My History**\
+`I directed a play about the Holocaust. It brought up questions about today.`\
+https://www.nytimes.com/2026/12/21/opinion/every-day-i-stumble-over-my-history.html
+
+**Christmas Football and 5 More Shows to Watch on TV This Week**\
+`Netflix will air two games, followed by one on Fox. And Harry Potter is returning to the small screen in a new series from HBO Max.`\
+https://www.nytimes.com/2026/12/21/arts/television/christmas-football-and-5-more-shows-to-watch-on-tv-this-week.html
+
 **Frankie Valli, Sky-High Voice of the Four Seasons, Has Died**\
 `His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/20/arts/dance/two-sisters-built-a-tap-dance-empi
 **President Kennedy’s Crocodile Briefcase, a ‘Constant Companion,’ Is Back on the Auction Block**\
 `A satchel that held confidential memos and private exchanges passed from John F. Kennedy’s personal secretary, Evelyn Lincoln, to a collector who sold it in 1998. Its estimated value now: more than $2 million.`\
 https://www.nytimes.com/2026/12/20/arts/design/president-kennedys-crocodile-briefcase-a-constant-companion-is-back-on-the-auction-block.html
-
-**The MAGA Bubble on the Beach, Where Trumpism Lives On**\
-`Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.`\
-https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html
-
-**Book Review: ‘The City Without Jews,’ by Douglas Smith**\
-`A new book by Douglas Smith delivers a chilling account of how the murderous cruelty directed at the city’s Jews was exported to the rest of the Reich.`\
-https://www.nytimes.com/2026/12/20/books/review/the-city-without-jews-douglas-smith.html
 
