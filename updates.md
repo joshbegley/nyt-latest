@@ -1,3 +1,7 @@
+**Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating From College, Police Say**\
+`The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.`\
+https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html
+
 **Frankie Valli of the Four Seasons Dies at 92**\
 `Frankie Valli, the singer whose three-octave range and soaring falsetto helped define the Four Seasons, died on Sunday at 92.`\
 https://www.nytimes.com/video/obituaries/100000011357734/frankie-valli-dead.html

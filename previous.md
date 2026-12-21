@@ -186,7 +186,7 @@ https://www.nytimes.com/2026/12/20/crosswords/strands-sidekick-1023.html
 `The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.`\
 https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html
 
-**Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating College, Police Say**\
+**Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating From College, Police Say**\
 `The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.`\
 https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html
 
