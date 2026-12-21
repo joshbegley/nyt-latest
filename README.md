@@ -1,3 +1,7 @@
+**Lions Throttle Vikings in Key N.F.C. North Matchup**\
+`The Detroit Lions beat the Minnesota Vikings 27-24 on Sunday Night Football in a key divisional showdown.`\
+https://www.nytimes.com/video/the-athletic/100000011358336/lions-throttle-vikings-in-key-nfc-north-matchup.html
+
 **2026 Revealed How Unpopular A.I. Really Is**\
 `“People actually hate A.I. way more than I realized,” said Erin Griffith, a technology reporter for The New York Times, on the “Hard Fork” podcast. Griffith and Jasmine Sun, a writer for New York Times Opinion, discussed how dislike for artificial intelligence showed up this year in public and online discourse.`\
 https://www.nytimes.com/video/podcasts/100000011358219/2026-revealed-how-unpopular-ai-really-is.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/video/arts/music/100000011340644/in-2026-fans-uplifted-a
 **Joseph Kahn on How The Times Went Global**\
 `As The New York Times celebrates its 175th anniversary, Joseph Kahn, its executive editor, looks back to the last century, when the paper set its sights on expanding around the world.`\
 https://www.nytimes.com/video/insider/100000011337105/joseph-kahn-on-how-the-times-went-global.html
-
-**Trump Lost the Midterms, But He’s Still Acting Like He’s Popular.**\
-`As voters cringe, the president preens.`\
-https://www.nytimes.com/2026/12/21/opinion/trump-midterms.html
 
