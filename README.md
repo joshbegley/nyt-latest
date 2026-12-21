@@ -1,3 +1,7 @@
+**President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.**\
+`In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.`\
+https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html
+
 **Lawmakers Leave Town Without Taking Up Bill Protecting Organ Donors**\
 `House lawmakers declined to vote on a measure meant to shield organ donors from insurance and job discrimination, despite broad bipartisan support.`\
 https://www.nytimes.com/2026/12/21/us/politics/organ-donors-insurance-house.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/movies/lance-henriksen-dead.html
 **Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota**\
 `Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.`\
 https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html
-
-**OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry**\
-`The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.`\
-https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html
 
