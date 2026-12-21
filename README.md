@@ -1,3 +1,11 @@
+**Students Solve Cold Case, Finding New York Artist Missing Since 2023**\
+`Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.`\
+https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html
+
+**Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts**\
+`Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.`\
+https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html
+
 **Hawley’s Advice to His Party After the Midterms**\
 `Readers respond to a guest essay by Senator Josh Hawley, Republican of Missouri, urging his party to change course. Also: Animal organ transplants; antihero worship.`\
 https://www.nytimes.com/2026/12/21/opinion/hawley-working-families.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/interactive/2026/12/21/upshot/garden-of-heroes.html
 **The Irreplaceable Eyewitness**\
 `As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.`\
 https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html
-
-**She Turned Mary-Kate Olsen’s Shelved Reno Project Into a ‘Chic Monastery’**\
-`The founder of Clé Tile fell in love with a real estate listing for a Manhattan townhouse. That it required a major rehab only reinforced her interest.`\
-https://www.nytimes.com/2026/12/21/realestate/she-turned-mary-kate-olsens-shelved-reno-project-into-a-chic-monastery.html
-
-**Something Very Disturbing Happened to My Favorite Movie**\
-`It’s about honor.`\
-https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html
 
