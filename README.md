@@ -1,3 +1,7 @@
+**Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak**\
+`The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.`\
+https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html
+
 **How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway**\
 `The cannily built bio-jukebox musical inspired by the life of Valli, who died on Sunday, continues to resonate with audiences 20 years later.`\
 https://www.nytimes.com/2026/12/21/theater/jersey-boys-frankie-valli-broadway.html
@@ -10,7 +14,7 @@ https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-c
 `Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.`\
 https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html
 
-**Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts**\
+**Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children**\
 `Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.`\
 https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil
 **Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy**\
 `Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.`\
 https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html
-
-**Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump**\
-`Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.`\
-https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html
 
