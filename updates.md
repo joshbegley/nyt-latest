@@ -1,3 +1,7 @@
+**Frankie Valli of the Four Seasons Dies at 92**\
+`Frankie Valli, the singer whose three-octave range and soaring falsetto helped define the Four Seasons, died on Sunday at 92.`\
+https://www.nytimes.com/video/obituaries/100000011357734/frankie-valli-dead.html
+
 **How a Public High School Teacher Lives on $86,000 in Greenpoint**\
 `Brooke Alexander walks dogs and carefully plans meals so she can enjoy the amenities of Greenpoint on a teacher’s salary.`\
 https://www.nytimes.com/interactive/2026/12/21/nyregion/nyc-budgeting-affordability-alexander.html
