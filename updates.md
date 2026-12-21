@@ -1,3 +1,11 @@
+**Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak**\
+`The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.`\
+https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html
+
+**Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children**\
+`Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.`\
+https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html
+
 **How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway**\
 `The cannily built bio-jukebox musical inspired by the life of Valli, who died on Sunday, continues to resonate with audiences 20 years later.`\
 https://www.nytimes.com/2026/12/21/theater/jersey-boys-frankie-valli-broadway.html
