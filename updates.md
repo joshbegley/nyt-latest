@@ -1,3 +1,7 @@
+**Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota**\
+`Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.`\
+https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html
+
 **OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry**\
 `The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.`\
 https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html
