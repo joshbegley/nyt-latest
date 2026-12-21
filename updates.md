@@ -1,3 +1,27 @@
+**Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy**\
+`Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.`\
+https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html
+
+**Young Conservatives See a ‘Betrayal’ by Trump That Was Costly in the Midterms**\
+`Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.`\
+https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html
+
+**‘This Is Not the Garden of Heroes,’ but It Looks a Lot Like It**\
+`The Trump administration has insisted a new plan is not what it appears to be, while rushing it toward a vote on New Year’s Eve.`\
+https://www.nytimes.com/interactive/2026/12/21/upshot/garden-of-heroes.html
+
+**The Irreplaceable Eyewitness**\
+`As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.`\
+https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html
+
+**She Turned Mary-Kate Olsen’s Shelved Reno Project Into a ‘Chic Monastery’**\
+`The founder of Clé Tile fell in love with a real estate listing for a Manhattan townhouse. That it required a major rehab only reinforced her interest.`\
+https://www.nytimes.com/2026/12/21/realestate/she-turned-mary-kate-olsens-shelved-reno-project-into-a-chic-monastery.html
+
+**The New ‘A Few Good Men’ Can’t Handle the Truth**\
+`It’s about honor.`\
+https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html
+
 **Five Takeaways From the Times Investigation Into David Ellison’s Megamerger**\
 `With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.`\
 https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html

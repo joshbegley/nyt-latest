@@ -82,13 +82,13 @@ https://www.nytimes.com/2026/12/21/opinion/on-trump-vouchers-democrats-should-ta
 `This word has appeared in 42 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/21/learning/word-of-the-day-solstice.html
 
-**The Billionaire at the Center of Russia’s Weapons Deals With Iran**\
-`The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.`\
-https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html
-
 **AI, ICE and SNL: What Americans Discussed at Thanksgiving Dinner in 2026**\
 `Round 2 of holiday gatherings are right around the corner. To prepare, we asked readers what came up for discussion at their Thanksgiving tables this year.`\
 https://www.nytimes.com/2026/12/21/style/holiday-family-conversation-topics-thanksgiving-christmas.html
+
+**The Billionaire at the Center of Russia’s Weapons Deals With Iran**\
+`The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.`\
+https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html
 
 **Trump’s Immigration Push Is ‘Crushing’ U.S. Attorney’s Offices**\
 `An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.`\

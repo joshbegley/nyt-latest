@@ -1,3 +1,27 @@
+**Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy**\
+`Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.`\
+https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html
+
+**Young Conservatives See a ‘Betrayal’ by Trump That Was Costly in the Midterms**\
+`Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.`\
+https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html
+
+**‘This Is Not the Garden of Heroes,’ but It Looks a Lot Like It**\
+`The Trump administration has insisted a new plan is not what it appears to be, while rushing it toward a vote on New Year’s Eve.`\
+https://www.nytimes.com/interactive/2026/12/21/upshot/garden-of-heroes.html
+
+**The Irreplaceable Eyewitness**\
+`As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.`\
+https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html
+
+**She Turned Mary-Kate Olsen’s Shelved Reno Project Into a ‘Chic Monastery’**\
+`The founder of Clé Tile fell in love with a real estate listing for a Manhattan townhouse. That it required a major rehab only reinforced her interest.`\
+https://www.nytimes.com/2026/12/21/realestate/she-turned-mary-kate-olsens-shelved-reno-project-into-a-chic-monastery.html
+
+**The New ‘A Few Good Men’ Can’t Handle the Truth**\
+`It’s about honor.`\
+https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html
+
 **Five Takeaways From the Times Investigation Into David Ellison’s Megamerger**\
 `With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.`\
 https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html
@@ -165,28 +189,4 @@ https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html
 **Trump Administration Pressures E.U. on Migration With Questionnaire**\
 `In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.`\
 https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html
-
-**U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks**\
-`The Gisèle Pelicot case was initially viewed by many as an aberration. But the British authorities say drug-facilitated sexual offending is more widespread than previously thought.`\
-https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html
-
-**India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts**\
-`New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.`\
-https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html
-
-**From the Front Page: The Bombing of Pan Am Flight 103 on Dec. 21, 1988**\
-`The terrorist attack killed 270 people aboard the plane and on the ground in Lockerbie, Scotland.`\
-https://www.nytimes.com/2026/12/21/learning/from-the-front-page-the-bombing-of-pan-am-flight-103-on-dec-21-1988.html
-
-**Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It**\
-`Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.`\
-https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html
-
-**After Long Standstill, Federal Election Commission Can Resume Its Work**\
-`The Senate confirmed two new Federal Election Commission members, restoring the agency’s ability to resume its work after nearly 20 months at a standstill. But it could still face gridlock.`\
-https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html
-
-**Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law**\
-`Matthew Zandi, nominated to an Equal Employment Opportunity Commission, had declined to say in written remarks whether it was illegal to fire workers for becoming pregnant.`\
-https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html
 
