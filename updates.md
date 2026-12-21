@@ -1,3 +1,7 @@
+**2026 Revealed How Unpopular A.I. Really Is**\
+`“People actually hate A.I. way more than I realized,” said Erin Griffith, a technology reporter for The New York Times, on the “Hard Fork” podcast. Griffith and Jasmine Sun, a writer for New York Times Opinion, discussed how dislike for artificial intelligence showed up this year in public and online discourse.`\
+https://www.nytimes.com/video/podcasts/100000011358219/2026-revealed-how-unpopular-ai-really-is.html
+
 **Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes**\
 `A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.`\
 https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html
