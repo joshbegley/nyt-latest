@@ -1,3 +1,7 @@
+**After Long Standstill, Federal Election Commission Can Resume Its Work**\
+`The Senate confirmed two new Federal Election Commission members, restoring the agency’s quorum after nearly 20 months without one. But it could still face gridlock.`\
+https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html
+
 **Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law**\
 `Matthew Zandi, nominated to an Equal Employment Opportunity Commission, had declined to say in written remarks whether it was illegal to fire workers for becoming pregnant.`\
 https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html

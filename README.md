@@ -1,3 +1,7 @@
+**Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It**\
+`Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.`\
+https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html
+
 **After Long Standstill, Federal Election Commission Can Resume Its Work**\
 `The Senate confirmed two new Federal Election Commission members, restoring the agency’s quorum after nearly 20 months without one. But it could still face gridlock.`\
 https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/movies/you-can-see-everything-dane-cook-funny
 **How Black Voter Turnout in the Midterm Elections Drove Wins in the South**\
 `Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.`\
 https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html
-
-**Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49**\
-`Her motto was “I can do hard things,” and she did, working long shifts and making remote home visits. On Oct. 31, she went for a run and didn’t return.`\
-https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html
 
