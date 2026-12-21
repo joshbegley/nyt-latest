@@ -1,3 +1,7 @@
+**Joseph Kahn on How The Times Went Global**\
+`As The New York Times celebrates its 175th anniversary, Joseph Kahn, its executive editor, looks back to the last century, when the paper set its sights on expanding around the world.`\
+https://www.nytimes.com/video/insider/100000011337105/joseph-kahn-on-how-the-times-went-global.html
+
 **Trump Lost the Midterms, But He’s Still Acting Like He’s Popular.**\
 `As voters cringe, the president preens.`\
 https://www.nytimes.com/2026/12/21/opinion/trump-midterms.html
