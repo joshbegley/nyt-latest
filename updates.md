@@ -1,3 +1,7 @@
+**They Warned Other Immigrants About ICE. Then They Were Detained.**\
+`Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.`\
+https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html
+
 **Congress Passes New Export Restrictions on A.I. Chips**\
 `The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access advanced chips.`\
 https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html
