@@ -1,3 +1,7 @@
+**Frankie Valli: 6 Essential Songs**\
+`The singer’s soaring falsetto and wide range, with the Four Seasons and as a solo act, made him one of the defining voices of American pop, rock and soul in the 1960s and 1970s.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html
+
 **Winter Storm Causes Travel Chaos in Seattle**\
 `Passengers were stuck for hours on the tarmac at Seattle-Tacoma International Airport as a snowstorm brought travel chaos to the region.`\
 https://www.nytimes.com/video/world/americas/100000011357894/weather-seattle-airport-snow-storm.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.h
 **Robert Carter Retires From Les Ballets Trockadero de Monte Carlo**\
 `Robert Carter is retiring from the comic, all-male troupe Les Ballets Trockadero de Monte Carlo, which he helped to change “from being a potential career killer to a career option.”`\
 https://www.nytimes.com/2026/12/21/arts/dance/robert-carter-retires-trockadero-ballet.html
-
-**In 2026, Pop’s Hardest Workers Finally Got Their Glow Up**\
-`As Tinashe, Slayyyter and Zara Larsson broke through to the mainstream, their past toiling became a virtue.`\
-https://www.nytimes.com/2026/12/21/arts/music/tinashe-slayyyter-zara-larsson-pop-breakout.html
 
