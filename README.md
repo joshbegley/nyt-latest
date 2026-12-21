@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html
 
 **After Long Standstill, Federal Election Commission Can Resume Its Work**\
-`The Senate confirmed two new Federal Election Commission members, restoring the agency’s quorum after nearly 20 months without one. But it could still face gridlock.`\
+`The Senate confirmed two new Federal Election Commission members, restoring the agency’s ability to resume its work after nearly 20 months at a standstill. But it could still face gridlock.`\
 https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html
 
 **Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law**\
