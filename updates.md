@@ -1,3 +1,11 @@
+**President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.**\
+`In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.`\
+https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html
+
+**Lawmakers Leave Town Without Taking Up Bill Protecting Organ Donors**\
+`House lawmakers declined to vote on a measure meant to shield organ donors from insurance and job discrimination, despite broad bipartisan support.`\
+https://www.nytimes.com/2026/12/21/us/politics/organ-donors-insurance-house.html
+
 **Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?**\
 `He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.`\
 https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html
