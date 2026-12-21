@@ -1,3 +1,23 @@
+**How a Public High School Teacher Lives on $86,000 in Greenpoint**\
+`Brooke Alexander walks dogs and carefully plans meals so she can enjoy the amenities of Greenpoint on a teacher’s salary.`\
+https://www.nytimes.com/interactive/2026/12/21/nyregion/nyc-budgeting-affordability-alexander.html
+
+**Inside the Alumni Campaign to Protect Cornell’s Fraternities**\
+`As administrators rethink the university’s approach to Greek life after gang rape allegations, they face powerful resistance from alumni donors.`\
+https://www.nytimes.com/2026/12/21/nyregion/cornell-fraternities-donors-jane-doe.html
+
+**Mamdani Struggles to Handle the Heat of New York’s Racial Politics**\
+`Mayor Zohran Mamdani’s critics say he has been unsure in navigating racial and ethnic dynamics in one of the most diverse cities in the world.`\
+https://www.nytimes.com/2026/12/21/nyregion/mamdani-jacky-liang-racial-politics.html
+
+**NYT Spelling Bee Answers for December 21, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/21/crosswords/spelling-bee-forum.html
+
+**Frankie Valli of the Four Seasons Dead at 92**\
+`Frankie Valli, the singer whose three-octave range and soaring falsetto helped define the Four Seasons, died on Sunday at 92.`\
+https://www.nytimes.com/video/obituaries/100000011357734/frankie-valli-dead.html
+
 **Former L.A. Mayor Karen Bass Joins High-Powered Political Firm**\
 `Days after leaving office, Ms. Bass joined the consulting firm Actum and plans to work in California and Washington, D.C.`\
 https://www.nytimes.com/2026/12/21/us/karen-bass-mayor-consultant.html

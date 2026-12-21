@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/21/nyregion/mamdani-jacky-liang-racial-politics.
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/21/crosswords/spelling-bee-forum.html
 
-**Frankie Valli of the Four Seasons Dead at 92**\
+**Frankie Valli of the Four Seasons Dies at 92**\
 `Frankie Valli, the singer whose three-octave range and soaring falsetto helped define the Four Seasons, died on Sunday at 92.`\
 https://www.nytimes.com/video/obituaries/100000011357734/frankie-valli-dead.html
 
