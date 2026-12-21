@@ -1,3 +1,11 @@
+**Winter Storm Causes Travel Chaos in Seattle**\
+`Passengers were stuck for hours on the tarmac at Seattle-Tacoma International Airport as a snowstorm brought travel chaos to the region.`\
+https://www.nytimes.com/video/world/americas/100000011357894/weather-seattle-airport-snow-storm.html
+
+**One Way to Get a Climate Grant Back: Call It Something Else**\
+`Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.`\
+https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html
+
 **Storm Leaves Nearly 400,000 Without Power Around Seattle**\
 `A pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
 https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html
