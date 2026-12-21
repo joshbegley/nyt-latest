@@ -1,3 +1,7 @@
+**British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others**\
+`Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.`\
+https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
+
 **Hochul Endorses Ocasio-Cortez for N.Y. Senate Seat**\
 `Representative Alexandria Ocasio-Cortez is the strong Democratic favorite to succeed Senator Chuck Schumer, who has said he will not seek re-election in 2028.`\
 https://www.nytimes.com/2026/12/21/nyregion/hochul-aoc-senate-endorsement-new-york.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-
 **Renell Medrano Makes Celebrities Look Like Regular People**\
 `Renell Medrano strips away the sheen of celebrity, even as she’s shooting A-listers for glossy magazines and record labels.`\
 https://www.nytimes.com/2026/12/21/style/renell-medrano-photographer-ice-magazine.html
-
-**Do Any Hangover Supplements Really Work?**\
-`They’re marketed as helping to metabolize alcohol and minimizing headaches, thirst and other symptoms. Here’s what experts say about them.`\
-https://www.nytimes.com/2026/12/21/well/do-any-hangover-supplements-really-work.html
 

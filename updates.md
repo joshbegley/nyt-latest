@@ -1,3 +1,7 @@
+**British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others**\
+`Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.`\
+https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
+
 **Hochul Endorses Ocasio-Cortez for N.Y. Senate Seat**\
 `Representative Alexandria Ocasio-Cortez is the strong Democratic favorite to succeed Senator Chuck Schumer, who has said he will not seek re-election in 2028.`\
 https://www.nytimes.com/2026/12/21/nyregion/hochul-aoc-senate-endorsement-new-york.html
