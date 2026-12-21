@@ -1,3 +1,11 @@
+**Hochul Endorses Ocasio-Cortez for N.Y. Senate Seat**\
+`Representative Alexandria Ocasio-Cortez is the strong Democratic favorite to succeed Senator Chuck Schumer, who has said he will not seek re-election in 2028.`\
+https://www.nytimes.com/2026/12/21/nyregion/hochul-aoc-senate-endorsement-new-york.html
+
+**Lance Henriksen, Known for Roles in ‘Aliens’ and ‘Millennium,’ Dies at 86**\
+`Mr. Henriksen began his acting career at the age of 30. He went on to appear in Hollywood blockbusters including “The Terminator” and “Dog Day Afternoon.”`\
+https://www.nytimes.com/2026/12/21/movies/lance-henriksen-dead.html
+
 **Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota**\
 `Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.`\
 https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html
@@ -102,13 +110,13 @@ https://www.nytimes.com/2026/12/21/opinion/the-case-for-marking-midwinter.html
 `Although they’ve been making music for over a decade, the pop stars Zara Larsson, Slayyyter and Tinashe did not achieve lasting mainstream success until this year. Our music critic Lindsay Zoladz dives into how internet culture has helped these artists’ careers and how they have leaned into this moment.`\
 https://www.nytimes.com/video/arts/music/100000011340644/in-2026-fans-uplifted-authentic-pop-stars.html
 
-**Trump Lost the Midterms, But He’s Still Acting Like He’s Popular.**\
-`As voters cringe, the president preens.`\
-https://www.nytimes.com/2026/12/21/opinion/trump-midterms.html
-
 **Joseph Kahn on How The Times Went Global**\
 `As The New York Times celebrates its 175th anniversary, Joseph Kahn, its executive editor, looks back to the last century, when the paper set its sights on expanding around the world.`\
 https://www.nytimes.com/video/insider/100000011337105/joseph-kahn-on-how-the-times-went-global.html
+
+**Trump Lost the Midterms, But He’s Still Acting Like He’s Popular.**\
+`As voters cringe, the president preens.`\
+https://www.nytimes.com/2026/12/21/opinion/trump-midterms.html
 
 **How Did the Chile Cross the Globe?**\
 `A new book from the scholar Andrew Dalby posits a different theory of how the spice conquered the world.`\
@@ -154,13 +162,13 @@ https://www.nytimes.com/2026/12/21/arts/music/tinashe-slayyyter-zara-larsson-pop
 `“Children of Blood and Bone,” “Neuromancer” and “The Magician’s Nephew” are some of the year’s most anticipated adaptations.`\
 https://www.nytimes.com/2026/12/21/books/book-movie-tv-adaptations-2027.html
 
-**Data Center Developers Bet Texas Democrats Won’t Derail Them**\
-`The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.`\
-https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html
-
 **This Is American Income Inequality. Where Do You Stand?**\
 `Americans underestimate how much money rich people make. This visualization makes it clear.`\
 https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html
+
+**Data Center Developers Bet Texas Democrats Won’t Derail Them**\
+`The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.`\
+https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html
 
 **Read These Books Before They Hit Screens in 2027**\
 `Jennifer Harlan, an editor at The New York Times Book Review, recommends three books to read before their film adaptations premiere in early 2027.`\
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/21/style/renell-medrano-photographer-ice-magazin
 **Do Any Hangover Supplements Really Work?**\
 `They’re marketed as helping to metabolize alcohol and minimizing headaches, thirst and other symptoms. Here’s what experts say about them.`\
 https://www.nytimes.com/2026/12/21/well/do-any-hangover-supplements-really-work.html
-
-**What Came Before the Big Bang? And 10 More Cosmic Mysteries.**\
-`The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.`\
-https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html
-
-**Switched at Birth, They Are Forging an Uneasy Partnership**\
-`Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship with each other and the past.`\
-https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html
 

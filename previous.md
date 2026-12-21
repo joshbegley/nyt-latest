@@ -154,13 +154,13 @@ https://www.nytimes.com/2026/12/21/arts/music/tinashe-slayyyter-zara-larsson-pop
 `“Children of Blood and Bone,” “Neuromancer” and “The Magician’s Nephew” are some of the year’s most anticipated adaptations.`\
 https://www.nytimes.com/2026/12/21/books/book-movie-tv-adaptations-2027.html
 
-**This Is American Income Inequality. Where Do You Stand?**\
-`Americans underestimate how much money rich people make. This visualization makes it clear.`\
-https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html
-
 **Data Center Developers Bet Texas Democrats Won’t Derail Them**\
 `The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.`\
 https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html
+
+**This Is American Income Inequality. Where Do You Stand?**\
+`Americans underestimate how much money rich people make. This visualization makes it clear.`\
+https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html
 
 **Read These Books Before They Hit Screens in 2027**\
 `Jennifer Harlan, an editor at The New York Times Book Review, recommends three books to read before their film adaptations premiere in early 2027.`\
@@ -185,8 +185,4 @@ https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html
 **Switched at Birth, They Are Forging an Uneasy Partnership**\
 `Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship with each other and the past.`\
 https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html
-
-**New Mexico Democrats Use Oil and Gas Wealth to Bankroll Growing Wish List**\
-`Democrats taking control around the country will confront tight budgets. But in New Mexico, the main question is how to spend $75 billion in wealth from those energy industries.`\
-https://www.nytimes.com/2026/12/21/us/new-mexico-oil-gas-money-democrats-funding.html
 
