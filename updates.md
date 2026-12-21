@@ -1,3 +1,7 @@
+**Lions Throttle Vikings in Key N.F.C. North Matchup**\
+`The Detroit Lions beat the Minnesota Vikings 27-24 on Sunday Night Football in a key divisional showdown.`\
+https://www.nytimes.com/video/the-athletic/100000011358336/lions-throttle-vikings-in-key-nfc-north-matchup.html
+
 **2026 Revealed How Unpopular A.I. Really Is**\
 `“People actually hate A.I. way more than I realized,” said Erin Griffith, a technology reporter for The New York Times, on the “Hard Fork” podcast. Griffith and Jasmine Sun, a writer for New York Times Opinion, discussed how dislike for artificial intelligence showed up this year in public and online discourse.`\
 https://www.nytimes.com/video/podcasts/100000011358219/2026-revealed-how-unpopular-ai-really-is.html
