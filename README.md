@@ -1,3 +1,15 @@
+**Trump Administration Proposes Paying Married Stay-at-Home Parents**\
+`The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant parents from the benefits.`\
+https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html
+
+**A.I. Is Slowing the Hiring of Young Workers**\
+`Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.`\
+https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html
+
+**Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military**\
+`Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”`\
+https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html
+
 **British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others**\
 `Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.`\
 https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
@@ -173,16 +185,4 @@ https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality
 **Data Center Developers Bet Texas Democrats Won’t Derail Them**\
 `The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.`\
 https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html
-
-**Read These Books Before They Hit Screens in 2027**\
-`Jennifer Harlan, an editor at The New York Times Book Review, recommends three books to read before their film adaptations premiere in early 2027.`\
-https://www.nytimes.com/video/books/100000011268533/read-these-books-before-they-hit-screens-in-2027.html
-
-**David Ellison’s Scorched-Earth Campaign to Forge a Media Empire**\
-`The inside story of the norm-shattering $111 billion deal to form what could be the world’s most powerful media company.`\
-https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html
-
-**Renell Medrano Makes Celebrities Look Like Regular People**\
-`Renell Medrano strips away the sheen of celebrity, even as she’s shooting A-listers for glossy magazines and record labels.`\
-https://www.nytimes.com/2026/12/21/style/renell-medrano-photographer-ice-magazine.html
 
