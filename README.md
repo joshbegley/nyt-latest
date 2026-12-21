@@ -134,13 +134,13 @@ https://www.nytimes.com/2026/12/21/briefing/awkward-dinners.html
 `The winter holidays can bring out an array of strong feelings and certain literary voices aren’t shy about expressing them. Try this quiz to see how many lines you recognize.`\
 https://www.nytimes.com/quiz/2026/12/21/bookreview/holiday-quotations-quiz.html
 
-**Before the Internet Gets Safer, It Might Get a Little Broken**\
-`People are racing to make things more secure faster than they can be broken.`\
-https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
-
 **A Nostalgic Lasagna for the Holidays**\
 `This spinach and cottage cheese lasagna is a 1980s-crunchy-mom-style vegetarian lasagna, not an Italian purist’s one.`\
 https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.html
+
+**Before the Internet Gets Safer, It Might Get a Little Broken**\
+`People are racing to make things more secure faster than they can be broken.`\
+https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
 
 **Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity**\
 `The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.`\
