@@ -1,3 +1,7 @@
+**OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry**\
+`The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.`\
+https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html
+
 **Something Very Disturbing Happened to My Favorite Movie**\
 `It’s about honor.`\
 https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html
