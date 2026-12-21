@@ -39,7 +39,7 @@ https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-
 https://www.nytimes.com/interactive/2026/12/21/movies/vote-best-movies-2026.html
 
 **Trump Administration Proposes Paying Married Stay-at-Home Parents**\
-`The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant parents from the benefits.`\
+`The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.`\
 https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html
 
 **A.I. Is Slowing the Hiring of Young Workers**\
