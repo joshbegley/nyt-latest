@@ -1,3 +1,15 @@
+**Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court**\
+`Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops grocery store in 2022. Now he may face the death penalty.`\
+https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html
+
+**Students Solve Cold Case, Finding New York Artist Missing Since 2023**\
+`Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.`\
+https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html
+
+**Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts**\
+`Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.`\
+https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html
+
 **Hawley’s Advice to His Party After the Midterms**\
 `Readers respond to a guest essay by Senator Josh Hawley, Republican of Missouri, urging his party to change course. Also: Animal organ transplants; antihero worship.`\
 https://www.nytimes.com/2026/12/21/opinion/hawley-working-families.html

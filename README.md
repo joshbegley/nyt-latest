@@ -1,3 +1,7 @@
+**How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway**\
+`The cannily built bio-jukebox musical inspired by the life of Valli, who died on Sunday, continues to resonate with audiences 20 years later.`\
+https://www.nytimes.com/2026/12/21/theater/jersey-boys-frankie-valli-broadway.html
+
 **Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court**\
 `Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops grocery store in 2022. Now he may face the death penalty.`\
 https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutat
 **Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump**\
 `Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.`\
 https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html
-
-**‘This Is Not the Garden of Heroes,’ but It Looks a Lot Like It**\
-`The Trump administration has insisted a new plan is not what it appears to be, while rushing it toward a vote on New Year’s Eve.`\
-https://www.nytimes.com/interactive/2026/12/21/upshot/garden-of-heroes.html
 
