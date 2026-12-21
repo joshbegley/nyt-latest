@@ -1,3 +1,7 @@
+**Nick Cannon Opens Up About His Family Life in ‘Raising the Cannons’**\
+`In a new Netflix series, “Raising the Cannons,” the actor and rapper takes viewers inside his dynamics with his 12 children.`\
+https://www.nytimes.com/2026/12/21/style/nick-cannon-netflix-mariah-carey-kids.html
+
 **Sports Law Seen as Imperfect Solution to College Athletics Problems**\
 `The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.`\
 https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-st
 `Plus, young conservatives jeer JD Vance. Here’s the latest at the end of Monday.`\
 https://www.nytimes.com/2026/12/21/briefing/hegseth-vance-open-ai.html
 
-**Trump Bet on Quick Victories Abroad. Instead, He Was Repeatedly Surprised.**\
+**Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs**\
 `In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.`\
 https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html
 **Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men**\
 `Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.`\
 https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
-
-**Hochul Endorses Ocasio-Cortez for N.Y. Senate Seat**\
-`Representative Alexandria Ocasio-Cortez is the strong Democratic favorite to succeed Senator Chuck Schumer, who has said he will not seek re-election in 2028.`\
-https://www.nytimes.com/2026/12/21/nyregion/hochul-aoc-senate-endorsement-new-york.html
 
