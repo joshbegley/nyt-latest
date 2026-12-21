@@ -1,3 +1,11 @@
+**Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas**\
+`Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”`\
+https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html
+
+**A.I. Bulls Are Unfazed by Calls to Rein In the Technology**\
+`Tech stocks have rebounded even as Washington vows to pursue tougher oversight.`\
+https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html
+
 **New Mexico Democrats Use Oil and Gas Wealth to Bankroll Growing Wish List**\
 `Democrats taking control around the country will confront tight budgets. But in New Mexico, the main question is how to spend $75 billion in wealth from those energy industries.`\
 https://www.nytimes.com/2026/12/21/us/new-mexico-oil-gas-money-democrats-funding.html
