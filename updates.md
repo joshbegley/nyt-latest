@@ -1,3 +1,11 @@
+**Male Beauty Influencer Clavicular Pleads Not Guilty to a New Rape Charge**\
+`The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.`\
+https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html
+
+**Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others**\
+`Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.`\
+https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
+
 **‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race**\
 `Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.`\
 https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html

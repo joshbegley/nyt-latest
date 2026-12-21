@@ -1,3 +1,7 @@
+**Male Beauty Influencer Clavicular Pleads Not Guilty to a New Rape Charge**\
+`The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.`\
+https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html
+
 **‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race**\
 `Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.`\
 https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html
@@ -75,7 +79,7 @@ https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.
 https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html
 
 **Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others**\
-`Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.`\
+`Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.`\
 https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
 
 **Hochul Endorses Ocasio-Cortez for N.Y. Senate Seat**\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.htm
 **The Case for Marking the Darkest Moment of the Year**\
 `Enjoy the rest, peace and gentle creativity that the darkness brings.`\
 https://www.nytimes.com/2026/12/21/opinion/the-case-for-marking-midwinter.html
-
-**In 2026, Fans Uplifted Authentic Pop Stars**\
-`Although they’ve been making music for over a decade, the pop stars Zara Larsson, Slayyyter and Tinashe did not achieve lasting mainstream success until this year. Our music critic Lindsay Zoladz dives into how internet culture has helped these artists’ careers and how they have leaned into this moment.`\
-https://www.nytimes.com/video/arts/music/100000011340644/in-2026-fans-uplifted-authentic-pop-stars.html
 
