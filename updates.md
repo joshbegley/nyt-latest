@@ -1,3 +1,15 @@
+**Trump Administration Proposes Paying Married Stay-at-Home Parents**\
+`The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant parents from the benefits.`\
+https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html
+
+**A.I. Is Slowing the Hiring of Young Workers**\
+`Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.`\
+https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html
+
+**Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military**\
+`Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”`\
+https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html
+
 **British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others**\
 `Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.`\
 https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
