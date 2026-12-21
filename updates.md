@@ -1,3 +1,11 @@
+**Congress Passes New Export Restrictions on A.I. Chips**\
+`The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access advanced chips.`\
+https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html
+
+**Archaeologists Unveil Tomb of King Rameses II’s Wife, Son in Egypt**\
+`Archaeologists in Egypt have unveiled a 3,200-year-old burial shaft after it was discovered two months ago. Officials said that it belonged to the wife and son of King Rameses II.`\
+https://www.nytimes.com/video/world/africa/100000011358855/archaeologists-egypt-tomb-king-ramses-son.html
+
 **Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court**\
 `Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops supermarket in 2022. Now he may face the death penalty.`\
 https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html
