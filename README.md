@@ -162,7 +162,7 @@ https://www.nytimes.com/2026/12/21/realestate/she-turned-mary-kate-olsens-shelve
 `It’s about honor.`\
 https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html
 
-**Five Takeaways From the Times Investigation Into David Ellison’s Megamerger**\
+**Five Takeaways From the Times Examination Into David Ellison’s Megamerger**\
 `With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.`\
 https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html
 
