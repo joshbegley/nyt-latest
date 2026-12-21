@@ -1,3 +1,7 @@
+**OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry**\
+`The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.`\
+https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html
+
 **Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas**\
 `Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”`\
 https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html
@@ -146,13 +150,13 @@ https://www.nytimes.com/2026/12/21/arts/music/tinashe-slayyyter-zara-larsson-pop
 `“Children of Blood and Bone,” “Neuromancer” and “The Magician’s Nephew” are some of the year’s most anticipated adaptations.`\
 https://www.nytimes.com/2026/12/21/books/book-movie-tv-adaptations-2027.html
 
-**This Is American Income Inequality. Where Do You Stand?**\
-`Americans underestimate how much money rich people make. This visualization makes it clear.`\
-https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html
-
 **Data Center Developers Bet Texas Democrats Won’t Derail Them**\
 `The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.`\
 https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html
+
+**This Is American Income Inequality. Where Do You Stand?**\
+`Americans underestimate how much money rich people make. This visualization makes it clear.`\
+https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html
 
 **Read These Books Before They Hit Screens in 2027**\
 `Jennifer Harlan, an editor at The New York Times Book Review, recommends three books to read before their film adaptations premiere in early 2027.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/21/us/new-mexico-oil-gas-money-democrats-funding
 **What If Dark Matter Doesn’t Actually Exist?**\
 `Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.`\
 https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html
-
-**China Confirms 3 MERS Cases, Its First in More than a Decade**\
-`Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.`\
-https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html
 

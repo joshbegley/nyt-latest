@@ -1,3 +1,7 @@
+**Something Very Disturbing Happened to My Favorite Movie**\
+`It’s about honor.`\
+https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html
+
 **The Case for Marking the Darkest Moment of the Year**\
 `Enjoy the rest, peace and gentle creativity that the darkness brings.`\
 https://www.nytimes.com/2026/12/21/opinion/the-case-for-marking-midwinter.html

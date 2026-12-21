@@ -58,7 +58,7 @@ https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.
 `The founder of Clé Tile fell in love with a real estate listing for a Manhattan townhouse. That it required a major rehab only reinforced her interest.`\
 https://www.nytimes.com/2026/12/21/realestate/she-turned-mary-kate-olsens-shelved-reno-project-into-a-chic-monastery.html
 
-**The New ‘A Few Good Men’ Can’t Handle the Truth**\
+**Something Very Disturbing Happened to My Favorite Movie**\
 `It’s about honor.`\
 https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html
 
@@ -94,13 +94,13 @@ https://www.nytimes.com/2026/12/21/opinion/the-case-for-marking-midwinter.html
 `Although they’ve been making music for over a decade, the pop stars Zara Larsson, Slayyyter and Tinashe did not achieve lasting mainstream success until this year. Our music critic Lindsay Zoladz dives into how internet culture has helped these artists’ careers and how they have leaned into this moment.`\
 https://www.nytimes.com/video/arts/music/100000011340644/in-2026-fans-uplifted-authentic-pop-stars.html
 
-**Trump Lost the Midterms, But He’s Still Acting Like He’s Popular.**\
-`As voters cringe, the president preens.`\
-https://www.nytimes.com/2026/12/21/opinion/trump-midterms.html
-
 **Joseph Kahn on How The Times Went Global**\
 `As The New York Times celebrates its 175th anniversary, Joseph Kahn, its executive editor, looks back to the last century, when the paper set its sights on expanding around the world.`\
 https://www.nytimes.com/video/insider/100000011337105/joseph-kahn-on-how-the-times-went-global.html
+
+**Trump Lost the Midterms, But He’s Still Acting Like He’s Popular.**\
+`As voters cringe, the president preens.`\
+https://www.nytimes.com/2026/12/21/opinion/trump-midterms.html
 
 **How Did the Chile Cross the Globe?**\
 `A new book from the scholar Andrew Dalby posits a different theory of how the spice conquered the world.`\
