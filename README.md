@@ -1,3 +1,11 @@
+**Congress Passes New Export Restrictions on A.I. Chips**\
+`The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access advanced chips.`\
+https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html
+
+**Archaeologists Unveil Tomb of King Rameses II’s Wife, Son in Egypt**\
+`Archaeologists in Egypt have unveiled a 3,200-year-old burial shaft after it was discovered two months ago. Officials said that it belonged to the wife and son of King Rameses II.`\
+https://www.nytimes.com/video/world/africa/100000011358855/archaeologists-egypt-tomb-king-ramses-son.html
+
 **2026: The Year in Visual Stories and Graphics**\
 `Selected Times graphics, visualizations and multimedia stories published this year.`\
 https://www.nytimes.com/interactive/2026/12/21/us/year-in-graphics-2026.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrail
 **The Eyewitness**\
 `We take a trip to the past for The Times’s 175th anniversary.`\
 https://www.nytimes.com/2026/12/21/briefing/nyt-anniversary-china.html
-
-**The Web of Influence Revealed in the Epstein Files**\
-`New York Times reporters analyzed federal documents to answer one of the biggest questions surrounding Jeffrey Epstein: Was there really a client list?`\
-https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html
-
-**Trump Officials Celebrate Immigrant Exodus, and Iran’s Big Bet on Gold**\
-`Plus, a Hallmark Christmas cruise?`\
-https://www.nytimes.com/2026/12/21/podcasts/the-headlines/trump-administration-immigration-exodus-iran-gold-hallmark-cruise.html
 
