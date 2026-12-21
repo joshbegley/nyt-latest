@@ -1,3 +1,11 @@
+**What We Know About Iran’s Military Budget**\
+`The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.`\
+https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html
+
+**Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine**\
+`An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.`\
+https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html
+
 **Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy**\
 `Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.`\
 https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/21/opinion/every-day-i-stumble-over-my-history.h
 **Christmas Football and 5 More Shows to Watch on TV This Week**\
 `Netflix will air two games, followed by one on Fox. And Harry Potter is returning to the small screen in a new series from HBO Max.`\
 https://www.nytimes.com/2026/12/21/arts/television/christmas-football-and-5-more-shows-to-watch-on-tv-this-week.html
-
-**Frankie Valli, Sky-High Voice of the Four Seasons, Has Died**\
-`His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.`\
-https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html
-
-**Trump Administration Pressures E.U. on Migration With Questionnaire**\
-`In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.`\
-https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html
 
