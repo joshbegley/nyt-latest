@@ -18,7 +18,7 @@ https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.h
 `The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.`\
 https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html
 
-**Frankie Valli: 6 Essential Songs**\
+**Frankie Valli’s 6 Essential Songs, From ‘Sherry’ to ‘Grease’**\
 `The singer’s soaring falsetto and wide range, with the Four Seasons and as a solo act, made him one of the defining voices of American pop, rock and soul in the 1960s and 1970s.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html
 

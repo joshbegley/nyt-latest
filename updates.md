@@ -1,3 +1,31 @@
+**Awkward Dinners**\
+`More holiday gatherings are around the corner.`\
+https://www.nytimes.com/2026/12/21/briefing/awkward-dinners.html
+
+**Can You Match These Seasonal Quotations to Their Sources?**\
+`The winter holidays can bring out an array of strong feelings and certain literary voices aren’t shy about expressing them. Try this quiz to see how many lines you recognize.`\
+https://www.nytimes.com/quiz/2026/12/21/bookreview/holiday-quotations-quiz.html
+
+**Before the Internet Gets Safer, It Might Get a Little Broken**\
+`People are racing to make things more secure faster than they can be broken.`\
+https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
+
+**A Nostalgic Lasagna for the Holidays**\
+`This spinach and cottage cheese lasagna is a 1980s-crunchy-mom-style vegetarian lasagna, not an Italian purist’s one.`\
+https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.html
+
+**Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity**\
+`The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.`\
+https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html
+
+**Trump Administration Proposes Paying Married Stay-at-Home Parents**\
+`The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.`\
+https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html
+
+**Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others**\
+`Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.`\
+https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
+
 **Frankie Valli: 6 Essential Songs**\
 `The singer’s soaring falsetto and wide range, with the Four Seasons and as a solo act, made him one of the defining voices of American pop, rock and soul in the 1960s and 1970s.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html
