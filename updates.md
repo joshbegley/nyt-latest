@@ -1,3 +1,11 @@
+**Hochul Endorses Ocasio-Cortez for N.Y. Senate Seat**\
+`Representative Alexandria Ocasio-Cortez is the strong Democratic favorite to succeed Senator Chuck Schumer, who has said he will not seek re-election in 2028.`\
+https://www.nytimes.com/2026/12/21/nyregion/hochul-aoc-senate-endorsement-new-york.html
+
+**Lance Henriksen, Known for Roles in ‘Aliens’ and ‘Millennium,’ Dies at 86**\
+`Mr. Henriksen began his acting career at the age of 30. He went on to appear in Hollywood blockbusters including “The Terminator” and “Dog Day Afternoon.”`\
+https://www.nytimes.com/2026/12/21/movies/lance-henriksen-dead.html
+
 **Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota**\
 `Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.`\
 https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html
