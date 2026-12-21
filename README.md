@@ -1,3 +1,7 @@
+**Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?**\
+`He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.`\
+https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html
+
 **They Warned Other Immigrants About ICE. Then They Were Detained.**\
 `Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.`\
 https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html
@@ -122,13 +126,13 @@ https://www.nytimes.com/2026/12/21/briefing/awkward-dinners.html
 `The winter holidays can bring out an array of strong feelings and certain literary voices aren’t shy about expressing them. Try this quiz to see how many lines you recognize.`\
 https://www.nytimes.com/quiz/2026/12/21/bookreview/holiday-quotations-quiz.html
 
-**A Nostalgic Lasagna for the Holidays**\
-`This spinach and cottage cheese lasagna is a 1980s-crunchy-mom-style vegetarian lasagna, not an Italian purist’s one.`\
-https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.html
-
 **Before the Internet Gets Safer, It Might Get a Little Broken**\
 `People are racing to make things more secure faster than they can be broken.`\
 https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
+
+**A Nostalgic Lasagna for the Holidays**\
+`This spinach and cottage cheese lasagna is a 1980s-crunchy-mom-style vegetarian lasagna, not an Italian purist’s one.`\
+https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.html
 
 **Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity**\
 `The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-weddi
 **Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas**\
 `Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”`\
 https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html
-
-**A.I. Bulls Are Unfazed by Calls to Rein In the Technology**\
-`Tech stocks have rebounded even as Washington vows to pursue tougher oversight.`\
-https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html
 
