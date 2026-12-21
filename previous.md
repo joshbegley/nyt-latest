@@ -171,7 +171,7 @@ https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html
 https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html
 
 **New Mexico Democrats Use Oil and Gas Wealth to Bankroll Growing Wish List**\
-`Democrats taking control elsewhere will confront tight budgets. In this state, the main question is how to spend $75 billion in oil and gas wealth.`\
+`Democrats taking control around the country will confront tight budgets. But in New Mexico, the main question is how to spend $75 billion in wealth from those energy industries.`\
 https://www.nytimes.com/2026/12/21/us/new-mexico-oil-gas-money-democrats-funding.html
 
 **What If Dark Matter Doesn’t Actually Exist?**\

@@ -1,3 +1,7 @@
+**New Mexico Democrats Use Oil and Gas Wealth to Bankroll Growing Wish List**\
+`Democrats taking control around the country will confront tight budgets. But in New Mexico, the main question is how to spend $75 billion in wealth from those energy industries.`\
+https://www.nytimes.com/2026/12/21/us/new-mexico-oil-gas-money-democrats-funding.html
+
 **The Eyewitness**\
 `We take a trip to the past for The Times’s 175th anniversary.`\
 https://www.nytimes.com/2026/12/21/briefing/nyt-anniversary-china.html
