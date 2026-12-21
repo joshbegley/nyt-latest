@@ -1,3 +1,11 @@
+**America’s New Grip on Cuba**\
+`The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.`\
+https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html
+
+**Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time**\
+`Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”`\
+https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html
+
 **Attorney General Accuses School District on Long Island of Ignoring Sexual Misconduct**\
 `A report from the New York State attorney general found administrators in Babylon on Long Island failed to respond to complaints about teachers for decades.`\
 https://www.nytimes.com/2026/12/21/nyregion/babylon-school-district-sexual-misconduct.html
