@@ -1,3 +1,11 @@
+**Weather Could Snarl Travel for Millions Across the U.S. This Week**\
+`Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.`\
+https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html
+
+**Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence**\
+`A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.`\
+https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html
+
 **Awkward Dinners**\
 `More holiday gatherings are around the corner.`\
 https://www.nytimes.com/2026/12/21/briefing/awkward-dinners.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/21/dining/how-did-the-chile-cross-the-globe.html
 **The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More**\
 `From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.`\
 https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html
-
-**Mamdani’s New York, One Year Later**\
-`This week on “METRO,” is New York’s celebrity mayor actually getting anything done?`\
-https://www.nytimes.com/2026/12/21/podcasts/mamdanis-new-york-one-year-later.html
-
-**On Trump Vouchers, Democrats Should Take the Money and Sue**\
-`Why the court would probably side with Democratic governors against Trump on the federal school voucher program.`\
-https://www.nytimes.com/2026/12/21/opinion/on-trump-vouchers-democrats-should-take-the-money-and-sue.html
 

@@ -1,3 +1,11 @@
+**Weather Could Snarl Travel for Millions Across the U.S. This Week**\
+`Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.`\
+https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html
+
+**Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence**\
+`A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.`\
+https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html
+
 **Frankie Valli’s 6 Essential Songs, From ‘Sherry’ to ‘Grease’**\
 `The singer’s soaring falsetto and wide range, with the Four Seasons and as a solo act, made him one of the defining voices of American pop, rock and soul in the 1960s and 1970s.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html
