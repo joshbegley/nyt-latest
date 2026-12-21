@@ -1,3 +1,11 @@
+**Hawley’s Advice to His Party After the Midterms**\
+`Readers respond to a guest essay by Senator Josh Hawley, Republican of Missouri, urging his party to change course. Also: Animal organ transplants; antihero worship.`\
+https://www.nytimes.com/2026/12/21/opinion/hawley-working-families.html
+
+**Israel Boosts Security Around Minister Amid Right-Wing Protests**\
+`Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.`\
+https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html
+
 **Pictures From the Life and Career of Frankie Valli**\
 `Scenes from the career of Frankie Valli.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-pictures.html
