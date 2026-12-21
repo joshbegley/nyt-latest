@@ -1,3 +1,7 @@
+**Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?**\
+`He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.`\
+https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html
+
 **They Warned Other Immigrants About ICE. Then They Were Detained.**\
 `Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.`\
 https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html
