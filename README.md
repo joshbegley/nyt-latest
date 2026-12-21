@@ -1,3 +1,7 @@
+**China Confirms 3 MERS Cases, Its First in More than a Decade**\
+`Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.`\
+https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html
+
 **How a Public High School Teacher Lives on $86,000 in Greenpoint**\
 `Brooke Alexander walks dogs and carefully plans meals so she can enjoy the amenities of Greenpoint on a teacher’s salary.`\
 https://www.nytimes.com/interactive/2026/12/21/nyregion/nyc-budgeting-affordability-alexander.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html
 **As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants**\
 `The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.`\
 https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html
-
-**Corrections: Dec. 20, 2026**\
-`Corrections that appeared in print on Sunday, Dec. 20, 2026.`\
-https://www.nytimes.com/2026/12/20/pageoneplus/corrections-dec-20-2026.html
 
