@@ -1,3 +1,7 @@
+**The Case for Marking the Darkest Moment of the Year**\
+`Enjoy the rest, peace and gentle creativity that the darkness brings.`\
+https://www.nytimes.com/2026/12/21/opinion/the-case-for-marking-midwinter.html
+
 **Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas**\
 `Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”`\
 https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html
