@@ -1,3 +1,7 @@
+**After Long Standstill, Federal Election Commission Can Resume Its Work**\
+`The Senate confirmed two new Federal Election Commission members, restoring the agency’s ability to resume its work after nearly 20 months at a standstill. But it could still face gridlock.`\
+https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html
+
 **Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It**\
 `Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.`\
 https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html
