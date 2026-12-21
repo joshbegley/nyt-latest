@@ -1,3 +1,23 @@
+**The Web of Influence Revealed in the Epstein Files**\
+`New York Times reporters analyzed federal documents to answer one of the biggest questions surrounding Jeffrey Epstein: Was there really a client list?`\
+https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html
+
+**Trump Officials Celebrate Immigrant Exodus, and Iran’s Big Bet on Gold**\
+`Plus, a Hallmark Christmas cruise?`\
+https://www.nytimes.com/2026/12/21/podcasts/the-headlines/trump-administration-immigration-exodus-iran-gold-hallmark-cruise.html
+
+**NYT Connections Answers for December 22, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 22, 2026.`\
+https://www.nytimes.com/2026/12/21/crosswords/connections-companion-1290.html
+
+**NYT Strands Hints for December 22, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 22, 2026.`\
+https://www.nytimes.com/2026/12/21/crosswords/strands-sidekick-1024.html
+
+**Today’s Wordle Hints for December 22, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 22, 2026.`\
+https://www.nytimes.com/2026/12/21/crosswords/wordle-review-2012.html
+
 **What We Know About Iran’s Military Budget**\
 `The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.`\
 https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html
@@ -169,24 +189,4 @@ https://www.nytimes.com/2026/12/21/nyregion/cornell-fraternities-donors-jane-doe
 **Mamdani Struggles to Handle the Heat of New York’s Racial Politics**\
 `Mayor Zohran Mamdani’s critics say he has been unsure in navigating racial and ethnic dynamics in one of the most diverse cities in the world.`\
 https://www.nytimes.com/2026/12/21/nyregion/mamdani-jacky-liang-racial-politics.html
-
-**NYT Spelling Bee Answers for December 21, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/21/crosswords/spelling-bee-forum.html
-
-**Frankie Valli of the Four Seasons Dies at 92**\
-`Frankie Valli, the singer whose three-octave range and soaring falsetto helped define the Four Seasons, died on Sunday at 92.`\
-https://www.nytimes.com/video/obituaries/100000011357734/frankie-valli-dead.html
-
-**Former L.A. Mayor Karen Bass Joins High-Powered Political Firm**\
-`Days after leaving office, Ms. Bass joined the consulting firm Actum and plans to work in California and Washington, D.C.`\
-https://www.nytimes.com/2026/12/21/us/karen-bass-mayor-consultant.html
-
-**Every Day I Stumble Over My History**\
-`I directed a play about the Holocaust. It brought up questions about today.`\
-https://www.nytimes.com/2026/12/21/opinion/every-day-i-stumble-over-my-history.html
-
-**Christmas Football and 5 More Shows to Watch on TV This Week**\
-`Netflix will air two games, followed by one on Fox. And Harry Potter is returning to the small screen in a new series from HBO Max.`\
-https://www.nytimes.com/2026/12/21/arts/television/christmas-football-and-5-more-shows-to-watch-on-tv-this-week.html
 

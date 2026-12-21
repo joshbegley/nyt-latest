@@ -1,3 +1,23 @@
+**The Web of Influence Revealed in the Epstein Files**\
+`New York Times reporters analyzed federal documents to answer one of the biggest questions surrounding Jeffrey Epstein: Was there really a client list?`\
+https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html
+
+**Trump Officials Celebrate Immigrant Exodus, and Iran’s Big Bet on Gold**\
+`Plus, a Hallmark Christmas cruise?`\
+https://www.nytimes.com/2026/12/21/podcasts/the-headlines/trump-administration-immigration-exodus-iran-gold-hallmark-cruise.html
+
+**NYT Connections Answers for December 22, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 22, 2026.`\
+https://www.nytimes.com/2026/12/21/crosswords/connections-companion-1290.html
+
+**NYT Strands Hints for December 22, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 22, 2026.`\
+https://www.nytimes.com/2026/12/21/crosswords/strands-sidekick-1024.html
+
+**Today’s Wordle Hints for December 22, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 22, 2026.`\
+https://www.nytimes.com/2026/12/21/crosswords/wordle-review-2012.html
+
 **Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices**\
 `An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.`\
 https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html
