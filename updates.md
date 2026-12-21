@@ -1,3 +1,7 @@
+**Frankie Valli’s 6 Essential Songs, From ‘Sherry’ to ‘Grease’**\
+`The singer’s soaring falsetto and wide range, with the Four Seasons and as a solo act, made him one of the defining voices of American pop, rock and soul in the 1960s and 1970s.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html
+
 **Awkward Dinners**\
 `More holiday gatherings are around the corner.`\
 https://www.nytimes.com/2026/12/21/briefing/awkward-dinners.html
