@@ -1,3 +1,7 @@
+**Attorney General Accuses School District on Long Island of Ignoring Sexual Misconduct**\
+`A report from the New York State attorney general found administrators in Babylon on Long Island failed to respond to complaints about teachers for decades.`\
+https://www.nytimes.com/2026/12/21/nyregion/babylon-school-district-sexual-misconduct.html
+
 **Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak**\
 `The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.`\
 https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html
@@ -27,7 +31,7 @@ https://www.nytimes.com/2026/12/21/opinion/hawley-working-families.html
 https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html
 
 **Pictures From the Life and Career of Frankie Valli**\
-`Scenes from the career of Frankie Valli.`\
+`Scenes from the career of the Four Seasons frontman.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-pictures.html
 
 **Senate Confirms Dr. Nicole Saphier as Trump’s Surgeon General**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-tak
 **Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine**\
 `An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.`\
 https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html
-
-**Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy**\
-`Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.`\
-https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html
 
