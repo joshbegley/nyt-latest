@@ -1,3 +1,7 @@
+**4 Men Charged After Florida Camper Is Fatally Shot in Tent From 160 Yards Away**\
+`The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida State University student.`\
+https://www.nytimes.com/2026/12/21/us/florida-campsite-shooting-arrests.html
+
 **Hampshire College, an ‘Improbable, Poetic Place,’ Closes Down**\
 `The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.`\
 https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html

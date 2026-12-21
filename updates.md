@@ -1,3 +1,11 @@
+**Hampshire College, an ‘Improbable, Poetic Place,’ Closes Down**\
+`The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.`\
+https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html
+
+**Candice Bergen Bids Farewell to Her Central Park-Facing Home**\
+`Kenneth Griffin sold his Manhattan duplex to Woody Johnson, the football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig’s latest flip flopped.`\
+https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html
+
 **Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’**\
 `In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.`\
 https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html
