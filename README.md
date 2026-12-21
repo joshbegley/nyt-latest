@@ -1,3 +1,7 @@
+**Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court**\
+`Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops grocery store in 2022. Now he may face the death penalty.`\
+https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html
+
 **Students Solve Cold Case, Finding New York Artist Missing Since 2023**\
 `Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.`\
 https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-t
 **‘This Is Not the Garden of Heroes,’ but It Looks a Lot Like It**\
 `The Trump administration has insisted a new plan is not what it appears to be, while rushing it toward a vote on New Year’s Eve.`\
 https://www.nytimes.com/interactive/2026/12/21/upshot/garden-of-heroes.html
-
-**The Irreplaceable Eyewitness**\
-`As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.`\
-https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html
 
