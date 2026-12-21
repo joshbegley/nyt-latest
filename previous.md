@@ -1,3 +1,127 @@
+**Five Takeaways From the Times Investigation Into David Ellison’s Megamerger**\
+`With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.`\
+https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html
+
+**What You Could Get in First Class on Your Domestic Flight**\
+`More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?`\
+https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html
+
+**Candice Bergen Bids Farewell to Her Central Park-Facing Home**\
+`Kenneth Griffin sold his Manhattan duplex to Woody Johnson, football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig latest flip flopped.`\
+https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html
+
+**How a Singing Shark Canceled by the Kennedy Center Resurfaced**\
+`Two years after a major setback, “Finn” is getting a full-scale Off Broadway production at Atlantic Theater Company in New York.`\
+https://www.nytimes.com/2026/12/21/theater/finn-musical-kennedy-center-atlantic-theater.html
+
+**Will the Mayor’s Plan to Overhaul Schools Make a Difference?**\
+`Mayor Zohran Mamdani and the schools chancellor, Kamar Samuels, unveiled their vision for the nation’s largest school system. Here’s what’s in it.`\
+https://www.nytimes.com/2026/12/21/nyregion/mamdani-school-plan.html
+
+**Do I Have to Wear an Ugly Holiday Sweater to My Office Party?**\
+`A reader is frustrated by a workplace party dress code.`\
+https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html
+
+**The Case for Marking Midwinter**\
+`Enjoy the rest, peace and gentle creativity that the darkness brings.`\
+https://www.nytimes.com/2026/12/21/opinion/the-case-for-marking-midwinter.html
+
+**In 2026, Fans Uplifted Authentic Pop Stars**\
+`Although they’ve been making music for over a decade, the pop stars Zara Larsson, Slayyyter and Tinashe did not achieve lasting mainstream success until this year. Our music critic Lindsay Zoladz dives into how internet culture has helped these artists’ careers and how they have leaned into this moment.`\
+https://www.nytimes.com/video/arts/music/100000011340644/in-2026-fans-uplifted-authentic-pop-stars.html
+
+**Trump Lost the Midterms, But He’s Still Acting Like He’s Popular.**\
+`As voters cringe, the president preens.`\
+https://www.nytimes.com/2026/12/21/opinion/trump-midterms.html
+
+**Joseph Kahn on How The Times Went Global**\
+`As The New York Times celebrates its 175th anniversary, Joseph Kahn, its executive editor, looks back to the last century, when the paper set its sights on expanding around the world.`\
+https://www.nytimes.com/video/insider/100000011337105/joseph-kahn-on-how-the-times-went-global.html
+
+**How Did the Chile Cross the Globe?**\
+`A new book from the scholar Andrew Dalby posits a different theory of how the spice conquered the world.`\
+https://www.nytimes.com/2026/12/21/dining/how-did-the-chile-cross-the-globe.html
+
+**The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More**\
+`From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.`\
+https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html
+
+**Mamdani’s New York, One Year Later**\
+`This week on “METRO,” is New York’s celebrity mayor actually getting anything done?`\
+https://www.nytimes.com/2026/12/21/podcasts/mamdanis-new-york-one-year-later.html
+
+**On Trump Vouchers, Democrats Should Take the Money and Sue**\
+`Why the court would probably side with Democratic governors against Trump on the federal school voucher program.`\
+https://www.nytimes.com/2026/12/21/opinion/on-trump-vouchers-democrats-should-take-the-money-and-sue.html
+
+**Word of the Day: solstice**\
+`This word has appeared in 42 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/21/learning/word-of-the-day-solstice.html
+
+**The Billionaire at the Center of Russia’s Weapons Deals With Iran**\
+`The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.`\
+https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html
+
+**AI, ICE and SNL: What Americans Discussed at Thanksgiving Dinner in 2026**\
+`Round 2 of holiday gatherings are right around the corner. To prepare, we asked readers what came up for discussion at their Thanksgiving tables this year.`\
+https://www.nytimes.com/2026/12/21/style/holiday-family-conversation-topics-thanksgiving-christmas.html
+
+**Trump’s Immigration Push Is ‘Crushing’ U.S. Attorney’s Offices**\
+`An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.`\
+https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html
+
+**Robert Carter Retires From Les Ballets Trockadero de Monte Carlo**\
+`Robert Carter is retiring from the comic, all-male troupe Les Ballets Trockadero de Monte Carlo, which he helped to change “from being a potential career killer to a career option.”`\
+https://www.nytimes.com/2026/12/21/arts/dance/robert-carter-retires-trockadero-ballet.html
+
+**In 2026, Pop’s Hardest Workers Finally Got Their Glow Up**\
+`As Tinashe, Slayyyter and Zara Larsson broke through to the mainstream, their past toiling became a virtue.`\
+https://www.nytimes.com/2026/12/21/arts/music/tinashe-slayyyter-zara-larsson-pop-breakout.html
+
+**The Most Anticipated Book Adaptations of 2027: Movies and TV Shows**\
+`“Children of Blood and Bone,” “Neuromancer” and “The Magician’s Nephew” are some of the year’s most anticipated adaptations.`\
+https://www.nytimes.com/2026/12/21/books/book-movie-tv-adaptations-2027.html
+
+**This Is American Income Inequality. Where Do You Stand?**\
+`Americans underestimate how much money rich people make. This visualization makes it clear.`\
+https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html
+
+**Data Center Developers Bet Texas Democrats Won’t Derail Them**\
+`The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.`\
+https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html
+
+**Read These Books Before They Hit Screens in 2027**\
+`Jennifer Harlan, an editor at The New York Times Book Review, recommends three books to read before their film adaptations premiere in early 2027.`\
+https://www.nytimes.com/video/books/100000011268533/read-these-books-before-they-hit-screens-in-2027.html
+
+**David Ellison’s Scorched-Earth Campaign to Forge a Media Empire**\
+`The inside story of the norm-shattering $111 billion deal to form what could be the world’s most powerful media company.`\
+https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html
+
+**Renell Medrano Makes Celebrities Look Like Regular People**\
+`Renell Medrano strips away the sheen of celebrity, even as she’s shooting A-listers for glossy magazines and record labels.`\
+https://www.nytimes.com/2026/12/21/style/renell-medrano-photographer-ice-magazine.html
+
+**Do Any Hangover Supplements Really Work?**\
+`They’re marketed as helping to metabolize alcohol and minimizing headaches, thirst and other symptoms. Here’s what experts say about them.`\
+https://www.nytimes.com/2026/12/21/well/do-any-hangover-supplements-really-work.html
+
+**What Came Before the Big Bang? And 10 More Cosmic Mysteries.**\
+`The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.`\
+https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html
+
+**Switched at Birth, They Are Forging an Uneasy Partnership**\
+`Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship with each other and the past.`\
+https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html
+
+**New Mexico Democrats Use Oil and Gas Wealth to Bankroll Growing Wish List**\
+`Democrats taking control elsewhere will confront tight budgets. In this state, the main question is how to spend $75 billion in oil and gas wealth.`\
+https://www.nytimes.com/2026/12/21/us/new-mexico-oil-gas-money-democrats-funding.html
+
+**What If Dark Matter Doesn’t Actually Exist?**\
+`Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.`\
+https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html
+
 **China Confirms 3 MERS Cases, Its First in More than a Decade**\
 `Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.`\
 https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html
@@ -65,136 +189,4 @@ https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senat
 **Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law**\
 `Matthew Zandi, nominated to an Equal Employment Opportunity Commission, had declined to say in written remarks whether it was illegal to fire workers for becoming pregnant.`\
 https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html
-
-**Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes**\
-`There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.`\
-https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html
-
-**NYT Crossword Answers for Dec. 21, 2026**\
-`Alessandro Zamora debuts in the New York Times Crossword.`\
-https://www.nytimes.com/2026/12/20/crosswords/daily-puzzle-2026-12-21.html
-
-**JD Vance Heckled at Turning Point Conference**\
-`A year after Charlie Kirk’s widow endorsed him for president at Turning Point’s AmericaFest, Vice President JD Vance was met with hecklers and mixed reactions at the event. Our political correspondent Emily Davies was in attendance.`\
-https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html
-
-**John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming**\
-`At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.`\
-https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html
-
-**A Deadly Virus Nears a Megacity**\
-`Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.`\
-https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html
-
-**Hochul Vetoes Plug-In Solar Bill Over Safety Concerns**\
-`Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.`\
-https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html
-
-**Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright**\
-`A team of historians and researchers discovered a cargo ship that sank in Lake Superior nearly 150 years ago.`\
-https://www.nytimes.com/video/us/100000011356456/lake-superior-shipwreck-found.html
-
-**South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’**\
-`In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”`\
-https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html
-
-**Hezbollah Supporters Protest Lebanon’s Government**\
-`Thousands of supporters of the Iran-backed Hezbollah militia turned out for their largest demonstration in weeks as a confrontation over a government push to disarm the group deepens.`\
-https://www.nytimes.com/video/world/middleeast/100000011356983/pro-hezbollah-protests-lebanon.html
-
-**Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.**\
-`Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.`\
-https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html
-
-**Ukraine Launches Fresh Strikes on Key Crimean Bridge**\
-`Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.`\
-https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html
-
-**Senators Ban Sexual Relationships With Their Employees**\
-`The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.`\
-https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html
-
-**It’s Time for Tamales**\
-`Rick Martínez’s recipe, made with braised pork and red chile sauce, is a classic example of the form.`\
-https://www.nytimes.com/2026/12/20/dining/its-time-for-tamales.html
-
-**Will the Supreme Court Give Trump License to Slander Anyone He Wants?**\
-`This is no way to run a democracy.`\
-https://www.nytimes.com/2026/12/20/opinion/supreme-court-trump-carroll.html
-
-**We Wish You a Merry Weeknight Dinner**\
-`Classic shrimp scampi, sheet-pan roast chicken and salmon with green beans in red pepper sauce are fast and festive.`\
-https://www.nytimes.com/2026/12/20/dining/we-wish-you-a-merry-weeknight-dinner.html
-
-**T Magazine’s Favorite Homes From 2026**\
-`From a dilapidated English manor to a futuristic home in Mexico City, these properties were hard to forget.`\
-https://www.nytimes.com/2026/12/20/t-magazine/favorite-houses.html
-
-**What’s Driving Health Care Costs So High?**\
-`Readers respond to “It Costs $55,000 for a Family’s Health Care. No Wonder People Are Livid,” an Opinion guest essay by Dr. Aaron E. Carroll.`\
-https://www.nytimes.com/2026/12/20/opinion/health-care-costs.html
-
-**SNL Recap: Timothée Chalamet Shares Candid Remarks About A.I. and Pete Davidson Cameos as Lutnick**\
-`Davidson was the latest “Saturday Night Live” alum to appear in a sketch about the Nvidia scandal. And the host, Timothée Chalamet, had some candid remarks about A.I.`\
-https://www.nytimes.com/2026/12/20/arts/television/snl-pete-davidson-timothee-chalamet-nvidia-ai.html
-
-**Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again**\
-`Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.`\
-https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html
-
-**Dream Jobs**\
-`What’s it like to test products for a living?`\
-https://www.nytimes.com/2026/12/20/briefing/dream-jobs.html
-
-**Hezbollah Supporters Protest Lebanese Government in Beirut**\
-`The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.`\
-https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html
-
-**The Alex Pretti Case Is the Most Important Murder Case in America**\
-`Can there be justice for Alex Pretti?`\
-https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html
-
-**The Gilded Age is Actually A Black Show**\
-`Phylicia Rashad’s presence in this 1880s world foreshadows the arrival of Clair Huxtable a century later.`\
-https://www.nytimes.com/2026/12/20/opinion/gilded-age-phylicia-rashad-black.html
-
-**‘The Good List’ Will Make Your Life Better in 2027**\
-`‘The Good List’ chronicles the small ways we can bring joy to our everyday lives.`\
-https://www.nytimes.com/2026/12/20/podcasts/the-daily/this-list-will-make-your-life-better-in-2027.html
-
-**We Should Treat Divorce Like the Tragedy It Is**\
-`The case for a solemn breakup.`\
-https://www.nytimes.com/2026/12/20/opinion/divorce-parties-marriage.html
-
-**The Urge to Build Is Not Just a Trump Thing**\
-`Industrial policy has become one of few areas of true bipartisan cooperation.`\
-https://www.nytimes.com/2026/12/20/opinion/trump-republicans-democrats-industrial-policy.html
-
-**NYT Connections Answers for December 21, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
-https://www.nytimes.com/2026/12/20/crosswords/connections-companion-1289.html
-
-**Today’s Wordle Hints for December 21, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
-https://www.nytimes.com/2026/12/20/crosswords/wordle-review-2011.html
-
-**I Gatekeep All My Favorite Things. Here’s Why You Should, Too.**\
-`When taste is a byproduct of influence, rather than experience, it ultimately says little about us.`\
-https://www.nytimes.com/2026/12/20/opinion/gatekeep-favorite-things-influence-experience.html
-
-**NYT Strands Hints for December 21, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 21, 2026.`\
-https://www.nytimes.com/2026/12/20/crosswords/strands-sidekick-1023.html
-
-**Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak**\
-`The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.`\
-https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html
-
-**Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating From College, Police Say**\
-`The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.`\
-https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html
-
-**As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants**\
-`The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.`\
-https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html
 
