@@ -1,3 +1,7 @@
+**Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices**\
+`An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.`\
+https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html
+
 **Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump**\
 `Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.`\
 https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html

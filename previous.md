@@ -98,7 +98,7 @@ https://www.nytimes.com/2026/12/21/style/holiday-family-conversation-topics-than
 `The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.`\
 https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html
 
-**Trump’s Immigration Push Is ‘Crushing’ U.S. Attorney’s Offices**\
+**Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices**\
 `An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.`\
 https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html
 
