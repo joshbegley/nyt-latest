@@ -1,3 +1,23 @@
+**Frankie Valli, Sky-High Voice of the Four Seasons, Has Died**\
+`His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html
+
+**Trump Administration Pressures E.U. on Migration With Questionnaire**\
+`In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.`\
+https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html
+
+**U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks**\
+`The Gisèle Pelicot case was initially viewed by many as an aberration. But the British authorities say drug-facilitated sexual offending is more widespread than previously thought.`\
+https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html
+
+**India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts**\
+`New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.`\
+https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html
+
+**From the Front Page: The Bombing of Pan Am Flight 103 on Dec. 21, 1988**\
+`The terrorist attack killed 270 people aboard the plane and on the ground in Lockerbie, Scotland.`\
+https://www.nytimes.com/2026/12/21/learning/from-the-front-page-the-bombing-of-pan-am-flight-103-on-dec-21-1988.html
+
 **Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It**\
 `Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.`\
 https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html
 **Book Review: ‘The City Without Jews,’ by Douglas Smith**\
 `A new book by Douglas Smith delivers a chilling account of how the murderous cruelty directed at the city’s Jews was exported to the rest of the Reich.`\
 https://www.nytimes.com/2026/12/20/books/review/the-city-without-jews-douglas-smith.html
-
-**Under Trump, Efforts to Dispose of Military Explosives Have Stalled**\
-`The controversial decision in Iowa last month to blow up old military explosives raised calls for safer disposal methods. Two such efforts have been delayed.`\
-https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html
-
-**December Is Peak Proposal Season in New York City**\
-`The holidays have become proposal crunchtime, and New York City locales are among the most popular and competitive backdrops for couples.`\
-https://www.nytimes.com/2026/12/20/style/holiday-proposals-new-york.html
-
-**In These Comedian Documentaries, There’s a Price to Pay and It’s in Cash**\
-`Films involving Nathan Fielder, Dane Cook and Maria Bamford make fees for participation an explicit subject, adding layers of complication.`\
-https://www.nytimes.com/2026/12/20/movies/you-can-see-everything-dane-cook-funny-money-maria-bamford.html
-
-**Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.**\
-`A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.`\
-https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html
-
-**How Black Voter Turnout in the Midterm Elections Drove Wins in the South**\
-`Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.`\
-https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html
 
