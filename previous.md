@@ -1,3 +1,11 @@
+**Storm Leaves Nearly 400,000 Without Power Around Seattle**\
+`A pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
+https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html
+
+**Vote for Your Favorite Movies of 2026**\
+`The critics have had their say. Now it’s your turn. What movies released in 2026 do you consider the best?`\
+https://www.nytimes.com/interactive/2026/12/21/movies/vote-best-movies-2026.html
+
 **Trump Administration Proposes Paying Married Stay-at-Home Parents**\
 `The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant parents from the benefits.`\
 https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html
@@ -103,7 +111,7 @@ https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html
 https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html
 
 **Candice Bergen Bids Farewell to Her Central Park-Facing Home**\
-`Kenneth Griffin sold his Manhattan duplex to Woody Johnson, football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig latest flip flopped.`\
+`Kenneth Griffin sold his Manhattan duplex to Woody Johnson, the football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig latest flip flopped.`\
 https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html
 
 **How a Singing Shark Canceled by the Kennedy Center Resurfaced**\
@@ -177,12 +185,4 @@ https://www.nytimes.com/2026/12/21/arts/music/tinashe-slayyyter-zara-larsson-pop
 **The Most Anticipated Book Adaptations of 2027: Movies and TV Shows**\
 `“Children of Blood and Bone,” “Neuromancer” and “The Magician’s Nephew” are some of the year’s most anticipated adaptations.`\
 https://www.nytimes.com/2026/12/21/books/book-movie-tv-adaptations-2027.html
-
-**This Is American Income Inequality. Where Do You Stand?**\
-`Americans underestimate how much money rich people make. This visualization makes it clear.`\
-https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html
-
-**Data Center Developers Bet Texas Democrats Won’t Derail Them**\
-`The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.`\
-https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html
 

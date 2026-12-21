@@ -1,3 +1,15 @@
+**Storm Leaves Nearly 400,000 Without Power Around Seattle**\
+`A pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
+https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html
+
+**Vote for Your Favorite Movies of 2026**\
+`The critics have had their say. Now it’s your turn. What movies released in 2026 do you consider the best?`\
+https://www.nytimes.com/interactive/2026/12/21/movies/vote-best-movies-2026.html
+
+**Candice Bergen Bids Farewell to Her Central Park-Facing Home**\
+`Kenneth Griffin sold his Manhattan duplex to Woody Johnson, the football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig latest flip flopped.`\
+https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html
+
 **Trump Administration Proposes Paying Married Stay-at-Home Parents**\
 `The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant parents from the benefits.`\
 https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html
