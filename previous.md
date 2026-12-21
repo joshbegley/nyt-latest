@@ -1,3 +1,7 @@
+**Frankie Valli Gave New Jersey Something to Celebrate**\
+`With a piercing falsetto and working-class grit, the Four Seasons frontman gave the East Coast an unmistakable sound of its own.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-new-jersey.html
+
 **Male Beauty Influencer Clavicular Pleads Not Guilty to a New Rape Charge**\
 `The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.`\
 https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html
@@ -162,7 +166,7 @@ https://www.nytimes.com/2026/12/21/realestate/she-turned-mary-kate-olsens-shelve
 `It’s about honor.`\
 https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html
 
-**Five Takeaways From the Times Investigation Into David Ellison’s Megamerger**\
+**Five Takeaways From the Times Examination Into David Ellison’s Megamerger**\
 `With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.`\
 https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/21/nyregion/mamdani-school-plan.html
 **Do I Have to Wear an Ugly Holiday Sweater to My Office Party?**\
 `A reader is frustrated by a workplace party dress code.`\
 https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html
-
-**The Case for Marking the Darkest Moment of the Year**\
-`Enjoy the rest, peace and gentle creativity that the darkness brings.`\
-https://www.nytimes.com/2026/12/21/opinion/the-case-for-marking-midwinter.html
 

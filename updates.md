@@ -1,3 +1,11 @@
+**Frankie Valli Gave New Jersey Something to Celebrate**\
+`With a piercing falsetto and working-class grit, the Four Seasons frontman gave the East Coast an unmistakable sound of its own.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-new-jersey.html
+
+**Five Takeaways From the Times Examination Into David Ellison’s Megamerger**\
+`With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.`\
+https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html
+
 **Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men**\
 `Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.`\
 https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
