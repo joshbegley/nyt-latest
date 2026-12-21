@@ -1,3 +1,11 @@
+**Attorney General Accuses School District on Long Island of Ignoring Sexual Misconduct**\
+`A report from the New York State attorney general found administrators in Babylon on Long Island failed to respond to complaints about teachers for decades.`\
+https://www.nytimes.com/2026/12/21/nyregion/babylon-school-district-sexual-misconduct.html
+
+**Pictures From the Life and Career of Frankie Valli**\
+`Scenes from the career of the Four Seasons frontman.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-pictures.html
+
 **Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak**\
 `The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.`\
 https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html

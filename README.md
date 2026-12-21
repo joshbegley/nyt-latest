@@ -1,3 +1,11 @@
+**America’s New Grip on Cuba**\
+`The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.`\
+https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html
+
+**Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time**\
+`Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”`\
+https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html
+
 **Attorney General Accuses School District on Long Island of Ignoring Sexual Misconduct**\
 `A report from the New York State attorney general found administrators in Babylon on Long Island failed to respond to complaints about teachers for decades.`\
 https://www.nytimes.com/2026/12/21/nyregion/babylon-school-district-sexual-misconduct.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/21/crosswords/strands-sidekick-1024.html
 **Today’s Wordle Hints for December 22, 2026**\
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 22, 2026.`\
 https://www.nytimes.com/2026/12/21/crosswords/wordle-review-2012.html
-
-**What We Know About Iran’s Military Budget**\
-`The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.`\
-https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html
-
-**Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine**\
-`An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.`\
-https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html
 
