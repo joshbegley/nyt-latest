@@ -1,3 +1,7 @@
+**After Long Standstill, Federal Election Commission Can Resume Its Work**\
+`The Senate confirmed two new Federal Election Commission members, restoring the agency’s quorum after nearly 20 months without one. But it could still face gridlock.`\
+https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html
+
 **Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law**\
 `Matthew Zandi, nominated to an Equal Employment Opportunity Commission, had declined to say in written remarks whether it was illegal to fire workers for becoming pregnant.`\
 https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-tur
 **Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49**\
 `Her motto was “I can do hard things,” and she did, working long shifts and making remote home visits. On Oct. 31, she went for a run and didn’t return.`\
 https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html
-
-**Forced to Take Early Retirement, and Taking a Hit to Their Savings**\
-`Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.`\
-https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html
 
