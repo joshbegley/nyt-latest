@@ -1,3 +1,7 @@
+**Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court**\
+`Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops supermarket in 2022. Now he may face the death penalty.`\
+https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html
+
 **2026: The Year in Visual Stories and Graphics**\
 `Selected Times graphics, visualizations and multimedia stories published this year.`\
 https://www.nytimes.com/interactive/2026/12/21/us/year-in-graphics-2026.html

@@ -31,7 +31,7 @@ https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monox
 https://www.nytimes.com/2026/12/21/theater/jersey-boys-frankie-valli-broadway.html
 
 **Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court**\
-`Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops grocery store in 2022. Now he may face the death penalty.`\
+`Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops supermarket in 2022. Now he may face the death penalty.`\
 https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html
 
 **Students Solve Cold Case, Finding New York Artist Missing Since 2023**\
