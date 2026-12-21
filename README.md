@@ -1,3 +1,11 @@
+**Hawley’s Advice to His Party After the Midterms**\
+`Readers respond to a guest essay by Senator Josh Hawley, Republican of Missouri, urging his party to change course. Also: Animal organ transplants; antihero worship.`\
+https://www.nytimes.com/2026/12/21/opinion/hawley-working-families.html
+
+**Israel Boosts Security Around Minister Amid Right-Wing Protests**\
+`Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.`\
+https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html
+
 **Pictures From the Life and Career of Frankie Valli**\
 `Scenes from the career of Frankie Valli.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-pictures.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/21/realestate/she-turned-mary-kate-olsens-shelve
 **Something Very Disturbing Happened to My Favorite Movie**\
 `It’s about honor.`\
 https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html
-
-**Five Takeaways From the Times Examination Into David Ellison’s Megamerger**\
-`With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.`\
-https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html
-
-**What You Could Get in First Class on Your Domestic Flight**\
-`More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?`\
-https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html
 
