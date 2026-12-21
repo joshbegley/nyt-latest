@@ -1,4 +1,4 @@
-**After Two Years and Three Nominees, America Has a Surgeon General**\
+**Senate Confirms Dr. Nicole Saphier as Trump’s Surgeon General**\
 `As part of a last-minute rush to fill health vacancies, Senate Republicans on Sunday confirmed Dr. Nicole Saphier, a radiologist and former Fox News contributor.`\
 https://www.nytimes.com/2026/12/21/health/surgeon-general-nicole-saphier.html
 

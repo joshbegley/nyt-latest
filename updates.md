@@ -1,3 +1,7 @@
+**Storm in Seattle Leaves Travelers Stranded and 300,000 Without Power**\
+`An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
+https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html
+
 **After Two Years and Three Nominees, America Has a Surgeon General**\
 `As part of a last-minute rush to fill health vacancies, Senate Republicans on Sunday confirmed Dr. Nicole Saphier, a radiologist and former Fox News contributor.`\
 https://www.nytimes.com/2026/12/21/health/surgeon-general-nicole-saphier.html
