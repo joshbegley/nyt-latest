@@ -78,7 +78,7 @@ https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.
 `Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”`\
 https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html
 
-**Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others**\
+**Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men**\
 `Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.`\
 https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
 
