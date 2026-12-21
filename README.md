@@ -1,4 +1,8 @@
-**One Way to Get a Climate Grant Back: Call it Something Else**\
+**Winter Storm Causes Travel Chaos in Seattle**\
+`Passengers were stuck for hours on the tarmac at Seattle-Tacoma International Airport as a snowstorm brought travel chaos to the region.`\
+https://www.nytimes.com/video/world/americas/100000011357894/weather-seattle-airport-snow-storm.html
+
+**One Way to Get a Climate Grant Back: Call It Something Else**\
 `Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.`\
 https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/21/arts/dance/robert-carter-retires-trockadero-b
 **In 2026, Pop’s Hardest Workers Finally Got Their Glow Up**\
 `As Tinashe, Slayyyter and Zara Larsson broke through to the mainstream, their past toiling became a virtue.`\
 https://www.nytimes.com/2026/12/21/arts/music/tinashe-slayyyter-zara-larsson-pop-breakout.html
-
-**The Most Anticipated Book Adaptations of 2027: Movies and TV Shows**\
-`“Children of Blood and Bone,” “Neuromancer” and “The Magician’s Nephew” are some of the year’s most anticipated adaptations.`\
-https://www.nytimes.com/2026/12/21/books/book-movie-tv-adaptations-2027.html
 
