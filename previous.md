@@ -1,3 +1,7 @@
+**Former L.A. Mayor Karen Bass Joins High-Powered Political Firm**\
+`Days after leaving office, Ms. Bass joined the consulting firm Actum and plans to work in California and Washington, D.C.`\
+https://www.nytimes.com/2026/12/21/us/karen-bass-mayor-consultant.html
+
 **Every Day I Stumble Over My History**\
 `I directed a play about the Holocaust. It brought up questions about today.`\
 https://www.nytimes.com/2026/12/21/opinion/every-day-i-stumble-over-my-history.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html
 **Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.**\
 `Chloé and Maud Arnold, who star in a new romantic holiday comedy, are increasingly becoming associated with the Christmas season.`\
 https://www.nytimes.com/2026/12/20/arts/dance/two-sisters-built-a-tap-dance-empire-debbie-allen-showed-them-the-way.html
-
-**President Kennedy’s Crocodile Briefcase, a ‘Constant Companion,’ Is Back on the Auction Block**\
-`A satchel that held confidential memos and private exchanges passed from John F. Kennedy’s personal secretary, Evelyn Lincoln, to a collector who sold it in 1998. Its estimated value now: more than $2 million.`\
-https://www.nytimes.com/2026/12/20/arts/design/president-kennedys-crocodile-briefcase-a-constant-companion-is-back-on-the-auction-block.html
 

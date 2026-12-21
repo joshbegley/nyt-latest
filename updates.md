@@ -1,3 +1,7 @@
+**Former L.A. Mayor Karen Bass Joins High-Powered Political Firm**\
+`Days after leaving office, Ms. Bass joined the consulting firm Actum and plans to work in California and Washington, D.C.`\
+https://www.nytimes.com/2026/12/21/us/karen-bass-mayor-consultant.html
+
 **Every Day I Stumble Over My History**\
 `I directed a play about the Holocaust. It brought up questions about today.`\
 https://www.nytimes.com/2026/12/21/opinion/every-day-i-stumble-over-my-history.html
