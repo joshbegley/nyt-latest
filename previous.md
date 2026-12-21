@@ -1,4 +1,8 @@
-**Weather Could Snarl Travel for Millions Across the U.S. This Week**\
+**Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes**\
+`A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.`\
+https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html
+
+**Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week**\
 `Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.`\
 https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/21/opinion/trump-midterms.html
 **How Did the Chile Cross the Globe?**\
 `A new book from the scholar Andrew Dalby posits a different theory of how the spice conquered the world.`\
 https://www.nytimes.com/2026/12/21/dining/how-did-the-chile-cross-the-globe.html
-
-**The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More**\
-`From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.`\
-https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html
 

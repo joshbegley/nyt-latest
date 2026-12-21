@@ -1,3 +1,11 @@
+**Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes**\
+`A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.`\
+https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html
+
+**Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week**\
+`Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.`\
+https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html
+
 **Weather Could Snarl Travel for Millions Across the U.S. This Week**\
 `Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.`\
 https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html
