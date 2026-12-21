@@ -1,3 +1,7 @@
+**United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms**\
+`The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.`\
+https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html
+
 **America’s New Grip on Cuba**\
 `The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.`\
 https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html
