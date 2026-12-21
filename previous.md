@@ -1,3 +1,7 @@
+**The Eyewitness**\
+`We take a trip to the past for The Times’s 175th anniversary.`\
+https://www.nytimes.com/2026/12/21/briefing/nyt-anniversary-china.html
+
 **The Web of Influence Revealed in the Epstein Files**\
 `New York Times reporters analyzed federal documents to answer one of the biggest questions surrounding Jeffrey Epstein: Was there really a client list?`\
 https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/interactive/2026/12/21/nyregion/nyc-budgeting-affordabil
 **Inside the Alumni Campaign to Protect Cornell’s Fraternities**\
 `As administrators rethink the university’s approach to Greek life after gang rape allegations, they face powerful resistance from alumni donors.`\
 https://www.nytimes.com/2026/12/21/nyregion/cornell-fraternities-donors-jane-doe.html
-
-**Mamdani Struggles to Handle the Heat of New York’s Racial Politics**\
-`Mayor Zohran Mamdani’s critics say he has been unsure in navigating racial and ethnic dynamics in one of the most diverse cities in the world.`\
-https://www.nytimes.com/2026/12/21/nyregion/mamdani-jacky-liang-racial-politics.html
 

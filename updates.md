@@ -1,3 +1,7 @@
+**The Eyewitness**\
+`We take a trip to the past for The Times’s 175th anniversary.`\
+https://www.nytimes.com/2026/12/21/briefing/nyt-anniversary-china.html
+
 **The Web of Influence Revealed in the Epstein Files**\
 `New York Times reporters analyzed federal documents to answer one of the biggest questions surrounding Jeffrey Epstein: Was there really a client list?`\
 https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html
