@@ -1,3 +1,7 @@
+**How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway**\
+`The cannily built bio-jukebox musical inspired by the life of Valli, who died on Sunday, continues to resonate with audiences 20 years later.`\
+https://www.nytimes.com/2026/12/21/theater/jersey-boys-frankie-valli-broadway.html
+
 **Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court**\
 `Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops grocery store in 2022. Now he may face the death penalty.`\
 https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html
