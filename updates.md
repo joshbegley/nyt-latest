@@ -1,3 +1,7 @@
+**Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’**\
+`In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.`\
+https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html
+
 **‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge**\
 `The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.`\
 https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html
