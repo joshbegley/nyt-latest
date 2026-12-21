@@ -1,3 +1,7 @@
+**‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race**\
+`Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.`\
+https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html
+
 **Lions Throttle Vikings in Key N.F.C. North Matchup**\
 `The Detroit Lions beat the Minnesota Vikings 27-24 on Sunday Night Football in a key divisional showdown.`\
 https://www.nytimes.com/video/the-athletic/100000011358336/lions-throttle-vikings-in-key-nfc-north-matchup.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/21/opinion/the-case-for-marking-midwinter.html
 **In 2026, Fans Uplifted Authentic Pop Stars**\
 `Although they’ve been making music for over a decade, the pop stars Zara Larsson, Slayyyter and Tinashe did not achieve lasting mainstream success until this year. Our music critic Lindsay Zoladz dives into how internet culture has helped these artists’ careers and how they have leaned into this moment.`\
 https://www.nytimes.com/video/arts/music/100000011340644/in-2026-fans-uplifted-authentic-pop-stars.html
-
-**Joseph Kahn on How The Times Went Global**\
-`As The New York Times celebrates its 175th anniversary, Joseph Kahn, its executive editor, looks back to the last century, when the paper set its sights on expanding around the world.`\
-https://www.nytimes.com/video/insider/100000011337105/joseph-kahn-on-how-the-times-went-global.html
 

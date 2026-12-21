@@ -1,3 +1,7 @@
+**‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race**\
+`Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.`\
+https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html
+
 **Joseph Kahn on How The Times Went Global**\
 `As The New York Times celebrates its 175th anniversary, Joseph Kahn, its executive editor, looks back to the last century, when the paper set its sights on expanding around the world.`\
 https://www.nytimes.com/video/insider/100000011337105/joseph-kahn-on-how-the-times-went-global.html
