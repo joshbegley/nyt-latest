@@ -1,3 +1,7 @@
+**Pictures From the Life and Career of Frankie Valli**\
+`Scenes from the career of Frankie Valli.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-pictures.html
+
 **Senate Confirms Dr. Nicole Saphier as Trump’s Surgeon General**\
 `As part of a last-minute rush to fill health vacancies, Senate Republicans on Sunday confirmed Dr. Nicole Saphier, a radiologist and former Fox News contributor.`\
 https://www.nytimes.com/2026/12/21/health/surgeon-general-nicole-saphier.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html
 **What You Could Get in First Class on Your Domestic Flight**\
 `More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?`\
 https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html
-
-**Candice Bergen Bids Farewell to Her Central Park-Facing Home**\
-`Kenneth Griffin sold his Manhattan duplex to Woody Johnson, the football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig’s latest flip flopped.`\
-https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html
 
