@@ -1,3 +1,7 @@
+**Hampshire College, an ‘Improbable, Poetic Place,’ Closes Down**\
+`The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.`\
+https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html
+
 **Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’**\
 `In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.`\
 https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html
@@ -179,14 +183,10 @@ https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html
 https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html
 
 **Candice Bergen Bids Farewell to Her Central Park-Facing Home**\
-`Kenneth Griffin sold his Manhattan duplex to Woody Johnson, the football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig latest flip flopped.`\
+`Kenneth Griffin sold his Manhattan duplex to Woody Johnson, the football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig’s latest flip flopped.`\
 https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html
 
 **How a Singing Shark Canceled by the Kennedy Center Resurfaced**\
 `Two years after a major setback, “Finn” is getting a full-scale Off Broadway production at Atlantic Theater Company in New York.`\
 https://www.nytimes.com/2026/12/21/theater/finn-musical-kennedy-center-atlantic-theater.html
-
-**Will the Mayor’s Plan to Overhaul Schools Make a Difference?**\
-`Mayor Zohran Mamdani and the schools chancellor, Kamar Samuels, unveiled their vision for the nation’s largest school system. Here’s what’s in it.`\
-https://www.nytimes.com/2026/12/21/nyregion/mamdani-school-plan.html
 
