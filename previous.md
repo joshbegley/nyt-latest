@@ -1,3 +1,7 @@
+**2026: The Year in Visual Stories and Graphics**\
+`Selected Times graphics, visualizations and multimedia stories published this year.`\
+https://www.nytimes.com/interactive/2026/12/21/us/year-in-graphics-2026.html
+
 **The Only Four Bags You Need in Your Arsenal**\
 `No matter the hour or occasion, one of these four most essential styles will see you through.`\
 https://www.nytimes.com/2026/12/21/t-magazine/the-only-four-bags-you-need.html
@@ -130,7 +134,7 @@ https://www.nytimes.com/video/world/americas/100000011357894/weather-seattle-air
 `Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.`\
 https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html
 
-**Storm in Seattle Leaves Travelers Stranded and 300,000 Without Power**\
+**Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power**\
 `An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
 https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-n
 **Trump Officials Celebrate Immigrant Exodus, and Iran’s Big Bet on Gold**\
 `Plus, a Hallmark Christmas cruise?`\
 https://www.nytimes.com/2026/12/21/podcasts/the-headlines/trump-administration-immigration-exodus-iran-gold-hallmark-cruise.html
-
-**NYT Connections Answers for December 22, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 22, 2026.`\
-https://www.nytimes.com/2026/12/21/crosswords/connections-companion-1290.html
 
