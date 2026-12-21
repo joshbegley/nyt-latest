@@ -1,3 +1,7 @@
+**Trump Lost the Midterms, But He’s Still Acting Like He’s Popular.**\
+`As voters cringe, the president preens.`\
+https://www.nytimes.com/2026/12/21/opinion/trump-midterms.html
+
 **Lions Throttle Vikings in Key N.F.C. North Matchup**\
 `The Detroit Lions beat the Minnesota Vikings 27-24 on Sunday Night Football in a key divisional showdown.`\
 https://www.nytimes.com/video/the-athletic/100000011358336/lions-throttle-vikings-in-key-nfc-north-matchup.html
