@@ -1,3 +1,7 @@
+**The Only Four Bags You Need in Your Arsenal**\
+`No matter the hour or occasion, one of these four most essential styles will see you through.`\
+https://www.nytimes.com/2026/12/21/t-magazine/the-only-four-bags-you-need.html
+
 **United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms**\
 `The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.`\
 https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html
