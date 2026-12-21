@@ -1,3 +1,7 @@
+**Sports Law Seen as Imperfect Solution to College Athletics Problems**\
+`The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.`\
+https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html
+
 **The Evening: Pete Hegseth’s War on a ‘Godless’ Military**\
 `Plus, young conservatives jeer JD Vance. Here’s the latest at the end of Monday.`\
 https://www.nytimes.com/2026/12/21/briefing/hegseth-vance-open-ai.html
@@ -22,8 +26,8 @@ https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html
 `Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.`\
 https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html
 
-**Congress Passes New Export Restrictions on A.I. Chips**\
-`The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access advanced chips.`\
+**House Unanimously Votes to Tighten Chip Export Restrictions**\
+`The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.`\
 https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html
 
 **Archaeologists Unveil Tomb of King Rameses II’s Wife, Son in Egypt**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-y
 **Hochul Endorses Ocasio-Cortez for N.Y. Senate Seat**\
 `Representative Alexandria Ocasio-Cortez is the strong Democratic favorite to succeed Senator Chuck Schumer, who has said he will not seek re-election in 2028.`\
 https://www.nytimes.com/2026/12/21/nyregion/hochul-aoc-senate-endorsement-new-york.html
-
-**Lance Henriksen, Known for Roles in ‘Aliens’ and ‘Millennium,’ Dies at 86**\
-`Mr. Henriksen began his acting career at the age of 30. He went on to appear in Hollywood blockbusters including “The Terminator” and “Dog Day Afternoon.”`\
-https://www.nytimes.com/2026/12/21/movies/lance-henriksen-dead.html
 
