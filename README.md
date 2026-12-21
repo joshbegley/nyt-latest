@@ -178,13 +178,13 @@ https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html
 `A new book by Douglas Smith delivers a chilling account of how the murderous cruelty directed at the city’s Jews was exported to the rest of the Reich.`\
 https://www.nytimes.com/2026/12/20/books/review/the-city-without-jews-douglas-smith.html
 
-**Under Trump, Efforts to Dispose of Military Explosives Have Stalled**\
-`The controversial decision in Iowa last month to blow up old military explosives raised calls for safer disposal methods. Two such efforts have been delayed.`\
-https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html
-
 **December Is Peak Proposal Season in New York City**\
 `The holidays have become proposal crunchtime, and New York City locales are among the most popular and competitive backdrops for couples.`\
 https://www.nytimes.com/2026/12/20/style/holiday-proposals-new-york.html
+
+**Under Trump, Efforts to Dispose of Military Explosives Have Stalled**\
+`The controversial decision in Iowa last month to blow up old military explosives raised calls for safer disposal methods. Two such efforts have been delayed.`\
+https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html
 
 **Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.**\
 `A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.`\
