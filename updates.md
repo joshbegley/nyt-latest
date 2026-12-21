@@ -1,3 +1,7 @@
+**Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump**\
+`Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.`\
+https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html
+
 **What We Know About Iran’s Military Budget**\
 `The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.`\
 https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html

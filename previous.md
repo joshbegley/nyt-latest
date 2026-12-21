@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil
 `Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.`\
 https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html
 
-**Young Conservatives See a ‘Betrayal’ by Trump That Was Costly in the Midterms**\
+**Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump**\
 `Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.`\
 https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html
 
