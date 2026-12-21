@@ -1,3 +1,11 @@
+**What We Know About Iran’s Military Budget**\
+`The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.`\
+https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html
+
+**Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine**\
+`An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.`\
+https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html
+
 **Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy**\
 `Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.`\
 https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html
