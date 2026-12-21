@@ -1,3 +1,7 @@
+**‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge**\
+`The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.`\
+https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html
+
 **Frankie Valli Gave New Jersey Something to Celebrate**\
 `With a piercing falsetto and working-class grit, the Four Seasons frontman gave the East Coast an unmistakable sound of its own.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-new-jersey.html

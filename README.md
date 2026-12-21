@@ -1,3 +1,7 @@
+**Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’**\
+`In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.`\
+https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html
+
 **Frankie Valli Gave New Jersey Something to Celebrate**\
 `With a piercing falsetto and working-class grit, the Four Seasons frontman gave the East Coast an unmistakable sound of its own.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-new-jersey.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/21/theater/finn-musical-kennedy-center-atlantic-
 **Will the Mayor’s Plan to Overhaul Schools Make a Difference?**\
 `Mayor Zohran Mamdani and the schools chancellor, Kamar Samuels, unveiled their vision for the nation’s largest school system. Here’s what’s in it.`\
 https://www.nytimes.com/2026/12/21/nyregion/mamdani-school-plan.html
-
-**Do I Have to Wear an Ugly Holiday Sweater to My Office Party?**\
-`A reader is frustrated by a workplace party dress code.`\
-https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html
 
