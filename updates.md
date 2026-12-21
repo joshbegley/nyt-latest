@@ -1,3 +1,11 @@
+**Nick Cannon Opens Up About His Family Life in ‘Raising the Cannons’**\
+`In a new Netflix series, “Raising the Cannons,” the actor and rapper takes viewers inside his dynamics with his 12 children.`\
+https://www.nytimes.com/2026/12/21/style/nick-cannon-netflix-mariah-carey-kids.html
+
+**Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs**\
+`In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.`\
+https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html
+
 **Sports Law Seen as Imperfect Solution to College Athletics Problems**\
 `The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.`\
 https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html
