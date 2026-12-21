@@ -1,3 +1,7 @@
+**They Warned Other Immigrants About ICE. Then They Were Detained.**\
+`Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.`\
+https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html
+
 **Congress Passes New Export Restrictions on A.I. Chips**\
 `The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access advanced chips.`\
 https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberma
 **A.I. Bulls Are Unfazed by Calls to Rein In the Technology**\
 `Tech stocks have rebounded even as Washington vows to pursue tougher oversight.`\
 https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html
-
-**The Eyewitness**\
-`We take a trip to the past for The Times’s 175th anniversary.`\
-https://www.nytimes.com/2026/12/21/briefing/nyt-anniversary-china.html
 
