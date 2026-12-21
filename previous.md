@@ -1,3 +1,11 @@
+**The Evening: Pete Hegseth’s War on a ‘Godless’ Military**\
+`Plus, young conservatives jeer JD Vance. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/12/21/briefing/hegseth-vance-open-ai.html
+
+**Trump Bet on Quick Victories Abroad. Instead, He Was Repeatedly Surprised.**\
+`In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.`\
+https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html
+
 **President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.**\
 `In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.`\
 https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html
@@ -134,13 +142,13 @@ https://www.nytimes.com/2026/12/21/briefing/awkward-dinners.html
 `The winter holidays can bring out an array of strong feelings and certain literary voices aren’t shy about expressing them. Try this quiz to see how many lines you recognize.`\
 https://www.nytimes.com/quiz/2026/12/21/bookreview/holiday-quotations-quiz.html
 
-**Before the Internet Gets Safer, It Might Get a Little Broken**\
-`People are racing to make things more secure faster than they can be broken.`\
-https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
-
 **A Nostalgic Lasagna for the Holidays**\
 `This spinach and cottage cheese lasagna is a 1980s-crunchy-mom-style vegetarian lasagna, not an Italian purist’s one.`\
 https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.html
+
+**Before the Internet Gets Safer, It Might Get a Little Broken**\
+`People are racing to make things more secure faster than they can be broken.`\
+https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
 
 **Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity**\
 `The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.`\
@@ -189,8 +197,4 @@ https://www.nytimes.com/2026/12/21/nyregion/hochul-aoc-senate-endorsement-new-yo
 **Lance Henriksen, Known for Roles in ‘Aliens’ and ‘Millennium,’ Dies at 86**\
 `Mr. Henriksen began his acting career at the age of 30. He went on to appear in Hollywood blockbusters including “The Terminator” and “Dog Day Afternoon.”`\
 https://www.nytimes.com/2026/12/21/movies/lance-henriksen-dead.html
-
-**Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota**\
-`Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.`\
-https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html
 
