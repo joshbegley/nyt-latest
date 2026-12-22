@@ -1,3 +1,15 @@
+**Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85**\
+`In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.`\
+https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html
+
+**Deal With the A.I. Threat Before It’s Too Late**\
+`Readers respond to a column by Thomas L. Friedman about confronting the A.I. crisis. Also: The attorney general’s obligation; remembering Frankie Valli.`\
+https://www.nytimes.com/2026/12/22/opinion/ai-threat.html
+
+**The Chaos of Amazon Is Staring Right at Us**\
+`Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.`\
+https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html
+
 **Britney Spears Defends Justin Timberlake**\
 `Spear’s 2023 memoir spurred a backlash against Timberlake after the book aired grievances from their high-profile relationship more than 20 years ago.`\
 https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timberlake.html

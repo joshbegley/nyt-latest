@@ -1,3 +1,7 @@
+**Democrats Are ‘Getting Religion Again.’ Is That Good for Democracy?**\
+`A new book makes the case for more faith in public life.`\
+https://www.nytimes.com/2026/12/22/briefing/democrats-are-getting-religion-again-is-that-good-for-democracy.html
+
 **Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85**\
 `In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.`\
 https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/opinion/100000011341061/a-fifth-century-monks-warn
 **The Dangerous Appeal of a ‘Coherent Lie’**\
 `Why do authoritarian leaders command so much power in modern life? On “The Ezra Klein Show,” the author Meghan O’Gieblyn draws on the theorist Simone Weil to explore why people are drawn to a “coherent lie” over an “incoherent” one.`\
 https://www.nytimes.com/video/opinion/100000011341056/the-dangerous-appeal-of-a-coherent-lie.html
-
-**War Stories**\
-`What went wrong with President Trump’s foreign policy?`\
-https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html
 
