@@ -1,3 +1,7 @@
+**Grammarly and Authors Settle Lawsuit Over A.I. Tool**\
+`A group of prominent writers had accused the company of appropriating their identities through an artificial intelligence editing service for users.`\
+https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html
+
 **The Musicians We Lost in 2026**\
 `A bittersweet ritual: Our last playlist of the year honors artists who died in the past 12 months.`\
 https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/movies/jumanji-open-world-review.html
 **Street Style Look of the Week: Ugly Sweater Party? Maybe Next Year.**\
 `A human resources manager wasn’t able to decorate an ugly sweater in time for a themed holiday party. Missing the mark on a dress code has rarely looked this good.`\
 https://www.nytimes.com/2026/12/22/style/street-style-look-burberry-trench-coat.html
-
-**T Magazine’s Top Travel Stories of 2026**\
-`Read about once-in-a-lifetime trips — and plan your next one.`\
-https://www.nytimes.com/2026/12/22/t-magazine/our-favorite-travel-stories-guides-destinations.html
 

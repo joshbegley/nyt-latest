@@ -1,3 +1,11 @@
+**Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel**\
+`Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by anti-government demonstrations egged on by his predecessor, Benjamin Netanyahu.`\
+https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html
+
+**SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing**\
+`Both parts of the giant rocket returned to the launchpad in Texas, a major feat in the company’s quest for fully reusable rocketry.`\
+https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html
+
 **Grammarly and Authors Settle Lawsuit Over A.I. Tool**\
 `A group of prominent writers had accused the company of appropriating their identities through an artificial intelligence editing service for users.`\
 https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.ht
 **Hegseth Summoned to Testify Before Senate Panel in January**\
 `Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.`\
 https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html
-
-**‘Jumanji: Open World’ Review: Back in the Jungle**\
-`The latest iteration of the Dwayne Johnson-led reboot closes a trilogy that may come to feel emblematic of the past decade of Hollywood misses.`\
-https://www.nytimes.com/2026/12/22/movies/jumanji-open-world-review.html
-
-**Street Style Look of the Week: Ugly Sweater Party? Maybe Next Year.**\
-`A human resources manager wasn’t able to decorate an ugly sweater in time for a themed holiday party. Missing the mark on a dress code has rarely looked this good.`\
-https://www.nytimes.com/2026/12/22/style/street-style-look-burberry-trench-coat.html
 
