@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 22, 2026**\
+`Joel Woodford does as constructors do.`\
+https://www.nytimes.com/2026/12/21/crosswords/daily-puzzle-2026-12-22.html
+
 **How an NYT Reporter Pursued the Alex Pretti Story All Year**\
 `A Times reporter based in the Twin Cities talks about the value of seeing and talking to the same sources frequently.`\
 https://www.nytimes.com/2026/12/21/insider/minnesota-alex-pretti-news-reporting.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-opena
 **Frankie Valli’s 6 Essential Songs, From ‘Sherry’ to ‘Grease’**\
 `The singer’s soaring falsetto and wide range, with the Four Seasons and as a solo act, made him one of the defining voices of American pop, rock and soul in the 1960s and 1970s.`\
 https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html
-
-**Winter Storm Causes Travel Chaos in Seattle**\
-`Passengers were stuck for hours on the tarmac at Seattle-Tacoma International Airport as a snowstorm brought travel chaos to the region.`\
-https://www.nytimes.com/video/world/americas/100000011357894/weather-seattle-airport-snow-storm.html
 

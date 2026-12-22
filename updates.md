@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 22, 2026**\
+`Joel Woodford does as constructors do.`\
+https://www.nytimes.com/2026/12/21/crosswords/daily-puzzle-2026-12-22.html
+
 **How an NYT Reporter Pursued the Alex Pretti Story All Year**\
 `A Times reporter based in the Twin Cities talks about the value of seeing and talking to the same sources frequently.`\
 https://www.nytimes.com/2026/12/21/insider/minnesota-alex-pretti-news-reporting.html
