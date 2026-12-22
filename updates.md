@@ -1,3 +1,11 @@
+**A.I. vs. a Killer Disease**\
+`Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.`\
+https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html
+
+**SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing**\
+`Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.`\
+https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html
+
 **A.I. Slop Is Everywhere. These Stickers Are a Tiny Rebellion.**\
 `Students, artists and others are slapping brightly-colored protest stickers on signs that they believe were made by artificial intelligence.`\
 https://www.nytimes.com/2026/12/22/style/ai-slop-anti-ai-stickers.html

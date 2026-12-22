@@ -1,3 +1,7 @@
+**A.I. vs. a Killer Disease**\
+`Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.`\
+https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html
+
 **A.I. Slop Is Everywhere. These Stickers Are a Tiny Rebellion.**\
 `Students, artists and others are slapping brightly-colored protest stickers on signs that they believe were made by artificial intelligence.`\
 https://www.nytimes.com/2026/12/22/style/ai-slop-anti-ai-stickers.html
@@ -19,7 +23,7 @@ https://www.nytimes.com/video/opinion/100000011318915/the-devastating-ripple-eff
 https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html
 
 **SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing**\
-`Both parts of the giant rocket returned to the launchpad in Texas, a major feat in the company’s quest for fully reusable spacecraft.`\
+`Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.`\
 https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html
 
 **Grammarly and Authors Settle Lawsuit Over A.I. Tool**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html
 **Boat Captain Pleads Guilty to Misconduct After Deadly Capsizing**\
 `The captain, Manuel Hernandez, admitted that it was his duty to make sure the boat was safe to operate that day. A mother and her baby died.`\
 https://www.nytimes.com/2026/12/22/nyregion/ny-harbor-boat-capsized-guilty-plea.html
-
-**Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW**\
-`The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.`\
-https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html
 
