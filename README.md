@@ -1,3 +1,7 @@
+**U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation**\
+`A jury awarded the sum to former students of the University of Southern California’s education school, which was accused of trying to inflate its worth by submitting false rankings data.`\
+https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html
+
 **In This U.S. Boat Strike, a Rare Case of Survivors**\
 `Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.`\
 https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-ho
 **A.I. Is Slowing the Hiring of Young Workers**\
 `Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.`\
 https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html
-
-**Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military**\
-`Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”`\
-https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html
 

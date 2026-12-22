@@ -1,3 +1,7 @@
+**In This U.S. Boat Strike, a Rare Case of Survivors**\
+`Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.`\
+https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html
+
 **Nick Cannon Opens Up About His Family Life in ‘Raising the Cannons’**\
 `In a new Netflix series, “Raising the Cannons,” the actor and rapper takes viewers inside his dynamics with his 12 children.`\
 https://www.nytimes.com/2026/12/21/style/nick-cannon-netflix-mariah-carey-kids.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.
 **Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military**\
 `Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”`\
 https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html
-
-**Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men**\
-`Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.`\
-https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
 
