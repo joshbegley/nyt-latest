@@ -1,3 +1,11 @@
+**Boat Captain Pleads Guilty to Misconduct ADeadly Capsizing**\
+`The captain, Manuel Hernandez, admitted that it was his duty to make sure the boat was safe to operate that day. A mother and her baby died.`\
+https://www.nytimes.com/2026/12/22/nyregion/ny-harbor-boat-capsized-guilty-plea.html
+
+**Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW**\
+`The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.`\
+https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html
+
 **Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister**\
 `The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html

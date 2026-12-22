@@ -1,3 +1,7 @@
+**India Bars Foreigners From Protests Deemed Against ‘Interests of the State’**\
+`The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.`\
+https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html
+
 **Boat Captain Pleads Guilty to Misconduct ADeadly Capsizing**\
 `The captain, Manuel Hernandez, admitted that it was his duty to make sure the boat was safe to operate that day. A mother and her baby died.`\
 https://www.nytimes.com/2026/12/22/nyregion/ny-harbor-boat-capsized-guilty-plea.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html
 **You Can Never See Everything, and These Celebrity Documentaries Show Why**\
 `Filmmakers tried to give us insight into Melania Trump, Elon Musk and Elizabeth Holmes. Instead they added messy complications to the project of celebrity.`\
 https://www.nytimes.com/2026/12/22/movies/melania-musk-you-can-see-everything.html
-
-**A Movie Theater for Those Short on Time, Attention and Cash**\
-`Shorts Movie Theater, which opened this fall in a former dance club in Bushwick, Brooklyn, is one of the world’s only theaters dedicated solely to short films, with screenings that cost as little as $1.`\
-https://www.nytimes.com/2026/12/22/movies/shorts-movie-theater-nyc-short-films.html
 
