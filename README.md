@@ -1,3 +1,11 @@
+**Inside a Minnesota Prosecutor’s Push to Charge Jesus Ochoa With Murder of Alex Pretti**\
+`In the city where Renee Good and Alex Pretti were killed, prosecutors are testing the limits of immunity for immigration agents in closely watched cases.`\
+https://www.nytimes.com/2026/12/22/us/alex-pretti-renee-good-federal-agent-immunity.html
+
+**The Best Clothes We Bought This Year**\
+`And some things we regret.`\
+https://www.nytimes.com/2026/12/22/style/best-shopping-clothing-purchases-2026.html
+
 **‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter**\
 `The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.`\
 https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/podcasts/gaming-kelvin-pooler-deion-sanders-p
 **Why I’m Not an A.I. Doomer**\
 `Artificial intelligence will come with difficult disruptions, but it will also open bright possibilities.`\
 https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html
-
-**Corrections: Dec. 22, 2026**\
-`Corrections that appeared in print on Tuesday, Dec. 22, 2026.`\
-https://www.nytimes.com/2026/12/22/pageoneplus/corrections-dec-22-2026.html
-
-**Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister**\
-`The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.`\
-https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html
 

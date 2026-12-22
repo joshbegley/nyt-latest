@@ -1,3 +1,15 @@
+**‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter**\
+`The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.`\
+https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html
+
+**What Song Defined Your 2026? We Want to Hear From You.**\
+`Share your personal song of the year — whether old, new, or just new to you — to help us compile an upcoming playlist.`\
+https://www.nytimes.com/2026/12/22/arts/music/reader-voices-songs-of-2026.html
+
+**White Christmas: See If Your City Is Forecast for Snow**\
+`Use our tool to look up your forecast.`\
+https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
+
 **Will You Have a White Christmas in 2026?**\
 `Use our tool to look up your forecast.`\
 https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
