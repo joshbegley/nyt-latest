@@ -1,3 +1,7 @@
+**In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken**\
+`Democrats are debating whether to use their new power to try to ban partisan gerrymandering or to press their advantage. And both parties want to see who makes the first move.`\
+https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html
+
 **Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says**\
 `Greg Casar, a Democratic congressman in Austin, accused the state agency of pushing ahead with projects that could power data centers.`\
 https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html
