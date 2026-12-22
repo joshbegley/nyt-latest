@@ -1,3 +1,15 @@
+**Is Everyone You Know Getting Sick? This Might Be Why.**\
+`Some experts are worried that we’re heading into a “tripledemic,” a season in which influenza, R.S.V. and Covid-19 are circulating at the same time and overwhelming the U.S. health care system. Our health reporter Apoorva Mandavilli explains.`\
+https://www.nytimes.com/video/us/100000011339524/is-everyone-you-know-getting-sick-this-might-be-why.html
+
+**Icelandic Police Kill Polar Bears That Came Ashore**\
+`Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.`\
+https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html
+
+**Sometimes President Trump Tells the Truth**\
+`The president “likes deals where he can’t lose.”`\
+https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html
+
 **Will You Have a White Christmas in 2026?**\
 `Look up your location to find out.`\
 https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
