@@ -1,3 +1,11 @@
+**Watch Live: Trump Hosts Israeli Prime Minister**\
+`Prime Minister Gadi Eisenkot of Israel is visiting President Trump at his Mar-a-Lago club in Florida.`\
+https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
+
+**Building a Memory Palace Saved Me From Doomscrolling**\
+`The author Mary Harrington explains how an ancient technique can help us escape from the prison of the internet.`\
+https://www.nytimes.com/video/opinion/100000011349323/building-a-memory-palace-saved-me-from-doomscrolling.html
+
 **50 Cent, Shyne and Governor Hochul Now Share an Unlikely Connection**\
 `Gov. Kathy Hochul of New York granted clemency to 15 people on Tuesday, including two well-known rappers who were convicted in the 1990s.`\
 https://www.nytimes.com/2026/12/22/nyregion/hochul-50-cent-shyne-amnesty.html

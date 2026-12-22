@@ -1,3 +1,7 @@
+**Pentagon Ignores Own Rules to Approve a Musical Performance at Turning Point USA Event**\
+`Under Defense Secretary Pete Hegseth’s leadership, the Pentagon has blurred the line between nonpartisan policy, political and religious events.`\
+https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html
+
 **Watch Live: Trump Hosts Israeli Prime Minister**\
 `Prime Minister Gadi Eisenkot of Israel is visiting President Trump at his Mar-a-Lago club in Florida.`\
 https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
@@ -66,7 +70,7 @@ https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-securi
 `Here’s how to participate in our new contest, with dozens of examples, tips and prompts to help.`\
 https://www.nytimes.com/2026/12/22/learning/lesson-plans/ask-a-question-interview-an-expert-make-a-video-a-step-by-step-guide-for-our-stem-contest.html
 
-**The Devastating Ripple Effects of the U.S.A.I.D. Cuts**\
+**The Video I Want Elon Musk to See**\
 `The cost of U.S.A.I.D. was minimal to Americans. And yet, Elon Musk threw it ”into the wood chipper,” sending places like South Sudan into a full-blown humanitarian crisis. The Opinion columnist Nicholas Kristof reports from the villages and health clinics that have been torn to shreds by the cuts and calls for Musk to “show some regret,” and to “fix the mess“ he has caused.`\
 https://www.nytimes.com/video/opinion/100000011318915/the-devastating-ripple-effects-of-the-usaid-cuts.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/dining/100000011359528/matcha-overnight-oats.html
 **Miso Egg Salad**\
 `With just three pantry ingredients and no chopping, this rich and creamy egg salad comes together in a jiffy, and its flavor is surprisingly satisfying.`\
 https://www.nytimes.com/video/dining/100000011359521/miso-egg-salad.html
-
-**Scallion-Oil Fish**\
-`For the most flavorful fish, gently poach the fillets in scallion oil, which is called pa gireum in Korean and is the star of this easy, foolproof preparation.`\
-https://www.nytimes.com/video/dining/100000011359512/scallion-oil-fish.html
 
