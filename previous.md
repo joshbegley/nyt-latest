@@ -112,7 +112,7 @@ https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.h
 
 **America’s New Grip on Cuba**\
 `The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.`\
-https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html
+https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html
 
 **Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time**\
 `Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”`\

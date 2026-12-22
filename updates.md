@@ -1,3 +1,7 @@
+**America’s New Grip on Cuba**\
+`The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.`\
+https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html
+
 **Eisenkot to Meet Trump at Mar-a-Lago**\
 `Israel’s prime minister, Gadi Eisenkot, is headed to the United States to meet with President Trump.`\
 https://www.nytimes.com/video/us/politics/100000011360022/trump-eisenkot-meeting.html
