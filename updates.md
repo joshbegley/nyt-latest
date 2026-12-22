@@ -1,3 +1,15 @@
+**Judge Overturns Georgia House Race, Narrowing a Democratic Edge**\
+`A state judge found that a newcomer who ousted a Republican incumbent in a State House race did not meet residency requirements. The Democrat is appealing the decision.`\
+https://www.nytimes.com/2026/12/22/us/judge-overturns-georgia-house-election.html
+
+**Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week**\
+`It will probably be a damp holiday for many, especially on the East Coast, forecasters said.`\
+https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html
+
+**Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85**\
+`In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.`\
+https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html
+
 **William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98**\
 `A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.`\
 https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html

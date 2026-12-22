@@ -1,3 +1,7 @@
+**William Kennedy: An Appreciation**\
+`With his passing, much of the city’s unofficial barroom and back-street history passes along with him.`\
+https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html
+
 **Judge Overturns Georgia House Race, Narrowing a Democratic Edge**\
 `A state judge found that a newcomer who ousted a Republican incumbent in a State House race did not meet residency requirements. The Democrat is appealing the decision.`\
 https://www.nytimes.com/2026/12/22/us/judge-overturns-georgia-house-election.html
@@ -38,8 +42,8 @@ https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifec
 `Under Defense Secretary Pete Hegseth’s leadership, the Pentagon has blurred the line between nonpartisan policy, political and religious events.`\
 https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html
 
-**Watch Live: Trump Meets Israeli Prime Minister**\
-`Prime Minister Gadi Eisenkot of Israel visited President Trump at his Mar-a-Lago club in Florida on Tuesday.`\
+**Trump and Eisenkot Hold News Conference at Mar-a-Lago**\
+`President Donald Trump and Prime Minister Gadi Eisenkot of Israel hold a news conference at Mar-a-Lago on Tuesday.`\
 https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
 
 **Building a Memory Palace Saved Me From Doomscrolling**\
@@ -50,8 +54,8 @@ https://www.nytimes.com/video/opinion/100000011349323/building-a-memory-palace-s
 `Gov. Kathy Hochul of New York granted clemency to 15 people on Tuesday, including two well-known rappers who were convicted in the 1990s.`\
 https://www.nytimes.com/2026/12/22/nyregion/hochul-50-cent-shyne-amnesty.html
 
-**Live Updates: Trump and Israeli Leader Eisenkot Meeting in Florida**\
-`Gadi Eisenkot joined President Trump at his Mar-a-Lago club for their first one-on-one discussions since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
+**Live Updates: Trump and Israeli Leader Eisenkot Address Media After Meeting in Florida**\
+`Gadi Eisenkot and President Trump are speaking after their first one-on-one talks since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel this month.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
 
 **Everything’s Bigger at This Texas Christmas Wonderland**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/us/alex-pretti-renee-good-federal-agent-immun
 **Our Best Clothing Purchases of 2026**\
 `And some things we regret.`\
 https://www.nytimes.com/2026/12/22/style/best-shopping-clothing-purchases-2026.html
-
-**‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter**\
-`The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.`\
-https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html
 
