@@ -1,3 +1,15 @@
+**Hegseth Summoned to Testify Before Senate Panel in January**\
+`Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.`\
+https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html
+
+**‘Jumanji: Open World’ Review: Back in the Jungle**\
+`The latest iteration of the Dwayne Johnson-led reboot closes a trilogy that may come to feel emblematic of the past decade of Hollywood misses.`\
+https://www.nytimes.com/2026/12/22/movies/jumanji-open-world-review.html
+
+**Street Style Look of the Week: Ugly Sweater Party? Maybe Next Year.**\
+`A human resources manager wasn’t able to decorate an ugly sweater in time for a themed holiday party. Missing the mark on a dress code has rarely looked this good.`\
+https://www.nytimes.com/2026/12/22/style/street-style-look-burberry-trench-coat.html
+
 **T Magazine’s Top Travel Stories of 2026**\
 `Read about once-in-a-lifetime trips — and plan your next one.`\
 https://www.nytimes.com/2026/12/22/t-magazine/our-favorite-travel-stories-guides-destinations.html
@@ -185,12 +197,4 @@ https://www.nytimes.com/video/arts/music/100000011306025/how-the-nutcracker-inve
 **Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates**\
 `The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html
-
-**Ukraine’s Etsy Artisans Make Wedding Keepsakes Under Fire**\
-`In the past few years, thousands of entrepreneurs have taken to the platform to sell bespoke decorations, veils, invites and more.`\
-https://www.nytimes.com/2026/12/22/style/ukraine-etsy-sellers-wedding-shops.html
-
-**6 Weird and Wonderful Jewel-Box Museums in London**\
-`Make a literary pilgrimage to Charles Dickens’s home, admire fans adorned by Gauguin and Dalí, or explore centuries’ worth of anatomical curiosities.`\
-https://www.nytimes.com/2026/12/22/travel/hidden-gem-museums-london.html
 

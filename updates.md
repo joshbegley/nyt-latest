@@ -1,3 +1,15 @@
+**Hegseth Summoned to Testify Before Senate Panel in January**\
+`Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.`\
+https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html
+
+**‘Jumanji: Open World’ Review: Back in the Jungle**\
+`The latest iteration of the Dwayne Johnson-led reboot closes a trilogy that may come to feel emblematic of the past decade of Hollywood misses.`\
+https://www.nytimes.com/2026/12/22/movies/jumanji-open-world-review.html
+
+**Street Style Look of the Week: Ugly Sweater Party? Maybe Next Year.**\
+`A human resources manager wasn’t able to decorate an ugly sweater in time for a themed holiday party. Missing the mark on a dress code has rarely looked this good.`\
+https://www.nytimes.com/2026/12/22/style/street-style-look-burberry-trench-coat.html
+
 **T Magazine’s Top Travel Stories of 2026**\
 `Read about once-in-a-lifetime trips — and plan your next one.`\
 https://www.nytimes.com/2026/12/22/t-magazine/our-favorite-travel-stories-guides-destinations.html
