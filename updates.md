@@ -1,3 +1,11 @@
+**Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel**\
+`Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by anti-government demonstrations egged on by his predecessor, Benjamin Netanyahu.`\
+https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html
+
+**SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing**\
+`Both parts of the giant rocket returned to the launchpad in Texas, a major feat in the company’s quest for fully reusable rocketry.`\
+https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html
+
 **Grammarly and Authors Settle Lawsuit Over A.I. Tool**\
 `A group of prominent writers had accused the company of appropriating their identities through an artificial intelligence editing service for users.`\
 https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html
