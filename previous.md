@@ -1,3 +1,7 @@
+**Red Cross Wants White House Meeting Over Sale of D.C. Headquarters**\
+`The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html
+
 **NYT Reporter on Working With Cornell Students Covering Rape Allegations**\
 `A New York Times reporter joined student journalists at The Cornell Daily Sun to cover campus reaction to an investigation that drew national attention.`\
 https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html
 **‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race**\
 `Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.`\
 https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html
-
-**Lions Throttle Vikings in Key N.F.C. North Matchup**\
-`The Detroit Lions beat the Minnesota Vikings 27-24 on Sunday Night Football in a key divisional showdown.`\
-https://www.nytimes.com/video/the-athletic/100000011358336/lions-throttle-vikings-in-key-nfc-north-matchup.html
 

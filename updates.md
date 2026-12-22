@@ -1,3 +1,7 @@
+**Red Cross Wants White House Meeting Over Sale of D.C. Headquarters**\
+`The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html
+
 **NYT Reporter on Working With Cornell Students Covering Rape Allegations**\
 `A New York Times reporter joined student journalists at The Cornell Daily Sun to cover campus reaction to an investigation that drew national attention.`\
 https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html
