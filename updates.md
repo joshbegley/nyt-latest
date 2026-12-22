@@ -1,3 +1,11 @@
+**Second Major Landslide in a Week Kills at Least 23 in Peru**\
+`Officials said 47 people were injured, and they were still searching for survivors. Authorities have declared a state of emergency as the country grapples with heavy rain, floods and high temperatures.`\
+https://www.nytimes.com/video/world/americas/100000011361574/second-major-landslide-in-a-week-kills-at-least-23-in-peru.html
+
+**Live Updates: Trump Welcomes Israeli Leader Eisenkot to Florida**\
+`Gadi Eisenkot joined President Trump at his Mar-a-Lago club for their first one-on-one meeting since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
+https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
+
 **Live Updates: Trump Welcomes Israeli Leader Eisenkot to Florida**\
 `Gadi Eisenkot joined President Trump at Mar-a-Lago club for a meeting less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
