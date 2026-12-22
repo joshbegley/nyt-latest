@@ -1,3 +1,11 @@
+**Ask a Question, Interview an Expert, Make a Video: A Step-By-Step Guide for Our STEM Contest**\
+`Here’s how to participate in our new contest, with dozens of examples, tips and prompts to help.`\
+https://www.nytimes.com/2026/12/22/learning/lesson-plans/ask-a-question-interview-an-expert-make-a-video-a-step-by-step-guide-for-our-stem-contest.html
+
+**Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel**\
+`Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu.`\
+https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html
+
 **The Devastating Ripple Effects of the U.S.A.I.D. Cuts**\
 `The cost of U.S.A.I.D. was minimal to Americans. And yet, Elon Musk threw it ”into the wood chipper,” sending places like South Sudan into a full-blown humanitarian crisis. The Opinion columnist Nicholas Kristof reports from the villages and health clinics that have been torn to shreds by the cuts and calls for Musk to “show some regret,” and to “fix the mess“ he has caused.`\
 https://www.nytimes.com/video/opinion/100000011318915/the-devastating-ripple-effects-of-the-usaid-cuts.html
