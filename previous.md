@@ -1,3 +1,11 @@
+**Will You Have a White Christmas in 2026?**\
+`Look up your location to find out.`\
+https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
+
+**Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport**\
+`The woman, Sofia Larrondo Hernandez Mejia, had been held since she and her father were arrested on Nov. 21 as they headed to a baptism in California.`\
+https://www.nytimes.com/2026/12/22/us/ice-seattle-airport-arrest-detainee-freed.html
+
 **Taverna Salad**\
 `This colorful, meal-of-a-salad is inspired by two dishes: classic Greek salad and fattoush, the Lebanese salad of vegetables and pieces of fried pita.`\
 https://www.nytimes.com/video/dining/100000011359562/taverna-salad.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.
 **Who Is Getting Pardons, Commutations Under Trump?**\
 `In favoring relief for white-collar crimes, President Trump is altering the types of offenses that traditionally receive clemency.`\
 https://www.nytimes.com/interactive/2026/12/22/us/trump-pardons-clemency-commutations.html
-
-**An Alabama Home No Bigger Than Two Parking Spaces**\
-`At Auburn University’s Rural Studio, a design-build program for budding architects, students created a 684-square-foot duplex for a pastor that fit atop a much smaller footprint.`\
-https://www.nytimes.com/2026/12/22/realestate/an-alabama-home-no-bigger-than-two-parking-spaces.html
-
-**Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths**\
-`Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.`\
-https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html
 

@@ -1,3 +1,7 @@
+**Icelandic Police Kill Polar Bears That Came Ashore**\
+`Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.`\
+https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html
+
 **Will You Have a White Christmas in 2026?**\
 `Look up your location to find out.`\
 https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
@@ -59,7 +63,7 @@ https://www.nytimes.com/2026/12/22/well/brigham-buhler-peptides-kennedy-fda.html
 https://www.nytimes.com/video/world/americas/100000011360370/house-vote-ai-chips.html
 
 **Sometimes President Trump Tells the Truth**\
-`Sometimes President Trump tells the truth.`\
+`The president “likes deals where he can’t lose.”`\
 https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html
 
 **French or English? One Address Lets You Decide**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/nyregion/mamdani-first-year.html
 **He Wrote the Ultimate Guide to Stewart’s Shops Ice Cream Flavors**\
 `The graphic designer Mitch Smith spent nearly a year codifying all the flavors of his favorite ice cream chain.`\
 https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.html
-
-**Who Is Getting Pardons, Commutations Under Trump?**\
-`In favoring relief for white-collar crimes, President Trump is altering the types of offenses that traditionally receive clemency.`\
-https://www.nytimes.com/interactive/2026/12/22/us/trump-pardons-clemency-commutations.html
 

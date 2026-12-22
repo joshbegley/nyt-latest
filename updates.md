@@ -1,3 +1,11 @@
+**Will You Have a White Christmas in 2026?**\
+`Look up your location to find out.`\
+https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
+
+**Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport**\
+`The woman, Sofia Larrondo Hernandez Mejia, had been held since she and her father were arrested on Nov. 21 as they headed to a baptism in California.`\
+https://www.nytimes.com/2026/12/22/us/ice-seattle-airport-arrest-detainee-freed.html
+
 **Taverna Salad**\
 `This colorful, meal-of-a-salad is inspired by two dishes: classic Greek salad and fattoush, the Lebanese salad of vegetables and pieces of fried pita.`\
 https://www.nytimes.com/video/dining/100000011359562/taverna-salad.html
