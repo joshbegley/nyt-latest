@@ -1,3 +1,7 @@
+**The Musicians We Lost in 2026**\
+`A bittersweet ritual: Our last playlist of the year honors artists who died in the past 12 months.`\
+https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html
+
 **Small Solar Hits a Big Roadblock**\
 `New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.`\
 https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html
@@ -38,7 +42,7 @@ https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timbe
 `The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.`\
 https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
 
-**Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million**\
+**Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library**\
 `President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/style/street-style-look-burberry-trench-coat.
 **T Magazine’s Top Travel Stories of 2026**\
 `Read about once-in-a-lifetime trips — and plan your next one.`\
 https://www.nytimes.com/2026/12/22/t-magazine/our-favorite-travel-stories-guides-destinations.html
-
-**Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion**\
-`The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.`\
-https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html
 
