@@ -1,3 +1,7 @@
+**Live Updates: Trump to Meet With Israeli Leader Eisenkot in Florida**\
+`President Trump was set to welcome Gadi Eisenkot, the prime minister of Israel, at Mar-a-Lago less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu.`\
+https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
+
 **Everything’s Bigger at This Texas Christmas Wonderland**\
 `What started as a 20-acre Christmas light display in 1998 has transformed into what may be one of the country’s largest holiday attractions.`\
 https://www.nytimes.com/video/us/100000011361159/texas-christmas-santa-wonderland.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/dining/100000011359494/cacio-e-pepe-frico.html
 **Spinach Egg Bites**\
 `Lovers of the sweet, earthy flavor of leafy greens can rejoice in these fluffy egg bites, which are mostly spinach and scallions bound by a little egg.`\
 https://www.nytimes.com/video/dining/100000011359450/spinach-egg-bites.html
-
-**Stained Glass Cookies**\
-`These stunning cookies would be a gorgeous addition to any holiday cookie assortment, and they are not much more difficult than any roll-and-cut cookie.`\
-https://www.nytimes.com/video/dining/100000011359428/stained-glass-cookies.html
 

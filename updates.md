@@ -1,3 +1,7 @@
+**Everything’s Bigger at This Texas Christmas Wonderland**\
+`What started as a 20-acre Christmas light display in 1998 has transformed into what may be one of the country’s largest holiday attractions.`\
+https://www.nytimes.com/video/us/100000011361159/texas-christmas-santa-wonderland.html
+
 **Storms, Sticker Shock and a ‘Tripledemic’? An Anxious Holiday Travel Season.**\
 `Several potential disrupters are causing headaches — and forcing Americans to make hard choices — during one of the year’s busiest travel weeks.`\
 https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html
