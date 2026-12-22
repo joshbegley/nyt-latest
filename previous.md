@@ -1,3 +1,7 @@
+**Drone Strike in Iraq Kills Several Iranians**\
+`Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.`\
+https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html
+
 **NYT Crossword Answers for Dec. 22, 2026**\
 `Joel Woodford does as constructors do.`\
 https://www.nytimes.com/2026/12/21/crosswords/daily-puzzle-2026-12-22.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
 **Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity**\
 `The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.`\
 https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html
-
-**Frankie Valli’s 6 Essential Songs, From ‘Sherry’ to ‘Grease’**\
-`The singer’s soaring falsetto and wide range, with the Four Seasons and as a solo act, made him one of the defining voices of American pop, rock and soul in the 1960s and 1970s.`\
-https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html
 

@@ -1,3 +1,7 @@
+**Drone Strike in Iraq Kills Several Iranians**\
+`Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.`\
+https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html
+
 **NYT Crossword Answers for Dec. 22, 2026**\
 `Joel Woodford does as constructors do.`\
 https://www.nytimes.com/2026/12/21/crosswords/daily-puzzle-2026-12-22.html
