@@ -1,3 +1,15 @@
+**A.I. Slop Is Everywhere. These Stickers Are a Tiny Rebellion.**\
+`Students, artists and others are slapping brightly-colored protest stickers on signs that they believe were made by artificial intelligence.`\
+https://www.nytimes.com/2026/12/22/style/ai-slop-anti-ai-stickers.html
+
+**Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government**\
+`Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.`\
+https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html
+
+**Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library**\
+`President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
+
 **Ask a Question, Interview an Expert, Make a Video: A Step-By-Step Guide for Our STEM Contest**\
 `Here’s how to participate in our new contest, with dozens of examples, tips and prompts to help.`\
 https://www.nytimes.com/2026/12/22/learning/lesson-plans/ask-a-question-interview-an-expert-make-a-video-a-step-by-step-guide-for-our-stem-contest.html

@@ -1,3 +1,11 @@
+**A.I. Slop Is Everywhere. These Stickers Are a Tiny Rebellion.**\
+`Students, artists and others are slapping brightly-colored protest stickers on signs that they believe were made by artificial intelligence.`\
+https://www.nytimes.com/2026/12/22/style/ai-slop-anti-ai-stickers.html
+
+**Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government**\
+`Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.`\
+https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html
+
 **Ask a Question, Interview an Expert, Make a Video: A Step-By-Step Guide for Our STEM Contest**\
 `Here’s how to participate in our new contest, with dozens of examples, tips and prompts to help.`\
 https://www.nytimes.com/2026/12/22/learning/lesson-plans/ask-a-question-interview-an-expert-make-a-video-a-step-by-step-guide-for-our-stem-contest.html
@@ -63,7 +71,7 @@ https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timbe
 https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
 
 **Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library**\
-`President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.`\
+`President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
 
 **U.S. Ramps Up Planning for Possible Strikes on Cuba**\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/nyregion/ny-harbor-boat-capsized-guilty-plea.
 **Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW**\
 `The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.`\
 https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html
-
-**In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken**\
-`Democrats are debating whether to use their new power to try to ban partisan gerrymandering or to press their advantage. And both parties want to see who makes the first move.`\
-https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html
-
-**Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says**\
-`Greg Casar, a Democratic congressman in Austin, accused the state agency of pushing ahead with projects that could power data centers.`\
-https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html
 
