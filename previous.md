@@ -1,3 +1,11 @@
+**A Fifth-Century Monk’s Warning About Social Media**\
+`Social media feeds promised to connect us to other people, not just to ourselves. On “The Ezra Klein Show,” the author Meghan O’Gieblyn explains how algorithmic feeds reflect back a “fun house version of us,” making it harder to see reality clearly.`\
+https://www.nytimes.com/video/opinion/100000011341061/a-fifth-century-monks-warning-about-social-media.html
+
+**The Dangerous Appeal of a ‘Coherent Lie’**\
+`Why do authoritarian leaders command so much power in modern life? On “The Ezra Klein Show,” the author Meghan O’Gieblyn draws on the theorist Simone Weil to explore why people are drawn to a “coherent lie” over an “incoherent” one.`\
+https://www.nytimes.com/video/opinion/100000011341056/the-dangerous-appeal-of-a-coherent-lie.html
+
 **War Stories**\
 `What went wrong with President Trump’s foreign policy?`\
 https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html
@@ -185,12 +193,4 @@ https://www.nytimes.com/video/opinion/100000011341034/a-philosophy-of-attention-
 **Red Cross Wants White House Meeting Over Sale of D.C. Headquarters**\
 `The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html
-
-**NYT Reporter on Working With Cornell Students Covering Rape Allegations**\
-`A New York Times reporter joined student journalists at The Cornell Daily Sun to cover campus reaction to an investigation that drew national attention.`\
-https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html
-
-**NYT Spelling Bee Answers for December 22, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/22/crosswords/spelling-bee-forum.html
 

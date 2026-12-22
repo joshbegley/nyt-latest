@@ -1,3 +1,11 @@
+**A Fifth-Century Monk’s Warning About Social Media**\
+`Social media feeds promised to connect us to other people, not just to ourselves. On “The Ezra Klein Show,” the author Meghan O’Gieblyn explains how algorithmic feeds reflect back a “fun house version of us,” making it harder to see reality clearly.`\
+https://www.nytimes.com/video/opinion/100000011341061/a-fifth-century-monks-warning-about-social-media.html
+
+**The Dangerous Appeal of a ‘Coherent Lie’**\
+`Why do authoritarian leaders command so much power in modern life? On “The Ezra Klein Show,” the author Meghan O’Gieblyn draws on the theorist Simone Weil to explore why people are drawn to a “coherent lie” over an “incoherent” one.`\
+https://www.nytimes.com/video/opinion/100000011341056/the-dangerous-appeal-of-a-coherent-lie.html
+
 **War Stories**\
 `What went wrong with President Trump’s foreign policy?`\
 https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html
