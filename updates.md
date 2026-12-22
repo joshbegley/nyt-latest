@@ -1,3 +1,39 @@
+**Why I’m Not an A.I. Doomer**\
+`Artificial intelligence will come with difficult disruptions, but it will also open bright possibilities.`\
+https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html
+
+**Corrections: Dec. 22, 2026**\
+`Corrections that appeared in print on Tuesday, Dec. 22, 2026.`\
+https://www.nytimes.com/2026/12/22/pageoneplus/corrections-dec-22-2026.html
+
+**Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister**\
+`The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html
+
+**Your Beginner’s Guide to Caviar**\
+`Our expert shares what to look for, where to buy it and how to serve it properly.`\
+https://www.nytimes.com/2026/12/22/podcasts/your-beginners-guide-to-caviar.html
+
+**How Mamdani Tackled Governing the ‘Ungovernable City’**\
+`Mayor Zohran Mamdani is listing his accomplishments as his first year in office draws to a close, and his critics are telling him what they think he did wrong.`\
+https://www.nytimes.com/2026/12/22/nyregion/mamdani-first-year.html
+
+**He Wrote the Ultimate Guide to Stewart’s Shops Ice Cream Flavors**\
+`The graphic designer Mitch Smith spent nearly a year codifying all the flavors of his favorite ice cream chain.`\
+https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.html
+
+**Who Is Getting Pardons, Commutations Under Trump?**\
+`In favoring relief for white-collar crimes, President Trump is altering the types of offenses that traditionally receive clemency.`\
+https://www.nytimes.com/interactive/2026/12/22/us/trump-pardons-clemency-commutations.html
+
+**An Alabama Home No Bigger Than Two Parking Spaces**\
+`At Auburn University’s Rural Studio, a design program to build affordable houses, students created a 684-square-foot duplex for a pastor that fit atop a much smaller footprint.`\
+https://www.nytimes.com/2026/12/22/realestate/an-alabama-home-no-bigger-than-two-parking-spaces.html
+
+**Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths**\
+`Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.`\
+https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html
+
 **The Roosevelt Island Smallpox Hospital Should Be Preserved**\
 `This year marks a half-century since what was left of the building was designated a New York City landmark, yet it continues to deteriorate.`\
 https://www.nytimes.com/2026/12/22/opinion/smallpox-hospital-roosevelt-island-preservation.html

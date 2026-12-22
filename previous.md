@@ -1,3 +1,39 @@
+**Why I’m Not an A.I. Doomer**\
+`Artificial intelligence will come with difficult disruptions, but it will also open bright possibilities.`\
+https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html
+
+**Corrections: Dec. 22, 2026**\
+`Corrections that appeared in print on Tuesday, Dec. 22, 2026.`\
+https://www.nytimes.com/2026/12/22/pageoneplus/corrections-dec-22-2026.html
+
+**Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister**\
+`The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html
+
+**Your Beginner’s Guide to Caviar**\
+`Our expert shares what to look for, where to buy it and how to serve it properly.`\
+https://www.nytimes.com/2026/12/22/podcasts/your-beginners-guide-to-caviar.html
+
+**How Mamdani Tackled Governing the ‘Ungovernable City’**\
+`Mayor Zohran Mamdani is listing his accomplishments as his first year in office draws to a close, and his critics are telling him what they think he did wrong.`\
+https://www.nytimes.com/2026/12/22/nyregion/mamdani-first-year.html
+
+**He Wrote the Ultimate Guide to Stewart’s Shops Ice Cream Flavors**\
+`The graphic designer Mitch Smith spent nearly a year codifying all the flavors of his favorite ice cream chain.`\
+https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.html
+
+**Who Is Getting Pardons, Commutations Under Trump?**\
+`In favoring relief for white-collar crimes, President Trump is altering the types of offenses that traditionally receive clemency.`\
+https://www.nytimes.com/interactive/2026/12/22/us/trump-pardons-clemency-commutations.html
+
+**An Alabama Home No Bigger Than Two Parking Spaces**\
+`At Auburn University’s Rural Studio, a design program to build affordable houses, students created a 684-square-foot duplex for a pastor that fit atop a much smaller footprint.`\
+https://www.nytimes.com/2026/12/22/realestate/an-alabama-home-no-bigger-than-two-parking-spaces.html
+
+**Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths**\
+`Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.`\
+https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html
+
 **The Roosevelt Island Smallpox Hospital Should Be Preserved**\
 `This year marks a half-century since what was left of the building was designated a New York City landmark, yet it continues to deteriorate.`\
 https://www.nytimes.com/2026/12/22/opinion/smallpox-hospital-roosevelt-island-preservation.html
@@ -157,40 +193,4 @@ https://www.nytimes.com/2026/12/21/crosswords/daily-puzzle-2026-12-22.html
 **How an NYT Reporter Pursued the Alex Pretti Story All Year**\
 `A Times reporter based in the Twin Cities talks about the value of seeing and talking to the same sources frequently.`\
 https://www.nytimes.com/2026/12/21/insider/minnesota-alex-pretti-news-reporting.html
-
-**Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92**\
-`A force in the home-schooling movement, he influenced millions, including the Duggar reality-TV family. He resigned after dozens of women alleged he had abused them.`\
-https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html
-
-**The Top 10 Architectural Sites in Vienna**\
-`The Austrian capital’s range of styles — from the gilded to the Modernist — reflects a complex, layered history.`\
-https://www.nytimes.com/2026/12/21/t-magazine/vienna-architecture-guide.html
-
-**Voices From Cornell After Jane Doe Sexual Assault Crisis**\
-`After a fall dominated by a global debate over sexual assault at Cornell, our newsrooms partnered to interview community members across the spectrum of views.`\
-https://www.nytimes.com/interactive/2026/12/21/nyregion/cornell-university-rape-case-students.html
-
-**‘They’re Here’ and the Year the People of Minneapolis Saved America**\
-`Watching the new documentary ‘They’re Here’ is a reminder of how far America has traveled in 2026, from true dread to the beginnings of hope.`\
-https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html
-
-**U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation**\
-`A jury awarded the sum to former students of the University of Southern California’s education school, which was accused of trying to inflate its worth by submitting false rankings data.`\
-https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html
-
-**In This U.S. Boat Strike, a Rare Case of Survivors**\
-`Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.`\
-https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html
-
-**Nick Cannon Opens Up About His Family Life in ‘Raising the Cannons’**\
-`In a new Netflix series, “Raising the Cannons,” the actor and rapper takes viewers inside his dynamics with his 12 children.`\
-https://www.nytimes.com/2026/12/21/style/nick-cannon-netflix-mariah-carey-kids.html
-
-**Sports Law Seen as Imperfect Solution to College Athletics Problems**\
-`The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.`\
-https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html
-
-**The Evening: Pete Hegseth’s War on a ‘Godless’ Military**\
-`Plus, young conservatives jeer JD Vance. Here’s the latest at the end of Monday.`\
-https://www.nytimes.com/2026/12/21/briefing/hegseth-vance-open-ai.html
 
