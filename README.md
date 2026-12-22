@@ -1,3 +1,11 @@
+**Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85**\
+`In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.`\
+https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html
+
+**Deal With the A.I. Threat Before It’s Too Late**\
+`Readers respond to a column by Thomas L. Friedman about confronting the A.I. crisis. Also: The attorney general’s obligation; remembering Frankie Valli.`\
+https://www.nytimes.com/2026/12/22/opinion/ai-threat.html
+
 **The Chaos of Amazon Is Staring Right at Us**\
 `Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.`\
 https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/opinion/100000011341056/the-dangerous-appeal-of-a-
 **War Stories**\
 `What went wrong with President Trump’s foreign policy?`\
 https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html
-
-**U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan**\
-`Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.`\
-https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html
-
-**Israel’s New Prime Minister Heads to Mar-a-Lago, and Americans Can’t Afford Dental Care**\
-`Plus, this season’s hottest gifts are watching you.`\
-https://www.nytimes.com/2026/12/22/podcasts/the-headlines/israel-eisenkot-trump-mar-a-lago-america-dental-care-costs-christmas-surveillance-tech.html
 
