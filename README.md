@@ -1,3 +1,7 @@
+**SantaCon Organizer Pleads Guilty to a Tax Crime. But the Party Goes On.**\
+`Stefan Pildes had been accused of diverting more than $1 million for charity and spending it on himself. That didn’t stop the Santas from hitting the bars this year.`\
+https://www.nytimes.com/2026/12/22/nyregion/santacon-stefan-pildes-pleads-guilty.html
+
 **Inside a Minnesota Prosecutor’s Push to Charge Jesus Ochoa With Murder of Alex Pretti**\
 `In the city where Renee Good and Alex Pretti were killed, prosecutors are testing the limits of immunity for immigration agents in closely watched cases.`\
 https://www.nytimes.com/2026/12/22/us/alex-pretti-renee-good-federal-agent-immunity.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
 **Did Big Gaming Steal This Boy’s Idea?**\
 `A teenager claimed that he invented Deion Sanders’s football video game. We went down the rabbit hole.`\
 https://www.nytimes.com/2026/12/22/podcasts/gaming-kelvin-pooler-deion-sanders-prime-time-nfl.html
-
-**Why I’m Not an A.I. Doomer**\
-`Artificial intelligence will come with difficult disruptions, but it will also open bright possibilities.`\
-https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html
 
