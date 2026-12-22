@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/22/crosswords/spelling-bee-forum.html
 `In Pangram, I see a cautionary tale about the trust we place in machines.`\
 https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html
 
-**Eisenkot to Meet Trump at Mar-a-Lago**\
+**Israel’s New Prime Minister to Meet Trump at Mar-a-Lago**\
 `Israel’s prime minister, Gadi Eisenkot, is headed to the United States to meet with President Trump.`\
 https://www.nytimes.com/video/us/politics/100000011360022/trump-eisenkot-meeting.html
 
