@@ -1,3 +1,7 @@
+**Pangram Is the Polygraph of the A.I. Era**\
+`In Pangram, I see a cautionary tale about the trust we place in machines.`\
+https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html
+
 **America’s New Grip on Cuba**\
 `The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.`\
 https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html

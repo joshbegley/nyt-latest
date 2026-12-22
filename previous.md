@@ -1,3 +1,7 @@
+**Pangram Is the Polygraph of the A.I. Era**\
+`In Pangram, I see a cautionary tale about the trust we place in machines.`\
+https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html
+
 **Eisenkot to Meet Trump at Mar-a-Lago**\
 `Israel’s prime minister, Gadi Eisenkot, is headed to the United States to meet with President Trump.`\
 https://www.nytimes.com/video/us/politics/100000011360022/trump-eisenkot-meeting.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/podcasts/100000011358219/2026-revealed-how-unpopul
 **Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes**\
 `A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.`\
 https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html
-
-**Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week**\
-`Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.`\
-https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html
 
