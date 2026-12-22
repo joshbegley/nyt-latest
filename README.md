@@ -1,3 +1,11 @@
+**Boat Captain Pleads Guilty to Misconduct ADeadly Capsizing**\
+`The captain, Manuel Hernandez, admitted that it was his duty to make sure the boat was safe to operate that day. A mother and her baby died.`\
+https://www.nytimes.com/2026/12/22/nyregion/ny-harbor-boat-capsized-guilty-plea.html
+
+**Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW**\
+`The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.`\
+https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html
+
 **In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken**\
 `Democrats are debating whether to use their new power to try to ban partisan gerrymandering or to press their advantage. And both parties want to see who makes the first move.`\
 https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/movies/melania-musk-you-can-see-everything.ht
 **A Movie Theater for Those Short on Time, Attention and Cash**\
 `Shorts Movie Theater, which opened this fall in a former dance club in Bushwick, Brooklyn, is one of the world’s only theaters dedicated solely to short films, with screenings that cost as little as $1.`\
 https://www.nytimes.com/2026/12/22/movies/shorts-movie-theater-nyc-short-films.html
-
-**Who Decides What A.I. Music Is?**\
-`As music made with artificial intelligence becomes more pervasive, record labels, artists and streaming platforms can’t agree on how to label it.`\
-https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html
-
-**My Month Being Terrorized by a 12,000-Piece Lego Set**\
-`A journey into the world of adult toys (not that kind).`\
-https://www.nytimes.com/2026/12/22/magazine/sagrada-familia-lego-set-adult-toys.html
 

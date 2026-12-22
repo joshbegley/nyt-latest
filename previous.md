@@ -95,7 +95,7 @@ https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html
 https://www.nytimes.com/2026/12/22/pageoneplus/corrections-dec-22-2026.html
 
 **Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister**\
-`The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.`\
+`The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html
 
 **Your Beginner’s Guide to Caviar**\
@@ -131,7 +131,7 @@ https://www.nytimes.com/2026/12/22/opinion/smallpox-hospital-roosevelt-island-pr
 https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html
 
 **Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park**\
-`At Santa’s Wonderland in College Station, Texas, snow falls in 75-degree weather and four Santas take great care to look like one.`\
+`At Santa’s Wonderland in College Station, five million lights twinkle, snow falls in 75-degree weather, and four Santas take great care to look like one.`\
 https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html
 
 **Going Fly Fishing? This Craftsman Will Hook You Up.**\
@@ -166,7 +166,7 @@ https://www.nytimes.com/2026/12/22/opinion/communities-fund-perscholas.html
 `This word has appeared in 57 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/22/learning/word-of-the-day-cinch.html
 
-**Thousands of Legal Immigrants Are Losing U.S. Health Insurance**\
+**Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid**\
 `The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.`\
 https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html
 
@@ -178,7 +178,7 @@ https://www.nytimes.com/2026/12/22/style/atlanta-clermont-lounge-dancers.html
 `A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.`\
 https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html
 
-**Have Yourself a Mall-y Christmas**\
+**Shoppers Are Returning to Malls This Holiday Season**\
 `In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.`\
 https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html
 

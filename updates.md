@@ -1,3 +1,19 @@
+**Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister**\
+`The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html
+
+**Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park**\
+`At Santa’s Wonderland in College Station, five million lights twinkle, snow falls in 75-degree weather, and four Santas take great care to look like one.`\
+https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html
+
+**Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid**\
+`The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.`\
+https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html
+
+**Shoppers Are Returning to Malls This Holiday Season**\
+`In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.`\
+https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html
+
 **In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken**\
 `Democrats are debating whether to use their new power to try to ban partisan gerrymandering or to press their advantage. And both parties want to see who makes the first move.`\
 https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html
