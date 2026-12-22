@@ -1,3 +1,11 @@
+**‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter**\
+`The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.`\
+https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html
+
+**What Song Defined Your 2026? We Want to Hear From You.**\
+`Share your personal song of the year — whether old, new, or just new to you — to help us compile an upcoming playlist.`\
+https://www.nytimes.com/2026/12/22/arts/music/reader-voices-songs-of-2026.html
+
 **Is Everyone You Know Getting Sick? This Might Be Why.**\
 `Some experts are worried that we’re heading into a “tripledemic,” a season in which influenza, R.S.V. and Covid-19 are circulating at the same time and overwhelming the U.S. health care system. Our health reporter Apoorva Mandavilli explains.`\
 https://www.nytimes.com/video/us/100000011339524/is-everyone-you-know-getting-sick-this-might-be-why.html
@@ -6,7 +14,7 @@ https://www.nytimes.com/video/us/100000011339524/is-everyone-you-know-getting-si
 `Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.`\
 https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html
 
-**Will You Have a White Christmas in 2026?**\
+**White Christmas: See If Your City Is Forecast for Snow**\
 `Use our tool to look up your forecast.`\
 https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/pageoneplus/corrections-dec-22-2026.html
 **Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister**\
 `The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html
-
-**Your Beginner’s Guide to Caviar**\
-`Our expert shares what to look for, where to buy it and how to serve it properly.`\
-https://www.nytimes.com/2026/12/22/podcasts/your-beginners-guide-to-caviar.html
-
-**How Mamdani Tackled Governing the ‘Ungovernable City’**\
-`Mayor Zohran Mamdani is listing his accomplishments as his first year in office draws to a close, and his critics are telling him what they think he did wrong.`\
-https://www.nytimes.com/2026/12/22/nyregion/mamdani-first-year.html
 
