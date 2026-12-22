@@ -1,3 +1,111 @@
+**The Roosevelt Island Smallpox Hospital Should Be Preserved**\
+`This year marks a half-century since what was left of the building was designated a New York City landmark, yet it continues to deteriorate.`\
+https://www.nytimes.com/2026/12/22/opinion/smallpox-hospital-roosevelt-island-preservation.html
+
+**In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned**\
+`“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.`\
+https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html
+
+**Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park**\
+`At Santa’s Wonderland in College Station, Texas, snow falls in 75-degree weather and four Santas take great care to look like one.`\
+https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html
+
+**Going Fly Fishing? This Craftsman Will Hook You Up.**\
+`From his workshop in New Hampshire, this master tier draws from secrets, mysteries and his own expertise to keep alive the work of hand-tying fishing flies.`\
+https://www.nytimes.com/2026/12/22/arts/fly-fishing-craftsman-new-hampshire.html
+
+**Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane**\
+`A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.`\
+https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html
+
+**A Philosophy of Attention That Is Changing How I Live**\
+`The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us.`\
+https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html
+
+**Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns**\
+`Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.`\
+https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html
+
+**Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?**\
+`Tech leaders once promoted A.I. as a powerful tool against global warming. But oil companies are now using it to produce fossil fuels faster and more cheaply, threatening to increase emissions.`\
+https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html
+
+**What Medieval Monks Can Teach Us About A.I.**\
+`Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.`\
+https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html
+
+**This Tech Boot Camp Is Offering People a Second Act**\
+`Per Scholas is a national organization that helps people move into tech careers, such as I.T. support and data center operations.`\
+https://www.nytimes.com/2026/12/22/opinion/communities-fund-perscholas.html
+
+**Word of the Day: cinch**\
+`This word has appeared in 57 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/22/learning/word-of-the-day-cinch.html
+
+**Welcome to the Clermont Lounge, Where Older Strippers ‘Go to Live’**\
+`Dancers in their 50s, 60s and even 70s have dominated this stage in Atlanta, where in fishnets and heels, they show customers how to get old and stay young.`\
+https://www.nytimes.com/2026/12/22/style/atlanta-clermont-lounge-dancers.html
+
+**Thousands of Legal Immigrants Are Losing U.S. Health Insurance**\
+`The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.`\
+https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html
+
+**The 26 Coolest Scientific Achievements of 2026**\
+`A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.`\
+https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html
+
+**Have Yourself a Mall-y Christmas**\
+`In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.`\
+https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html
+
+**You Can Never See Everything, and These Celebrity Documentaries Show Why**\
+`Filmmakers tried to give us insight into Melania Trump, Elon Musk and Elizabeth Holmes. Instead they added messy complications to the project of celebrity.`\
+https://www.nytimes.com/2026/12/22/movies/melania-musk-you-can-see-everything.html
+
+**A Movie Theater for Those Short on Time, Attention and Cash**\
+`Shorts Movie Theater, which opened this fall in a former dance club in Bushwick, Brooklyn, is one of the world’s only theaters dedicated solely to short films, with screenings that cost as little as $1.`\
+https://www.nytimes.com/2026/12/22/movies/shorts-movie-theater-nyc-short-films.html
+
+**Who Decides What A.I. Music Is?**\
+`As music made with artificial intelligence becomes more pervasive, record labels, artists and streaming platforms can’t agree on how to label it.`\
+https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html
+
+**My Month Being Terrorized by a 12,000-Piece Lego Set**\
+`A journey into the world of adult toys (not that kind).`\
+https://www.nytimes.com/2026/12/22/magazine/sagrada-familia-lego-set-adult-toys.html
+
+**Latin America’s Oldest Democracy is Facing a Stress Test**\
+`Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.`\
+https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html
+
+**How ‘The Nutcracker’ Invented the Sounds of Christmas**\
+`How was the sound of modern Christmas music defined by a single classical composition? Joshua Barone, classical music critic for The New York Times, explains.`\
+https://www.nytimes.com/video/arts/music/100000011306025/how-the-nutcracker-invented-the-sounds-of-christmas.html
+
+**Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates**\
+`The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html
+
+**Ukraine’s Etsy Artisans Make Wedding Keepsakes Under Fire**\
+`In the past few years, thousands of entrepreneurs have taken to the platform to sell bespoke decorations, veils, invites and more.`\
+https://www.nytimes.com/2026/12/22/style/ukraine-etsy-sellers-wedding-shops.html
+
+**6 Weird and Wonderful Jewel-Box Museums in London**\
+`Make a literary pilgrimage to Charles Dickens’s home, admire fans adorned by Gauguin and Dalí, or explore centuries’ worth of anatomical curiosities.`\
+https://www.nytimes.com/2026/12/22/travel/hidden-gem-museums-london.html
+
+**Your Top Health Questions of 2026**\
+`Sleeping with pets, stomach troubles, monotonous eating and more.`\
+https://www.nytimes.com/2026/12/22/well/health-questions-2026.html
+
+**Jean Sibelius Gave Up the Orchestra With ‘Tapiola.’ Why?**\
+`Jean Sibelius, who shaped modern Finland’s musical history, lived another three decades after his final symphonic work: “Tapiola.”`\
+https://www.nytimes.com/2026/12/22/arts/music/sibelius-tapiola-silence.html
+
+**A Philosophy of Attention That Is Changing How I Live**\
+`The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us.`\
+https://www.nytimes.com/video/opinion/100000011341034/a-philosophy-of-attention-that-is-changing-how-i-live.html
+
 **Red Cross Wants White House Meeting Over Sale of D.C. Headquarters**\
 `The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html
@@ -85,116 +193,4 @@ https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-st
 **The Evening: Pete Hegseth’s War on a ‘Godless’ Military**\
 `Plus, young conservatives jeer JD Vance. Here’s the latest at the end of Monday.`\
 https://www.nytimes.com/2026/12/21/briefing/hegseth-vance-open-ai.html
-
-**Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs**\
-`In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.`\
-https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html
-
-**President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.**\
-`In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.`\
-https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html
-
-**Lawmakers Leave Town Without Taking Up Bill Protecting Organ Donors**\
-`House lawmakers declined to vote on a measure meant to shield organ donors from insurance and job discrimination, despite broad bipartisan support.`\
-https://www.nytimes.com/2026/12/21/us/politics/organ-donors-insurance-house.html
-
-**Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?**\
-`He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.`\
-https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html
-
-**They Warned Other Immigrants About ICE. Then They Were Detained.**\
-`Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.`\
-https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html
-
-**House Unanimously Votes to Tighten Chip Export Restrictions**\
-`The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.`\
-https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html
-
-**Archaeologists Unveil Tomb of King Rameses II’s Wife, Son in Egypt**\
-`Archaeologists in Egypt have unveiled a 3,200-year-old burial shaft after it was discovered two months ago. Officials said that it belonged to the wife and son of King Rameses II.`\
-https://www.nytimes.com/video/world/africa/100000011358855/archaeologists-egypt-tomb-king-ramses-son.html
-
-**2026: The Year in Visual Stories and Graphics**\
-`Selected Times graphics, visualizations and multimedia stories published this year.`\
-https://www.nytimes.com/interactive/2026/12/21/us/year-in-graphics-2026.html
-
-**The Only Four Bags You Need in Your Arsenal**\
-`No matter the hour or occasion, one of these four most essential styles will see you through.`\
-https://www.nytimes.com/2026/12/21/t-magazine/the-only-four-bags-you-need.html
-
-**United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms**\
-`The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.`\
-https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html
-
-**America’s New Grip on Cuba**\
-`The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.`\
-https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html
-
-**Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time**\
-`Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”`\
-https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html
-
-**Attorney General Accuses School District on Long Island of Ignoring Sexual Misconduct**\
-`A report from the New York State attorney general found administrators in Babylon on Long Island failed to respond to complaints about teachers for decades.`\
-https://www.nytimes.com/2026/12/21/nyregion/babylon-school-district-sexual-misconduct.html
-
-**Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak**\
-`The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.`\
-https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html
-
-**How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway**\
-`The cannily built bio-jukebox musical inspired by the life of Valli, who died on Sunday, continues to resonate with audiences 20 years later.`\
-https://www.nytimes.com/2026/12/21/theater/jersey-boys-frankie-valli-broadway.html
-
-**Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court**\
-`Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops supermarket in 2022. Now he may face the death penalty.`\
-https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html
-
-**Students Solve Cold Case, Finding New York Artist Missing Since 2023**\
-`Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.`\
-https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html
-
-**Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children**\
-`Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.`\
-https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html
-
-**Hawley’s Advice to His Party After the Midterms**\
-`Readers respond to a guest essay by Senator Josh Hawley, Republican of Missouri, urging his party to change course. Also: Animal organ transplants; antihero worship.`\
-https://www.nytimes.com/2026/12/21/opinion/hawley-working-families.html
-
-**Israel Boosts Security Around Minister Amid Right-Wing Protests**\
-`Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.`\
-https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html
-
-**Pictures From the Life and Career of Frankie Valli**\
-`Scenes from the career of the Four Seasons frontman.`\
-https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-pictures.html
-
-**Senate Confirms Dr. Nicole Saphier as Trump’s Surgeon General**\
-`As part of a last-minute rush to fill health vacancies, Senate Republicans on Sunday confirmed Dr. Nicole Saphier, a radiologist and former Fox News contributor.`\
-https://www.nytimes.com/2026/12/21/health/surgeon-general-nicole-saphier.html
-
-**4 Men Charged After Florida Camper Is Fatally Shot in Tent From 160 Yards Away**\
-`The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida State University student.`\
-https://www.nytimes.com/2026/12/21/us/florida-campsite-shooting-arrests.html
-
-**Hampshire College Closes Down After a Final, Emotional Commencement**\
-`The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.`\
-https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html
-
-**Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’**\
-`In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.`\
-https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html
-
-**Frankie Valli Gave New Jersey Something to Celebrate**\
-`With a piercing falsetto and working-class grit, the Four Seasons frontman gave the East Coast an unmistakable sound of its own.`\
-https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-new-jersey.html
-
-**‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge**\
-`The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.`\
-https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html
-
-**‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race**\
-`Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.`\
-https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html
 
