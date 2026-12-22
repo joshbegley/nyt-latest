@@ -1,3 +1,7 @@
+**The Top 10 Architectural Sites in Vienna**\
+`The Austrian capital’s range of styles — from the gilded to the Modernist — reflects a complex, layered history.`\
+https://www.nytimes.com/2026/12/21/t-magazine/vienna-architecture-guide.html
+
 **Voices From Cornell After Jane Doe Sexual Assault Crisis**\
 `After a fall dominated by a global debate over sexual assault at Cornell, our newsrooms partnered to interview community members across the spectrum of views.`\
 https://www.nytimes.com/interactive/2026/12/21/nyregion/cornell-university-rape-case-students.html
@@ -166,13 +170,13 @@ https://www.nytimes.com/2026/12/21/briefing/awkward-dinners.html
 `The winter holidays can bring out an array of strong feelings and certain literary voices aren’t shy about expressing them. Try this quiz to see how many lines you recognize.`\
 https://www.nytimes.com/quiz/2026/12/21/bookreview/holiday-quotations-quiz.html
 
-**Before the Internet Gets Safer, It Might Get a Little Broken**\
-`People are racing to make things more secure faster than they can be broken.`\
-https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
-
 **A Nostalgic Lasagna for the Holidays**\
 `This spinach and cottage cheese lasagna is a 1980s-crunchy-mom-style vegetarian lasagna, not an Italian purist’s one.`\
 https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.html
+
+**Before the Internet Gets Safer, It Might Get a Little Broken**\
+`People are racing to make things more secure faster than they can be broken.`\
+https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
 
 **Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity**\
 `The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-l
 **Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power**\
 `An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
 https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html
-
-**Vote for Your Favorite Movies of 2026**\
-`The critics have had their say. Now it’s your turn. What movies released in 2026 do you consider the best?`\
-https://www.nytimes.com/interactive/2026/12/21/movies/vote-best-movies-2026.html
 

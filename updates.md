@@ -1,3 +1,7 @@
+**The Top 10 Architectural Sites in Vienna**\
+`The Austrian capital’s range of styles — from the gilded to the Modernist — reflects a complex, layered history.`\
+https://www.nytimes.com/2026/12/21/t-magazine/vienna-architecture-guide.html
+
 **Voices From Cornell After Jane Doe Sexual Assault Crisis**\
 `After a fall dominated by a global debate over sexual assault at Cornell, our newsrooms partnered to interview community members across the spectrum of views.`\
 https://www.nytimes.com/interactive/2026/12/21/nyregion/cornell-university-rape-case-students.html
