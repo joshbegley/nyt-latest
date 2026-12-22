@@ -1,3 +1,19 @@
+**Microwave Sticky Toffee Pudding**\
+`You’re just 10 minutes away from a bowl of soft, date-flecked cake draped in a brown sugary sauce.`\
+https://www.nytimes.com/video/dining/100000011359474/microwave-sticky-toffee-pudding.html
+
+**Cacio e Pepe Frico**\
+`Snack on these with wine or spritzes, or crumble them over pasta, salad, soup or anything that likes a grating of cheese.`\
+https://www.nytimes.com/video/dining/100000011359494/cacio-e-pepe-frico.html
+
+**Spinach Egg Bites**\
+`Lovers of the sweet, earthy flavor of leafy greens can rejoice in these fluffy egg bites, which are mostly spinach and scallions bound by a little egg.`\
+https://www.nytimes.com/video/dining/100000011359450/spinach-egg-bites.html
+
+**Stained Glass Cookies**\
+`These stunning cookies would be a gorgeous addition to any holiday cookie assortment, and they are not much more difficult than any roll-and-cut cookie.`\
+https://www.nytimes.com/video/dining/100000011359428/stained-glass-cookies.html
+
 **C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status**\
 `The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.`\
 https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/22/arts/fly-fishing-craftsman-new-hampshire.html
 **Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane**\
 `A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.`\
 https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html
-
-**A Philosophy of Attention That Is Changing How I Live**\
-`The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us.`\
-https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html
-
-**Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns**\
-`Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.`\
-https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html
-
-**Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?**\
-`Tech leaders once promoted A.I. as a powerful tool against global warming. But oil companies are now using it to produce fossil fuels faster and more cheaply, threatening to increase emissions.`\
-https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html
-
-**What Medieval Monks Can Teach Us About A.I.**\
-`Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.`\
-https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html
 
