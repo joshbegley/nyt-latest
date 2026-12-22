@@ -1,3 +1,11 @@
+**Judge Overturns Georgia House Race, Narrowing a Democratic Edge**\
+`A state judge found that a newcomer who ousted a Republican incumbent in a State House race did not meet residency requirements. The Democrat is appealing the decision.`\
+https://www.nytimes.com/2026/12/22/us/judge-overturns-georgia-house-election.html
+
+**Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week**\
+`It will probably be a damp holiday for many, especially on the East Coast, forecasters said.`\
+https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html
+
 **William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98**\
 `A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.`\
 https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html
@@ -140,7 +148,7 @@ https://www.nytimes.com/2026/12/22/briefing/democrats-are-getting-religion-again
 
 **Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85**\
 `In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.`\
-https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html
+https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html
 
 **Deal With the A.I. Threat Before It’s Too Late**\
 `Readers respond to a column by Thomas L. Friedman about confronting the A.I. crisis. Also: The attorney general’s obligation; remembering Frankie Valli.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/style/best-shopping-clothing-purchases-2026.h
 **‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter**\
 `The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.`\
 https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html
-
-**What Song Defined Your 2026? We Want to Hear From You.**\
-`Share your personal song of the year — whether old, new, or just new to you — to help us compile an upcoming playlist.`\
-https://www.nytimes.com/2026/12/22/arts/music/reader-voices-songs-of-2026.html
-
-**Is Everyone You Know Getting Sick? This Might Be Why.**\
-`Some experts are worried that we’re heading into a “tripledemic,” a season in which influenza, R.S.V. and Covid-19 are circulating at the same time and overwhelming the U.S. health care system. Our health reporter Apoorva Mandavilli explains.`\
-https://www.nytimes.com/video/us/100000011339524/is-everyone-you-know-getting-sick-this-might-be-why.html
 

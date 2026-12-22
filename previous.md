@@ -1,3 +1,11 @@
+**William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98**\
+`A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.`\
+https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html
+
+**The Evening: U.S. Plans for Possible Cuba Strikes**\
+`Plus, Nvidia chips are found in Iranian drones. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/22/briefing/cuba-nvidia-eisenkot.html
+
 **Paul McGuinness Has Died. He Made U2 a Rock Colossus.**\
 `As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.`\
 https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html
@@ -174,7 +182,7 @@ https://www.nytimes.com/2026/12/22/nyregion/santacon-stefan-pildes-pleads-guilty
 `In the city where Renee Good and Alex Pretti were killed, prosecutors are testing the limits of immunity for immigration agents in closely watched cases.`\
 https://www.nytimes.com/2026/12/22/us/alex-pretti-renee-good-federal-agent-immunity.html
 
-**The Best Clothes We Bought This Year**\
+**Our Best Clothing Purchases of 2026**\
 `And some things we regret.`\
 https://www.nytimes.com/2026/12/22/style/best-shopping-clothing-purchases-2026.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/arts/music/reader-voices-songs-of-2026.html
 **Is Everyone You Know Getting Sick? This Might Be Why.**\
 `Some experts are worried that we’re heading into a “tripledemic,” a season in which influenza, R.S.V. and Covid-19 are circulating at the same time and overwhelming the U.S. health care system. Our health reporter Apoorva Mandavilli explains.`\
 https://www.nytimes.com/video/us/100000011339524/is-everyone-you-know-getting-sick-this-might-be-why.html
-
-**Icelandic Police Kill Polar Bears That Came Ashore**\
-`Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.`\
-https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html
-
-**White Christmas: See If Your City Is Forecast for Snow**\
-`Use our tool to look up your forecast.`\
-https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
 

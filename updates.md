@@ -1,3 +1,15 @@
+**William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98**\
+`A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.`\
+https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html
+
+**The Evening: U.S. Plans for Possible Cuba Strikes**\
+`Plus, Nvidia chips are found in Iranian drones. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/22/briefing/cuba-nvidia-eisenkot.html
+
+**Our Best Clothing Purchases of 2026**\
+`And some things we regret.`\
+https://www.nytimes.com/2026/12/22/style/best-shopping-clothing-purchases-2026.html
+
 **Paul McGuinness Has Died. He Made U2 a Rock Colossus.**\
 `As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.`\
 https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html
