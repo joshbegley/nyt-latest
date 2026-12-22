@@ -1,3 +1,11 @@
+**Paul McGuinness Has Died. He Made U2 a Rock Colossus.**\
+`As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.`\
+https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html
+
+**Trump Chooses Jarrod Agen, an Energy Official, as Communications Director**\
+`Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html
+
 **SpaceX Catches Starship in Historic ‘Double Catch’ Landing**\
 `SpaceX successfully caught both parts of its Starship rocket for the first time through a successful “double catch.”`\
 https://www.nytimes.com/video/science/space/100000011361672/spacex-starship-double-catch-landing.html
