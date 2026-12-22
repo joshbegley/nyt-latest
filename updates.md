@@ -1,3 +1,11 @@
+**Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders**\
+`The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.`\
+https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html
+
+**Democrats Are ‘Getting Religion Again.’ Is That Good for Democracy?**\
+`A new book makes the case for more faith in public life.`\
+https://www.nytimes.com/2026/12/22/briefing/democrats-are-getting-religion-again-is-that-good-for-democracy.html
+
 **Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85**\
 `In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.`\
 https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html
