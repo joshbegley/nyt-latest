@@ -1,3 +1,7 @@
+**U.S. Chips Powered Iranian Drones That Attacked American Forces**\
+`Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.`\
+https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html
+
 **Enhanced ‘Nutcrackers’ That Put You Right Inside the Action**\
 `Two enhanced reality productions, from San Francisco Ballet and New York City Ballet, raise the question of what they can provide that live performance cannot.`\
 https://www.nytimes.com/2026/12/22/arts/dance/immersive-nutcracker-new-york-city-ballet-san-francisco-ballet.html
@@ -90,7 +94,7 @@ https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timbe
 `The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.`\
 https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
 
-**Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library**\
+**Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million**\
 `President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/well/brigham-buhler-peptides-kennedy-fda.html
 **House Votes to Tighten Chip Export Controls**\
 `In a 331-to-0 vote on Monday, the House gave final approval to tighten export controls on U.S. chips in a sign of concern over China’s ability to gain access to the advanced hardware to train its artificial intelligence models.`\
 https://www.nytimes.com/video/world/americas/100000011360370/house-vote-ai-chips.html
-
-**Sometimes Trump Tells the Truth**\
-`The president “likes deals where he can’t lose.”`\
-https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html
 
