@@ -1,8 +1,12 @@
+**In Congress, Trump’s Republican Trifecta Limps to the Finish**\
+`Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html
+
 **Pentagon Ignores Own Rules to Approve a Musical Performance at Turning Point USA Event**\
 `Under Defense Secretary Pete Hegseth’s leadership, the Pentagon has blurred the line between nonpartisan policy, political and religious events.`\
 https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html
 
-**Watch Live: Trump Hosts Israeli Prime Minister**\
+**Watch Live: Trump Greets Israeli Prime Minister**\
 `Prime Minister Gadi Eisenkot of Israel is visiting President Trump at his Mar-a-Lago club in Florida.`\
 https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
 
@@ -14,8 +18,8 @@ https://www.nytimes.com/video/opinion/100000011349323/building-a-memory-palace-s
 `Gov. Kathy Hochul of New York granted clemency to 15 people on Tuesday, including two well-known rappers who were convicted in the 1990s.`\
 https://www.nytimes.com/2026/12/22/nyregion/hochul-50-cent-shyne-amnesty.html
 
-**Live Updates: Trump to Meet With Israeli Leader Eisenkot in Florida**\
-`President Trump was set to welcome Gadi Eisenkot, the prime minister of Israel, at Mar-a-Lago less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu.`\
+**Live Updates: Trump to Welcome Israeli Leader Eisenkot to Florida**\
+`President Trump is set to meet with Gadi Eisenkot at his Mar-a-Lago club less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
 
 **Everything’s Bigger at This Texas Christmas Wonderland**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/dining/100000011359554/roasted-orange-chicken.html
 **Matcha Overnight Oats**\
 `Oats and a matcha latte make a wonderful breakfast pairing, but this recipe goes one step further to combine them into matcha overnight oats, an effortless breakfast that will delight lovers of efficiency and morning matcha.`\
 https://www.nytimes.com/video/dining/100000011359528/matcha-overnight-oats.html
-
-**Miso Egg Salad**\
-`With just three pantry ingredients and no chopping, this rich and creamy egg salad comes together in a jiffy, and its flavor is surprisingly satisfying.`\
-https://www.nytimes.com/video/dining/100000011359521/miso-egg-salad.html
 
