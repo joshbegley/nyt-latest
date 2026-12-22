@@ -1,3 +1,7 @@
+**Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.**\
+`The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.`\
+https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
+
 **Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million**\
 `President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/podcasts/the-daily/college-closing-state-budg
 **Ken Burns Mourns the Closing of His Alma Mater**\
 `Hampshire College held its final commencement on Dec. 18, after years of financial struggles and declining enrollment. One of its most famous alumni, the documentary filmmaker Ken Burns, explains on “The Daily” what made Hampshire special and why it failed to survive.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011359090/ken-burns-mourns-the-closing-of-his-alma-mater.html
-
-**NYT Connections Answers for December 23, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 23, 2026.`\
-https://www.nytimes.com/2026/12/22/crosswords/connections-companion-1291.html
 

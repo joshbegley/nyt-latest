@@ -1,3 +1,15 @@
+**Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million**\
+`President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
+
+**U.S. Ramps Up Planning for Possible Strikes on Cuba**\
+`The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.`\
+https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html
+
+**Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation**\
+`Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.`\
+https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html
+
 **Chocolate Mint Tart**\
 `This chocolate mint tart is wonderfully reminiscent of a giant, elegant peppermint patty, tucked into a chocolate pastry shell.`\
 https://www.nytimes.com/video/dining/100000011359505/chocolate-mint-tart.html
