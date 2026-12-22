@@ -1,3 +1,7 @@
+**Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.**\
+`The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.`\
+https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
+
 **Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million**\
 `President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html

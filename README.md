@@ -1,3 +1,7 @@
+**Britney Spears Defends Justin Timberlake**\
+`Spear’s 2023 memoir spurred a backlash against Timberlake after the book aired grievances from their high-profile relationship more than 20 years ago.`\
+https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timberlake.html
+
 **Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.**\
 `The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.`\
 https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/podcasts/the-headlines/israel-eisenkot-trump-
 **A Beloved College Is Closing. It Won’t Be the Last.**\
 `Higher education is undergoing profound reorganization, with dozens of colleges having closed in the past several years and dozens more could follow.`\
 https://www.nytimes.com/2026/12/22/podcasts/the-daily/college-closing-state-budget-program-cuts-shutdown.html
-
-**Ken Burns Mourns the Closing of His Alma Mater**\
-`Hampshire College held its final commencement on Dec. 18, after years of financial struggles and declining enrollment. One of its most famous alumni, the documentary filmmaker Ken Burns, explains on “The Daily” what made Hampshire special and why it failed to survive.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011359090/ken-burns-mourns-the-closing-of-his-alma-mater.html
 
