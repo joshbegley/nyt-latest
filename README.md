@@ -1,3 +1,7 @@
+**Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders**\
+`The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.`\
+https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html
+
 **Democrats Are ‘Getting Religion Again.’ Is That Good for Democracy?**\
 `A new book makes the case for more faith in public life.`\
 https://www.nytimes.com/2026/12/22/briefing/democrats-are-getting-religion-again-is-that-good-for-democracy.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html
 **A Fifth-Century Monk’s Warning About Social Media**\
 `Social media feeds promised to connect us to other people, not just to ourselves. On “The Ezra Klein Show,” the author Meghan O’Gieblyn explains how algorithmic feeds reflect back a “fun house version of us,” making it harder to see reality clearly.`\
 https://www.nytimes.com/video/opinion/100000011341061/a-fifth-century-monks-warning-about-social-media.html
-
-**The Dangerous Appeal of a ‘Coherent Lie’**\
-`Why do authoritarian leaders command so much power in modern life? On “The Ezra Klein Show,” the author Meghan O’Gieblyn draws on the theorist Simone Weil to explore why people are drawn to a “coherent lie” over an “incoherent” one.`\
-https://www.nytimes.com/video/opinion/100000011341056/the-dangerous-appeal-of-a-coherent-lie.html
 
