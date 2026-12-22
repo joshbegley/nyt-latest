@@ -1,3 +1,7 @@
+**Storms, Sticker Shock and a ‘Tripledemic’? An Anxious Holiday Travel Season.**\
+`Several potential disrupters are causing headaches — and forcing Americans to make hard choices — during one of the year’s busiest travel weeks.`\
+https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html
+
 **Chip Export Bills Could Reorder Trade and Risk Retaliation**\
 `Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.`\
 https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/dining/100000011359428/stained-glass-cookies.html
 **C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status**\
 `The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.`\
 https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html
-
-**Voices From Cornell**\
-`We hear from a campus in crisis.`\
-https://www.nytimes.com/2026/12/22/briefing/voices-from-cornell.html
 

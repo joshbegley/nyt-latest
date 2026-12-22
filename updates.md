@@ -1,3 +1,7 @@
+**Storms, Sticker Shock and a ‘Tripledemic’? An Anxious Holiday Travel Season.**\
+`Several potential disrupters are causing headaches — and forcing Americans to make hard choices — during one of the year’s busiest travel weeks.`\
+https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html
+
 **Chip Export Bills Could Reorder Trade and Risk Retaliation**\
 `Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.`\
 https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html
