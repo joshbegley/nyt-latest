@@ -1,3 +1,15 @@
+**SantaCon Organizer Pleads Guilty to a Tax Crime. But the Party Goes On.**\
+`Stefan Pildes had been accused of diverting more than $1 million for charity and spending it on himself. That didn’t stop the Santas from hitting the bars this year.`\
+https://www.nytimes.com/2026/12/22/nyregion/santacon-stefan-pildes-pleads-guilty.html
+
+**Inside a Minnesota Prosecutor’s Push to Charge Jesus Ochoa With Murder of Alex Pretti**\
+`In the city where Renee Good and Alex Pretti were killed, prosecutors are testing the limits of immunity for immigration agents in closely watched cases.`\
+https://www.nytimes.com/2026/12/22/us/alex-pretti-renee-good-federal-agent-immunity.html
+
+**The Best Clothes We Bought This Year**\
+`And some things we regret.`\
+https://www.nytimes.com/2026/12/22/style/best-shopping-clothing-purchases-2026.html
+
 **‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter**\
 `The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.`\
 https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html
