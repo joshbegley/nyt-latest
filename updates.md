@@ -1,3 +1,7 @@
+**For First Time Since 1940s, Steelworks in Ukrainian City Go Cold**\
+`The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for Russia’s economic warfare.`\
+https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
+
 **From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026**\
 `Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.`\
 https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html
