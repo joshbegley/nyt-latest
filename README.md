@@ -1,3 +1,7 @@
+**U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan**\
+`Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.`\
+https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html
+
 **Israel’s New Prime Minister Heads to Mar-a-Lago, and Americans Can’t Afford Dental Care**\
 `Plus, this season’s hottest gifts are watching you.`\
 https://www.nytimes.com/2026/12/22/podcasts/the-headlines/israel-eisenkot-trump-mar-a-lago-america-dental-care-costs-christmas-surveillance-tech.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/22/crosswords/spelling-bee-forum.html
 **Pangram Is the Polygraph of the A.I. Era**\
 `In Pangram, I see a cautionary tale about the trust we place in machines.`\
 https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html
-
-**Israel’s New Prime Minister to Meet Trump at Mar-a-Lago**\
-`Israel’s prime minister, Gadi Eisenkot, is headed to the United States to meet with President Trump.`\
-https://www.nytimes.com/video/us/politics/100000011360022/trump-eisenkot-meeting.html
 
