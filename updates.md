@@ -1,3 +1,7 @@
+**Live Updates: Trump to Meet With Israeli Leader Eisenkot in Florida**\
+`President Trump was set to welcome Gadi Eisenkot, the prime minister of Israel, at Mar-a-Lago less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu.`\
+https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
+
 **Everything’s Bigger at This Texas Christmas Wonderland**\
 `What started as a 20-acre Christmas light display in 1998 has transformed into what may be one of the country’s largest holiday attractions.`\
 https://www.nytimes.com/video/us/100000011361159/texas-christmas-santa-wonderland.html
