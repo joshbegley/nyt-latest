@@ -1,3 +1,15 @@
+**War Stories**\
+`What went wrong with President Trump’s foreign policy?`\
+https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html
+
+**U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan**\
+`Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.`\
+https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html
+
+**An Alabama Home No Bigger Than Two Parking Spaces**\
+`At Auburn University’s Rural Studio, a design-build program for budding architects, students created a 684-square-foot duplex for a pastor that fit atop a much smaller footprint.`\
+https://www.nytimes.com/2026/12/22/realestate/an-alabama-home-no-bigger-than-two-parking-spaces.html
+
 **Israel’s New Prime Minister Heads to Mar-a-Lago, and Americans Can’t Afford Dental Care**\
 `Plus, this season’s hottest gifts are watching you.`\
 https://www.nytimes.com/2026/12/22/podcasts/the-headlines/israel-eisenkot-trump-mar-a-lago-america-dental-care-costs-christmas-surveillance-tech.html

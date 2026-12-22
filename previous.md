@@ -1,3 +1,11 @@
+**War Stories**\
+`What went wrong with President Trump’s foreign policy?`\
+https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html
+
+**U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan**\
+`Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.`\
+https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html
+
 **Israel’s New Prime Minister Heads to Mar-a-Lago, and Americans Can’t Afford Dental Care**\
 `Plus, this season’s hottest gifts are watching you.`\
 https://www.nytimes.com/2026/12/22/podcasts/the-headlines/israel-eisenkot-trump-mar-a-lago-america-dental-care-costs-christmas-surveillance-tech.html
@@ -59,7 +67,7 @@ https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.
 https://www.nytimes.com/interactive/2026/12/22/us/trump-pardons-clemency-commutations.html
 
 **An Alabama Home No Bigger Than Two Parking Spaces**\
-`At Auburn University’s Rural Studio, a design program to build affordable houses, students created a 684-square-foot duplex for a pastor that fit atop a much smaller footprint.`\
+`At Auburn University’s Rural Studio, a design-build program for budding architects, students created a 684-square-foot duplex for a pastor that fit atop a much smaller footprint.`\
 https://www.nytimes.com/2026/12/22/realestate/an-alabama-home-no-bigger-than-two-parking-spaces.html
 
 **Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths**\
@@ -185,12 +193,4 @@ https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.
 **NYT Spelling Bee Answers for December 22, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/22/crosswords/spelling-bee-forum.html
-
-**Pangram Is the Polygraph of the A.I. Era**\
-`In Pangram, I see a cautionary tale about the trust we place in machines.`\
-https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html
-
-**Israel’s New Prime Minister to Meet Trump at Mar-a-Lago**\
-`Israel’s prime minister, Gadi Eisenkot, is headed to the United States to meet with President Trump.`\
-https://www.nytimes.com/video/us/politics/100000011360022/trump-eisenkot-meeting.html
 
