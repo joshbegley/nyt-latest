@@ -1,3 +1,7 @@
+**Britney Spears Defends Justin Timberlake**\
+`Spear’s 2023 memoir spurred a backlash against Timberlake after the book aired grievances from their high-profile relationship more than 20 years ago.`\
+https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timberlake.html
+
 **Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.**\
 `The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.`\
 https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html

@@ -1,3 +1,7 @@
+**The Chaos of Amazon Is Staring Right at Us**\
+`Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.`\
+https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html
+
 **Britney Spears Defends Justin Timberlake**\
 `Spear’s 2023 memoir spurred a backlash against Timberlake after the book aired grievances from their high-profile relationship more than 20 years ago.`\
 https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timberlake.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.ht
 **Israel’s New Prime Minister Heads to Mar-a-Lago, and Americans Can’t Afford Dental Care**\
 `Plus, this season’s hottest gifts are watching you.`\
 https://www.nytimes.com/2026/12/22/podcasts/the-headlines/israel-eisenkot-trump-mar-a-lago-america-dental-care-costs-christmas-surveillance-tech.html
-
-**A Beloved College Is Closing. It Won’t Be the Last.**\
-`Higher education is undergoing profound reorganization, with dozens of colleges having closed in the past several years and dozens more could follow.`\
-https://www.nytimes.com/2026/12/22/podcasts/the-daily/college-closing-state-budget-program-cuts-shutdown.html
 
