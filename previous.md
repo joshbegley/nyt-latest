@@ -7,7 +7,7 @@ https://www.nytimes.com/video/us/100000011339524/is-everyone-you-know-getting-si
 https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html
 
 **Will You Have a White Christmas in 2026?**\
-`Look up your location to find out.`\
+`Use our tool to look up your forecast.`\
 https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
 
 **Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport**\
@@ -82,7 +82,7 @@ https://www.nytimes.com/2026/12/22/dining/little-fish-big-pasta.html
 `The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.`\
 https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html
 
-**Boat Captain Pleads Guilty to Misconduct ADeadly Capsizing**\
+**Boat Captain Pleads Guilty to Misconduct After Deadly Capsizing**\
 `The captain, Manuel Hernandez, admitted that it was his duty to make sure the boat was safe to operate that day. A mother and her baby died.`\
 https://www.nytimes.com/2026/12/22/nyregion/ny-harbor-boat-capsized-guilty-plea.html
 

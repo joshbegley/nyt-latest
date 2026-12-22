@@ -1,3 +1,11 @@
+**Will You Have a White Christmas in 2026?**\
+`Use our tool to look up your forecast.`\
+https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html
+
+**Boat Captain Pleads Guilty to Misconduct After Deadly Capsizing**\
+`The captain, Manuel Hernandez, admitted that it was his duty to make sure the boat was safe to operate that day. A mother and her baby died.`\
+https://www.nytimes.com/2026/12/22/nyregion/ny-harbor-boat-capsized-guilty-plea.html
+
 **Is Everyone You Know Getting Sick? This Might Be Why.**\
 `Some experts are worried that we’re heading into a “tripledemic,” a season in which influenza, R.S.V. and Covid-19 are circulating at the same time and overwhelming the U.S. health care system. Our health reporter Apoorva Mandavilli explains.`\
 https://www.nytimes.com/video/us/100000011339524/is-everyone-you-know-getting-sick-this-might-be-why.html
