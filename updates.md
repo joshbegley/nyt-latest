@@ -1,3 +1,7 @@
+**Chocolate Mint Tart**\
+`This chocolate mint tart is wonderfully reminiscent of a giant, elegant peppermint patty, tucked into a chocolate pastry shell.`\
+https://www.nytimes.com/video/dining/100000011359505/chocolate-mint-tart.html
+
 **Sometimes Trump Tells the Truth**\
 `The president “likes deals where he can’t lose.”`\
 https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html
