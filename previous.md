@@ -1,3 +1,7 @@
+**50 Cent, Shyne and Governor Hochul Now Share an Unlikely Connection**\
+`Gov. Kathy Hochul of New York granted clemency to 15 people on Tuesday, including two well-known rappers who were convicted in the 1990s.`\
+https://www.nytimes.com/2026/12/22/nyregion/hochul-50-cent-shyne-amnesty.html
+
 **Live Updates: Trump to Meet With Israeli Leader Eisenkot in Florida**\
 `President Trump was set to welcome Gadi Eisenkot, the prime minister of Israel, at Mar-a-Lago less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/dining/100000011359474/microwave-sticky-toffee-pud
 **Cacio e Pepe Frico**\
 `Snack on these with wine or spritzes, or crumble them over pasta, salad, soup or anything that likes a grating of cheese.`\
 https://www.nytimes.com/video/dining/100000011359494/cacio-e-pepe-frico.html
-
-**Spinach Egg Bites**\
-`Lovers of the sweet, earthy flavor of leafy greens can rejoice in these fluffy egg bites, which are mostly spinach and scallions bound by a little egg.`\
-https://www.nytimes.com/video/dining/100000011359450/spinach-egg-bites.html
 
