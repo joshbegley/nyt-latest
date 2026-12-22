@@ -1,3 +1,11 @@
+**On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government**\
+`The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.`\
+https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html
+
+**Eisenkot to Give Trump Symbolic Gifts in Their First Meeting**\
+`A tree statue, one of the offerings, includes a dedication referring to the prime minister’s son, who died in combat in Gaza in the war against Hamas in 2023.`\
+https://www.nytimes.com/2026/12/22/us/politics/eisenkot-trump-gift.html
+
 **A.I. vs. a Killer Disease**\
 `Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.`\
 https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html

@@ -1,3 +1,11 @@
+**Enhanced ‘Nutcrackers’ That Put You Right Inside the Action**\
+`Two enhanced reality productions, from San Francisco Ballet and New York City Ballet, raise the question of what they can provide that live performance cannot.`\
+https://www.nytimes.com/2026/12/22/arts/dance/immersive-nutcracker-new-york-city-ballet-san-francisco-ballet.html
+
+**Many American Jews Hope to See Their Values Reflected in Israel’s New Government**\
+`Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.`\
+https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html
+
 **On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government**\
 `The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.`\
 https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/world/americas/100000011360370/house-vote-ai-chips
 **Sometimes Trump Tells the Truth**\
 `The president “likes deals where he can’t lose.”`\
 https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html
-
-**French or English? One Address Lets You Decide**\
-`Friars Bar á Vin and Chippy’s Fish & Chips share a location in the East Village, a West Village market hosts a restaurant after dark and more food news.`\
-https://www.nytimes.com/2026/12/22/dining/french-or-english-one-address-lets-you-decide.html
-
-**Little Fish, Big Pasta**\
-`My supersimple pasta with anchovies, garlic and tomato gets big flavor from a small ingredient list (and would be a perfect addition to a sustainable Feast of the Seven Fishes).`\
-https://www.nytimes.com/2026/12/22/dining/little-fish-big-pasta.html
 
