@@ -1,3 +1,11 @@
+**C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status**\
+`The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.`\
+https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html
+
+**Voices From Cornell**\
+`We hear from a campus in crisis.`\
+https://www.nytimes.com/2026/12/22/briefing/voices-from-cornell.html
+
 **The Peptide Pitchman Brigham Buhler Finds an Ally in Kennedy**\
 `Brigham Buhler has argued that peptides are “the future of medicine.” He also sells them.`\
 https://www.nytimes.com/2026/12/22/well/brigham-buhler-peptides-kennedy-fda.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-produc
 **What Medieval Monks Can Teach Us About A.I.**\
 `Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.`\
 https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html
-
-**This Tech Boot Camp Is Offering People a Second Act**\
-`Per Scholas is a national organization that helps people move into tech careers, such as I.T. support and data center operations.`\
-https://www.nytimes.com/2026/12/22/opinion/communities-fund-perscholas.html
-
-**Word of the Day: cinch**\
-`This word has appeared in 57 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/22/learning/word-of-the-day-cinch.html
 

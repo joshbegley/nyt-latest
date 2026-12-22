@@ -1,3 +1,11 @@
+**C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status**\
+`The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.`\
+https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html
+
+**Voices From Cornell**\
+`We hear from a campus in crisis.`\
+https://www.nytimes.com/2026/12/22/briefing/voices-from-cornell.html
+
 **The Peptide Pitchman Brigham Buhler Finds an Ally in Kennedy**\
 `Brigham Buhler has argued that peptides are “the future of medicine.” He also sells them.`\
 https://www.nytimes.com/2026/12/22/well/brigham-buhler-peptides-kennedy-fda.html
