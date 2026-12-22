@@ -1,3 +1,7 @@
+**How an NYT Reporter Pursued the Alex Pretti Story All Year**\
+`A Times reporter based in the Twin Cities talks about the value of seeing and talking to the same sources frequently.`\
+https://www.nytimes.com/2026/12/21/insider/minnesota-alex-pretti-news-reporting.html
+
 **Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92**\
 `A force in the home-schooling movement, he influenced millions, including the Duggar reality-TV family. He resigned after dozens of women alleged he had abused them.`\
 https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html
 **Winter Storm Causes Travel Chaos in Seattle**\
 `Passengers were stuck for hours on the tarmac at Seattle-Tacoma International Airport as a snowstorm brought travel chaos to the region.`\
 https://www.nytimes.com/video/world/americas/100000011357894/weather-seattle-airport-snow-storm.html
-
-**One Way to Get a Climate Grant Back: Call It Something Else**\
-`Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.`\
-https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html
 

@@ -1,3 +1,7 @@
+**How an NYT Reporter Pursued the Alex Pretti Story All Year**\
+`A Times reporter based in the Twin Cities talks about the value of seeing and talking to the same sources frequently.`\
+https://www.nytimes.com/2026/12/21/insider/minnesota-alex-pretti-news-reporting.html
+
 **Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92**\
 `A force in the home-schooling movement, he influenced millions, including the Duggar reality-TV family. He resigned after dozens of women alleged he had abused them.`\
 https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html
