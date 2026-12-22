@@ -1,3 +1,7 @@
+**Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92**\
+`A force in the home-schooling movement, he influenced millions, including the Duggar reality-TV family. He resigned after dozens of women alleged he had abused them.`\
+https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html
+
 **The Top 10 Architectural Sites in Vienna**\
 `The Austrian capital’s range of styles — from the gilded to the Modernist — reflects a complex, layered history.`\
 https://www.nytimes.com/2026/12/21/t-magazine/vienna-architecture-guide.html
