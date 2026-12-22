@@ -1,3 +1,7 @@
+**Israel’s New Prime Minister to Meet Trump at Mar-a-Lago**\
+`Israel’s prime minister, Gadi Eisenkot, is headed to the United States to meet with President Trump.`\
+https://www.nytimes.com/video/us/politics/100000011360022/trump-eisenkot-meeting.html
+
 **Red Cross Wants White House Meeting Over Sale of D.C. Headquarters**\
 `The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html
