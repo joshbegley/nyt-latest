@@ -1,3 +1,7 @@
+**U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation**\
+`A jury awarded the sum to former students of the University of Southern California’s education school, which was accused of trying to inflate its worth by submitting false rankings data.`\
+https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html
+
 **In This U.S. Boat Strike, a Rare Case of Survivors**\
 `Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.`\
 https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html
