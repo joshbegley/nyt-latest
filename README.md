@@ -1,3 +1,23 @@
+**Taverna Salad**\
+`This colorful, meal-of-a-salad is inspired by two dishes: classic Greek salad and fattoush, the Lebanese salad of vegetables and pieces of fried pita.`\
+https://www.nytimes.com/video/dining/100000011359562/taverna-salad.html
+
+**Roasted Orange Chicken**\
+`Whole tangerines, peel and all, roast alongside chicken in a sweetened soy sauce that thickens into a glaze and lacquers the bird.`\
+https://www.nytimes.com/video/dining/100000011359554/roasted-orange-chicken.html
+
+**Matcha Overnight Oats**\
+`Oats and a matcha latte make a wonderful breakfast pairing, but this recipe goes one step further to combine them into matcha overnight oats, an effortless breakfast that will delight lovers of efficiency and morning matcha.`\
+https://www.nytimes.com/video/dining/100000011359528/matcha-overnight-oats.html
+
+**Miso Egg Salad**\
+`With just three pantry ingredients and no chopping, this rich and creamy egg salad comes together in a jiffy, and its flavor is surprisingly satisfying.`\
+https://www.nytimes.com/video/dining/100000011359521/miso-egg-salad.html
+
+**Scallion-Oil Fish**\
+`For the most flavorful fish, gently poach the fillets in scallion oil, which is called pa gireum in Korean and is the star of this easy, foolproof preparation.`\
+https://www.nytimes.com/video/dining/100000011359512/scallion-oil-fish.html
+
 **Microwave Sticky Toffee Pudding**\
 `You’re just 10 minutes away from a bowl of soft, date-flecked cake draped in a brown sugary sauce.`\
 https://www.nytimes.com/video/dining/100000011359474/microwave-sticky-toffee-pudding.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/22/realestate/an-alabama-home-no-bigger-than-two
 **Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths**\
 `Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.`\
 https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html
-
-**The Roosevelt Island Smallpox Hospital Should Be Preserved**\
-`This year marks a half-century since what was left of the building was designated a New York City landmark, yet it continues to deteriorate.`\
-https://www.nytimes.com/2026/12/22/opinion/smallpox-hospital-roosevelt-island-preservation.html
-
-**In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned**\
-`“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.`\
-https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html
-
-**Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park**\
-`At Santa’s Wonderland in College Station, five million lights twinkle, snow falls in 75-degree weather, and four Santas take great care to look like one.`\
-https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html
-
-**Going Fly Fishing? This Craftsman Will Hook You Up.**\
-`From his workshop in New Hampshire, this master tier draws from secrets, mysteries and his own expertise to keep alive the work of hand-tying fishing flies.`\
-https://www.nytimes.com/2026/12/22/arts/fly-fishing-craftsman-new-hampshire.html
-
-**Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane**\
-`A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.`\
-https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html
 
