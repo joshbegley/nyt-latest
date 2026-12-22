@@ -10,8 +10,8 @@ https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifec
 `Under Defense Secretary Pete Hegseth’s leadership, the Pentagon has blurred the line between nonpartisan policy, political and religious events.`\
 https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html
 
-**Watch Live: Trump Greets Israeli Prime Minister**\
-`Prime Minister Gadi Eisenkot of Israel is visiting President Trump at his Mar-a-Lago club in Florida.`\
+**Watch Live: Trump Meets Israeli Prime Minister**\
+`Prime Minister Gadi Eisenkot of Israel visited President Trump at his Mar-a-Lago club in Florida on Tuesday.`\
 https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
 
 **Building a Memory Palace Saved Me From Doomscrolling**\

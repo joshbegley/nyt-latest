@@ -1,3 +1,7 @@
+**Watch Live: Trump Meets Israeli Prime Minister**\
+`Prime Minister Gadi Eisenkot of Israel visited President Trump at his Mar-a-Lago club in Florida on Tuesday.`\
+https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
+
 **Live Updates: Trump and Israeli Leader Eisenkot Meeting in Florida**\
 `Gadi Eisenkot joined President Trump at his Mar-a-Lago club for their first one-on-one discussions since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
