@@ -1,3 +1,7 @@
+**Second Major Landslide in a Week Kills at Least 23 in Peru**\
+`Officials said 47 people were injured, and they were still searching for survivors. Authorities have declared a state of emergency as the country grapples with heavy rain, floods and high temperatures.`\
+https://www.nytimes.com/video/world/americas/100000011361574/second-major-landslide-in-a-week-kills-at-least-23-in-peru.html
+
 **In Congress, Trump’s Republican Trifecta Limps to the Finish**\
 `Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/dining/100000011359562/taverna-salad.html
 **Roasted Orange Chicken**\
 `Whole tangerines, peel and all, roast alongside chicken in a sweetened soy sauce that thickens into a glaze and lacquers the bird.`\
 https://www.nytimes.com/video/dining/100000011359554/roasted-orange-chicken.html
-
-**Matcha Overnight Oats**\
-`Oats and a matcha latte make a wonderful breakfast pairing, but this recipe goes one step further to combine them into matcha overnight oats, an effortless breakfast that will delight lovers of efficiency and morning matcha.`\
-https://www.nytimes.com/video/dining/100000011359528/matcha-overnight-oats.html
 
