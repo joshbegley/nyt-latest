@@ -1,3 +1,11 @@
+**ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine**\
+`David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.`\
+https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html
+
+**Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen**\
+`Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.`\
+https://www.nytimes.com/2026/12/22/us/former-kansas-mayor-pardon.html
+
 **William Kennedy: An Appreciation**\
 `With his passing, much of the city’s unofficial barroom and back-street history passes along with him.`\
 https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/dining/100000011359505/chocolate-mint-tart.html
 **SantaCon Organizer Pleads Guilty to a Tax Crime. But the Party Goes On.**\
 `Stefan Pildes had been accused of diverting more than $1 million for charity and spending it on himself. That didn’t stop the Santas from hitting the bars this year.`\
 https://www.nytimes.com/2026/12/22/nyregion/santacon-stefan-pildes-pleads-guilty.html
-
-**Inside a Minnesota Prosecutor’s Push to Charge Jesus Ochoa With Murder of Alex Pretti**\
-`In the city where Renee Good and Alex Pretti were killed, prosecutors are testing the limits of immunity for immigration agents in closely watched cases.`\
-https://www.nytimes.com/2026/12/22/us/alex-pretti-renee-good-federal-agent-immunity.html
-
-**Our Best Clothing Purchases of 2026**\
-`And some things we regret.`\
-https://www.nytimes.com/2026/12/22/style/best-shopping-clothing-purchases-2026.html
 
