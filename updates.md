@@ -1,3 +1,7 @@
+**Americans Splurged While Holiday Shopping, Despite Economic Pressures**\
+`Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.`\
+https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html
+
 **Hegseth Summoned to Testify Before Senate Panel in January**\
 `Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.`\
 https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html

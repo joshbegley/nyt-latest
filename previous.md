@@ -20,7 +20,7 @@ https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosio
 
 **Americans Splurged While Holiday Shopping, Despite Economic Pressures**\
 `Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.`\
-https://www.nytimes.com/2026/12/22/business/americans-splurged-while-holiday-shopping-despite-economic-pressures.html
+https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html
 
 **From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026**\
 `Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.`\

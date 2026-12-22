@@ -1,3 +1,7 @@
+**What to Know About the Mysterious New MERS Cases in China**\
+`Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.`\
+https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html
+
 **Hegseth Summoned to Testify Before Senate Panel in January**\
 `Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.`\
 https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html
 **How ‘The Nutcracker’ Invented the Sounds of Christmas**\
 `How was the sound of modern Christmas music defined by a single classical composition? Joshua Barone, classical music critic for The New York Times, explains.`\
 https://www.nytimes.com/video/arts/music/100000011306025/how-the-nutcracker-invented-the-sounds-of-christmas.html
-
-**Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates**\
-`The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.`\
-https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html
 
