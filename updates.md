@@ -1,4 +1,8 @@
 **Live Updates: Trump Welcomes Israeli Leader Eisenkot to Florida**\
+`President Trump took Gadi Eisenkot into his Mar-a-Lago club less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
+https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
+
+**Live Updates: Trump Welcomes Israeli Leader Eisenkot to Florida**\
 `President Trump is set to meet with Gadi Eisenkot at his Mar-a-Lago club less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
 

@@ -19,7 +19,7 @@ https://www.nytimes.com/video/opinion/100000011349323/building-a-memory-palace-s
 https://www.nytimes.com/2026/12/22/nyregion/hochul-50-cent-shyne-amnesty.html
 
 **Live Updates: Trump Welcomes Israeli Leader Eisenkot to Florida**\
-`President Trump is set to meet with Gadi Eisenkot at his Mar-a-Lago club less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
+`President Trump took Gadi Eisenkot into his Mar-a-Lago club less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
 
 **Everything’s Bigger at This Texas Christmas Wonderland**\
