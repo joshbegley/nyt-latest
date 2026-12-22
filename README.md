@@ -1,3 +1,7 @@
+**Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’**\
+`The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for economic warfare.`\
+https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
+
 **Did Big Gaming Steal This Boy’s Idea?**\
 `A teenager claimed that he invented Deion Sanders’s football video game. We went down the rabbit hole.`\
 https://www.nytimes.com/2026/12/22/podcasts/gaming-kelvin-pooler-deion-sanders-prime-time-nfl.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.ht
 **Drone Strike in Iraq Kills Several Iranians**\
 `Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.`\
 https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html
-
-**NYT Crossword Answers for Dec. 22, 2026**\
-`Joel Woodford does as constructors do.`\
-https://www.nytimes.com/2026/12/21/crosswords/daily-puzzle-2026-12-22.html
 
