@@ -62,8 +62,8 @@ https://www.nytimes.com/video/opinion/100000011349323/building-a-memory-palace-s
 `Gov. Kathy Hochul of New York granted clemency to 15 people on Tuesday, including two well-known rappers who were convicted in the 1990s.`\
 https://www.nytimes.com/2026/12/22/nyregion/hochul-50-cent-shyne-amnesty.html
 
-**Live Updates: Trump and Israeli Leader Eisenkot Address Media After Meeting in Florida**\
-`Gadi Eisenkot and President Trump are speaking after their first one-on-one talks since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel this month.`\
+**Live Updates: Trump and Israeli Leader Eisenkot Met in Florida**\
+`Gadi Eisenkot joined President Trump at his Mar-a-Lago club for their first one-on-one discussions since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel. They also took questions from reporters.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
 
 **Everything’s Bigger at This Texas Christmas Wonderland**\
@@ -126,7 +126,7 @@ https://www.nytimes.com/video/opinion/100000011318915/the-devastating-ripple-eff
 `Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html
 
-**SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing**\
+**SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster**\
 `Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.`\
 https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html
 

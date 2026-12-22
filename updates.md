@@ -1,3 +1,23 @@
+**ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine**\
+`David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.`\
+https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html
+
+**Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen**\
+`Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.`\
+https://www.nytimes.com/2026/12/22/us/former-kansas-mayor-pardon.html
+
+**William Kennedy: An Appreciation**\
+`With his passing, much of the city’s unofficial barroom and back-street history passes along with him.`\
+https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html
+
+**Trump and Eisenkot Hold News Conference at Mar-a-Lago**\
+`President Donald Trump and Prime Minister Gadi Eisenkot of Israel hold a news conference at Mar-a-Lago on Tuesday.`\
+https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
+
+**Live Updates: Trump and Israeli Leader Eisenkot Address Media After Meeting in Florida**\
+`Gadi Eisenkot and President Trump are speaking after their first one-on-one talks since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel this month.`\
+https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
+
 **Judge Overturns Georgia House Race, Narrowing a Democratic Edge**\
 `A state judge found that a newcomer who ousted a Republican incumbent in a State House race did not meet residency requirements. The Democrat is appealing the decision.`\
 https://www.nytimes.com/2026/12/22/us/judge-overturns-georgia-house-election.html
