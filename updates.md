@@ -1,3 +1,11 @@
+**Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’**\
+`The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for economic warfare.`\
+https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
+
+**Did Big Gaming Steal This Boy’s Idea?**\
+`A teenager claimed that he invented Deion Sanders’s football video game. We went down the rabbit hole.`\
+https://www.nytimes.com/2026/12/22/podcasts/gaming-kelvin-pooler-deion-sanders-prime-time-nfl.html
+
 **Why I’m Not an A.I. Doomer**\
 `Artificial intelligence will come with difficult disruptions, but it will also open bright possibilities.`\
 https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html
