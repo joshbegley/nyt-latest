@@ -1,3 +1,7 @@
+**What to Know About the Mysterious New MERS Cases in China**\
+`Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.`\
+https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html
+
 **Americans Splurged While Holiday Shopping, Despite Economic Pressures**\
 `Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.`\
 https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html
