@@ -1,3 +1,7 @@
+**What to Know About the Anti-Government Protests in Israel**\
+`Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.`\
+https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html
+
 **Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders**\
 `The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.`\
 https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.
 **From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026**\
 `Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.`\
 https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html
-
-**A Fifth-Century Monk’s Warning About Social Media**\
-`Social media feeds promised to connect us to other people, not just to ourselves. On “The Ezra Klein Show,” the author Meghan O’Gieblyn explains how algorithmic feeds reflect back a “fun house version of us,” making it harder to see reality clearly.`\
-https://www.nytimes.com/video/opinion/100000011341061/a-fifth-century-monks-warning-about-social-media.html
 

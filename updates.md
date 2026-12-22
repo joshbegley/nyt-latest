@@ -1,3 +1,7 @@
+**What to Know About the Anti-Government Protests in Israel**\
+`Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.`\
+https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html
+
 **Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders**\
 `The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.`\
 https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html
