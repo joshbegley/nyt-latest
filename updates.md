@@ -1,0 +1,200 @@
+**Nick Cannon Opens Up About His Family Life in ‘Raising the Cannons’**\
+`In a new Netflix series, “Raising the Cannons,” the actor and rapper takes viewers inside his dynamics with his 12 children.`\
+https://www.nytimes.com/2026/12/21/style/nick-cannon-netflix-mariah-carey-kids.html
+
+**Sports Law Seen as Imperfect Solution to College Athletics Problems**\
+`The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.`\
+https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html
+
+**The Evening: Pete Hegseth’s War on a ‘Godless’ Military**\
+`Plus, young conservatives jeer JD Vance. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/12/21/briefing/hegseth-vance-open-ai.html
+
+**Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs**\
+`In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.`\
+https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html
+
+**President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.**\
+`In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.`\
+https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html
+
+**Lawmakers Leave Town Without Taking Up Bill Protecting Organ Donors**\
+`House lawmakers declined to vote on a measure meant to shield organ donors from insurance and job discrimination, despite broad bipartisan support.`\
+https://www.nytimes.com/2026/12/21/us/politics/organ-donors-insurance-house.html
+
+**Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?**\
+`He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.`\
+https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html
+
+**They Warned Other Immigrants About ICE. Then They Were Detained.**\
+`Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.`\
+https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html
+
+**House Unanimously Votes to Tighten Chip Export Restrictions**\
+`The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.`\
+https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html
+
+**Archaeologists Unveil Tomb of King Rameses II’s Wife, Son in Egypt**\
+`Archaeologists in Egypt have unveiled a 3,200-year-old burial shaft after it was discovered two months ago. Officials said that it belonged to the wife and son of King Rameses II.`\
+https://www.nytimes.com/video/world/africa/100000011358855/archaeologists-egypt-tomb-king-ramses-son.html
+
+**2026: The Year in Visual Stories and Graphics**\
+`Selected Times graphics, visualizations and multimedia stories published this year.`\
+https://www.nytimes.com/interactive/2026/12/21/us/year-in-graphics-2026.html
+
+**The Only Four Bags You Need in Your Arsenal**\
+`No matter the hour or occasion, one of these four most essential styles will see you through.`\
+https://www.nytimes.com/2026/12/21/t-magazine/the-only-four-bags-you-need.html
+
+**United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms**\
+`The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.`\
+https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html
+
+**America’s New Grip on Cuba**\
+`The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.`\
+https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html
+
+**Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time**\
+`Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”`\
+https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html
+
+**Attorney General Accuses School District on Long Island of Ignoring Sexual Misconduct**\
+`A report from the New York State attorney general found administrators in Babylon on Long Island failed to respond to complaints about teachers for decades.`\
+https://www.nytimes.com/2026/12/21/nyregion/babylon-school-district-sexual-misconduct.html
+
+**Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak**\
+`The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.`\
+https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html
+
+**How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway**\
+`The cannily built bio-jukebox musical inspired by the life of Valli, who died on Sunday, continues to resonate with audiences 20 years later.`\
+https://www.nytimes.com/2026/12/21/theater/jersey-boys-frankie-valli-broadway.html
+
+**Buffalo Grocery Store Shooter Convicted of Hate Crimes in Federal Court**\
+`Payton Gendron had already been sentenced to life in state court for killing 10 Black people at a Tops supermarket in 2022. Now he may face the death penalty.`\
+https://www.nytimes.com/2026/12/21/nyregion/buffalo-grocery-store-shooter-hate-crimes.html
+
+**Students Solve Cold Case, Finding New York Artist Missing Since 2023**\
+`Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.`\
+https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html
+
+**Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children**\
+`Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.`\
+https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html
+
+**Hawley’s Advice to His Party After the Midterms**\
+`Readers respond to a guest essay by Senator Josh Hawley, Republican of Missouri, urging his party to change course. Also: Animal organ transplants; antihero worship.`\
+https://www.nytimes.com/2026/12/21/opinion/hawley-working-families.html
+
+**Israel Boosts Security Around Minister Amid Right-Wing Protests**\
+`Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.`\
+https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html
+
+**Pictures From the Life and Career of Frankie Valli**\
+`Scenes from the career of the Four Seasons frontman.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-pictures.html
+
+**Senate Confirms Dr. Nicole Saphier as Trump’s Surgeon General**\
+`As part of a last-minute rush to fill health vacancies, Senate Republicans on Sunday confirmed Dr. Nicole Saphier, a radiologist and former Fox News contributor.`\
+https://www.nytimes.com/2026/12/21/health/surgeon-general-nicole-saphier.html
+
+**4 Men Charged After Florida Camper Is Fatally Shot in Tent From 160 Yards Away**\
+`The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida State University student.`\
+https://www.nytimes.com/2026/12/21/us/florida-campsite-shooting-arrests.html
+
+**Hampshire College Closes Down After a Final, Emotional Commencement**\
+`The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.`\
+https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html
+
+**Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’**\
+`In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.`\
+https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html
+
+**Frankie Valli Gave New Jersey Something to Celebrate**\
+`With a piercing falsetto and working-class grit, the Four Seasons frontman gave the East Coast an unmistakable sound of its own.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-new-jersey.html
+
+**‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge**\
+`The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.`\
+https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html
+
+**‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race**\
+`Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.`\
+https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html
+
+**Lions Throttle Vikings in Key N.F.C. North Matchup**\
+`The Detroit Lions beat the Minnesota Vikings 27-24 on Sunday Night Football in a key divisional showdown.`\
+https://www.nytimes.com/video/the-athletic/100000011358336/lions-throttle-vikings-in-key-nfc-north-matchup.html
+
+**2026 Revealed How Unpopular A.I. Really Is**\
+`“People actually hate A.I. way more than I realized,” said Erin Griffith, a technology reporter for The New York Times, on the “Hard Fork” podcast. Griffith and Jasmine Sun, a writer for New York Times Opinion, discussed how dislike for artificial intelligence showed up this year in public and online discourse.`\
+https://www.nytimes.com/video/podcasts/100000011358219/2026-revealed-how-unpopular-ai-really-is.html
+
+**Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes**\
+`A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.`\
+https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html
+
+**Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week**\
+`Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.`\
+https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html
+
+**Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence**\
+`A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.`\
+https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html
+
+**Awkward Dinners**\
+`More holiday gatherings are around the corner.`\
+https://www.nytimes.com/2026/12/21/briefing/awkward-dinners.html
+
+**Can You Match These Seasonal Quotations to Their Sources?**\
+`The winter holidays can bring out an array of strong feelings and certain literary voices aren’t shy about expressing them. Try this quiz to see how many lines you recognize.`\
+https://www.nytimes.com/quiz/2026/12/21/bookreview/holiday-quotations-quiz.html
+
+**A Nostalgic Lasagna for the Holidays**\
+`This spinach and cottage cheese lasagna is a 1980s-crunchy-mom-style vegetarian lasagna, not an Italian purist’s one.`\
+https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.html
+
+**Before the Internet Gets Safer, It Might Get a Little Broken**\
+`People are racing to make things more secure faster than they can be broken.`\
+https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
+
+**Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity**\
+`The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.`\
+https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html
+
+**Frankie Valli’s 6 Essential Songs, From ‘Sherry’ to ‘Grease’**\
+`The singer’s soaring falsetto and wide range, with the Four Seasons and as a solo act, made him one of the defining voices of American pop, rock and soul in the 1960s and 1970s.`\
+https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html
+
+**Winter Storm Causes Travel Chaos in Seattle**\
+`Passengers were stuck for hours on the tarmac at Seattle-Tacoma International Airport as a snowstorm brought travel chaos to the region.`\
+https://www.nytimes.com/video/world/americas/100000011357894/weather-seattle-airport-snow-storm.html
+
+**One Way to Get a Climate Grant Back: Call It Something Else**\
+`Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.`\
+https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html
+
+**Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power**\
+`An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
+https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html
+
+**Vote for Your Favorite Movies of 2026**\
+`The critics have had their say. Now it’s your turn. What movies released in 2026 do you consider the best?`\
+https://www.nytimes.com/interactive/2026/12/21/movies/vote-best-movies-2026.html
+
+**Trump Administration Proposes Paying Married Stay-at-Home Parents**\
+`The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.`\
+https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html
+
+**A.I. Is Slowing the Hiring of Young Workers**\
+`Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.`\
+https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html
+
+**Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military**\
+`Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”`\
+https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html
+
+**Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men**\
+`Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.`\
+https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html
+
