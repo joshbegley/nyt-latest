@@ -18,7 +18,7 @@ https://www.nytimes.com/video/opinion/100000011349323/building-a-memory-palace-s
 `Gov. Kathy Hochul of New York granted clemency to 15 people on Tuesday, including two well-known rappers who were convicted in the 1990s.`\
 https://www.nytimes.com/2026/12/22/nyregion/hochul-50-cent-shyne-amnesty.html
 
-**Live Updates: Trump to Welcome Israeli Leader Eisenkot to Florida**\
+**Live Updates: Trump Welcomes Israeli Leader Eisenkot to Florida**\
 `President Trump is set to meet with Gadi Eisenkot at his Mar-a-Lago club less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
 

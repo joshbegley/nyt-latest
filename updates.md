@@ -1,3 +1,7 @@
+**Live Updates: Trump Welcomes Israeli Leader Eisenkot to Florida**\
+`President Trump is set to meet with Gadi Eisenkot at his Mar-a-Lago club less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
+https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
+
 **In Congress, Trump’s Republican Trifecta Limps to the Finish**\
 `Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html
