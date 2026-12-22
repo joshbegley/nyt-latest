@@ -1,4 +1,4 @@
-**Lauren Boebert Resigns from Congress Weeks Early After Midterm Loss**\
+**Lauren Boebert Resigns from Congress Early After Midterm Loss**\
 `The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.`\
 https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html
 
