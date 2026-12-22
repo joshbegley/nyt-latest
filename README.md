@@ -1,9 +1,13 @@
+**Ask a Question, Interview an Expert, Make a Video: A Step-By-Step Guide for Our STEM Contest**\
+`Here’s how to participate in our new contest, with dozens of examples, tips and prompts to help.`\
+https://www.nytimes.com/2026/12/22/learning/lesson-plans/ask-a-question-interview-an-expert-make-a-video-a-step-by-step-guide-for-our-stem-contest.html
+
 **The Devastating Ripple Effects of the U.S.A.I.D. Cuts**\
 `The cost of U.S.A.I.D. was minimal to Americans. And yet, Elon Musk threw it ”into the wood chipper,” sending places like South Sudan into a full-blown humanitarian crisis. The Opinion columnist Nicholas Kristof reports from the villages and health clinics that have been torn to shreds by the cuts and calls for Musk to “show some regret,” and to “fix the mess“ he has caused.`\
 https://www.nytimes.com/video/opinion/100000011318915/the-devastating-ripple-effects-of-the-usaid-cuts.html
 
 **Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel**\
-`Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by anti-government demonstrations egged on by his predecessor, Benjamin Netanyahu.`\
+`Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html
 
 **SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republica
 **Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says**\
 `Greg Casar, a Democratic congressman in Austin, accused the state agency of pushing ahead with projects that could power data centers.`\
 https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html
-
-**What to Know About the Mysterious New MERS Cases in China**\
-`Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.`\
-https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html
 
