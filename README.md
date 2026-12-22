@@ -1,3 +1,7 @@
+**Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92**\
+`A force in the home-schooling movement, he influenced millions, including the Duggar reality-TV family. He resigned after dozens of women alleged he had abused them.`\
+https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html
+
 **The Top 10 Architectural Sites in Vienna**\
 `The Austrian capital’s range of styles — from the gilded to the Modernist — reflects a complex, layered history.`\
 https://www.nytimes.com/2026/12/21/t-magazine/vienna-architecture-guide.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/world/americas/100000011357894/weather-seattle-air
 **One Way to Get a Climate Grant Back: Call It Something Else**\
 `Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.`\
 https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html
-
-**Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power**\
-`An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.`\
-https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html
 
