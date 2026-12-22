@@ -1,3 +1,7 @@
+**Americans Splurged While Holiday Shopping, Despite Economic Pressures**\
+`Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.`\
+https://www.nytimes.com/2026/12/22/business/americans-splurged-while-holiday-shopping-despite-economic-pressures.html
+
 **From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026**\
 `Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.`\
 https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/22/well/health-questions-2026.html
 **Jean Sibelius Gave Up the Orchestra With ‘Tapiola.’ Why?**\
 `Jean Sibelius, who shaped modern Finland’s musical history, lived another three decades after his final symphonic work: “Tapiola.”`\
 https://www.nytimes.com/2026/12/22/arts/music/sibelius-tapiola-silence.html
-
-**A Philosophy of Attention That Is Changing How I Live**\
-`The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us.`\
-https://www.nytimes.com/video/opinion/100000011341034/a-philosophy-of-attention-that-is-changing-how-i-live.html
 

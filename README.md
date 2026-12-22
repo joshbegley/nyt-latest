@@ -47,7 +47,7 @@ https://www.nytimes.com/2026/12/22/crosswords/strands-sidekick-1025.html
 https://www.nytimes.com/2026/12/22/crosswords/wordle-review-2013.html
 
 **For First Time Since 1940s, Steelworks in Ukrainian City Go Cold**\
-`The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for Russia’s economic warfare.`\
+`The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.`\
 https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
 
 **Did Big Gaming Steal This Boy’s Idea?**\
