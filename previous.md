@@ -1,3 +1,27 @@
+**Israel’s New Prime Minister Heads to Mar-a-Lago, and Americans Can’t Afford Dental Care**\
+`Plus, this season’s hottest gifts are watching you.`\
+https://www.nytimes.com/2026/12/22/podcasts/the-headlines/israel-eisenkot-trump-mar-a-lago-america-dental-care-costs-christmas-surveillance-tech.html
+
+**A Beloved College Is Closing. It Won’t Be the Last.**\
+`Higher education is undergoing profound reorganization, with dozens of colleges having closed in the past several years and dozens more could follow.`\
+https://www.nytimes.com/2026/12/22/podcasts/the-daily/college-closing-state-budget-program-cuts-shutdown.html
+
+**Ken Burns Mourns the Closing of His Alma Mater**\
+`Hampshire College held its final commencement on Dec. 18, after years of financial struggles and declining enrollment. One of its most famous alumni, the documentary filmmaker Ken Burns, explains on “The Daily” what made Hampshire special and why it failed to survive.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011359090/ken-burns-mourns-the-closing-of-his-alma-mater.html
+
+**NYT Connections Answers for December 23, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 23, 2026.`\
+https://www.nytimes.com/2026/12/22/crosswords/connections-companion-1291.html
+
+**NYT Strands Hints for December 23, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 23, 2026.`\
+https://www.nytimes.com/2026/12/22/crosswords/strands-sidekick-1025.html
+
+**Today's Wordle Hints for December 23, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 23, 2026.`\
+https://www.nytimes.com/2026/12/22/crosswords/wordle-review-2013.html
+
 **Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’**\
 `The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for economic warfare.`\
 https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
@@ -169,28 +193,4 @@ https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html
 **Israel’s New Prime Minister to Meet Trump at Mar-a-Lago**\
 `Israel’s prime minister, Gadi Eisenkot, is headed to the United States to meet with President Trump.`\
 https://www.nytimes.com/video/us/politics/100000011360022/trump-eisenkot-meeting.html
-
-**Iran Will License Female Motorcyclists. They Already Had Their Motors Running.**\
-`With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.`\
-https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html
-
-**Quote of the Day: In One Family’s Bloodline, a Scourge That Felt Like Fate**\
-`Quotation of the Day for Tuesday, December 22, 2026.`\
-https://www.nytimes.com/2026/12/22/pageoneplus/quote-of-the-day-in-one-familys-bloodline-a-scourge-that-felt-like-fate.html
-
-**War and Drought Escalate India’s Farmer Suicide Crisis**\
-`A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.`\
-https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html
-
-**From the Front Page: Sherman Offers Savannah to Lincoln as a ‘Christmas Gift’ on Dec. 22, 1864**\
-`During the Civil War, Union Gen. William T. Sherman sent President Abraham Lincoln a message announcing the capture of the Georgia city.`\
-https://www.nytimes.com/2026/12/22/learning/from-the-front-page-sherman-offers-savannah-to-lincoln-as-a-christmas-gift-on-dec-22-1864.html
-
-**Lauren Boebert Resigns from Congress Early After Midterm Loss**\
-`The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.`\
-https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html
-
-**Drone Strike in Iraq Kills Several Iranians**\
-`Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.`\
-https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html
 

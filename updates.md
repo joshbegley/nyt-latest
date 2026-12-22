@@ -1,3 +1,27 @@
+**Israel’s New Prime Minister Heads to Mar-a-Lago, and Americans Can’t Afford Dental Care**\
+`Plus, this season’s hottest gifts are watching you.`\
+https://www.nytimes.com/2026/12/22/podcasts/the-headlines/israel-eisenkot-trump-mar-a-lago-america-dental-care-costs-christmas-surveillance-tech.html
+
+**A Beloved College Is Closing. It Won’t Be the Last.**\
+`Higher education is undergoing profound reorganization, with dozens of colleges having closed in the past several years and dozens more could follow.`\
+https://www.nytimes.com/2026/12/22/podcasts/the-daily/college-closing-state-budget-program-cuts-shutdown.html
+
+**Ken Burns Mourns the Closing of His Alma Mater**\
+`Hampshire College held its final commencement on Dec. 18, after years of financial struggles and declining enrollment. One of its most famous alumni, the documentary filmmaker Ken Burns, explains on “The Daily” what made Hampshire special and why it failed to survive.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011359090/ken-burns-mourns-the-closing-of-his-alma-mater.html
+
+**NYT Connections Answers for December 23, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 23, 2026.`\
+https://www.nytimes.com/2026/12/22/crosswords/connections-companion-1291.html
+
+**NYT Strands Hints for December 23, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 23, 2026.`\
+https://www.nytimes.com/2026/12/22/crosswords/strands-sidekick-1025.html
+
+**Today's Wordle Hints for December 23, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 23, 2026.`\
+https://www.nytimes.com/2026/12/22/crosswords/wordle-review-2013.html
+
 **Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’**\
 `The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for economic warfare.`\
 https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
