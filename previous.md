@@ -1,3 +1,11 @@
+**Small Solar Hits a Big Roadblock**\
+`New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.`\
+https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html
+
+**Roxane Gay Defends The Rumpus Against Accusations of A.I.**\
+`The latest episode in a literary world debate about artificial intelligence tools has put a spotlight on questions about racial bias in detecting A.I. use.`\
+https://www.nytimes.com/2026/12/22/books/roxane-gay-the-rumpus-ai.html
+
 **What to Know About the Anti-Government Protests in Israel**\
 `Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.`\
 https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html
@@ -154,7 +162,7 @@ https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html
 `The captain, Manuel Hernandez, admitted that it was his duty to make sure the boat was safe to operate that day. A mother and her baby died.`\
 https://www.nytimes.com/2026/12/22/nyregion/ny-harbor-boat-capsized-guilty-plea.html
 
-**Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW**\
+**Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW**\
 `The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.`\
 https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/t-magazine/our-favorite-travel-stories-guides
 **Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion**\
 `The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.`\
 https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html
-
-**Americans Splurged While Holiday Shopping, Despite Economic Pressures**\
-`Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.`\
-https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html
-
-**From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026**\
-`Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.`\
-https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html
 
