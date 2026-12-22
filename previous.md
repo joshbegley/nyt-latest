@@ -1,3 +1,11 @@
+**War and Drought Escalate India’s Farmer Suicide Crisis**\
+`A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.`\
+https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html
+
+**From the Front Page: Sherman Offers Savannah to Lincoln as a ‘Christmas Gift’ on Dec. 22, 1864**\
+`During the Civil War, Union Gen. William T. Sherman sent President Abraham Lincoln a message announcing the capture of the Georgia city.`\
+https://www.nytimes.com/2026/12/22/learning/from-the-front-page-sherman-offers-savannah-to-lincoln-as-a-christmas-gift-on-dec-22-1864.html
+
 **Lauren Boebert Resigns from Congress Early After Midterm Loss**\
 `The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.`\
 https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/21/briefing/awkward-dinners.html
 **Can You Match These Seasonal Quotations to Their Sources?**\
 `The winter holidays can bring out an array of strong feelings and certain literary voices aren’t shy about expressing them. Try this quiz to see how many lines you recognize.`\
 https://www.nytimes.com/quiz/2026/12/21/bookreview/holiday-quotations-quiz.html
-
-**Before the Internet Gets Safer, It Might Get a Little Broken**\
-`People are racing to make things more secure faster than they can be broken.`\
-https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
-
-**A Nostalgic Lasagna for the Holidays**\
-`This spinach and cottage cheese lasagna is a 1980s-crunchy-mom-style vegetarian lasagna, not an Italian purist’s one.`\
-https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.html
 

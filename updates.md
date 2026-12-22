@@ -1,3 +1,11 @@
+**War and Drought Escalate India’s Farmer Suicide Crisis**\
+`A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.`\
+https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html
+
+**From the Front Page: Sherman Offers Savannah to Lincoln as a ‘Christmas Gift’ on Dec. 22, 1864**\
+`During the Civil War, Union Gen. William T. Sherman sent President Abraham Lincoln a message announcing the capture of the Georgia city.`\
+https://www.nytimes.com/2026/12/22/learning/from-the-front-page-sherman-offers-savannah-to-lincoln-as-a-christmas-gift-on-dec-22-1864.html
+
 **Lauren Boebert Resigns from Congress Early After Midterm Loss**\
 `The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.`\
 https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html
