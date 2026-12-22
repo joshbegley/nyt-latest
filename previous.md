@@ -1,3 +1,7 @@
+**Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says**\
+`Greg Casar, a Democratic congressman in Austin, accused the state agency of pushing ahead with projects that could power data centers.`\
+https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html
+
 **What to Know About the Mysterious New MERS Cases in China**\
 `Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.`\
 https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/magazine/sagrada-familia-lego-set-adult-toys.
 **Latin America’s Oldest Democracy is Facing a Stress Test**\
 `Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.`\
 https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html
-
-**How ‘The Nutcracker’ Invented the Sounds of Christmas**\
-`How was the sound of modern Christmas music defined by a single classical composition? Joshua Barone, classical music critic for The New York Times, explains.`\
-https://www.nytimes.com/video/arts/music/100000011306025/how-the-nutcracker-invented-the-sounds-of-christmas.html
 

@@ -1,3 +1,7 @@
+**In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken**\
+`Democrats are debating whether to use their new power to try to ban partisan gerrymandering or to press their advantage. And both parties want to see who makes the first move.`\
+https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html
+
 **Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says**\
 `Greg Casar, a Democratic congressman in Austin, accused the state agency of pushing ahead with projects that could power data centers.`\
 https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html
 **My Month Being Terrorized by a 12,000-Piece Lego Set**\
 `A journey into the world of adult toys (not that kind).`\
 https://www.nytimes.com/2026/12/22/magazine/sagrada-familia-lego-set-adult-toys.html
-
-**Latin America’s Oldest Democracy is Facing a Stress Test**\
-`Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.`\
-https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html
 

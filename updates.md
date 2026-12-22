@@ -1,3 +1,7 @@
+**Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says**\
+`Greg Casar, a Democratic congressman in Austin, accused the state agency of pushing ahead with projects that could power data centers.`\
+https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html
+
 **What to Know About the Mysterious New MERS Cases in China**\
 `Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.`\
 https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html
