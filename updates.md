@@ -1,3 +1,11 @@
+**NYT Reporter on Working With Cornell Students Covering Rape Allegations**\
+`A New York Times reporter joined student journalists at The Cornell Daily Sun to cover campus reaction to an investigation that drew national attention.`\
+https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html
+
+**NYT Spelling Bee Answers for December 22, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/22/crosswords/spelling-bee-forum.html
+
 **Pangram Is the Polygraph of the A.I. Era**\
 `In Pangram, I see a cautionary tale about the trust we place in machines.`\
 https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html

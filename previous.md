@@ -1,3 +1,11 @@
+**NYT Reporter on Working With Cornell Students Covering Rape Allegations**\
+`A New York Times reporter joined student journalists at The Cornell Daily Sun to cover campus reaction to an investigation that drew national attention.`\
+https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html
+
+**NYT Spelling Bee Answers for December 22, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/22/crosswords/spelling-bee-forum.html
+
 **Pangram Is the Polygraph of the A.I. Era**\
 `In Pangram, I see a cautionary tale about the trust we place in machines.`\
 https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-go
 **Lions Throttle Vikings in Key N.F.C. North Matchup**\
 `The Detroit Lions beat the Minnesota Vikings 27-24 on Sunday Night Football in a key divisional showdown.`\
 https://www.nytimes.com/video/the-athletic/100000011358336/lions-throttle-vikings-in-key-nfc-north-matchup.html
-
-**2026 Revealed How Unpopular A.I. Really Is**\
-`“People actually hate A.I. way more than I realized,” said Erin Griffith, a technology reporter for The New York Times, on the “Hard Fork” podcast. Griffith and Jasmine Sun, a writer for New York Times Opinion, discussed how dislike for artificial intelligence showed up this year in public and online discourse.`\
-https://www.nytimes.com/video/podcasts/100000011358219/2026-revealed-how-unpopular-ai-really-is.html
-
-**Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes**\
-`A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.`\
-https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html
 
