@@ -1,3 +1,15 @@
+**Chip Export Bills Could Reorder Trade and Risk Retaliation**\
+`Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.`\
+https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html
+
+**Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes**\
+`Conspiracy theories proliferated when officials in Lucas County discovered more than 2,500 uncounted votes ahead of a recount that flipped the result in a state legislative race.`\
+https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html
+
+**Britney Spears Defends Justin Timberlake After Docuseries Backlash**\
+`Spear’s 2023 memoir spurred criticism of Timberlake after the book aired grievances from their high-profile relationship more than 20 years ago.`\
+https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timberlake.html
+
 **U.S. Chips Powered Iranian Drones That Attacked American Forces**\
 `Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.`\
 https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html
