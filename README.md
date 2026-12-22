@@ -1,3 +1,23 @@
+**The Peptide Pitchman Brigham Buhler Finds an Ally in Kennedy**\
+`Brigham Buhler has argued that peptides are “the future of medicine.” He also sells them.`\
+https://www.nytimes.com/2026/12/22/well/brigham-buhler-peptides-kennedy-fda.html
+
+**House Votes to Tighten Chip Export Controls**\
+`In a 331-to-0 vote on Monday, the House gave final approval to tighten export controls on U.S. chips in a sign of concern over China’s ability to gain access to the advanced hardware to train its artificial intelligence models.`\
+https://www.nytimes.com/video/world/americas/100000011360370/house-vote-ai-chips.html
+
+**Sometimes President Trump Tells the Truth**\
+`Sometimes President Trump tells the truth.`\
+https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html
+
+**French or English? One Address Lets You Decide**\
+`Friars Bar á Vin and Chippy’s Fish & Chips share a location in the East Village, a West Village market hosts a restaurant after dark and more food news.`\
+https://www.nytimes.com/2026/12/22/dining/french-or-english-one-address-lets-you-decide.html
+
+**Little Fish, Big Pasta**\
+`My supersimple pasta with anchovies, garlic and tomato gets big flavor from a small ingredient list (and would be a perfect addition to a sustainable Feast of the Seven Fishes).`\
+https://www.nytimes.com/2026/12/22/dining/little-fish-big-pasta.html
+
 **India Bars Foreigners From Protests Deemed Against ‘Interests of the State’**\
 `The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.`\
 https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/22/opinion/communities-fund-perscholas.html
 **Word of the Day: cinch**\
 `This word has appeared in 57 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/22/learning/word-of-the-day-cinch.html
-
-**Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid**\
-`The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.`\
-https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html
-
-**Welcome to the Clermont Lounge, Where Older Strippers ‘Go to Live’**\
-`Dancers in their 50s, 60s and even 70s have dominated this stage in Atlanta, where in fishnets and heels, they show customers how to get old and stay young.`\
-https://www.nytimes.com/2026/12/22/style/atlanta-clermont-lounge-dancers.html
-
-**The 26 Coolest Scientific Achievements of 2026**\
-`A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.`\
-https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html
-
-**Shoppers Are Returning to Malls This Holiday Season**\
-`In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.`\
-https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html
-
-**You Can Never See Everything, and These Celebrity Documentaries Show Why**\
-`Filmmakers tried to give us insight into Melania Trump, Elon Musk and Elizabeth Holmes. Instead they added messy complications to the project of celebrity.`\
-https://www.nytimes.com/2026/12/22/movies/melania-musk-you-can-see-everything.html
 
