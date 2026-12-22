@@ -1,3 +1,7 @@
+**SpaceX Catches Starship in Historic ‘Double Catch’ Landing**\
+`SpaceX successfully caught both parts of its Starship rocket for the first time through a successful “double catch.”`\
+https://www.nytimes.com/video/science/space/100000011361672/spacex-starship-double-catch-landing.html
+
 **Watch Live: Trump Meets Israeli Prime Minister**\
 `Prime Minister Gadi Eisenkot of Israel visited President Trump at his Mar-a-Lago club in Florida on Tuesday.`\
 https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
