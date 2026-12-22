@@ -1,3 +1,7 @@
+**From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026**\
+`Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.`\
+https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html
+
 **A Fifth-Century Monk’s Warning About Social Media**\
 `Social media feeds promised to connect us to other people, not just to ourselves. On “The Ezra Klein Show,” the author Meghan O’Gieblyn explains how algorithmic feeds reflect back a “fun house version of us,” making it harder to see reality clearly.`\
 https://www.nytimes.com/video/opinion/100000011341061/a-fifth-century-monks-warning-about-social-media.html

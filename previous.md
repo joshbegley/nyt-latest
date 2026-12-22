@@ -1,3 +1,7 @@
+**From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026**\
+`Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.`\
+https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html
+
 **A Fifth-Century Monk’s Warning About Social Media**\
 `Social media feeds promised to connect us to other people, not just to ourselves. On “The Ezra Klein Show,” the author Meghan O’Gieblyn explains how algorithmic feeds reflect back a “fun house version of us,” making it harder to see reality clearly.`\
 https://www.nytimes.com/video/opinion/100000011341061/a-fifth-century-monks-warning-about-social-media.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/22/arts/music/sibelius-tapiola-silence.html
 **A Philosophy of Attention That Is Changing How I Live**\
 `The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us.`\
 https://www.nytimes.com/video/opinion/100000011341034/a-philosophy-of-attention-that-is-changing-how-i-live.html
-
-**Red Cross Wants White House Meeting Over Sale of D.C. Headquarters**\
-`The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.`\
-https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html
 
