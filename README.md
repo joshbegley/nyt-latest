@@ -1,3 +1,11 @@
+**Watch Live: Trump Hosts Israeli Prime Minister**\
+`Prime Minister Gadi Eisenkot of Israel is visiting President Trump at his Mar-a-Lago club in Florida.`\
+https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
+
+**Building a Memory Palace Saved Me From Doomscrolling**\
+`The author Mary Harrington explains how an ancient technique can help us escape from the prison of the internet.`\
+https://www.nytimes.com/video/opinion/100000011349323/building-a-memory-palace-saved-me-from-doomscrolling.html
+
 **50 Cent, Shyne and Governor Hochul Now Share an Unlikely Connection**\
 `Gov. Kathy Hochul of New York granted clemency to 15 people on Tuesday, including two well-known rappers who were convicted in the 1990s.`\
 https://www.nytimes.com/2026/12/22/nyregion/hochul-50-cent-shyne-amnesty.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/dining/100000011359521/miso-egg-salad.html
 **Scallion-Oil Fish**\
 `For the most flavorful fish, gently poach the fillets in scallion oil, which is called pa gireum in Korean and is the star of this easy, foolproof preparation.`\
 https://www.nytimes.com/video/dining/100000011359512/scallion-oil-fish.html
-
-**Microwave Sticky Toffee Pudding**\
-`You’re just 10 minutes away from a bowl of soft, date-flecked cake draped in a brown sugary sauce.`\
-https://www.nytimes.com/video/dining/100000011359474/microwave-sticky-toffee-pudding.html
-
-**Cacio e Pepe Frico**\
-`Snack on these with wine or spritzes, or crumble them over pasta, salad, soup or anything that likes a grating of cheese.`\
-https://www.nytimes.com/video/dining/100000011359494/cacio-e-pepe-frico.html
 
