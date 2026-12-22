@@ -1,3 +1,19 @@
+**U.S. Chips Powered Iranian Drones That Attacked American Forces**\
+`Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.`\
+https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html
+
+**Enhanced ‘Nutcrackers’ That Put You Right Inside the Action**\
+`Two enhanced reality productions, from San Francisco Ballet and New York City Ballet, raise the question of what they can provide that live performance cannot.`\
+https://www.nytimes.com/2026/12/22/arts/dance/immersive-nutcracker-new-york-city-ballet-san-francisco-ballet.html
+
+**Many American Jews Hope to See Their Values Reflected in Israel’s New Government**\
+`Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.`\
+https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html
+
+**Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million**\
+`President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
+
 **On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government**\
 `The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.`\
 https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html

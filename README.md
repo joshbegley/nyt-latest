@@ -1,3 +1,11 @@
+**Chip Export Bills Could Reorder Trade and Risk Retaliation**\
+`Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.`\
+https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html
+
+**Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes**\
+`Conspiracy theories proliferated when officials in Lucas County discovered more than 2,500 uncounted votes ahead of a recount that flipped the result in a state legislative race.`\
+https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html
+
 **U.S. Chips Powered Iranian Drones That Attacked American Forces**\
 `Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.`\
 https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html
@@ -86,8 +94,8 @@ https://www.nytimes.com/2026/12/22/opinion/ai-threat.html
 `Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.`\
 https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html
 
-**Britney Spears Defends Justin Timberlake**\
-`Spear’s 2023 memoir spurred a backlash against Timberlake after the book aired grievances from their high-profile relationship more than 20 years ago.`\
+**Britney Spears Defends Justin Timberlake After Docuseries Backlash**\
+`Spear’s 2023 memoir spurred criticism of Timberlake after the book aired grievances from their high-profile relationship more than 20 years ago.`\
 https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timberlake.html
 
 **Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.**\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html
 **Voices From Cornell**\
 `We hear from a campus in crisis.`\
 https://www.nytimes.com/2026/12/22/briefing/voices-from-cornell.html
-
-**The Peptide Pitchman Brigham Buhler Finds an Ally in Kennedy**\
-`Brigham Buhler has argued that peptides are “the future of medicine.” He also sells them.`\
-https://www.nytimes.com/2026/12/22/well/brigham-buhler-peptides-kennedy-fda.html
-
-**House Votes to Tighten Chip Export Controls**\
-`In a 331-to-0 vote on Monday, the House gave final approval to tighten export controls on U.S. chips in a sign of concern over China’s ability to gain access to the advanced hardware to train its artificial intelligence models.`\
-https://www.nytimes.com/video/world/americas/100000011360370/house-vote-ai-chips.html
 
