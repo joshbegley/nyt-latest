@@ -1,3 +1,11 @@
+**Live Updates: Trump and Israeli Leader Eisenkot Met in Florida**\
+`Gadi Eisenkot joined President Trump at his Mar-a-Lago club for their first one-on-one discussions since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel. They also took questions from reporters.`\
+https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
+
+**SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster**\
+`Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.`\
+https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html
+
 **ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine**\
 `David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.`\
 https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html
