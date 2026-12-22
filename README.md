@@ -1,3 +1,7 @@
+**Lauren Boebert Resigns from Congress Weeks Early After Midterm Loss**\
+`The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.`\
+https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html
+
 **Drone Strike in Iraq Kills Several Iranians**\
 `Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.`\
 https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/21/dining/a-nostalgic-lasagna-for-the-holidays.h
 **Before the Internet Gets Safer, It Might Get a Little Broken**\
 `People are racing to make things more secure faster than they can be broken.`\
 https://www.nytimes.com/2026/12/21/opinion/ai-cryptography-internet.html
-
-**Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity**\
-`The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.`\
-https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html
 
