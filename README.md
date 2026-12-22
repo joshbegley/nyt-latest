@@ -1,3 +1,11 @@
+**Voices From Cornell After Jane Doe Sexual Assault Crisis**\
+`After a fall dominated by a global debate over sexual assault at Cornell, our newsrooms partnered to interview community members across the spectrum of views.`\
+https://www.nytimes.com/interactive/2026/12/21/nyregion/cornell-university-rape-case-students.html
+
+**‘They’re Here’ and the Year the People of Minneapolis Saved America**\
+`Watching the new documentary ‘They’re Here’ is a reminder of how far America has traveled in 2026, from true dread to the beginnings of hope.`\
+https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html
+
 **U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation**\
 `A jury awarded the sum to former students of the University of Southern California’s education school, which was accused of trying to inflate its worth by submitting false rankings data.`\
 https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-
 **Vote for Your Favorite Movies of 2026**\
 `The critics have had their say. Now it’s your turn. What movies released in 2026 do you consider the best?`\
 https://www.nytimes.com/interactive/2026/12/21/movies/vote-best-movies-2026.html
-
-**Trump Administration Proposes Paying Married Stay-at-Home Parents**\
-`The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.`\
-https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html
-
-**A.I. Is Slowing the Hiring of Young Workers**\
-`Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.`\
-https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html
 
