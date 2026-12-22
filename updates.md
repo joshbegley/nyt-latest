@@ -1,3 +1,39 @@
+**Taverna Salad**\
+`This colorful, meal-of-a-salad is inspired by two dishes: classic Greek salad and fattoush, the Lebanese salad of vegetables and pieces of fried pita.`\
+https://www.nytimes.com/video/dining/100000011359562/taverna-salad.html
+
+**Roasted Orange Chicken**\
+`Whole tangerines, peel and all, roast alongside chicken in a sweetened soy sauce that thickens into a glaze and lacquers the bird.`\
+https://www.nytimes.com/video/dining/100000011359554/roasted-orange-chicken.html
+
+**Matcha Overnight Oats**\
+`Oats and a matcha latte make a wonderful breakfast pairing, but this recipe goes one step further to combine them into matcha overnight oats, an effortless breakfast that will delight lovers of efficiency and morning matcha.`\
+https://www.nytimes.com/video/dining/100000011359528/matcha-overnight-oats.html
+
+**Miso Egg Salad**\
+`With just three pantry ingredients and no chopping, this rich and creamy egg salad comes together in a jiffy, and its flavor is surprisingly satisfying.`\
+https://www.nytimes.com/video/dining/100000011359521/miso-egg-salad.html
+
+**Scallion-Oil Fish**\
+`For the most flavorful fish, gently poach the fillets in scallion oil, which is called pa gireum in Korean and is the star of this easy, foolproof preparation.`\
+https://www.nytimes.com/video/dining/100000011359512/scallion-oil-fish.html
+
+**Microwave Sticky Toffee Pudding**\
+`You’re just 10 minutes away from a bowl of soft, date-flecked cake draped in a brown sugary sauce.`\
+https://www.nytimes.com/video/dining/100000011359474/microwave-sticky-toffee-pudding.html
+
+**Cacio e Pepe Frico**\
+`Snack on these with wine or spritzes, or crumble them over pasta, salad, soup or anything that likes a grating of cheese.`\
+https://www.nytimes.com/video/dining/100000011359494/cacio-e-pepe-frico.html
+
+**Spinach Egg Bites**\
+`Lovers of the sweet, earthy flavor of leafy greens can rejoice in these fluffy egg bites, which are mostly spinach and scallions bound by a little egg.`\
+https://www.nytimes.com/video/dining/100000011359450/spinach-egg-bites.html
+
+**Stained Glass Cookies**\
+`These stunning cookies would be a gorgeous addition to any holiday cookie assortment, and they are not much more difficult than any roll-and-cut cookie.`\
+https://www.nytimes.com/video/dining/100000011359428/stained-glass-cookies.html
+
 **C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status**\
 `The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.`\
 https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html

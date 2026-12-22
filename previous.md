@@ -1,3 +1,39 @@
+**Taverna Salad**\
+`This colorful, meal-of-a-salad is inspired by two dishes: classic Greek salad and fattoush, the Lebanese salad of vegetables and pieces of fried pita.`\
+https://www.nytimes.com/video/dining/100000011359562/taverna-salad.html
+
+**Roasted Orange Chicken**\
+`Whole tangerines, peel and all, roast alongside chicken in a sweetened soy sauce that thickens into a glaze and lacquers the bird.`\
+https://www.nytimes.com/video/dining/100000011359554/roasted-orange-chicken.html
+
+**Matcha Overnight Oats**\
+`Oats and a matcha latte make a wonderful breakfast pairing, but this recipe goes one step further to combine them into matcha overnight oats, an effortless breakfast that will delight lovers of efficiency and morning matcha.`\
+https://www.nytimes.com/video/dining/100000011359528/matcha-overnight-oats.html
+
+**Miso Egg Salad**\
+`With just three pantry ingredients and no chopping, this rich and creamy egg salad comes together in a jiffy, and its flavor is surprisingly satisfying.`\
+https://www.nytimes.com/video/dining/100000011359521/miso-egg-salad.html
+
+**Scallion-Oil Fish**\
+`For the most flavorful fish, gently poach the fillets in scallion oil, which is called pa gireum in Korean and is the star of this easy, foolproof preparation.`\
+https://www.nytimes.com/video/dining/100000011359512/scallion-oil-fish.html
+
+**Microwave Sticky Toffee Pudding**\
+`You’re just 10 minutes away from a bowl of soft, date-flecked cake draped in a brown sugary sauce.`\
+https://www.nytimes.com/video/dining/100000011359474/microwave-sticky-toffee-pudding.html
+
+**Cacio e Pepe Frico**\
+`Snack on these with wine or spritzes, or crumble them over pasta, salad, soup or anything that likes a grating of cheese.`\
+https://www.nytimes.com/video/dining/100000011359494/cacio-e-pepe-frico.html
+
+**Spinach Egg Bites**\
+`Lovers of the sweet, earthy flavor of leafy greens can rejoice in these fluffy egg bites, which are mostly spinach and scallions bound by a little egg.`\
+https://www.nytimes.com/video/dining/100000011359450/spinach-egg-bites.html
+
+**Stained Glass Cookies**\
+`These stunning cookies would be a gorgeous addition to any holiday cookie assortment, and they are not much more difficult than any roll-and-cut cookie.`\
+https://www.nytimes.com/video/dining/100000011359428/stained-glass-cookies.html
+
 **C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status**\
 `The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.`\
 https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html
@@ -161,40 +197,4 @@ https://www.nytimes.com/2026/12/22/realestate/an-alabama-home-no-bigger-than-two
 **Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths**\
 `Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.`\
 https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html
-
-**The Roosevelt Island Smallpox Hospital Should Be Preserved**\
-`This year marks a half-century since what was left of the building was designated a New York City landmark, yet it continues to deteriorate.`\
-https://www.nytimes.com/2026/12/22/opinion/smallpox-hospital-roosevelt-island-preservation.html
-
-**In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned**\
-`“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.`\
-https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html
-
-**Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park**\
-`At Santa’s Wonderland in College Station, five million lights twinkle, snow falls in 75-degree weather, and four Santas take great care to look like one.`\
-https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html
-
-**Going Fly Fishing? This Craftsman Will Hook You Up.**\
-`From his workshop in New Hampshire, this master tier draws from secrets, mysteries and his own expertise to keep alive the work of hand-tying fishing flies.`\
-https://www.nytimes.com/2026/12/22/arts/fly-fishing-craftsman-new-hampshire.html
-
-**Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane**\
-`A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.`\
-https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html
-
-**A Philosophy of Attention That Is Changing How I Live**\
-`The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us.`\
-https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html
-
-**Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns**\
-`Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.`\
-https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html
-
-**Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?**\
-`Tech leaders once promoted A.I. as a powerful tool against global warming. But oil companies are now using it to produce fossil fuels faster and more cheaply, threatening to increase emissions.`\
-https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html
-
-**What Medieval Monks Can Teach Us About A.I.**\
-`Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.`\
-https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html
 
