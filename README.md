@@ -1,3 +1,7 @@
+**Is Everyone You Know Getting Sick? This Might Be Why.**\
+`Some experts are worried that we’re heading into a “tripledemic,” a season in which influenza, R.S.V. and Covid-19 are circulating at the same time and overwhelming the U.S. health care system. Our health reporter Apoorva Mandavilli explains.`\
+https://www.nytimes.com/video/us/100000011339524/is-everyone-you-know-getting-sick-this-might-be-why.html
+
 **Icelandic Police Kill Polar Bears That Came Ashore**\
 `Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.`\
 https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/podcasts/your-beginners-guide-to-caviar.html
 **How Mamdani Tackled Governing the ‘Ungovernable City’**\
 `Mayor Zohran Mamdani is listing his accomplishments as his first year in office draws to a close, and his critics are telling him what they think he did wrong.`\
 https://www.nytimes.com/2026/12/22/nyregion/mamdani-first-year.html
-
-**He Wrote the Ultimate Guide to Stewart’s Shops Ice Cream Flavors**\
-`The graphic designer Mitch Smith spent nearly a year codifying all the flavors of his favorite ice cream chain.`\
-https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.html
 
