@@ -1,3 +1,11 @@
+**The Musicians We Lost in 2026**\
+`A bittersweet ritual: Our last playlist of the year honors artists who died in the past 12 months.`\
+https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html
+
+**Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library**\
+`President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.`\
+https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
+
 **Small Solar Hits a Big Roadblock**\
 `New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.`\
 https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html
