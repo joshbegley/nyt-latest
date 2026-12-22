@@ -1,3 +1,11 @@
+**Iran Will License Female Motorcyclists. They Already Had Their Motors Running.**\
+`With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.`\
+https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html
+
+**Quote of the Day: In One Family’s Bloodline, a Scourge That Felt Like Fate**\
+`Quotation of the Day for Tuesday, December 22, 2026.`\
+https://www.nytimes.com/2026/12/22/pageoneplus/quote-of-the-day-in-one-familys-bloodline-a-scourge-that-felt-like-fate.html
+
 **War and Drought Escalate India’s Farmer Suicide Crisis**\
 `A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.`\
 https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html
