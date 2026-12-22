@@ -1,3 +1,11 @@
+**Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion**\
+`The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.`\
+https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html
+
+**For First Time Since 1940s, Steelworks in Ukrainian City Go Cold**\
+`The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.`\
+https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
+
 **Americans Splurged While Holiday Shopping, Despite Economic Pressures**\
 `Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.`\
 https://www.nytimes.com/2026/12/22/business/americans-splurged-while-holiday-shopping-despite-economic-pressures.html

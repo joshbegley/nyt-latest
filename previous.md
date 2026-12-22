@@ -1,3 +1,7 @@
+**Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion**\
+`The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.`\
+https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html
+
 **Americans Splurged While Holiday Shopping, Despite Economic Pressures**\
 `Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.`\
 https://www.nytimes.com/2026/12/22/business/americans-splurged-while-holiday-shopping-despite-economic-pressures.html
@@ -47,7 +51,7 @@ https://www.nytimes.com/2026/12/22/crosswords/strands-sidekick-1025.html
 https://www.nytimes.com/2026/12/22/crosswords/wordle-review-2013.html
 
 **For First Time Since 1940s, Steelworks in Ukrainian City Go Cold**\
-`The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for Russia’s economic warfare.`\
+`The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.`\
 https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
 
 **Did Big Gaming Steal This Boy’s Idea?**\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/22/travel/hidden-gem-museums-london.html
 **Your Top Health Questions of 2026**\
 `Sleeping with pets, stomach troubles, monotonous eating and more.`\
 https://www.nytimes.com/2026/12/22/well/health-questions-2026.html
-
-**Jean Sibelius Gave Up the Orchestra With ‘Tapiola.’ Why?**\
-`Jean Sibelius, who shaped modern Finland’s musical history, lived another three decades after his final symphonic work: “Tapiola.”`\
-https://www.nytimes.com/2026/12/22/arts/music/sibelius-tapiola-silence.html
 
