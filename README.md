@@ -166,7 +166,7 @@ https://www.nytimes.com/2026/12/22/opinion/communities-fund-perscholas.html
 `This word has appeared in 57 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/22/learning/word-of-the-day-cinch.html
 
-**Thousands of Legal Immigrants Are Losing U.S. Health Insurance**\
+**Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid**\
 `The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.`\
 https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html
 
