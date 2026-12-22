@@ -86,7 +86,7 @@ https://www.nytimes.com/2026/12/22/well/brigham-buhler-peptides-kennedy-fda.html
 `In a 331-to-0 vote on Monday, the House gave final approval to tighten export controls on U.S. chips in a sign of concern over China’s ability to gain access to the advanced hardware to train its artificial intelligence models.`\
 https://www.nytimes.com/video/world/americas/100000011360370/house-vote-ai-chips.html
 
-**Sometimes President Trump Tells the Truth**\
+**Sometimes Trump Tells the Truth**\
 `The president “likes deals where he can’t lose.”`\
 https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html
 

@@ -1,3 +1,7 @@
+**Sometimes Trump Tells the Truth**\
+`The president “likes deals where he can’t lose.”`\
+https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html
+
 **SantaCon Organizer Pleads Guilty to a Tax Crime. But the Party Goes On.**\
 `Stefan Pildes had been accused of diverting more than $1 million for charity and spending it on himself. That didn’t stop the Santas from hitting the bars this year.`\
 https://www.nytimes.com/2026/12/22/nyregion/santacon-stefan-pildes-pleads-guilty.html

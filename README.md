@@ -1,3 +1,7 @@
+**Chocolate Mint Tart**\
+`This chocolate mint tart is wonderfully reminiscent of a giant, elegant peppermint patty, tucked into a chocolate pastry shell.`\
+https://www.nytimes.com/video/dining/100000011359505/chocolate-mint-tart.html
+
 **SantaCon Organizer Pleads Guilty to a Tax Crime. But the Party Goes On.**\
 `Stefan Pildes had been accused of diverting more than $1 million for charity and spending it on himself. That didn’t stop the Santas from hitting the bars this year.`\
 https://www.nytimes.com/2026/12/22/nyregion/santacon-stefan-pildes-pleads-guilty.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/crosswords/wordle-review-2013.html
 **For First Time Since 1940s, Steelworks in Ukrainian City Go Cold**\
 `The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.`\
 https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html
-
-**Did Big Gaming Steal This Boy’s Idea?**\
-`A teenager claimed that he invented Deion Sanders’s football video game. We went down the rabbit hole.`\
-https://www.nytimes.com/2026/12/22/podcasts/gaming-kelvin-pooler-deion-sanders-prime-time-nfl.html
 
