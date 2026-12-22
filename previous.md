@@ -1,3 +1,7 @@
+**T Magazine’s Top Travel Stories of 2026**\
+`Read about once-in-a-lifetime trips — and plan your next one.`\
+https://www.nytimes.com/2026/12/22/t-magazine/our-favorite-travel-stories-guides-destinations.html
+
 **Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion**\
 `The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.`\
 https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/22/style/ukraine-etsy-sellers-wedding-shops.html
 **6 Weird and Wonderful Jewel-Box Museums in London**\
 `Make a literary pilgrimage to Charles Dickens’s home, admire fans adorned by Gauguin and Dalí, or explore centuries’ worth of anatomical curiosities.`\
 https://www.nytimes.com/2026/12/22/travel/hidden-gem-museums-london.html
-
-**Your Top Health Questions of 2026**\
-`Sleeping with pets, stomach troubles, monotonous eating and more.`\
-https://www.nytimes.com/2026/12/22/well/health-questions-2026.html
 
