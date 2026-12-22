@@ -86,13 +86,13 @@ https://www.nytimes.com/2026/12/22/opinion/communities-fund-perscholas.html
 `This word has appeared in 57 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
 https://www.nytimes.com/2026/12/22/learning/word-of-the-day-cinch.html
 
-**Welcome to the Clermont Lounge, Where Older Strippers ‘Go to Live’**\
-`Dancers in their 50s, 60s and even 70s have dominated this stage in Atlanta, where in fishnets and heels, they show customers how to get old and stay young.`\
-https://www.nytimes.com/2026/12/22/style/atlanta-clermont-lounge-dancers.html
-
 **Thousands of Legal Immigrants Are Losing U.S. Health Insurance**\
 `The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.`\
 https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html
+
+**Welcome to the Clermont Lounge, Where Older Strippers ‘Go to Live’**\
+`Dancers in their 50s, 60s and even 70s have dominated this stage in Atlanta, where in fishnets and heels, they show customers how to get old and stay young.`\
+https://www.nytimes.com/2026/12/22/style/atlanta-clermont-lounge-dancers.html
 
 **The 26 Coolest Scientific Achievements of 2026**\
 `A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.`\
