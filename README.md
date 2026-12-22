@@ -71,7 +71,7 @@ https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timbe
 https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
 
 **Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library**\
-`President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.`\
+`President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
 
 **U.S. Ramps Up Planning for Possible Strikes on Cuba**\
