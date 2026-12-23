@@ -1,3 +1,7 @@
+**Clint Eastwood, Titan of Hollywood, Is Dead at 96**\
+`Clint Eastwood, the tough guy titan of Hollywood, died on Tuesday at his home in Carmel, Calif.`\
+https://www.nytimes.com/video/obituaries/100000011362450/clint-eastwood-dead.html
+
 **The Japanese Women on a Patriotic Mission to Have More Babies**\
 `With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”`\
 https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html
