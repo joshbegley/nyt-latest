@@ -1,3 +1,11 @@
+**NYT Crossword Answers for Dec. 23, 2026**\
+`Trevor Rechnitz and Jeff Chen make their New York Times collaboration debut.`\
+https://www.nytimes.com/2026/12/22/crosswords/daily-puzzle-2026-12-23.html
+
+**Mayor Eastwood? He Ran for Office to Make Ice Cream Great Again.**\
+`Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.`\
+https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html
+
 **Clint Eastwood Movies to Stream: ‘Dirty Harry,’ ‘Unforgiven’ and Much More**\
 `Tough guy or tender, killer or cop, Eastwood left us with so many starring roles and evolving directorial approaches as he grew up along with Hollywood.`\
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-ar
 **Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million**\
 `President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.`\
 https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
-
-**U.S. Ramps Up Planning for Possible Strikes on Cuba**\
-`The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.`\
-https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html
-
-**Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation**\
-`Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.`\
-https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html
 

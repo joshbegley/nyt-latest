@@ -1,3 +1,11 @@
+**NYT Crossword Answers for Dec. 23, 2026**\
+`Trevor Rechnitz and Jeff Chen make their New York Times collaboration debut.`\
+https://www.nytimes.com/2026/12/22/crosswords/daily-puzzle-2026-12-23.html
+
+**Mayor Eastwood? He Ran for Office to Make Ice Cream Great Again.**\
+`Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.`\
+https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html
+
 **Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96**\
 `The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.`\
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html
