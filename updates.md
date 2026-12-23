@@ -1,3 +1,7 @@
+**Live Updates: Trump and Israeli Leader Eisenkot Say Meeting in Florida Covered Iran and Other Issues**\
+`Gadi Eisenkot joined President Trump at his Mar-a-Lago club for their first one-on-one discussions since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
+https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
+
 **ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine**\
 `David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.`\
 https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html
