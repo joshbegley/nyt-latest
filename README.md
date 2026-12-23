@@ -1,3 +1,7 @@
+**SpaceX Says It Throttled Starlink in Ukraine Over Drone Use**\
+`Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.`\
+https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html
+
 **Jennifer Lawrence’s Hair Mask**\
 `Plus the return of frosted lipstick, “gray blending,” and a perfect little product for subtle lashes.`\
 https://www.nytimes.com/2026/12/23/style/jennifer-lawrence-hair-care-mes.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html
 **The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred**\
 `One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.`\
 https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html
-
-**U.S. Ramps Up Planning for Possible Cuba Strikes, and Trump’s $25 Million Red Cross Headquarters Deal**\
-`Plus, how Clint Eastwood never stopped working.`\
-https://www.nytimes.com/2026/12/23/podcasts/the-headlines/us-possible-cuba-strikes-trumps-red-cross-headquarters-deal-clint-eastwood.html
 
