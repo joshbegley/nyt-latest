@@ -1,8 +1,16 @@
+**Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.**\
+`A season of downtime might make you nostalgic for predigital holiday activities.`\
+https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html
+
+**Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve**\
+`Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.`\
+https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html
+
 **SpaceX Says It Throttled Starlink in Ukraine Over Drone Use**\
 `Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.`\
 https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html
 
-**Jennifer Lawrence’s Hair Mask**\
+**Jennifer Lawrence Made a Hair Mask**\
 `Plus the return of frosted lipstick, “gray blending,” and a perfect little product for subtle lashes.`\
 https://www.nytimes.com/2026/12/23/style/jennifer-lawrence-hair-care-mes.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-
 **Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan**\
 `Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.`\
 https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html
-
-**Idealism, Capitalism and the Law Firm That Cut a Deal With Trump**\
-`What led Paul Weiss, a law firm that once prided itself on left-leaning pro bono work, to capitulate under the Trump administration’s retribution campaign?`\
-https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html
-
-**The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred**\
-`One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.`\
-https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html
 
