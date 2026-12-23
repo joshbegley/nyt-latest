@@ -1,3 +1,7 @@
+**Lewandowski Flashes D.H.S. Badge Months After Leaving Government**\
+`Security camera video captured Corey Lewandowski, a former top adviser at the Homeland Security Department, flashing a federal law enforcement badge and credentials at a hotel six months after he left his role.`\
+https://www.nytimes.com/video/us/politics/100000011363747/lewandowski-dhs-badge-kristi-noem.html
+
 **An ‘Old-School’ Hollywood Craftsman: Clint Eastwood’s Legacy**\
 `A.O. Scott, critic at large at The New York Times Book Review, discussed Clint Eastwood’s body of work. Reigning for over a half-century as a signature figure in Hollywood, he worked on blockbusters like “The Good, the Bad and the Ugly” and “Million Dollar Baby.”`\
 https://www.nytimes.com/video/obituaries/100000011364049/clint-eastwood-movies-career.html

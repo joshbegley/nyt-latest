@@ -1,3 +1,7 @@
+**Lewandowski Flashes D.H.S. Badge Months After Leaving Government**\
+`Security camera video captured Corey Lewandowski, a former top adviser at the Homeland Security Department, flashing a federal law enforcement badge and credentials at a hotel six months after he left his role.`\
+https://www.nytimes.com/video/us/politics/100000011363747/lewandowski-dhs-badge-kristi-noem.html
+
 **An ‘Old-School’ Hollywood Craftsman: Clint Eastwood’s Legacy**\
 `A.O. Scott, critic at large at The New York Times Book Review, discussed Clint Eastwood’s body of work. Reigning for over a half-century as a signature figure in Hollywood, he worked on blockbusters like “The Good, the Bad and the Ugly” and “Million Dollar Baby.”`\
 https://www.nytimes.com/video/obituaries/100000011364049/clint-eastwood-movies-career.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html
 **UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon**\
 `News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.`\
 https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html
-
-**Price Increases Kept Pressure on U.S. Consumers in November**\
-`The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.`\
-https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html
 
