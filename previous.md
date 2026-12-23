@@ -1,3 +1,11 @@
+**The Most Important Days of the Last 175 Years, According to Readers**\
+`More than 3,300 readers, including Hillary Clinton, wrote in to nominate days that should’ve made our list.`\
+https://www.nytimes.com/interactive/2026/12/23/magazine/175-important-days-reader-picks.html
+
+**The Local: Snowstorm Arrives in the Twin Cities, Finally**\
+`Plus, how the Twin Cities’ skylines came together for this newsletter.`\
+https://www.nytimes.com/2026/12/23/briefing/twin-cities-snowstorm.html
+
 **A Poncho Helped Make Clint Eastwood a Star**\
 `He was just another blandly handsome TV actor before he roughed up his look to play a solitary gunslinger in a low-budget Western.`\
 https://www.nytimes.com/2026/12/23/style/clint-eastwood-style-poncho.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/opinion/liang-jiecai-jacky-language.html
 **Popcast’s Top Memes, Music & Random Moments of 2026**\
 `The hosts Jon Caramanica and Joe Coscarelli on the overlooked and unavoidable pop culture tidbits that defined their year.`\
 https://www.nytimes.com/2026/12/23/podcasts/popcasts-top-music-moments-2026.html
-
-**Corrections: Dec. 23, 2026**\
-`Corrections that appeared in print on Wednesday, Dec. 23, 2023.`\
-https://www.nytimes.com/2026/12/23/pageoneplus/corrections-dec-23-2026.html
-
-**Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights**\
-`The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.`\
-https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html
 
