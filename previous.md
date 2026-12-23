@@ -1,3 +1,11 @@
+**Prices Remained Elevated in November Despite Falling Energy Costs**\
+`The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.`\
+https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html
+
+**Christmas Tree in Zaporizhzhia Draped in Drone Netting as Russian Attacks Intensify**\
+`Russia pummeled Ukrainian cities a day before a planned Christmas truce. In Zaporizhzhia, a Christmas tree was draped in drone netting in an attempt to protect visitors in the city square.`\
+https://www.nytimes.com/video/world/europe/100000011360921/ukraine-russia-war-drones-christmas-tree.html
+
 **Santa Swaps Sleigh for Tram in Warsaw**\
 `Passengers rode with Santa through the Polish capital in a tram packed with Christmas decorations. Free seats for the festive public transport experience were snapped up in under an hour, its operator said.`\
 https://www.nytimes.com/video/world/europe/100000011362801/warsaw-poland-christmas-tram.html
@@ -14,7 +22,7 @@ https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html
 `At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
 https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
 
-**Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood**\
+**Clint Eastwood Tributes: Steven Spielberg, Morgan Freeman and Others Remember Late Actor**\
 `Some of Hollywood’s biggest stars praised the actor, who died on Tuesday at 96, for his long and varied career as well as for his friendship.`\
 https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html
 **Artists We Lost in 2026, in Their Words**\
 `Yayoi Kusama, Michael Caine and Annie Dillard are among the cultural luminaries who died this year.`\
 https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html
-
-**How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits**\
-`Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.`\
-https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html
-
-**The Russo Brothers on ‘Avengers: Doomsday’**\
-`In a spoiler-filled discussion, they explain the reasoning behind key character deaths and what we can expect in the follow-up next year.`\
-https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html
 

@@ -1,3 +1,11 @@
+**Robert Eisenman, Who Helped Unlock the Dead Sea Scrolls, Dies at 89**\
+`He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”`\
+https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html
+
+**UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon**\
+`News media reports have renewed concern about the health of Mr. Lai, 79, a Chinese-born British national, who is serving a two-decade sentence under the city’s national security law.`\
+https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html
+
 **Prices Remained Elevated in November Despite Falling Energy Costs**\
 `The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.`\
 https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/arts/best-animated-shows-and-movies-of-2026.h
 **How Garry Fabian Miller Captures Nature Without a Camera**\
 `Garry Fabian Miller uses darkroom practices dating back to the 19th century to produce wondrous images of the ever-changing flora and light around him.`\
 https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html
-
-**I Saw the Financial Crisis Coming. Here’s What I Make of This Moment.**\
-`The 2008 financial crisis reveals a lot about the risks of artificial intelligence and also shows how to lessen them.`\
-https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html
-
-**Artists We Lost in 2026, in Their Words**\
-`Yayoi Kusama, Michael Caine and Annie Dillard are among the cultural luminaries who died this year.`\
-https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html
 
