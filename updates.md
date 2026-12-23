@@ -1,3 +1,15 @@
+**Hezbollah Supporters Shut Main Route to Beirut Airport**\
+`Three weeks into a standoff with the Lebanese government over the disarmament of the militant group Hezbollah, its supporters sealed off roads across Beirut on Wednesday, blocking traffic and shutting down the main route to the airport.`\
+https://www.nytimes.com/video/world/middleeast/100000011362820/hezbollah-protests-roads-airport-beirut-lebanon.html
+
+**This Is the Part of Jacky Liang’s Story I Can’t Stop Thinking About**\
+`Language helps decide who is believed, who is respected and who gets to tell the story.`\
+https://www.nytimes.com/2026/12/23/opinion/liang-jiecai-jacky-language.html
+
+**Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights**\
+`The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.`\
+https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html
+
 **My Adult Son Eats Like an Animal, Even at Holiday Dinners. Help!**\
 `A reader wonders how to broach her nearly 30-year-old son’s unbecoming zeal at the dining table, the source of many rushed and unsociable holiday meals.`\
 https://www.nytimes.com/2026/12/23/style/table-manners-adult-children.html

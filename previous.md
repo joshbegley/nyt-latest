@@ -1,3 +1,7 @@
+**Hezbollah Supporters Shut Main Route to Beirut Airport**\
+`Three weeks into a standoff with the Lebanese government over the disarmament of the militant group Hezbollah, its supporters sealed off roads across Beirut on Wednesday, blocking traffic and shutting down the main route to the airport.`\
+https://www.nytimes.com/video/world/middleeast/100000011362820/hezbollah-protests-roads-airport-beirut-lebanon.html
+
 **My Adult Son Eats Like an Animal, Even at Holiday Dinners. Help!**\
 `A reader wonders how to broach her nearly 30-year-old son’s unbecoming zeal at the dining table, the source of many rushed and unsociable holiday meals.`\
 https://www.nytimes.com/2026/12/23/style/table-manners-adult-children.html
@@ -82,7 +86,7 @@ https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezb
 `The actor and director was, by his own admission, something of a rarity in the industry in which he saw sustained success like few others.`\
 https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-hollywood.html
 
-**What My Father Taught Me About Liang Jiecai**\
+**This Is the Part of Jacky Liang’s Story I Can’t Stop Thinking About**\
 `Language helps decide who is believed, who is respected and who gets to tell the story.`\
 https://www.nytimes.com/2026/12/23/opinion/liang-jiecai-jacky-language.html
 
@@ -94,8 +98,8 @@ https://www.nytimes.com/2026/12/23/podcasts/popcasts-top-music-moments-2026.html
 `Corrections that appeared in print on Wednesday, Dec. 23, 2023.`\
 https://www.nytimes.com/2026/12/23/pageoneplus/corrections-dec-23-2026.html
 
-**Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights**\
-`The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.`\
+**Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights**\
+`The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.`\
 https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html
 
 **What Was the Most Popular Book at New York’s Libraries This Year?**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.h
 **Have We Reached the End of Normal?**\
 `It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.`\
 https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html
-
-**Best Animated Shows and Movies of 2026**\
-`Sometimes dark, sometimes tender and always eye-catching, these were the animated highlights of the year.`\
-https://www.nytimes.com/2026/12/23/arts/best-animated-shows-and-movies-of-2026.html
 
