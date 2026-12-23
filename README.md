@@ -1,3 +1,7 @@
+**Clint Eastwood: A Life in Pictures**\
+`As an actor, Eastwood often portrayed a rugged and solitary hero. As a director, he shepherded several Oscar-nominated performances.`\
+https://www.nytimes.com/2026/12/22/movies/clint-eastwood-photos-pictures.html
+
 **Clint Eastwood Challenged American Myths and Reality Throughout His Career**\
 `In movies like “High Plains Drifter,” “Flags of Our Fathers” and “Letters From Iwo Jima,” he challenged a Hollywood history filled with mischaracterizations.`\
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/opinion/ai-threat.html
 **The Chaos of Amazon Is Staring Right at Us**\
 `Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.`\
 https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html
-
-**Britney Spears Defends Justin Timberlake After Docuseries Backlash**\
-`Spear’s 2023 memoir spurred criticism of Timberlake after the book aired grievances from their high-profile relationship more than 20 years ago.`\
-https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timberlake.html
 
