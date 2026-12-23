@@ -1,3 +1,7 @@
+**These Two Haunted Republicans Are a Warning to Their Colleagues**\
+`For their fealty to Mr. Trump, they gained nothing.`\
+https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html
+
 **UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon**\
 `News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.`\
 https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html
