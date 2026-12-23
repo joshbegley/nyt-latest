@@ -1,3 +1,7 @@
+**Eastwood’s Death Saddens Spanish Village Where He Filmed Iconic Scene**\
+`Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.`\
+https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
+
 **Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99**\
 `As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”`\
 https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/us/100000011343792/snap-benefits-loss-families-hol
 **Police Use of Force on Students Surges in Houston School District**\
 `The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.`\
 https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html
-
-**Napa 84-Year-Old Could Lose His ‘Christmas Tree House’**\
-`Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.`\
-https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html
 
