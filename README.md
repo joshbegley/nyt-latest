@@ -1,3 +1,11 @@
+**When Can We Say We Overreacted About Smartphones?**\
+`The social-media theory of teenage despair is falling apart.`\
+https://www.nytimes.com/2026/12/23/opinion/smartphones-social-media-teenagers.html
+
+**Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’**\
+`In one of his finest films as a director, the actor shifts between emotional opacity and transparency as he plays that most American type: the killer.`\
+https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html
+
 **Another Prosecution of ICE Protesters Collapses, This Time in Spokane**\
 `A federal judge tossed out the convictions of two demonstrators in Washington and ordered a new trial for a third, agreeing the prosecutions had violated the First Amendment.`\
 https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/world/europe/100000011362801/warsaw-poland-christm
 **We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.**\
 `From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.`\
 https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html
-
-**Sales Report**\
-`We look at how much Americans are spending this holiday season.`\
-https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html
-
-**Restaurant Review: Oriana in NoLIta**\
-`At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
-https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
 
