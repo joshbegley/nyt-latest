@@ -1,3 +1,35 @@
+**Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan**\
+`Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.`\
+https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html
+
+**Idealism, Capitalism and the Law Firm That Cut a Deal With Trump**\
+`What led Paul Weiss, a law firm that once prided itself on left-leaning pro bono work, to capitulate under the Trump administration’s retribution campaign?`\
+https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html
+
+**The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred**\
+`One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.`\
+https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html
+
+**U.S. Ramps Up Planning for Possible Cuba Strikes, and Trump’s $25 Million Red Cross Headquarters Deal**\
+`Plus, how Clint Eastwood never stopped working.`\
+https://www.nytimes.com/2026/12/23/podcasts/the-headlines/us-possible-cuba-strikes-trumps-red-cross-headquarters-deal-clint-eastwood.html
+
+**NYT Connections Answers for December 24, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 24, 2026.`\
+https://www.nytimes.com/2026/12/23/crosswords/connections-companion-1292.html
+
+**NYT Strands Hints for December 24, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 24, 2026.`\
+https://www.nytimes.com/2026/12/23/crosswords/strands-sidekick-1026.html
+
+**Today’s Wordle Hints for December 24, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 24, 2026.`\
+https://www.nytimes.com/2026/12/23/crosswords/wordle-review-2014.html
+
+**Russia Attacks Ukraine Ahead of Christmas Truce**\
+`The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.`\
+https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html
+
 **Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.**\
 `Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
