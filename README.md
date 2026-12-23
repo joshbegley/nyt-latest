@@ -1,4 +1,4 @@
-**Judge Pauses Effort to Deport Thousands of Somali Refugees Until Jan. 8**\
+**Judge Temporarily Pauses Trump Administration Effort to Deport Thousands of Somali Refugees**\
 `The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.`\
 https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html
 
