@@ -1,3 +1,7 @@
+**Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption**\
+`Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022.`\
+https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html
+
 **NYT Crossword Answers for Dec. 23, 2026**\
 `Trevor Rechnitz and Jeff Chen make their New York Times collaboration debut.`\
 https://www.nytimes.com/2026/12/22/crosswords/daily-puzzle-2026-12-23.html

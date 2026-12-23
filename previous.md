@@ -1,3 +1,7 @@
+**Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption**\
+`Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022.`\
+https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html
+
 **NYT Crossword Answers for Dec. 23, 2026**\
 `Trevor Rechnitz and Jeff Chen make their New York Times collaboration debut.`\
 https://www.nytimes.com/2026/12/22/crosswords/daily-puzzle-2026-12-23.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timbe
 **Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.**\
 `The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.`\
 https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
-
-**Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million**\
-`President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.`\
-https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html
 
