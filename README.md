@@ -1,3 +1,7 @@
+**Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era**\
+`He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.`\
+https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html
+
 **The Most Important Days of the Last 175 Years, According to Readers**\
 `More than 3,300 readers, including Hillary Clinton, wrote in to nominate days that should’ve made our list.`\
 https://www.nytimes.com/interactive/2026/12/23/magazine/175-important-days-reader-picks.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-h
 **This Is the Part of Jacky Liang’s Story I Can’t Stop Thinking About**\
 `Language helps decide who is believed, who is respected and who gets to tell the story.`\
 https://www.nytimes.com/2026/12/23/opinion/liang-jiecai-jacky-language.html
-
-**Popcast’s Top Memes, Music & Random Moments of 2026**\
-`The hosts Jon Caramanica and Joe Coscarelli on the overlooked and unavoidable pop culture tidbits that defined their year.`\
-https://www.nytimes.com/2026/12/23/podcasts/popcasts-top-music-moments-2026.html
 
