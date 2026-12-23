@@ -1,3 +1,11 @@
+**After Subway Killing of Jacky Liang, NY Congresswoman Calls for Federal Action**\
+`Representative Grace Meng announced a push for federal funding to support transit safety and anti-violence efforts in response to the fatal beating of Liang Jiecai.`\
+https://www.nytimes.com/2026/12/23/nyregion/subway-safety-jacky-liang-meng.html
+
+**U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China**\
+`Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.`\
+https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html
+
 **Lewandowski Flashes D.H.S. Badge Months After Leaving Government**\
 `Security camera video captured Corey Lewandowski, a former top adviser at the Homeland Security Department, flashing a federal law enforcement badge and credentials at a hotel six months after he left his role.`\
 https://www.nytimes.com/video/us/politics/100000011363747/lewandowski-dhs-badge-kristi-noem.html

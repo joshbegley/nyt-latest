@@ -1,3 +1,7 @@
+**After Subway Killing of Jacky Liang, NY Congresswoman Calls for Federal Action**\
+`Representative Grace Meng announced a push for federal funding to support transit safety and anti-violence efforts in response to the fatal beating of Liang Jiecai.`\
+https://www.nytimes.com/2026/12/23/nyregion/subway-safety-jacky-liang-meng.html
+
 **Lewandowski Flashes D.H.S. Badge Months After Leaving Government**\
 `Security camera video captured Corey Lewandowski, a former top adviser at the Homeland Security Department, flashing a federal law enforcement badge and credentials at a hotel six months after he left his role.`\
 https://www.nytimes.com/video/us/politics/100000011363747/lewandowski-dhs-badge-kristi-noem.html
@@ -114,8 +118,8 @@ https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-p
 `“Juror #2,” the twisty legal drama with a moral dilemma, was released in 2024. Critics, who then speculated it could be Eastwood’s final film, heralded the work.`\
 https://www.nytimes.com/2026/12/23/movies/clint-eastwood-director-juror.html
 
-**U.S. Firms Fear Renewed Restrictions on Rare Earths From China**\
-`Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.`\
+**U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China**\
+`Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.`\
 https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html
 
 **Hochul Calls for Criminal Investigation Into Troubled Queens Hospital**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/style/table-manners-adult-children.html
 **Robert Eisenman, Who Helped Unlock the Dead Sea Scrolls, Dies at 89**\
 `He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”`\
 https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html
-
-**UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon**\
-`News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.`\
-https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html
 
