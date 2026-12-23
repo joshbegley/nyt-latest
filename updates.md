@@ -1,3 +1,7 @@
+**Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.**\
+`Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
+https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
+
 **Syria’s Rich Diversity: A Source of Strength or Strife?**\
 `The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.`\
 https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html
