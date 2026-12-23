@@ -1,3 +1,27 @@
+**How Clint Eastwood Navigated Hollywood as a Conservative**\
+`The actor and director was, by his own admission, something of a rarity in the industry in which he saw sustained success like few others.`\
+https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-hollywood.html
+
+**What My Father Taught Me About Liang Jiecai**\
+`Language helps decide who is believed, who is respected and who gets to tell the story.`\
+https://www.nytimes.com/2026/12/23/opinion/liang-jiecai-jacky-language.html
+
+**Popcast’s Top Memes, Music & Random Moments of 2026**\
+`The hosts Jon Caramanica and Joe Coscarelli on the overlooked and unavoidable pop culture tidbits that defined their year.`\
+https://www.nytimes.com/2026/12/23/podcasts/popcasts-top-music-moments-2026.html
+
+**Corrections: Dec. 23, 2026**\
+`Corrections that appeared in print on Wednesday, Dec. 23, 2023.`\
+https://www.nytimes.com/2026/12/23/pageoneplus/corrections-dec-23-2026.html
+
+**Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights**\
+`The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.`\
+https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html
+
+**What Was the Most Popular Book at New York’s Libraries This Year?**\
+`Hint: It’s about hockey, mostly. Also, the governor grants clemency to two rap stars from the 1990s.`\
+https://www.nytimes.com/2026/12/23/nyregion/newyorktoday/what-was-the-most-popular-book-at-new-yorks-libraries-this-year.html
+
 **How a Designer Adds Levity to Her Gramercy Park Living Room**\
 `Sara Story’s Gramercy Park townhouse pairs old New York glamour with whimsical elements.`\
 https://www.nytimes.com/2026/12/23/realestate/sara-story-gramercy-park-home.html

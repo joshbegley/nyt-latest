@@ -1,3 +1,27 @@
+**How Clint Eastwood Navigated Hollywood as a Conservative**\
+`The actor and director was, by his own admission, something of a rarity in the industry in which he saw sustained success like few others.`\
+https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-hollywood.html
+
+**What My Father Taught Me About Liang Jiecai**\
+`Language helps decide who is believed, who is respected and who gets to tell the story.`\
+https://www.nytimes.com/2026/12/23/opinion/liang-jiecai-jacky-language.html
+
+**Popcast’s Top Memes, Music & Random Moments of 2026**\
+`The hosts Jon Caramanica and Joe Coscarelli on the overlooked and unavoidable pop culture tidbits that defined their year.`\
+https://www.nytimes.com/2026/12/23/podcasts/popcasts-top-music-moments-2026.html
+
+**Corrections: Dec. 23, 2026**\
+`Corrections that appeared in print on Wednesday, Dec. 23, 2023.`\
+https://www.nytimes.com/2026/12/23/pageoneplus/corrections-dec-23-2026.html
+
+**Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights**\
+`The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.`\
+https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html
+
+**What Was the Most Popular Book at New York’s Libraries This Year?**\
+`Hint: It’s about hockey, mostly. Also, the governor grants clemency to two rap stars from the 1990s.`\
+https://www.nytimes.com/2026/12/23/nyregion/newyorktoday/what-was-the-most-popular-book-at-new-yorks-libraries-this-year.html
+
 **How a Designer Adds Levity to Her Gramercy Park Living Room**\
 `Sara Story’s Gramercy Park townhouse pairs old New York glamour with whimsical elements.`\
 https://www.nytimes.com/2026/12/23/realestate/sara-story-gramercy-park-home.html
@@ -173,28 +197,4 @@ https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing
 **NYT Spelling Bee Answers for December 23, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/23/crosswords/spelling-bee-forum.html
-
-**President Trump and Israel’s Prime Minister, Gadi Eisenkot, Meet at Mar-a-Lago**\
-`President Trump and Israel’s new prime minister, Gadi Eisenkot, have held their first face-to-face meeting.`\
-https://www.nytimes.com/video/us/politics/100000011362359/trump-gadi-eisenkot-meet-at-mar-a-lago.html
-
-**South Korea Sends America a Warning About A.I.**\
-`South Korea’s push to make A.I. freely available exposes how America’s approach to the technology risks ceding global influence to China.`\
-https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html
-
-**Clint Eastwood, Titan of Hollywood, Is Dead at 96**\
-`Clint Eastwood, the tough guy titan of Hollywood, died on Tuesday at his home in Carmel, Calif.`\
-https://www.nytimes.com/video/obituaries/100000011362450/clint-eastwood-dead.html
-
-**The Japanese Women on a Patriotic Mission to Have More Babies**\
-`With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”`\
-https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html
-
-**Quote of the Day: Merch in a Kids’ Meal? Wistful Adults Eat It Up.**\
-`Quotation of the Day for Wednesday, December 23, 2026.`\
-https://www.nytimes.com/2026/12/23/pageoneplus/quote-of-the-day-merch-in-a-kids-meal-wistful-adults-eat-it-up.html
-
-**For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.**\
-`For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.`\
-https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html
 
