@@ -1,3 +1,11 @@
+**Clint Eastwood Directed His Final Film in His 90s. Critics Loved It.**\
+`“Juror #2,” the twisty legal drama with a moral dilemma, was released in 2024. Critics, who then speculated it could be Eastwood’s final film, heralded the work.`\
+https://www.nytimes.com/2026/12/23/movies/clint-eastwood-director-juror.html
+
+**U.S. Firms Fear Renewed Restrictions on Rare Earths From China**\
+`Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.`\
+https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html
+
 **Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
 `To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.`\
 https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
