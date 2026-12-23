@@ -1,3 +1,7 @@
+**Firm Backed by Emirati Royal Pulls Investment With Trump Family Crypto Firm**\
+`Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the country braces for heightened scrutiny from Congress next year.`\
+https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
+
 **What to Know About Cyberattacks Fueled by A.I. Tools Like Artex**\
 `A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.`\
 https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html
