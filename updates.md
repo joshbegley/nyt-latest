@@ -1,3 +1,15 @@
+**Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.**\
+`A season of downtime might make you nostalgic for predigital holiday activities.`\
+https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html
+
+**Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve**\
+`Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.`\
+https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html
+
+**Jennifer Lawrence Made a Hair Mask**\
+`Plus the return of frosted lipstick, “gray blending,” and a perfect little product for subtle lashes.`\
+https://www.nytimes.com/2026/12/23/style/jennifer-lawrence-hair-care-mes.html
+
 **How Jensen Huang’s Affair Magnified the Battle for Nvidia’s A.I. Chips**\
 `The Jensen Huang saga has revealed so much more than affairs. Behind China’s A.I. ambitions is a global network of enablers, including in the United States.`\
 https://www.nytimes.com/interactive/2026/12/23/technology/jensen-huang-nvidia-ai-chips-china.html
