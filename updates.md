@@ -1,3 +1,7 @@
+**Clint Eastwood: A Life in Pictures**\
+`As an actor, Eastwood often portrayed a rugged and solitary hero. As a director, he shepherded several Oscar-nominated performances.`\
+https://www.nytimes.com/2026/12/22/movies/clint-eastwood-photos-pictures.html
+
 **Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption**\
 `Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.`\
 https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html
