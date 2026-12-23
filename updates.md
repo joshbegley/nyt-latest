@@ -1,3 +1,19 @@
+**Seven Days to Bake Through Cookie Week? She Needs Only 11 Hours.**\
+`Amy Ho, a food photographer in Vancouver, pulled an all-nighter to make seven New York Times Cooking treats the day the recipes dropped.`\
+https://www.nytimes.com/2026/12/23/insider/cookie-week-all-nighter.html
+
+**How Safe Is the Subway? Here’s What the Data Shows.**\
+`Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018.`\
+https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html
+
+**The Subtle Choreography of the Vigilant Subway Rider**\
+`The killing of Liang Jiecai on a New York subway platform has prompted some commuters to take new precautions in order to feel safe.`\
+https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html
+
+**NYT Spelling Bee Answers for December 23, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/23/crosswords/spelling-bee-forum.html
+
 **President Trump and Israel’s Prime Minister, Gadi Eisenkot, Meet at Mar-a-Lago**\
 `President Trump and Israel’s new prime minister, Gadi Eisenkot, have held their first face-to-face meeting.`\
 https://www.nytimes.com/video/us/politics/100000011362359/trump-gadi-eisenkot-meet-at-mar-a-lago.html

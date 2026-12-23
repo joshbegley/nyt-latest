@@ -1,3 +1,19 @@
+**Seven Days to Bake Through Cookie Week? She Needs Only 11 Hours.**\
+`Amy Ho, a food photographer in Vancouver, pulled an all-nighter to make seven New York Times Cooking treats the day the recipes dropped.`\
+https://www.nytimes.com/2026/12/23/insider/cookie-week-all-nighter.html
+
+**How Safe Is the Subway? Here’s What the Data Shows.**\
+`Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018.`\
+https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html
+
+**The Subtle Choreography of the Vigilant Subway Rider**\
+`The killing of Liang Jiecai on a New York subway platform has prompted some commuters to take new precautions in order to feel safe.`\
+https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html
+
+**NYT Spelling Bee Answers for December 23, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/23/crosswords/spelling-bee-forum.html
+
 **President Trump and Israel’s Prime Minister, Gadi Eisenkot, Meet at Mar-a-Lago**\
 `President Trump and Israel’s new prime minister, Gadi Eisenkot, have held their first face-to-face meeting.`\
 https://www.nytimes.com/video/us/politics/100000011362359/trump-gadi-eisenkot-meet-at-mar-a-lago.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/video/opinion/100000011318915/the-devastating-ripple-eff
 **Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel**\
 `Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html
-
-**SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster**\
-`Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.`\
-https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html
-
-**Grammarly and Authors Settle Lawsuit Over A.I. Tool**\
-`A group of prominent writers had accused the company of appropriating their identities through an artificial intelligence editing service for users.`\
-https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html
-
-**The Musicians We Lost in 2026**\
-`A bittersweet ritual: Our last playlist of the year honors artists who died in the past 12 months.`\
-https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html
-
-**Small Solar Hits a Big Roadblock**\
-`New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.`\
-https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html
 
