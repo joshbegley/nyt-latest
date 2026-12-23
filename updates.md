@@ -1,3 +1,7 @@
+**SpaceX Says It Throttled Starlink in Ukraine Over Drone Use**\
+`Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.`\
+https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html
+
 **Judge Pauses Trump Administration Effort to Deport Somali Refugees**\
 `The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.`\
 https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html

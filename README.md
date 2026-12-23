@@ -30,7 +30,7 @@ https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agen
 `Tree on fire, ‘live the questions’ and ring-ting-ting-a-ling too.`\
 https://www.nytimes.com/2026/12/23/briefing/the-good-list-tree-on-fire.html
 
-**See How Jensen Huang’s Affair Magnified the U.S.-China Battle for Nvidia’s A.I. Chips**\
+**How Jensen Huang’s Affair Magnified the Battle for Nvidia’s A.I. Chips**\
 `The Jensen Huang saga has revealed so much more than affairs. Behind China’s A.I. ambitions is a global network of enablers, including in the United States.`\
 https://www.nytimes.com/interactive/2026/12/23/technology/jensen-huang-nvidia-ai-chips-china.html
 
