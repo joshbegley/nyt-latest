@@ -23,7 +23,7 @@ https://www.nytimes.com/2026/12/23/style/tiny-modern-love-stories-dad-was-furiou
 https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html
 
 **Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes**\
-`Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the country braces for heightened scrutiny from Congress next year.`\
+`Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.`\
 https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
 
 **What to Know About Cyberattacks Fueled by A.I. Tools Like Artex**\
