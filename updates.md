@@ -1,3 +1,7 @@
+**HBO’s ‘Harry Potter’ Series Bets on Millennial Nostalgia. Some Have Franchise Fatigue Instead.**\
+`HBO is betting big on millennial nostalgia with a new “Harry Potter” series. To some, the prospect of another adaptation of the original books sounds mostly exhausting.`\
+https://www.nytimes.com/2026/12/23/arts/television/harry-potter-fan-nostalgia-franchise-exhaustion.html
+
 **Restaurant Review: Oriana in NoLIta**\
 `At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
 https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html

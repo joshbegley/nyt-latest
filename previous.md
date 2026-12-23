@@ -142,7 +142,7 @@ https://www.nytimes.com/video/opinion/100000011340981/why-is-unsubscribing-such-
 `We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.`\
 https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html
 
-**‘Harry Potter’ and the Curse of the Former Fan**\
+**HBO’s ‘Harry Potter’ Series Bets on Millennial Nostalgia. Some Have Franchise Fatigue Instead.**\
 `HBO is betting big on millennial nostalgia with a new “Harry Potter” series. To some, the prospect of another adaptation of the original books sounds mostly exhausting.`\
 https://www.nytimes.com/2026/12/23/arts/television/harry-potter-fan-nostalgia-franchise-exhaustion.html
 
