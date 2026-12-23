@@ -1,3 +1,7 @@
+**Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.**\
+`Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
+https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
+
 **Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff**\
 `The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.`\
 https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/insider/cookie-week-all-nighter.html
 **How Safe Is the Subway? Here’s What the Data Shows.**\
 `Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018.`\
 https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html
-
-**The Subtle Choreography of the Vigilant Subway Rider**\
-`The killing of Liang Jiecai on a New York subway platform has prompted some commuters to take new precautions in order to feel safe.`\
-https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html
 
