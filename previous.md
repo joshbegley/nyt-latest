@@ -1,3 +1,11 @@
+**Trump’s Hunt for Immigrant Voter Fraud Slows After Election**\
+`The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks leading up to the midterm elections.`\
+https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html
+
+**Trump’s Move to Buy Red Cross Headquarters**\
+`Readers react to the Trump library foundation’s bid to acquire the historic property. Also: Why some Democratic governors are embracing the Federal Scholarship Tax Credit program.`\
+https://www.nytimes.com/2026/12/23/opinion/trump-library-red-cross.html
+
 **A Holiday Cocktail with British Roots**\
 `Your guests are sure to delight in this apple-forward variation on a sidecar, the recipe for which comes from Bar Shrimp in Manchester.`\
 https://www.nytimes.com/2026/12/23/t-magazine/winter-cocktail-apple-cart.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html
 **What Was the Most Popular Book at New York’s Libraries This Year?**\
 `Hint: It’s about hockey, mostly. Also, the governor grants clemency to two rap stars from the 1990s.`\
 https://www.nytimes.com/2026/12/23/nyregion/newyorktoday/what-was-the-most-popular-book-at-new-yorks-libraries-this-year.html
-
-**How a Designer Adds Levity to Her Gramercy Park Living Room**\
-`Sara Story’s Gramercy Park townhouse pairs old New York glamour with whimsical elements.`\
-https://www.nytimes.com/2026/12/23/realestate/sara-story-gramercy-park-home.html
-
-**Which $975,000 Home Would You Choose?**\
-`This week’s properties are a Spanish Colonial in Tucson, Ariz., an Italianate home in Newport, Ky., and a Spanish Revival house in Long Beach, Calif.`\
-https://www.nytimes.com/2026/12/23/realestate/homes-for-sale-in-tucson-newport-ky-long-beach-ca.html
 

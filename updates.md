@@ -1,3 +1,11 @@
+**Trump’s Hunt for Immigrant Voter Fraud Slows After Election**\
+`The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks leading up to the midterm elections.`\
+https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html
+
+**Trump’s Move to Buy Red Cross Headquarters**\
+`Readers react to the Trump library foundation’s bid to acquire the historic property. Also: Why some Democratic governors are embracing the Federal Scholarship Tax Credit program.`\
+https://www.nytimes.com/2026/12/23/opinion/trump-library-red-cross.html
+
 **A Holiday Cocktail with British Roots**\
 `Your guests are sure to delight in this apple-forward variation on a sidecar, the recipe for which comes from Bar Shrimp in Manchester.`\
 https://www.nytimes.com/2026/12/23/t-magazine/winter-cocktail-apple-cart.html
