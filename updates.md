@@ -1,3 +1,7 @@
+**Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.**\
+`Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
+https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
+
 **A Guide to the Tarantino-verse**\
 `With the release of “The Further Mis-Adventures of Cliff Booth,” a look at the people, places and products that reappear in Quentin Tarantino’s writing.`\
 https://www.nytimes.com/2026/12/23/movies/tarantino-movie-guide.html

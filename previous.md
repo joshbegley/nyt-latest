@@ -103,7 +103,7 @@ https://www.nytimes.com/2026/12/23/crosswords/wordle-review-2014.html
 https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html
 
 **Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.**\
-`Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
+`Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
 
 **Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff**\
