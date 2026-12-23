@@ -1,3 +1,7 @@
+**Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption**\
+`Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.`\
+https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html
+
 **Clint Eastwood Challenged American Myths and Reality Throughout His Career**\
 `In movies like “High Plains Drifter,” “Flags of Our Fathers” and “Letters From Iwo Jima,” he challenged a Hollywood history filled with mischaracterizations.`\
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html
