@@ -164,7 +164,7 @@ https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html
 
 **Syria’s Rich Diversity: A Source of Strength or Strife?**\
 `The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.`\
-https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html
+https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html
 
 **Don’t Use Your Phone Speakers in Public**\
 `Americans once banded together to attack secondhand smoke. Now, we must do the same to those who blast noise from their phones without headphones.`\

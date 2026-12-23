@@ -1,3 +1,7 @@
+**Syria’s Rich Diversity: A Source of Strength or Strife?**\
+`The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.`\
+https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html
+
 **Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff**\
 `The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.`\
 https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html
