@@ -1,3 +1,11 @@
+**A Fashion Designer’s Favorite Travel Jeans and Tuna Sandwich**\
+`Cynthia Merhej, the Palestinian-Lebanese creative director of the clothing label Renaissance Renaissance, recounts trips to New York; Tangier, Morocco; and Tokyo.`\
+https://www.nytimes.com/2026/12/23/t-magazine/cynthia-merhej-renaissance-renaissance-travel.html
+
+**Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles**\
+`Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco Rubio anew to run for president.`\
+https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html
+
 **Google’s A.I. Agent Has Arrived. Try These 5 Tasks.**\
 `Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.`\
 https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html
@@ -58,8 +66,8 @@ https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.h
 `State regulators this year have twice cited St. John’s Episcopal for potentially endangering patients.`\
 https://www.nytimes.com/2026/12/23/nyregion/hospital-queens-st-johns-finances.html
 
-**Body Found in Brooklyn Creek Was of Clubgoer**\
-`The man was identified as Keith Nakanishi, who had gone missing over the weekend after going to the club Pacha with friends.`\
+**4th Body Found in Brooklyn Creek Was a Clubgoer**\
+`The man, Keith Nakanishi, is the fourth patron of North Brooklyn dance clubs to turn up dead in Newtown Creek since 2023. He disappeared after leaving Pacha New York on Saturday.`\
 https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
 
 **Coconut-Chile Salmon and Greens**\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/crosswords/strands-sidekick-1026.html
 **Today’s Wordle Hints for December 24, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 24, 2026.`\
 https://www.nytimes.com/2026/12/23/crosswords/wordle-review-2014.html
-
-**Russia Attacks Ukraine Ahead of Christmas Truce**\
-`The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.`\
-https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html
-
-**Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.**\
-`Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
-https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
 

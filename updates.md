@@ -1,3 +1,15 @@
+**A Fashion Designer’s Favorite Travel Jeans and Tuna Sandwich**\
+`Cynthia Merhej, the Palestinian-Lebanese creative director of the clothing label Renaissance Renaissance, recounts trips to New York; Tangier, Morocco; and Tokyo.`\
+https://www.nytimes.com/2026/12/23/t-magazine/cynthia-merhej-renaissance-renaissance-travel.html
+
+**Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles**\
+`Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco Rubio anew to run for president.`\
+https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html
+
+**4th Body Found in Brooklyn Creek Was a Clubgoer**\
+`The man, Keith Nakanishi, is the fourth patron of North Brooklyn dance clubs to turn up dead in Newtown Creek since 2023. He disappeared after leaving Pacha New York on Saturday.`\
+https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
+
 **Google’s A.I. Agent Has Arrived. Try These 5 Tasks.**\
 `Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.`\
 https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html
