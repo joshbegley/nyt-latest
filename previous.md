@@ -1,3 +1,7 @@
+**Clint Eastwood Movies to Stream: ‘Dirty Harry,’ ‘Unforgiven’ and Much More**\
+`Tough guy or tender, killer or cop, Eastwood left us with so many starring roles and evolving directorial approaches as he grew up along with Hollywood.`\
+https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html
+
 **Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96**\
 `The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.`\
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html
 **Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation**\
 `Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.`\
 https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html
-
-**Chocolate Mint Tart**\
-`This chocolate mint tart is wonderfully reminiscent of a giant, elegant peppermint patty, tucked into a chocolate pastry shell.`\
-https://www.nytimes.com/video/dining/100000011359505/chocolate-mint-tart.html
 
