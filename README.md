@@ -94,8 +94,8 @@ https://www.nytimes.com/2026/12/23/podcasts/popcasts-top-music-moments-2026.html
 `Corrections that appeared in print on Wednesday, Dec. 23, 2023.`\
 https://www.nytimes.com/2026/12/23/pageoneplus/corrections-dec-23-2026.html
 
-**Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights**\
-`The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.`\
+**Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights**\
+`The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.`\
 https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html
 
 **What Was the Most Popular Book at New York’s Libraries This Year?**\
