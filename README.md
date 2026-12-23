@@ -1,5 +1,9 @@
+**Clint Eastwood Directed His Final Film in His 90s. Critics Loved It.**\
+`“Juror #2,” the twisty legal drama with a moral dilemma, was released in 2024. Critics, who then speculated it could be Eastwood’s final film, heralded the work.`\
+https://www.nytimes.com/2026/12/23/movies/clint-eastwood-director-juror.html
+
 **U.S. Firms Fear Renewed Restrictions on Rare Earths From China**\
-`Manufacturers are bracing for potentially stricter curbs from China on critical minerals, in retaliation for legislation passed by Congress to restrict exports of advanced chips to China.`\
+`Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.`\
 https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html
 
 **Hochul Calls for Criminal Investigation Into Troubled Queens Hospital**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is
 **These Two Haunted Republicans Are a Warning to Their Colleagues**\
 `For their fealty to Mr. Trump, they gained nothing.`\
 https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html
-
-**After Gazillions of Bubbles, a Long-Running Show Bids Farewell**\
-`Over 20 years and 50,000 gallons of bubble solution, this show has made young audiences ooh and aah. Now it is ending its run in New York.`\
-https://www.nytimes.com/2026/12/23/theater/gazillion-bubble-show-new-york-fan-yang.html
 
