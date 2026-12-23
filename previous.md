@@ -1,8 +1,16 @@
+**Trump Will Sign Farm Bill Into Law After SNAP Cuts Delayed Its Passage**\
+`To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.`\
+https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
+
+**Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder**\
+`After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.`\
+https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html
+
 **My Husband Has Cancer. Would It Be Wrong for Us to Have Another Child?**\
 `His prognosis is not rosy. He may have as little as a year or two to live.`\
 https://www.nytimes.com/2026/12/23/magazine/husband-cancer-adoption-ethics.html
 
-**Eastwood’s Death Saddens Spanish Village Where He Filmed Iconic Scene**\
+**How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map**\
 `Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.`\
 https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/movies/the-angry-birds-movie-3-review.html
 **Inside Elon Musk’s Relationship With Jensen Huang**\
 `The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.`\
 https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html
-
-**At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future**\
-`Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.`\
-https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html
-
-**Without SNAP, a Family Skips Meals This Holiday Season**\
-`As families face a lengthy holiday break, one mom in Arizona is figuring out how to make daily meals stretch for her three children after losing SNAP benefits earlier this year.`\
-https://www.nytimes.com/video/us/100000011343792/snap-benefits-loss-families-holidays.html
 

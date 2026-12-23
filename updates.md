@@ -1,3 +1,15 @@
+**Trump Will Sign Farm Bill Into Law After SNAP Cuts Delayed Its Passage**\
+`To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.`\
+https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
+
+**Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder**\
+`After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.`\
+https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html
+
+**How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map**\
+`Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.`\
+https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
+
 **Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes**\
 `Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.`\
 https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
