@@ -122,7 +122,7 @@ https://www.nytimes.com/2026/12/23/opinion/shaming-celebrities-kaling-glp1-ro.ht
 `Yandex, Russia’s equivalent of Google Maps, is superimposing forests and fields over missile silos, air defense installations and fuel stockpiles across the country, according to a Times analysis of satellite imagery.`\
 https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is-hiding-military-locations-online.html
 
-**Regrets, Republicans Have a Few**\
+**These Two Haunted Republicans Are a Warning to Their Colleagues**\
 `For their fealty to Mr. Trump, they gained nothing.`\
 https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html
 
