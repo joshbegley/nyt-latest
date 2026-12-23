@@ -1,3 +1,11 @@
+**Another Prosecution of ICE Protesters Collapses, This Time in Spokane**\
+`A federal judge tossed out the convictions of two demonstrators in Washington and ordered a new trial for a third, agreeing the prosecutions had violated the First Amendment.`\
+https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html
+
+**Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
+`To pass the spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.`\
+https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
+
 **Fourth Clubgoer Is Found Dead in Brooklyn Creek**\
 `The man, Keith Nakanishi, disappeared after leaving Pacha New York on Saturday. He is the fourth patron of a nightclub near Newtown Creek to turn up dead since 2023.`\
 https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
