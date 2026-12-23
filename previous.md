@@ -1,3 +1,7 @@
+**One Killed, Several Injured as Tornado Rips Through East Texas**\
+`The tornado damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.`\
+https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html
+
 **Seven Days to Bake Through Cookie Week? She Needs Only 11 Hours.**\
 `Amy Ho, a food photographer in Vancouver, pulled an all-nighter to make seven New York Times Cooking treats the day the recipes dropped.`\
 https://www.nytimes.com/2026/12/23/insider/cookie-week-all-nighter.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/learning/lesson-plans/ask-a-question-intervie
 **The Video I Want Elon Musk to See**\
 `The cost of U.S.A.I.D. was minimal to Americans. And yet, Elon Musk threw it ”into the wood chipper,” sending places like South Sudan into a full-blown humanitarian crisis. The Opinion columnist Nicholas Kristof reports from the villages and health clinics that have been torn to shreds by the cuts and calls for Musk to “show some regret,” and to “fix the mess“ he has caused.`\
 https://www.nytimes.com/video/opinion/100000011318915/the-devastating-ripple-effects-of-the-usaid-cuts.html
-
-**Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel**\
-`Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu.`\
-https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html
 

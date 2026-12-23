@@ -1,3 +1,7 @@
+**One Killed, Several Injured as Tornado Rips Through East Texas**\
+`The tornado damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.`\
+https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html
+
 **Seven Days to Bake Through Cookie Week? She Needs Only 11 Hours.**\
 `Amy Ho, a food photographer in Vancouver, pulled an all-nighter to make seven New York Times Cooking treats the day the recipes dropped.`\
 https://www.nytimes.com/2026/12/23/insider/cookie-week-all-nighter.html
