@@ -1,3 +1,7 @@
+**What to Know About Cyberattacks Fueled by A.I. Tools Like Artex**\
+`A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.`\
+https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html
+
 **Why Martha Graham Is Still Radical**\
 `One hundred years ago, the great choreographer created a new American art form that prized female empowerment. Her work still burns brightly.`\
 https://www.nytimes.com/interactive/2026/12/23/arts/martha-graham-modern-dance-centennial.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chai
 **America Needs More Missiles. The City Making Them Isn’t Booming.**\
 `Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.`\
 https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html
-
-**Word of the Day: sojourn**\
-`This word has appeared in 46 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
-https://www.nytimes.com/2026/12/23/learning/word-of-the-day-sojourn.html
 

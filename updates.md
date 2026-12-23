@@ -1,3 +1,11 @@
+**Why Martha Graham Is Still Radical**\
+`One hundred years ago, the great choreographer created a new American art form that prized female empowerment. Her work still burns brightly.`\
+https://www.nytimes.com/interactive/2026/12/23/arts/martha-graham-modern-dance-centennial.html
+
+**Price Increases Kept Pressure on U.S. Consumers in November**\
+`The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.`\
+https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html
+
 **The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.**\
 `With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.`\
 https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html
