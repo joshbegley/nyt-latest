@@ -1,3 +1,7 @@
+**Restaurant Review: Oriana in**\
+`At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
+https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
+
 **Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood**\
 `Some of Hollywood’s biggest stars praised the actor, who died on Tuesday at 96, for his long and varied career as well as for his friendship.`\
 https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/well/eat/health-benefits-allulose.html
 **He Does 200 Voices To Make “Dungeon Crawler Carl” Come Alive on Audiobook**\
 `Jeff Hays, a former musician, has helped make the wacky book series into an audiobook phenomenon, too. Fans can’t believe he does it alone.`\
 https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html
-
-**The Losses Keep Coming. Here’s How I Cope With Holiday Grief.**\
-`The season can be hard for those who have lost loved ones. But one writer found comfort in tradition.`\
-https://www.nytimes.com/2026/12/23/well/mind/holiday-grief-family.html
 
