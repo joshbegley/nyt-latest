@@ -1,3 +1,7 @@
+**Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes**\
+`Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the country braces for heightened scrutiny from Congress next year.`\
+https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
+
 **Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.**\
 `Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
