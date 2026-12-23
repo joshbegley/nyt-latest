@@ -1,3 +1,7 @@
+**Sales Report**\
+`We look at how much Americans are spending this holiday season.`\
+https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html
+
 **Restaurant Review: Oriana**\
 `At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
 https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/travel/mount-kilamanjaro-climb-father-son-fam
 **What are the Health Benefits of Allulose?**\
 `The low-calorie sweetener is at the center of many recent lawsuits. We looked into a few of its health claims.`\
 https://www.nytimes.com/2026/12/23/well/eat/health-benefits-allulose.html
-
-**He Does 200 Voices To Make “Dungeon Crawler Carl” Come Alive on Audiobook**\
-`Jeff Hays, a former musician, has helped make the wacky book series into an audiobook phenomenon, too. Fans can’t believe he does it alone.`\
-https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html
 

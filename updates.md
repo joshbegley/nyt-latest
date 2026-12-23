@@ -1,3 +1,7 @@
+**Restaurant Review: Oriana**\
+`At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
+https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
+
 **Restaurant Review: Oriana in**\
 `At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
 https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
