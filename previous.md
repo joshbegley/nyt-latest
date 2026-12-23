@@ -1,5 +1,5 @@
-**Ten Historic Days**\
-`Historians debated which days of the past 175 years changed the world. These made the cut.`\
+**10 Historic Days**\
+`Historians and scholars debated which days of the past 175 years changed the world. These made the cut.`\
 https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html
 
 **A Fashion Designer’s Favorite Travel Jeans and Tuna Sandwich**\
@@ -71,7 +71,7 @@ https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.h
 https://www.nytimes.com/2026/12/23/nyregion/hospital-queens-st-johns-finances.html
 
 **4th Body Found in Brooklyn Creek Was a Clubgoer**\
-`The man, Keith Nakanishi, is the fourth patron of North Brooklyn dance clubs to turn up dead in Newtown Creek since 2023. He disappeared after leaving Pacha New York on Saturday.`\
+`The man, Keith Nakanishi, is the fourth patron of area dance clubs to turn up dead in Newtown Creek since 2023. He disappeared after leaving Pacha New York on Saturday.`\
 https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
 
 **Coconut-Chile Salmon and Greens**\
