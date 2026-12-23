@@ -1,3 +1,7 @@
+**Eastwood’s Death Saddens Spanish Village Where He Filmed Iconic Scene**\
+`Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.`\
+https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
+
 **Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99**\
 `As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”`\
 https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html
