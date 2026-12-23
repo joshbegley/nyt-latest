@@ -1,3 +1,7 @@
+**My Adult Son Eats Like an Animal, Even at Holiday Dinners. Help!**\
+`A reader wonders how to broach her nearly 30-year-old son’s unbecoming zeal at the dining table, the source of many rushed and unsociable holiday meals.`\
+https://www.nytimes.com/2026/12/23/style/table-manners-adult-children.html
+
 **Robert Eisenman, Who Helped Unlock the Dead Sea Scrolls, Dies at 89**\
 `He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”`\
 https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.htm
 **Best Animated Shows and Movies of 2026**\
 `Sometimes dark, sometimes tender and always eye-catching, these were the animated highlights of the year.`\
 https://www.nytimes.com/2026/12/23/arts/best-animated-shows-and-movies-of-2026.html
-
-**How Garry Fabian Miller Captures Nature Without a Camera**\
-`Garry Fabian Miller uses darkroom practices dating back to the 19th century to produce wondrous images of the ever-changing flora and light around him.`\
-https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html
 
