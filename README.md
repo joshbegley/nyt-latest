@@ -1,3 +1,7 @@
+**U.S. Firms Fear Renewed Restrictions on Rare Earths From China**\
+`Manufacturers are bracing for potentially stricter curbs from China on critical minerals, in retaliation for legislation passed by Congress to restrict exports of advanced chips to China.`\
+https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html
+
 **Hochul Calls for Criminal Investigation Into Troubled Queens Hospital**\
 `State regulators this year have twice cited St. John’s Episcopal for potentially endangering patients.`\
 https://www.nytimes.com/2026/12/23/nyregion/hospital-queens-st-johns-finances.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html
 **After Gazillions of Bubbles, a Long-Running Show Bids Farewell**\
 `Over 20 years and 50,000 gallons of bubble solution, this show has made young audiences ooh and aah. Now it is ending its run in New York.`\
 https://www.nytimes.com/2026/12/23/theater/gazillion-bubble-show-new-york-fan-yang.html
-
-**5 Warm Weather Hotels Where You Can Escape the Cold**\
-`From Florida to Bali, these new or newly expanded retreats offer beaches, adventure and much more.`\
-https://www.nytimes.com/2026/12/23/travel/hotels-winter-escape-warm-climate.html
 
