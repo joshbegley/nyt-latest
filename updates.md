@@ -1,3 +1,11 @@
+**An ‘Old-School’ Hollywood Craftsman: Clint Eastwood’s Legacy**\
+`A.O. Scott, critic at large at The New York Times Book Review, discussed Clint Eastwood’s body of work. Reigning for over a half-century as a signature figure in Hollywood, he worked on blockbusters like “The Good, the Bad and the Ugly” and “Million Dollar Baby.”`\
+https://www.nytimes.com/video/obituaries/100000011364049/clint-eastwood-movies-career.html
+
+**Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
+`To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.`\
+https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
+
 **Trump Signs a $1.4 Trillion Farm Bill**\
 `Plus, your Christmas weather. Here’s the latest at the end of Wednesday.`\
 https://www.nytimes.com/2026/12/23/briefing/farm-iran-emirati-venezuela.html
