@@ -1,3 +1,7 @@
+**Trump Will Sign Farm Bill Into Law After SNAP Cuts Delayed Its Passage**\
+`To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.`\
+https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
+
 **Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder**\
 `After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.`\
 https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/movies/the-angry-birds-movie-3-review.html
 **Inside Elon Musk’s Relationship With Jensen Huang**\
 `The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.`\
 https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html
-
-**At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future**\
-`Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.`\
-https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html
 
