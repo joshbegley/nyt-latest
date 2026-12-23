@@ -1,3 +1,7 @@
+**How Jensen Huang’s Affair Magnified the Battle for Nvidia’s A.I. Chips**\
+`The Jensen Huang saga has revealed so much more than affairs. Behind China’s A.I. ambitions is a global network of enablers, including in the United States.`\
+https://www.nytimes.com/interactive/2026/12/23/technology/jensen-huang-nvidia-ai-chips-china.html
+
 **SpaceX Says It Throttled Starlink in Ukraine Over Drone Use**\
 `Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.`\
 https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html
