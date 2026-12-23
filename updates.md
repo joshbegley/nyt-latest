@@ -1,3 +1,7 @@
+**My Adult Son Eats Like an Animal, Even at Holiday Dinners. Help!**\
+`A reader wonders how to broach her nearly 30-year-old son’s unbecoming zeal at the dining table, the source of many rushed and unsociable holiday meals.`\
+https://www.nytimes.com/2026/12/23/style/table-manners-adult-children.html
+
 **Robert Eisenman, Who Helped Unlock the Dead Sea Scrolls, Dies at 89**\
 `He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”`\
 https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html
