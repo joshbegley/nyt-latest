@@ -1,3 +1,11 @@
+**Clint Eastwood Challenged American Myths and Reality Throughout His Career**\
+`In movies like “High Plains Drifter,” “Flags of Our Fathers” and “Letters From Iwo Jima,” he challenged a Hollywood history filled with mischaracterizations.`\
+https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html
+
+**Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again**\
+`Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.`\
+https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html
+
 **Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption**\
 `Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022.`\
 https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html

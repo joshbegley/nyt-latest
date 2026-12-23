@@ -1,3 +1,7 @@
+**Clint Eastwood Challenged American Myths and Reality Throughout His Career**\
+`In movies like “High Plains Drifter,” “Flags of Our Fathers” and “Letters From Iwo Jima,” he challenged a Hollywood history filled with mischaracterizations.`\
+https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html
+
 **Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption**\
 `Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022.`\
 https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html
 `Trevor Rechnitz and Jeff Chen make their New York Times collaboration debut.`\
 https://www.nytimes.com/2026/12/22/crosswords/daily-puzzle-2026-12-23.html
 
-**Mayor Eastwood? He Ran for Office to Make Ice Cream Great Again.**\
+**Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again**\
 `Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.`\
 https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html
 **Britney Spears Defends Justin Timberlake After Docuseries Backlash**\
 `Spear’s 2023 memoir spurred criticism of Timberlake after the book aired grievances from their high-profile relationship more than 20 years ago.`\
 https://www.nytimes.com/2026/12/22/arts/music/britney-spears-memoir-justin-timberlake.html
-
-**Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.**\
-`The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.`\
-https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html
 
