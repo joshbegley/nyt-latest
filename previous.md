@@ -1,3 +1,7 @@
+**Santa Swaps Sleigh for Tram in Warsaw**\
+`Passengers rode with Santa through the Polish capital in a tram packed with Christmas decorations. Free seats for the festive public transport experience were snapped up in under an hour, its operator said.`\
+https://www.nytimes.com/video/world/europe/100000011362801/warsaw-poland-christmas-tram.html
+
 **We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.**\
 `From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.`\
 https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.
 **The Russo Brothers on ‘Avengers: Doomsday’**\
 `In a spoiler-filled discussion, they explain the reasoning behind key character deaths and what we can expect in the follow-up next year.`\
 https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html
-
-**A Father and Son Summit Mount Kilimanjaro**\
-`Climbing Africa’s highest peak has become a popular intergenerational challenge, pushing participants to their physical limits even as it strengthens familial bonds.`\
-https://www.nytimes.com/2026/12/23/travel/mount-kilamanjaro-climb-father-son-family.html
 

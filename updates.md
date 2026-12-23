@@ -1,3 +1,7 @@
+**Santa Swaps Sleigh for Tram in Warsaw**\
+`Passengers rode with Santa through the Polish capital in a tram packed with Christmas decorations. Free seats for the festive public transport experience were snapped up in under an hour, its operator said.`\
+https://www.nytimes.com/video/world/europe/100000011362801/warsaw-poland-christmas-tram.html
+
 **We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.**\
 `From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.`\
 https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html
