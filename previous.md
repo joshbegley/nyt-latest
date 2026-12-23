@@ -136,7 +136,7 @@ https://www.nytimes.com/2026/12/23/arts/television/harry-potter-fan-nostalgia-fr
 
 **That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold**\
 `An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.`\
-https://www.nytimes.com/2026/12/23/world/europe/that-name-brand-jewelry-under-the-christmas-tree-might-be-pawnshop-gold.html
+https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html
 
 **America Needs More Missiles. The City Making Them Isn’t Booming.**\
 `Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.`\

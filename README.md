@@ -1,3 +1,7 @@
+**Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood**\
+`Some of Hollywood’s biggest stars praised the actor, who died on Tuesday at 96, for his long and varied career as well as for his friendship.`\
+https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html
+
 **Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan**\
 `Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.`\
 https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-j
 **The Losses Keep Coming. Here’s How I Cope With Holiday Grief.**\
 `The season can be hard for those who have lost loved ones. But one writer found comfort in tradition.`\
 https://www.nytimes.com/2026/12/23/well/mind/holiday-grief-family.html
-
-**AI Is Coming for the Corporate Org Chart, and Middle Managers**\
-`Chief executives are looking anew at the structure of their corporations. Middle managers, beware.`\
-https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html
 

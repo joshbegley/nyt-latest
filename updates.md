@@ -1,3 +1,7 @@
+**That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold**\
+`An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.`\
+https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html
+
 **Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan**\
 `Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.`\
 https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html
