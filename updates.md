@@ -1,3 +1,19 @@
+**Hochul Calls for Criminal Investigation Into Troubled Queens Hospital**\
+`State regulators this year have twice cited St. John’s Episcopal for potentially endangering patients.`\
+https://www.nytimes.com/2026/12/23/nyregion/hospital-queens-st-johns-finances.html
+
+**Body Found in Brooklyn Creek Was of Clubgoer**\
+`The man was identified as Keith Nakanishi, who had gone missing over the weekend after going to the club Pacha with friends.`\
+https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
+
+**Coconut-Chile Salmon and Greens**\
+`In this one-skillet meal, silky salmon and greens grow rich, sweet and spicy as they roast with a mixture of dried coconut, garlic and crushed red pepper.`\
+https://www.nytimes.com/video/dining/100000011363145/coconut-chile-salmon-and-greens.html
+
+**Taho (Sweet Silken Tofu and Tapioca Pearls)**\
+`Made with layers of silken tofu and tapioca pearls covered in arnibal, a brown-sugar syrup, taho is a classic Filipino snack that’s served as a mildly sweet dessert at Lasang Pinoy, a welcoming Filipino restaurant in Rogers, Ark.`\
+https://www.nytimes.com/video/dining/100000011363113/taho-sweet-silken-tofu-and-tapioca-pearls.html
+
 **Trump Will Sign Farm Bill Into Law After SNAP Cuts Delayed Its Passage**\
 `To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.`\
 https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
