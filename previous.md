@@ -1,3 +1,7 @@
+**Google’s A.I. Agent Has Arrived. Try These 5 Tasks.**\
+`Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.`\
+https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html
+
 **The Good List: 6 Things to Add Delight to Your Day**\
 `Tree on fire, ‘live the questions’ and ring-ting-ting-a-ling too.`\
 https://www.nytimes.com/2026/12/23/briefing/the-good-list-tree-on-fire.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia
 **Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.**\
 `Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
-
-**Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff**\
-`The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.`\
-https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html
 
