@@ -1,3 +1,7 @@
+**We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.**\
+`From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.`\
+https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html
+
 **Sales Report**\
 `We look at how much Americans are spending this holiday season.`\
 https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-rober
 **A Father and Son Summit Mount Kilimanjaro**\
 `Climbing Africa’s highest peak has become a popular intergenerational challenge, pushing participants to their physical limits even as it strengthens familial bonds.`\
 https://www.nytimes.com/2026/12/23/travel/mount-kilamanjaro-climb-father-son-family.html
-
-**What are the Health Benefits of Allulose?**\
-`The low-calorie sweetener is at the center of many recent lawsuits. We looked into a few of its health claims.`\
-https://www.nytimes.com/2026/12/23/well/eat/health-benefits-allulose.html
 
