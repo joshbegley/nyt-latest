@@ -1,3 +1,7 @@
+**Firm Backed by Emirati Royal Pulls Investment With Trump Family Crypto Firm**\
+`Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the country braces for heightened scrutiny from Congress next year.`\
+https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
+
 **What to Know About Cyberattacks Fueled by A.I. Tools Like Artex**\
 `A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.`\
 https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/arts/television/harry-potter-fan-nostalgia-fr
 **That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold**\
 `An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.`\
 https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html
-
-**America Needs More Missiles. The City Making Them Isn’t Booming.**\
-`Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.`\
-https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html
 

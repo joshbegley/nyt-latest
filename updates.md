@@ -1,3 +1,7 @@
+**What to Know About Cyberattacks Fueled by A.I. Tools Like Artex**\
+`A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.`\
+https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html
+
 **Why Martha Graham Is Still Radical**\
 `One hundred years ago, the great choreographer created a new American art form that prized female empowerment. Her work still burns brightly.`\
 https://www.nytimes.com/interactive/2026/12/23/arts/martha-graham-modern-dance-centennial.html
