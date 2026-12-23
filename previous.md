@@ -1,3 +1,7 @@
+**As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward**\
+`With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.`\
+https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html
+
 **Clint Eastwood Directed His Final Film in His 90s. Critics Loved It.**\
 `“Juror #2,” the twisty legal drama with a moral dilemma, was released in 2024. Critics, who then speculated it could be Eastwood’s final film, heralded the work.`\
 https://www.nytimes.com/2026/12/23/movies/clint-eastwood-director-juror.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/opinion/shaming-celebrities-kaling-glp1-ro.ht
 **Russian Map Platform Is Hiding Military Locations Online**\
 `Yandex, Russia’s equivalent of Google Maps, is superimposing forests and fields over missile silos, air defense installations and fuel stockpiles across the country, according to a Times analysis of satellite imagery.`\
 https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is-hiding-military-locations-online.html
-
-**These Two Haunted Republicans Are a Warning to Their Colleagues**\
-`For their fealty to Mr. Trump, they gained nothing.`\
-https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html
 

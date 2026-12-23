@@ -1,3 +1,7 @@
+**Judge Pauses Effort to Deport Thousands of Somali Refugees Until Jan. 8**\
+`The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.`\
+https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html
+
 **As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward**\
 `With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.`\
 https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/realestate/homes-for-sale-in-tucson-newport-k
 **We’re Shaming Celebrities for the Wrong Things**\
 `Look at the companies and executives behind the curtain.`\
 https://www.nytimes.com/2026/12/23/opinion/shaming-celebrities-kaling-glp1-ro.html
-
-**Russian Map Platform Is Hiding Military Locations Online**\
-`Yandex, Russia’s equivalent of Google Maps, is superimposing forests and fields over missile silos, air defense installations and fuel stockpiles across the country, according to a Times analysis of satellite imagery.`\
-https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is-hiding-military-locations-online.html
 

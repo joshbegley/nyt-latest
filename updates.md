@@ -1,3 +1,7 @@
+**As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward**\
+`With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.`\
+https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html
+
 **Clint Eastwood Directed His Final Film in His 90s. Critics Loved It.**\
 `“Juror #2,” the twisty legal drama with a moral dilemma, was released in 2024. Critics, who then speculated it could be Eastwood’s final film, heralded the work.`\
 https://www.nytimes.com/2026/12/23/movies/clint-eastwood-director-juror.html
