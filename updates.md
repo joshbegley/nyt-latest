@@ -1,3 +1,11 @@
+**Restaurant Review: Oriana in**\
+`At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
+https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
+
+**Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood**\
+`Some of Hollywood’s biggest stars praised the actor, who died on Tuesday at 96, for his long and varied career as well as for his friendship.`\
+https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html
+
 **That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold**\
 `An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.`\
 https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html
