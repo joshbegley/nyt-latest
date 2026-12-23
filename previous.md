@@ -1,3 +1,7 @@
+**My Husband Has Cancer. Would It Be Wrong for Us to Have Another Child?**\
+`His prognosis is not rosy. He may have as little as a year or two to live.`\
+https://www.nytimes.com/2026/12/23/magazine/husband-cancer-adoption-ethics.html
+
 **Eastwood’s Death Saddens Spanish Village Where He Filmed Iconic Scene**\
 `Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.`\
 https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino
 **Without SNAP, a Family Skips Meals This Holiday Season**\
 `As families face a lengthy holiday break, one mom in Arizona is figuring out how to make daily meals stretch for her three children after losing SNAP benefits earlier this year.`\
 https://www.nytimes.com/video/us/100000011343792/snap-benefits-loss-families-holidays.html
-
-**Police Use of Force on Students Surges in Houston School District**\
-`The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.`\
-https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html
 

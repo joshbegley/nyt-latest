@@ -1,3 +1,7 @@
+**My Husband Has Cancer. Would It Be Wrong for Us to Have Another Child?**\
+`His prognosis is not rosy. He may have as little as a year or two to live.`\
+https://www.nytimes.com/2026/12/23/magazine/husband-cancer-adoption-ethics.html
+
 **Eastwood’s Death Saddens Spanish Village Where He Filmed Iconic Scene**\
 `Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.`\
 https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
