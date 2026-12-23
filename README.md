@@ -1,3 +1,7 @@
+**The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.**\
+`With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.`\
+https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html
+
 **Hezbollah Supporters Shut Main Route to Beirut Airport**\
 `Three weeks into a standoff with the Lebanese government over the disarmament of the militant group Hezbollah, its supporters sealed off roads across Beirut on Wednesday, blocking traffic and shutting down the main route to the airport.`\
 https://www.nytimes.com/video/world/middleeast/100000011362820/hezbollah-protests-roads-airport-beirut-lebanon.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/learning/word-of-the-day-sojourn.html
 **Season’s Greetings! With an Assist From A.I.**\
 `This year, many people turned to chatbots for help with an annual holiday ritual.`\
 https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html
-
-**Have We Reached the End of Normal?**\
-`It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.`\
-https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html
 
