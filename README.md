@@ -95,7 +95,7 @@ https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.h
 https://www.nytimes.com/2026/12/23/nyregion/hospital-queens-st-johns-finances.html
 
 **Fourth Clubgoer Is Found Dead in Brooklyn Creek**\
-`The man, Keith Nakanishi, disappeared after leaving Pacha New York on Saturday. He is the fourth patron of a nightclub near Newton Creek to turn up dead since 2023.`\
+`The man, Keith Nakanishi, disappeared after leaving Pacha New York on Saturday. He is the fourth patron of a nightclub near Newtown Creek to turn up dead since 2023.`\
 https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
 
 **Coconut-Chile Salmon and Greens**\

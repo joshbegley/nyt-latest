@@ -1,3 +1,7 @@
+**‘Education Is Better Than Eating’**\
+`American kids may complain about school, but the value of learning is appreciated by children who have no chance to go.`\
+https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html
+
 **Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.**\
 `A season of downtime might make you nostalgic for predigital holiday activities.`\
 https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
 **Clint Eastwood Tributes: Steven Spielberg, Morgan Freeman and Others Remember Late Actor**\
 `Some of Hollywood’s biggest stars praised the actor, who died on Tuesday at 96, for his long and varied career as well as for his friendship.`\
 https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html
-
-**Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan**\
-`Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.`\
-https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html
 

@@ -1,3 +1,7 @@
+**‘Education Is Better Than Eating’**\
+`American kids may complain about school, but the value of learning is appreciated by children who have no chance to go.`\
+https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html
+
 **Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.**\
 `A season of downtime might make you nostalgic for predigital holiday activities.`\
 https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html
