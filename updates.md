@@ -1,3 +1,7 @@
+**A Poncho Helped Make Clint Eastwood a Star**\
+`He was just another blandly handsome TV actor before he roughed up his look to play a solitary gunslinger in a low-budget Western.`\
+https://www.nytimes.com/2026/12/23/style/clint-eastwood-style-poncho.html
+
 **Trump’s Hunt for Immigrant Voter Fraud Slows After Election**\
 `The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks leading up to the midterm elections.`\
 https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html
