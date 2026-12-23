@@ -1,3 +1,7 @@
+**How the U.S. Blockade Has Crushed Iran’s Oil Exports**\
+`U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.`\
+https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html
+
 **Firm Backed by Emirati Royal Pulls Investment With Trump Family Crypto Firm**\
 `Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the country braces for heightened scrutiny from Congress next year.`\
 https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
