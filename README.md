@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/23/style/table-manners-adult-children.html
 https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html
 
 **UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon**\
-`News media reports have renewed concern about the health of Mr. Lai, 79, a Chinese-born British national, who is serving a two-decade sentence under the city’s national security law.`\
+`News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.`\
 https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html
 
 **Prices Remained Elevated in November Despite Falling Energy Costs**\
