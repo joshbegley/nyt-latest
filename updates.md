@@ -1,3 +1,7 @@
+**Judge Pauses Trump Administration Effort to Deport Somali Refugees**\
+`The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.`\
+https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html
+
 **Jennifer Lawrence’s Hair Mask**\
 `Plus the return of frosted lipstick, “gray blending,” and a perfect little product for subtle lashes.`\
 https://www.nytimes.com/2026/12/23/style/jennifer-lawrence-hair-care-mes.html
