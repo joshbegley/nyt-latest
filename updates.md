@@ -1,3 +1,15 @@
+**The Good List: 6 Things to Add Delight to Your Day**\
+`Tree on fire, ‘live the questions’ and ring-ting-ting-a-ling too.`\
+https://www.nytimes.com/2026/12/23/briefing/the-good-list-tree-on-fire.html
+
+**See How Jensen Huang’s Affair Magnified the U.S.-China Battle for Nvidia’s A.I. Chips**\
+`The Jensen Huang saga has revealed so much more than affairs. Behind China’s A.I. ambitions is a global network of enablers, including in the United States.`\
+https://www.nytimes.com/interactive/2026/12/23/technology/jensen-huang-nvidia-ai-chips-china.html
+
+**Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era**\
+`He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.`\
+https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html
+
 **The Most Important Days of the Last 175 Years, According to Readers**\
 `More than 3,300 readers, including Hillary Clinton, wrote in to nominate days that should’ve made our list.`\
 https://www.nytimes.com/interactive/2026/12/23/magazine/175-important-days-reader-picks.html
