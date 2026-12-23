@@ -1,3 +1,11 @@
+**Jennifer Lawrence’s Hair Mask**\
+`Plus the return of frosted lipstick, “gray blending,” and a perfect little product for subtle lashes.`\
+https://www.nytimes.com/2026/12/23/style/jennifer-lawrence-hair-care-mes.html
+
+**Administration Sends Money Meant For Blue-State Water Projects to Florida**\
+`Democratic lawmakers blasted the shift of hundreds of millions to an Everglades restoration project just after Congress adjourned for the year.`\
+https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html
+
 **10 Historic Days**\
 `Historians and scholars debated which days of the past 175 years changed the world. These made the cut.`\
 https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html
@@ -70,8 +78,8 @@ https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.h
 `State regulators this year have twice cited St. John’s Episcopal for potentially endangering patients.`\
 https://www.nytimes.com/2026/12/23/nyregion/hospital-queens-st-johns-finances.html
 
-**4th Body Found in Brooklyn Creek Was a Clubgoer**\
-`The man, Keith Nakanishi, is the fourth patron of area dance clubs to turn up dead in Newtown Creek since 2023. He disappeared after leaving Pacha New York on Saturday.`\
+**Fourth Clubgoer Is Found Dead in Brooklyn Creek**\
+`The man, Keith Nakanishi, disappeared after leaving Pacha New York on Saturday. He is the fourth patron of a nightclub near Newton Creek to turn up dead since 2023.`\
 https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
 
 **Coconut-Chile Salmon and Greens**\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-
 **U.S. Ramps Up Planning for Possible Cuba Strikes, and Trump’s $25 Million Red Cross Headquarters Deal**\
 `Plus, how Clint Eastwood never stopped working.`\
 https://www.nytimes.com/2026/12/23/podcasts/the-headlines/us-possible-cuba-strikes-trumps-red-cross-headquarters-deal-clint-eastwood.html
-
-**NYT Connections Answers for December 24, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 24, 2026.`\
-https://www.nytimes.com/2026/12/23/crosswords/connections-companion-1292.html
-
-**NYT Strands Hints for December 24, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 24, 2026.`\
-https://www.nytimes.com/2026/12/23/crosswords/strands-sidekick-1026.html
 
