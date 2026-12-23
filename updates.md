@@ -1,3 +1,7 @@
+**The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.**\
+`With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.`\
+https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html
+
 **These Two Haunted Republicans Are a Warning to Their Colleagues**\
 `For their fealty to Mr. Trump, they gained nothing.`\
 https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html
