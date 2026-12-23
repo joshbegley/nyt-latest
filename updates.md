@@ -1,3 +1,7 @@
+**President Trump and Israel’s Prime Minister, Gadi Eisenkot, Meet at Mar-a-Lago**\
+`President Trump and Israel’s new prime minister, Gadi Eisenkot, have held their first face-to-face meeting.`\
+https://www.nytimes.com/video/us/politics/100000011362359/trump-gadi-eisenkot-meet-at-mar-a-lago.html
+
 **South Korea Sends America a Warning About A.I.**\
 `South Korea’s push to make A.I. freely available exposes how America’s approach to the technology risks ceding global influence to China.`\
 https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html

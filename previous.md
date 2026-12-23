@@ -1,3 +1,7 @@
+**President Trump and Israel’s Prime Minister, Gadi Eisenkot, Meet at Mar-a-Lago**\
+`President Trump and Israel’s new prime minister, Gadi Eisenkot, have held their first face-to-face meeting.`\
+https://www.nytimes.com/video/us/politics/100000011362359/trump-gadi-eisenkot-meet-at-mar-a-lago.html
+
 **South Korea Sends America a Warning About A.I.**\
 `South Korea’s push to make A.I. freely available exposes how America’s approach to the technology risks ceding global influence to China.`\
 https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-202
 **Small Solar Hits a Big Roadblock**\
 `New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.`\
 https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html
-
-**Roxane Gay Defends The Rumpus Against Accusations of A.I.**\
-`The latest episode in a literary world debate about artificial intelligence tools has put a spotlight on questions about racial bias in detecting A.I. use.`\
-https://www.nytimes.com/2026/12/22/books/roxane-gay-the-rumpus-ai.html
 
