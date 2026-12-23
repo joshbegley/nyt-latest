@@ -1,3 +1,11 @@
+**For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.**\
+`For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.`\
+https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html
+
+**From the Front Page: Wilson Signs the Federal Reserve Act on Dec. 23, 1913**\
+`The law, approved by President Woodrow Wilson, established the nation’s central banking system.`\
+https://www.nytimes.com/2026/12/23/learning/from-the-front-page-wilson-signs-the-federal-reserve-act-on-dec-23-1913.html
+
 **Clint Eastwood: A Life in Pictures**\
 `As an actor, Eastwood often portrayed a rugged and solitary hero. As a director, he shepherded several Oscar-nominated performances.`\
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-photos-pictures.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/22/briefing/democrats-are-getting-religion-again
 **Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85**\
 `In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.`\
 https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html
-
-**Deal With the A.I. Threat Before It’s Too Late**\
-`Readers respond to a column by Thomas L. Friedman about confronting the A.I. crisis. Also: The attorney general’s obligation; remembering Frankie Valli.`\
-https://www.nytimes.com/2026/12/22/opinion/ai-threat.html
-
-**The Chaos of Amazon Is Staring Right at Us**\
-`Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.`\
-https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html
 
