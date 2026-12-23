@@ -1,3 +1,143 @@
+**How a Designer Adds Levity to Her Gramercy Park Living Room**\
+`Sara Story’s Gramercy Park townhouse pairs old New York glamour with whimsical elements.`\
+https://www.nytimes.com/2026/12/23/realestate/sara-story-gramercy-park-home.html
+
+**Which $975,000 Home Would You Choose?**\
+`This week’s properties are a Spanish Colonial in Tucson, Ariz., an Italianate home in Newport, Ky., and a Spanish Revival house in Long Beach, Calif.`\
+https://www.nytimes.com/2026/12/23/realestate/homes-for-sale-in-tucson-newport-ky-long-beach-ca.html
+
+**We’re Shaming Celebrities for the Wrong Things**\
+`Look at the companies and executives behind the curtain.`\
+https://www.nytimes.com/2026/12/23/opinion/shaming-celebrities-kaling-glp1-ro.html
+
+**Russian Map Platform Is Hiding Military Locations Online**\
+`Yandex, Russia’s equivalent of Google Maps, is superimposing forests and fields over missile silos, air defense installations and fuel stockpiles across the country, according to a Times analysis of satellite imagery.`\
+https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is-hiding-military-locations-online.html
+
+**Regrets, Republicans Have a Few**\
+`For their fealty to Mr. Trump, they gained nothing.`\
+https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html
+
+**After Gazillions of Bubbles, a Long-Running Show Bids Farewell**\
+`Over 20 years and 50,000 gallons of bubble solution, this show has made young audiences ooh and aah. Now it is ending its run in New York.`\
+https://www.nytimes.com/2026/12/23/theater/gazillion-bubble-show-new-york-fan-yang.html
+
+**5 Warm Weather Hotels Where You Can Escape the Cold**\
+`From Florida to Bali, these new or newly expanded retreats offer beaches, adventure and much more.`\
+https://www.nytimes.com/2026/12/23/travel/hotels-winter-escape-warm-climate.html
+
+**The Love Poem Andrea Gibson Wrote for Their Widow … and for You (Encore)**\
+`Andrea Gibson and Megan Falley were two poets in love. In the wake of Gibson’s death, Falley is figuring out what that love looks like now.`\
+https://www.nytimes.com/2026/12/23/podcasts/andrea-gibson-love-poem-widow.html
+
+**‘Werwulf’ Review: Death and Destruction in Medieval England**\
+`The latest nightmare from Robert Eggers is a fully committed, stomach-churning tale of evil, starring Aaron Taylor-Johnson and Lily-Rose Depp.`\
+https://www.nytimes.com/2026/12/23/movies/werwulf-review.html
+
+**‘The Angry Birds Movie 3’ Review: For the Birds**\
+`In the latest iteration of the franchise, Red (voiced by Jason Sudeikis), has to save the island, with help from his wife, their angsty teenagers and a new baby.`\
+https://www.nytimes.com/2026/12/23/movies/the-angry-birds-movie-3-review.html
+
+**Inside Elon Musk’s Relationship With Jensen Huang**\
+`The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.`\
+https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html
+
+**At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future**\
+`Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.`\
+https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html
+
+**Without SNAP, a Family Skips Meals This Holiday Season**\
+`As families face a lengthy holiday break, one mom in Arizona is figuring out how to make daily meals stretch for her three children after losing SNAP benefits earlier this year.`\
+https://www.nytimes.com/video/us/100000011343792/snap-benefits-loss-families-holidays.html
+
+**Police Use of Force on Students Surges in Houston School District**\
+`The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.`\
+https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html
+
+**Napa 84-Year-Old Could Lose His ‘Christmas Tree House’**\
+`Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.`\
+https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html
+
+**Why Is Unsubscribing Such a Journey?**\
+`“Signing up takes one click; canceling takes a maze.” But why? The Opinion writer Rotimi Adeoye argues that Congress should pass the Unsubscribe Act, a bipartisan bill that would not only make it easier to withdraw from a commitment, but also save you money.`\
+https://www.nytimes.com/video/opinion/100000011340981/why-is-unsubscribing-such-a-journey.html
+
+**Are We Starting to Talk Like Chatbots?**\
+`We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.`\
+https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html
+
+**‘Harry Potter’ and the Curse of the Former Fan**\
+`HBO is betting big on millennial nostalgia with a new “Harry Potter” series. To some, the prospect of another adaptation of the original books sounds mostly exhausting.`\
+https://www.nytimes.com/2026/12/23/arts/television/harry-potter-fan-nostalgia-franchise-exhaustion.html
+
+**That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold**\
+`An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.`\
+https://www.nytimes.com/2026/12/23/world/europe/that-name-brand-jewelry-under-the-christmas-tree-might-be-pawnshop-gold.html
+
+**America Needs More Missiles. The City Making Them Isn’t Booming.**\
+`Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.`\
+https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html
+
+**Word of the Day: sojourn**\
+`This word has appeared in 46 articles on NYTimes.com in the past year. Can you use it in a sentence?`\
+https://www.nytimes.com/2026/12/23/learning/word-of-the-day-sojourn.html
+
+**Season’s Greetings! With an Assist From A.I.**\
+`This year, many people turned to chatbots for help with an annual holiday ritual.`\
+https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html
+
+**Have We Reached the End of Normal?**\
+`It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.`\
+https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html
+
+**Best Animated Shows and Movies of 2026**\
+`Sometimes dark, sometimes tender and always eye-catching, these were the animated highlights of the year.`\
+https://www.nytimes.com/2026/12/23/arts/best-animated-shows-and-movies-of-2026.html
+
+**How Garry Fabian Miller Captures Nature Without a Camera**\
+`Garry Fabian Miller uses darkroom practices dating back to the 19th century to produce wondrous images of the ever-changing flora and light around him.`\
+https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html
+
+**I Saw the Financial Crisis Coming. Here’s What I Make of This Moment.**\
+`The 2008 financial crisis reveals a lot about the risks of artificial intelligence and also shows how to lessen them.`\
+https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html
+
+**Artists We Lost in 2026, in Their Words**\
+`Yayoi Kusama, Michael Caine and Annie Dillard are among the cultural luminaries who died this year.`\
+https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html
+
+**How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits**\
+`Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.`\
+https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html
+
+**The Russo Brothers on ‘Avengers: Doomsday’**\
+`In a spoiler-filled discussion, they explain the reasoning behind key character deaths and what we can expect in the follow-up next year.`\
+https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html
+
+**A Father and Son Summit Mount Kilimanjaro**\
+`Climbing Africa’s highest peak has become a popular intergenerational challenge, pushing participants to their physical limits even as it strengthens familial bonds.`\
+https://www.nytimes.com/2026/12/23/travel/mount-kilamanjaro-climb-father-son-family.html
+
+**What are the Health Benefits of Allulose?**\
+`The low-calorie sweetener is at the center of many recent lawsuits. We looked into a few of its health claims.`\
+https://www.nytimes.com/2026/12/23/well/eat/health-benefits-allulose.html
+
+**He Does 200 Voices To Make “Dungeon Crawler Carl” Come Alive on Audiobook**\
+`Jeff Hays, a former musician, has helped make the wacky book series into an audiobook phenomenon, too. Fans can’t believe he does it alone.`\
+https://www.nytimes.com/2026/12/23/books/review/dungeon-crawler-carl-audiobook-jeff-hays.html
+
+**The Losses Keep Coming. Here’s How I Cope With Holiday Grief.**\
+`The season can be hard for those who have lost loved ones. But one writer found comfort in tradition.`\
+https://www.nytimes.com/2026/12/23/well/mind/holiday-grief-family.html
+
+**AI Is Coming for the Corporate Org Chart, and Middle Managers**\
+`Chief executives are looking anew at the structure of their corporations. Middle managers, beware.`\
+https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html
+
+**Syria’s Rich Diversity: A Source of Strength or Strife?**\
+`The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.`\
+https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html
+
 **Don’t Use Your Phone Speakers in Public**\
 `Americans once banded together to attack secondhand smoke. Now, we must do the same to those who blast noise from their phones without headphones.`\
 https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html
@@ -57,144 +197,4 @@ https://www.nytimes.com/2026/12/23/pageoneplus/quote-of-the-day-merch-in-a-kids-
 **For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.**\
 `For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.`\
 https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html
-
-**From the Front Page: Wilson Signs the Federal Reserve Act on Dec. 23, 1913**\
-`The law, approved by President Woodrow Wilson, established the nation’s central banking system.`\
-https://www.nytimes.com/2026/12/23/learning/from-the-front-page-wilson-signs-the-federal-reserve-act-on-dec-23-1913.html
-
-**Clint Eastwood: A Life in Pictures**\
-`As an actor, Eastwood often portrayed a rugged and solitary hero. As a director, he shepherded several Oscar-nominated performances.`\
-https://www.nytimes.com/2026/12/22/movies/clint-eastwood-photos-pictures.html
-
-**Clint Eastwood Challenged American Myths and Reality Throughout His Career**\
-`In movies like “High Plains Drifter,” “Flags of Our Fathers” and “Letters From Iwo Jima,” he challenged a Hollywood history filled with mischaracterizations.`\
-https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html
-
-**Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption**\
-`Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.`\
-https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html
-
-**NYT Crossword Answers for Dec. 23, 2026**\
-`Trevor Rechnitz and Jeff Chen make their New York Times collaboration debut.`\
-https://www.nytimes.com/2026/12/22/crosswords/daily-puzzle-2026-12-23.html
-
-**Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again**\
-`Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.`\
-https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html
-
-**Clint Eastwood Movies to Stream: ‘Dirty Harry,’ ‘Unforgiven’ and Much More**\
-`Tough guy or tender, killer or cop, Eastwood left us with so many starring roles and evolving directorial approaches as he grew up along with Hollywood.`\
-https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html
-
-**Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96**\
-`The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.`\
-https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html
-
-**ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine**\
-`David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.`\
-https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html
-
-**Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen**\
-`Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.`\
-https://www.nytimes.com/2026/12/22/us/former-kansas-mayor-pardon.html
-
-**William Kennedy: An Appreciation**\
-`With his passing, much of the city’s unofficial barroom and back-street history passes along with him.`\
-https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html
-
-**Judge Overturns Georgia House Race, Narrowing a Democratic Edge**\
-`A state judge found that a newcomer who ousted a Republican incumbent in a State House race did not meet residency requirements. The Democrat is appealing the decision.`\
-https://www.nytimes.com/2026/12/22/us/judge-overturns-georgia-house-election.html
-
-**Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week**\
-`It will probably be a damp holiday for many, especially on the East Coast, forecasters said.`\
-https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html
-
-**William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98**\
-`A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.`\
-https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html
-
-**The Evening: U.S. Plans for Possible Cuba Strikes**\
-`Plus, Nvidia chips are found in Iranian drones. Here’s the latest at the end of Tuesday.`\
-https://www.nytimes.com/2026/12/22/briefing/cuba-nvidia-eisenkot.html
-
-**Paul McGuinness Has Died. He Made U2 a Rock Colossus.**\
-`As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.`\
-https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html
-
-**Trump Chooses Jarrod Agen, an Energy Official, as Communications Director**\
-`Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.`\
-https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html
-
-**SpaceX Catches Starship in Historic ‘Double Catch’ Landing**\
-`SpaceX successfully caught both parts of its Starship rocket for the first time through a successful “double catch.”`\
-https://www.nytimes.com/video/science/space/100000011361672/spacex-starship-double-catch-landing.html
-
-**Second Major Landslide in a Week Kills at Least 23 in Peru**\
-`Officials said 47 people were injured, and they were still searching for survivors. Authorities have declared a state of emergency as the country grapples with heavy rain, floods and high temperatures.`\
-https://www.nytimes.com/video/world/americas/100000011361574/second-major-landslide-in-a-week-kills-at-least-23-in-peru.html
-
-**In Congress, Trump’s Republican Trifecta Limps to the Finish**\
-`Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump.`\
-https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html
-
-**Pentagon Ignores Own Rules to Approve a Musical Performance at Turning Point USA Event**\
-`Under Defense Secretary Pete Hegseth’s leadership, the Pentagon has blurred the line between nonpartisan policy, political and religious events.`\
-https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html
-
-**Trump and Eisenkot Hold News Conference at Mar-a-Lago**\
-`President Donald Trump and Prime Minister Gadi Eisenkot of Israel hold a news conference at Mar-a-Lago on Tuesday.`\
-https://www.nytimes.com/video/us/politics/100000011360779/watch-live-trump-hosts-israeli-prime-minister.html
-
-**Building a Memory Palace Saved Me From Doomscrolling**\
-`The author Mary Harrington explains how an ancient technique can help us escape from the prison of the internet.`\
-https://www.nytimes.com/video/opinion/100000011349323/building-a-memory-palace-saved-me-from-doomscrolling.html
-
-**50 Cent, Shyne and Governor Hochul Now Share an Unlikely Connection**\
-`Gov. Kathy Hochul of New York granted clemency to 15 people on Tuesday, including two well-known rappers who were convicted in the 1990s.`\
-https://www.nytimes.com/2026/12/22/nyregion/hochul-50-cent-shyne-amnesty.html
-
-**Trump and Israeli Leader Eisenkot Say Meeting in Florida Covered Iran and Other Issues**\
-`Gadi Eisenkot joined President Trump at his Mar-a-Lago club for their first one-on-one discussions since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
-https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel
-
-**Everything’s Bigger at This Texas Christmas Wonderland**\
-`What started as a 20-acre Christmas light display in 1998 has transformed into what may be one of the country’s largest holiday attractions.`\
-https://www.nytimes.com/video/us/100000011361159/texas-christmas-santa-wonderland.html
-
-**Storms, Sticker Shock and a ‘Tripledemic’? An Anxious Holiday Travel Season.**\
-`Several potential disrupters are causing headaches — and forcing Americans to make hard choices — during one of the year’s busiest travel weeks.`\
-https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html
-
-**Chip Export Bills Could Reorder Trade and Risk Retaliation**\
-`Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.`\
-https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html
-
-**Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes**\
-`Conspiracy theories proliferated when officials in Lucas County discovered more than 2,500 uncounted votes ahead of a recount that flipped the result in a state legislative race.`\
-https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html
-
-**U.S. Chips Powered Iranian Drones That Attacked American Forces**\
-`Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.`\
-https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html
-
-**Enhanced ‘Nutcrackers’ That Put You Right Inside the Action**\
-`Two enhanced reality productions, from San Francisco Ballet and New York City Ballet, raise the question of what they can provide that live performance cannot.`\
-https://www.nytimes.com/2026/12/22/arts/dance/immersive-nutcracker-new-york-city-ballet-san-francisco-ballet.html
-
-**Many American Jews Hope to See Their Values Reflected in Israel’s New Government**\
-`Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.`\
-https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html
-
-**On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government**\
-`The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.`\
-https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html
-
-**Eisenkot to Give Trump Symbolic Gifts in Their First Meeting**\
-`A tree statue, one of the offerings, includes a dedication referring to the prime minister’s son, who died in combat in Gaza in the war against Hamas in 2023.`\
-https://www.nytimes.com/2026/12/22/us/politics/eisenkot-trump-gift.html
-
-**A.I. vs. a Killer Disease**\
-`Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.`\
-https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html
 
