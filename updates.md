@@ -1,3 +1,7 @@
+**Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96**\
+`The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.`\
+https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html
+
 **Trump and Israeli Leader Eisenkot Say Meeting in Florida Covered Iran and Other Issues**\
 `Gadi Eisenkot joined President Trump at his Mar-a-Lago club for their first one-on-one discussions since Mr. Eisenkot replaced Benjamin Netanyahu as prime minister of Israel.`\
 https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel

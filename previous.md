@@ -1,3 +1,7 @@
+**Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96**\
+`The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.`\
+https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html
+
 **ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine**\
 `David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.`\
 https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html
 **Chocolate Mint Tart**\
 `This chocolate mint tart is wonderfully reminiscent of a giant, elegant peppermint patty, tucked into a chocolate pastry shell.`\
 https://www.nytimes.com/video/dining/100000011359505/chocolate-mint-tart.html
-
-**SantaCon Organizer Pleads Guilty to a Tax Crime. But the Party Goes On.**\
-`Stefan Pildes had been accused of diverting more than $1 million for charity and spending it on himself. That didn’t stop the Santas from hitting the bars this year.`\
-https://www.nytimes.com/2026/12/22/nyregion/santacon-stefan-pildes-pleads-guilty.html
 
