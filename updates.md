@@ -1,3 +1,7 @@
+**UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon**\
+`News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.`\
+https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html
+
 **Hezbollah Supporters Shut Main Route to Beirut Airport**\
 `Three weeks into a standoff with the Lebanese government over the disarmament of the militant group Hezbollah, its supporters sealed off roads across Beirut on Wednesday, blocking traffic and shutting down the main route to the airport.`\
 https://www.nytimes.com/video/world/middleeast/100000011362820/hezbollah-protests-roads-airport-beirut-lebanon.html
