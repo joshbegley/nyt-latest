@@ -1,3 +1,19 @@
+**Don’t Use Your Phone Speakers in Public**\
+`Americans once banded together to attack secondhand smoke. Now, we must do the same to those who blast noise from their phones without headphones.`\
+https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html
+
+**How Mental Health Changes in Old Age**\
+`The later decades can take an emotional toll. Here’s what to know and look out for.`\
+https://www.nytimes.com/2026/12/23/well/mind/mental-health-aging-signs-treatments.html
+
+**A ‘Tear Down’ Scales Up and Down and Up Again**\
+`A family scrapped their original plan for a two-story home`\
+https://www.nytimes.com/2026/12/23/realestate/midcentury-renovation-dobbs-ferry.html
+
+**Do You Speak 2026? Take Our Vocab Quiz.**\
+`An assortment of absurd, useful and funny words and phrases entered the vernacular this year. How well do you know them?`\
+https://www.nytimes.com/quiz/2026/12/23/style/slang-words-vocab-quiz-popular-phrases-lingo-.html
+
 **One Killed, Several Injured as Tornado Rips Through East Texas**\
 `The tornado damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.`\
 https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/22/us/politics/eisenkot-trump-gift.html
 **A.I. vs. a Killer Disease**\
 `Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.`\
 https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html
-
-**A.I. Slop Is Everywhere. These Stickers Are a Tiny Rebellion.**\
-`Students, artists and others are slapping brightly-colored protest stickers on signs that they believe were made by artificial intelligence.`\
-https://www.nytimes.com/2026/12/22/style/ai-slop-anti-ai-stickers.html
-
-**Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government**\
-`Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.`\
-https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html
-
-**Ask a Question, Interview an Expert, Make a Video: A Step-By-Step Guide for Our STEM Contest**\
-`Here’s how to participate in our new contest, with dozens of examples, tips and prompts to help.`\
-https://www.nytimes.com/2026/12/22/learning/lesson-plans/ask-a-question-interview-an-expert-make-a-video-a-step-by-step-guide-for-our-stem-contest.html
-
-**The Video I Want Elon Musk to See**\
-`The cost of U.S.A.I.D. was minimal to Americans. And yet, Elon Musk threw it ”into the wood chipper,” sending places like South Sudan into a full-blown humanitarian crisis. The Opinion columnist Nicholas Kristof reports from the villages and health clinics that have been torn to shreds by the cuts and calls for Musk to “show some regret,” and to “fix the mess“ he has caused.`\
-https://www.nytimes.com/video/opinion/100000011318915/the-devastating-ripple-effects-of-the-usaid-cuts.html
 
