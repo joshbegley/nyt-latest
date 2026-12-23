@@ -1,3 +1,11 @@
+**When Can We Say We Overreacted About Smartphones?**\
+`The social-media theory of teenage despair is falling apart.`\
+https://www.nytimes.com/2026/12/23/opinion/smartphones-social-media-teenagers.html
+
+**Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’**\
+`In one of his finest films as a director, the actor shifts between emotional opacity and transparency as he plays that most American type: the killer.`\
+https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html
+
 **Another Prosecution of ICE Protesters Collapses, This Time in Spokane**\
 `A federal judge tossed out the convictions of two demonstrators in Washington and ordered a new trial for a third, agreeing the prosecutions had violated the First Amendment.`\
 https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html
