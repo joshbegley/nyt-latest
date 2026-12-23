@@ -1,3 +1,11 @@
+**The Good List: 6 Things to Add Delight to Your Day**\
+`Tree on fire, ‘live the questions’ and ring-ting-ting-a-ling too.`\
+https://www.nytimes.com/2026/12/23/briefing/the-good-list-tree-on-fire.html
+
+**See How Jensen Huang’s Affair Magnified the U.S.-China Battle for Nvidia’s A.I. Chips**\
+`The Jensen Huang saga has revealed so much more than affairs. Behind China’s A.I. ambitions is a global network of enablers, including in the United States.`\
+https://www.nytimes.com/interactive/2026/12/23/technology/jensen-huang-nvidia-ai-chips-china.html
+
 **Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era**\
 `He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.`\
 https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-
 **Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff**\
 `The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.`\
 https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html
-
-**How Clint Eastwood Navigated Hollywood as a Conservative**\
-`The actor and director was, by his own admission, something of a rarity in the industry in which he saw sustained success like few others.`\
-https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-hollywood.html
-
-**This Is the Part of Jacky Liang’s Story I Can’t Stop Thinking About**\
-`Language helps decide who is believed, who is respected and who gets to tell the story.`\
-https://www.nytimes.com/2026/12/23/opinion/liang-jiecai-jacky-language.html
 
