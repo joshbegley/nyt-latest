@@ -1,3 +1,7 @@
+**Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99**\
+`As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”`\
+https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html
+
 **A Guide to the Tarantino-verse**\
 `With the release of “The Further Mis-Adventures of Cliff Booth,” a look at the people, places and products that reappear in Quentin Tarantino’s writing.`\
 https://www.nytimes.com/2026/12/23/movies/tarantino-movie-guide.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html
 **Napa 84-Year-Old Could Lose His ‘Christmas Tree House’**\
 `Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.`\
 https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html
-
-**Why Is Unsubscribing Such a Journey?**\
-`“Signing up takes one click; canceling takes a maze.” But why? The Opinion writer Rotimi Adeoye argues that Congress should pass the Unsubscribe Act, a bipartisan bill that would not only make it easier to withdraw from a commitment, but also save you money.`\
-https://www.nytimes.com/video/opinion/100000011340981/why-is-unsubscribing-such-a-journey.html
 
