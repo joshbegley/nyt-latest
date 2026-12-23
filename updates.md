@@ -1,3 +1,11 @@
+**The Japanese Women on a Patriotic Mission to Have More Babies**\
+`With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”`\
+https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html
+
+**Quote of the Day: Merch in a Kids’ Meal? Wistful Adults Eat It Up.**\
+`Quotation of the Day for Wednesday, December 23, 2026.`\
+https://www.nytimes.com/2026/12/23/pageoneplus/quote-of-the-day-merch-in-a-kids-meal-wistful-adults-eat-it-up.html
+
 **For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.**\
 `For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.`\
 https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html
