@@ -1,3 +1,7 @@
+**Ten Historic Days**\
+`Historians debated which days of the past 175 years changed the world. These made the cut.`\
+https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html
+
 **A Fashion Designer’s Favorite Travel Jeans and Tuna Sandwich**\
 `Cynthia Merhej, the Palestinian-Lebanese creative director of the clothing label Renaissance Renaissance, recounts trips to New York; Tangier, Morocco; and Tokyo.`\
 https://www.nytimes.com/2026/12/23/t-magazine/cynthia-merhej-renaissance-renaissance-travel.html
