@@ -66,8 +66,8 @@ https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.h
 `State regulators this year have twice cited St. John’s Episcopal for potentially endangering patients.`\
 https://www.nytimes.com/2026/12/23/nyregion/hospital-queens-st-johns-finances.html
 
-**Body Found in Brooklyn Creek Was of Clubgoer**\
-`The man was identified as Keith Nakanishi, who had gone missing over the weekend after going to the club Pacha with friends.`\
+**4th Body Found in Brooklyn Creek Was a Clubgoer**\
+`The man, Keith Nakanishi, is the fourth patron of North Brooklyn dance clubs to turn up dead in Newtown Creek since 2023. He disappeared after leaving Pacha New York on Saturday.`\
 https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
 
 **Coconut-Chile Salmon and Greens**\
