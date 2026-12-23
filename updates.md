@@ -1,3 +1,15 @@
+**Jennifer Lawrence’s Hair Mask**\
+`Plus the return of frosted lipstick, “gray blending,” and a perfect little product for subtle lashes.`\
+https://www.nytimes.com/2026/12/23/style/jennifer-lawrence-hair-care-mes.html
+
+**Administration Sends Money Meant For Blue-State Water Projects to Florida**\
+`Democratic lawmakers blasted the shift of hundreds of millions to an Everglades restoration project just after Congress adjourned for the year.`\
+https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html
+
+**Fourth Clubgoer Is Found Dead in Brooklyn Creek**\
+`The man, Keith Nakanishi, disappeared after leaving Pacha New York on Saturday. He is the fourth patron of a nightclub near Newton Creek to turn up dead since 2023.`\
+https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
+
 **10 Historic Days**\
 `Historians and scholars debated which days of the past 175 years changed the world. These made the cut.`\
 https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html
