@@ -1,3 +1,7 @@
+**Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff**\
+`The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.`\
+https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html
+
 **How Clint Eastwood Navigated Hollywood as a Conservative**\
 `The actor and director was, by his own admission, something of a rarity in the industry in which he saw sustained success like few others.`\
 https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-hollywood.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html
 **The Subtle Choreography of the Vigilant Subway Rider**\
 `The killing of Liang Jiecai on a New York subway platform has prompted some commuters to take new precautions in order to feel safe.`\
 https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html
-
-**NYT Spelling Bee Answers for December 23, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/23/crosswords/spelling-bee-forum.html
 
