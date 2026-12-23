@@ -1,3 +1,11 @@
+**A Guide to the Tarantino-verse**\
+`With the release of “The Further Mis-Adventures of Cliff Booth,” a look at the people, places and products that reappear in Quentin Tarantino’s writing.`\
+https://www.nytimes.com/2026/12/23/movies/tarantino-movie-guide.html
+
+**Tiny Love Stories: ‘Dad Was Furious. Mom Fell Over Laughing.’**\
+`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
+https://www.nytimes.com/2026/12/23/style/tiny-modern-love-stories-dad-was-furious-mom-fell-over-laughing.html
+
 **How the U.S. Blockade Has Crushed Iran’s Oil Exports**\
 `U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.`\
 https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html
 **Why Is Unsubscribing Such a Journey?**\
 `“Signing up takes one click; canceling takes a maze.” But why? The Opinion writer Rotimi Adeoye argues that Congress should pass the Unsubscribe Act, a bipartisan bill that would not only make it easier to withdraw from a commitment, but also save you money.`\
 https://www.nytimes.com/video/opinion/100000011340981/why-is-unsubscribing-such-a-journey.html
-
-**Are We Starting to Talk Like Chatbots?**\
-`We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.`\
-https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html
-
-**HBO’s ‘Harry Potter’ Series Bets on Millennial Nostalgia. Some Have Franchise Fatigue Instead.**\
-`HBO is betting big on millennial nostalgia with a new “Harry Potter” series. To some, the prospect of another adaptation of the original books sounds mostly exhausting.`\
-https://www.nytimes.com/2026/12/23/arts/television/harry-potter-fan-nostalgia-franchise-exhaustion.html
 

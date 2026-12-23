@@ -1,3 +1,11 @@
+**A Guide to the Tarantino-verse**\
+`With the release of “The Further Mis-Adventures of Cliff Booth,” a look at the people, places and products that reappear in Quentin Tarantino’s writing.`\
+https://www.nytimes.com/2026/12/23/movies/tarantino-movie-guide.html
+
+**Tiny Love Stories: ‘Dad Was Furious. Mom Fell Over Laughing.’**\
+`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
+https://www.nytimes.com/2026/12/23/style/tiny-modern-love-stories-dad-was-furious-mom-fell-over-laughing.html
+
 **How the U.S. Blockade Has Crushed Iran’s Oil Exports**\
 `U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.`\
 https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html
