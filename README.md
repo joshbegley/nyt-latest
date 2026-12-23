@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html
 
 **Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption**\
-`Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022.`\
+`Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.`\
 https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html
 
 **NYT Crossword Answers for Dec. 23, 2026**\
