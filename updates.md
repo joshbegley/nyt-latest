@@ -1,3 +1,7 @@
+**Judge Pauses Effort to Deport Thousands of Somali Refugees Until Jan. 8**\
+`The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.`\
+https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html
+
 **As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward**\
 `With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.`\
 https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html
