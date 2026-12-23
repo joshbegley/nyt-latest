@@ -1,3 +1,7 @@
+**South Korea Sends America a Warning About A.I.**\
+`South Korea’s push to make A.I. freely available exposes how America’s approach to the technology risks ceding global influence to China.`\
+https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html
+
 **Clint Eastwood, Titan of Hollywood, Is Dead at 96**\
 `Clint Eastwood, the tough guy titan of Hollywood, died on Tuesday at his home in Carmel, Calif.`\
 https://www.nytimes.com/video/obituaries/100000011362450/clint-eastwood-dead.html

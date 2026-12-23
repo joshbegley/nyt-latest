@@ -1,3 +1,7 @@
+**South Korea Sends America a Warning About A.I.**\
+`South Korea’s push to make A.I. freely available exposes how America’s approach to the technology risks ceding global influence to China.`\
+https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html
+
 **Clint Eastwood, Titan of Hollywood, Is Dead at 96**\
 `Clint Eastwood, the tough guy titan of Hollywood, died on Tuesday at his home in Carmel, Calif.`\
 https://www.nytimes.com/video/obituaries/100000011362450/clint-eastwood-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html
 **Roxane Gay Defends The Rumpus Against Accusations of A.I.**\
 `The latest episode in a literary world debate about artificial intelligence tools has put a spotlight on questions about racial bias in detecting A.I. use.`\
 https://www.nytimes.com/2026/12/22/books/roxane-gay-the-rumpus-ai.html
-
-**What to Know About the Anti-Government Protests in Israel**\
-`Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.`\
-https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html
 
