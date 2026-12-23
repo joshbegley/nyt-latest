@@ -2,7 +2,7 @@
 `Tough guy or tender, killer or cop, Eastwood left us with so many starring roles and evolving directorial approaches as he grew up along with Hollywood.`\
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html
 
-**Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96**\
+**Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96**\
 `The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.`\
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html
 
