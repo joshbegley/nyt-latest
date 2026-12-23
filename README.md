@@ -1,3 +1,35 @@
+**Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan**\
+`Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.`\
+https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html
+
+**Idealism, Capitalism and the Law Firm That Cut a Deal With Trump**\
+`What led Paul Weiss, a law firm that once prided itself on left-leaning pro bono work, to capitulate under the Trump administration’s retribution campaign?`\
+https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html
+
+**The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred**\
+`One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.`\
+https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html
+
+**U.S. Ramps Up Planning for Possible Cuba Strikes, and Trump’s $25 Million Red Cross Headquarters Deal**\
+`Plus, how Clint Eastwood never stopped working.`\
+https://www.nytimes.com/2026/12/23/podcasts/the-headlines/us-possible-cuba-strikes-trumps-red-cross-headquarters-deal-clint-eastwood.html
+
+**NYT Connections Answers for December 24, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 24, 2026.`\
+https://www.nytimes.com/2026/12/23/crosswords/connections-companion-1292.html
+
+**NYT Strands Hints for December 24, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 24, 2026.`\
+https://www.nytimes.com/2026/12/23/crosswords/strands-sidekick-1026.html
+
+**Today’s Wordle Hints for December 24, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 24, 2026.`\
+https://www.nytimes.com/2026/12/23/crosswords/wordle-review-2014.html
+
+**Russia Attacks Ukraine Ahead of Christmas Truce**\
+`The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.`\
+https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html
+
 **Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.**\
 `Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.`\
 https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html
@@ -165,36 +197,4 @@ https://www.nytimes.com/2026/12/23/well/mind/holiday-grief-family.html
 **AI Is Coming for the Corporate Org Chart, and Middle Managers**\
 `Chief executives are looking anew at the structure of their corporations. Middle managers, beware.`\
 https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html
-
-**Syria’s Rich Diversity: A Source of Strength or Strife?**\
-`The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.`\
-https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html
-
-**Don’t Use Your Phone Speakers in Public**\
-`Americans once banded together to attack secondhand smoke. Now, we must do the same to those who blast noise from their phones without headphones.`\
-https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html
-
-**How Mental Health Changes in Old Age**\
-`The later decades can take an emotional toll. Here’s what to know and look out for.`\
-https://www.nytimes.com/2026/12/23/well/mind/mental-health-aging-signs-treatments.html
-
-**A ‘Tear Down’ Scales Up and Down and Up Again**\
-`A family scrapped their original plan for a two-story home`\
-https://www.nytimes.com/2026/12/23/realestate/midcentury-renovation-dobbs-ferry.html
-
-**Do You Speak 2026? Take Our Vocab Quiz.**\
-`An assortment of absurd, useful and funny words and phrases entered the vernacular this year. How well do you know them?`\
-https://www.nytimes.com/quiz/2026/12/23/style/slang-words-vocab-quiz-popular-phrases-lingo-.html
-
-**One Killed, Several Injured as Tornado Rips Through East Texas**\
-`The tornado damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.`\
-https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html
-
-**Seven Days to Bake Through Cookie Week? She Needs Only 11 Hours.**\
-`Amy Ho, a food photographer in Vancouver, pulled an all-nighter to make seven New York Times Cooking treats the day the recipes dropped.`\
-https://www.nytimes.com/2026/12/23/insider/cookie-week-all-nighter.html
-
-**How Safe Is the Subway? Here’s What the Data Shows.**\
-`Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018.`\
-https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html
 
