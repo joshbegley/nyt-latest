@@ -1,3 +1,7 @@
+**Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
+`To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.`\
+https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
+
 **Hochul Calls for Criminal Investigation Into Troubled Queens Hospital**\
 `State regulators this year have twice cited St. John’s Episcopal for potentially endangering patients.`\
 https://www.nytimes.com/2026/12/23/nyregion/hospital-queens-st-johns-finances.html

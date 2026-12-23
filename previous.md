@@ -14,7 +14,7 @@ https://www.nytimes.com/video/dining/100000011363145/coconut-chile-salmon-and-gr
 `Made with layers of silken tofu and tapioca pearls covered in arnibal, a brown-sugar syrup, taho is a classic Filipino snack that’s served as a mildly sweet dessert at Lasang Pinoy, a welcoming Filipino restaurant in Rogers, Ark.`\
 https://www.nytimes.com/video/dining/100000011363113/taho-sweet-silken-tofu-and-tapioca-pearls.html
 
-**Trump Will Sign Farm Bill Into Law After SNAP Cuts Delayed Its Passage**\
+**Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
 `To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.`\
 https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
 
