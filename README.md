@@ -1,3 +1,7 @@
+**Christmas Tree in Zaporizhzhia Draped in Drone Netting as Russian Attacks Intensify**\
+`Russia pummeled Ukrainian cities a day before a planned Christmas truce. In Zaporizhzhia, a Christmas tree was draped in drone netting in an attempt to protect visitors in the city square.`\
+https://www.nytimes.com/video/world/europe/100000011360921/ukraine-russia-war-drones-christmas-tree.html
+
 **Santa Swaps Sleigh for Tram in Warsaw**\
 `Passengers rode with Santa through the Polish capital in a tram packed with Christmas decorations. Free seats for the festive public transport experience were snapped up in under an hour, its operator said.`\
 https://www.nytimes.com/video/world/europe/100000011362801/warsaw-poland-christmas-tram.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html
 **How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits**\
 `Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.`\
 https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html
-
-**The Russo Brothers on ‘Avengers: Doomsday’**\
-`In a spoiler-filled discussion, they explain the reasoning behind key character deaths and what we can expect in the follow-up next year.`\
-https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html
 
