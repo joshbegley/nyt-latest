@@ -1,3 +1,7 @@
+**An ‘Old-School’ Hollywood Craftsman: Clint Eastwood’s Legacy**\
+`A.O. Scott, critic at large at The New York Times Book Review, discussed Clint Eastwood’s body of work. Reigning for over a half-century as a signature figure in Hollywood, he worked on blockbusters like “The Good, the Bad and the Ugly” and “Million Dollar Baby.”`\
+https://www.nytimes.com/video/obituaries/100000011364049/clint-eastwood-movies-career.html
+
 **Trump Signs a $1.4 Trillion Farm Bill**\
 `Plus, your Christmas weather. Here’s the latest at the end of Wednesday.`\
 https://www.nytimes.com/2026/12/23/briefing/farm-iran-emirati-venezuela.html
@@ -127,7 +131,7 @@ https://www.nytimes.com/video/dining/100000011363145/coconut-chile-salmon-and-gr
 https://www.nytimes.com/video/dining/100000011363113/taho-sweet-silken-tofu-and-tapioca-pearls.html
 
 **Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
-`To pass the spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.`\
+`To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.`\
 https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
 
 **Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html
 **Price Increases Kept Pressure on U.S. Consumers in November**\
 `The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.`\
 https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html
-
-**Christmas Tree in Zaporizhzhia Draped in Drone Netting as Russian Attacks Intensify**\
-`Russia pummeled Ukrainian cities a day before a planned Christmas truce. In Zaporizhzhia, a Christmas tree was draped in drone netting in an attempt to protect visitors in the city square.`\
-https://www.nytimes.com/video/world/europe/100000011360921/ukraine-russia-war-drones-christmas-tree.html
 
