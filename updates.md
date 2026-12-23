@@ -1,3 +1,7 @@
+**Restaurant Review: Oriana in NoLIta**\
+`At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
+https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
+
 **Sales Report**\
 `We look at how much Americans are spending this holiday season.`\
 https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html
