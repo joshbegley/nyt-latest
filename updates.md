@@ -1,3 +1,11 @@
+**For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.**\
+`For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.`\
+https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html
+
+**From the Front Page: Wilson Signs the Federal Reserve Act on Dec. 23, 1913**\
+`The law, approved by President Woodrow Wilson, established the nation’s central banking system.`\
+https://www.nytimes.com/2026/12/23/learning/from-the-front-page-wilson-signs-the-federal-reserve-act-on-dec-23-1913.html
+
 **Clint Eastwood: A Life in Pictures**\
 `As an actor, Eastwood often portrayed a rugged and solitary hero. As a director, he shepherded several Oscar-nominated performances.`\
 https://www.nytimes.com/2026/12/22/movies/clint-eastwood-photos-pictures.html
