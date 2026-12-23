@@ -1,3 +1,7 @@
+**A Holiday Cocktail with British Roots**\
+`Your guests are sure to delight in this apple-forward variation on a sidecar, the recipe for which comes from Bar Shrimp in Manchester.`\
+https://www.nytimes.com/2026/12/23/t-magazine/winter-cocktail-apple-cart.html
+
 **Judge Temporarily Pauses Trump Administration Effort to Deport Thousands of Somali Refugees**\
 `The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.`\
 https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html
