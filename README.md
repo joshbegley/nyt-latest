@@ -1,3 +1,7 @@
+**Another Prosecution of ICE Protesters Collapses, This Time in Spokane**\
+`A federal judge tossed out the convictions of two demonstrators in Washington and ordered a new trial for a third, agreeing the prosecutions had violated the First Amendment.`\
+https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html
+
 **‘Education Is Better Than Eating’**\
 `American kids may complain about school, but the value of learning is appreciated by children who have no chance to go.`\
 https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html
@@ -106,8 +110,8 @@ https://www.nytimes.com/video/dining/100000011363145/coconut-chile-salmon-and-gr
 `Made with layers of silken tofu and tapioca pearls covered in arnibal, a brown-sugar syrup, taho is a classic Filipino snack that’s served as a mildly sweet dessert at Lasang Pinoy, a welcoming Filipino restaurant in Rogers, Ark.`\
 https://www.nytimes.com/video/dining/100000011363113/taho-sweet-silken-tofu-and-tapioca-pearls.html
 
-**Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
-`To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.`\
+**Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
+`To pass the spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.`\
 https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
 
 **Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html
 **Restaurant Review: Oriana in NoLIta**\
 `At Oriana, the follow-up to the charming hit the Noortwyck, the chef Andrew Quinn and the sommelier Cedric Nicaise go big.`\
 https://www.nytimes.com/2026/12/23/dining/oriana-restaurant-review.html
-
-**Clint Eastwood Tributes: Steven Spielberg, Morgan Freeman and Others Remember Late Actor**\
-`Some of Hollywood’s biggest stars praised the actor, who died on Tuesday at 96, for his long and varied career as well as for his friendship.`\
-https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html
 
