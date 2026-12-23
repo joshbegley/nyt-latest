@@ -1,3 +1,7 @@
+**How the U.S. Blockade Has Crushed Iran’s Oil Exports**\
+`U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.`\
+https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html
+
 **Firm Backed by Emirati Royal Pulls Investment With Trump Family Crypto Firm**\
 `Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the country braces for heightened scrutiny from Congress next year.`\
 https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html
 **HBO’s ‘Harry Potter’ Series Bets on Millennial Nostalgia. Some Have Franchise Fatigue Instead.**\
 `HBO is betting big on millennial nostalgia with a new “Harry Potter” series. To some, the prospect of another adaptation of the original books sounds mostly exhausting.`\
 https://www.nytimes.com/2026/12/23/arts/television/harry-potter-fan-nostalgia-franchise-exhaustion.html
-
-**That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold**\
-`An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.`\
-https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html
 
