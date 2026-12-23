@@ -1,3 +1,7 @@
+**Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes**\
+`Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.`\
+https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
+
 **My Husband Has Cancer. Would It Be Wrong for Us to Have Another Child?**\
 `His prognosis is not rosy. He may have as little as a year or two to live.`\
 https://www.nytimes.com/2026/12/23/magazine/husband-cancer-adoption-ethics.html
