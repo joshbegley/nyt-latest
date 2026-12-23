@@ -22,7 +22,7 @@ https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html
 `News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.`\
 https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html
 
-**Prices Remained Elevated in November Despite Falling Energy Costs**\
+**Price Increases Kept Pressure on U.S. Consumers in November**\
 `The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.`\
 https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html
 
