@@ -1,3 +1,11 @@
+**Trump Signs a $1.4 Trillion Farm Bill**\
+`Plus, your Christmas weather. Here’s the latest at the end of Wednesday.`\
+https://www.nytimes.com/2026/12/23/briefing/farm-iran-emirati-venezuela.html
+
+**U.S. and China Extend Trade Truce to July**\
+`The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.`\
+https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html
+
 **When Can We Say We Overreacted About Smartphones?**\
 `The social-media theory of teenage despair is falling apart.`\
 https://www.nytimes.com/2026/12/23/opinion/smartphones-social-media-teenagers.html
