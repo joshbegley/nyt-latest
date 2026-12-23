@@ -1,3 +1,7 @@
+**A Holiday Cocktail with British Roots**\
+`Your guests are sure to delight in this apple-forward variation on a sidecar, the recipe for which comes from Bar Shrimp in Manchester.`\
+https://www.nytimes.com/2026/12/23/t-magazine/winter-cocktail-apple-cart.html
+
 **Judge Temporarily Pauses Trump Administration Effort to Deport Thousands of Somali Refugees**\
 `The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.`\
 https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/realestate/sara-story-gramercy-park-home.html
 **Which $975,000 Home Would You Choose?**\
 `This week’s properties are a Spanish Colonial in Tucson, Ariz., an Italianate home in Newport, Ky., and a Spanish Revival house in Long Beach, Calif.`\
 https://www.nytimes.com/2026/12/23/realestate/homes-for-sale-in-tucson-newport-ky-long-beach-ca.html
-
-**We’re Shaming Celebrities for the Wrong Things**\
-`Look at the companies and executives behind the curtain.`\
-https://www.nytimes.com/2026/12/23/opinion/shaming-celebrities-kaling-glp1-ro.html
 
