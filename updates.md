@@ -1,3 +1,7 @@
+**In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding**\
+`Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.`\
+https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html
+
 **Hollywood’s New King Wants You to Have a Good Cry**\
 `“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.`\
 https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html
