@@ -1,3 +1,7 @@
+**New York Restricts Large Data Centers Through the End of 2027**\
+`The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.`\
+https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html
+
 **Diesel Prices Dip Below $5 for First Time in Months**\
 `Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.`\
 https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/24/travel/things-to-do-madrid.html
 **Tom Friedman Names the Real Losers of the Iran War**\
 `The Opinion columnist Thomas L. Friedman doesn’t know who will win the Iran war, but he knows who will lose. Recently returned from the Persian Gulf, he explains why the region is gripped by “shock and dread,” why Trump will be eating crow and why Democrats shouldn’t defund the war.`\
 https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html
-
-**For Pilot Who Fled to Russia, a Life of Puzzling Turns**\
-`Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.`\
-https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html
 
