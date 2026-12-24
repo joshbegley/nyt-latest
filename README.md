@@ -108,7 +108,7 @@ https://www.nytimes.com/2026/12/24/movies/dune-part-three-visual-influences.html
 
 **Have You Found These Features in Your Phone’s Web Browser?**\
 `Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.`\
-https://www.nytimes.com/2026/12/24/technology/personaltech/have-you-found-these-features-in-your-phones-web-browser.html
+https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html
 
 **Lily Collins and Ashley Park Say Au Revoir to ‘Emily in Paris’**\
 `The stars Lily Collins and Ashley Park discuss the final season and how they think the show will be remembered. “You don’t have to love something for it to make you smile,” Collins said.`\

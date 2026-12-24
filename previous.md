@@ -1,3 +1,35 @@
+**A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?**\
+`A biotech company claims to have brought prehistoric dire wolves back from extinction, but there was more to the wolves’ story than the company initially revealed.`\
+https://www.nytimes.com/2026/12/24/podcasts/the-daily/dire-wolf-extinction-bioscience.html
+
+**NYT Connections Answers for December 25, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
+https://www.nytimes.com/2026/12/24/crosswords/connections-companion-1293.html
+
+**Did This Company Really Revive the Dire Wolf?**\
+`Despite a splashy rollout and lots of initial excitement over a company’s claims that it had brought the dire wolf back from extinction, a New York Times investigation raises new questions. Carl Zimmer, a science columnist for The Times and one of the reporters behind the investigation, joins “The Daily” to talk about what it found.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011361500/did-this-company-really-revive-the-dire-wolf.html
+
+**Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf**\
+`What a columnist learned on a recent trip to the region.`\
+https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html
+
+**Grand Theft Auto: A New Holiday Tradition for the Family**\
+`A video game prompts players to do more than just steal cars.`\
+https://www.nytimes.com/2026/12/24/opinion/grand-theft-auto-christmas-family.html
+
+**Today’s Wordle HInts for December 25, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
+https://www.nytimes.com/2026/12/24/crosswords/wordle-review-2015.html
+
+**Poverty. Simplicity. Plain Speech. Big Tech Could Learn From This Saint.**\
+`The attributes of St. Francis of Assisi make him the perfect counterpoint to the age of A.I.`\
+https://www.nytimes.com/2026/12/24/opinion/ai-st-francis-tech-silicon-valley.html
+
+**NYT Strands Hints for December 25, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
+https://www.nytimes.com/2026/12/24/crosswords/strands-sidekick-1027.html
+
 **The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On**\
 `A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.`\
 https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html
@@ -44,7 +76,7 @@ https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-rea
 
 **A Pilot’s Mystifying Path: From Promising Engineer to Fugitive in Russia**\
 `Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.`\
-https://www.nytimes.com/2026/12/24/us/a-pilots-mystifying-path-from-promising-engineer-to-fugitive-in-russia.html
+https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html
 
 **At Carnegie Hall, a Fresh-Faced Orchestra Plays Together**\
 `The New York String Orchestra is conducted by Michael Stern, son of the celebrated violinist Isaac Stern.`\
@@ -165,36 +197,4 @@ https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.htm
 **The Chilean Mining Town Swallowed Up by Its Own Success**\
 `Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.`\
 https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html
-
-**‘Harry Potter’ TV Series: What to Know**\
-`With fresh faces, deeper book lore and upgraded animatronics, here’s how a new HBO adaptation sets itself apart in a crowded world of wizardry.`\
-https://www.nytimes.com/2026/12/24/arts/television/harry-potter-tv-show.html
-
-**Why These Brits Are Prepping for Emergencies**\
-`In October, the British government unveiled a national disaster preparedness campaign, telling residents to stockpile supplies in case of emergency. We spoke to people who decided to listen — and some who were ahead of the curve.`\
-https://www.nytimes.com/video/world/europe/100000011320428/britain-emergency-preparedness-stockpiling.html
-
-**Trump May Have to Eat Crow on Iran**\
-`What the columnist Thomas L. Friedman learned on a recent trip to the Gulf.`\
-https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html
-
-**Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve**\
-`For the 10th year, Anderson Cooper and Andy Cohen will report live from Times Square, a tradition rooted in their friendship and the realization that they make a great team.`\
-https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html
-
-**NYT Spelling Bee Answers for December 24, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/24/crosswords/spelling-bee-forum.html
-
-**My Investigation Into This Strange British Christmas Sandwich**\
-`While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.`\
-https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html
-
-**Israel’s Gadi Eisenkot Has a Democracy Problem**\
-`From the founding of the state of Israel, several basic tenets of democracy were delayed.`\
-https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html
-
-**Quote of the Day: The High-Stakes Search for a State Christmas Tree**\
-`Quotation of the Day for Thursday, December 24, 2026.`\
-https://www.nytimes.com/2026/12/24/pageoneplus/quote-of-the-day-the-high-stakes-search-for-a-state-christmas-tree.html
 

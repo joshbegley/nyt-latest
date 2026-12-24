@@ -1,3 +1,39 @@
+**A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?**\
+`A biotech company claims to have brought prehistoric dire wolves back from extinction, but there was more to the wolves’ story than the company initially revealed.`\
+https://www.nytimes.com/2026/12/24/podcasts/the-daily/dire-wolf-extinction-bioscience.html
+
+**NYT Connections Answers for December 25, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
+https://www.nytimes.com/2026/12/24/crosswords/connections-companion-1293.html
+
+**Did This Company Really Revive the Dire Wolf?**\
+`Despite a splashy rollout and lots of initial excitement over a company’s claims that it had brought the dire wolf back from extinction, a New York Times investigation raises new questions. Carl Zimmer, a science columnist for The Times and one of the reporters behind the investigation, joins “The Daily” to talk about what it found.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011361500/did-this-company-really-revive-the-dire-wolf.html
+
+**Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf**\
+`What a columnist learned on a recent trip to the region.`\
+https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html
+
+**Grand Theft Auto: A New Holiday Tradition for the Family**\
+`A video game prompts players to do more than just steal cars.`\
+https://www.nytimes.com/2026/12/24/opinion/grand-theft-auto-christmas-family.html
+
+**Today’s Wordle HInts for December 25, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
+https://www.nytimes.com/2026/12/24/crosswords/wordle-review-2015.html
+
+**Poverty. Simplicity. Plain Speech. Big Tech Could Learn From This Saint.**\
+`The attributes of St. Francis of Assisi make him the perfect counterpoint to the age of A.I.`\
+https://www.nytimes.com/2026/12/24/opinion/ai-st-francis-tech-silicon-valley.html
+
+**NYT Strands Hints for December 25, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
+https://www.nytimes.com/2026/12/24/crosswords/strands-sidekick-1027.html
+
+**A Pilot’s Mystifying Path: From Promising Engineer to Fugitive in Russia**\
+`Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.`\
+https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html
+
 **The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On**\
 `A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.`\
 https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html
