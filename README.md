@@ -1,3 +1,11 @@
+**Brits Put Apple Crumble in a Sandwich and Call It Christmas. Why?**\
+`While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.`\
+https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html
+
+**The Biggest Problem for Israel’s New Prime Minister? Democracy.**\
+`From the founding of the state of Israel, several basic tenets of democracy were delayed.`\
+https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html
+
 **Quote of the Day: The High-Stakes Search for a State Christmas Tree**\
 `Quotation of the Day for Thursday, December 24, 2026.`\
 https://www.nytimes.com/2026/12/24/pageoneplus/quote-of-the-day-the-high-stakes-search-for-a-state-christmas-tree.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/magazine/husband-cancer-adoption-ethics.html
 **How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map**\
 `Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.`\
 https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
-
-**Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99**\
-`As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”`\
-https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html
-
-**A Guide to the Tarantino-verse**\
-`With the release of “The Further Mis-Adventures of Cliff Booth,” a look at the people, places and products that reappear in Quentin Tarantino’s writing.`\
-https://www.nytimes.com/2026/12/23/movies/tarantino-movie-guide.html
 
