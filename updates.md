@@ -1,3 +1,7 @@
+**Our Critic’s Best Songs of 2026**\
+`It’s time: Our critic Jon Caramanica breaks down his best songs of 2026.`\
+https://www.nytimes.com/video/podcasts/100000011364945/our-critics-best-songs-of-2026.html
+
 **What We Learned in 2026**\
 `The journalism that most stood out to you, from Trump to Nvidia to Artemis II.`\
 https://www.nytimes.com/2026/12/24/insider/what-we-learned-in-2026.html
