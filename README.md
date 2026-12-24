@@ -1,10 +1,10 @@
-**The Biggest Problem for Israel’s New Prime Minister? Democracy.**\
-`From the founding of the state of Israel, several basic tenets of democracy were delayed.`\
-https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html
-
 **My Investigation Into This Strange British Christmas Sandwich**\
 `While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.`\
 https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html
+
+**Israel’s Gadi Eisenkot Has a Democracy Problem**\
+`From the founding of the state of Israel, several basic tenets of democracy were delayed.`\
+https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html
 
 **Quote of the Day: The High-Stakes Search for a State Christmas Tree**\
 `Quotation of the Day for Thursday, December 24, 2026.`\
