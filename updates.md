@@ -1,3 +1,7 @@
+**For Pilot Who Fled to Russia, a Life of Puzzling Turns**\
+`Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.`\
+https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html
+
 **T Magazine’s Favorite Food Stories of 2026: Dining Trends, Recipes and More**\
 `A sampling of T Magazine’s favorite dining trends, recipes and dishes.`\
 https://www.nytimes.com/2026/12/24/t-magazine/favorite-recipes-food-trends.html

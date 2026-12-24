@@ -90,7 +90,7 @@ https://www.nytimes.com/interactive/2026/12/24/travel/things-to-do-madrid.html
 `The Opinion columnist Thomas L. Friedman doesn’t know who will win the Iran war, but he knows who will lose. Recently returned from the Persian Gulf, he explains why the region is gripped by “shock and dread,” why Trump will be eating crow and why Democrats shouldn’t defund the war.`\
 https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html
 
-**A Pilot’s Mystifying Path: From Promising Engineer to Fugitive in Russia**\
+**For Pilot Who Fled to Russia, a Life of Puzzling Turns**\
 `Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.`\
 https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html
 
