@@ -1,3 +1,7 @@
+**Homes for Sale in New York and New Jersey**\
+`This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
+https://www.nytimes.com/2026/12/24/realestate/housing-market-near-new-york-city.html
+
 **Why A.I. Cultural Norms May Change in 2027**\
 `Despite his preference for human-made art, P.J. Vogt, the host of the podcast “Search Engine,” predicted that A.I. generated music and video games will be more accepted in 2027.`\
 https://www.nytimes.com/video/technology/100000011364137/why-ai-cultural-norms-may-change-in-2027.html
