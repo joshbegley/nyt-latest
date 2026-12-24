@@ -1,3 +1,7 @@
+**3 Workers Killed at Warehouse Construction Site Near Laredo, Texas**\
+`Three other workers were injured and taken to hospitals. They were part of a crew building a concrete warehouse outside Laredo when the walls came down, the authorities said.`\
+https://www.nytimes.com/2026/12/23/us/warehouse-collapse-laredo-texas.html
+
 **Trump Administration Pulls the Visas of Several Guatemalan Politicians**\
 `On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.`\
 https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html
 **Why Martha Graham Is Still Radical**\
 `One hundred years ago, the great choreographer created a new American art form that prized female empowerment. Her work still burns brightly.`\
 https://www.nytimes.com/interactive/2026/12/23/arts/martha-graham-modern-dance-centennial.html
-
-**The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.**\
-`With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.`\
-https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html
 

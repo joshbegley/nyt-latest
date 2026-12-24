@@ -1,3 +1,7 @@
+**3 Workers Killed at Warehouse Construction Site Near Laredo, Texas**\
+`Three other workers were injured and taken to hospitals. They were part of a crew building a concrete warehouse outside Laredo when the walls came down, the authorities said.`\
+https://www.nytimes.com/2026/12/23/us/warehouse-collapse-laredo-texas.html
+
 **Trump Administration Pulls the Visas of Several Guatemalan Politicians**\
 `On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.`\
 https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html
