@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 24, 2026**\
+`David J. Kahn’s puzzle is one for the books.`\
+https://www.nytimes.com/2026/12/23/crosswords/daily-puzzle-2026-12-24.html
+
 **Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood**\
 `Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.`\
 https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html
 **Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes**\
 `Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.`\
 https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
-
-**What to Know About Cyberattacks Fueled by A.I. Tools Like Artex**\
-`A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.`\
-https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html
 
