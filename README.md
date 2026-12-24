@@ -1,3 +1,15 @@
+**Christmas Truce in Ukraine Mostly Holds, So Far**\
+`The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.`\
+https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
+
+**The Veggie, in Review (Part I)**\
+`These are the meatless recipes that charmed you the most in 2026.`\
+https://www.nytimes.com/2026/12/24/dining/the-veggie-in-review-part-i.html
+
+**$100 Million Lawsuit Filed Against Mother of Bend School Shooter**\
+`The suit is the first of what are likely to be several by surviving families, some of which are expected to target gun manufacturers and social media platforms.`\
+https://www.nytimes.com/2026/12/24/us/bend-school-shooting-100-million-lawsuit-mother.html
+
 **Eastwood’s Life and Legacy Beyond the Movie Myths**\
 `Readers share their appreciation of the life and career of Clint Eastwood, who died on Tuesday. Also: Migrants and the Santa Claus spirit.`\
 https://www.nytimes.com/2026/12/24/opinion/eastwood-legacy.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-eas
 **250 Years Ago, Washington Crossed the Delaware — With a Lot of Help**\
 `As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.`\
 https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html
-
-**How Box Office Helps (or Hurts) Oscar Prospects**\
-`High-grossing movies like “Project Hail Mary” can become serious contenders with an academy that wants to resonate with moviegoers.`\
-https://www.nytimes.com/2026/12/24/movies/oscars-box-office-project-hail-mary-you-can-see-everything-oddyssee.html
-
-**How a Cafeteria and a Sarcophagus Inspired the Look of ‘Dune: Part Three’**\
-`The production designer Patrice Vermette explains the unusual sources that influenced the imagery for the final film in the series.`\
-https://www.nytimes.com/2026/12/24/movies/dune-part-three-visual-influences.html
-
-**Have You Found These Features in Your Phone’s Web Browser?**\
-`Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.`\
-https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html
 
