@@ -1,3 +1,7 @@
+**Stormy Weather**\
+`We look at the forecast for the holidays.`\
+https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html
+
 **Singapore to Bring Criminal Charges Against Megaspeed**\
 `The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.`\
 https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html
