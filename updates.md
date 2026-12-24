@@ -1,3 +1,7 @@
+**Trump Administration Pulls the Visas of Several Guatemalan Politicians**\
+`On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.`\
+https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html
+
 **Trump Signs Farm Bill Into Law After Delays From SNAP Cuts**\
 `On Wednesday, President Trump signed a sweeping bipartisan farm bill into law after a lengthy standoff in Congress. Lawmakers stalled the bill to delay Republican-led cuts to food stamp programs.`\
 https://www.nytimes.com/video/us/politics/100000011364182/trump-farm-bill-snap.html
