@@ -1,3 +1,7 @@
+**Trump Signs Farm Bill Into Law After Delays From SNAP Cuts**\
+`On Wednesday, President Trump signed a sweeping bipartisan farm bill into law after a lengthy standoff in Congress. Lawmakers stalled the bill to delay Republican-led cuts to food stamp programs.`\
+https://www.nytimes.com/video/us/politics/100000011364182/trump-farm-bill-snap.html
+
 **Aron Kay Has Died. He Took Aim at the Powerful — With Pies.**\
 `He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.`\
 https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html
