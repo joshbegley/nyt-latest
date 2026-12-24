@@ -1,3 +1,7 @@
+**A.I. Models Gave Sound Health Advice, Until They Faced Pushback**\
+`A new study raises concerns about how A.I. models respond to emergency medical scenarios, though the research has limitations.`\
+https://www.nytimes.com/2026/12/24/well/ai-chatbot-medical-advice-openai.html
+
 **OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding**\
 `An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.`\
 https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html
 **At Carnegie Hall, a Fresh-Faced Orchestra Plays Together**\
 `The New York String Orchestra is conducted by Michael Stern, son of the celebrated violinist Isaac Stern.`\
 https://www.nytimes.com/2026/12/24/nyregion/new-york-string-orchestra-carnegie-hall.html
-
-**12 Sparkling Wines for Celebrations and More**\
-`The party won’t be complete without bubbly, but prices are rising. Here are six superb Champagnes and six cheaper alternatives that are no less good.`\
-https://www.nytimes.com/2026/12/24/dining/drinks/sparkling-wines.html
 
