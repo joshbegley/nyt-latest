@@ -1,3 +1,11 @@
+**Wet, Soggy Christmas Eve Makes Canceled Events Pile Up**\
+`A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.`\
+https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html
+
+**Police Say Man Was Fatally Attacked on Subway in Late November**\
+`Arnulfo Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.`\
+https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html
+
 **New York Restricts Large Data Centers Through the End of 2027**\
 `The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.`\
 https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html
