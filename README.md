@@ -1,3 +1,7 @@
+**Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood**\
+`Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.`\
+https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html
+
 **3 Workers Killed at Warehouse Construction Site Near Laredo, Texas**\
 `Three other workers were injured and taken to hospitals. They were part of a crew building a concrete warehouse outside Laredo when the walls came down, the authorities said.`\
 https://www.nytimes.com/2026/12/23/us/warehouse-collapse-laredo-texas.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.
 **What to Know About Cyberattacks Fueled by A.I. Tools Like Artex**\
 `A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.`\
 https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html
-
-**Why Martha Graham Is Still Radical**\
-`One hundred years ago, the great choreographer created a new American art form that prized female empowerment. Her work still burns brightly.`\
-https://www.nytimes.com/interactive/2026/12/23/arts/martha-graham-modern-dance-centennial.html
 
