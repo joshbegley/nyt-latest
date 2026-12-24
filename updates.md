@@ -1,3 +1,7 @@
+**Have You Found These Features in Your Phone’s Web Browser?**\
+`Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.`\
+https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html
+
 **A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?**\
 `A biotech company claims to have brought prehistoric dire wolves back from extinction, but there was more to the wolves’ story than the company initially revealed.`\
 https://www.nytimes.com/2026/12/24/podcasts/the-daily/dire-wolf-extinction-bioscience.html

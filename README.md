@@ -84,7 +84,7 @@ https://www.nytimes.com/2026/12/24/nyregion/new-york-string-orchestra-carnegie-h
 
 **12 Sparkling Wines for Celebrations and More**\
 `The party won’t be complete without bubbly, but prices are rising. Here are six superb Champagnes and six cheaper alternatives that are no less good.`\
-https://www.nytimes.com/2026/12/24/dining/drinks/12-sparkling-wines-for-celebrations-and-more.html
+https://www.nytimes.com/2026/12/24/dining/drinks/sparkling-wines.html
 
 **Homes for Sale in New York and New Jersey**\
 `This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
