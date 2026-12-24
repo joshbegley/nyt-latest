@@ -1,3 +1,7 @@
+**What We Learned in 2026**\
+`The journalism that most stood out to you, from Trump to Nvidia to Artemis II.`\
+https://www.nytimes.com/2026/12/24/insider/what-we-learned-in-2026.html
+
 **Suicide Bombing Kills at Least 21 at Funeral in Pakistan**\
 `There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.`\
 https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/realestate/ireland-christmas-day-house-raffle
 **How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi**\
 `Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.`\
 https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html
-
-**Where Social Disparities Tie Closely to Fire Vulnerability**\
-`FEMA data reveals higher risk in several Southern states.`\
-https://www.nytimes.com/2026/12/24/realestate/social-disparity-fire-deaths-fema.html
 
