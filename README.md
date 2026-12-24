@@ -79,7 +79,7 @@ https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-sp
 https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html
 
 **Luciana Arrighi Has Died. Her Sets Brought Historical Dramas to Life.**\
-`She won an Academy Award for her production design for “Howard’s End” and was nominated for her work on two other films.`\
+`She won an Academy Award for her production design for “Howards End” and was nominated for her work on two other films.`\
 https://www.nytimes.com/2026/12/24/movies/luciana-arrighi-dead.html
 
 **Clint Eastwood’s Best Movie Quotes, From ‘Make My Day’ to ‘Do I Feel Lucky?’**\
