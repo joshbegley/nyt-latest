@@ -1,3 +1,7 @@
+**Eastwood’s Life and Legacy Beyond the Movie Myths**\
+`Readers share their appreciation of the life and career of Clint Eastwood, who died on Tuesday. Also: Migrants and the Santa Claus spirit.`\
+https://www.nytimes.com/2026/12/24/opinion/eastwood-legacy.html
+
 **‘Artificial’ Review: To Serve Man**\
 `Andrew Garfield leads a superb cast as Sam Altman in Luca Guadagnino’s darkly funny cautionary tale about the company OpenAI and the world it’s remaking.`\
 https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/movies/dune-part-three-visual-influences.html
 **Have You Found These Features in Your Phone’s Web Browser?**\
 `Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.`\
 https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html
-
-**Lily Collins and Ashley Park Say Au Revoir to ‘Emily in Paris’**\
-`The stars Lily Collins and Ashley Park discuss the final season and how they think the show will be remembered. “You don’t have to love something for it to make you smile,” Collins said.`\
-https://www.nytimes.com/2026/12/24/arts/television/emily-in-paris-final-season.html
 

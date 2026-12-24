@@ -1,3 +1,7 @@
+**Eastwood’s Life and Legacy Beyond the Movie Myths**\
+`Readers share their appreciation of the life and career of Clint Eastwood, who died on Tuesday. Also: Migrants and the Santa Claus spirit.`\
+https://www.nytimes.com/2026/12/24/opinion/eastwood-legacy.html
+
 **‘Artificial’ Review: To Serve Man**\
 `Andrew Garfield leads a superb cast as Sam Altman in Luca Guadagnino’s darkly funny cautionary tale about the company OpenAI and the world it’s remaking.`\
 https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html
