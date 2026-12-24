@@ -1,3 +1,7 @@
+**T Magazine’s Favorite Food Stories of 2026: Dining Trends, Recipes and More**\
+`A sampling of T Magazine’s favorite dining trends, recipes and dishes from 2026.`\
+https://www.nytimes.com/2026/12/24/t-magazine/favorite-recipes-food-trends.html
+
 **Suicide Bombing Kills at Least 21 at Funeral in Pakistan**\
 `There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.`\
 https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
