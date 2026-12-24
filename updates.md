@@ -1,3 +1,7 @@
+**To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games**\
+`These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.`\
+https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html
+
 **For Pilot Who Fled to Russia, a Life of Puzzling Turns**\
 `Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.`\
 https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html
