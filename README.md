@@ -1,3 +1,7 @@
+**Stormy Weather**\
+`We look at the forecast for the holidays.`\
+https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html
+
 **Singapore to Bring Criminal Charges Against Megaspeed**\
 `The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.`\
 https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/books/review/by-the-book-best-of-the-year.htm
 **The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer**\
 `Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.`\
 https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html
-
-**In 2027, Record Your Customer Service Calls to Avoid Travel Hiccups**\
-`This year, readers complained about conversations with cruise lines, hotels, airlines and more, but had no proof of what anyone said. Let’s try something new.`\
-https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html
 
