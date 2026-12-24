@@ -1,3 +1,7 @@
+**A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist**\
+`A Long Island couple stumbled upon a long-lost first edition of the Melville classic. The New York Public Library wants it back.`\
+https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html
+
 **Hogarth and the Art of Embarrassment**\
 `The British cynic’s engravings, on view at Yale, are like a slow-motion blooper reel of striving and failure.`\
 https://www.nytimes.com/2026/12/24/arts/design/hogarth-nathan-fielder-embarrassment.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/pageoneplus/quote-of-the-day-the-high-stakes-
 **From the Front Page: Apollo 8 Astronauts Orbit the Moon on Dec. 24, 1968**\
 `Frank Borman, James Lovell and William Anders became the first people to reach lunar orbit.`\
 https://www.nytimes.com/2026/12/24/learning/from-the-front-page-apollo-8-astronauts-orbit-the-moon-on-dec-24-1968.html
-
-**Judge Dismisses Lawsuit Against Trump Presidential Library**\
-`A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”`\
-https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html
 
