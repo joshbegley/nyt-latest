@@ -1,3 +1,7 @@
+**Wet, Soggy Christmas Eve Makes Canceled Events Pile Up**\
+`A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.`\
+https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html
+
 **New York Restricts Large Data Centers Through the End of 2027**\
 `The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.`\
 https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html
@@ -75,7 +79,7 @@ https://www.nytimes.com/video/technology/100000011364137/why-ai-cultural-norms-m
 https://www.nytimes.com/2026/12/24/opinion/christmas-playlist-music-record-store-family.html
 
 **Police Say Man Was Fatally Attacked on Subway in Late November**\
-`Arnulso Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.`\
+`Arnulfo Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.`\
 https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html
 
 **Our Critic’s Best Songs of 2026**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-sc
 **36 Hours in Madrid: Things to Do and See**\
 `Immigrants and young returnees are bringing fresh energy to the capital city, with hip wine bars and experimental restaurants that serve up surprising new takes on Spanish traditions.`\
 https://www.nytimes.com/interactive/2026/12/24/travel/things-to-do-madrid.html
-
-**Tom Friedman Names the Real Losers of the Iran War**\
-`The Opinion columnist Thomas L. Friedman doesn’t know who will win the Iran war, but he knows who will lose. Recently returned from the Persian Gulf, he explains why the region is gripped by “shock and dread,” why Trump will be eating crow and why Democrats shouldn’t defund the war.`\
-https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html
 
