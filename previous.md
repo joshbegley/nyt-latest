@@ -1,8 +1,12 @@
+**Pentagon Seeks Bigger Role for Industry in Military Cyber Operations**\
+`A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.`\
+https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html
+
 **In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding**\
 `Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.`\
 https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html
 
-**Hollywood’s New King Wants You to Have a Good Cry**\
+**What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King**\
 `“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.`\
 https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html
 
@@ -79,7 +83,7 @@ https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-sp
 https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html
 
 **Luciana Arrighi Has Died. Her Sets Brought Historical Dramas to Life.**\
-`She won an Academy Award for her production design for “Howard’s End” and was nominated for her work on two other films.`\
+`She won an Academy Award for her production design for “Howards End” and was nominated for her work on two other films.`\
 https://www.nytimes.com/2026/12/24/movies/luciana-arrighi-dead.html
 
 **Clint Eastwood’s Best Movie Quotes, From ‘Make My Day’ to ‘Do I Feel Lucky?’**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/realestate/social-disparity-fire-deaths-fema.
 **Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story**\
 `The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.`\
 https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html
-
-**How Trump Found a U.N. Partner for His Deportation Campaign**\
-`Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.`\
-https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html
 

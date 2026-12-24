@@ -1,3 +1,15 @@
+**Pentagon Seeks Bigger Role for Industry in Military Cyber Operations**\
+`A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.`\
+https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html
+
+**What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King**\
+`“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.`\
+https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html
+
+**Luciana Arrighi Has Died. Her Sets Brought Historical Dramas to Life.**\
+`She won an Academy Award for her production design for “Howards End” and was nominated for her work on two other films.`\
+https://www.nytimes.com/2026/12/24/movies/luciana-arrighi-dead.html
+
 **In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding**\
 `Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.`\
 https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html

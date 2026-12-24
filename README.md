@@ -1,3 +1,7 @@
+**Suicide Bombing Kills at Least 21 at Funeral in Pakistan**\
+`There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.`\
+https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
+
 **Pentagon Seeks Bigger Role for Industry in Military Cyber Operations**\
 `A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.`\
 https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavi
 **Where Social Disparities Tie Closely to Fire Vulnerability**\
 `FEMA data reveals higher risk in several Southern states.`\
 https://www.nytimes.com/2026/12/24/realestate/social-disparity-fire-deaths-fema.html
-
-**Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story**\
-`The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.`\
-https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html
 
