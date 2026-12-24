@@ -1,3 +1,7 @@
+**Trump Says He Plans to Sign Chip Control Legislation**\
+`President Trump, who has said that the bipartisan legislation could cause a trade war, had been noncommittal about whether he would sign the bill into law.`\
+https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
+
 **Wet, Soggy Christmas Eve Makes Canceled Events Pile Up**\
 `A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.`\
 https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html

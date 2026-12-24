@@ -1,3 +1,7 @@
+**Trump Says He Plans to Sign Chip Control Legislation**\
+`President Trump, who has said that the bipartisan legislation could cause a trade war, had been noncommittal about whether he would sign the bill into law.`\
+https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
+
 **Wet, Soggy Christmas Eve Makes Canceled Events Pile Up**\
 `A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.`\
 https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/nyregion/mario-lanza-museum-philadelphia-oper
 **Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught**\
 `The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.`\
 https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html
-
-**36 Hours in Madrid: Things to Do and See**\
-`Immigrants and young returnees are bringing fresh energy to the capital city, with hip wine bars and experimental restaurants that serve up surprising new takes on Spanish traditions.`\
-https://www.nytimes.com/interactive/2026/12/24/travel/things-to-do-madrid.html
 
