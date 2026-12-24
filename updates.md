@@ -1,3 +1,7 @@
+**Michael Holroyd Has Died. He Injected Biographies With Literary Flair.**\
+`An eminent biographer of authors and artists, he helped revitalize the genre by not shying away from topics like money and sex. He was 91.`\
+https://www.nytimes.com/2026/12/24/books/michael-holroyd-dead.html
+
 **Heavy Rain and Strong Winds Along East Coast Disrupts Holiday Travel**\
 `A storm brought heavy rain and strong winds across the East Coast, disrupting holiday travelers. Thousands of flights were delayed nationwide.`\
 https://www.nytimes.com/video/weather/100000011365295/storms-christmas-travel-rain-wind.html
