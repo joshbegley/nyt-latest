@@ -1,3 +1,7 @@
+**Judge Dismisses Lawsuit Against Trump Presidential Library**\
+`A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”`\
+https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html
+
 **NYT Crossword Answers for Dec. 24, 2026**\
 `David J. Kahn’s puzzle is one for the books.`\
 https://www.nytimes.com/2026/12/23/crosswords/daily-puzzle-2026-12-24.html
