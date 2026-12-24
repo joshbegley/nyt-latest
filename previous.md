@@ -19,7 +19,7 @@ https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-develop
 https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html
 
 **Trump Says He Plans to Sign AI Chip Exports Control Bill**\
-`President Trump, who has said that the bipartisan legislation could lead to a trade war, told NBC News on Thursday that it could “cause lots of problems” but that he would sign it.`\
+`President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.`\
 https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
 
 **Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up**\

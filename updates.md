@@ -1,3 +1,7 @@
+**Trump Says He Plans to Sign AI Chip Exports Control Bill**\
+`President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.`\
+https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
+
 **In Venice, a Home That Nods to the City’s Surprisingly Modern Past**\
 `Inhabited by an architect couple for more than 50 years, the 15th-century apartment combines a reverence for antiquity with a sense of experimentation.`\
 https://www.nytimes.com/2026/12/24/t-magazine/palazzo-zacco-venice-pastor-michelotto.html
