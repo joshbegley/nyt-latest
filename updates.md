@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 24, 2026**\
+`David J. Kahn’s puzzle is one for the books.`\
+https://www.nytimes.com/2026/12/23/crosswords/daily-puzzle-2026-12-24.html
+
 **Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood**\
 `Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.`\
 https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html
