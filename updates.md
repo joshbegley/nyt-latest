@@ -1,3 +1,7 @@
+**Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood**\
+`Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.`\
+https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html
+
 **3 Workers Killed at Warehouse Construction Site Near Laredo, Texas**\
 `Three other workers were injured and taken to hospitals. They were part of a crew building a concrete warehouse outside Laredo when the walls came down, the authorities said.`\
 https://www.nytimes.com/2026/12/23/us/warehouse-collapse-laredo-texas.html
