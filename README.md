@@ -143,7 +143,7 @@ https://www.nytimes.com/2026/12/24/movies/coward-review.html
 https://www.nytimes.com/2026/12/24/movies/spin-wars-review-a-vicious-cycle.html
 
 **To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games**\
-`The games were designed to measure the progress of artificial intelligence. In just months, the top scores went from 0.5 percent to 100 percent. We break down how.`\
+`These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.`\
 https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html
 
 **Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run**\
