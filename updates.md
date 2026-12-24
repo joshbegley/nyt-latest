@@ -1,3 +1,7 @@
+**Trump May Have to Eat Crow on Iran**\
+`What the columnist Thomas L. Friedman learned on a recent trip to the Gulf.`\
+https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html
+
 **Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve**\
 `For the 10th year, Anderson Cooper and Andy Cohen will report live from Times Square, a tradition rooted in their friendship and the realization that they make a great team.`\
 https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html
