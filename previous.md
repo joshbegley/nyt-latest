@@ -1,3 +1,7 @@
+**OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding**\
+`An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.`\
+https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html
+
 **Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities**\
 `President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.`\
 https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/nyregion/new-york-string-orchestra-carnegie-h
 **12 Sparkling Wines for Celebrations and More**\
 `The party won’t be complete without bubbly, but prices are rising. Here are six superb Champagnes and six cheaper alternatives that are no less good.`\
 https://www.nytimes.com/2026/12/24/dining/drinks/sparkling-wines.html
-
-**How Trump’s White House Ballroom Project Exposed Closely Guarded White House Secrets**\
-`The precise locations of a historic bomb shelter and other hidden White House structures were revealed during excavation for the president’s East Wing ballroom.`\
-https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html
 
