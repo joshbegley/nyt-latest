@@ -1,3 +1,7 @@
+**Trump Administration Pulls the Visas of Several Guatemalan Politicians**\
+`On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.`\
+https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html
+
 **Trump Signs Farm Bill Into Law After Delays From SNAP Cuts**\
 `On Wednesday, President Trump signed a sweeping bipartisan farm bill into law after a lengthy standoff in Congress. Lawmakers stalled the bill to delay Republican-led cuts to food stamp programs.`\
 https://www.nytimes.com/video/us/politics/100000011364182/trump-farm-bill-snap.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/23/arts/martha-graham-modern-dance-c
 **The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.**\
 `With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.`\
 https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html
-
-**Hezbollah Supporters Shut Main Route to Beirut Airport**\
-`Three weeks into a standoff with the Lebanese government over the disarmament of the militant group Hezbollah, its supporters sealed off roads across Beirut on Wednesday, blocking traffic and shutting down the main route to the airport.`\
-https://www.nytimes.com/video/world/middleeast/100000011362820/hezbollah-protests-roads-airport-beirut-lebanon.html
 
