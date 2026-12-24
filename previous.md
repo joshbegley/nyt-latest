@@ -1,3 +1,7 @@
+**Clint Eastwood Was the Original Embattled White Man**\
+`Many of his films featured lone white male protagonists who faced down hippies, radicals, feminists, minorities, gays and overly ambitious career women.`\
+https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html
+
 **In Venice, a Home That Nods to the City’s Surprisingly Modern Past**\
 `Inhabited by an architect couple for more than 50 years, the 15th-century apartment combines a reverence for antiquity with a sense of experimentation.`\
 https://www.nytimes.com/2026/12/24/t-magazine/palazzo-zacco-venice-pastor-michelotto.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-
 **Hogarth and the Art of Embarrassment**\
 `The British cynic’s engravings, on view at Yale, are like a slow-motion blooper reel of striving and failure.`\
 https://www.nytimes.com/2026/12/24/arts/design/hogarth-nathan-fielder-embarrassment.html
-
-**A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test**\
-`As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.`\
-https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html
 

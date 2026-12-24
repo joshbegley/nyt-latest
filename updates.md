@@ -1,3 +1,7 @@
+**Clint Eastwood Was the Original Embattled White Man**\
+`Many of his films featured lone white male protagonists who faced down hippies, radicals, feminists, minorities, gays and overly ambitious career women.`\
+https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html
+
 **Trump Says He Plans to Sign AI Chip Exports Control Bill**\
 `President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.`\
 https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
