@@ -1,3 +1,7 @@
+**Aron Kay Has Died. He Took Aim at the Powerful — With Pies.**\
+`He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.`\
+https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html
+
 **After Subway Killing of Jacky Liang, NY Congresswoman Calls for Federal Action**\
 `Representative Grace Meng announced a push for federal funding to support transit safety and anti-violence efforts in response to the fatal beating of Liang Jiecai.`\
 https://www.nytimes.com/2026/12/23/nyregion/subway-safety-jacky-liang-meng.html

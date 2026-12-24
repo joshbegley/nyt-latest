@@ -1,3 +1,7 @@
+**Trump Signs Farm Bill Into Law After Delays From SNAP Cuts**\
+`On Wednesday, President Trump signed a sweeping bipartisan farm bill into law after a lengthy standoff in Congress. Lawmakers stalled the bill to delay Republican-led cuts to food stamp programs.`\
+https://www.nytimes.com/video/us/politics/100000011364182/trump-farm-bill-snap.html
+
 **Aron Kay Has Died. He Took Aim at the Powerful — With Pies.**\
 `He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.`\
 https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-n
 **Hezbollah Supporters Shut Main Route to Beirut Airport**\
 `Three weeks into a standoff with the Lebanese government over the disarmament of the militant group Hezbollah, its supporters sealed off roads across Beirut on Wednesday, blocking traffic and shutting down the main route to the airport.`\
 https://www.nytimes.com/video/world/middleeast/100000011362820/hezbollah-protests-roads-airport-beirut-lebanon.html
-
-**My Adult Son Eats Like an Animal, Even at Holiday Dinners. Help!**\
-`A reader wonders how to broach her nearly 30-year-old son’s unbecoming zeal at the dining table, the source of many rushed and unsociable holiday meals.`\
-https://www.nytimes.com/2026/12/23/style/table-manners-adult-children.html
 
