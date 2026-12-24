@@ -1,3 +1,11 @@
+**How Period Products, and Women's Lives, Have Evolved Over the Years**\
+`From sea sponges to menstrual cups, changes to period products reveal much more than just personal preferences`\
+https://www.nytimes.com/interactive/2026/12/24/style/period-products-changes-pads-menstrual-cups.html
+
+**Suicide Bombing Kills at Least 21 at Funeral in Pakistan**\
+`Pakistan had one its deadliest attacks in recent years after a suicide bombing targeted a funeral in a village near the country’s border with Afghanistan.`\
+https://www.nytimes.com/video/world/asia/100000011364868/pakistan-funeral-attack-taliban.html
+
 **The Big Climate Stories You May Have Missed**\
 `Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.`\
 https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/24/arts/television/emily-in-paris-final-season.h
 **‘Mr. Irrelevant’ Review: The Last One Picked**\
 `This sports drama starring David Corenswet is based on the life of the New York Giants football player John Tuggle, who died at age 25.`\
 https://www.nytimes.com/2026/12/24/movies/mr-irrelevant-review.html
-
-**‘Coward’ Review: Love and Heartache on the Belgian Front**\
-`A farmworker and a tailor find romance on the front lines during World War I in this sensitive, perceptive drama.`\
-https://www.nytimes.com/2026/12/24/movies/coward-review.html
-
-**‘Spin Wars’ Review: A Vicious Cycle**\
-`This documentary from Philip Byron dissects the cutthroat competition and extracurricular scandals that characterized cycling studios.`\
-https://www.nytimes.com/2026/12/24/movies/spin-wars-review-a-vicious-cycle.html
 

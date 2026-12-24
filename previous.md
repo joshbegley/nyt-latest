@@ -1,3 +1,7 @@
+**The Big Climate Stories You May Have Missed**\
+`Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.`\
+https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html
+
 **The Supreme Court’s Mixed Record on Respecting Precedent**\
 `The current court overturns relatively few rulings. When it does, though, it veers right.`\
 https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/movies/coward-review.html
 **‘Spin Wars’ Review: A Vicious Cycle**\
 `This documentary from Philip Byron dissects the cutthroat competition and extracurricular scandals that characterized cycling studios.`\
 https://www.nytimes.com/2026/12/24/movies/spin-wars-review-a-vicious-cycle.html
-
-**To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games**\
-`These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.`\
-https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html
 

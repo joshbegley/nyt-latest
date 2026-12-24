@@ -1,3 +1,7 @@
+**The Big Climate Stories You May Have Missed**\
+`Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.`\
+https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html
+
 **The Supreme Court’s Mixed Record on Respecting Precedent**\
 `The current court overturns relatively few rulings. When it does, though, it veers right.`\
 https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html
