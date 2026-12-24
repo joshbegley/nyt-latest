@@ -1,3 +1,7 @@
+**Trump May Have to Eat Crow on Iran**\
+`What the columnist Thomas L. Friedman learned on a recent trip to the Gulf.`\
+https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html
+
 **Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve**\
 `For the 10th year, Anderson Cooper and Andy Cohen will report live from Times Square, a tradition rooted in their friendship and the realization that they make a great team.`\
 https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/dining/100000011363113/taho-sweet-silken-tofu-and-
 **Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
 `To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.`\
 https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
-
-**Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder**\
-`After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.`\
-https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html
 
