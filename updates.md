@@ -1,3 +1,11 @@
+**Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve**\
+`For the 10th year, Anderson Cooper and Andy Cohen will report live from Times Square, a tradition rooted in their friendship and the realization that they make a great team.`\
+https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html
+
+**NYT Spelling Bee Answers for December 24, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/24/crosswords/spelling-bee-forum.html
+
 **Israel’s Gadi Eisenkot Has a Democracy Problem**\
 `From the founding of the state of Israel, several basic tenets of democracy were delayed.`\
 https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html
