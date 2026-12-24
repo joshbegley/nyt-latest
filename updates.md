@@ -1,3 +1,7 @@
+**Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities**\
+`President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.`\
+https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html
+
 **Christmas Truce in Ukraine Mostly Holds, So Far**\
 `The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.`\
 https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
