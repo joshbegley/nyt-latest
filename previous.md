@@ -1,3 +1,7 @@
+**Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return**\
+`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.`\
+https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html
+
 **Stormy Weather**\
 `We look at the forecast for the holidays.`\
 https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/style/butler-wealthy-los-angeles-household-ma
 **14 Writers on Their Favorite Way To Read**\
 `Fourteen writers describe where, when and how they like to read — and, for some, what they like to drink while doing it.`\
 https://www.nytimes.com/2026/12/24/books/review/by-the-book-best-of-the-year.html
-
-**The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer**\
-`Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.`\
-https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html
 

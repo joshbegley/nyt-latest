@@ -1,3 +1,7 @@
+**Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return**\
+`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.`\
+https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html
+
 **Stormy Weather**\
 `We look at the forecast for the holidays.`\
 https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html
