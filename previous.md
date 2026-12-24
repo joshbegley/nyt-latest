@@ -1,5 +1,5 @@
 **Trump Says He Plans to Sign Chip Control Legislation**\
-`President Trump, who has said that the bipartisan legislation could cause a trade war, had been noncommittal about whether he would sign the bill into law.`\
+`President Trump, who has said that the bipartisan legislation could lead to a trade war, told NBC News on Thursday that it could “cause lots of problems” but that he would sign it.`\
 https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
 
 **Wet, Soggy Christmas Eve Makes Canceled Events Pile Up**\
