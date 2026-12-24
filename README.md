@@ -1,3 +1,7 @@
+**T Magazine’s Favorite Food Stories of 2026: Dining Trends, Recipes and More**\
+`A sampling of T Magazine’s favorite dining trends, recipes and dishes.`\
+https://www.nytimes.com/2026/12/24/t-magazine/favorite-recipes-food-trends.html
+
 **Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return**\
 `Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.`\
 https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/realestate/the-hunt-home-buying-stories-2026.
 **They Help the Rich Feel Rich**\
 `The heads of Modern Butler LA are skilled in anticipating the particular needs of the ultrawealthy in California.`\
 https://www.nytimes.com/2026/12/24/style/butler-wealthy-los-angeles-household-management.html
-
-**14 Writers on Their Favorite Way To Read**\
-`Fourteen writers describe where, when and how they like to read — and, for some, what they like to drink while doing it.`\
-https://www.nytimes.com/2026/12/24/books/review/by-the-book-best-of-the-year.html
 
