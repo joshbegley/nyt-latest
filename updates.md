@@ -1,3 +1,15 @@
+**Joseph Gordon-Levitt Predicts a Tech ‘Showdown’ in 2027**\
+`On the “Hard Fork” 2027 predictions episode, the actor and tech activist Joseph Gordon-Levitt sees A.I. safety regulation in our future — along with a clash between A.I. companies and lawmakers.`\
+https://www.nytimes.com/video/technology/100000011364123/joseph-gordon-levitt-predicts-a-tech-showdown-in-2027.html
+
+**Why A.I. Cultural Norms May Change in 2027**\
+`On the “Hard Fork” 2027 predictions episode, the actor and tech activist Joseph Gordon-Levitt sees A.I. safety regulation in our future — along with a clash between A.I. companies and lawmakers.`\
+https://www.nytimes.com/video/technology/100000011364137/why-ai-cultural-norms-may-change-in-2027.html
+
+**This Is the Only Christmas Playlist I Need**\
+`For me, Christmas is defined by the music I heard growing up, working in my grandfather’s record store.`\
+https://www.nytimes.com/2026/12/24/opinion/christmas-playlist-music-record-store-family.html
+
 **Police Say Man Was Fatally Attacked on Subway in Late November**\
 `Arnulso Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.`\
 https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html

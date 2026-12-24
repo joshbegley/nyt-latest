@@ -3,7 +3,7 @@
 https://www.nytimes.com/video/technology/100000011364123/joseph-gordon-levitt-predicts-a-tech-showdown-in-2027.html
 
 **Why A.I. Cultural Norms May Change in 2027**\
-`On the “Hard Fork” 2027 predictions episode, the actor and tech activist Joseph Gordon-Levitt sees A.I. safety regulation in our future — along with a clash between A.I. companies and lawmakers.`\
+`Despite his preference for human-made art, P.J. Vogt, the host of the podcast “Search Engine,” predicted that A.I. generated music and video games will be more accepted in 2027.`\
 https://www.nytimes.com/video/technology/100000011364137/why-ai-cultural-norms-may-change-in-2027.html
 
 **This Is the Only Christmas Playlist I Need**\
