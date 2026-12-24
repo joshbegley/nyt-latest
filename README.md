@@ -1,3 +1,11 @@
+**Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve**\
+`For the 10th year, Anderson Cooper and Andy Cohen will report live from Times Square, a tradition rooted in their friendship and the realization that they make a great team.`\
+https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html
+
+**NYT Spelling Bee Answers for December 24, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/24/crosswords/spelling-bee-forum.html
+
 **My Investigation Into This Strange British Christmas Sandwich**\
 `While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.`\
 https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
 **Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder**\
 `After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.`\
 https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html
-
-**My Husband Has Cancer. Would It Be Wrong for Us to Have Another Child?**\
-`His prognosis is not rosy. He may have as little as a year or two to live.`\
-https://www.nytimes.com/2026/12/23/magazine/husband-cancer-adoption-ethics.html
-
-**How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map**\
-`Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.`\
-https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html
 

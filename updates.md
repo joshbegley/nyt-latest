@@ -1,3 +1,7 @@
+**Israel’s Gadi Eisenkot Has a Democracy Problem**\
+`From the founding of the state of Israel, several basic tenets of democracy were delayed.`\
+https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html
+
 **My Investigation Into This Strange British Christmas Sandwich**\
 `While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.`\
 https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html
