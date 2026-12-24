@@ -1,3 +1,11 @@
+**The Supreme Court’s Mixed Record on Respecting Precedent**\
+`The current court overturns relatively few rulings. When it does, though, it veers right.`\
+https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html
+
+**Ukrainian Carolers Hopeful as Christmas Truce Takes Hold**\
+`Just before a U.S.-brokered two-day Christmas cease-fire between Russia and Ukraine began on Thursday, a group of Ukrainian carolers sang deep underground in a Kyiv subway station, sharing their hopes that the truce would hold.`\
+https://www.nytimes.com/video/world/europe/100000011364851/ukraine-christmas-truce-russia-ceasefire.html
+
 **Homes for Sale in New York and New Jersey**\
 `This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
 https://www.nytimes.com/2026/12/24/realestate/housing-market-near-new-york-city.html

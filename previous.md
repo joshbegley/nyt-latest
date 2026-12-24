@@ -1,3 +1,11 @@
+**The Supreme Court’s Mixed Record on Respecting Precedent**\
+`The current court overturns relatively few rulings. When it does, though, it veers right.`\
+https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html
+
+**Ukrainian Carolers Hopeful as Christmas Truce Takes Hold**\
+`Just before a U.S.-brokered two-day Christmas cease-fire between Russia and Ukraine began on Thursday, a group of Ukrainian carolers sang deep underground in a Kyiv subway station, sharing their hopes that the truce would hold.`\
+https://www.nytimes.com/video/world/europe/100000011364851/ukraine-christmas-truce-russia-ceasefire.html
+
 **Homes for Sale in New York and New Jersey**\
 `This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
 https://www.nytimes.com/2026/12/24/realestate/housing-market-near-new-york-city.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/24/movies/spin-wars-review-a-vicious-cycle.html
 **To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games**\
 `These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.`\
 https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html
-
-**Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run**\
-`Groups with names like Draft Beshear and Run Ro! are urging potential Democratic presidential candidates to enter the race. Why anyone needs this is up for debate.`\
-https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html
-
-**And the Winner Is … a Greek Odyssey at the Met Museum**\
-`“Across Wine-Dark Seas” travels from the Mediterranean to West Asia to Sicily and the Balkans. It reframes Classical art as a rich cultural exchange that inspired outrageous fantasy.`\
-https://www.nytimes.com/2026/12/24/arts/design/across-wine-dark-seas-odyssey-greece-met-review.html
 
