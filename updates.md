@@ -1,3 +1,7 @@
+**U.S. and China Extend Trade Truce to July**\
+`Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.`\
+https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html
+
 **Brits Put Apple Crumble in a Sandwich and Call It Christmas. Why?**\
 `While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.`\
 https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html
