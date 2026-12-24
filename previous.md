@@ -1,3 +1,7 @@
+**‘Artificial’ Review: To Serve Man**\
+`Andrew Garfield leads a superb cast as Sam Altman in Luca Guadagnino’s darkly funny cautionary tale about the company OpenAI and the world it’s remaking.`\
+https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html
+
 **How Period Products, and Women's Lives, Have Evolved Over the Years**\
 `From sea sponges to menstrual cups, changes to period products reveal much more than just personal preferences`\
 https://www.nytimes.com/interactive/2026/12/24/style/period-products-changes-pads-menstrual-cups.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser
 **Lily Collins and Ashley Park Say Au Revoir to ‘Emily in Paris’**\
 `The stars Lily Collins and Ashley Park discuss the final season and how they think the show will be remembered. “You don’t have to love something for it to make you smile,” Collins said.`\
 https://www.nytimes.com/2026/12/24/arts/television/emily-in-paris-final-season.html
-
-**‘Mr. Irrelevant’ Review: The Last One Picked**\
-`This sports drama starring David Corenswet is based on the life of the New York Giants football player John Tuggle, who died at age 25.`\
-https://www.nytimes.com/2026/12/24/movies/mr-irrelevant-review.html
 
