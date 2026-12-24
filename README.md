@@ -1,3 +1,7 @@
+**Homes for Sale in New York and New Jersey**\
+`This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
+https://www.nytimes.com/2026/12/24/realestate/housing-market-near-new-york-city.html
+
 **Joseph Gordon-Levitt Predicts a Tech ‘Showdown’ in 2027**\
 `On the “Hard Fork” 2027 predictions episode, the actor and tech activist Joseph Gordon-Levitt sees A.I. safety regulation in our future — along with a clash between A.I. companies and lawmakers.`\
 https://www.nytimes.com/video/technology/100000011364123/joseph-gordon-levitt-predicts-a-tech-showdown-in-2027.html
@@ -145,10 +149,6 @@ https://www.nytimes.com/2026/12/24/nyregion/new-york-string-orchestra-carnegie-h
 **12 Sparkling Wines for Celebrations and More**\
 `The party won’t be complete without bubbly, but prices are rising. Here are six superb Champagnes and six cheaper alternatives that are no less good.`\
 https://www.nytimes.com/2026/12/24/dining/drinks/sparkling-wines.html
-
-**Homes for Sale in New York and New Jersey**\
-`This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
-https://www.nytimes.com/2026/12/24/realestate/housing-market-near-nyc.html
 
 **How Trump’s White House Ballroom Project Exposed Closely Guarded White House Secrets**\
 `The precise locations of a historic bomb shelter and other hidden White House structures were revealed during excavation for the president’s East Wing ballroom.`\
