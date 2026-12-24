@@ -1,3 +1,7 @@
+**Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story**\
+`The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.`\
+https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html
+
 **To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games**\
 `These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.`\
 https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html

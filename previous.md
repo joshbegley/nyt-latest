@@ -178,7 +178,7 @@ https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavi
 `FEMA data reveals higher risk in several Southern states.`\
 https://www.nytimes.com/2026/12/24/realestate/social-disparity-fire-deaths-fema.html
 
-**Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories**\
+**Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story**\
 `The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.`\
 https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html
 
