@@ -1,3 +1,127 @@
+**12 Sparkling Wines for Celebrations and More**\
+`The party won’t be complete without bubbly, but prices are rising. Here are six superb Champagnes and six cheaper alternatives that are no less good.`\
+https://www.nytimes.com/2026/12/24/dining/drinks/12-sparkling-wines-for-celebrations-and-more.html
+
+**Homes for Sale in New York and New Jersey**\
+`This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
+https://www.nytimes.com/2026/12/24/realestate/housing-market-near-nyc.html
+
+**How Trump’s White House Ballroom Project Exposed Closely Guarded White House Secrets**\
+`The precise locations of a historic bomb shelter and other hidden White House structures were revealed during excavation for the president’s East Wing ballroom.`\
+https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html
+
+**250 Years Ago, Washington Crossed the Delaware — With a Lot of Help**\
+`As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.`\
+https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html
+
+**How Box Office Helps (or Hurts) Oscar Prospects**\
+`High-grossing movies like “Project Hail Mary” can become serious contenders with an academy that wants to resonate with moviegoers.`\
+https://www.nytimes.com/2026/12/24/movies/oscars-box-office-project-hail-mary-you-can-see-everything-oddyssee.html
+
+**How a Cafeteria and a Sarcophagus Inspired the Look of ‘Dune: Part Three’**\
+`The production designer Patrice Vermette explains the unusual sources that influenced the imagery for the final film in the series.`\
+https://www.nytimes.com/2026/12/24/movies/dune-part-three-visual-influences.html
+
+**Have You Found These Features in Your Phone’s Web Browser?**\
+`Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.`\
+https://www.nytimes.com/2026/12/24/technology/personaltech/have-you-found-these-features-in-your-phones-web-browser.html
+
+**Lily Collins and Ashley Park Say Au Revoir to ‘Emily in Paris’**\
+`The stars Lily Collins and Ashley Park discuss the final season and how they think the show will be remembered. “You don’t have to love something for it to make you smile,” Collins said.`\
+https://www.nytimes.com/2026/12/24/arts/television/emily-in-paris-final-season.html
+
+**‘Mr. Irrelevant’ Review: The Last One Picked**\
+`This sports drama starring David Corenswet is based on the life of the New York Giants football player John Tuggle, who died at age 25.`\
+https://www.nytimes.com/2026/12/24/movies/mr-irrelevant-review.html
+
+**‘Coward’ Review: Love and Heartache on the Belgian Front**\
+`A farmworker and a tailor find romance on the front lines during World War I in this sensitive, perceptive drama.`\
+https://www.nytimes.com/2026/12/24/movies/coward-review.html
+
+**‘Spin Wars’ Review: A Vicious Cycle**\
+`This documentary from Philip Byron dissects the cutthroat competition and extracurricular scandals that characterized cycling studios.`\
+https://www.nytimes.com/2026/12/24/movies/spin-wars-review-a-vicious-cycle.html
+
+**To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games**\
+`The games were designed to measure the progress of artificial intelligence. In just months, the top scores went from 0.5 percent to 100 percent. We break down how.`\
+https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html
+
+**Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run**\
+`Groups with names like Draft Beshear and Run Ro! are urging potential Democratic presidential candidates to enter the race. Why anyone needs this is up for debate.`\
+https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html
+
+**And the Winner Is … a Greek Odyssey at the Met Museum**\
+`“Across Wine-Dark Seas” travels from the Mediterranean to West Asia to Sicily and the Balkans. It reframes Classical art as a rich cultural exchange that inspired outrageous fantasy.`\
+https://www.nytimes.com/2026/12/24/arts/design/across-wine-dark-seas-odyssey-greece-met-review.html
+
+**Homes for Sale in Manhattan and Queens**\
+`This week’s properties are in the West Village, Yorkville and Neponsit.`\
+https://www.nytimes.com/2026/12/24/realestate/housing-market-near-nyc.html
+
+**He’s Not Santa, but He Delivers Christmas Wedding Magic**\
+`David Beahm, a New York City-based event designer, and his team transform ordinary venues into enchanting winter wonderlands for holiday-obsessed couples.`\
+https://www.nytimes.com/2026/12/24/style/holiday-weddings-designer-maximalism.html
+
+**How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling**\
+`Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.`\
+https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html
+
+**In the U.K., Homeowners Turn to Raffles to Sell Their Homes**\
+`In Ireland, where homeowners are turning to raffles to sell their homes, the dream of homeownership is becoming a game of chance — and a conundrum for gambling regulators.`\
+https://www.nytimes.com/2026/12/24/realestate/ireland-christmas-day-house-raffle.html
+
+**How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi**\
+`Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.`\
+https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html
+
+**Where Social Disparities Tie Closely to Fire Vulnerability**\
+`FEMA data reveals higher risk in several Southern states.`\
+https://www.nytimes.com/2026/12/24/realestate/social-disparity-fire-deaths-fema.html
+
+**Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories**\
+`The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.`\
+https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html
+
+**How Trump Found a U.N. Partner for His Deportation Campaign**\
+`Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.`\
+https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html
+
+**Can HBO’s Harry Potter Series Sidestep the Debate Over J.K. Rowling’s Gender Politics?**\
+`J.K. Rowling is finally getting the onscreen version of the Harry Potter series she has always wanted. But can her show sidestep debate over her views on gender and sexuality?`\
+https://www.nytimes.com/2026/12/24/books/harry-potter-jk-rowling-feminism-transgender.html
+
+**The Hunt: Our Favorite Home-Buying Stories of 2026**\
+`In 2026, buyers across more than a dozen states and five foreign countries made their home-buying dreams happen.`\
+https://www.nytimes.com/2026/12/24/realestate/the-hunt-home-buying-stories-2026.html
+
+**They Help the Rich Feel Rich**\
+`The heads of Modern Butler LA are skilled in anticipating the particular needs of the ultrawealthy in California.`\
+https://www.nytimes.com/2026/12/24/style/butler-wealthy-los-angeles-household-management.html
+
+**14 Writers on Their Favorite Way To Read**\
+`Fourteen writers describe where, when and how they like to read — and, for some, what they like to drink while doing it.`\
+https://www.nytimes.com/2026/12/24/books/review/by-the-book-best-of-the-year.html
+
+**The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer**\
+`Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.`\
+https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html
+
+**In 2027, Record Your Customer Service Calls to Avoid Travel Hiccups**\
+`This year, readers complained about conversations with cruise lines, hotels, airlines and more, but had no proof of what anyone said. Let’s try something new.`\
+https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html
+
+**The Chilean Mining Town Swallowed Up by Its Own Success**\
+`Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.`\
+https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html
+
+**‘Harry Potter’ TV Series: What to Know**\
+`With fresh faces, deeper book lore and upgraded animatronics, here’s how a new HBO adaptation sets itself apart in a crowded world of wizardry.`\
+https://www.nytimes.com/2026/12/24/arts/television/harry-potter-tv-show.html
+
+**Why These Brits Are Prepping for Emergencies**\
+`In October, the British government unveiled a national disaster preparedness campaign, telling residents to stockpile supplies in case of emergency. We spoke to people who decided to listen — and some who were ahead of the curve.`\
+https://www.nytimes.com/video/world/europe/100000011320428/britain-emergency-preparedness-stockpiling.html
+
 **Trump May Have to Eat Crow on Iran**\
 `What the columnist Thomas L. Friedman learned on a recent trip to the Gulf.`\
 https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html
@@ -73,128 +197,4 @@ https://www.nytimes.com/2026/12/23/briefing/farm-iran-emirati-venezuela.html
 **U.S. and China Extend Trade Truce to July**\
 `Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.`\
 https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html
-
-**When Can We Say We Overreacted About Smartphones?**\
-`The social-media theory of teenage despair is falling apart.`\
-https://www.nytimes.com/2026/12/23/opinion/smartphones-social-media-teenagers.html
-
-**Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’**\
-`In one of his finest films as a director, the actor shifts between emotional opacity and transparency as he plays that most American type: the killer.`\
-https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html
-
-**Another Prosecution of ICE Protesters Collapses, This Time in Spokane**\
-`A federal judge tossed out the convictions of two demonstrators in Washington and ordered a new trial for a third, agreeing the prosecutions had violated the First Amendment.`\
-https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html
-
-**‘Education Is Better Than Eating’**\
-`American kids may complain about school, but the value of learning is appreciated by children who have no chance to go.`\
-https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html
-
-**Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.**\
-`A season of downtime might make you nostalgic for predigital holiday activities.`\
-https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html
-
-**Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve**\
-`Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.`\
-https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html
-
-**SpaceX Says It Throttled Starlink in Ukraine Over Drone Use**\
-`Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.`\
-https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html
-
-**Jennifer Lawrence Made a Hair Mask**\
-`Plus the return of frosted lipstick, “gray blending,” and a perfect little product for subtle lashes.`\
-https://www.nytimes.com/2026/12/23/style/jennifer-lawrence-hair-care-mes.html
-
-**Administration Sends Money Meant For Blue-State Water Projects to Florida**\
-`Democratic lawmakers blasted the shift of hundreds of millions to an Everglades restoration project just after Congress adjourned for the year.`\
-https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html
-
-**10 Historic Days**\
-`Historians and scholars debated which days of the past 175 years changed the world. These made the cut.`\
-https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html
-
-**A Fashion Designer’s Favorite Travel Jeans and Tuna Sandwich**\
-`Cynthia Merhej, the Palestinian-Lebanese creative director of the clothing label Renaissance Renaissance, recounts trips to New York; Tangier, Morocco; and Tokyo.`\
-https://www.nytimes.com/2026/12/23/t-magazine/cynthia-merhej-renaissance-renaissance-travel.html
-
-**Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles**\
-`Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco Rubio anew to run for president.`\
-https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html
-
-**Google’s A.I. Agent Has Arrived. Try These 5 Tasks.**\
-`Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.`\
-https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html
-
-**The Good List: 6 Things to Add Delight to Your Day**\
-`Tree on fire, ‘live the questions’ and ring-ting-ting-a-ling too.`\
-https://www.nytimes.com/2026/12/23/briefing/the-good-list-tree-on-fire.html
-
-**How Jensen Huang’s Affair Magnified the Battle for Nvidia’s A.I. Chips**\
-`The Jensen Huang saga has revealed so much more than affairs. Behind China’s A.I. ambitions is a global network of enablers, including in the United States.`\
-https://www.nytimes.com/interactive/2026/12/23/technology/jensen-huang-nvidia-ai-chips-china.html
-
-**Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era**\
-`He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.`\
-https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html
-
-**The Most Important Days of the Last 175 Years, According to Readers**\
-`More than 3,300 readers, including Hillary Clinton, wrote in to nominate days that should’ve made our list.`\
-https://www.nytimes.com/interactive/2026/12/23/magazine/175-important-days-reader-picks.html
-
-**The Local: Snowstorm Arrives in the Twin Cities, Finally**\
-`Plus, how the Twin Cities’ skylines came together for this newsletter.`\
-https://www.nytimes.com/2026/12/23/briefing/twin-cities-snowstorm.html
-
-**A Poncho Helped Make Clint Eastwood a Star**\
-`He was just another blandly handsome TV actor before he roughed up his look to play a solitary gunslinger in a low-budget Western.`\
-https://www.nytimes.com/2026/12/23/style/clint-eastwood-style-poncho.html
-
-**Trump’s Hunt for Immigrant Voter Fraud Slows After Election**\
-`The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks leading up to the midterm elections.`\
-https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html
-
-**Trump’s Move to Buy Red Cross Headquarters**\
-`Readers react to the Trump library foundation’s bid to acquire the historic property. Also: Why some Democratic governors are embracing the Federal Scholarship Tax Credit program.`\
-https://www.nytimes.com/2026/12/23/opinion/trump-library-red-cross.html
-
-**A Holiday Cocktail with British Roots**\
-`Your guests are sure to delight in this apple-forward variation on a sidecar, the recipe for which comes from Bar Shrimp in Manchester.`\
-https://www.nytimes.com/2026/12/23/t-magazine/winter-cocktail-apple-cart.html
-
-**Judge Pauses Trump Administration Effort to Deport Somali Refugees**\
-`The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.`\
-https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html
-
-**As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward**\
-`With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.`\
-https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html
-
-**Clint Eastwood Directed His Final Film in His 90s. Critics Loved It.**\
-`“Juror #2,” the twisty legal drama with a moral dilemma, was released in 2024. Critics, who then speculated it could be Eastwood’s final film, heralded the work.`\
-https://www.nytimes.com/2026/12/23/movies/clint-eastwood-director-juror.html
-
-**U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China**\
-`Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.`\
-https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html
-
-**Hochul Calls for Criminal Investigation Into Troubled Queens Hospital**\
-`State regulators this year have twice cited St. John’s Episcopal for potentially endangering patients.`\
-https://www.nytimes.com/2026/12/23/nyregion/hospital-queens-st-johns-finances.html
-
-**Fourth Clubgoer Is Found Dead in Brooklyn Creek**\
-`The man, Keith Nakanishi, disappeared after leaving Pacha New York on Saturday. He is the fourth patron of a nightclub near Newtown Creek to turn up dead since 2023.`\
-https://www.nytimes.com/2026/12/23/nyregion/missing-clubgoer-dead-brooklyn-pacha.html
-
-**Coconut-Chile Salmon and Greens**\
-`In this one-skillet meal, silky salmon and greens grow rich, sweet and spicy as they roast with a mixture of dried coconut, garlic and crushed red pepper.`\
-https://www.nytimes.com/video/dining/100000011363145/coconut-chile-salmon-and-greens.html
-
-**Taho (Sweet Silken Tofu and Tapioca Pearls)**\
-`Made with layers of silken tofu and tapioca pearls covered in arnibal, a brown-sugar syrup, taho is a classic Filipino snack that’s served as a mildly sweet dessert at Lasang Pinoy, a welcoming Filipino restaurant in Rogers, Ark.`\
-https://www.nytimes.com/video/dining/100000011363113/taho-sweet-silken-tofu-and-tapioca-pearls.html
-
-**Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed**\
-`To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.`\
-https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html
 

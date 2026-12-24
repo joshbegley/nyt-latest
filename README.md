@@ -1,3 +1,47 @@
+**Hogarth and the Art of Embarrassment**\
+`The British cynic’s engravings, on view at Yale, are like a slow-motion blooper reel of striving and failure.`\
+https://www.nytimes.com/2026/12/24/arts/design/hogarth-nathan-fielder-embarrassment.html
+
+**A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test**\
+`As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.`\
+https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html
+
+**More Storms Set to Bring Rain and Snow to Washington, Oregon and California**\
+`Simultaneous king tides could cause coastal flooding.`\
+https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html
+
+**Clint Eastwood’s Best Movie Quotes, From ‘Make My Day’ to ‘Do I Feel Lucky?’**\
+`The star needed only a handful of words to steal a scene, blending grit and effortless cool into moments that are still quoted, and misquoted, today.`\
+https://www.nytimes.com/2026/12/24/movies/clint-eastwood-best-movie-quotes.html
+
+**Luciana Arrighi Has Died. Her Sets Brought Historical Dramas to Life.**\
+`She won an Academy Award for her production design for “Howard’s End” and was nominated for her work on two other films.`\
+https://www.nytimes.com/2026/12/24/movies/luciana-arrighi-dead.html
+
+**Mario Lanza Institute and Museum Closes in Philadelphia**\
+`A museum dedicated to the singer Mario Lanza, beloved for his Christmas music, has closed permanently, a casualty of time and a bakery expansion. But its devoted members will always have Mario.`\
+https://www.nytimes.com/2026/12/24/nyregion/mario-lanza-museum-philadelphia-opera.html
+
+**Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught**\
+`The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.`\
+https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html
+
+**36 Hours in Madrid: Things to Do and See**\
+`Immigrants and young returnees are bringing fresh energy to the capital city, with hip wine bars and experimental restaurants that serve up surprising new takes on Spanish traditions.`\
+https://www.nytimes.com/interactive/2026/12/24/travel/things-to-do-madrid.html
+
+**Tom Friedman Names the Real Losers of the Iran War**\
+`The Opinion columnist Thomas L. Friedman doesn’t know who will win the Iran war, but he knows who will lose. Recently returned from the Persian Gulf, he explains why the region is gripped by “shock and dread,” why Trump will be eating crow and why Democrats shouldn’t defund the war.`\
+https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html
+
+**A Pilot’s Mystifying Path: From Promising Engineer to Fugitive in Russia**\
+`Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.`\
+https://www.nytimes.com/2026/12/24/us/a-pilots-mystifying-path-from-promising-engineer-to-fugitive-in-russia.html
+
+**At Carnegie Hall, a Fresh-Faced Orchestra Plays Together**\
+`The New York String Orchestra is conducted by Michael Stern, son of the celebrated violinist Isaac Stern.`\
+https://www.nytimes.com/2026/12/24/nyregion/new-york-string-orchestra-carnegie-hall.html
+
 **12 Sparkling Wines for Celebrations and More**\
 `The party won’t be complete without bubbly, but prices are rising. Here are six superb Champagnes and six cheaper alternatives that are no less good.`\
 https://www.nytimes.com/2026/12/24/dining/drinks/12-sparkling-wines-for-celebrations-and-more.html
@@ -153,48 +197,4 @@ https://www.nytimes.com/2026/12/24/learning/from-the-front-page-apollo-8-astrona
 **Judge Dismisses Lawsuit Against Trump Presidential Library**\
 `A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”`\
 https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html
-
-**NYT Crossword Answers for Dec. 24, 2026**\
-`David J. Kahn’s puzzle is one for the books.`\
-https://www.nytimes.com/2026/12/23/crosswords/daily-puzzle-2026-12-24.html
-
-**Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood**\
-`Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.`\
-https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html
-
-**3 Workers Killed at Warehouse Construction Site Near Laredo, Texas**\
-`Three other workers were injured and taken to hospitals. They were part of a crew building a concrete warehouse outside Laredo when the walls came down, the authorities said.`\
-https://www.nytimes.com/2026/12/23/us/warehouse-collapse-laredo-texas.html
-
-**Trump Administration Pulls the Visas of Several Guatemalan Politicians**\
-`On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.`\
-https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html
-
-**Trump Signs Farm Bill Into Law After Delays From SNAP Cuts**\
-`On Wednesday, President Trump signed a sweeping bipartisan farm bill into law after a lengthy standoff in Congress. Lawmakers stalled the bill to delay Republican-led cuts to food stamp programs.`\
-https://www.nytimes.com/video/us/politics/100000011364182/trump-farm-bill-snap.html
-
-**Aron Kay Has Died. He Took Aim at the Powerful — With Pies.**\
-`He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.`\
-https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html
-
-**After Subway Killing of Jacky Liang, NY Congresswoman Calls for Federal Action**\
-`Representative Grace Meng announced a push for federal funding to support transit safety and anti-violence efforts in response to the fatal beating of Liang Jiecai.`\
-https://www.nytimes.com/2026/12/23/nyregion/subway-safety-jacky-liang-meng.html
-
-**Lewandowski Flashes D.H.S. Badge Months After Leaving Government**\
-`Security camera video captured Corey Lewandowski, a former top adviser at the Homeland Security Department, flashing a federal law enforcement badge and credentials at a hotel six months after he left his role.`\
-https://www.nytimes.com/video/us/politics/100000011363747/lewandowski-dhs-badge-kristi-noem.html
-
-**An ‘Old-School’ Hollywood Craftsman: Clint Eastwood’s Legacy**\
-`A.O. Scott, critic at large at The New York Times Book Review, discussed Clint Eastwood’s body of work. Reigning for over a half-century as a signature figure in Hollywood, he worked on blockbusters like “The Good, the Bad and the Ugly” and “Million Dollar Baby.”`\
-https://www.nytimes.com/video/obituaries/100000011364049/clint-eastwood-movies-career.html
-
-**Trump Signs a $1.4 Trillion Farm Bill**\
-`Plus, your Christmas weather. Here’s the latest at the end of Wednesday.`\
-https://www.nytimes.com/2026/12/23/briefing/farm-iran-emirati-venezuela.html
-
-**U.S. and China Extend Trade Truce to July**\
-`Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.`\
-https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html
 
