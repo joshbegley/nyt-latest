@@ -1,3 +1,7 @@
+**A.I. Models Gave Sound Health Advice, Until They Faced Pushback**\
+`A new study raises concerns about how A.I. models respond to emergency medical scenarios, though the research has limitations.`\
+https://www.nytimes.com/2026/12/24/well/ai-chatbot-medical-advice-openai.html
+
 **OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding**\
 `An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.`\
 https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html

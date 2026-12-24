@@ -1,3 +1,7 @@
+**Diesel Prices Dip Below $5 for First Time in Months**\
+`Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.`\
+https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html
+
 **A.I. Models Gave Sound Health Advice, Until They Faced Pushback**\
 `A new study raises concerns about how A.I. models respond to emergency medical scenarios, though the research has limitations.`\
 https://www.nytimes.com/2026/12/24/well/ai-chatbot-medical-advice-openai.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-rea
 **For Pilot Who Fled to Russia, a Life of Puzzling Turns**\
 `Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.`\
 https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html
-
-**At Carnegie Hall, a Fresh-Faced Orchestra Plays Together**\
-`The New York String Orchestra is conducted by Michael Stern, son of the celebrated violinist Isaac Stern.`\
-https://www.nytimes.com/2026/12/24/nyregion/new-york-string-orchestra-carnegie-hall.html
 
