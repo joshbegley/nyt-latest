@@ -1,3 +1,7 @@
+**T Magazine’s Favorite Food Stories of 2026: Dining Trends, Recipes and More**\
+`A sampling of T Magazine’s favorite dining trends, recipes and dishes.`\
+https://www.nytimes.com/2026/12/24/t-magazine/favorite-recipes-food-trends.html
+
 **Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return**\
 `Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.`\
 https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html
