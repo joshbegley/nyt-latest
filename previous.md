@@ -1,3 +1,7 @@
+**In Venice, a Home That Nods to the City’s Surprisingly Modern Past**\
+`Inhabited by an architect couple for more than 50 years, the 15th-century apartment combines a reverence for antiquity with a sense of experimentation.`\
+https://www.nytimes.com/2026/12/24/t-magazine/palazzo-zacco-venice-pastor-michelotto.html
+
 **Michael Holroyd Has Died. He Injected Biographies With Literary Flair.**\
 `An eminent biographer of authors and artists, he helped revitalize the genre by not shying away from topics like money and sex. He was 91.`\
 https://www.nytimes.com/2026/12/24/books/michael-holroyd-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/arts/design/hogarth-nathan-fielder-embarrassm
 **A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test**\
 `As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.`\
 https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html
-
-**More Storms Set to Bring Rain and Snow to Washington, Oregon and California**\
-`Simultaneous king tides could cause coastal flooding.`\
-https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html
 

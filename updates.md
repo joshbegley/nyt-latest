@@ -1,3 +1,7 @@
+**In Venice, a Home That Nods to the City’s Surprisingly Modern Past**\
+`Inhabited by an architect couple for more than 50 years, the 15th-century apartment combines a reverence for antiquity with a sense of experimentation.`\
+https://www.nytimes.com/2026/12/24/t-magazine/palazzo-zacco-venice-pastor-michelotto.html
+
 **Michael Holroyd Has Died. He Injected Biographies With Literary Flair.**\
 `An eminent biographer of authors and artists, he helped revitalize the genre by not shying away from topics like money and sex. He was 91.`\
 https://www.nytimes.com/2026/12/24/books/michael-holroyd-dead.html
