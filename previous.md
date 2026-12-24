@@ -1,3 +1,7 @@
+**Judge Orders ICE to Stop Hiding Detainees’ Locations**\
+`Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.`\
+https://www.nytimes.com/2026/12/24/us/judge-orders-ice-to-stop-hiding-detainees-locations.html
+
 **Trump Says He Plans to Sign AI Chip Exports Control Bill**\
 `President Trump, who has said that the bipartisan legislation could lead to a trade war, told NBC News on Thursday that it could “cause lots of problems” but that he would sign it.`\
 https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/movies/clint-eastwood-best-movie-quotes.html
 **Mario Lanza Institute and Museum Closes in Philadelphia**\
 `A museum dedicated to the singer Mario Lanza, beloved for his Christmas music, has closed permanently, a casualty of time and a bakery expansion. But its devoted members will always have Mario.`\
 https://www.nytimes.com/2026/12/24/nyregion/mario-lanza-museum-philadelphia-opera.html
-
-**Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught**\
-`The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.`\
-https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html
 

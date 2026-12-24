@@ -1,3 +1,7 @@
+**Clint Eastwood’s Parallel Career as a Real Estate Developer**\
+`Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.`\
+https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html
+
 **Judge Orders ICE to Stop Hiding Detainees’ Locations**\
 `Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.`\
 https://www.nytimes.com/2026/12/24/us/judge-orders-ice-to-stop-hiding-detainees-locations.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/movies/luciana-arrighi-dead.html
 **Clint Eastwood’s Best Movie Quotes, From ‘Make My Day’ to ‘Do I Feel Lucky?’**\
 `The star needed only a handful of words to steal a scene, blending grit and effortless cool into moments that are still quoted, and misquoted, today.`\
 https://www.nytimes.com/2026/12/24/movies/clint-eastwood-best-movie-quotes.html
-
-**Mario Lanza Institute and Museum Closes in Philadelphia**\
-`A museum dedicated to the singer Mario Lanza, beloved for his Christmas music, has closed permanently, a casualty of time and a bakery expansion. But its devoted members will always have Mario.`\
-https://www.nytimes.com/2026/12/24/nyregion/mario-lanza-museum-philadelphia-opera.html
 
