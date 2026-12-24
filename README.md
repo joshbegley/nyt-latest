@@ -1,3 +1,7 @@
+**Judge Dismisses Lawsuit Against Trump Presidential Library**\
+`A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”`\
+https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html
+
 **NYT Crossword Answers for Dec. 24, 2026**\
 `David J. Kahn’s puzzle is one for the books.`\
 https://www.nytimes.com/2026/12/23/crosswords/daily-puzzle-2026-12-24.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/23/style/tiny-modern-love-stories-dad-was-furiou
 **How the U.S. Blockade Has Crushed Iran’s Oil Exports**\
 `U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.`\
 https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html
-
-**Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes**\
-`Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.`\
-https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html
 
