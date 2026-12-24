@@ -1,3 +1,11 @@
+**Quote of the Day: The High-Stakes Search for a State Christmas Tree**\
+`Quotation of the Day for Thursday, December 24, 2026.`\
+https://www.nytimes.com/2026/12/24/pageoneplus/quote-of-the-day-the-high-stakes-search-for-a-state-christmas-tree.html
+
+**From the Front Page: Apollo 8 Astronauts Orbit the Moon on Dec. 24, 1968**\
+`Frank Borman, James Lovell and William Anders became the first people to reach lunar orbit.`\
+https://www.nytimes.com/2026/12/24/learning/from-the-front-page-apollo-8-astronauts-orbit-the-moon-on-dec-24-1968.html
+
 **Judge Dismisses Lawsuit Against Trump Presidential Library**\
 `A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”`\
 https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html
 **A Guide to the Tarantino-verse**\
 `With the release of “The Further Mis-Adventures of Cliff Booth,” a look at the people, places and products that reappear in Quentin Tarantino’s writing.`\
 https://www.nytimes.com/2026/12/23/movies/tarantino-movie-guide.html
-
-**Tiny Love Stories: ‘Dad Was Furious. Mom Fell Over Laughing.’**\
-`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
-https://www.nytimes.com/2026/12/23/style/tiny-modern-love-stories-dad-was-furious-mom-fell-over-laughing.html
-
-**How the U.S. Blockade Has Crushed Iran’s Oil Exports**\
-`U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.`\
-https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html
 
