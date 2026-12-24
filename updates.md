@@ -1,3 +1,7 @@
+**Police Say Man Was Fatally Attacked on Subway in Late November**\
+`Arnulso Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.`\
+https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html
+
 **Our Critic’s Best Songs of 2026**\
 `It’s time: Our critic Jon Caramanica breaks down his best songs of 2026.`\
 https://www.nytimes.com/video/podcasts/100000011364945/our-critics-best-songs-of-2026.html

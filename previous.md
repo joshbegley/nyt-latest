@@ -1,3 +1,7 @@
+**Police Say Man Was Fatally Attacked on Subway in Late November**\
+`Arnulso Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.`\
+https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html
+
 **Our Critic’s Best Songs of 2026**\
 `It’s time: Our critic Jon Caramanica breaks down his best songs of 2026.`\
 https://www.nytimes.com/video/podcasts/100000011364945/our-critics-best-songs-of-2026.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/style/holiday-weddings-designer-maximalism.ht
 **How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling**\
 `Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.`\
 https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html
-
-**In the U.K., Homeowners Turn to Raffles to Sell Their Homes**\
-`In Ireland, where homeowners are turning to raffles to sell their homes, the dream of homeownership is becoming a game of chance — and a conundrum for gambling regulators.`\
-https://www.nytimes.com/2026/12/24/realestate/ireland-christmas-day-house-raffle.html
 
