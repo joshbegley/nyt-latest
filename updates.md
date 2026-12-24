@@ -1,3 +1,11 @@
+**Hollywood’s New King Wants You to Have a Good Cry**\
+`“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.`\
+https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html
+
+**Corrections: Dec. 24, 2026**\
+`Corrections that appeared in print on Thursday, Dec. 24, 2024.`\
+https://www.nytimes.com/2026/12/24/pageoneplus/corrections-dec-24-2026.html
+
 **Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story**\
 `The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.`\
 https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html

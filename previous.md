@@ -1,3 +1,11 @@
+**Hollywood’s New King Wants You to Have a Good Cry**\
+`“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.`\
+https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html
+
+**Corrections: Dec. 24, 2026**\
+`Corrections that appeared in print on Thursday, Dec. 24, 2024.`\
+https://www.nytimes.com/2026/12/24/pageoneplus/corrections-dec-24-2026.html
+
 **T Magazine’s Favorite Food Stories of 2026: Dining Trends, Recipes and More**\
 `A sampling of T Magazine’s favorite dining trends, recipes and dishes.`\
 https://www.nytimes.com/2026/12/24/t-magazine/favorite-recipes-food-trends.html
@@ -66,13 +74,13 @@ https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-sp
 `Simultaneous king tides could cause coastal flooding.`\
 https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html
 
-**Clint Eastwood’s Best Movie Quotes, From ‘Make My Day’ to ‘Do I Feel Lucky?’**\
-`The star needed only a handful of words to steal a scene, blending grit and effortless cool into moments that are still quoted, and misquoted, today.`\
-https://www.nytimes.com/2026/12/24/movies/clint-eastwood-best-movie-quotes.html
-
 **Luciana Arrighi Has Died. Her Sets Brought Historical Dramas to Life.**\
 `She won an Academy Award for her production design for “Howard’s End” and was nominated for her work on two other films.`\
 https://www.nytimes.com/2026/12/24/movies/luciana-arrighi-dead.html
+
+**Clint Eastwood’s Best Movie Quotes, From ‘Make My Day’ to ‘Do I Feel Lucky?’**\
+`The star needed only a handful of words to steal a scene, blending grit and effortless cool into moments that are still quoted, and misquoted, today.`\
+https://www.nytimes.com/2026/12/24/movies/clint-eastwood-best-movie-quotes.html
 
 **Mario Lanza Institute and Museum Closes in Philadelphia**\
 `A museum dedicated to the singer Mario Lanza, beloved for his Christmas music, has closed permanently, a casualty of time and a bakery expansion. But its devoted members will always have Mario.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html
 **Can HBO’s Harry Potter Series Sidestep the Debate Over J.K. Rowling’s Gender Politics?**\
 `J.K. Rowling is finally getting the onscreen version of the Harry Potter series she has always wanted. But can her show sidestep debate over her views on gender and sexuality?`\
 https://www.nytimes.com/2026/12/24/books/harry-potter-jk-rowling-feminism-transgender.html
-
-**The Hunt: Our Favorite Home-Buying Stories of 2026**\
-`In 2026, buyers across more than a dozen states and five foreign countries made their home-buying dreams happen.`\
-https://www.nytimes.com/2026/12/24/realestate/the-hunt-home-buying-stories-2026.html
-
-**They Help the Rich Feel Rich**\
-`The heads of Modern Butler LA are skilled in anticipating the particular needs of the ultrawealthy in California.`\
-https://www.nytimes.com/2026/12/24/style/butler-wealthy-los-angeles-household-management.html
 
