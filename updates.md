@@ -1,3 +1,7 @@
+**Judge Orders ICE to Stop Hiding Detainees’ Locations**\
+`Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.`\
+https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html
+
 **Clint Eastwood’s Parallel Career as a Real Estate Developer**\
 `Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.`\
 https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html

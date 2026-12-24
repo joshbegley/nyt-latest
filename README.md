@@ -1,3 +1,7 @@
+**Heavy Rain and Strong Winds Along East Coast Disrupts Holiday Travel**\
+`A storm brought heavy rain and strong winds across the East Coast, disrupting holiday travelers. Thousands of flights were delayed nationwide.`\
+https://www.nytimes.com/video/weather/100000011365295/storms-christmas-travel-rain-wind.html
+
 **Clint Eastwood’s Parallel Career as a Real Estate Developer**\
 `Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.`\
 https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather
 **Luciana Arrighi Has Died. Her Sets Brought Historical Dramas to Life.**\
 `She won an Academy Award for her production design for “Howards End” and was nominated for her work on two other films.`\
 https://www.nytimes.com/2026/12/24/movies/luciana-arrighi-dead.html
-
-**Clint Eastwood’s Best Movie Quotes, From ‘Make My Day’ to ‘Do I Feel Lucky?’**\
-`The star needed only a handful of words to steal a scene, blending grit and effortless cool into moments that are still quoted, and misquoted, today.`\
-https://www.nytimes.com/2026/12/24/movies/clint-eastwood-best-movie-quotes.html
 
