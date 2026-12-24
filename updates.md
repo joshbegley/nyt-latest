@@ -1,3 +1,11 @@
+**New York Restricts Large Data Centers Through the End of 2027**\
+`The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.`\
+https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html
+
+**Diesel Prices Dip Below $5 for First Time in Months**\
+`Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.`\
+https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html
+
 **A.I. Models Gave Sound Health Advice, Until They Faced Pushback**\
 `A new study raises concerns about how A.I. models respond to emergency medical scenarios, though the research has limitations.`\
 https://www.nytimes.com/2026/12/24/well/ai-chatbot-medical-advice-openai.html
