@@ -1,3 +1,7 @@
+**Singapore to Bring Criminal Charges Against Megaspeed**\
+`The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.`\
+https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html
+
 **A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?**\
 `A biotech company claims to have brought prehistoric dire wolves back from extinction, but there was more to the wolves’ story than the company initially revealed.`\
 https://www.nytimes.com/2026/12/24/podcasts/the-daily/dire-wolf-extinction-bioscience.html
@@ -84,7 +88,7 @@ https://www.nytimes.com/2026/12/24/nyregion/new-york-string-orchestra-carnegie-h
 
 **12 Sparkling Wines for Celebrations and More**\
 `The party won’t be complete without bubbly, but prices are rising. Here are six superb Champagnes and six cheaper alternatives that are no less good.`\
-https://www.nytimes.com/2026/12/24/dining/drinks/12-sparkling-wines-for-celebrations-and-more.html
+https://www.nytimes.com/2026/12/24/dining/drinks/sparkling-wines.html
 
 **Homes for Sale in New York and New Jersey**\
 `This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated
 **In 2027, Record Your Customer Service Calls to Avoid Travel Hiccups**\
 `This year, readers complained about conversations with cruise lines, hotels, airlines and more, but had no proof of what anyone said. Let’s try something new.`\
 https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html
-
-**The Chilean Mining Town Swallowed Up by Its Own Success**\
-`Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.`\
-https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html
 

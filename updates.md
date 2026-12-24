@@ -1,3 +1,11 @@
+**Singapore to Bring Criminal Charges Against Megaspeed**\
+`The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.`\
+https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html
+
+**12 Sparkling Wines for Celebrations and More**\
+`The party won’t be complete without bubbly, but prices are rising. Here are six superb Champagnes and six cheaper alternatives that are no less good.`\
+https://www.nytimes.com/2026/12/24/dining/drinks/sparkling-wines.html
+
 **Have You Found These Features in Your Phone’s Web Browser?**\
 `Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.`\
 https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html
