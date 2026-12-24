@@ -1,3 +1,7 @@
+**Our Critic’s Best Songs of 2026**\
+`It’s time: Our critic Jon Caramanica breaks down his best songs of 2026.`\
+https://www.nytimes.com/video/podcasts/100000011364945/our-critics-best-songs-of-2026.html
+
 **What We Learned in 2026**\
 `The journalism that most stood out to you, from Trump to Nvidia to Artemis II.`\
 https://www.nytimes.com/2026/12/24/insider/what-we-learned-in-2026.html
@@ -90,13 +94,13 @@ https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-sp
 `Simultaneous king tides could cause coastal flooding.`\
 https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html
 
-**Clint Eastwood’s Best Movie Quotes, From ‘Make My Day’ to ‘Do I Feel Lucky?’**\
-`The star needed only a handful of words to steal a scene, blending grit and effortless cool into moments that are still quoted, and misquoted, today.`\
-https://www.nytimes.com/2026/12/24/movies/clint-eastwood-best-movie-quotes.html
-
 **Luciana Arrighi Has Died. Her Sets Brought Historical Dramas to Life.**\
 `She won an Academy Award for her production design for “Howards End” and was nominated for her work on two other films.`\
 https://www.nytimes.com/2026/12/24/movies/luciana-arrighi-dead.html
+
+**Clint Eastwood’s Best Movie Quotes, From ‘Make My Day’ to ‘Do I Feel Lucky?’**\
+`The star needed only a handful of words to steal a scene, blending grit and effortless cool into moments that are still quoted, and misquoted, today.`\
+https://www.nytimes.com/2026/12/24/movies/clint-eastwood-best-movie-quotes.html
 
 **Mario Lanza Institute and Museum Closes in Philadelphia**\
 `A museum dedicated to the singer Mario Lanza, beloved for his Christmas music, has closed permanently, a casualty of time and a bakery expansion. But its devoted members will always have Mario.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.h
 **In the U.K., Homeowners Turn to Raffles to Sell Their Homes**\
 `In Ireland, where homeowners are turning to raffles to sell their homes, the dream of homeownership is becoming a game of chance — and a conundrum for gambling regulators.`\
 https://www.nytimes.com/2026/12/24/realestate/ireland-christmas-day-house-raffle.html
-
-**How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi**\
-`Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.`\
-https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html
 
