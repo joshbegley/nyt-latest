@@ -1,3 +1,7 @@
+**What We Learned in 2026**\
+`The journalism that most stood out to you, from Trump to Nvidia to Artemis II.`\
+https://www.nytimes.com/2026/12/24/insider/what-we-learned-in-2026.html
+
 **T Magazine’s Favorite Food Stories of 2026: Dining Trends, Recipes and More**\
 `A sampling of T Magazine’s favorite dining trends, recipes and dishes from 2026.`\
 https://www.nytimes.com/2026/12/24/t-magazine/favorite-recipes-food-trends.html
