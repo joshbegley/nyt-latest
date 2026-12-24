@@ -1,3 +1,7 @@
+**Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities**\
+`President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.`\
+https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html
+
 **Christmas Truce in Ukraine Mostly Holds, So Far**\
 `The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.`\
 https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/dining/drinks/sparkling-wines.html
 **How Trump’s White House Ballroom Project Exposed Closely Guarded White House Secrets**\
 `The precise locations of a historic bomb shelter and other hidden White House structures were revealed during excavation for the president’s East Wing ballroom.`\
 https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html
-
-**250 Years Ago, Washington Crossed the Delaware — With a Lot of Help**\
-`As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.`\
-https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html
 
