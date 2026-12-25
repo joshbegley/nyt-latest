@@ -1,3 +1,7 @@
+**Three Manhattan Subway Lines Are Suspended, M.T.A. Says**\
+`The outage affected the 1, 2 and 3 trains. The M.T.A. said it was investigating a loss of power.`\
+https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
+
 **Japan Will Pay 50 Percent More for U.S. Troop Presence**\
 `Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.`\
 https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html
