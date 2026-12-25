@@ -1,3 +1,7 @@
+**Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions**\
+`The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.`\
+https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html
+
 **High Housing Costs Are Giving Rise to Multigenerational Living**\
 `Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.`\
 https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/style/modern-love-my-real-life-holiday-rom-co
 **An Understudy’s Lead Debut on Broadway, Right Before ‘I Do’**\
 `Stephen Spencer and Liora Bogin were late to their wedding welcome party — first, he had to star in “A Few Good Men.”`\
 https://www.nytimes.com/2026/12/25/style/an-understudys-lead-debut-on-broadway-right-before-i-do.html
-
-**After 28 Years, Picking Up Where They Left Off**\
-`Lisa Loverro dated Doug Kosciuk long-distance for a few months in 1995, but neither had wanted to relocate.`\
-https://www.nytimes.com/2026/12/25/style/lisa-loverro-doug-kosciuk-wedding.html
 
