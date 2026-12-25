@@ -1,3 +1,31 @@
+**A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]**\
+`“You shouldn’t overbeat scrambled eggs.”`\
+https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html
+
+**Trump Is Helping Exactly One Type of Struggling American**\
+`The farm safety net has become a bottomless cookie jar.`\
+https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html
+
+**Counting Down the Biggest Sports Stories of 2026**\
+`Plus, a Charles Barkley preview.`\
+https://www.nytimes.com/2026/12/25/us/counting-down-the-biggest-sports-stories-of-2026.html
+
+**‘You Need Help? They Got You’: The Charity Helping People Build a New Life**\
+`Catholic Charities of New York trains people to become home health aides and helps them secure their first position.`\
+https://www.nytimes.com/2026/12/25/opinion/communities-fund-catholic-charities.html
+
+**NYT Connections Answers for December 26, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 26, 2026.`\
+https://www.nytimes.com/2026/12/25/crosswords/connections-companion-1294.html
+
+**NYT Strands Hints for December 26, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 26, 2026.`\
+https://www.nytimes.com/2026/12/25/crosswords/strands-sidekick-1028.html
+
+**Today’s Wordle Hints for December 26, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 26, 2026.`\
+https://www.nytimes.com/2026/12/25/crosswords/wordle-review-2016.html
+
 **Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer**\
 `Critics and reporters for The New York Times talk about what Eastwood meant to them beyond the catchphrases and the squint.`\
 https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html
@@ -169,32 +197,4 @@ https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survi
 **NYT Crossword Answers for Dec. 25, 2026**\
 `Peter Gorman opens our holiday weekend.`\
 https://www.nytimes.com/2026/12/24/crosswords/daily-puzzle-2026-12-25.html
-
-**Pope Calls for Peace During Christmas Eve Mass**\
-`Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.`\
-https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html
-
-**Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died**\
-`He found a pencil while searching for a tool to clean his crack pipe and felt an impulse to write. That impulse would change the course of his life.`\
-https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html
-
-**Clint Eastwood Was the Original Embattled White Man**\
-`Many of his films featured lone white male protagonists who faced down hippies, radicals, feminists, minorities, gays and overly ambitious career women.`\
-https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html
-
-**In Venice, a Home That Nods to the City’s Surprisingly Modern Past**\
-`Inhabited by an architect couple for more than 50 years, the 15th-century apartment combines a reverence for antiquity with a sense of experimentation.`\
-https://www.nytimes.com/2026/12/24/t-magazine/palazzo-zacco-venice-pastor-michelotto.html
-
-**Michael Holroyd Has Died. He Injected Biographies With Literary Flair.**\
-`An eminent biographer of authors and artists, he helped revitalize the genre by not shying away from topics like money and sex. He was 91.`\
-https://www.nytimes.com/2026/12/24/books/michael-holroyd-dead.html
-
-**Heavy Rain and Strong Winds Along East Coast Disrupts Holiday Travel**\
-`A storm brought heavy rain and strong winds across the East Coast, disrupting holiday travelers. Thousands of flights were delayed nationwide.`\
-https://www.nytimes.com/video/weather/100000011365295/storms-christmas-travel-rain-wind.html
-
-**Clint Eastwood’s Parallel Career as a Real Estate Developer**\
-`Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.`\
-https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html
 
