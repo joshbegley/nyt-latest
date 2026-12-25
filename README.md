@@ -10,13 +10,13 @@ https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html
 `During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.`\
 https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html
 
-**A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]**\
-`“You shouldn’t overbeat scrambled eggs.”`\
-https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html
-
 **Trump Is Helping Exactly One Type of Struggling American**\
 `The farm safety net has become a bottomless cookie jar.`\
 https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html
+
+**A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]**\
+`“You shouldn’t overbeat scrambled eggs.”`\
+https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html
 
 **Counting Down the Biggest Sports Stories of 2026**\
 `Plus, a Charles Barkley preview.`\
@@ -135,7 +135,7 @@ https://www.nytimes.com/2026/12/25/nyregion/basketball-bob-retirees-hoops.html
 https://www.nytimes.com/2026/12/25/crosswords/spelling-bee-forum.html
 
 **Three Manhattan Subway Lines Suspended Overnight**\
-`The outage affected the 1, 2 and 3 trains over 80 blocks until early Friday morning. The M.T.A. said it was investigating a loss of power.`\
+`The outage affected the 1, 2 and 3 trains over 80 blocks until early Friday morning. The problem was caused when power to the third rail went out.`\
 https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
 
 **Japan Will Pay 50 Percent More for U.S. Troop Presence**\
