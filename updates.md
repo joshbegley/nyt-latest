@@ -1,3 +1,11 @@
+**U.S. Chip Crackdown Could Buy Time in the A.I. Race With China**\
+`After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.`\
+https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html
+
+**Jesus’ Kingdom Was Not of the World**\
+`His refusal to rule earthly kingdoms is still bracing.`\
+https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html
+
 **Pope Leo Warns of A.I. Risks in Christmas Message**\
 `The pontiff sounded the alarm over the risks of artificial intelligence and highlighted the plight of children in war zones during his Christmas speeches.`\
 https://www.nytimes.com/video/world/100000011366052/pope-leo-christmas-ai-iran-war.html
