@@ -1,3 +1,11 @@
+**Five Action Movies to Stream Now**\
+`This month’s picks feature Hugh Jackman, Mahershala Ali, human traffickers and airplane hijackers.`\
+https://www.nytimes.com/2026/12/25/movies/action-movies-streaming.html
+
+**Every Gilded Age Gets the Aesthetic It Deserves**\
+`If bad taste was once a social crime, now good taste is looked on as inauthentic, elitist and irrelevant.`\
+https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html
+
 **U.S. Chip Crackdown Could Buy Time in the A.I. Race With China**\
 `After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.`\
 https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china
 **Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.**\
 `Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.`\
 https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html
-
-**Photos: Christmas Celebrations Around the World**\
-`The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.`\
-https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html
-
-**Through Life’s Curveballs, They Had Each Other**\
-`When Reagan Smith and Cade Climie first met in seventh grade in Katy, Texas, they didn’t exactly take to each other.`\
-https://www.nytimes.com/2026/12/25/style/reagan-smith-cade-climie-wedding.html
 
