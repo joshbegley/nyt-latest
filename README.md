@@ -1,3 +1,59 @@
+**London’s Biggest Christmas Tradition Is Turning Everything Off**\
+`Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.`\
+https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html
+
+**Quote of the Day: In a Paradise Free of Frenzy, He Was Clint**\
+`Quotation of the Day for Friday, December 25, 2026.`\
+https://www.nytimes.com/2026/12/25/pageoneplus/quote-of-the-day-in-a-paradise-free-of-frenzy-he-was-clint.html
+
+**Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe**\
+`Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.`\
+https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html
+
+**At a Mass Burial Site in Nepal, Some Families are Finding Closure**\
+`The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.`\
+https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html
+
+**China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips**\
+`To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.`\
+https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html
+
+**Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.**\
+`Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.`\
+https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html
+
+**Photos: Christmas Celebrations Around the World**\
+`The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.`\
+https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html
+
+**Through Life’s Curveballs, They Had Each Other**\
+`When Reagan Smith and Cade Climie first met in seventh grade in Katy, Texas, they didn’t exactly take to each other.`\
+https://www.nytimes.com/2026/12/25/style/reagan-smith-cade-climie-wedding.html
+
+**My Real-Life Holiday Rom-Com**\
+`I was OK doing “No Guy July,” but Christmas is a time for affection from boyfriends and exes alike.`\
+https://www.nytimes.com/2026/12/25/style/modern-love-my-real-life-holiday-rom-com.html
+
+**An Understudy’s Lead Debut on Broadway, Right Before ‘I Do’**\
+`Stephen Spencer and Liora Bogin were late to their wedding welcome party — first, he had to star in “A Few Good Men.”`\
+https://www.nytimes.com/2026/12/25/style/an-understudys-lead-debut-on-broadway-right-before-i-do.html
+
+**After 28 Years, Picking Up Where They Left Off**\
+`Lisa Loverro dated Doug Kosciuk long-distance for a few months in 1995, but neither had wanted to relocate.`\
+https://www.nytimes.com/2026/12/25/style/lisa-loverro-doug-kosciuk-wedding.html
+
+**Their Love Helped Bring Two Parents Back Together, Too**\
+`One year after Paul Pastor and Vicente Aljaro became a couple, Aljaro’s parents became one — again.`\
+https://www.nytimes.com/2026/12/25/style/their-love-helped-bring-two-parents-back-together-too.html
+
+**From the Front Page: Gorbachev Resigns on Dec. 25, 1991, as the Soviet Union Collapses**\
+`Mikhail S. Gorbachev delivered a televised farewell as Soviet president a day before the country formally ceased to exist.`\
+https://www.nytimes.com/2026/12/25/learning/from-the-front-page-gorbachev-resigns-on-dec-25-1991-as-the-soviet-union-collapses.html
+
+**What Nepal’s Flood Survivors Need to Rebuild**\
+`Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.`\
+https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html
+
 **NYT Crossword Answers for Dec. 25, 2026**\
 `Peter Gorman opens our holiday weekend.`\
 https://www.nytimes.com/2026/12/24/crosswords/daily-puzzle-2026-12-25.html
@@ -141,60 +197,4 @@ https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-wa
 **In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding**\
 `Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.`\
 https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html
-
-**What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King**\
-`“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.`\
-https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html
-
-**Corrections: Dec. 24, 2026**\
-`Corrections that appeared in print on Thursday, Dec. 24, 2024.`\
-https://www.nytimes.com/2026/12/24/pageoneplus/corrections-dec-24-2026.html
-
-**T Magazine’s Favorite Food Stories of 2026: Dining Trends, Recipes and More**\
-`A sampling of T Magazine’s favorite dining trends, recipes and dishes from 2026.`\
-https://www.nytimes.com/2026/12/24/t-magazine/favorite-recipes-food-trends.html
-
-**Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return**\
-`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.`\
-https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html
-
-**Stormy Weather**\
-`We look at the forecast for the holidays.`\
-https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html
-
-**Singapore to Bring Criminal Charges Against Megaspeed**\
-`The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.`\
-https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html
-
-**A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?**\
-`A biotech company claims to have brought prehistoric dire wolves back from extinction, but there was more to the wolves’ story than the company initially revealed.`\
-https://www.nytimes.com/2026/12/24/podcasts/the-daily/dire-wolf-extinction-bioscience.html
-
-**NYT Connections Answers for December 25, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
-https://www.nytimes.com/2026/12/24/crosswords/connections-companion-1293.html
-
-**Did This Company Really Revive the Dire Wolf?**\
-`Despite a splashy rollout and lots of initial excitement over a company’s claims that it had brought the dire wolf back from extinction, a New York Times investigation raises new questions. Carl Zimmer, a science columnist for The Times and one of the reporters behind the investigation, joins “The Daily” to talk about what it found.`\
-https://www.nytimes.com/video/podcasts/the-daily/100000011361500/did-this-company-really-revive-the-dire-wolf.html
-
-**Grand Theft Auto: A New Holiday Tradition for the Family**\
-`A video game prompts players to do more than just steal cars.`\
-https://www.nytimes.com/2026/12/24/opinion/grand-theft-auto-christmas-family.html
-
-**Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf**\
-`What a columnist learned on a recent trip to the region.`\
-https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html
-
-**Today’s Wordle HInts for December 25, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
-https://www.nytimes.com/2026/12/24/crosswords/wordle-review-2015.html
-
-**Poverty. Simplicity. Plain Speech. Big Tech Could Learn From This Saint.**\
-`The attributes of St. Francis of Assisi make him the perfect counterpoint to the age of A.I.`\
-https://www.nytimes.com/2026/12/24/opinion/ai-st-francis-tech-silicon-valley.html
-
-**NYT Strands Hints for December 25, 2026**\
-`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
-https://www.nytimes.com/2026/12/24/crosswords/strands-sidekick-1027.html
 
