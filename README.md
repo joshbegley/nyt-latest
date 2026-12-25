@@ -1,3 +1,7 @@
+**Pope Leo Warns of A.I. Risks in Christmas Message**\
+`The pontiff sounded the alarm over the risks of artificial intelligence and highlighted the plight of children in war zones during his Christmas speeches.`\
+https://www.nytimes.com/video/world/100000011366052/pope-leo-christmas-ai-iran-war.html
+
 **Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions**\
 `The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.`\
 https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/style/reagan-smith-cade-climie-wedding.html
 **My Real-Life Holiday Rom-Com**\
 `I was OK doing “No Guy July,” but Christmas is a time for affection from boyfriends and exes alike.`\
 https://www.nytimes.com/2026/12/25/style/modern-love-my-real-life-holiday-rom-com.html
-
-**An Understudy’s Lead Debut on Broadway, Right Before ‘I Do’**\
-`Stephen Spencer and Liora Bogin were late to their wedding welcome party — first, he had to star in “A Few Good Men.”`\
-https://www.nytimes.com/2026/12/25/style/an-understudys-lead-debut-on-broadway-right-before-i-do.html
 
