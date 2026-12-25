@@ -1,3 +1,7 @@
+**Three Manhattan Subway Lines Are Suspended, M.T.A. Says**\
+`The outage affected the 1, 2 and 3 trains. The M.T.A. said it was investigating a loss of power.`\
+https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
+
 **Japan Will Pay 50 Percent More for U.S. Troop Presence**\
 `Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.`\
 https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html
 **Our Critic’s Best Songs of 2026**\
 `It’s time: Our critic Jon Caramanica breaks down his best songs of 2026.`\
 https://www.nytimes.com/video/podcasts/100000011364945/our-critics-best-songs-of-2026.html
-
-**What We Learned in 2026**\
-`The journalism that most stood out to you, from Trump to Nvidia to Artemis II.`\
-https://www.nytimes.com/2026/12/24/insider/what-we-learned-in-2026.html
 
