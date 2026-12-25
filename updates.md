@@ -1,3 +1,7 @@
+**Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions**\
+`The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.`\
+https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html
+
 **High Housing Costs Are Giving Rise to Multigenerational Living**\
 `Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.`\
 https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html
