@@ -1,3 +1,7 @@
+**‘Did We Just Catch a Penguin?’ An Arctic Seabird Lands in Brooklyn.**\
+`The bird, a dovekie, is rarely found on land, and almost never in New York City. It was probably “disoriented” by the recent storm that hit the city, according to the Wild Bird Fund.`\
+https://www.nytimes.com/2026/12/25/nyregion/arctic-bird-brooklyn-christmas-eve.html
+
 **Socialism Is Bad. Young Americans Need to Be Told Why.**\
 `The generational shift in Americans’ attitudes about capitalism is real.`\
 https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html
