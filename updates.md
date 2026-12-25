@@ -1,4 +1,8 @@
 **Three Manhattan Subway Lines Suspended Overnight**\
+`The outage affected the 1, 2 and 3 trains over 80 blocks until early Friday morning. The problem was caused when power to the third rail went out.`\
+https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
+
+**Three Manhattan Subway Lines Suspended Overnight**\
 `The outage affected the 1, 2 and 3 trains over 80 blocks until early Friday morning. The M.T.A. said it was investigating a loss of power.`\
 https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
 
