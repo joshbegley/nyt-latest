@@ -1,3 +1,7 @@
+**How to Turn Young Americans Off Socialism**\
+`The generational shift in Americans’ attitudes about capitalism is real.`\
+https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html
+
 **George M. Whitesides Has Died. He Treated Chemistry as Creative Play.**\
 `He accrued more than 130 patents and won nearly every major award in chemistry — except the Nobel Prize, which upset his colleagues. His attitude: “Who cares?”`\
 https://www.nytimes.com/2026/12/25/science/george-whitesides-dead.html
