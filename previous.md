@@ -1,3 +1,75 @@
+**6 New Movies Our Critics Are Talking About This Week**\
+`Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
+https://www.nytimes.com/2026/12/25/movies/6-new-movies-our-critics-are-talking-about-this-week.html
+
+**Choose Your Favorite Home in Nova Scotia**\
+`Available properties include an Arts & Crafts-style home in the South End, a condo on Dartmouth Cove and a waterfront house in Lunenburg.`\
+https://www.nytimes.com/2026/12/25/realestate/choose-your-favorite-home-in-nova-scotia.html
+
+**Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.**\
+`The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.`\
+https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html
+
+**The NeeDoh-Obsessed Are Swarming Children’s Hospital Gift Shops**\
+`One shop manager said the hunt for the hugely popular squishy toys on her shelves was “unlike anything I’ve ever experienced.”`\
+https://www.nytimes.com/2026/12/25/us/needoh-squishy-toys-hospital-gift-shops.html
+
+**Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.**\
+`Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.`\
+https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html
+
+**Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America**\
+`Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.`\
+https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html
+
+**An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.**\
+`From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.`\
+https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html
+
+**Sifting Through Other People’s Stuff, He’s Getting a Degree in Real Life**\
+`In high school, Michael Haskell made $7,000 a month flipping the contents of storage units. He is now in college in Atlanta, where he keeps uncovering cryptic personal stories.`\
+https://www.nytimes.com/2026/12/25/style/sifting-through-other-peoples-stuff-hes-getting-a-degree-in-real-life.html
+
+**Ready for an Indulgent Gift for Yourself? Try an Opera Coat.**\
+`The ornate style is everywhere this season, and it’s no longer just for evening.`\
+https://www.nytimes.com/2026/12/25/t-magazine/opera-coats.html
+
+**28 Fun Things to Do in N.Y.C. on New Year’s Eve**\
+`Ring in 2027 at a lavish masked ball, in a four-day dance-floor marathon or amid the chaos of Times Square.`\
+https://www.nytimes.com/2026/12/25/arts/nyc-new-years-eve-things-to-do.html
+
+**‘Harry Potter’ as a Period Drama? HBO Leans on ’90s Nostalgia.**\
+`An eight-episode TV adaptation of “Harry Potter and the Philosopher’s Stone” aims to be a “coming home” for existing and hoped-for new fans of the franchise.`\
+https://www.nytimes.com/2026/12/25/arts/television/harry-potter-and-the-philosophers-stone-hbo.html
+
+**Inside Coney Island’s Lighthouse**\
+`The city is considering landmarking the little-known lighthouse on the western edge of Coney Island. Although it’s empty now, the beacon was a family home for decades.`\
+https://www.nytimes.com/2026/12/25/realestate/inside-coney-islands-lighthouse.html
+
+**Russell Targ, Laser Scientist and Paranormal Sleuth, Has Died**\
+`He credited “remote viewing” with helping to uncover a hidden Soviet weapons facility in Siberia and identifying the kidnappers of Patty Hearst. He was 92.`\
+https://www.nytimes.com/2026/12/25/us/russell-targ-dead.html
+
+**In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries**\
+`Residents in these states say taxes on groceries hurt. Now, eager for policy wins on affordability, both Republicans and Democrats are ready to get rid of them.`\
+https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html
+
+**‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More**\
+`Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.`\
+https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html
+
+**The Priest Who Became a D.J.**\
+`On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.`\
+https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html
+
+**As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive**\
+`As climate change brings balmier winters with dwindling snow, some resorts are pinning their fortunes on access to higher slopes. It may not be enough.`\
+https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html
+
+**The New York Times News Quiz, December 25, 2026**\
+`Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
+https://www.nytimes.com/quiz/2026/12/25/briefing/weekly-news-quiz.html
+
 **For This 89-Year-Old, Pick-Up Hoops Never Gets Old**\
 `Three times a week, Basketball Bob joins other retirees for a recurring game that dates back decades. “This is keeping me alive,” he says.`\
 https://www.nytimes.com/2026/12/25/nyregion/basketball-bob-retirees-hoops.html
@@ -125,76 +197,4 @@ https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-ca
 **New York Restricts Large Data Centers Through the End of 2027**\
 `The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.`\
 https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html
-
-**Diesel Prices Dip Below $5 for First Time in Months**\
-`Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.`\
-https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html
-
-**A.I. Models Gave Sound Health Advice, Until They Faced Pushback**\
-`A new study raises concerns about how A.I. models respond to emergency medical scenarios, though the research has limitations.`\
-https://www.nytimes.com/2026/12/24/well/ai-chatbot-medical-advice-openai.html
-
-**OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding**\
-`An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.`\
-https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html
-
-**Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities**\
-`President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.`\
-https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html
-
-**Christmas Truce in Ukraine Mostly Holds, So Far**\
-`The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.`\
-https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
-
-**The Veggie, in Review (Part I)**\
-`These are the meatless recipes that charmed you the most in 2026.`\
-https://www.nytimes.com/2026/12/24/dining/the-veggie-in-review-part-i.html
-
-**$100 Million Lawsuit Filed Against Mother of Bend School Shooter**\
-`The suit is the first of what are likely to be several by surviving families, some of which are expected to target gun manufacturers and social media platforms.`\
-https://www.nytimes.com/2026/12/24/us/bend-school-shooting-100-million-lawsuit-mother.html
-
-**Eastwood’s Life and Legacy Beyond the Movie Myths**\
-`Readers share their appreciation of the life and career of Clint Eastwood, who died on Tuesday. Also: Migrants and the Santa Claus spirit.`\
-https://www.nytimes.com/2026/12/24/opinion/eastwood-legacy.html
-
-**‘Artificial’ Review: To Serve Man**\
-`Andrew Garfield leads a superb cast as Sam Altman in Luca Guadagnino’s darkly funny cautionary tale about the company OpenAI and the world it’s remaking.`\
-https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html
-
-**How Period Products, and Women's Lives, Have Evolved Over the Years**\
-`From sea sponges to menstrual cups, changes to period products reveal much more than just personal preferences`\
-https://www.nytimes.com/interactive/2026/12/24/style/period-products-changes-pads-menstrual-cups.html
-
-**Suicide Bombing Kills at Least 21 at Funeral in Pakistan**\
-`Pakistan had one its deadliest attacks in recent years after a suicide bombing targeted a funeral in a village near the country’s border with Afghanistan.`\
-https://www.nytimes.com/video/world/asia/100000011364868/pakistan-funeral-attack-taliban.html
-
-**The Big Climate Stories You May Have Missed**\
-`Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.`\
-https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html
-
-**The Supreme Court’s Mixed Record on Respecting Precedent**\
-`The current court overturns relatively few rulings. When it does, though, it veers right.`\
-https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html
-
-**Ukrainian Carolers Hopeful as Christmas Truce Takes Hold**\
-`Just before a U.S.-brokered two-day Christmas cease-fire between Russia and Ukraine began on Thursday, a group of Ukrainian carolers sang deep underground in a Kyiv subway station, sharing their hopes that the truce would hold.`\
-https://www.nytimes.com/video/world/europe/100000011364851/ukraine-christmas-truce-russia-ceasefire.html
-
-**Homes for Sale in New York and New Jersey**\
-`This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
-https://www.nytimes.com/2026/12/24/realestate/housing-market-near-new-york-city.html
-
-**Joseph Gordon-Levitt Predicts a Tech ‘Showdown’ in 2027**\
-`On the “Hard Fork” 2027 predictions episode, the actor and tech activist Joseph Gordon-Levitt sees A.I. safety regulation in our future — along with a clash between A.I. companies and lawmakers.`\
-https://www.nytimes.com/video/technology/100000011364123/joseph-gordon-levitt-predicts-a-tech-showdown-in-2027.html
-
-**Why A.I. Cultural Norms May Change in 2027**\
-`Despite his preference for human-made art, P.J. Vogt, the host of the podcast “Search Engine,” predicted that A.I. generated music and video games will be more accepted in 2027.`\
-https://www.nytimes.com/video/technology/100000011364137/why-ai-cultural-norms-may-change-in-2027.html
-
-**This Is the Only Christmas Playlist I Need**\
-`A Christmas Playlist From My Grandfather’s Record Store`\
-https://www.nytimes.com/2026/12/24/opinion/christmas-playlist-music-record-store-family.html
 
