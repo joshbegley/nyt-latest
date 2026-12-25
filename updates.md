@@ -1,0 +1,200 @@
+**Clint Eastwood Was the Original Embattled White Man**\
+`Many of his films featured lone white male protagonists who faced down hippies, radicals, feminists, minorities, gays and overly ambitious career women.`\
+https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html
+
+**In Venice, a Home That Nods to the City’s Surprisingly Modern Past**\
+`Inhabited by an architect couple for more than 50 years, the 15th-century apartment combines a reverence for antiquity with a sense of experimentation.`\
+https://www.nytimes.com/2026/12/24/t-magazine/palazzo-zacco-venice-pastor-michelotto.html
+
+**Michael Holroyd Has Died. He Injected Biographies With Literary Flair.**\
+`An eminent biographer of authors and artists, he helped revitalize the genre by not shying away from topics like money and sex. He was 91.`\
+https://www.nytimes.com/2026/12/24/books/michael-holroyd-dead.html
+
+**Heavy Rain and Strong Winds Along East Coast Disrupts Holiday Travel**\
+`A storm brought heavy rain and strong winds across the East Coast, disrupting holiday travelers. Thousands of flights were delayed nationwide.`\
+https://www.nytimes.com/video/weather/100000011365295/storms-christmas-travel-rain-wind.html
+
+**Clint Eastwood’s Parallel Career as a Real Estate Developer**\
+`Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.`\
+https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html
+
+**Judge Orders ICE to Stop Hiding Detainees’ Locations**\
+`Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.`\
+https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html
+
+**Trump Says He Plans to Sign AI Chip Exports Control Bill**\
+`President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.`\
+https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
+
+**Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up**\
+`A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.`\
+https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html
+
+**New York Restricts Large Data Centers Through the End of 2027**\
+`The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.`\
+https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html
+
+**Diesel Prices Dip Below $5 for First Time in Months**\
+`Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.`\
+https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html
+
+**A.I. Models Gave Sound Health Advice, Until They Faced Pushback**\
+`A new study raises concerns about how A.I. models respond to emergency medical scenarios, though the research has limitations.`\
+https://www.nytimes.com/2026/12/24/well/ai-chatbot-medical-advice-openai.html
+
+**OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding**\
+`An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.`\
+https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html
+
+**Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities**\
+`President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.`\
+https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html
+
+**Christmas Truce in Ukraine Mostly Holds, So Far**\
+`The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.`\
+https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
+
+**The Veggie, in Review (Part I)**\
+`These are the meatless recipes that charmed you the most in 2026.`\
+https://www.nytimes.com/2026/12/24/dining/the-veggie-in-review-part-i.html
+
+**$100 Million Lawsuit Filed Against Mother of Bend School Shooter**\
+`The suit is the first of what are likely to be several by surviving families, some of which are expected to target gun manufacturers and social media platforms.`\
+https://www.nytimes.com/2026/12/24/us/bend-school-shooting-100-million-lawsuit-mother.html
+
+**Eastwood’s Life and Legacy Beyond the Movie Myths**\
+`Readers share their appreciation of the life and career of Clint Eastwood, who died on Tuesday. Also: Migrants and the Santa Claus spirit.`\
+https://www.nytimes.com/2026/12/24/opinion/eastwood-legacy.html
+
+**‘Artificial’ Review: To Serve Man**\
+`Andrew Garfield leads a superb cast as Sam Altman in Luca Guadagnino’s darkly funny cautionary tale about the company OpenAI and the world it’s remaking.`\
+https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html
+
+**How Period Products, and Women's Lives, Have Evolved Over the Years**\
+`From sea sponges to menstrual cups, changes to period products reveal much more than just personal preferences`\
+https://www.nytimes.com/interactive/2026/12/24/style/period-products-changes-pads-menstrual-cups.html
+
+**Suicide Bombing Kills at Least 21 at Funeral in Pakistan**\
+`Pakistan had one its deadliest attacks in recent years after a suicide bombing targeted a funeral in a village near the country’s border with Afghanistan.`\
+https://www.nytimes.com/video/world/asia/100000011364868/pakistan-funeral-attack-taliban.html
+
+**The Big Climate Stories You May Have Missed**\
+`Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.`\
+https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html
+
+**The Supreme Court’s Mixed Record on Respecting Precedent**\
+`The current court overturns relatively few rulings. When it does, though, it veers right.`\
+https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html
+
+**Ukrainian Carolers Hopeful as Christmas Truce Takes Hold**\
+`Just before a U.S.-brokered two-day Christmas cease-fire between Russia and Ukraine began on Thursday, a group of Ukrainian carolers sang deep underground in a Kyiv subway station, sharing their hopes that the truce would hold.`\
+https://www.nytimes.com/video/world/europe/100000011364851/ukraine-christmas-truce-russia-ceasefire.html
+
+**Homes for Sale in New York and New Jersey**\
+`This week’s properties are a six-bedroom house in Woodbury, N.Y., and a four-bedroom house in Lambertville, N.J.`\
+https://www.nytimes.com/2026/12/24/realestate/housing-market-near-new-york-city.html
+
+**Joseph Gordon-Levitt Predicts a Tech ‘Showdown’ in 2027**\
+`On the “Hard Fork” 2027 predictions episode, the actor and tech activist Joseph Gordon-Levitt sees A.I. safety regulation in our future — along with a clash between A.I. companies and lawmakers.`\
+https://www.nytimes.com/video/technology/100000011364123/joseph-gordon-levitt-predicts-a-tech-showdown-in-2027.html
+
+**Why A.I. Cultural Norms May Change in 2027**\
+`Despite his preference for human-made art, P.J. Vogt, the host of the podcast “Search Engine,” predicted that A.I. generated music and video games will be more accepted in 2027.`\
+https://www.nytimes.com/video/technology/100000011364137/why-ai-cultural-norms-may-change-in-2027.html
+
+**This Is the Only Christmas Playlist I Need**\
+`For me, Christmas is defined by the music I heard growing up, working in my grandfather’s record store.`\
+https://www.nytimes.com/2026/12/24/opinion/christmas-playlist-music-record-store-family.html
+
+**Police Say Man Was Fatally Attacked on Subway in Late November**\
+`Arnulfo Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.`\
+https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html
+
+**Our Critic’s Best Songs of 2026**\
+`It’s time: Our critic Jon Caramanica breaks down his best songs of 2026.`\
+https://www.nytimes.com/video/podcasts/100000011364945/our-critics-best-songs-of-2026.html
+
+**What We Learned in 2026**\
+`The journalism that most stood out to you, from Trump to Nvidia to Artemis II.`\
+https://www.nytimes.com/2026/12/24/insider/what-we-learned-in-2026.html
+
+**Suicide Bombing Kills at Least 21 at Funeral in Pakistan**\
+`There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.`\
+https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
+
+**Pentagon Seeks Bigger Role for Industry in Military Cyber Operations**\
+`A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.`\
+https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html
+
+**In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding**\
+`Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.`\
+https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html
+
+**What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King**\
+`“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.`\
+https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html
+
+**Corrections: Dec. 24, 2026**\
+`Corrections that appeared in print on Thursday, Dec. 24, 2024.`\
+https://www.nytimes.com/2026/12/24/pageoneplus/corrections-dec-24-2026.html
+
+**T Magazine’s Favorite Food Stories of 2026: Dining Trends, Recipes and More**\
+`A sampling of T Magazine’s favorite dining trends, recipes and dishes from 2026.`\
+https://www.nytimes.com/2026/12/24/t-magazine/favorite-recipes-food-trends.html
+
+**Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return**\
+`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.`\
+https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html
+
+**Stormy Weather**\
+`We look at the forecast for the holidays.`\
+https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html
+
+**Singapore to Bring Criminal Charges Against Megaspeed**\
+`The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.`\
+https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html
+
+**A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?**\
+`A biotech company claims to have brought prehistoric dire wolves back from extinction, but there was more to the wolves’ story than the company initially revealed.`\
+https://www.nytimes.com/2026/12/24/podcasts/the-daily/dire-wolf-extinction-bioscience.html
+
+**NYT Connections Answers for December 25, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
+https://www.nytimes.com/2026/12/24/crosswords/connections-companion-1293.html
+
+**Did This Company Really Revive the Dire Wolf?**\
+`Despite a splashy rollout and lots of initial excitement over a company’s claims that it had brought the dire wolf back from extinction, a New York Times investigation raises new questions. Carl Zimmer, a science columnist for The Times and one of the reporters behind the investigation, joins “The Daily” to talk about what it found.`\
+https://www.nytimes.com/video/podcasts/the-daily/100000011361500/did-this-company-really-revive-the-dire-wolf.html
+
+**Grand Theft Auto: A New Holiday Tradition for the Family**\
+`A video game prompts players to do more than just steal cars.`\
+https://www.nytimes.com/2026/12/24/opinion/grand-theft-auto-christmas-family.html
+
+**Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf**\
+`What a columnist learned on a recent trip to the region.`\
+https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html
+
+**Today’s Wordle HInts for December 25, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
+https://www.nytimes.com/2026/12/24/crosswords/wordle-review-2015.html
+
+**Poverty. Simplicity. Plain Speech. Big Tech Could Learn From This Saint.**\
+`The attributes of St. Francis of Assisi make him the perfect counterpoint to the age of A.I.`\
+https://www.nytimes.com/2026/12/24/opinion/ai-st-francis-tech-silicon-valley.html
+
+**NYT Strands Hints for December 25, 2026**\
+`Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
+https://www.nytimes.com/2026/12/24/crosswords/strands-sidekick-1027.html
+
+**The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On**\
+`A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.`\
+https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html
+
+**A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist**\
+`A Long Island couple stumbled upon a long-lost first edition of the Melville classic. The New York Public Library wants it back.`\
+https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html
+
+**Hogarth and the Art of Embarrassment**\
+`The British cynic’s engravings, on view at Yale, are like a slow-motion blooper reel of striving and failure.`\
+https://www.nytimes.com/2026/12/24/arts/design/hogarth-nathan-fielder-embarrassment.html
+
