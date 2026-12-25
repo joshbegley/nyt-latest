@@ -1,3 +1,7 @@
+**At Least 19 Killed During Christmas Day Stampede in Nigeria**\
+`The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.`\
+https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html
+
 **‘Did We Just Catch a Penguin?’ An Arctic Seabird Lands in Brooklyn.**\
 `The bird, a dovekie, is rarely found on land, and almost never in New York City. It was probably “disoriented” by the recent storm that hit the city, according to the Wild Bird Fund.`\
 https://www.nytimes.com/2026/12/25/nyregion/arctic-bird-brooklyn-christmas-eve.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/nyregion/basketball-bob-retirees-hoops.html
 **NYT Spelling Bee Answers for December 25, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/25/crosswords/spelling-bee-forum.html
-
-**Three Manhattan Subway Lines Suspended Overnight**\
-`The outage affected the 1, 2 and 3 trains over 80 blocks until early Friday morning. The problem was caused when power to the third rail went out.`\
-https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
 
