@@ -26,7 +26,7 @@ https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-develop
 `Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.`\
 https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html
 
-**Trump Says He Plans to Sign AI Chip Exports Control Bill**\
+**Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations**\
 `President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.`\
 https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
 

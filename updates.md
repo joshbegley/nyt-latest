@@ -1,3 +1,7 @@
+**Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations**\
+`President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.`\
+https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
+
 **Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died**\
 `He found a pencil while searching for a tool to clean his crack pipe and felt an impulse to write. That impulse would change the course of his life.`\
 https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html
