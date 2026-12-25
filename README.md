@@ -10,7 +10,7 @@ https://www.nytimes.com/video/world/europe/100000011366093/king-charles-tech-chr
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2026/12/25/upshot/flashback.html
 
-**Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay**\
+**Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality**\
 `President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.`\
 https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html
 
