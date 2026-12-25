@@ -1,3 +1,31 @@
+**A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]**\
+`“You shouldn’t overbeat scrambled eggs.”`\
+https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html
+
+**Trump Is Helping Exactly One Type of Struggling American**\
+`The farm safety net has become a bottomless cookie jar.`\
+https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html
+
+**Counting Down the Biggest Sports Stories of 2026**\
+`Plus, a Charles Barkley preview.`\
+https://www.nytimes.com/2026/12/25/us/counting-down-the-biggest-sports-stories-of-2026.html
+
+**‘You Need Help? They Got You’: The Charity Helping People Build a New Life**\
+`Catholic Charities of New York trains people to become home health aides and helps them secure their first position.`\
+https://www.nytimes.com/2026/12/25/opinion/communities-fund-catholic-charities.html
+
+**NYT Connections Answers for December 26, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 26, 2026.`\
+https://www.nytimes.com/2026/12/25/crosswords/connections-companion-1294.html
+
+**NYT Strands Hints for December 26, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 26, 2026.`\
+https://www.nytimes.com/2026/12/25/crosswords/strands-sidekick-1028.html
+
+**Today’s Wordle Hints for December 26, 2026**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Dec. 26, 2026.`\
+https://www.nytimes.com/2026/12/25/crosswords/wordle-review-2016.html
+
 **Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer**\
 `Critics and reporters for The New York Times talk about what Eastwood meant to them beyond the catchphrases and the squint.`\
 https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html
