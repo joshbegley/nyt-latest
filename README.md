@@ -1,3 +1,11 @@
+**For This 89-Year-Old, Pick-Up Hoops Never Gets Old**\
+`Three times a week, Basketball Bob joins other retirees for a recurring game that dates back decades. “This is keeping me alive,” he says.`\
+https://www.nytimes.com/2026/12/25/nyregion/basketball-bob-retirees-hoops.html
+
+**NYT Spelling Bee Answers for December 25, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/25/crosswords/spelling-bee-forum.html
+
 **Three Manhattan Subway Lines Are Suspended, M.T.A. Says**\
 `The outage affected the 1, 2 and 3 trains. The M.T.A. said it was investigating a loss of power.`\
 https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/technology/100000011364137/why-ai-cultural-norms-m
 **This Is the Only Christmas Playlist I Need**\
 `A Christmas Playlist From My Grandfather’s Record Store`\
 https://www.nytimes.com/2026/12/24/opinion/christmas-playlist-music-record-store-family.html
-
-**Police Say Man Was Fatally Attacked on Subway in Late November**\
-`Arnulfo Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.`\
-https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html
-
-**Our Critic’s Best Songs of 2026**\
-`It’s time: Our critic Jon Caramanica breaks down his best songs of 2026.`\
-https://www.nytimes.com/video/podcasts/100000011364945/our-critics-best-songs-of-2026.html
 
