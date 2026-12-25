@@ -1,3 +1,7 @@
+**The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks**\
+`Readers worry about the dangers of vaccine skepticism. Also: The Senate is urged to prevent military action against Cuba.`\
+https://www.nytimes.com/2026/12/25/opinion/measles-outbreak.html
+
 **Christmas Wishes**\
 `A message for the holiday.`\
 https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/style/lisa-loverro-doug-kosciuk-wedding.html
 **Their Love Helped Bring Two Parents Back Together, Too**\
 `One year after Paul Pastor and Vicente Aljaro became a couple, Aljaro’s parents became one — again.`\
 https://www.nytimes.com/2026/12/25/style/their-love-helped-bring-two-parents-back-together-too.html
-
-**From the Front Page: Gorbachev Resigns on Dec. 25, 1991, as the Soviet Union Collapses**\
-`Mikhail S. Gorbachev delivered a televised farewell as Soviet president a day before the country formally ceased to exist.`\
-https://www.nytimes.com/2026/12/25/learning/from-the-front-page-gorbachev-resigns-on-dec-25-1991-as-the-soviet-union-collapses.html
 
