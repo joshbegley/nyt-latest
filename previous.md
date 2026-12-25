@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 25, 2026**\
+`Peter Gorman opens our holiday weekend.`\
+https://www.nytimes.com/2026/12/24/crosswords/daily-puzzle-2026-12-25.html
+
 **Pope Calls for Peace During Christmas Eve Mass**\
 `Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.`\
 https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html
@@ -174,13 +178,13 @@ https://www.nytimes.com/2026/12/24/crosswords/connections-companion-1293.html
 `Despite a splashy rollout and lots of initial excitement over a company’s claims that it had brought the dire wolf back from extinction, a New York Times investigation raises new questions. Carl Zimmer, a science columnist for The Times and one of the reporters behind the investigation, joins “The Daily” to talk about what it found.`\
 https://www.nytimes.com/video/podcasts/the-daily/100000011361500/did-this-company-really-revive-the-dire-wolf.html
 
-**Grand Theft Auto: A New Holiday Tradition for the Family**\
-`A video game prompts players to do more than just steal cars.`\
-https://www.nytimes.com/2026/12/24/opinion/grand-theft-auto-christmas-family.html
-
 **Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf**\
 `What a columnist learned on a recent trip to the region.`\
 https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html
+
+**Grand Theft Auto: A New Holiday Tradition for the Family**\
+`A video game prompts players to do more than just steal cars.`\
+https://www.nytimes.com/2026/12/24/opinion/grand-theft-auto-christmas-family.html
 
 **Today’s Wordle HInts for December 25, 2026**\
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/opinion/ai-st-francis-tech-silicon-valley.htm
 **NYT Strands Hints for December 25, 2026**\
 `Scroll down for hints and conversation about the puzzle for Friday, Dec. 25, 2026.`\
 https://www.nytimes.com/2026/12/24/crosswords/strands-sidekick-1027.html
-
-**The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On**\
-`A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.`\
-https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html
 

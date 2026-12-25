@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 25, 2026**\
+`Peter Gorman opens our holiday weekend.`\
+https://www.nytimes.com/2026/12/24/crosswords/daily-puzzle-2026-12-25.html
+
 **Pope Calls for Peace During Christmas Eve Mass**\
 `Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.`\
 https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html
