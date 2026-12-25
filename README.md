@@ -1,3 +1,11 @@
+**The Power of Jesus Is His Embrace of the Powerless**\
+`His refusal to rule earthly kingdoms is still bracing.`\
+https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html
+
+**There’s No Mr. Europe. That’s a Problem.**\
+`Beset by numerous challenges, Europe’s leaders can muster very little common purpose.`\
+https://www.nytimes.com/2026/12/25/opinion/europe-elite-far-right.html
+
 **London’s Biggest Christmas Tradition Is Turning Everything Off**\
 `Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.`\
 https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/24/insider/what-we-learned-in-2026.html
 **Suicide Bombing Kills at Least 21 at Funeral in Pakistan**\
 `There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.`\
 https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
-
-**Pentagon Seeks Bigger Role for Industry in Military Cyber Operations**\
-`A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.`\
-https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html
-
-**In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding**\
-`Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.`\
-https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html
 
