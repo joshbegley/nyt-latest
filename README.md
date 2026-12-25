@@ -1,3 +1,7 @@
+**Pope Calls for Peace During Christmas Eve Mass**\
+`Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.`\
+https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html
+
 **Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died**\
 `He found a pencil while searching for a tool to clean his crack pipe and felt an impulse to write. That impulse would change the course of his life.`\
 https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/crosswords/strands-sidekick-1027.html
 **The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On**\
 `A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.`\
 https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html
-
-**A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist**\
-`A Long Island couple stumbled upon a long-lost first edition of the Melville classic. The New York Public Library wants it back.`\
-https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html
 
