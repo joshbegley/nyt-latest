@@ -12,7 +12,7 @@ https://www.nytimes.com/interactive/2026/12/25/upshot/flashback.html
 
 **Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay**\
 `President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.`\
-https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html
+https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html
 
 **NYC Travelers and Tourists Slog Through Rainy Christmas Weather**\
 `With three inches of rain on Dec. 24, New York City set a record for the wettest Christmas period ever. Everyone was just trying to make the best of it.`\
