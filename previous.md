@@ -1,3 +1,7 @@
+**Japan Will Pay 50 Percent More for U.S. Troop Presence**\
+`Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.`\
+https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html
+
 **The Power of Jesus Is His Embrace of the Powerless**\
 `His refusal to rule earthly kingdoms is still bracing.`\
 https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/podcasts/100000011364945/our-critics-best-songs-of
 **What We Learned in 2026**\
 `The journalism that most stood out to you, from Trump to Nvidia to Artemis II.`\
 https://www.nytimes.com/2026/12/24/insider/what-we-learned-in-2026.html
-
-**Suicide Bombing Kills at Least 21 at Funeral in Pakistan**\
-`There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.`\
-https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
 

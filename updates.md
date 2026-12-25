@@ -1,3 +1,7 @@
+**Japan Will Pay 50 Percent More for U.S. Troop Presence**\
+`Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.`\
+https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html
+
 **The Power of Jesus Is His Embrace of the Powerless**\
 `His refusal to rule earthly kingdoms is still bracing.`\
 https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html
