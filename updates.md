@@ -1,3 +1,7 @@
+**High Housing Costs Are Giving Rise to Multigenerational Living**\
+`Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.`\
+https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html
+
 **Three Manhattan Subway Lines Suspended Overnight**\
 `The outage affected the 1, 2 and 3 trains over 80 blocks until early Friday morning. The problem was caused when power to the third rail went out.`\
 https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html

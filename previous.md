@@ -1,3 +1,7 @@
+**High Housing Costs Are Giving Rise to Multigenerational Living**\
+`Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.`\
+https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html
+
 **The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks**\
 `Readers worry about the dangers of vaccine skepticism. Also: The Senate is urged to prevent military action against Cuba.`\
 https://www.nytimes.com/2026/12/25/opinion/measles-outbreak.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/style/an-understudys-lead-debut-on-broadway-r
 **After 28 Years, Picking Up Where They Left Off**\
 `Lisa Loverro dated Doug Kosciuk long-distance for a few months in 1995, but neither had wanted to relocate.`\
 https://www.nytimes.com/2026/12/25/style/lisa-loverro-doug-kosciuk-wedding.html
-
-**Their Love Helped Bring Two Parents Back Together, Too**\
-`One year after Paul Pastor and Vicente Aljaro became a couple, Aljaro’s parents became one — again.`\
-https://www.nytimes.com/2026/12/25/style/their-love-helped-bring-two-parents-back-together-too.html
 
