@@ -1,3 +1,7 @@
+**Three Manhattan Subway Lines Suspended Overnight**\
+`The outage affected the 1, 2 and 3 trains over 80 blocks until early Friday morning. The M.T.A. said it was investigating a loss of power.`\
+https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
+
 **The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks**\
 `Readers worry about the dangers of vaccine skepticism. Also: The Senate is urged to prevent military action against Cuba.`\
 https://www.nytimes.com/2026/12/25/opinion/measles-outbreak.html
