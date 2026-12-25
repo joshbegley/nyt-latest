@@ -1,3 +1,7 @@
+**Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality**\
+`President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.`\
+https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html
+
 **King Charles Warns of A.I. Dangers in Christmas Address**\
 `The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”`\
 https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html
