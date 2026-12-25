@@ -1,3 +1,7 @@
+**Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile**\
+`President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.`\
+https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html
+
 **Five Action Movies to Stream Now**\
 `This month’s picks feature Hugh Jackman, Mahershala Ali, human traffickers and airplane hijackers.`\
 https://www.nytimes.com/2026/12/25/movies/action-movies-streaming.html
