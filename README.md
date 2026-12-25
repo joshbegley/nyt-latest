@@ -1,3 +1,7 @@
+**Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’**\
+`During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.`\
+https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html
+
 **A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]**\
 `“You shouldn’t overbeat scrambled eggs.”`\
 https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/learning/from-the-front-page-gorbachev-resign
 **What Nepal’s Flood Survivors Need to Rebuild**\
 `Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.`\
 https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html
-
-**NYT Crossword Answers for Dec. 25, 2026**\
-`Peter Gorman opens our holiday weekend.`\
-https://www.nytimes.com/2026/12/24/crosswords/daily-puzzle-2026-12-25.html
 
