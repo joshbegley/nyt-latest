@@ -1,3 +1,11 @@
+**Five Action Movies to Stream Now**\
+`This month’s picks feature Hugh Jackman, Mahershala Ali, human traffickers and airplane hijackers.`\
+https://www.nytimes.com/2026/12/25/movies/action-movies-streaming.html
+
+**Every Gilded Age Gets the Aesthetic It Deserves**\
+`If bad taste was once a social crime, now good taste is looked on as inauthentic, elitist and irrelevant.`\
+https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html
+
 **U.S. Chip Crackdown Could Buy Time in the A.I. Race With China**\
 `After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.`\
 https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html
