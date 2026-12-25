@@ -1,3 +1,7 @@
+**Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died**\
+`He found a pencil while searching for a tool to clean his crack pipe and felt an impulse to write. That impulse would change the course of his life.`\
+https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html
+
 **Clint Eastwood Was the Original Embattled White Man**\
 `Many of his films featured lone white male protagonists who faced down hippies, radicals, feminists, minorities, gays and overly ambitious career women.`\
 https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html
@@ -103,7 +107,7 @@ https://www.nytimes.com/video/technology/100000011364123/joseph-gordon-levitt-pr
 https://www.nytimes.com/video/technology/100000011364137/why-ai-cultural-norms-may-change-in-2027.html
 
 **This Is the Only Christmas Playlist I Need**\
-`For me, Christmas is defined by the music I heard growing up, working in my grandfather’s record store.`\
+`A Christmas Playlist From My Grandfather’s Record Store`\
 https://www.nytimes.com/2026/12/24/opinion/christmas-playlist-music-record-store-family.html
 
 **Police Say Man Was Fatally Attacked on Subway in Late November**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russi
 **A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist**\
 `A Long Island couple stumbled upon a long-lost first edition of the Melville classic. The New York Public Library wants it back.`\
 https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html
-
-**Hogarth and the Art of Embarrassment**\
-`The British cynic’s engravings, on view at Yale, are like a slow-motion blooper reel of striving and failure.`\
-https://www.nytimes.com/2026/12/24/arts/design/hogarth-nathan-fielder-embarrassment.html
 

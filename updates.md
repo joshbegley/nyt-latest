@@ -1,3 +1,11 @@
+**Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died**\
+`He found a pencil while searching for a tool to clean his crack pipe and felt an impulse to write. That impulse would change the course of his life.`\
+https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html
+
+**This Is the Only Christmas Playlist I Need**\
+`A Christmas Playlist From My Grandfather’s Record Store`\
+https://www.nytimes.com/2026/12/24/opinion/christmas-playlist-music-record-store-family.html
+
 **Clint Eastwood Was the Original Embattled White Man**\
 `Many of his films featured lone white male protagonists who faced down hippies, radicals, feminists, minorities, gays and overly ambitious career women.`\
 https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html
