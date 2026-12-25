@@ -1,3 +1,7 @@
+**Pope Leo Warns of A.I. Risks in Christmas Message**\
+`The pontiff sounded the alarm over the risks of artificial intelligence and highlighted the plight of children in war zones during his Christmas speeches.`\
+https://www.nytimes.com/video/world/100000011366052/pope-leo-christmas-ai-iran-war.html
+
 **Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions**\
 `The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.`\
 https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html
