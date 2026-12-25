@@ -1,3 +1,7 @@
+**The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks**\
+`Readers worry about the dangers of vaccine skepticism. Also: The Senate is urged to prevent military action against Cuba.`\
+https://www.nytimes.com/2026/12/25/opinion/measles-outbreak.html
+
 **Christmas Wishes**\
 `A message for the holiday.`\
 https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html
