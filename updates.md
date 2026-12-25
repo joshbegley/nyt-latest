@@ -1,3 +1,7 @@
+**Three Manhattan Subway Lines Are Suspended, M.T.A. Says**\
+`The outage affected the 1, 2 and 3 trains over 80 blocks. The M.T.A. said it was investigating a loss of power.`\
+https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
+
 **For This 89-Year-Old, Pick-Up Hoops Never Gets Old**\
 `Three times a week, Basketball Bob joins other retirees for a recurring game that dates back decades. “This is keeping me alive,” he says.`\
 https://www.nytimes.com/2026/12/25/nyregion/basketball-bob-retirees-hoops.html
