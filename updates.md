@@ -1,3 +1,59 @@
+**London’s Biggest Christmas Tradition Is Turning Everything Off**\
+`Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.`\
+https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html
+
+**Quote of the Day: In a Paradise Free of Frenzy, He Was Clint**\
+`Quotation of the Day for Friday, December 25, 2026.`\
+https://www.nytimes.com/2026/12/25/pageoneplus/quote-of-the-day-in-a-paradise-free-of-frenzy-he-was-clint.html
+
+**Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe**\
+`Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.`\
+https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html
+
+**At a Mass Burial Site in Nepal, Some Families are Finding Closure**\
+`The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.`\
+https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html
+
+**China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips**\
+`To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.`\
+https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html
+
+**Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.**\
+`Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.`\
+https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html
+
+**Photos: Christmas Celebrations Around the World**\
+`The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.`\
+https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html
+
+**Through Life’s Curveballs, They Had Each Other**\
+`When Reagan Smith and Cade Climie first met in seventh grade in Katy, Texas, they didn’t exactly take to each other.`\
+https://www.nytimes.com/2026/12/25/style/reagan-smith-cade-climie-wedding.html
+
+**My Real-Life Holiday Rom-Com**\
+`I was OK doing “No Guy July,” but Christmas is a time for affection from boyfriends and exes alike.`\
+https://www.nytimes.com/2026/12/25/style/modern-love-my-real-life-holiday-rom-com.html
+
+**An Understudy’s Lead Debut on Broadway, Right Before ‘I Do’**\
+`Stephen Spencer and Liora Bogin were late to their wedding welcome party — first, he had to star in “A Few Good Men.”`\
+https://www.nytimes.com/2026/12/25/style/an-understudys-lead-debut-on-broadway-right-before-i-do.html
+
+**After 28 Years, Picking Up Where They Left Off**\
+`Lisa Loverro dated Doug Kosciuk long-distance for a few months in 1995, but neither had wanted to relocate.`\
+https://www.nytimes.com/2026/12/25/style/lisa-loverro-doug-kosciuk-wedding.html
+
+**Their Love Helped Bring Two Parents Back Together, Too**\
+`One year after Paul Pastor and Vicente Aljaro became a couple, Aljaro’s parents became one — again.`\
+https://www.nytimes.com/2026/12/25/style/their-love-helped-bring-two-parents-back-together-too.html
+
+**From the Front Page: Gorbachev Resigns on Dec. 25, 1991, as the Soviet Union Collapses**\
+`Mikhail S. Gorbachev delivered a televised farewell as Soviet president a day before the country formally ceased to exist.`\
+https://www.nytimes.com/2026/12/25/learning/from-the-front-page-gorbachev-resigns-on-dec-25-1991-as-the-soviet-union-collapses.html
+
+**What Nepal’s Flood Survivors Need to Rebuild**\
+`Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.`\
+https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html
+
 **NYT Crossword Answers for Dec. 25, 2026**\
 `Peter Gorman opens our holiday weekend.`\
 https://www.nytimes.com/2026/12/24/crosswords/daily-puzzle-2026-12-25.html
