@@ -1,3 +1,7 @@
+**Christmas Wishes**\
+`A message for the holiday.`\
+https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html
+
 **Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’**\
 `During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.`\
 https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/style/their-love-helped-bring-two-parents-bac
 **From the Front Page: Gorbachev Resigns on Dec. 25, 1991, as the Soviet Union Collapses**\
 `Mikhail S. Gorbachev delivered a televised farewell as Soviet president a day before the country formally ceased to exist.`\
 https://www.nytimes.com/2026/12/25/learning/from-the-front-page-gorbachev-resigns-on-dec-25-1991-as-the-soviet-union-collapses.html
-
-**What Nepal’s Flood Survivors Need to Rebuild**\
-`Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.`\
-https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html
 
