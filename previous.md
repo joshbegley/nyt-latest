@@ -1,3 +1,7 @@
+**George M. Whitesides Has Died. He Treated Chemistry as Creative Play.**\
+`He accrued more than 130 patents and won nearly every major award in chemistry — except the Nobel Prize, which upset his colleagues. His attitude: “Who cares?”`\
+https://www.nytimes.com/2026/12/25/science/george-whitesides-dead.html
+
 **King Charles Warns of A.I. Dangers in Christmas Address**\
 `The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”`\
 https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.
 **There’s No Mr. Europe. That’s a Problem.**\
 `Beset by numerous challenges, Europe’s leaders can muster very little common purpose.`\
 https://www.nytimes.com/2026/12/25/opinion/europe-elite-far-right.html
-
-**Jesus’ Kingdom Was Not of the World**\
-`His refusal to rule earthly kingdoms is still bracing.`\
-https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html
 

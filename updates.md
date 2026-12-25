@@ -1,3 +1,7 @@
+**George M. Whitesides Has Died. He Treated Chemistry as Creative Play.**\
+`He accrued more than 130 patents and won nearly every major award in chemistry — except the Nobel Prize, which upset his colleagues. His attitude: “Who cares?”`\
+https://www.nytimes.com/2026/12/25/science/george-whitesides-dead.html
+
 **Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality**\
 `President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.`\
 https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html
