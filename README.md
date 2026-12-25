@@ -1,3 +1,11 @@
+**King Charles Warns of A.I. Dangers in Christmas Address**\
+`The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”`\
+https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html
+
+**King Charles III Delivers Annual Christmas Message**\
+`In a recorded Christmas message aired Friday, King Charles III spoke about the promise and perils of rapid technological change.`\
+https://www.nytimes.com/video/world/europe/100000011366093/king-charles-tech-christmas-message.html
+
 **Flashback: Your Weekly History Quiz, Dec. 26, 2026**\
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2026/12/25/upshot/flashback.html
@@ -86,13 +94,13 @@ https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html
 `These tips can help you bond with friends, neighbors and even people you pass on the street.`\
 https://www.nytimes.com/2026/12/25/well/connect-with-people.html
 
-**Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court**\
-`McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.`\
-https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
-
 **‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.**\
 `The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?`\
 https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html
+
+**Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court**\
+`McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.`\
+https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
 
 **6 New Movies Our Critics Are Talking About This Week**\
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/25/opinion/europe-elite-far-right.html
 **Jesus’ Kingdom Was Not of the World**\
 `His refusal to rule earthly kingdoms is still bracing.`\
 https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html
-
-**London’s Biggest Christmas Tradition Is Turning Everything Off**\
-`Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.`\
-https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html
-
-**Quote of the Day: In a Paradise Free of Frenzy, He Was Clint**\
-`Quotation of the Day for Friday, December 25, 2026.`\
-https://www.nytimes.com/2026/12/25/pageoneplus/quote-of-the-day-in-a-paradise-free-of-frenzy-he-was-clint.html
 
