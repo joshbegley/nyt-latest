@@ -1,3 +1,15 @@
+**King Charles Warns of A.I. Dangers in Christmas Address**\
+`The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”`\
+https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html
+
+**King Charles III Delivers Annual Christmas Message**\
+`In a recorded Christmas message aired Friday, King Charles III spoke about the promise and perils of rapid technological change.`\
+https://www.nytimes.com/video/world/europe/100000011366093/king-charles-tech-christmas-message.html
+
+**Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay**\
+`President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.`\
+https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html
+
 **Flashback: Your Weekly History Quiz, Dec. 26, 2026**\
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2026/12/25/upshot/flashback.html
