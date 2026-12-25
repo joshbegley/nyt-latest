@@ -1,3 +1,7 @@
+**Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’**\
+`During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.`\
+https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html
+
 **A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]**\
 `“You shouldn’t overbeat scrambled eggs.”`\
 https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html
