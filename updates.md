@@ -1,3 +1,7 @@
+**Pope Calls for Peace During Christmas Eve Mass**\
+`Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.`\
+https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html
+
 **Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations**\
 `President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.`\
 https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
