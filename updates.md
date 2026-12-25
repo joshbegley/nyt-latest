@@ -1,3 +1,11 @@
+**For This 89-Year-Old, Pick-Up Hoops Never Gets Old**\
+`Three times a week, Basketball Bob joins other retirees for a recurring game that dates back decades. “This is keeping me alive,” he says.`\
+https://www.nytimes.com/2026/12/25/nyregion/basketball-bob-retirees-hoops.html
+
+**NYT Spelling Bee Answers for December 25, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/25/crosswords/spelling-bee-forum.html
+
 **Three Manhattan Subway Lines Are Suspended, M.T.A. Says**\
 `The outage affected the 1, 2 and 3 trains. The M.T.A. said it was investigating a loss of power.`\
 https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html
