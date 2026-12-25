@@ -142,13 +142,13 @@ https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended
 `Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.`\
 https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html
 
-**The Power of Jesus Is His Embrace of the Powerless**\
-`His refusal to rule earthly kingdoms is still bracing.`\
-https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html
-
 **There’s No Mr. Europe. That’s a Problem.**\
 `Beset by numerous challenges, Europe’s leaders can muster very little common purpose.`\
 https://www.nytimes.com/2026/12/25/opinion/europe-elite-far-right.html
+
+**The Power of Jesus Is His Embrace of the Powerless**\
+`His refusal to rule earthly kingdoms is still bracing.`\
+https://www.nytimes.com/2026/12/25/opinion/christ-christmas-power-powerlessness.html
 
 **London’s Biggest Christmas Tradition Is Turning Everything Off**\
 `Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.`\
