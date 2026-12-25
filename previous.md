@@ -1,3 +1,19 @@
+**Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer**\
+`Critics and reporters for The New York Times talk about what Eastwood meant to them beyond the catchphrases and the squint.`\
+https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html
+
+**How to Make Connections During the Holidays and Beyond**\
+`These tips can help you bond with friends, neighbors and even people you pass on the street.`\
+https://www.nytimes.com/2026/12/25/well/connect-with-people.html
+
+**Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court**\
+`McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.`\
+https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
+
+**‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.**\
+`The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?`\
+https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html
+
 **6 New Movies Our Critics Are Talking About This Week**\
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
 https://www.nytimes.com/2026/12/25/movies/6-new-movies-our-critics-are-talking-about-this-week.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/video/weather/100000011365295/storms-christmas-travel-ra
 **Clint Eastwood’s Parallel Career as a Real Estate Developer**\
 `Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.`\
 https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html
-
-**Judge Orders ICE to Stop Hiding Detainees’ Locations**\
-`Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.`\
-https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html
-
-**Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations**\
-`President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.`\
-https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html
-
-**Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up**\
-`A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.`\
-https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html
-
-**New York Restricts Large Data Centers Through the End of 2027**\
-`The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.`\
-https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html
 
