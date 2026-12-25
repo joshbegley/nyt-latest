@@ -1,3 +1,11 @@
+**Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay**\
+`President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.`\
+https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html
+
+**NYC Travelers and Tourists Slog Through Rainy Christmas Weather**\
+`With three inches of rain on Dec. 24, New York City set a record for the wettest Christmas period ever. Everyone was just trying to make the best of it.`\
+https://www.nytimes.com/2026/12/25/nyregion/christmas-weather-rain-travelers-tourists.html
+
 **Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile**\
 `President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.`\
 https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/25/pageoneplus/quote-of-the-day-in-a-paradise-fr
 **Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe**\
 `Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.`\
 https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html
-
-**At a Mass Burial Site in Nepal, Some Families are Finding Closure**\
-`The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.`\
-https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html
-
-**China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips**\
-`To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.`\
-https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html
 

@@ -1,3 +1,11 @@
+**Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay**\
+`President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.`\
+https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html
+
+**NYC Travelers and Tourists Slog Through Rainy Christmas Weather**\
+`With three inches of rain on Dec. 24, New York City set a record for the wettest Christmas period ever. Everyone was just trying to make the best of it.`\
+https://www.nytimes.com/2026/12/25/nyregion/christmas-weather-rain-travelers-tourists.html
+
 **Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile**\
 `President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.`\
 https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html

@@ -1,3 +1,7 @@
+**Flashback: Your Weekly History Quiz, Dec. 26, 2026**\
+`Can you sort 8 historical events?`\
+https://www.nytimes.com/interactive/2026/12/25/upshot/flashback.html
+
 **Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay**\
 `President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.`\
 https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html
 **Quote of the Day: In a Paradise Free of Frenzy, He Was Clint**\
 `Quotation of the Day for Friday, December 25, 2026.`\
 https://www.nytimes.com/2026/12/25/pageoneplus/quote-of-the-day-in-a-paradise-free-of-frenzy-he-was-clint.html
-
-**Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe**\
-`Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.`\
-https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html
 
