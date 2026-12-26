@@ -1,3 +1,7 @@
+**New Law Makes It Easier for New Yorkers to Buy Pepper Spray**\
+`Gov. Kathy Hochul signed legislation on Dec. 19 that would allow mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
+https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
+
 **Two Killed in Houthi Attack on Saudi Capital, Authorities Say**\
 `Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-
 **Tejano Star Shelly Lares Sings for Hospice Patients in San Antonio**\
 `Shelly Lares was about to start nursing school when her cousin called with a different way to care for patients in San Antonio.`\
 https://www.nytimes.com/2026/12/26/us/shelly-lares-texas-hospice-singer.html
-
-**A Father, a Son and the Stick Shift That Thawed Their Icy Relationship**\
-`The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.`\
-https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html
 
