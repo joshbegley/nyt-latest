@@ -1,3 +1,7 @@
+**Two Killed in Houthi Attack on Saudi Capital, Authorities Say**\
+`Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html
+
 **Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel**\
 `Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
