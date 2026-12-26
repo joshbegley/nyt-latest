@@ -1,3 +1,7 @@
+**Israel Targets Senior Hezbollah Leader in Lebanon**\
+`The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html
+
 **New Law Makes It Easier for New Yorkers to Buy Pepper Spray**\
 `Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
 https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/well/relationship-expert-advice-best-2026.htm
 **Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.**\
 `A coal ash pond on the property has been leaking metals into the groundwater for years. Now, its closure may be delayed until 2031.`\
 https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html
-
-**Tejano Star Shelly Lares Sings for Hospice Patients in San Antonio**\
-`Shelly Lares was about to start nursing school when her cousin called with a different way to care for patients in San Antonio.`\
-https://www.nytimes.com/2026/12/26/us/shelly-lares-texas-hospice-singer.html
 

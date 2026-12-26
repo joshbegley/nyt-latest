@@ -1,3 +1,7 @@
+**Thousands of Protesters in Tel Aviv Join Antigovernment Rally**\
+`Thousands of demonstrators joined an antigovernment rally in Tel Aviv on Saturday. Benjamin Netanyahu, Israel’s former prime minister, called on his supporters to protest the nation’s newly formed government.`\
+https://www.nytimes.com/video/world/middleeast/100000011367012/israel-protests-netanyahu-eisenkot.html
+
 **Israel Targets Senior Hezbollah Leader in Lebanon**\
 `The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
 **How to Strengthen Your Relationships in 2027**\
 `These 6 recommendations could help strengthen your bonds in 2027.`\
 https://www.nytimes.com/2026/12/26/well/relationship-expert-advice-best-2026.html
-
-**Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.**\
-`A coal ash pond on the property has been leaking metals into the groundwater for years. Now, its closure may be delayed until 2031.`\
-https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html
 

@@ -1,3 +1,7 @@
+**Israel Targets Senior Hezbollah Leader in Lebanon**\
+`The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html
+
 **Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government**\
 `Huge crowds of right-wing supporters of Benjamin Netanyahu, the former prime minister, blocked a Tel Aviv highway and clashed with police.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
