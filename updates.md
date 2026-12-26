@@ -1,3 +1,11 @@
+**Pakistan Shuts Down Al Jazeera’s Islamabad Bureau**\
+`Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.`\
+https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html
+
+**How Robert Eggers Mixes Horror With History in ‘Werwulf’**\
+`The director discusses a scene from his film in which a hunting party (with an unsuspected werewolf in tow) is organized to kill wolves.`\
+https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html
+
 **If My Landlord Eliminates Services, Can I Get a Lower Rent?**\
 `Rent-stabilized tenants can petition the state housing agency for a rent reduction when building staffing changes. But they aren’t always successful.`\
 https://www.nytimes.com/2026/12/26/realestate/lower-rent-for-cut-services.html
