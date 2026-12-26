@@ -1,3 +1,15 @@
+**Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?**\
+`Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.`\
+https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html
+
+**Quote of the Day: $50 Tickets, Giant Screens And Jiggling Seats**\
+`Quotation of the Day for Saturday, December 26, 2026.`\
+https://www.nytimes.com/2026/12/26/pageoneplus/quote-of-the-day-50-tickets-giant-screens-and-jiggling-seats.html
+
+**From the Front Page: The Indian Ocean Tsunami of Dec. 26, 2004**\
+`A powerful undersea earthquake off Sumatra sent devastating waves into coastal communities from South and Southeast Asia to East Africa. The disaster killed an estimated 230,000 people.`\
+https://www.nytimes.com/2026/12/26/learning/from-the-front-page-the-indian-ocean-tsunami-of-dec-26-2004.html
+
 **NYT Crossword Answers for Dec. 26, 2026**\
 `Bob and weave your way through a challenging grid by Adam Aaronson.`\
 https://www.nytimes.com/2026/12/25/crosswords/dailhy-puzzle-2026-12-26.html
@@ -118,13 +130,13 @@ https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html
 `These tips can help you bond with friends, neighbors and even people you pass on the street.`\
 https://www.nytimes.com/2026/12/25/well/connect-with-people.html
 
-**Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court**\
-`McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.`\
-https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
-
 **‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.**\
 `The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?`\
 https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html
+
+**Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court**\
+`McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.`\
+https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
 
 **6 New Movies Our Critics Are Talking About This Week**\
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-groc
 **‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More**\
 `Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.`\
 https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html
-
-**The Priest Who Became a D.J.**\
-`On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.`\
-https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html
-
-**As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive**\
-`As climate change brings balmier winters with dwindling snow, some resorts are pinning their fortunes on access to higher slopes. It may not be enough.`\
-https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html
-
-**The New York Times News Quiz, December 25, 2026**\
-`Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
-https://www.nytimes.com/quiz/2026/12/25/briefing/weekly-news-quiz.html
 

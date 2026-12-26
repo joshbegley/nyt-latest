@@ -1,3 +1,15 @@
+**Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?**\
+`Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.`\
+https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html
+
+**Quote of the Day: $50 Tickets, Giant Screens And Jiggling Seats**\
+`Quotation of the Day for Saturday, December 26, 2026.`\
+https://www.nytimes.com/2026/12/26/pageoneplus/quote-of-the-day-50-tickets-giant-screens-and-jiggling-seats.html
+
+**From the Front Page: The Indian Ocean Tsunami of Dec. 26, 2004**\
+`A powerful undersea earthquake off Sumatra sent devastating waves into coastal communities from South and Southeast Asia to East Africa. The disaster killed an estimated 230,000 people.`\
+https://www.nytimes.com/2026/12/26/learning/from-the-front-page-the-indian-ocean-tsunami-of-dec-26-2004.html
+
 **NYT Crossword Answers for Dec. 26, 2026**\
 `Bob and weave your way through a challenging grid by Adam Aaronson.`\
 https://www.nytimes.com/2026/12/25/crosswords/dailhy-puzzle-2026-12-26.html
