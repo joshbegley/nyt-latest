@@ -1,3 +1,31 @@
+**Social Security Showers Money on Our Wealthiest Generation**\
+`We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.`\
+https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html
+
+**The U.S. and Iran Are at a Stalemate. Here’s a Solution.**\
+`Gulf and other Muslim states can reach their own agreement with Iran, and a separate deal with the United States. Both the Americans and the Iranians will benefit.`\
+https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html
+
+**The Original ‘Sex and the City’ Book Was No Fairy Tale**\
+`Candace Bushnell’s New York Observer columns gave us a different picture of the 1990s.`\
+https://www.nytimes.com/2026/12/26/opinion/sex-and-the-city-candace-bushnell-book-observer.html
+
+**Why Politicians Stopped Talking About Future Generations**\
+`Our leaders used to talk about our children all the time. Now they almost never do.`\
+https://www.nytimes.com/2026/12/26/opinion/politicians-children-future-generations.html
+
+**Fixing American Education, One Child at a Time**\
+`If you want to help struggling kids bewildered by math, here’s your chance.`\
+https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html
+
+**Neighborhood Restaurants Are Being Starved**\
+`Indie restaurants are being hurt by industry consolidation among their suppliers.`\
+https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html
+
+**What I Hate Most About A.I.**\
+`There are so many things to choose from.`\
+https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html
+
 **Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel**\
 `Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
@@ -169,32 +197,4 @@ https://www.nytimes.com/2026/12/25/nyregion/arctic-bird-brooklyn-christmas-eve.h
 **Socialism Is Bad. Young Americans Need to Be Told Why.**\
 `The generational shift in Americans’ attitudes about capitalism is real.`\
 https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html
-
-**George M. Whitesides Has Died. He Treated Chemistry as Creative Play.**\
-`He accrued more than 130 patents and won nearly every major award in chemistry — except the Nobel Prize, which upset his colleagues. His attitude: “Who cares?”`\
-https://www.nytimes.com/2026/12/25/science/george-whitesides-dead.html
-
-**King Charles Warns of A.I. Dangers in Christmas Address**\
-`The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”`\
-https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html
-
-**King Charles III Delivers Annual Christmas Message**\
-`In a recorded Christmas message aired Friday, King Charles III spoke about the promise and perils of rapid technological change.`\
-https://www.nytimes.com/video/world/europe/100000011366093/king-charles-tech-christmas-message.html
-
-**Flashback: Your Weekly History Quiz, Dec. 26, 2026**\
-`Can you sort 8 historical events?`\
-https://www.nytimes.com/interactive/2026/12/25/upshot/flashback.html
-
-**Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality**\
-`President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.`\
-https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html
-
-**NYC Travelers and Tourists Slog Through Rainy Christmas Weather**\
-`With three inches of rain on Dec. 24, New York City set a record for the wettest Christmas period ever. Everyone was just trying to make the best of it.`\
-https://www.nytimes.com/2026/12/25/nyregion/christmas-weather-rain-travelers-tourists.html
-
-**Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile**\
-`President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.`\
-https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html
 

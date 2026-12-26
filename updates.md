@@ -1,3 +1,31 @@
+**Social Security Showers Money on Our Wealthiest Generation**\
+`We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.`\
+https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html
+
+**The U.S. and Iran Are at a Stalemate. Here’s a Solution.**\
+`Gulf and other Muslim states can reach their own agreement with Iran, and a separate deal with the United States. Both the Americans and the Iranians will benefit.`\
+https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html
+
+**The Original ‘Sex and the City’ Book Was No Fairy Tale**\
+`Candace Bushnell’s New York Observer columns gave us a different picture of the 1990s.`\
+https://www.nytimes.com/2026/12/26/opinion/sex-and-the-city-candace-bushnell-book-observer.html
+
+**Why Politicians Stopped Talking About Future Generations**\
+`Our leaders used to talk about our children all the time. Now they almost never do.`\
+https://www.nytimes.com/2026/12/26/opinion/politicians-children-future-generations.html
+
+**Fixing American Education, One Child at a Time**\
+`If you want to help struggling kids bewildered by math, here’s your chance.`\
+https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html
+
+**Neighborhood Restaurants Are Being Starved**\
+`Indie restaurants are being hurt by industry consolidation among their suppliers.`\
+https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html
+
+**What I Hate Most About A.I.**\
+`There are so many things to choose from.`\
+https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html
+
 **Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel**\
 `Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
