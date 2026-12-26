@@ -1,3 +1,7 @@
+**Two Killed in Houthi Attack on Saudi Capital, Authorities Say**\
+`Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html
+
 **At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation**\
 `A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.`\
 https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/us/shelly-lares-texas-hospice-singer.html
 **A Father, a Son and the Stick Shift That Thawed Their Icy Relationship**\
 `The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.`\
 https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html
-
-**ICE Expanded a Detention Center. Is It New York’s ‘Alligator Alcatraz’?**\
-`The temporary structure near Buffalo has been compared to a tent and has 100 beds for women. Immigration and Customs Enforcement has defended its push for more space.`\
-https://www.nytimes.com/2026/12/26/nyregion/ice-tents-immigration-buffalo.html
 
