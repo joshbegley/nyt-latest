@@ -1,3 +1,11 @@
+**Russia Attacks Ukraine Capital After Christmas Cease-Fire**\
+`Russia attacked Kyiv, Ukraine’s capital, overnight on Saturday after a Christmas cease-fire ended. The strikes killed one person and injured 13, rescuers said.`\
+https://www.nytimes.com/video/world/europe/100000011366876/russia-ukraine-kyiv-christmas-attack.html
+
+**Rubio Finds in History a Blueprint for a New U.S. Imperialism**\
+`Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.`\
+https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
+
 **Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel**\
 `Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
