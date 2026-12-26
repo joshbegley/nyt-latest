@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 26, 2026**\
+`Bob and weave your way through a challenging grid by Adam Aaronson.`\
+https://www.nytimes.com/2026/12/25/crosswords/dailhy-puzzle-2026-12-26.html
+
 **Russia Hammers Kyiv Minutes After Cease-Fire Ends**\
 `The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.`\
 https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html
@@ -114,13 +118,13 @@ https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html
 `These tips can help you bond with friends, neighbors and even people you pass on the street.`\
 https://www.nytimes.com/2026/12/25/well/connect-with-people.html
 
-**Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court**\
-`McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.`\
-https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
-
 **‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.**\
 `The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?`\
 https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html
+
+**Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court**\
+`McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.`\
+https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
 
 **6 New Movies Our Critics Are Talking About This Week**\
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html
 **The New York Times News Quiz, December 25, 2026**\
 `Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
 https://www.nytimes.com/quiz/2026/12/25/briefing/weekly-news-quiz.html
-
-**For This 89-Year-Old, Pick-Up Hoops Never Gets Old**\
-`Three times a week, Basketball Bob joins other retirees for a recurring game that dates back decades. “This is keeping me alive,” he says.`\
-https://www.nytimes.com/2026/12/25/nyregion/basketball-bob-retirees-hoops.html
 
