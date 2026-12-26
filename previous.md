@@ -150,7 +150,7 @@ https://www.nytimes.com/2026/12/26/learning/from-the-front-page-the-indian-ocean
 `Bob and weave your way through a challenging grid by Adam Aaronson.`\
 https://www.nytimes.com/2026/12/25/crosswords/daily-puzzle-2026-12-26.html
 
-**Russia Hammers Kyiv Minutes After Cease-Fire Ends**\
+**Russia Hammers Kyiv After Christmas Cease-Fire Ends**\
 `The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.`\
 https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html
 

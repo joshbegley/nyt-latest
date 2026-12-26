@@ -1,3 +1,7 @@
+**Russia Hammers Kyiv After Christmas Cease-Fire Ends**\
+`The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.`\
+https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html
+
 **Good Advice**\
 `Today, we close out the year with words of wisdom from Morning readers.`\
 https://www.nytimes.com/2026/12/26/briefing/good-advice.html
