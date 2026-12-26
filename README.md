@@ -1,3 +1,7 @@
+**Russia Attacks Ukraine Capital After Christmas Cease-Fire**\
+`Russia attacked Kyiv, Ukraine’s capital, overnight on Saturday after a Christmas cease-fire ended. The strikes killed one person and injured 13, rescuers said.`\
+https://www.nytimes.com/video/world/europe/100000011366876/russia-ukraine-kyiv-christmas-attack.html
+
 **Thousands Rally in Bangladesh Before Former Leader’s Planned Return**\
 `Thousands of supporters of Sheikh Hasina, Bangladesh’s ousted prime minister, staged protests on Saturday ahead of her announced return from exile in India.`\
 https://www.nytimes.com/video/world/asia/100000011366771/bangladesh-protests-sheikh-hasina-return.html
@@ -166,7 +170,7 @@ https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-
 `Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.`\
 https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html
 
-**Rubio, the Top Diplomat, Embraces Imperial Power Over Talk**\
+**Rubio Finds in History a Blueprint for a New U.S. Imperialism**\
 `Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.`\
 https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/nyregion/ice-tents-immigration-buffalo.html
 **Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?**\
 `The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.`\
 https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html
-
-**NYT Spelling Bee Answers for December 26, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/26/crosswords/spelling-bee-forum.html
 
