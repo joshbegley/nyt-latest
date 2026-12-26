@@ -1,3 +1,7 @@
+**My Savory Corn, Bacon and Cheddar Pie to Eat for Breakfast, Lunch or Dinner**\
+`With my tips on how to keep your pie crust from shrinking in the pan.`\
+https://www.nytimes.com/2026/12/26/dining/my-savory-corn-bacon-and-cheddar-pie-to-eat-for-breakfast-lunch-or-dinner.html
+
 **Puff Pastry Appetizers Fit for a Party**\
 `Take the guesswork out of entertaining with store-bought puff pastry.`\
 https://www.nytimes.com/2026/12/26/dining/puff-pastry-appetizers-fit-for-a-party.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/learning/from-the-front-page-the-indian-ocean
 **NYT Crossword Answers for Dec. 26, 2026**\
 `Bob and weave your way through a challenging grid by Adam Aaronson.`\
 https://www.nytimes.com/2026/12/25/crosswords/daily-puzzle-2026-12-26.html
-
-**Russia Hammers Kyiv After Christmas Cease-Fire Ends**\
-`The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.`\
-https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html
 
