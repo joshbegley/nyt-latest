@@ -1,3 +1,7 @@
+**Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel**\
+`Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
+
 **At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation**\
 `A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.`\
 https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html
