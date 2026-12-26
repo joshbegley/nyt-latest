@@ -1,3 +1,99 @@
+**If My Landlord Eliminates Services, Can I Get a Lower Rent?**\
+`Rent-stabilized tenants can petition the state housing agency for a rent reduction when building staffing changes. But they aren’t always successful.`\
+https://www.nytimes.com/2026/12/26/realestate/lower-rent-for-cut-services.html
+
+**Book Review: ‘The Shadow Stream,' by Kirk Lombard**\
+`In Kirk Lombard’s poignant fiction debut, a troubled boy, a seemingly dimwitted fish and a trickster raccoon unite to save an endangered river.`\
+https://www.nytimes.com/2026/12/26/books/review/kirk-lombard-the-shadow-stream.html
+
+**Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.**\
+`Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html
+
+**Marvel Has Destroyed What’s Great About the Multiverse**\
+`“Avengers: Doomsday” turns infinite possibilities into a slog. But everything from sci-fi classics to modern sitcoms have made the multiverse work.`\
+https://www.nytimes.com/2026/12/26/arts/multiverse-avengers-doomsday.html
+
+**People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.**\
+`The F.B.I. is using consumer genealogy databases to solve murders, including the killing of four Idaho college students. But privacy concerns are unresolved.`\
+https://www.nytimes.com/2026/12/26/us/fbi-dna-idaho-kohberger.html
+
+**Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers**\
+`The eruption of Kilauea, which began on Dec. 23, 2024, isn’t threatening any communities. It periodically shoots lava into the sky, creating a breathtaking show in a national park.`\
+https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html
+
+**Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid**\
+`Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.`\
+https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html
+
+**Minnie Driver Lives to Catch Some Waves**\
+`When she’s surfing, she said, “we’re just these sea creatures, and there’s this freedom that feels like absolute abandon.”`\
+https://www.nytimes.com/2026/12/26/arts/television/minnie-driver-emily-in-paris.html
+
+**In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow**\
+`In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.`\
+https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html
+
+**G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push**\
+`Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.`\
+https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html
+
+**Do We Really Need All Those Pickleball Courts?**\
+`A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.`\
+https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html
+
+**6 Podcasts for Theater Fans**\
+`The magic of live theater comes alive in these shows offering a mix of live performance, engaging analysis and theater news.`\
+https://www.nytimes.com/2026/12/26/arts/podcasts-theater-shakespeare-sondheim.html
+
+**Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’**\
+`He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.`\
+https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html
+
+**How Robert Eggers Mixes Horror With History in ‘Werwulf’**\
+`Robert Eggers, the director of “Werwulf,” shares the historical influences that shaped his new film.`\
+https://www.nytimes.com/video/movies/100000011324212/werwulf-scene.html
+
+**The 40 Best Illustrations of 2026**\
+`The most memorable illustrations of the year, chosen by art directors at The New York Times.`\
+https://www.nytimes.com/2026/12/26/arts/the-40-best-illustrations-of-2026.html
+
+**2026 in Book Publishing: A.I., Audiobooks and Trad Wives**\
+`Concerns over artificial intelligence and reaching readers vexed the book business in a year that also brought blockbuster breakouts and new work by major writers.`\
+https://www.nytimes.com/2026/12/26/books/books-publishing-trends-2026.html
+
+**End of Year Book Recommendations Based on Your Mood**\
+`MJ Franklin, an editor at The New York Times Book Review, makes suggestions tailored to you.`\
+https://www.nytimes.com/video/books/100000011284002/end-of-year-book-recommendations-based-on-your-mood.html
+
+**Can Diet Weaken, or Strengthen, Mental Health?**\
+`Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.`\
+https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html
+
+**For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin**\
+`Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.`\
+https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html
+
+**To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong**\
+`Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.`\
+https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
+
+**How to Strengthen Your Relationships in 2027**\
+`These 6 recommendations could help strengthen your bonds in 2027.`\
+https://www.nytimes.com/2026/12/26/well/relationship-expert-advice-best-2026.html
+
+**Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.**\
+`A coal ash pond on the property has been leaking metals into the groundwater for years. Now, its closure may be delayed until 2031.`\
+https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html
+
+**Tejano Star Shelly Lares Sings for Hospice Patients in San Antonio**\
+`Shelly Lares was about to start nursing school when her cousin called with a different way to care for patients in San Antonio.`\
+https://www.nytimes.com/2026/12/26/us/shelly-lares-texas-hospice-singer.html
+
+**A Father, a Son and the Stick Shift That Thawed Their Icy Relationship**\
+`The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.`\
+https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html
+
 **ICE Expanded a Detention Center. Is It New York’s ‘Alligator Alcatraz’?**\
 `The temporary structure near Buffalo has been compared to a tent and has 100 beds for women. Immigration and Customs Enforcement has defended its push for more space.`\
 https://www.nytimes.com/2026/12/26/nyregion/ice-tents-immigration-buffalo.html

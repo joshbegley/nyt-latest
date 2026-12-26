@@ -1,3 +1,7 @@
+**How Robert Eggers Mixes Horror With History in ‘Werwulf’**\
+`The director discusses a scene from his film in which a hunting party (with an unsuspected werewolf in tow) is organized to kill wolves.`\
+https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html
+
 **If My Landlord Eliminates Services, Can I Get a Lower Rent?**\
 `Rent-stabilized tenants can petition the state housing agency for a rent reduction when building staffing changes. But they aren’t always successful.`\
 https://www.nytimes.com/2026/12/26/realestate/lower-rent-for-cut-services.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html
 **The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks**\
 `Readers worry about the dangers of vaccine skepticism. Also: The Senate is urged to prevent military action against Cuba.`\
 https://www.nytimes.com/2026/12/25/opinion/measles-outbreak.html
-
-**Christmas Wishes**\
-`A message for the holiday.`\
-https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html
 
