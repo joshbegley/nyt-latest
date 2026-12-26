@@ -1,3 +1,7 @@
+**Puff Pastry Appetizers Fit for a Party**\
+`Take the guesswork out of entertaining with store-bought puff pastry.`\
+https://www.nytimes.com/2026/12/26/dining/puff-pastry-appetizers-fit-for-a-party.html
+
 **‘Hamilton’ Says It’s Not Being Allowed to Tour China**\
 `The musical’s producers say “confirmed engagements” in Beijing, Shanghai and Hong Kong won’t happen because local governments have not issued approvals.`\
 https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html
