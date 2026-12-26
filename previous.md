@@ -1,3 +1,7 @@
+**At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation**\
+`A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.`\
+https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html
+
 **Russia Attacks Ukraine Capital After Christmas Cease-Fire**\
 `Russia attacked Kyiv, Ukraine’s capital, overnight on Saturday after a Christmas cease-fire ended. The strikes killed one person and injured 13, rescuers said.`\
 https://www.nytimes.com/video/world/europe/100000011366876/russia-ukraine-kyiv-christmas-attack.html
@@ -6,7 +10,7 @@ https://www.nytimes.com/video/world/europe/100000011366876/russia-ukraine-kyiv-c
 `Thousands of supporters of Sheikh Hasina, Bangladesh’s ousted prime minister, staged protests on Saturday ahead of her announced return from exile in India.`\
 https://www.nytimes.com/video/world/asia/100000011366771/bangladesh-protests-sheikh-hasina-return.html
 
-**Staten Island Boy With Autism Found Dead in Water on Christmas Day**\
+**Staten Island Boy With Autism, 5, Found Dead in Water on Christmas Day**\
 `The police said the death of Shawnelliot Caldwell did not appear to be the result of a crime.`\
 https://www.nytimes.com/2026/12/26/nyregion/staten-island-boy-autism-dead.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html
 **ICE Expanded a Detention Center. Is It New York’s ‘Alligator Alcatraz’?**\
 `The temporary structure near Buffalo has been compared to a tent and has 100 beds for women. Immigration and Customs Enforcement has defended its push for more space.`\
 https://www.nytimes.com/2026/12/26/nyregion/ice-tents-immigration-buffalo.html
-
-**Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?**\
-`The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.`\
-https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html
 

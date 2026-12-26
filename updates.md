@@ -1,3 +1,11 @@
+**At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation**\
+`A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.`\
+https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html
+
+**Staten Island Boy With Autism, 5, Found Dead in Water on Christmas Day**\
+`The police said the death of Shawnelliot Caldwell did not appear to be the result of a crime.`\
+https://www.nytimes.com/2026/12/26/nyregion/staten-island-boy-autism-dead.html
+
 **Russia Attacks Ukraine Capital After Christmas Cease-Fire**\
 `Russia attacked Kyiv, Ukraine’s capital, overnight on Saturday after a Christmas cease-fire ended. The strikes killed one person and injured 13, rescuers said.`\
 https://www.nytimes.com/video/world/europe/100000011366876/russia-ukraine-kyiv-christmas-attack.html
