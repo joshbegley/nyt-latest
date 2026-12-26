@@ -1,3 +1,7 @@
+**Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate**\
+`The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html
+
 **My Savory Corn, Bacon and Cheddar Pie to Eat for Breakfast, Lunch or Dinner**\
 `With my tips on how to keep your pie crust from shrinking in the pan.`\
 https://www.nytimes.com/2026/12/26/dining/my-savory-corn-bacon-and-cheddar-pie-to-eat-for-breakfast-lunch-or-dinner.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/pageoneplus/quote-of-the-day-50-tickets-giant
 **From the Front Page: The Indian Ocean Tsunami of Dec. 26, 2004**\
 `A powerful undersea earthquake off Sumatra sent devastating waves into coastal communities from South and Southeast Asia to East Africa. The disaster killed an estimated 230,000 people.`\
 https://www.nytimes.com/2026/12/26/learning/from-the-front-page-the-indian-ocean-tsunami-of-dec-26-2004.html
-
-**NYT Crossword Answers for Dec. 26, 2026**\
-`Bob and weave your way through a challenging grid by Adam Aaronson.`\
-https://www.nytimes.com/2026/12/25/crosswords/daily-puzzle-2026-12-26.html
 

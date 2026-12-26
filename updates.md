@@ -1,3 +1,7 @@
+**Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate**\
+`The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html
+
 **My Savory Corn, Bacon and Cheddar Pie to Eat for Breakfast, Lunch or Dinner**\
 `With my tips on how to keep your pie crust from shrinking in the pan.`\
 https://www.nytimes.com/2026/12/26/dining/my-savory-corn-bacon-and-cheddar-pie-to-eat-for-breakfast-lunch-or-dinner.html
