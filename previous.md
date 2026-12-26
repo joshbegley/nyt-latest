@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.htm
 `Candace Bushnell’s New York Observer columns gave us a different picture of the 1990s.`\
 https://www.nytimes.com/2026/12/26/opinion/sex-and-the-city-candace-bushnell-book-observer.html
 
-**Why Politicians Stopped Talking About Future Generations**\
+**Trump Doesn’t Talk About Future Generations. It’s Weird.**\
 `Our leaders used to talk about our children all the time. Now they almost never do.`\
 https://www.nytimes.com/2026/12/26/opinion/politicians-children-future-generations.html
 

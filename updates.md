@@ -1,3 +1,7 @@
+**Trump Doesn’t Talk About Future Generations. It’s Weird.**\
+`Our leaders used to talk about our children all the time. Now they almost never do.`\
+https://www.nytimes.com/2026/12/26/opinion/politicians-children-future-generations.html
+
 **Social Security Showers Money on Our Wealthiest Generation**\
 `We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.`\
 https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html
