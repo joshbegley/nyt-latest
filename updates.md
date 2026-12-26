@@ -1,3 +1,19 @@
+**Best of 2026, Canada Edition**\
+`A look at the Canadians who popped up in The New York Times’s “best of the year” lists.`\
+https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html
+
+**NYT Connections Answers for December 27, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 27, 2026.`\
+https://www.nytimes.com/2026/12/26/crosswords/connections-companion-1295.html
+
+**Today’s Wordle Hints for December 27, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 27, 2026.`\
+https://www.nytimes.com/2026/12/26/crosswords/wordle-review-2017.html
+
+**NYT Strands Hints for December 27, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 27, 2026.`\
+https://www.nytimes.com/2026/12/26/crosswords/strands-sidekick-1029.html
+
 **Pakistan Shuts Down Al Jazeera’s Islamabad Bureau**\
 `Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.`\
 https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html

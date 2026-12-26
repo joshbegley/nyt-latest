@@ -1,3 +1,19 @@
+**Best of 2026, Canada Edition**\
+`A look at the Canadians who popped up in The New York Times’s “best of the year” lists.`\
+https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html
+
+**NYT Connections Answers for December 27, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 27, 2026.`\
+https://www.nytimes.com/2026/12/26/crosswords/connections-companion-1295.html
+
+**Today’s Wordle Hints for December 27, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 27, 2026.`\
+https://www.nytimes.com/2026/12/26/crosswords/wordle-review-2017.html
+
+**NYT Strands Hints for December 27, 2026**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 27, 2026.`\
+https://www.nytimes.com/2026/12/26/crosswords/strands-sidekick-1029.html
+
 **Pakistan Shuts Down Al Jazeera’s Islamabad Bureau**\
 `Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.`\
 https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html
 **Five Action Movies to Stream Now**\
 `This month’s picks feature Hugh Jackman, Mahershala Ali, human traffickers and airplane hijackers.`\
 https://www.nytimes.com/2026/12/25/movies/action-movies-streaming.html
-
-**U.S. Chip Crackdown Could Buy Time in the A.I. Race With China**\
-`After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.`\
-https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html
-
-**Pope Leo Warns of A.I. Risks in Christmas Message**\
-`The pontiff sounded the alarm over the risks of artificial intelligence and highlighted the plight of children in war zones during his Christmas speeches.`\
-https://www.nytimes.com/video/world/100000011366052/pope-leo-christmas-ai-iran-war.html
-
-**Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions**\
-`The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.`\
-https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html
-
-**High Housing Costs Are Giving Rise to Multigenerational Living**\
-`Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.`\
-https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html
 

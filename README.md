@@ -1,3 +1,7 @@
+**Good Advice**\
+`Today, we close out the year with words of wisdom from Morning readers.`\
+https://www.nytimes.com/2026/12/26/briefing/good-advice.html
+
 **Best of 2026, Canada Edition**\
 `A look at the Canadians who popped up in The New York Times’s “best of the year” lists.`\
 https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.htm
 **Every Gilded Age Gets the Aesthetic It Deserves**\
 `If bad taste was once a social crime, now good taste is looked on as inauthentic, elitist and irrelevant.`\
 https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html
-
-**Five Action Movies to Stream Now**\
-`This month’s picks feature Hugh Jackman, Mahershala Ali, human traffickers and airplane hijackers.`\
-https://www.nytimes.com/2026/12/25/movies/action-movies-streaming.html
 
