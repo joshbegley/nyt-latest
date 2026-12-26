@@ -1,3 +1,7 @@
+**Staten Island Boy With Autism Found Dead in Water on Christmas Day**\
+`The police said the death of Shawnelliot Caldwell did not appear to be the result of a crime.`\
+https://www.nytimes.com/2026/12/26/nyregion/staten-island-boy-autism-dead.html
+
 **Northeast Faces Heavy Rain and Some Snow on the Heels of Holiday Storm**\
 `A strong storm system was expected to hit parts of the Mid-Atlantic and Northeast starting on Sunday evening. Heavy rain could affect some areas still recovering from flooding this week.`\
 https://www.nytimes.com/2026/12/26/weather/northeast-storm-snow-rain.html
