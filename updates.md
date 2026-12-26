@@ -1,3 +1,7 @@
+**Thousands Rally in Bangladesh Before Former Leader’s Planned Return**\
+`Thousands of supporters of Sheikh Hasina, Bangladesh’s ousted prime minister, staged protests on Saturday ahead of her announced return from exile in India.`\
+https://www.nytimes.com/video/world/asia/100000011366771/bangladesh-protests-sheikh-hasina-return.html
+
 **Staten Island Boy With Autism Found Dead in Water on Christmas Day**\
 `The police said the death of Shawnelliot Caldwell did not appear to be the result of a crime.`\
 https://www.nytimes.com/2026/12/26/nyregion/staten-island-boy-autism-dead.html
