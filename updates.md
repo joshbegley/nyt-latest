@@ -1,3 +1,11 @@
+**Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel**\
+`Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
+
+**Rubio, the Top Diplomat, Embraces Imperial Power Over Talk**\
+`Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.`\
+https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
+
 **Thousands Rally in Bangladesh Before Former Leader’s Planned Return**\
 `Thousands of supporters of Sheikh Hasina, Bangladesh’s ousted prime minister, staged protests on Saturday ahead of her announced return from exile in India.`\
 https://www.nytimes.com/video/world/asia/100000011366771/bangladesh-protests-sheikh-hasina-return.html

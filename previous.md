@@ -59,7 +59,7 @@ https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-indepe
 https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html
 
 **Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel**\
-`Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
+`Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
 
 **Good Advice**\
@@ -166,7 +166,7 @@ https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-
 `Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.`\
 https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html
 
-**To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong**\
+**Rubio, the Top Diplomat, Embraces Imperial Power Over Talk**\
 `Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.`\
 https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
 
