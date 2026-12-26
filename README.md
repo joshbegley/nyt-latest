@@ -1,3 +1,7 @@
+**Thousands Rally in Bangladesh Before Former Leader’s Planned Return**\
+`Thousands of supporters of Sheikh Hasina, Bangladesh’s ousted prime minister, staged protests on Saturday ahead of her announced return from exile in India.`\
+https://www.nytimes.com/video/world/asia/100000011366771/bangladesh-protests-sheikh-hasina-return.html
+
 **Staten Island Boy With Autism Found Dead in Water on Christmas Day**\
 `The police said the death of Shawnelliot Caldwell did not appear to be the result of a crime.`\
 https://www.nytimes.com/2026/12/26/nyregion/staten-island-boy-autism-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.htm
 **NYT Spelling Bee Answers for December 26, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/26/crosswords/spelling-bee-forum.html
-
-**Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?**\
-`Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.`\
-https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html
 
