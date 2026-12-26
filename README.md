@@ -1,3 +1,7 @@
+**Like Clockwork**\
+`Adam Wagner and Rebecca Goldstein’s latest wild collaboration plays with time itself.`\
+https://www.nytimes.com/2026/12/26/crosswords/daily-puzzle-2026-12-27.html
+
 **Thousands of Protesters in Tel Aviv Join Antigovernment Rally**\
 `Thousands of demonstrators joined an antigovernment rally in Tel Aviv on Saturday. Benjamin Netanyahu, Israel’s former prime minister, called on his supporters to protest the nation’s newly formed government.`\
 https://www.nytimes.com/video/world/middleeast/100000011367012/israel-protests-netanyahu-eisenkot.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-i
 **Rubio Finds in History a Blueprint for a New U.S. Imperialism**\
 `Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.`\
 https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
-
-**How to Strengthen Your Relationships in 2027**\
-`These 6 recommendations could help strengthen your bonds in 2027.`\
-https://www.nytimes.com/2026/12/26/well/relationship-expert-advice-best-2026.html
 
