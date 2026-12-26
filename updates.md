@@ -1,3 +1,7 @@
+**Northeast Faces Heavy Rain and Some Snow on the Heels of Holiday Storm**\
+`A strong storm system was expected to hit parts of the Mid-Atlantic and Northeast starting on Sunday evening. Heavy rain could affect some areas still recovering from flooding this week.`\
+https://www.nytimes.com/2026/12/26/weather/northeast-storm-snow-rain.html
+
 **Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate**\
 `The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html

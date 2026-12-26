@@ -1,3 +1,7 @@
+**Staten Island Boy With Autism Found Dead in Water on Christmas Day**\
+`The police said the death of Shawnelliot Caldwell did not appear to be the result of a crime.`\
+https://www.nytimes.com/2026/12/26/nyregion/staten-island-boy-autism-dead.html
+
 **Northeast Faces Heavy Rain and Some Snow on the Heels of Holiday Storm**\
 `A strong storm system was expected to hit parts of the Mid-Atlantic and Northeast starting on Sunday evening. Heavy rain could affect some areas still recovering from flooding this week.`\
 https://www.nytimes.com/2026/12/26/weather/northeast-storm-snow-rain.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/crosswords/spelling-bee-forum.html
 **Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?**\
 `Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.`\
 https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html
-
-**Quote of the Day: $50 Tickets, Giant Screens And Jiggling Seats**\
-`Quotation of the Day for Saturday, December 26, 2026.`\
-https://www.nytimes.com/2026/12/26/pageoneplus/quote-of-the-day-50-tickets-giant-screens-and-jiggling-seats.html
 
