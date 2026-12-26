@@ -1,3 +1,7 @@
+**Russia Hammers Kyiv Minutes After Cease-Fire Ends**\
+`The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.`\
+https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html
+
 **At Least 19 Killed During Christmas Day Stampede in Nigeria**\
 `The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.`\
 https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html
