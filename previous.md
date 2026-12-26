@@ -12,7 +12,7 @@ https://www.nytimes.com/2026/12/26/learning/from-the-front-page-the-indian-ocean
 
 **NYT Crossword Answers for Dec. 26, 2026**\
 `Bob and weave your way through a challenging grid by Adam Aaronson.`\
-https://www.nytimes.com/2026/12/25/crosswords/dailhy-puzzle-2026-12-26.html
+https://www.nytimes.com/2026/12/25/crosswords/daily-puzzle-2026-12-26.html
 
 **Russia Hammers Kyiv Minutes After Cease-Fire Ends**\
 `The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.`\

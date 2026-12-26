@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 26, 2026**\
+`Bob and weave your way through a challenging grid by Adam Aaronson.`\
+https://www.nytimes.com/2026/12/25/crosswords/daily-puzzle-2026-12-26.html
+
 **Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?**\
 `Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.`\
 https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html
