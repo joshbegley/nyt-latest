@@ -110,13 +110,13 @@ https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html
 `These tips can help you bond with friends, neighbors and even people you pass on the street.`\
 https://www.nytimes.com/2026/12/25/well/connect-with-people.html
 
-**‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.**\
-`The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?`\
-https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html
-
 **Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court**\
 `McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.`\
 https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
+
+**‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.**\
+`The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?`\
+https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html
 
 **6 New Movies Our Critics Are Talking About This Week**\
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
