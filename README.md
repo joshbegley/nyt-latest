@@ -1,3 +1,7 @@
+**Pakistan Shuts Down Al Jazeera’s Islamabad Bureau**\
+`Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.`\
+https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html
+
 **How Robert Eggers Mixes Horror With History in ‘Werwulf’**\
 `The director discusses a scene from his film in which a hunting party (with an unsuspected werewolf in tow) is organized to kill wolves.`\
 https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html
 **High Housing Costs Are Giving Rise to Multigenerational Living**\
 `Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.`\
 https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html
-
-**The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks**\
-`Readers worry about the dangers of vaccine skepticism. Also: The Senate is urged to prevent military action against Cuba.`\
-https://www.nytimes.com/2026/12/25/opinion/measles-outbreak.html
 
