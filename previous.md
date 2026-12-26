@@ -74,8 +74,8 @@ https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-indepe
 `There are so many things to choose from.`\
 https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html
 
-**Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel**\
-`Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
+**Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government**\
+`Huge crowds of right-wing supporters of Benjamin Netanyahu, the former prime minister, blocked a Tel Aviv highway and clashed with police.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
 
 **Good Advice**\

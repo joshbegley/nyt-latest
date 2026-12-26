@@ -1,3 +1,7 @@
+**Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government**\
+`Huge crowds of right-wing supporters of Benjamin Netanyahu, the former prime minister, blocked a Tel Aviv highway and clashed with police.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
+
 **New Law Makes It Easier for New Yorkers to Buy Pepper Spray**\
 `Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
 https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
