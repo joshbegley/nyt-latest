@@ -1,4 +1,8 @@
 **New Law Makes It Easier for New Yorkers to Buy Pepper Spray**\
+`Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
+https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
+
+**New Law Makes It Easier for New Yorkers to Buy Pepper Spray**\
 `Gov. Kathy Hochul signed legislation on Dec. 19 that would allow mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
 https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
 
