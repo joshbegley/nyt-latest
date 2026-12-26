@@ -1,3 +1,7 @@
+**Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel**\
+`Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
+
 **Good Advice**\
 `Today, we close out the year with words of wisdom from Morning readers.`\
 https://www.nytimes.com/2026/12/26/briefing/good-advice.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/25/nyregion/christmas-weather-rain-travelers-tou
 **Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile**\
 `President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.`\
 https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html
-
-**Every Gilded Age Gets the Aesthetic It Deserves**\
-`If bad taste was once a social crime, now good taste is looked on as inauthentic, elitist and irrelevant.`\
-https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html
 
