@@ -1,3 +1,15 @@
+**ICE Expanded a Detention Center. Is It New York’s ‘Alligator Alcatraz’?**\
+`The temporary structure near Buffalo has been compared to a tent and has 100 beds for women. Immigration and Customs Enforcement has defended its push for more space.`\
+https://www.nytimes.com/2026/12/26/nyregion/ice-tents-immigration-buffalo.html
+
+**Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?**\
+`The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.`\
+https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html
+
+**NYT Spelling Bee Answers for December 26, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/26/crosswords/spelling-bee-forum.html
+
 **Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?**\
 `Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.`\
 https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html
@@ -130,13 +142,13 @@ https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html
 `These tips can help you bond with friends, neighbors and even people you pass on the street.`\
 https://www.nytimes.com/2026/12/25/well/connect-with-people.html
 
-**‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.**\
-`The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?`\
-https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html
-
 **Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court**\
 `McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.`\
 https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html
+
+**‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.**\
+`The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?`\
+https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html
 
 **6 New Movies Our Critics Are Talking About This Week**\
 `Whether you’re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.`\
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/25/arts/television/harry-potter-and-the-philosop
 **Inside Coney Island’s Lighthouse**\
 `The city is considering landmarking the little-known lighthouse on the western edge of Coney Island. Although it’s empty now, the beacon was a family home for decades.`\
 https://www.nytimes.com/2026/12/25/realestate/inside-coney-islands-lighthouse.html
-
-**Russell Targ, Laser Scientist and Paranormal Sleuth, Has Died**\
-`He credited “remote viewing” with helping to uncover a hidden Soviet weapons facility in Siberia and identifying the kidnappers of Patty Hearst. He was 92.`\
-https://www.nytimes.com/2026/12/25/us/russell-targ-dead.html
-
-**In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries**\
-`Residents in these states say taxes on groceries hurt. Now, eager for policy wins on affordability, both Republicans and Democrats are ready to get rid of them.`\
-https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html
-
-**‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More**\
-`Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.`\
-https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html
 

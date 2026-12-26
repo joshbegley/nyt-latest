@@ -1,3 +1,15 @@
+**ICE Expanded a Detention Center. Is It New York’s ‘Alligator Alcatraz’?**\
+`The temporary structure near Buffalo has been compared to a tent and has 100 beds for women. Immigration and Customs Enforcement has defended its push for more space.`\
+https://www.nytimes.com/2026/12/26/nyregion/ice-tents-immigration-buffalo.html
+
+**Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?**\
+`The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.`\
+https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html
+
+**NYT Spelling Bee Answers for December 26, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/26/crosswords/spelling-bee-forum.html
+
 **NYT Crossword Answers for Dec. 26, 2026**\
 `Bob and weave your way through a challenging grid by Adam Aaronson.`\
 https://www.nytimes.com/2026/12/25/crosswords/daily-puzzle-2026-12-26.html
