@@ -1,3 +1,11 @@
+**‘Hamilton’ Says It’s Not Being Allowed to Tour China**\
+`The musical’s producers say “confirmed engagements” in Beijing, Shanghai and Hong Kong won’t happen because local governments have not issued approvals.`\
+https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html
+
+**‘Harry Potter and the Philosopher’s Stone’ Premiere Recap: Back to Hogwarts**\
+`HBO’s new adaptation finally arrived on Christmas Day. Sometimes it felt like the excitement and hype around the show has permeated the show itself.`\
+https://www.nytimes.com/2026/12/26/arts/television/harry-potter-and-the-philosophers-stone-premiere-recap.html
+
 **Trump Doesn’t Talk About Future Generations. It’s Weird.**\
 `Our leaders used to talk about our children all the time. Now they almost never do.`\
 https://www.nytimes.com/2026/12/26/opinion/politicians-children-future-generations.html

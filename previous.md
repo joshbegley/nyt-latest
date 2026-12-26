@@ -1,3 +1,11 @@
+**‘Hamilton’ Says It’s Not Being Allowed to Tour China**\
+`The musical’s producers say “confirmed engagements” in Beijing, Shanghai and Hong Kong won’t happen because local governments have not issued approvals.`\
+https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html
+
+**‘Harry Potter and the Philosopher’s Stone’ Premiere Recap: Back to Hogwarts**\
+`HBO’s new adaptation finally arrived on Christmas Day. Sometimes it felt like the excitement and hype around the show has permeated the show itself.`\
+https://www.nytimes.com/2026/12/26/arts/television/harry-potter-and-the-philosophers-stone-premiere-recap.html
+
 **Social Security Showers Money on Our Wealthiest Generation**\
 `We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.`\
 https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html
 **At Least 19 Killed During Christmas Day Stampede in Nigeria**\
 `The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.`\
 https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html
-
-**‘Did We Just Catch a Penguin?’ An Arctic Seabird Lands in Brooklyn.**\
-`The bird, a dovekie, is rarely found on land, and almost never in New York City. It was probably “disoriented” by the recent storm that hit the city, according to the Wild Bird Fund.`\
-https://www.nytimes.com/2026/12/25/nyregion/arctic-bird-brooklyn-christmas-eve.html
-
-**Socialism Is Bad. Young Americans Need to Be Told Why.**\
-`The generational shift in Americans’ attitudes about capitalism is real.`\
-https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html
 
