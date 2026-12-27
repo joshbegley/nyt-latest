@@ -1,3 +1,7 @@
+**Netanyahu-Led Unrest Poses Early Test for Israel’s New Government**\
+`Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.`\
+https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html
+
 **Five Weeknight Dinners for However Fancy You Feel**\
 `Go all out with Andy Baraghani’s (actually simple) steak with green olive salsa verde, or keep things easy-cheesy with Ali Slagle’s white bean tomato bake.`\
 https://www.nytimes.com/2026/12/27/dining/five-weeknight-dinners-for-however-fancy-you-feel.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-flor
 **Like Clockwork**\
 `Adam Wagner and Rebecca Goldstein’s latest wild collaboration plays with time itself.`\
 https://www.nytimes.com/2026/12/26/crosswords/daily-puzzle-2026-12-27.html
-
-**Antigovernment Protesters Clash With Israeli Police in Tel Aviv**\
-`About 100 people were arrested in Tel Aviv during antigovernment protests, the Israeli police said. Thousands joined the rally, heeding a call from Benjamin Netanyahu, Israel’s former prime minister.`\
-https://www.nytimes.com/video/world/middleeast/100000011367012/israel-protests-netanyahu-eisenkot.html
 
