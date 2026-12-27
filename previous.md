@@ -1,3 +1,7 @@
+**The Year 2026, in 10 Charts**\
+`The year’s biggest political and economic trends.`\
+https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html
+
 **Will Serbia’s New Government Take On Russia?**\
 `A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.`\
 https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.htm
 **Do We Really Need All Those Pickleball Courts?**\
 `A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.`\
 https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html
-
-**6 Podcasts for Theater Fans**\
-`The magic of live theater comes alive in these shows offering a mix of live performance, engaging analysis and theater news.`\
-https://www.nytimes.com/2026/12/26/arts/podcasts-theater-shakespeare-sondheim.html
 

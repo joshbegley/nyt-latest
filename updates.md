@@ -1,3 +1,7 @@
+**The Year 2026, in 10 Charts**\
+`The year’s biggest political and economic trends.`\
+https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html
+
 **Will Serbia’s New Government Take On Russia?**\
 `A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.`\
 https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html
