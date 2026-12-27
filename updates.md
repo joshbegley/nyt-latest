@@ -1,3 +1,7 @@
+**New England Braces for Heavy Rainstorm After Damaging Floods**\
+`More flooding is expected on Monday, potentially straining infrastructure and worrying residents in areas already soaked by storms.`\
+https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html
+
 **Our Favorite Fashion Images From 2026**\
 `Standout looks — and poses — from T Magazine.`\
 https://www.nytimes.com/2026/12/27/t-magazine/fashion-editorial-images.html

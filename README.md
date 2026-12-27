@@ -1,3 +1,7 @@
+**Five Weeknight Dinners for However Fancy You Feel**\
+`Go all out with Andy Baraghani’s (actually simple) steak with green olive salsa verde, or keep things easy-cheesy with Ali Slagle’s white bean tomato bake.`\
+https://www.nytimes.com/2026/12/27/dining/five-weeknight-dinners-for-however-fancy-you-feel.html
+
 **New England Braces for Heavy Rainstorm After Damaging Floods**\
 `More flooding is expected on Monday, potentially straining infrastructure and worrying residents in areas already soaked by storms.`\
 https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/crosswords/daily-puzzle-2026-12-27.html
 **Antigovernment Protesters Clash With Israeli Police in Tel Aviv**\
 `About 100 people were arrested in Tel Aviv during antigovernment protests, the Israeli police said. Thousands joined the rally, heeding a call from Benjamin Netanyahu, Israel’s former prime minister.`\
 https://www.nytimes.com/video/world/middleeast/100000011367012/israel-protests-netanyahu-eisenkot.html
-
-**Israel Targets Senior Hezbollah Leader in Lebanon**\
-`The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.`\
-https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html
 
