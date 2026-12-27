@@ -42,7 +42,7 @@ https://www.nytimes.com/2026/12/27/t-magazine/fashion-editorial-images.html
 `We look back on the year in video reporting.`\
 https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
 
-**Love Is an ‘Act of Paying Radical Attention’: A Q&A With Mark Labberton**\
+**When Reading the New Testament Is an Act of Rebellion**\
 `When reading the New Testament is an act of rebellion.`\
 https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
 

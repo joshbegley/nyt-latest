@@ -1,3 +1,7 @@
+**When Reading the New Testament Is an Act of Rebellion**\
+`When reading the New Testament is an act of rebellion.`\
+https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
+
 **Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone**\
 `An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.`\
 https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
