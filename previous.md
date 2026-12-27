@@ -1,3 +1,7 @@
+**Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds**\
+`Mountain regions of New York and Vermont could get as much as a foot of snow. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.`\
+https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html
+
 **Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her**\
 `The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.`\
 https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/crosswords/spelling-bee-forum.html
 **The Year 2026, in 10 Charts**\
 `The year’s biggest political and economic trends.`\
 https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html
-
-**Will Serbia’s New Government Take On Russia?**\
-`A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.`\
-https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html
 
