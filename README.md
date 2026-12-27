@@ -1,3 +1,7 @@
+**Lawmakers Warn Trump Against Military Action in Cuba**\
+`As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.`\
+https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html
+
 **Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights**\
 `An appellate panel temporarily halted the building of the barrier, which was scheduled to begin on Sunday. A binational tribe has refused to allow access to its roads for the wall’s construction.`\
 https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/movies/the-best-documentaries-of-the-year.htm
 **An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader**\
 `The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.`\
 https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html
-
-**A Park Grows in Brooklyn, Just Not as Fast as the Neighbors Would Like**\
-`Bushwick Inlet Park has been more than two decades in the making. The Mamdani administration is promising to accelerate the project.`\
-https://www.nytimes.com/2026/12/27/nyregion/brooklyn-bushwick-inlet-park-not-finished.html
 
