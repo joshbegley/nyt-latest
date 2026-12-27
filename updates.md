@@ -1,3 +1,7 @@
+**Our Favorite Fashion Images From 2026**\
+`Standout looks — and poses — from T Magazine.`\
+https://www.nytimes.com/2026/12/27/t-magazine/fashion-editorial-images.html
+
 **News in Motion**\
 `We look back on the year in video reporting.`\
 https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
