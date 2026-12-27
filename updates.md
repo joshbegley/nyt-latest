@@ -1,3 +1,11 @@
+**Beyond Efficiency, Finding What Really Matters**\
+`Readers praise the joys of the less efficient aspects of daily life. Also: The need to regulate A.I.; Nancy Pelosi’s wardrobe.`\
+https://www.nytimes.com/2026/12/27/opinion/holidays-efficiency.html
+
+**Pear Pancake Cake!**\
+`Finally, a recipe for those of us who like our pancakes big, cakelike and full of caramelized fruit.`\
+https://www.nytimes.com/2026/12/27/dining/pear-pancake-cake.html
+
 **Secret Report Found Air Force Was Unprepared for Iran War**\
 `The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.`\
 https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html

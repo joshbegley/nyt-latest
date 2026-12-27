@@ -1,3 +1,11 @@
+**Beyond Efficiency, Finding What Really Matters**\
+`Readers praise the joys of the less efficient aspects of daily life. Also: The need to regulate A.I.; Nancy Pelosi’s wardrobe.`\
+https://www.nytimes.com/2026/12/27/opinion/holidays-efficiency.html
+
+**Pear Pancake Cake!**\
+`Finally, a recipe for those of us who like our pancakes big, cakelike and full of caramelized fruit.`\
+https://www.nytimes.com/2026/12/27/dining/pear-pancake-cake.html
+
 **Secret Report Found Air Force Was Unprepared for Iran War**\
 `The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.`\
 https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/27/arts/television/harry-potter-making-of.html
 **From the Front Page: Soviet Forces Oust Afghan President on Dec. 27, 1979**\
 `President Hafizullah Amin was killed, and the Soviet Union installed Babrak Karmal as his successor.`\
 https://www.nytimes.com/2026/12/27/learning/from-the-front-page-soviet-forces-oust-afghan-president-on-dec-27-1979.html
-
-**The Obscure Federal Program That May Shape the Future of U.S. Science**\
-`X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.`\
-https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html
-
-**Mother and 3 Children Killed in Murder-Suicide Attempt in Florida**\
-`The slayings, which occurred the day after Christmas, marked the second time in five weeks that three children were killed by an adult in a Florida residence.`\
-https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html
 
