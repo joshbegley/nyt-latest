@@ -1,3 +1,7 @@
+**New England Braces for Heavy Rainstorm After Damaging Floods**\
+`More flooding is expected on Monday, potentially straining infrastructure and worrying residents in areas already soaked by storms.`\
+https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html
+
 **Our Favorite Fashion Images From 2026**\
 `Standout looks — and poses — from T Magazine.`\
 https://www.nytimes.com/2026/12/27/t-magazine/fashion-editorial-images.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/world/middleeast/100000011367012/israel-protests-n
 **Israel Targets Senior Hezbollah Leader in Lebanon**\
 `The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html
-
-**Pepper Spray Is Now Easier to Buy in New York**\
-`Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
-https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
 
