@@ -1,3 +1,7 @@
+**Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone**\
+`An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.`\
+https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
+
 **The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate**\
 `For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.`\
 https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html
