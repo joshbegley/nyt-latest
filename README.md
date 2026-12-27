@@ -18,7 +18,7 @@ https://www.nytimes.com/video/world/middleeast/100000011367012/israel-protests-n
 `The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html
 
-**New Law Makes It Easier for New Yorkers to Buy Pepper Spray**\
+**Pepper Spray Is Now Easier to Buy in New York**\
 `Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
 https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
 
