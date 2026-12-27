@@ -87,7 +87,7 @@ https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-indepe
 https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html
 
 **Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government**\
-`Huge crowds of right-wing supporters of Benjamin Netanyahu, the former prime minister, blocked a Tel Aviv highway and clashed with police.`\
+`Huge crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
 
 **Good Advice**\
