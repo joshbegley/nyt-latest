@@ -1,3 +1,7 @@
+**A Quest to Undo Extinction**\
+`A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.`\
+https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html
+
 **Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia**\
 `The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.`\
 https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/nyregion/metropolitan-diary.html
 **These Late Bloomers Are Going From Love to Loving Tennis**\
 `Some players in New York City aged 55 and above are taking to the court in a program expanding access to a sport that once seemed out of reach.`\
 https://www.nytimes.com/2026/12/27/nyregion/these-late-bloomers-are-going-from-love-to-loving-tennis.html
-
-**NYT Spelling Bee Answers for Decmeber 27, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/27/crosswords/spelling-bee-forum.html
 
