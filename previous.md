@@ -1,3 +1,27 @@
+**Will Serbia’s New Government Take On Russia?**\
+`A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.`\
+https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html
+
+**Quote of the Day: Many of the Remaining Christians in Gaza Look to Pull Up Deep Roots**\
+`Quotation of the Day for: Sunday, December 27, 2026.`\
+https://www.nytimes.com/2026/12/27/pageoneplus/quote-of-the-day-many-of-the-remaining-christians-in-gaza-look-to-pull-up-deep-roots.html
+
+**Pope Leo Is Still Sometimes Just Bob Prevost**\
+`Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.`\
+https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html
+
+**In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache**\
+`The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.`\
+https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html
+
+**How HBO Made ‘Harry Potter and the Philosopher’s Stone’**\
+`Four members of the show’s creative team explain how they reimagined the franchise for a new era of fans.`\
+https://www.nytimes.com/2026/12/27/arts/television/harry-potter-making-of.html
+
+**From the Front Page: Soviet Forces Oust Afghan President on Dec. 27, 1979**\
+`President Hafizullah Amin was killed, and the Soviet Union installed Babrak Karmal as his successor.`\
+https://www.nytimes.com/2026/12/27/learning/from-the-front-page-soviet-forces-oust-afghan-president-on-dec-27-1979.html
+
 **The Obscure Federal Program That May Shape the Future of U.S. Science**\
 `X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.`\
 https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html
@@ -173,28 +197,4 @@ https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.h
 **6 Podcasts for Theater Fans**\
 `The magic of live theater comes alive in these shows offering a mix of live performance, engaging analysis and theater news.`\
 https://www.nytimes.com/2026/12/26/arts/podcasts-theater-shakespeare-sondheim.html
-
-**Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’**\
-`He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.`\
-https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html
-
-**How Robert Eggers Mixes Horror With History in ‘Werwulf’**\
-`Robert Eggers, the director of “Werwulf,” shares the historical influences that shaped his new film.`\
-https://www.nytimes.com/video/movies/100000011324212/werwulf-scene.html
-
-**The 40 Best Illustrations of 2026**\
-`The most memorable illustrations of the year, chosen by art directors at The New York Times.`\
-https://www.nytimes.com/2026/12/26/arts/the-40-best-illustrations-of-2026.html
-
-**2026 in Book Publishing: A.I., Audiobooks and Trad Wives**\
-`Concerns over artificial intelligence and reaching readers vexed the book business in a year that also brought blockbuster breakouts and new work by major writers.`\
-https://www.nytimes.com/2026/12/26/books/books-publishing-trends-2026.html
-
-**End of Year Book Recommendations Based on Your Mood**\
-`MJ Franklin, an editor at The New York Times Book Review, makes suggestions tailored to you.`\
-https://www.nytimes.com/video/books/100000011284002/end-of-year-book-recommendations-based-on-your-mood.html
-
-**Can Diet Weaken, or Strengthen, Mental Health?**\
-`Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.`\
-https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html
 

@@ -1,3 +1,27 @@
+**Will Serbia’s New Government Take On Russia?**\
+`A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.`\
+https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html
+
+**Quote of the Day: Many of the Remaining Christians in Gaza Look to Pull Up Deep Roots**\
+`Quotation of the Day for: Sunday, December 27, 2026.`\
+https://www.nytimes.com/2026/12/27/pageoneplus/quote-of-the-day-many-of-the-remaining-christians-in-gaza-look-to-pull-up-deep-roots.html
+
+**Pope Leo Is Still Sometimes Just Bob Prevost**\
+`Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.`\
+https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html
+
+**In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache**\
+`The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.`\
+https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html
+
+**How HBO Made ‘Harry Potter and the Philosopher’s Stone’**\
+`Four members of the show’s creative team explain how they reimagined the franchise for a new era of fans.`\
+https://www.nytimes.com/2026/12/27/arts/television/harry-potter-making-of.html
+
+**From the Front Page: Soviet Forces Oust Afghan President on Dec. 27, 1979**\
+`President Hafizullah Amin was killed, and the Soviet Union installed Babrak Karmal as his successor.`\
+https://www.nytimes.com/2026/12/27/learning/from-the-front-page-soviet-forces-oust-afghan-president-on-dec-27-1979.html
+
 **The Obscure Federal Program That May Shape the Future of U.S. Science**\
 `X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.`\
 https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html
