@@ -1,3 +1,7 @@
+**Norbert Putnam, Guitarist and Country Music Producer, Dies at 84**\
+`He played on hit records with Elvis Presley, Dolly Parton and Willie Nelson, among others, and he produced albums by Joan Baez and Jimmy Buffett.`\
+https://www.nytimes.com/2026/12/27/obituaries/norbert-putnam-dead.html
+
 **Lawmakers Warn Trump Against Military Action in Cuba**\
 `As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.`\
 https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html
 **The Best Documentaries of the Year**\
 `A look back at standout nonfiction cinema from 2026 that is available to stream.`\
 https://www.nytimes.com/2026/12/27/movies/the-best-documentaries-of-the-year.html
-
-**An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader**\
-`The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.`\
-https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html
 
