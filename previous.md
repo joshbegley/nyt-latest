@@ -58,8 +58,8 @@ https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-flor
 `Adam Wagner and Rebecca Goldstein’s latest wild collaboration plays with time itself.`\
 https://www.nytimes.com/2026/12/26/crosswords/daily-puzzle-2026-12-27.html
 
-**Thousands of Protesters in Tel Aviv Join Antigovernment Rally**\
-`Thousands of demonstrators joined an antigovernment rally in Tel Aviv on Saturday. Benjamin Netanyahu, Israel’s former prime minister, called on his supporters to protest the nation’s newly formed government.`\
+**Antigovernment Protesters Clash With Israeli Police in Tel Aviv**\
+`About 100 people were arrested in Tel Aviv during antigovernment protests, the Israeli police said. Thousands joined the rally, heeding a call from Benjamin Netanyahu, Israel’s former prime minister.`\
 https://www.nytimes.com/video/world/middleeast/100000011367012/israel-protests-netanyahu-eisenkot.html
 
 **Israel Targets Senior Hezbollah Leader in Lebanon**\
