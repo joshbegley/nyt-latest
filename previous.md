@@ -1,3 +1,87 @@
+**Wildfire Fighters, Long Exposed to Toxic Smoke, Get New Protections**\
+`Under a new law, the U.S. Forest Service must begin developing a new mask for wildland firefighters and limit how long they can be in dangerous air.`\
+https://www.nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html
+
+**Days of Rain and Snow Predicted for California**\
+`The additional precipitation this week follows back-to-back storms.`\
+https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html
+
+**Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration**\
+`Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.`\
+https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html
+
+**The Best of Believing**\
+`Our year in review — and the best reads for your holiday break.`\
+https://www.nytimes.com/2026/12/27/briefing/the-best-of-believing.html
+
+**How Mike Johnson Elevated a Christian Worldview**\
+`The outgoing Republican speaker, an evangelical Christian, used his post to advance a worldview that some call Christian nationalism.`\
+https://www.nytimes.com/2026/12/27/us/politics/how-mike-johnson-elevated-a-christian-worldview.html
+
+**Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?**\
+`The OpenAI chief executive previously warned that A.I. could threaten humanity if left unchecked. His company said assumptions about his home construction were speculation.`\
+https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html
+
+**The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate**\
+`For the first time in more than a half-century, the U.N. will find itself without a permanent secretary-general after António Guterres leaves in a few days.`\
+https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html
+
+**NYT Games: 26 Memorable Puzzles from 2026**\
+`Solve the Crosswords, Connections, Strands and other puzzles that the Games team can’t stop thinking about.`\
+https://www.nytimes.com/2026/12/27/crosswords/editors-memorable-puzzles-2026.html
+
+**New Basquiat Exhibition in Miami Illuminates Hidden Imagery in His Paintings**\
+`Special lighting has illuminated figures and phrases within an artwork by Jean-Michel Basquiat. Was it a first draft, or messages he obscured intentionally?`\
+https://www.nytimes.com/2026/12/27/arts/design/basquiat-hidden-imagery-miami.html
+
+**Book Review: ‘Magazine,’ by Ben Lasman**\
+`Ben Lasman’s big-hearted debut finds a downwardly mobile journalist signing on to a dubious dream.`\
+https://www.nytimes.com/2026/12/27/books/review/magazine-ben-lasman.html
+
+**Luca Guadagnino’s ‘Artificial’ and the Man-Children of Tech**\
+`Luca Guadagnino’s new film shows how our would-be tech titans pioneered A.I.: in T-shirts, hoodies and tighty-whities.`\
+https://www.nytimes.com/2026/12/27/style/artificial-altman-guadagnino-silicon-valley-style.html
+
+**Emma Grede Is Not a ‘People Pleaser’**\
+`The entrepreneur, who started Skims and Good American with members of the Kardashian family, has gained fame for blunt and at times contentious business advice.`\
+https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html
+
+**Trump Officials Advance Effort to Disempower Inspectors General**\
+`The Trump administration is accused of meddling in an election for leadership of a body that oversees inspectors general, who are charged with rooting out internal fraud and waste.`\
+https://www.nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html
+
+**In Yemen, an Ancient Port City Girds for War**\
+`Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.`\
+https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html
+
+**How Ukraine Is Fighting Russia Around the World**\
+`Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.`\
+https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html
+
+**The Best Styles Photos of 2026**\
+`A collection of unforgettable images of 2026.`\
+https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html
+
+**Writers Facing a Shrinking TV Industry Find a New Home: Advertising**\
+`As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.`\
+https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html
+
+**Have We Been Thinking About Dementia Care All Wrong?**\
+`The world’s first “dementia village” helps residents embrace the “dignity of risk.”`\
+https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html
+
+**David Mack’s Art Exhibition: Comics, Cats and Credits**\
+`David Mack is known for illustrating superheroes, title credits and animals. He also created art for Muse, a “Daredevil” villain who paints with the blood of victims. Now his work is on display in a new exhibition.`\
+https://www.nytimes.com/2026/12/27/arts/design/david-mack-comic-art-exhibition.html
+
+**‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.**\
+`In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.`\
+https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html
+
+**The Best Documentaries of the Year**\
+`A look back at standout nonfiction cinema from 2026 that is available to stream.`\
+https://www.nytimes.com/2026/12/27/movies/the-best-documentaries-of-the-year.html
+
 **An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader**\
 `The 15-year-old was walking home from a school basketball game when she disappeared. Her body was found in a canyon the next day.`\
 https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html
@@ -113,88 +197,4 @@ https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html
 **‘Harry Potter and the Philosopher’s Stone’ Premiere Recap: Back to Hogwarts**\
 `HBO’s new adaptation finally arrived on Christmas Day. Sometimes it felt like the excitement and hype around the show has permeated the show itself.`\
 https://www.nytimes.com/2026/12/26/arts/television/harry-potter-and-the-philosophers-stone-premiere-recap.html
-
-**Social Security Showers Money on Our Wealthiest Generation**\
-`We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.`\
-https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html
-
-**The U.S. and Iran Are at a Stalemate. Here’s a Solution.**\
-`Gulf and other Muslim states can reach their own agreement with Iran, and a separate deal with the United States. Both the Americans and the Iranians will benefit.`\
-https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html
-
-**The Original ‘Sex and the City’ Book Was No Fairy Tale**\
-`Candace Bushnell’s New York Observer columns gave us a different picture of the 1990s.`\
-https://www.nytimes.com/2026/12/26/opinion/sex-and-the-city-candace-bushnell-book-observer.html
-
-**Trump Doesn’t Talk About Future Generations. It’s Weird.**\
-`Our leaders used to talk about our children all the time. Now they almost never do.`\
-https://www.nytimes.com/2026/12/26/opinion/politicians-children-future-generations.html
-
-**Fixing American Education, One Child at a Time**\
-`If you want to help struggling kids bewildered by math, here’s your chance.`\
-https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html
-
-**Neighborhood Restaurants Are Being Starved**\
-`Indie restaurants are being hurt by industry consolidation among their suppliers.`\
-https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html
-
-**What I Hate Most About A.I.**\
-`There are so many things to choose from.`\
-https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html
-
-**Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government**\
-`Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.`\
-https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
-
-**Good Advice**\
-`Today, we close out the year with words of wisdom from Morning readers.`\
-https://www.nytimes.com/2026/12/26/briefing/good-advice.html
-
-**Best of 2026, Canada Edition**\
-`A look at the Canadians who popped up in The New York Times’s “best of the year” lists.`\
-https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html
-
-**NYT Connections Answers for December 27, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 27, 2026.`\
-https://www.nytimes.com/2026/12/26/crosswords/connections-companion-1295.html
-
-**Today’s Wordle Hints for December 27, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 27, 2026.`\
-https://www.nytimes.com/2026/12/26/crosswords/wordle-review-2017.html
-
-**NYT Strands Hints for December 27, 2026**\
-`Scroll down for hints and conversation about the puzzle for Sunday, Dec. 27, 2026.`\
-https://www.nytimes.com/2026/12/26/crosswords/strands-sidekick-1029.html
-
-**Pakistan Shuts Down Al Jazeera’s Islamabad Bureau**\
-`Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.`\
-https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html
-
-**How Robert Eggers Mixes Horror With History in ‘Werwulf’**\
-`The director discusses a scene from his film in which a hunting party (with an unsuspected werewolf in tow) is organized to kill wolves.`\
-https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html
-
-**If My Landlord Eliminates Services, Can I Get a Lower Rent?**\
-`Rent-stabilized tenants can petition the state housing agency for a rent reduction when building staffing changes. But they aren’t always successful.`\
-https://www.nytimes.com/2026/12/26/realestate/lower-rent-for-cut-services.html
-
-**Book Review: ‘The Shadow Stream,' by Kirk Lombard**\
-`In Kirk Lombard’s poignant fiction debut, a troubled boy, a seemingly dimwitted fish and a trickster raccoon unite to save an endangered river.`\
-https://www.nytimes.com/2026/12/26/books/review/kirk-lombard-the-shadow-stream.html
-
-**Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.**\
-`Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.`\
-https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html
-
-**Marvel Has Destroyed What’s Great About the Multiverse**\
-`“Avengers: Doomsday” turns infinite possibilities into a slog. But everything from sci-fi classics to modern sitcoms have made the multiverse work.`\
-https://www.nytimes.com/2026/12/26/arts/multiverse-avengers-doomsday.html
-
-**People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.**\
-`The F.B.I. is using consumer genealogy databases to solve murders, including the killing of four Idaho college students. But privacy concerns are unresolved.`\
-https://www.nytimes.com/2026/12/26/us/fbi-dna-idaho-kohberger.html
-
-**Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers**\
-`The eruption of Kilauea, which began on Dec. 23, 2024, isn’t threatening any communities. It periodically shoots lava into the sky, creating a breathtaking show in a national park.`\
-https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html
 
