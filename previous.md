@@ -1,3 +1,23 @@
+**Love Is an ‘Act of Paying Radical Attention’: A Q&A With Mark Labberton**\
+`When reading the New Testament is an act of rebellion.`\
+https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
+
+**An Ode to Jell-O**\
+`As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
+https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
+
+**It’s Hard to Decide What to Do After High School. This Program Helps.**\
+`Entering a skilled trade or attending college remain strong paths of upward mobility.`\
+https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
+
+**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
+`Wasn’t this supposed to get easier?`\
+https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
+
+**What My Anorexia Told Me**\
+`Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
+https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
+
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
 https://www.nytimes.com/2026/12/27/podcasts/the-daily/play-this-episode.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-a
 **At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation**\
 `A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.`\
 https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html
-
-**Russia Attacks Ukraine Capital After Christmas Cease-Fire**\
-`Russia attacked Kyiv, Ukraine’s capital, overnight on Saturday after a Christmas cease-fire ended. The strikes killed one person and injured 13, rescuers said.`\
-https://www.nytimes.com/video/world/europe/100000011366876/russia-ukraine-kyiv-christmas-attack.html
-
-**Thousands Rally in Bangladesh Before Former Leader’s Planned Return**\
-`Thousands of supporters of Sheikh Hasina, Bangladesh’s ousted prime minister, staged protests on Saturday ahead of her announced return from exile in India.`\
-https://www.nytimes.com/video/world/asia/100000011366771/bangladesh-protests-sheikh-hasina-return.html
-
-**Staten Island Boy With Autism, 5, Found Dead in Water on Christmas Day**\
-`The police said the death of Shawnelliot Caldwell did not appear to be the result of a crime.`\
-https://www.nytimes.com/2026/12/26/nyregion/staten-island-boy-autism-dead.html
-
-**Northeast Faces Heavy Rain and Some Snow on the Heels of Holiday Storm**\
-`A strong storm system was expected to hit parts of the Mid-Atlantic and Northeast starting on Sunday evening. Heavy rain could affect some areas still recovering from flooding this week.`\
-https://www.nytimes.com/2026/12/26/weather/northeast-storm-snow-rain.html
-
-**Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate**\
-`The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.`\
-https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html
 
