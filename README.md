@@ -1,3 +1,7 @@
+**The Obscure Federal Program That May Shape the Future of U.S. Science**\
+`X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.`\
+https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html
+
 **Mother and 3 Children Killed in Murder-Suicide Attempt in Florida**\
 `The slayings, which occurred the day after Christmas, marked the second time in five weeks that three children were killed by an adult in a Florida residence.`\
 https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/books/100000011284002/end-of-year-book-recommendat
 **Can Diet Weaken, or Strengthen, Mental Health?**\
 `Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.`\
 https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html
-
-**For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin**\
-`Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.`\
-https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html
 
