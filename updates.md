@@ -1,3 +1,7 @@
+**Norbert Putnam, Guitarist and Country Music Producer, Dies at 84**\
+`He played on hit records with Elvis Presley, Dolly Parton and Willie Nelson, among others, and he produced albums by Joan Baez and Jimmy Buffett.`\
+https://www.nytimes.com/2026/12/27/obituaries/norbert-putnam-dead.html
+
 **Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds**\
 `Mountain regions of New York, Vermont and New Hampshire could get as much as a foot of snow or more. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.`\
 https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html
