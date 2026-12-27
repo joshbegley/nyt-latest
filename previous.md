@@ -1,3 +1,7 @@
+**News in Motion**\
+`We look back on the year in video reporting.`\
+https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
+
 **Love Is an ‘Act of Paying Radical Attention’: A Q&A With Mark Labberton**\
 `When reading the New Testament is an act of rebellion.`\
 https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.htm
 **Two Killed in Houthi Attack on Saudi Capital, Authorities Say**\
 `Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html
-
-**At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation**\
-`A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.`\
-https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html
 
