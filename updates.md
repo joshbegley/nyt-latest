@@ -1,3 +1,7 @@
+**Five Weeknight Dinners for However Fancy You Feel**\
+`Go all out with Andy Baraghani’s (actually simple) steak with green olive salsa verde, or keep things easy-cheesy with Ali Slagle’s white bean tomato bake.`\
+https://www.nytimes.com/2026/12/27/dining/five-weeknight-dinners-for-however-fancy-you-feel.html
+
 **New England Braces for Heavy Rainstorm After Damaging Floods**\
 `More flooding is expected on Monday, potentially straining infrastructure and worrying residents in areas already soaked by storms.`\
 https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html
