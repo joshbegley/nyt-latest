@@ -1,3 +1,7 @@
+**Lawmakers Warn Trump Against Military Action in Cuba**\
+`As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.`\
+https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html
+
 **Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights**\
 `An appellate panel temporarily halted the building of the barrier, which was scheduled to begin on Sunday. A binational tribe has refused to allow access to its roads for the wall’s construction.`\
 https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html
