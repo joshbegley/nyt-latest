@@ -62,11 +62,11 @@ https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
 `When reading the New Testament is an act of rebellion.`\
 https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
 
-**An Ode to Jell-O**\
+**Jell-O Makes Wonder Edible**\
 `As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
 https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
 
-**It’s Hard to Decide What to Do After High School. This Program Helps.**\
+**More Americans Are Questioning College. It’s Still a Good Bet.**\
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
