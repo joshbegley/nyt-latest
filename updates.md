@@ -1,3 +1,11 @@
+**Trump Says He Will Not Sign A.I. Chip Bills**\
+`The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.`\
+https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html
+
+**Have Americans Been Thinking About Dementia Care All Wrong?**\
+`The world’s first “dementia village” helps residents embrace the “dignity of risk.”`\
+https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html
+
 **Norbert Putnam, Guitarist and Country Music Producer, Dies at 84**\
 `He played on hit records with Elvis Presley, Dolly Parton and Willie Nelson, among others, and he produced albums by Joan Baez and Jimmy Buffett.`\
 https://www.nytimes.com/2026/12/27/obituaries/norbert-putnam-dead.html
