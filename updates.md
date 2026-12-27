@@ -1,3 +1,7 @@
+**A Quest to Undo Extinction**\
+`A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.`\
+https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html
+
 **Jell-O Makes Wonder Edible**\
 `As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
 https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
