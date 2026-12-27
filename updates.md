@@ -1,3 +1,7 @@
+**The Morning U.S. Missiles Struck a School in Iran**\
+`We interviewed dozens of grieving families and scoured years of satellite imagery to document a school strike that Iran will never forget, and U.S. officials are already beginning to.`\
+https://www.nytimes.com/interactive/2026/12/27/world/middleeast/us-strike-iran-school-victims.html
+
 **NYT Crossword Answers for Dec. 28, 2026**\
 `Alexander Liebeskind’s Monday crossword is a touch tricky.`\
 https://www.nytimes.com/2026/12/27/crosswords/daily-puzzle-2026-12-28.html
