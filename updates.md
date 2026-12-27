@@ -1,3 +1,7 @@
+**Secret Report Found Air Force Was Unprepared for Iran War**\
+`The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.`\
+https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html
+
 **Netanyahu-Led Unrest Poses Early Test for Israel’s New Government**\
 `Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.`\
 https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html
