@@ -1,3 +1,7 @@
+**The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate**\
+`For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.`\
+https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html
+
 **Serbians Head to the Polls, Weeks After Deadly Blast**\
 `Serbia’s presidential election on Sunday is likely to usher in a new political order, just days after accusations that Moscow bombed a Serbian factory.`\
 https://www.nytimes.com/video/world/europe/100000011367253/serbia-presidential-election-russia-explosion.html
