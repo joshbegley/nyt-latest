@@ -1,3 +1,7 @@
+**Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights**\
+`An appellate panel temporarily halted the building of the barrier, which was scheduled to begin on Sunday. A binational tribe has refused to allow access to its roads for the wall’s construction.`\
+https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html
+
 **At Least 21 Killed in Crowd Crush Before French Rapper’s Concert in Cameroon**\
 `At least 21 people were killed as the crowd lined up at a stadium in the capital of Cameroon, officials said. Fans were lining up to see Tiakola, a French-Congolese rapper, Cameroon’s public broadcaster said.`\
 https://www.nytimes.com/video/world/africa/100000011367359/cameroon-crowd-crush-concert-tiakola.html

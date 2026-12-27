@@ -1,3 +1,7 @@
+**Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights**\
+`An appellate panel temporarily halted the building of the barrier, which was scheduled to begin on Sunday. A binational tribe has refused to allow access to its roads for the wall’s construction.`\
+https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html
+
 **At Least 21 Killed in Crowd Crush Before French Rapper’s Concert in Cameroon**\
 `At least 21 people were killed as the crowd lined up at a stadium in the capital of Cameroon, officials said. Fans were lining up to see Tiakola, a French-Congolese rapper, Cameroon’s public broadcaster said.`\
 https://www.nytimes.com/video/world/africa/100000011367359/cameroon-crowd-crush-concert-tiakola.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html
 **A Park Grows in Brooklyn, Just Not as Fast as the Neighbors Would Like**\
 `Bushwick Inlet Park has been more than two decades in the making. The Mamdani administration is promising to accelerate the project.`\
 https://www.nytimes.com/2026/12/27/nyregion/brooklyn-bushwick-inlet-park-not-finished.html
-
-**‘As She Spoke, Another Woman Walking Just Behind Her Interrupted.’**\
-`A tasty coincidence in Red Hook, a chilly Lower East Side day and more reader tales of New York City in this week’s Metropolitan Diary.`\
-https://www.nytimes.com/2026/12/27/nyregion/metropolitan-diary.html
 
