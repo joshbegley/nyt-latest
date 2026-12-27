@@ -1,3 +1,7 @@
+**At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon**\
+`Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.`\
+https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html
+
 **Beyond Efficiency, Finding What Really Matters**\
 `Readers praise the joys of the less efficient aspects of daily life. Also: The need to regulate A.I.; Nancy Pelosi’s wardrobe.`\
 https://www.nytimes.com/2026/12/27/opinion/holidays-efficiency.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html
 **How HBO Made ‘Harry Potter and the Philosopher’s Stone’**\
 `Four members of the show’s creative team explain how they reimagined the franchise for a new era of fans.`\
 https://www.nytimes.com/2026/12/27/arts/television/harry-potter-making-of.html
-
-**From the Front Page: Soviet Forces Oust Afghan President on Dec. 27, 1979**\
-`President Hafizullah Amin was killed, and the Soviet Union installed Babrak Karmal as his successor.`\
-https://www.nytimes.com/2026/12/27/learning/from-the-front-page-soviet-forces-oust-afghan-president-on-dec-27-1979.html
 
