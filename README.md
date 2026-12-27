@@ -1,3 +1,7 @@
+**An Arrest is Made 56 Years After the Killing of a Colorado Cheerleader**\
+`The 15-year-old was walking home from a school basketball game when she disappeared. Her body was found in a canyon the next day.`\
+https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html
+
 **A Park Grows in Brooklyn, Just Not as Fast as the Neighbors Would Like**\
 `Bushwick Inlet Park has been more than two decades in the making. The Mamdani administration is promising to accelerate the project.`\
 https://www.nytimes.com/2026/12/27/nyregion/brooklyn-bushwick-inlet-park-not-finished.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/us/fbi-dna-idaho-kohberger.html
 **Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers**\
 `The eruption of Kilauea, which began on Dec. 23, 2024, isn’t threatening any communities. It periodically shoots lava into the sky, creating a breathtaking show in a national park.`\
 https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html
-
-**Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid**\
-`Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.`\
-https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html
 
