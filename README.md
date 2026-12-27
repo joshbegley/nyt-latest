@@ -1,3 +1,7 @@
+**Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone**\
+`An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.`\
+https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
+
 **Serbians Head to the Polls, Weeks After Deadly Blast**\
 `Serbia’s presidential election on Sunday is likely to usher in a new political order, just days after accusations that Moscow bombed a Serbian factory.`\
 https://www.nytimes.com/video/world/europe/100000011367253/serbia-presidential-election-russia-explosion.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/pageoneplus/quote-of-the-day-many-of-the-rema
 **Pope Leo Is Still Sometimes Just Bob Prevost**\
 `Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.`\
 https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html
-
-**In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache**\
-`The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.`\
-https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html
 
