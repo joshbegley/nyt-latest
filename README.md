@@ -1,3 +1,19 @@
+**A Park Grows in Brooklyn, Just Not as Fast as the Neighbors Would Like**\
+`Bushwick Inlet Park has been more than two decades in the making. The Mamdani administration is promising to accelerate the project.`\
+https://www.nytimes.com/2026/12/27/nyregion/brooklyn-bushwick-inlet-park-not-finished.html
+
+**‘As She Spoke, Another Woman Walking Just Behind Her Interrupted.’**\
+`A tasty coincidence in Red Hook, a chilly Lower East Side day and more reader tales of New York City in this week’s Metropolitan Diary.`\
+https://www.nytimes.com/2026/12/27/nyregion/metropolitan-diary.html
+
+**These Late Bloomers Are Going From Love to Loving Tennis**\
+`Some players in New York City aged 55 and above are taking to the court in a program expanding access to a sport that once seemed out of reach.`\
+https://www.nytimes.com/2026/12/27/nyregion/these-late-bloomers-are-going-from-love-to-loving-tennis.html
+
+**NYT Spelling Bee Answers for Decmeber 27, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/27/crosswords/spelling-bee-forum.html
+
 **The Year 2026, in 10 Charts**\
 `The year’s biggest political and economic trends.`\
 https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html
 **Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid**\
 `Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.`\
 https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html
-
-**Minnie Driver Lives to Catch Some Waves**\
-`When she’s surfing, she said, “we’re just these sea creatures, and there’s this freedom that feels like absolute abandon.”`\
-https://www.nytimes.com/2026/12/26/arts/television/minnie-driver-emily-in-paris.html
-
-**In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow**\
-`In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.`\
-https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html
-
-**G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push**\
-`Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.`\
-https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html
-
-**Do We Really Need All Those Pickleball Courts?**\
-`A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.`\
-https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html
 
