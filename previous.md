@@ -1,3 +1,7 @@
+**‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales**\
+`The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.`\
+https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html
+
 **Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone**\
 `An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.`\
 https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory
 **Quote of the Day: Many of the Remaining Christians in Gaza Look to Pull Up Deep Roots**\
 `Quotation of the Day for: Sunday, December 27, 2026.`\
 https://www.nytimes.com/2026/12/27/pageoneplus/quote-of-the-day-many-of-the-remaining-christians-in-gaza-look-to-pull-up-deep-roots.html
-
-**Pope Leo Is Still Sometimes Just Bob Prevost**\
-`Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.`\
-https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html
 

@@ -1,3 +1,7 @@
+**‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales**\
+`The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.`\
+https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html
+
 **When Reading the New Testament Is an Act of Rebellion**\
 `When reading the New Testament is an act of rebellion.`\
 https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
