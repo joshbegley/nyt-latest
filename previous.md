@@ -99,7 +99,7 @@ https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html
 https://www.nytimes.com/2026/12/27/movies/the-best-documentaries-of-the-year.html
 
 **An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader**\
-`The 15-year-old was walking home from a school basketball game when she disappeared. Her body was found in a canyon the next day.`\
+`The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.`\
 https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html
 
 **A Park Grows in Brooklyn, Just Not as Fast as the Neighbors Would Like**\

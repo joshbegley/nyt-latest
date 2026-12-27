@@ -1,3 +1,7 @@
+**An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader**\
+`The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.`\
+https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html
+
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
 https://www.nytimes.com/2026/12/27/podcasts/the-daily/play-this-episode.html
