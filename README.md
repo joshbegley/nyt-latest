@@ -99,7 +99,7 @@ https://www.nytimes.com/2026/12/27/us/politics/how-mike-johnson-elevated-a-chris
 https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html
 
 **The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate**\
-`For the first time in more than a half-century, the U.N. will find itself without a permanent secretary-general after António Guterres leaves in a few days.`\
+`For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.`\
 https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html
 
 **NYT Games: 26 Memorable Puzzles from 2026**\
