@@ -1,3 +1,7 @@
+**At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon**\
+`Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.`\
+https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html
+
 **Beyond Efficiency, Finding What Really Matters**\
 `Readers praise the joys of the less efficient aspects of daily life. Also: The need to regulate A.I.; Nancy Pelosi’s wardrobe.`\
 https://www.nytimes.com/2026/12/27/opinion/holidays-efficiency.html
