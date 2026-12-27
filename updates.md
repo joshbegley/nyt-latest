@@ -1,3 +1,7 @@
+**An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader**\
+`The 15-year-old was walking home from a school basketball game when she disappeared. Her body was found in a canyon the next day.`\
+https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html
+
 **Antigovernment Protesters Clash With Israeli Police in Tel Aviv**\
 `About 100 people were arrested in Tel Aviv during antigovernment protests, the Israeli police said. Thousands joined the rally, heeding a call from Benjamin Netanyahu, Israel’s former prime minister.`\
 https://www.nytimes.com/video/world/middleeast/100000011367012/israel-protests-netanyahu-eisenkot.html

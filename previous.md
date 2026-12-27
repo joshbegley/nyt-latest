@@ -1,4 +1,4 @@
-**An Arrest is Made 56 Years After the Killing of a Colorado Cheerleader**\
+**An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader**\
 `The 15-year-old was walking home from a school basketball game when she disappeared. Her body was found in a canyon the next day.`\
 https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html
 
