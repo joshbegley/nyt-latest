@@ -1,3 +1,11 @@
+**Mother and 3 Children Killed in Murder-Suicide Attempt in Florida**\
+`The slayings, which occurred the day after Christmas, marked the second time in five weeks that three children were killed by an adult in a Florida residence.`\
+https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html
+
+**Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government**\
+`Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.`\
+https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
+
 **Like Clockwork**\
 `Adam Wagner and Rebecca Goldstein’s latest wild collaboration plays with time itself.`\
 https://www.nytimes.com/2026/12/26/crosswords/daily-puzzle-2026-12-27.html

@@ -1,3 +1,7 @@
+**Mother and 3 Children Killed in Murder-Suicide Attempt in Florida**\
+`The slayings, which occurred the day after Christmas, marked the second time in five weeks that three children were killed by an adult in a Florida residence.`\
+https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html
+
 **Like Clockwork**\
 `Adam Wagner and Rebecca Goldstein’s latest wild collaboration plays with time itself.`\
 https://www.nytimes.com/2026/12/26/crosswords/daily-puzzle-2026-12-27.html
@@ -87,7 +91,7 @@ https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-indepe
 https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html
 
 **Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government**\
-`Huge crowds of right-wing supporters of Benjamin Netanyahu, the former prime minister, blocked a Tel Aviv highway and clashed with police.`\
+`Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
 
 **Good Advice**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-
 **For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin**\
 `Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.`\
 https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html
-
-**Rubio Finds in History a Blueprint for a New U.S. Imperialism**\
-`Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.`\
-https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
 
