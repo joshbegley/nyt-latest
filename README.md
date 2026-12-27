@@ -1,3 +1,7 @@
+**Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia**\
+`The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.`\
+https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html
+
 **Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds**\
 `Mountain regions of New York and Vermont could get as much as a foot of snow. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.`\
 https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/nyregion/these-late-bloomers-are-going-from-l
 **NYT Spelling Bee Answers for Decmeber 27, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/27/crosswords/spelling-bee-forum.html
-
-**The Year 2026, in 10 Charts**\
-`The year’s biggest political and economic trends.`\
-https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html
 
