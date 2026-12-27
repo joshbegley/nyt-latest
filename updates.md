@@ -1,3 +1,19 @@
+**A Park Grows in Brooklyn, Just Not as Fast as the Neighbors Would Like**\
+`Bushwick Inlet Park has been more than two decades in the making. The Mamdani administration is promising to accelerate the project.`\
+https://www.nytimes.com/2026/12/27/nyregion/brooklyn-bushwick-inlet-park-not-finished.html
+
+**‘As She Spoke, Another Woman Walking Just Behind Her Interrupted.’**\
+`A tasty coincidence in Red Hook, a chilly Lower East Side day and more reader tales of New York City in this week’s Metropolitan Diary.`\
+https://www.nytimes.com/2026/12/27/nyregion/metropolitan-diary.html
+
+**These Late Bloomers Are Going From Love to Loving Tennis**\
+`Some players in New York City aged 55 and above are taking to the court in a program expanding access to a sport that once seemed out of reach.`\
+https://www.nytimes.com/2026/12/27/nyregion/these-late-bloomers-are-going-from-love-to-loving-tennis.html
+
+**NYT Spelling Bee Answers for Decmeber 27, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/27/crosswords/spelling-bee-forum.html
+
 **The Year 2026, in 10 Charts**\
 `The year’s biggest political and economic trends.`\
 https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html
