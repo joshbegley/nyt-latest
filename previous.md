@@ -1,3 +1,7 @@
+**The Obscure Federal Program That May Shape the Future of U.S. Science**\
+`X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.`\
+https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html
+
 **Mother and 3 Children Killed in Murder-Suicide Attempt in Florida**\
 `The slayings, which occurred the day after Christmas, marked the second time in five weeks that three children were killed by an adult in a Florida residence.`\
 https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html
@@ -14,7 +18,7 @@ https://www.nytimes.com/video/world/middleeast/100000011367012/israel-protests-n
 `The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html
 
-**New Law Makes It Easier for New Yorkers to Buy Pepper Spray**\
+**Pepper Spray Is Now Easier to Buy in New York**\
 `Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
 https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/books/100000011284002/end-of-year-book-recommendat
 **Can Diet Weaken, or Strengthen, Mental Health?**\
 `Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.`\
 https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html
-
-**For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin**\
-`Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.`\
-https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html
 

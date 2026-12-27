@@ -1,3 +1,11 @@
+**The Obscure Federal Program That May Shape the Future of U.S. Science**\
+`X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.`\
+https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html
+
+**Pepper Spray Is Now Easier to Buy in New York**\
+`Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
+https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
+
 **Mother and 3 Children Killed in Murder-Suicide Attempt in Florida**\
 `The slayings, which occurred the day after Christmas, marked the second time in five weeks that three children were killed by an adult in a Florida residence.`\
 https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html
