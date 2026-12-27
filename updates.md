@@ -1,3 +1,11 @@
+**Jell-O Makes Wonder Edible**\
+`As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
+https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
+
+**More Americans Are Questioning College. It’s Still a Good Bet.**\
+`Entering a skilled trade or attending college remain strong paths of upward mobility.`\
+https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
+
 **Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia**\
 `The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.`\
 https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html
