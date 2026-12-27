@@ -1,3 +1,7 @@
+**Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her**\
+`The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.`\
+https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html
+
 **‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales**\
 `The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.`\
 https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html

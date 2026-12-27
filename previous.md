@@ -1,3 +1,7 @@
+**Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her**\
+`The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.`\
+https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html
+
 **‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales**\
 `The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.`\
 https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html
 **Will Serbia’s New Government Take On Russia?**\
 `A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.`\
 https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html
-
-**Quote of the Day: Many of the Remaining Christians in Gaza Look to Pull Up Deep Roots**\
-`Quotation of the Day for: Sunday, December 27, 2026.`\
-https://www.nytimes.com/2026/12/27/pageoneplus/quote-of-the-day-many-of-the-remaining-christians-in-gaza-look-to-pull-up-deep-roots.html
 
