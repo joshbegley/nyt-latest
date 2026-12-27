@@ -1,3 +1,7 @@
+**Our Favorite Fashion Images From 2026**\
+`Standout looks — and poses — from T Magazine.`\
+https://www.nytimes.com/2026/12/27/t-magazine/fashion-editorial-images.html
+
 **News in Motion**\
 `We look back on the year in video reporting.`\
 https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.htm
 **Pepper Spray Is Now Easier to Buy in New York**\
 `Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.`\
 https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html
-
-**Two Killed in Houthi Attack on Saudi Capital, Authorities Say**\
-`Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.`\
-https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html
 
