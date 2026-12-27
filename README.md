@@ -1,3 +1,7 @@
+**The Morning U.S. Missiles Struck a School in Iran**\
+`We interviewed dozens of grieving families and scoured years of satellite imagery to document a school strike that Iran will never forget, and U.S. officials are already beginning to.`\
+https://www.nytimes.com/interactive/2026/12/27/world/middleeast/us-strike-iran-school-victims.html
+
 **NYT Crossword Answers for Dec. 28, 2026**\
 `Alexander Liebeskind’s Monday crossword is a touch tricky.`\
 https://www.nytimes.com/2026/12/27/crosswords/daily-puzzle-2026-12-28.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising
 **Have Americans Been Thinking About Dementia Care All Wrong?**\
 `The world’s first “dementia village” helps residents embrace the “dignity of risk.”`\
 https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html
-
-**David Mack’s Art Exhibition: Comics, Cats and Credits**\
-`David Mack is known for illustrating superheroes, title credits and animals. He also created art for Muse, a “Daredevil” villain who paints with the blood of victims. Now his work is on display in a new exhibition.`\
-https://www.nytimes.com/2026/12/27/arts/design/david-mack-comic-art-exhibition.html
 

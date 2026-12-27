@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 28, 2026**\
+`Alexander Liebeskind’s Monday crossword is a touch tricky.`\
+https://www.nytimes.com/2026/12/27/crosswords/daily-puzzle-2026-12-28.html
+
 **Trump Says He Will Not Sign A.I. Chip Bill**\
 `The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.`\
 https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.ht
 **David Mack’s Art Exhibition: Comics, Cats and Credits**\
 `David Mack is known for illustrating superheroes, title credits and animals. He also created art for Muse, a “Daredevil” villain who paints with the blood of victims. Now his work is on display in a new exhibition.`\
 https://www.nytimes.com/2026/12/27/arts/design/david-mack-comic-art-exhibition.html
-
-**‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.**\
-`In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.`\
-https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html
 
