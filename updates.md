@@ -1,3 +1,19 @@
+**Play This Episode**\
+`It’s all fun and games on this special year-end edition of “The Daily.”`\
+https://www.nytimes.com/2026/12/27/podcasts/the-daily/play-this-episode.html
+
+**Today’s Wordle Hints for December 28, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
+https://www.nytimes.com/2026/12/27/crosswords/wordle-review-2018.html
+
+**NYT Strands Hints for December 28, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
+https://www.nytimes.com/2026/12/27/crosswords/strands-sidekick-1030.html
+
+**NYT Connections Answers for December 28, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
+https://www.nytimes.com/2026/12/27/crosswords/connections-companion-1296.html
+
 **Wildfire Fighters, Long Exposed to Toxic Smoke, Get New Protections**\
 `Under a new law, the U.S. Forest Service must begin developing a new mask for wildland firefighters and limit how long they can be in dangerous air.`\
 https://www.nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html

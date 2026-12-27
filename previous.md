@@ -1,3 +1,19 @@
+**Play This Episode**\
+`It’s all fun and games on this special year-end edition of “The Daily.”`\
+https://www.nytimes.com/2026/12/27/podcasts/the-daily/play-this-episode.html
+
+**Today’s Wordle Hints for December 28, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
+https://www.nytimes.com/2026/12/27/crosswords/wordle-review-2018.html
+
+**NYT Strands Hints for December 28, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
+https://www.nytimes.com/2026/12/27/crosswords/strands-sidekick-1030.html
+
+**NYT Connections Answers for December 28, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
+https://www.nytimes.com/2026/12/27/crosswords/connections-companion-1296.html
+
 **Wildfire Fighters, Long Exposed to Toxic Smoke, Get New Protections**\
 `Under a new law, the U.S. Forest Service must begin developing a new mask for wildland firefighters and limit how long they can be in dangerous air.`\
 https://www.nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/26/weather/northeast-storm-snow-rain.html
 **Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate**\
 `The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.`\
 https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html
-
-**My Savory Corn, Bacon and Cheddar Pie to Eat for Breakfast, Lunch or Dinner**\
-`With my tips on how to keep your pie crust from shrinking in the pan.`\
-https://www.nytimes.com/2026/12/26/dining/my-savory-corn-bacon-and-cheddar-pie-to-eat-for-breakfast-lunch-or-dinner.html
-
-**Puff Pastry Appetizers Fit for a Party**\
-`Take the guesswork out of entertaining with store-bought puff pastry.`\
-https://www.nytimes.com/2026/12/26/dining/puff-pastry-appetizers-fit-for-a-party.html
-
-**‘Hamilton’ Says It’s Not Being Allowed to Tour China**\
-`The musical’s producers say “confirmed engagements” in Beijing, Shanghai and Hong Kong won’t happen because local governments have not issued approvals.`\
-https://www.nytimes.com/2026/12/26/theater/hamilton-china-miranda-seller.html
-
-**‘Harry Potter and the Philosopher’s Stone’ Premiere Recap: Back to Hogwarts**\
-`HBO’s new adaptation finally arrived on Christmas Day. Sometimes it felt like the excitement and hype around the show has permeated the show itself.`\
-https://www.nytimes.com/2026/12/26/arts/television/harry-potter-and-the-philosophers-stone-premiere-recap.html
 
