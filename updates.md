@@ -1,3 +1,7 @@
+**Trump Says He Will Not Sign A.I. Chip Bill**\
+`The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.`\
+https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html
+
 **Trump Says He Will Not Sign A.I. Chip Bills**\
 `The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.`\
 https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html
