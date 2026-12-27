@@ -1,3 +1,7 @@
+**At Least 21 Killed in Crowd Crush Before French Rapper’s Concert in Cameroon**\
+`At least 21 people were killed as the crowd lined up at a stadium in the capital of Cameroon, officials said. Fans were lining up to see Tiakola, a French-Congolese rapper, Cameroon’s public broadcaster said.`\
+https://www.nytimes.com/video/world/africa/100000011367359/cameroon-crowd-crush-concert-tiakola.html
+
 **A Quest to Undo Extinction**\
 `A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.`\
 https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/nyregion/brooklyn-bushwick-inlet-park-not-fin
 **‘As She Spoke, Another Woman Walking Just Behind Her Interrupted.’**\
 `A tasty coincidence in Red Hook, a chilly Lower East Side day and more reader tales of New York City in this week’s Metropolitan Diary.`\
 https://www.nytimes.com/2026/12/27/nyregion/metropolitan-diary.html
-
-**These Late Bloomers Are Going From Love to Loving Tennis**\
-`Some players in New York City aged 55 and above are taking to the court in a program expanding access to a sport that once seemed out of reach.`\
-https://www.nytimes.com/2026/12/27/nyregion/these-late-bloomers-are-going-from-love-to-loving-tennis.html
 

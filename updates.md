@@ -1,3 +1,7 @@
+**At Least 21 Killed in Crowd Crush Before French Rapper’s Concert in Cameroon**\
+`At least 21 people were killed as the crowd lined up at a stadium in the capital of Cameroon, officials said. Fans were lining up to see Tiakola, a French-Congolese rapper, Cameroon’s public broadcaster said.`\
+https://www.nytimes.com/video/world/africa/100000011367359/cameroon-crowd-crush-concert-tiakola.html
+
 **A Quest to Undo Extinction**\
 `A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.`\
 https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html
