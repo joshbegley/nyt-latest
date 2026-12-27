@@ -1,3 +1,7 @@
+**Serbians Head to the Polls, Weeks After Deadly Blast**\
+`Serbia’s presidential election on Sunday is likely to usher in a new political order, just days after accusations that Moscow bombed a Serbian factory.`\
+https://www.nytimes.com/video/world/europe/100000011367253/serbia-presidential-election-russia-explosion.html
+
 **At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon**\
 `Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.`\
 https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html
