@@ -1,6 +1,6 @@
 **Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say**\
 `The administration has cited Cuba’s drone and missile program to justify its strike.`\
-https://www.nytimes.com/2026/12/28/world/americas/unclear-if-cubas-drone-program-could-threaten-us-experts-say.html
+https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html
 
 **Big Deals Dominated 2026. Can 2027 Repeat That Success?**\
 `Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.`\
