@@ -1,3 +1,11 @@
+**Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
+`The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated. The extent of the damage was not immediately clear.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
+**Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds**\
+`Mountain regions of New York, Vermont and New Hampshire could get a foot of snow or more. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.`\
+https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html
+
 **Michelle Cottle’s Winners and Losers of 2026**\
 `Superlatives in a year full of drama. Sorry if your fave isn’t on here.`\
 https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html
