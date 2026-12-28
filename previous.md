@@ -1,3 +1,7 @@
+**Key Moments in Trump’s Pressure Campaign Against Cuba**\
+`Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.`\
+https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
+
 **Serbia Elects New President Amidst Factory Blast Investigations**\
 `Radomir Saicic, a chemistry professor and political novice, was elected president of Serbia. Accusations that Moscow bombed a Serbian factory will pose one of his first challenges.`\
 https://www.nytimes.com/video/world/europe/100000011367766/serbia-elections-president-radomir-saicic.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/27/crosswords/wordle-review-2018.html
 **NYT Strands Hints for December 28, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
 https://www.nytimes.com/2026/12/27/crosswords/strands-sidekick-1030.html
-
-**NYT Connections Answers for December 28, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
-https://www.nytimes.com/2026/12/27/crosswords/connections-companion-1296.html
 
