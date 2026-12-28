@@ -1,0 +1,200 @@
+**The Morning U.S. Missiles Struck a School in Iran**\
+`We interviewed dozens of grieving families and scoured years of satellite imagery to document a school strike that Iran will never forget, and U.S. officials are already beginning to.`\
+https://www.nytimes.com/interactive/2026/12/27/world/middleeast/us-strike-iran-school-victims.html
+
+**NYT Crossword Answers for Dec. 28, 2026**\
+`Alexander Liebeskind’s Monday crossword is a touch tricky.`\
+https://www.nytimes.com/2026/12/27/crosswords/daily-puzzle-2026-12-28.html
+
+**Trump Says He Will Not Sign A.I. Chip Bill**\
+`The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.`\
+https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html
+
+**Norbert Putnam, Guitarist and Country Music Producer, Dies at 84**\
+`He played on hit records with Elvis Presley, Dolly Parton and Willie Nelson, among others, and he produced albums by Joan Baez and Jimmy Buffett.`\
+https://www.nytimes.com/2026/12/27/obituaries/norbert-putnam-dead.html
+
+**Lawmakers Warn Trump Against Military Action in Cuba**\
+`As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.`\
+https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html
+
+**Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights**\
+`An appellate panel temporarily halted the building of the barrier, which was scheduled to begin on Sunday. A binational tribe has refused to allow access to its roads for the wall’s construction.`\
+https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html
+
+**At Least 21 Killed in Crowd Crush Before French Rapper’s Concert in Cameroon**\
+`At least 21 people were killed as the crowd lined up at a stadium in the capital of Cameroon, officials said. Fans were lining up to see Tiakola, a French-Congolese rapper, Cameroon’s public broadcaster said.`\
+https://www.nytimes.com/video/world/africa/100000011367359/cameroon-crowd-crush-concert-tiakola.html
+
+**A Quest to Undo Extinction**\
+`A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.`\
+https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html
+
+**Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia**\
+`The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.`\
+https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html
+
+**Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds**\
+`Mountain regions of New York, Vermont and New Hampshire could get as much as a foot of snow or more. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.`\
+https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html
+
+**Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her**\
+`The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.`\
+https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html
+
+**‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales**\
+`The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.`\
+https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html
+
+**Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone**\
+`An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.`\
+https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
+
+**Serbians Head to the Polls, Weeks After Deadly Blast**\
+`Serbia’s presidential election on Sunday is likely to usher in a new political order, just days after accusations that Moscow bombed a Serbian factory.`\
+https://www.nytimes.com/video/world/europe/100000011367253/serbia-presidential-election-russia-explosion.html
+
+**At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon**\
+`Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.`\
+https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html
+
+**Beyond Efficiency, Finding What Really Matters**\
+`Readers praise the joys of the less efficient aspects of daily life. Also: The need to regulate A.I.; Nancy Pelosi’s wardrobe.`\
+https://www.nytimes.com/2026/12/27/opinion/holidays-efficiency.html
+
+**Pear Pancake Cake!**\
+`Finally, a recipe for those of us who like our pancakes big, cakelike and full of caramelized fruit.`\
+https://www.nytimes.com/2026/12/27/dining/pear-pancake-cake.html
+
+**Secret Report Found Air Force Was Unprepared for Iran War**\
+`The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.`\
+https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html
+
+**Netanyahu-Led Unrest Poses Early Test for Israel’s New Government**\
+`Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.`\
+https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html
+
+**Five Weeknight Dinners for However Fancy You Feel**\
+`Go all out with Andy Baraghani’s (actually simple) steak with green olive salsa verde, or keep things easy-cheesy with Ali Slagle’s white bean tomato bake.`\
+https://www.nytimes.com/2026/12/27/dining/five-weeknight-dinners-for-however-fancy-you-feel.html
+
+**New England Braces for Heavy Rainstorm After Damaging Floods**\
+`More flooding is expected on Monday, potentially straining infrastructure and worrying residents in areas already soaked by storms.`\
+https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html
+
+**Our Favorite Fashion Images From 2026**\
+`Standout looks — and poses — from T Magazine.`\
+https://www.nytimes.com/2026/12/27/t-magazine/fashion-editorial-images.html
+
+**News in Motion**\
+`We look back on the year in video reporting.`\
+https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
+
+**When Reading the New Testament Is an Act of Rebellion**\
+`When reading the New Testament is an act of rebellion.`\
+https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
+
+**Jell-O Makes Wonder Edible**\
+`As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
+https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
+
+**More Americans Are Questioning College. It’s Still a Good Bet.**\
+`Entering a skilled trade or attending college remain strong paths of upward mobility.`\
+https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
+
+**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
+`Wasn’t this supposed to get easier?`\
+https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
+
+**What My Anorexia Told Me**\
+`Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
+https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
+
+**Play This Episode**\
+`It’s all fun and games on this special year-end edition of “The Daily.”`\
+https://www.nytimes.com/2026/12/27/podcasts/the-daily/play-this-episode.html
+
+**Today’s Wordle Hints for December 28, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
+https://www.nytimes.com/2026/12/27/crosswords/wordle-review-2018.html
+
+**NYT Strands Hints for December 28, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
+https://www.nytimes.com/2026/12/27/crosswords/strands-sidekick-1030.html
+
+**NYT Connections Answers for December 28, 2026**\
+`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
+https://www.nytimes.com/2026/12/27/crosswords/connections-companion-1296.html
+
+**Wildfire Fighters, Long Exposed to Toxic Smoke, Get New Protections**\
+`Under a new law, the U.S. Forest Service must begin developing a new mask for wildland firefighters and limit how long they can be in dangerous air.`\
+https://www.nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html
+
+**Days of Rain and Snow Predicted for California**\
+`The additional precipitation this week follows back-to-back storms.`\
+https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html
+
+**Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration**\
+`Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.`\
+https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html
+
+**The Best of Believing**\
+`Our year in review — and the best reads for your holiday break.`\
+https://www.nytimes.com/2026/12/27/briefing/the-best-of-believing.html
+
+**How Mike Johnson Elevated a Christian Worldview**\
+`The outgoing Republican speaker, an evangelical Christian, used his post to advance a worldview that some call Christian nationalism.`\
+https://www.nytimes.com/2026/12/27/us/politics/how-mike-johnson-elevated-a-christian-worldview.html
+
+**Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?**\
+`The OpenAI chief executive previously warned that A.I. could threaten humanity if left unchecked. His company said assumptions about his home construction were speculation.`\
+https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html
+
+**The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate**\
+`For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.`\
+https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html
+
+**NYT Games: 26 Memorable Puzzles from 2026**\
+`Solve the Crosswords, Connections, Strands and other puzzles that the Games team can’t stop thinking about.`\
+https://www.nytimes.com/2026/12/27/crosswords/editors-memorable-puzzles-2026.html
+
+**New Basquiat Exhibition in Miami Illuminates Hidden Imagery in His Paintings**\
+`Special lighting has illuminated figures and phrases within an artwork by Jean-Michel Basquiat. Was it a first draft, or messages he obscured intentionally?`\
+https://www.nytimes.com/2026/12/27/arts/design/basquiat-hidden-imagery-miami.html
+
+**Book Review: ‘Magazine,’ by Ben Lasman**\
+`Ben Lasman’s big-hearted debut finds a downwardly mobile journalist signing on to a dubious dream.`\
+https://www.nytimes.com/2026/12/27/books/review/magazine-ben-lasman.html
+
+**Luca Guadagnino’s ‘Artificial’ and the Man-Children of Tech**\
+`Luca Guadagnino’s new film shows how our would-be tech titans pioneered A.I.: in T-shirts, hoodies and tighty-whities.`\
+https://www.nytimes.com/2026/12/27/style/artificial-altman-guadagnino-silicon-valley-style.html
+
+**Emma Grede Is Not a ‘People Pleaser’**\
+`The entrepreneur, who started Skims and Good American with members of the Kardashian family, has gained fame for blunt and at times contentious business advice.`\
+https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html
+
+**Trump Officials Advance Effort to Disempower Inspectors General**\
+`The Trump administration is accused of meddling in an election for leadership of a body that oversees inspectors general, who are charged with rooting out internal fraud and waste.`\
+https://www.nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html
+
+**In Yemen, an Ancient Port City Girds for War**\
+`Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.`\
+https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html
+
+**How Ukraine Is Fighting Russia Around the World**\
+`Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.`\
+https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html
+
+**The Best Styles Photos of 2026**\
+`A collection of unforgettable images of 2026.`\
+https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html
+
+**Writers Facing a Shrinking TV Industry Find a New Home: Advertising**\
+`As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.`\
+https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html
+
+**Have Americans Been Thinking About Dementia Care All Wrong?**\
+`The world’s first “dementia village” helps residents embrace the “dignity of risk.”`\
+https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html
+
