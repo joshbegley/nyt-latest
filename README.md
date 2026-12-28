@@ -167,7 +167,7 @@ https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html
 https://www.nytimes.com/2026/12/28/crosswords/strands-sidekick-1031.html
 
 **What to Know About the U.S. Military Strikes on Cuba**\
-`American officials said the United States had destroyed a military facility and naval shipyard.`\
+`The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 
 **Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons**\
