@@ -1,3 +1,11 @@
+**Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat**\
+`Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html
+
+**Unclear What Comes Next For Cuba’s Leaders**\
+`After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html
+
 **Flights Banned Over Cuba as Cancellations Spread**\
 `The agency extended its ban on U.S. commercial flights through Cuban airspace until Tuesday, citing safety risks “associated with ongoing military activity.”`\
 https://www.nytimes.com/2026/12/28/travel/flight-ban-cuba-cancellations.html
