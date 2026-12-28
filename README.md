@@ -1,3 +1,7 @@
+**What to Know About the U.S. Military Strike on Cuba**\
+`American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
+
 **Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons**\
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html
 **Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks**\
 `The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.`\
 https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html
-
-**The Morning U.S. Missiles Struck a School in Iran**\
-`We interviewed dozens of grieving families and scoured years of satellite imagery to document a school strike that Iran will never forget, and U.S. officials are already beginning to.`\
-https://www.nytimes.com/interactive/2026/12/27/world/middleeast/us-strike-iran-school-victims.html
 
