@@ -1,3 +1,7 @@
+**Singapore Charges Megaspeed in Nvidia Chip Diversion Case**\
+`The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.`\
+https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html
+
 **‘The Twin,’ And 5 More Things to Watch on TV This Week**\
 `A new thriller starring Jamie Dornan as twins premieres. Networks host New Year’s Eve specials.`\
 https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html
@@ -138,13 +142,13 @@ https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
-**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
-`Wasn’t this supposed to get easier?`\
-https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
-
 **What My Anorexia Told Me**\
 `Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
 https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
+
+**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
+`Wasn’t this supposed to get easier?`\
+https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
 
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secreta
 **NYT Games: 26 Memorable Puzzles from 2026**\
 `Solve the Crosswords, Connections, Strands and other puzzles that the Games team can’t stop thinking about.`\
 https://www.nytimes.com/2026/12/27/crosswords/editors-memorable-puzzles-2026.html
-
-**New Basquiat Exhibition in Miami Illuminates Hidden Imagery in His Paintings**\
-`Special lighting has illuminated figures and phrases within an artwork by Jean-Michel Basquiat. Was it a first draft, or messages he obscured intentionally?`\
-https://www.nytimes.com/2026/12/27/arts/design/basquiat-hidden-imagery-miami.html
 
