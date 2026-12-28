@@ -1,3 +1,7 @@
+**Trump’s Goals and Justifications for Strike on Cuba Unclear**\
+`Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.`\
+https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html
+
 **Here’s What World Leaders Are Saying About the U.S. Strike on Cuba**\
 `Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
 **Key Moments Leading to the U.S. Strike on Cuba**\
 `Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
-
-**Serbia Elects New President Amid Factory Blast Investigations**\
-`Radomir Saicic, a chemistry professor and political novice, was elected president of Serbia. Accusations that Moscow bombed a Serbian factory will pose one of his first challenges.`\
-https://www.nytimes.com/video/world/europe/100000011367766/serbia-elections-president-radomir-saicic.html
 
 **Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says**\
 `President Trump said Cuba’s weapons could endanger the United States, though analysts said it was unclear how much of a threat they posed. Cuba rejected the U.S. rationale and said it had severed diplomatic ties with Washington.`\
