@@ -1,3 +1,7 @@
+**Key Moments Leading to the U.S. Strike on Cuba**\
+`Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.`\
+https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
+
 **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
 `The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
