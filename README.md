@@ -1,3 +1,7 @@
+**The 30 Greatest Living American Songwriters (Encore)**\
+`Taylor Swift, Jay-Z and other music legends in their own words.`\
+https://www.nytimes.com/2026/12/28/podcasts/the-daily/30-greatest-american-songwriters.html
+
 **The Best Sentences of 2026**\
 `A loopy year meant for lively prose.`\
 https://www.nytimes.com/2026/12/28/opinion/best-sentences-2026.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 **Singapore Charges Megaspeed in Nvidia Chip Diversion Case**\
 `The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.`\
 https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html
-
-**‘The Twin,’ And 5 More Things to Watch on TV This Week**\
-`A new thriller starring Jamie Dornan as twins premieres. Networks host New Year’s Eve specials.`\
-https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html
 
