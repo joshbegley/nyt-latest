@@ -1,3 +1,7 @@
+**6 Injured After Shooting at California Sikh Temple**\
+`The authorities detained one person after the shooting in Northern California. The severity of the victims’ injuries was not immediately clear.`\
+https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html
+
 **Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War**\
 `Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda.`\
 https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html
