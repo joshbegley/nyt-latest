@@ -195,6 +195,6 @@ https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
 https://www.nytimes.com/video/world/europe/100000011367766/serbia-elections-president-radomir-saicic.html
 
 **Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says**\
-`President Trump said Cuba’s weapons could endanger the United States, though analysts said it was unclear how much of a threat they posed. Cuba rejected the U.S. rationale.`\
+`President Trump said Cuba’s weapons could endanger the United States, though analysts said it was unclear how much of a threat they posed. Cuba rejected the U.S. rationale and said it had severed diplomatic ties with Washington.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 
