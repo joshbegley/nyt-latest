@@ -1,3 +1,7 @@
+**How DNA From 1970 Helped Crack a Long-Cold Murder Case**\
+`Investigators made an arrest nearly 57 years after the body of a teenage girl, who had been sexually assaulted and strangled, was found in Colorado.`\
+https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html
+
 **Atmospheric River Map: Track Rain and Snow in California, Oregon and Washington**\
 `See the current rain maps and forecasts.`\
 https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html
