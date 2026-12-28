@@ -1,3 +1,11 @@
+**Track the Latest Atmospheric River to Hit the West Coast**\
+`See the current rain maps and forecasts.`\
+https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html
+
+**California Storms Bring Heavy Rain, Snow and Winds This Week**\
+`Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.`\
+https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html
+
 **California Faces a Week of Relentless Storms**\
 `Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.`\
 https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html
