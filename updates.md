@@ -1,3 +1,11 @@
+**Big Deals Dominated 2026. Can 2027 Repeat That Success?**\
+`Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.`\
+https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html
+
+**Cuba Strike Is Trump’s Latest Western Hemisphere Power Play**\
+`The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html
+
 **Why Trump has Struggled to Find a Compliant New Leader in Cuba**\
 `Administration officials have pressed spy agencies to identify a potential leader who could take power.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html

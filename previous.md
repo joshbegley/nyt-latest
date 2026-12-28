@@ -1,3 +1,11 @@
+**Big Deals Dominated 2026. Can 2027 Repeat That Success?**\
+`Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.`\
+https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html
+
+**Cuba Strike Is Trump’s Latest Western Hemisphere Power Play**\
+`The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html
+
 **Why Trump has Struggled to Find a Compliant New Leader in Cuba**\
 `Administration officials have pressed spy agencies to identify a potential leader who could take power.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/28/crosswords/spelling-bee-forum.html
 **New Yorkers: Tell Us How You Pay for Your Life in the City**\
 `The New York Times is looking for New Yorkers who want to talk about how much they make, and what they spend it on.`\
 https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-callout.html
-
-**What One Year of Affording New York Says About Money and the City**\
-`The column is nearly a year old and a couple of things are clear: Wealthy people don’t like to talk about their money, and New Yorkers know a lot of ways to save.`\
-https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-anniversary.html
-
-**Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
-`The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.`\
-https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 
