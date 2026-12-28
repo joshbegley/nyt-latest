@@ -1,3 +1,11 @@
+**Protesters Around the World Demonstrate Against U.S. Strike in Cuba**\
+`Protesters in Italy, Germany, Spain and other cities around the world demonstrated against the U.S. airstrikes near Havana on Monday.`\
+https://www.nytimes.com/video/world/americas/100000011368935/cuba-global-protests-strike.html
+
+**Trump Says Cuba Posed ‘Direct’ Threat to U.S.**\
+`President Trump accused Cuba of posing a direct military threat to the United States, as he sought to justify ordering airstrikes early Monday on a naval shipyard near Havana.`\
+https://www.nytimes.com/video/us/politics/100000011368587/us-strikes-cuba-military-donald-trump.html
+
 **What Trump Wants in Cuba**\
 `The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.`\
 https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html

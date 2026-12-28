@@ -1,3 +1,7 @@
+**Protesters Around the World Demonstrate Against U.S. Strike in Cuba**\
+`Protesters in Italy, Germany, Spain and other cities around the world demonstrated against the U.S. airstrikes near Havana on Monday.`\
+https://www.nytimes.com/video/world/americas/100000011368935/cuba-global-protests-strike.html
+
 **What Trump Wants in Cuba**\
 `The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.`\
 https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html
@@ -7,7 +11,7 @@ https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html
 https://www.nytimes.com/quiz/2026/12/28/arts/harry-potter-quiz.html
 
 **Trump Says Cuba Posed ‘Direct’ Threat to U.S.**\
-`President Trump accused Cuba of posing a direct military threat to the United States, as he sought to justify ordering airstrikes early Monday on a naval shipyard in Havana.`\
+`President Trump accused Cuba of posing a direct military threat to the United States, as he sought to justify ordering airstrikes early Monday on a naval shipyard near Havana.`\
 https://www.nytimes.com/video/us/politics/100000011368587/us-strikes-cuba-military-donald-trump.html
 
 **Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes**\
@@ -181,14 +185,6 @@ https://www.nytimes.com/2026/12/28/crosswords/wordle-review-2019.html
 **NYT Connections Answers for December 29, 2026**\
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
 https://www.nytimes.com/2026/12/28/crosswords/connections-companion-1297.html
-
-**I Would Have Made a Great Tech Overlord**\
-`Feeling some jealousy over the huge paydays for A.I. tech investors? Let me help. I’ve been dealing with financial envy all my life.`\
-https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html
-
-**Historic Preservation Can Help Solve the Housing Crisis**\
-`There’s a pervasive myth that your rent is too high because fussy preservationists are blocking new development.`\
-https://www.nytimes.com/2026/12/28/opinion/historic-building-tax-credit.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
