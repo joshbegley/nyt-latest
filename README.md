@@ -27,7 +27,7 @@ https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-anniversary
 https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-callout.html
 
 **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
-`The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated. The extent of the damage was not immediately clear.`\
+`The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 
 **Singapore Charges Megaspeed in Nvidia Chip Diversion Case**\
@@ -174,13 +174,13 @@ https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
-**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
-`Wasn’t this supposed to get easier?`\
-https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
-
 **What My Anorexia Told Me**\
 `Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
 https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
+
+**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
+`Wasn’t this supposed to get easier?`\
+https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
 
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
