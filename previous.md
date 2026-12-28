@@ -118,13 +118,13 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 
-**$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
-`A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
-https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
-
 **The Animals That Took the Spotlight in 2026**\
 `Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
 https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
+
+**$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
+`A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
+https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
 
 **This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
 `A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
@@ -194,7 +194,7 @@ https://www.nytimes.com/2026/12/28/t-magazine/daniela-soto-innes-travel.html
 `Vital Times, a small publication with a big audience, covers the barnyard.`\
 https://www.nytimes.com/2026/12/28/style/vital-times-egg-carton-newspaper-vital-farms.html
 
-**Live Updates: Trump Says Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
-`The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump's campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
+**Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
+`The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 
