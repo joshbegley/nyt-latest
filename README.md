@@ -35,7 +35,7 @@ https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-sno
 https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html
 
 **Protesters Around the World Demonstrate Against U.S. Strike in Cuba**\
-`Protesters in Italy, Germany, Spain and other cities around the world demonstrated against the U.S. airstrikes near Havana on Monday.`\
+`Protesters in Italy, Germany, Spain and other countries around the world demonstrated against the U.S. airstrikes near Havana on Monday.`\
 https://www.nytimes.com/video/world/americas/100000011368935/cuba-global-protests-strike.html
 
 **What Trump Wants in Cuba**\
