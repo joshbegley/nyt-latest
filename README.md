@@ -122,21 +122,21 @@ https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
 `When reading the New Testament is an act of rebellion.`\
 https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
 
-**More Americans Are Questioning College. It’s Still a Good Bet.**\
-`Entering a skilled trade or attending college remain strong paths of upward mobility.`\
-https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
-
 **Jell-O Makes Wonder Edible**\
 `As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
 https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
 
-**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
-`Wasn’t this supposed to get easier?`\
-https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
+**More Americans Are Questioning College. It’s Still a Good Bet.**\
+`Entering a skilled trade or attending college remain strong paths of upward mobility.`\
+https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
 **What My Anorexia Told Me**\
 `Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
 https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
+
+**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
+`Wasn’t this supposed to get easier?`\
+https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
 
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
