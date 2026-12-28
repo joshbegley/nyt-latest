@@ -1,3 +1,7 @@
+**Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
+`The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated. The extent of the damage was not immediately clear.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **Singapore Charges Megaspeed in Nvidia Chip Diversion Case**\
 `The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.`\
 https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html
@@ -134,13 +138,13 @@ https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
 `When reading the New Testament is an act of rebellion.`\
 https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
 
-**Jell-O Makes Wonder Edible**\
-`As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
-https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
-
 **More Americans Are Questioning College. It’s Still a Good Bet.**\
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
+
+**Jell-O Makes Wonder Edible**\
+`As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
+https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
 
 **What My Anorexia Told Me**\
 `Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intell
 **The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate**\
 `For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.`\
 https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html
-
-**NYT Games: 26 Memorable Puzzles from 2026**\
-`Solve the Crosswords, Connections, Strands and other puzzles that the Games team can’t stop thinking about.`\
-https://www.nytimes.com/2026/12/27/crosswords/editors-memorable-puzzles-2026.html
 
