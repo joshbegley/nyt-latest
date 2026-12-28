@@ -6,7 +6,7 @@ https://www.nytimes.com/video/us/100000011369156/noreaster-storm-rain-snow-wind.
 `The buildings appear to be warehouses, offices or possibly maintenance facilities.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html
 
-**‘It’s an Unfair Aggression’: Cubans React to U.S. Strikes**\
+**People From Around the World React to U.S. Strikes on Cuba**\
 `People in Havana condemned the U.S. strikes on a naval shipyard, while Cubans in Miami celebrated the attack. Around the world, people took to the streets to demonstrate in support of Cuba.`\
 https://www.nytimes.com/video/world/americas/100000011368287/cuba-america-strike-havana.html
 
