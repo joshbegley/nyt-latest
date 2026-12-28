@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drone
 `President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.`\
 https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html
 
-**U.S. Tried to Limit Civilian Risk, Pentagon Leader Says**\
+**U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says**\
 `Smaller bombs were used in the overnight attack, which was launched from outside Cuban airspace, the Joint Chiefs chairman said.`\
 https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html
 
