@@ -1,3 +1,11 @@
+**Trump Attacked Cuba. What Now?**\
+`In a live conversation, three Opinion contributors make sense of the U.S. strikes on Cuba and what could come next.`\
+https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html
+
+**What to Know About the U.S. Military Strikes on Cuba**\
+`The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
+
 **Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat**\
 `Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html
