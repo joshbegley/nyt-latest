@@ -1,3 +1,7 @@
+**Outgunned and Alone, Cuba Has Little Ability to Retaliate**\
+`After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.`\
+https://www.nytimes.com/2026/12/28/world/americas/will-cuba-attack-us-retaliation.html
+
 **Trump’s Remarks on Taiwan Hint at Major Policy Change**\
 `President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.`\
 https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/crosswords/strands-sidekick-1031.html
 **What to Know About the U.S. Military Strikes on Cuba**\
 `The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
-
-**Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons**\
-`“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
