@@ -1,3 +1,7 @@
+**One Dead in Sikh Temple Shooting as Detained Person Is Released**\
+`The attack at the house of worship in Northern California, which also wounded five men, is not being investigated as a hate crime, the authorities said.`\
+https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html
+
 **Hours After U.S. Attacks Havana, Trump Warns: ‘We’re Not Finished’**\
 `The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-thr
 **Big Deals Dominated 2026. Can 2027 Repeat That Success?**\
 `Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.`\
 https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html
-
-**Cuba Strike Is Trump’s Latest Western Hemisphere Power Play**\
-`The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
