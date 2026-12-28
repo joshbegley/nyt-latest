@@ -1,3 +1,7 @@
+**Taiwan Rejects Trump’s Claim that Island is Part of China**\
+`President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.`\
+https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
+
 **Key Moments in Trump’s Pressure Campaign Against Cuba**\
 `Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
