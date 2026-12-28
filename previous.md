@@ -1,4 +1,8 @@
-**Attack Bolsters Rubio’s Long-Held Goal of Remaking Cuba**\
+**California Faces a Week of Relentless Storms**\
+`Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.`\
+https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html
+
+**Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes**\
 `It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.`\
 https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html
 
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/28/opinion/best-sentences-2026.html
 **Trump Says U.S. Has Attacked Cuba**\
 `Plus, how hackers are stealing your deepest secrets.`\
 https://www.nytimes.com/2026/12/28/podcasts/the-headlines/trump-attack-cuba.html
-
-**Today’s Wordle Hints for December 29, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
-https://www.nytimes.com/2026/12/28/crosswords/wordle-review-2019.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\

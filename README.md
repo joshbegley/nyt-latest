@@ -1,4 +1,8 @@
-**California Faces a Week of Relentless Storms**\
+**Track the Latest Atmospheric River to Hit the West Coast**\
+`See the current rain maps and forecasts.`\
+https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html
+
+**California Storms Bring Heavy Rain, Snow and Winds This Week**\
 `Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.`\
 https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html
 
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/28/podcasts/the-daily/30-greatest-american-songw
 **The Best Sentences of 2026**\
 `A loopy year meant for lively prose.`\
 https://www.nytimes.com/2026/12/28/opinion/best-sentences-2026.html
-
-**Trump Says U.S. Has Attacked Cuba**\
-`Plus, how hackers are stealing your deepest secrets.`\
-https://www.nytimes.com/2026/12/28/podcasts/the-headlines/trump-attack-cuba.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
