@@ -1,3 +1,7 @@
+**Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
+`The president said the attack targeted Cuba’s drone and missile program. It was unclear how much of a threat Cuba’s weakened military posed to the United States. Cuba’s president called the U.S. rationale “false.”`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **U.S. Strike on Cuba Draws Swift Rebukes From Lawmakers**\
 `The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html
