@@ -1,3 +1,11 @@
+**Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight**\
+`The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country.`\
+https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html
+
+**Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
+`The U.S. strikes on a Cuban naval installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **Trump’s Strikes on Cuba Are a Cold War Trap**\
 `Trump is courting the same fate in Cuba as his Cold War predecessors: tactical failure if regime change fails, strategic failure if it succeeds, lasting damage either way.`\
 https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html
