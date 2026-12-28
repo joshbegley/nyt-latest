@@ -1,3 +1,7 @@
+**6 Injured After Shooting at California Sikh Temple**\
+`The authorities detained one person after the shooting in Northern California. The severity of the victims’ injuries was not immediately clear.`\
+https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html
+
 **Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War**\
 `Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda.`\
 https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html
 **How Ukraine Is Fighting Russia Around the World**\
 `Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.`\
 https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html
-
-**The Best Styles Photos of 2026**\
-`A collection of unforgettable images of 2026.`\
-https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html
 
