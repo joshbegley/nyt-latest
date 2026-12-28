@@ -1,3 +1,7 @@
+**What Trump Wants in Cuba**\
+`The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.`\
+https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html
+
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
