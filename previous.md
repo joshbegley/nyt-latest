@@ -1,5 +1,5 @@
 **‘Here We Go Again’: Anger After a U.S. Attack on Cuba**\
-`Readers react the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.`\
+`Readers react to the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.`\
 https://www.nytimes.com/2026/12/28/opinion/letters/anger-after-us-attack-on-cuba.html
 
 **Bill Gates Has Donated at Least $10 Billion to a New Nonprofit**\
