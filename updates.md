@@ -1,3 +1,7 @@
+**As Trump Asserts Justification for Cuba Attack, He Offers Few Details**\
+`An hourlong news conference by the president and other top officials provided little evidence to back up the president’s claims and left his ultimate aims unclear.`\
+https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html
+
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military

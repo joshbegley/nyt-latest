@@ -1,3 +1,7 @@
+**As Trump Asserts Justification for Cuba Attack, He Offers Few Details**\
+`An hourlong news conference by the president and other top officials provided little evidence to back up the president’s claims and left his ultimate aims unclear.`\
+https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html
+
 **Trump Asks Supreme Court to Allow Changes to Homelessness Program**\
 `A federal judge in Rhode Island blocked the administration’s efforts to shift aid away from housing subsidies in favor of treatment for mental illness and addiction.`\
 https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html
 **Richard Jones’s ‘La Fanciulla del West’ Opens at the Met Opera on New Year’s Eve**\
 `The Richard Jones production of “La Fanciulla del West,” opening on New Year’s Eve, approaches the work as a theater piece as much as an opera.`\
 https://www.nytimes.com/2026/12/28/arts/music/met-opera-richard-jones-fanciulla-del-west.html
-
-**Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?**\
-`The choice could shape the first year of Democratic power in Texas, which begins next month, and G.O.P. hopes for a comeback in 2028.`\
-https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
