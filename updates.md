@@ -1,3 +1,11 @@
+**Trump Asks Supreme Court to Allow Changes to Homelessness Program**\
+`A federal judge in Rhode Island blocked the administration’s efforts to shift aid away from housing subsidies in favor of treatment for mental illness and addiction.`\
+https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html
+
+**Cuban Americans in Florida Respond With Jubilation to U.S. Strikes**\
+`Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.`\
+https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html
+
 **Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress**\
 `The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html
