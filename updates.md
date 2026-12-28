@@ -1,3 +1,15 @@
+**Historic Preservation Can Help Solve the Housing Crisis**\
+`There’s a pervasive myth that your rent is too high because fussy preservationists are blocking new development.`\
+https://www.nytimes.com/2026/12/28/opinion/historic-building-tax-credit.html
+
+**These 11 People Are the Protesters of the Year**\
+`Throughout 2026, the illustrator Olivier Kugler talked to protesters around the world about what got them out in the streets.`\
+https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html
+
+**NYT Strands Hints for December 29, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
+https://www.nytimes.com/2026/12/28/crosswords/strands-sidekick-1031.html
+
 **What to Know About the U.S. Military Strike on Cuba**\
 `American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
