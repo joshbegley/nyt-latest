@@ -1,8 +1,12 @@
+**‘Here We Go Again’: Anger After a U.S. Attack on Cuba**\
+`Readers react the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.`\
+https://www.nytimes.com/2026/12/28/opinion/letters/anger-after-us-attack-on-cuba.html
+
 **Bill Gates Has Donated at Least $10 Billion to a New Nonprofit**\
 `The Microsoft founder has quietly built an organization that gives him capacity to execute his policy objectives around the globe.`\
 https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html
 
-**As Trump Asserts Justification for Cuba Attack, He Offers Few Details**\
+**As Trump Defends U.S. Strikes on Cuba, He Offers Scant Evidence**\
 `An hourlong news conference by the president and other top officials provided little evidence to back up the president’s claims and left his ultimate aims unclear.`\
 https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html
 
@@ -42,7 +46,7 @@ https://www.nytimes.com/quiz/2026/12/28/bookreview/rom-com-adaptations.html
 `I lost count of how many times I made Genevieve Ko’s dan dan noodles this year, and I show no signs of slowing down.`\
 https://www.nytimes.com/2026/12/28/dining/meet-my-favorite-noodles-of-2026.html
 
-**Trump’s Latest Illegal and Undisciplined Military Attack**\
+**Trump’s Attack on Cuba Is Illegal and Undisciplined**\
 `The president’s chaotic foreign policy continues to undermine America’s national interest.`\
 https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html
 
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.htm
 **A.I. Images Have Destroyed the Social Institution of Photography**\
 `Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.`\
 https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html
-
-**Residents in U.S. Virgin Islands Face Punishing Blackouts**\
-`Officials in the U.S. Virgin Islands hope recently connected temporary generators and a power barge will supply enough electricity during peak tourism season.`\
-https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\

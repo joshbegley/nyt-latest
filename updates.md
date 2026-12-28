@@ -1,3 +1,7 @@
+**Bill Gates Has Donated at Least $10 Billion to a New Nonprofit**\
+`The Microsoft founder has quietly built an organization that gives him capacity to execute his policy objectives around the globe.`\
+https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html
+
 **As Trump Asserts Justification for Cuba Attack, He Offers Few Details**\
 `An hourlong news conference by the president and other top officials provided little evidence to back up the president’s claims and left his ultimate aims unclear.`\
 https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html

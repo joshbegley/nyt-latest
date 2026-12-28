@@ -1,3 +1,7 @@
+**Bill Gates Has Donated at Least $10 Billion to a New Nonprofit**\
+`The Microsoft founder has quietly built an organization that gives him capacity to execute his policy objectives around the globe.`\
+https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html
+
 **As Trump Asserts Justification for Cuba Attack, He Offers Few Details**\
 `An hourlong news conference by the president and other top officials provided little evidence to back up the president’s claims and left his ultimate aims unclear.`\
 https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.htm
 **Residents in U.S. Virgin Islands Face Punishing Blackouts**\
 `Officials in the U.S. Virgin Islands hope recently connected temporary generators and a power barge will supply enough electricity during peak tourism season.`\
 https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html
-
-**Richard Jones’s ‘La Fanciulla del West’ Opens at the Met Opera on New Year’s Eve**\
-`The Richard Jones production of “La Fanciulla del West,” opening on New Year’s Eve, approaches the work as a theater piece as much as an opera.`\
-https://www.nytimes.com/2026/12/28/arts/music/met-opera-richard-jones-fanciulla-del-west.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
