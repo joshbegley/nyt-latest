@@ -27,7 +27,7 @@ https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-anniversary
 https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-callout.html
 
 **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
-`The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated. The extent of the damage was not immediately clear.`\
+`The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 
 **Singapore Charges Megaspeed in Nvidia Chip Diversion Case**\
