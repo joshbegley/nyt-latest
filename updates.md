@@ -1,3 +1,15 @@
+**U.S. Cities Turn to Public Power Amid Outages and Poor Service**\
+`Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.`\
+https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html
+
+**What to Know About the U.S. Military Strikes on Cuba**\
+`American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
+
+**Live Updates: Trump Says Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
+`The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump's campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **Witness in Havana Recounts Moment U.S. Attacked**\
 `A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.`\
 https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html
