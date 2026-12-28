@@ -1,3 +1,7 @@
+**U.S. Strike on Cuba Draws Swift Rebukes from Lawmakers**\
+`The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html
+
 **The 30 Greatest Living American Songwriters (Encore)**\
 `Taylor Swift, Jay-Z and other music legends in their own words.`\
 https://www.nytimes.com/2026/12/28/podcasts/the-daily/30-greatest-american-songwriters.html
@@ -174,19 +178,15 @@ https://www.nytimes.com/2026/12/28/nyregion/mamdani-new-yorkers-fame.html
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/28/crosswords/spelling-bee-forum.html
 
-**What One Year of Affording New York Says About Money and the City**\
-`The column is nearly a year old and a couple of things are clear: Wealthy people don’t like to talk about their money, and New Yorkers know a lot of ways to save.`\
-https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-anniversary.html
-
 **New Yorkers: Tell Us How You Pay for Your Life in the City**\
 `The New York Times is looking for New Yorkers who want to talk about how much they make, and what they spend it on.`\
 https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-callout.html
 
+**What One Year of Affording New York Says About Money and the City**\
+`The column is nearly a year old and a couple of things are clear: Wealthy people don’t like to talk about their money, and New Yorkers know a lot of ways to save.`\
+https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-anniversary.html
+
 **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
 `The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
-
-**Singapore Charges Megaspeed in Nvidia Chip Diversion Case**\
-`The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.`\
-https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html
 

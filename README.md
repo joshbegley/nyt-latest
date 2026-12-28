@@ -1,3 +1,11 @@
+**Why Trump has Struggled to Find a Compliant New Leader in Cuba**\
+`Administration officials have pressed spy agencies to identify a potential leader who could take power.`\
+https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html
+
+**Cuba Strikes**\
+`We look at this morning’s military action against Cuba.`\
+https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html
+
 **U.S. Strike on Cuba Draws Swift Rebukes from Lawmakers**\
 `The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html

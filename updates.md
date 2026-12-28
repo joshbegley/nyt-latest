@@ -1,3 +1,7 @@
+**U.S. Strike on Cuba Draws Swift Rebukes from Lawmakers**\
+`The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html
+
 **The 30 Greatest Living American Songwriters (Encore)**\
 `Taylor Swift, Jay-Z and other music legends in their own words.`\
 https://www.nytimes.com/2026/12/28/podcasts/the-daily/30-greatest-american-songwriters.html
