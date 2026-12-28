@@ -1,3 +1,11 @@
+**Hours After U.S. Attacks Havana, Trump Warns: ‘We’re Not Finished’**\
+`The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
+
+**Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy**\
+`On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html
+
 **Protesters Target Arab Citizens During Antigovernment Demonstrations in Israel**\
 `Right-wing protesters have been attacking Arabs in Israel after Benjamin Netanyahu, the recently ousted prime minister, called on supporters to take to the streets against Israel’s new government.`\
 https://www.nytimes.com/video/world/middleeast/100000011368614/israel-protests-arabs-attacked.html
