@@ -190,7 +190,3 @@ https://www.nytimes.com/2026/12/27/briefing/the-best-of-believing.html
 `The outgoing Republican speaker, an evangelical Christian, used his post to advance a worldview that some call Christian nationalism.`\
 https://www.nytimes.com/2026/12/27/us/politics/how-mike-johnson-elevated-a-christian-worldview.html
 
-**Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?**\
-`The OpenAI chief executive previously warned that A.I. could threaten humanity if left unchecked. His company said assumptions about his home construction were speculation.`\
-https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html
-

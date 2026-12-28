@@ -1,3 +1,19 @@
+**Mamdani Gave Them 15 Seconds of Fame. Did He Solve Their Problems?**\
+`Mayor Zohran Mamdani has personally attended to problems raised by New Yorkers, sometimes including them in videos. But does it help?`\
+https://www.nytimes.com/2026/12/28/nyregion/mamdani-new-yorkers-fame.html
+
+**NYT Spelling Bee Answers for December 28, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/28/crosswords/spelling-bee-forum.html
+
+**What One Year of Affording New York Says About Money and the City**\
+`The column is nearly a year old and a couple of things are clear: Wealthy people don’t like to talk about their money, and New Yorkers know a lot of ways to save.`\
+https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-anniversary.html
+
+**New Yorkers: Tell Us How You Pay for Your Life in the City**\
+`The New York Times is looking for New Yorkers who want to talk about how much they make, and what they spend it on.`\
+https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-callout.html
+
 **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
 `The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated. The extent of the damage was not immediately clear.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
@@ -173,20 +189,4 @@ https://www.nytimes.com/2026/12/27/crosswords/connections-companion-1296.html
 **Wildfire Fighters, Long Exposed to Toxic Smoke, Get New Protections**\
 `Under a new law, the U.S. Forest Service must begin developing a new mask for wildland firefighters and limit how long they can be in dangerous air.`\
 https://www.nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html
-
-**Days of Rain and Snow Predicted for California**\
-`The additional precipitation this week follows back-to-back storms.`\
-https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html
-
-**Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration**\
-`Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.`\
-https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html
-
-**The Best of Believing**\
-`Our year in review — and the best reads for your holiday break.`\
-https://www.nytimes.com/2026/12/27/briefing/the-best-of-believing.html
-
-**How Mike Johnson Elevated a Christian Worldview**\
-`The outgoing Republican speaker, an evangelical Christian, used his post to advance a worldview that some call Christian nationalism.`\
-https://www.nytimes.com/2026/12/27/us/politics/how-mike-johnson-elevated-a-christian-worldview.html
 
