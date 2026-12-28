@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html
 `A new thriller starring Jamie Dornan as twins premieres. Networks host New Year’s Eve specials.`\
 https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html
 
-**Who Was 2026’s Biggest Loser? Hottest Newcomer? A Politics Yearbook.**\
+**Michelle Cottle’s Winners and Losers of 2026**\
 `Superlatives in a year full of drama. Sorry if your fave isn’t on here.`\
 https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html
 
