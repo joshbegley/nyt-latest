@@ -1,3 +1,15 @@
+**Do You Know These Modern Movies Inspired by Popular Literature?**\
+`Looking for a nice romantic comedy over the holiday weekend? Try this quiz to test your knowledge and get suggestions for reading or watching.`\
+https://www.nytimes.com/quiz/2026/12/28/bookreview/rom-com-adaptations.html
+
+**Meet My Favorite Noodles of 2026**\
+`I lost count of how many times I made Genevieve Ko’s dan dan noodles this year, and I show no signs of slowing down.`\
+https://www.nytimes.com/2026/12/28/dining/meet-my-favorite-noodles-of-2026.html
+
+**Trump’s Latest Illegal and Undisciplined Military Attack**\
+`The president’s chaotic foreign policy continues to undermine America’s national interest.`\
+https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html
+
 **Cubans Report Strikes Targeted Industrial Site and Container Terminal**\
 `At least one person was injured, residents and workers at the industrial complex said.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html
