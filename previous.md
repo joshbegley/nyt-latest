@@ -1,3 +1,11 @@
+**How Well Do You Know Harry Potter? Take Our Quiz.**\
+`The long-awaited “Harry Potter” television series on HBO arrived on Friday, and many Potterheads have been waving their wands and casting spells with glee.`\
+https://www.nytimes.com/quiz/2026/12/28/arts/harry-potter-quiz.html
+
+**Trump Says Cuba Posed ‘Direct’ Threat to U.S.**\
+`President Trump accused Cuba of posing a direct military threat to the United States, as he sought to justify ordering airstrikes early Monday on a naval shipyard in Havana.`\
+https://www.nytimes.com/video/us/politics/100000011368587/us-strikes-cuba-military-donald-trump.html
+
 **Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes**\
 `After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html
@@ -181,14 +189,6 @@ https://www.nytimes.com/2026/12/28/opinion/historic-building-tax-credit.html
 **This Is What Change Looked Like in 2026**\
 `Throughout 2026, the illustrator Olivier Kugler talked to protesters around the world about what got them out in the streets.`\
 https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html
-
-**NYT Strands Hints for December 29, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
-https://www.nytimes.com/2026/12/28/crosswords/strands-sidekick-1031.html
-
-**What to Know About the U.S. Military Strikes on Cuba**\
-`The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\

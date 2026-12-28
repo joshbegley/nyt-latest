@@ -1,3 +1,11 @@
+**How Well Do You Know Harry Potter? Take Our Quiz.**\
+`The long-awaited “Harry Potter” television series on HBO arrived on Friday, and many Potterheads have been waving their wands and casting spells with glee.`\
+https://www.nytimes.com/quiz/2026/12/28/arts/harry-potter-quiz.html
+
+**Trump Says Cuba Posed ‘Direct’ Threat to U.S.**\
+`President Trump accused Cuba of posing a direct military threat to the United States, as he sought to justify ordering airstrikes early Monday on a naval shipyard in Havana.`\
+https://www.nytimes.com/video/us/politics/100000011368587/us-strikes-cuba-military-donald-trump.html
+
 **Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes**\
 `After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html
