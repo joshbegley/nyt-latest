@@ -1,3 +1,7 @@
+**Cuban Americans in Florida Respond With Jubilation to U.S. Strikes**\
+`Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.`\
+https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html
+
 **Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight**\
 `The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country.`\
 https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.
 **13 Podcasts That Captivated Us in 2026**\
 `Psychedelics and soccer, sex-crimes and “S.N.L.”: The year’s best series offered our Culture writers and editors a rich buffet of intrigue and delight.`\
 https://www.nytimes.com/2026/12/28/arts/favorite-podcasts-best-of-the-year.html
-
-**How One Trader Tried to Ride Out the Nvidia Storm**\
-`Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.`\
-https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban naval installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
