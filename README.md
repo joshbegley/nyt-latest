@@ -1,3 +1,7 @@
+**Kansas City’s Taylor Swift Era Has Been Good for Business**\
+`The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.`\
+https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html
+
 **Do You Know These Modern Movies Inspired by Popular Literature?**\
 `Looking for a nice romantic comedy over the holiday weekend? Try this quiz to test your knowledge and get suggestions for reading or watching.`\
 https://www.nytimes.com/quiz/2026/12/28/bookreview/rom-com-adaptations.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/arts/culture-pictures-that-defined-the-year.h
 **A Top Chef on a Giant Corn Festival and an ‘Underrated’ Wine Region**\
 `Daniela Soto-Innes talks about her favorite trips of 2026 — to Mexico’s Pacific Coast, the Austrian Alps and beyond.`\
 https://www.nytimes.com/2026/12/28/t-magazine/daniela-soto-innes-travel.html
-
-**Vital Times, America’s Tiniest Newspaper, Comes in an Egg Carton**\
-`Vital Times, a small publication with a big audience, covers the barnyard.`\
-https://www.nytimes.com/2026/12/28/style/vital-times-egg-carton-newspaper-vital-farms.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
