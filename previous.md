@@ -1,3 +1,7 @@
+**U.S. Tried to Limit Civilian Risk, Pentagon Leader Says**\
+`Smaller bombs were used in the overnight attack, which was launched from outside Cuban airspace, the Joint Chiefs chairman said.`\
+https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html
+
 **U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates**\
 `The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.`\
 https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 **Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons**\
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
-
-**$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
-`A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
-https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
 
 **The Animals That Took the Spotlight in 2026**\
 `Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
