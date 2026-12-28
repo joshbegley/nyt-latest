@@ -1,3 +1,23 @@
+**The Best Sentences of 2026**\
+`A loopy year meant for lively prose.`\
+https://www.nytimes.com/2026/12/28/opinion/best-sentences-2026.html
+
+**Trump Says U.S. Has Attacked Cuba**\
+`Plus, how hackers are stealing your deepest secrets.`\
+https://www.nytimes.com/2026/12/28/podcasts/the-headlines/trump-attack-cuba.html
+
+**Today’s Wordle Hints for December 29, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
+https://www.nytimes.com/2026/12/28/crosswords/wordle-review-2019.html
+
+**NYT Connections Answers for December 29, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
+https://www.nytimes.com/2026/12/28/crosswords/connections-companion-1297.html
+
+**I Would Have Made a Great Tech Overlord**\
+`Feeling some jealousy over the huge paydays for A.I. tech investors? Let me help. I’ve been dealing with financial envy all my life.`\
+https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html
+
 **Historic Preservation Can Help Solve the Housing Crisis**\
 `There’s a pervasive myth that your rent is too high because fussy preservationists are blocking new development.`\
 https://www.nytimes.com/2026/12/28/opinion/historic-building-tax-credit.html
@@ -169,24 +189,4 @@ https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html
 **‘The Twin,’ And 5 More Things to Watch on TV This Week**\
 `A new thriller starring Jamie Dornan as twins premieres. Networks host New Year’s Eve specials.`\
 https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html
-
-**Michelle Cottle’s Winners and Losers of 2026**\
-`Superlatives in a year full of drama. Sorry if your fave isn’t on here.`\
-https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html
-
-**Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says**\
-`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.`\
-https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html
-
-**Russia Frees Beach Soccer Star to Return to Brazil**\
-`In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.`\
-https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html
-
-**France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.**\
-`One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.`\
-https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html
-
-**From the Front Page: The First U.S.-Born ‘Test-Tube’ Baby Arrives on Dec. 28, 1981**\
-`Elizabeth Jordan Carr, conceived through in vitro fertilization, was born in Norfolk, Va.`\
-https://www.nytimes.com/2026/12/28/learning/from-the-front-page-the-first-us-born-test-tube-baby-arrives-on-dec-28-1981.html
 

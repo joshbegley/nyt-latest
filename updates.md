@@ -1,3 +1,23 @@
+**The Best Sentences of 2026**\
+`A loopy year meant for lively prose.`\
+https://www.nytimes.com/2026/12/28/opinion/best-sentences-2026.html
+
+**Trump Says U.S. Has Attacked Cuba**\
+`Plus, how hackers are stealing your deepest secrets.`\
+https://www.nytimes.com/2026/12/28/podcasts/the-headlines/trump-attack-cuba.html
+
+**Today’s Wordle Hints for December 29, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
+https://www.nytimes.com/2026/12/28/crosswords/wordle-review-2019.html
+
+**NYT Connections Answers for December 29, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
+https://www.nytimes.com/2026/12/28/crosswords/connections-companion-1297.html
+
+**I Would Have Made a Great Tech Overlord**\
+`Feeling some jealousy over the huge paydays for A.I. tech investors? Let me help. I’ve been dealing with financial envy all my life.`\
+https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html
+
 **Historic Preservation Can Help Solve the Housing Crisis**\
 `There’s a pervasive myth that your rent is too high because fussy preservationists are blocking new development.`\
 https://www.nytimes.com/2026/12/28/opinion/historic-building-tax-credit.html
