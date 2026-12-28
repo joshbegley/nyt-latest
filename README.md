@@ -1,3 +1,7 @@
+**Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects**\
+`Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.`\
+https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html
+
 **Jaguars Outduel Cowboys in Shootout Game**\
 `The Jacksonville Jaguars came back in the fourth quarter to outlast the Dallas Cowboys on “Sunday Night Football.”`\
 https://www.nytimes.com/video/the-athletic/100000011368612/jaguars-outduel-cowboys-in-shootout-game.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/theater/best-theater-performances-of-2026.htm
 **The Figure Skater Elladj Baldé Finds Dance Poetry on the Wild Ice**\
 `Since leaving competitive figure skating, Elladj Baldé has earned a large online following with his striking videos, often outdoors and set to popular music.`\
 https://www.nytimes.com/2026/12/28/arts/dance/elladj-balde-wild-ice-figure-skating-videos.html
-
-**68 Visuals That Capture the Year in Culture**\
-`From snowmen to superstars, on “Baywatch” beaches and the Paris Opera stage, art emerged in the memorable images commissioned for The Times this year.`\
-https://www.nytimes.com/2026/12/28/arts/culture-pictures-that-defined-the-year.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
