@@ -1,3 +1,7 @@
+**Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War**\
+`Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda.`\
+https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html
+
 **Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks**\
 `The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.`\
 https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html
 **The Best Styles Photos of 2026**\
 `A collection of unforgettable images of 2026.`\
 https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html
-
-**Writers Facing a Shrinking TV Industry Find a New Home: Advertising**\
-`As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.`\
-https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html
 
