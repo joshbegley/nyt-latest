@@ -1,3 +1,19 @@
+**The Killer in the Family Might Help Save Her Life**\
+`Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.`\
+https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html
+
+**6 Can’t-Miss 2027 Women’s Sports Events**\
+`Whether it’s watching soccer in Brazil or softball in Australia, fans of women’s elite athletics have their pick of high-stakes competitions in alluring destinations.`\
+https://www.nytimes.com/2026/12/28/travel/womens-sports-events-2027.html
+
+**10 Nutrition Tips for 2027**\
+`Here’s what we learned about sugar, fermented foods, supplements, food poisoning and more in 2026.`\
+https://www.nytimes.com/2026/12/28/well/eat/healthy-eating-tips-2027.html
+
+**Serbia Elects New President Amid Factory Blast Investigations**\
+`Radomir Saicic, a chemistry professor and political novice, was elected president of Serbia. Accusations that Moscow bombed a Serbian factory will pose one of his first challenges.`\
+https://www.nytimes.com/video/world/europe/100000011367766/serbia-elections-president-radomir-saicic.html
+
 **‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?**\
 `The genre has become a hotbed of clichés. But those clichés have a story of their own to tell.`\
 https://www.nytimes.com/2026/12/28/magazine/asian-american-immigrant-fiction-novels.html

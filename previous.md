@@ -1,3 +1,15 @@
+**The Killer in the Family Might Help Save Her Life**\
+`Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.`\
+https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html
+
+**6 Can’t-Miss 2027 Women’s Sports Events**\
+`Whether it’s watching soccer in Brazil or softball in Australia, fans of women’s elite athletics have their pick of high-stakes competitions in alluring destinations.`\
+https://www.nytimes.com/2026/12/28/travel/womens-sports-events-2027.html
+
+**10 Nutrition Tips for 2027**\
+`Here’s what we learned about sugar, fermented foods, supplements, food poisoning and more in 2026.`\
+https://www.nytimes.com/2026/12/28/well/eat/healthy-eating-tips-2027.html
+
 **‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?**\
 `The genre has become a hotbed of clichés. But those clichés have a story of their own to tell.`\
 https://www.nytimes.com/2026/12/28/magazine/asian-american-immigrant-fiction-novels.html
@@ -10,7 +22,7 @@ https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
 `Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
 
-**Serbia Elects New President Amidst Factory Blast Investigations**\
+**Serbia Elects New President Amid Factory Blast Investigations**\
 `Radomir Saicic, a chemistry professor and political novice, was elected president of Serbia. Accusations that Moscow bombed a Serbian factory will pose one of his first challenges.`\
 https://www.nytimes.com/video/world/europe/100000011367766/serbia-elections-president-radomir-saicic.html
 
@@ -177,16 +189,4 @@ https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.
 **More Americans Are Questioning College. It’s Still a Good Bet.**\
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
-
-**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
-`Wasn’t this supposed to get easier?`\
-https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
-
-**What My Anorexia Told Me**\
-`Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
-https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
-
-**Play This Episode**\
-`It’s all fun and games on this special year-end edition of “The Daily.”`\
-https://www.nytimes.com/2026/12/27/podcasts/the-daily/play-this-episode.html
 
