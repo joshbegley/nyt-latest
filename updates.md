@@ -1,3 +1,7 @@
+**‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?**\
+`The genre has become a hotbed of clichés. But those clichés have a story of their own to tell.`\
+https://www.nytimes.com/2026/12/28/magazine/asian-american-immigrant-fiction-novels.html
+
 **Key Moments Leading to the U.S. Strike on Cuba**\
 `Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
