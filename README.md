@@ -1,3 +1,15 @@
+**Do You Know These Modern Movies Inspired by Popular Literature?**\
+`Looking for a nice romantic comedy over the holiday weekend? Try this quiz to test your knowledge and get suggestions for reading or watching.`\
+https://www.nytimes.com/quiz/2026/12/28/bookreview/rom-com-adaptations.html
+
+**Meet My Favorite Noodles of 2026**\
+`I lost count of how many times I made Genevieve Ko’s dan dan noodles this year, and I show no signs of slowing down.`\
+https://www.nytimes.com/2026/12/28/dining/meet-my-favorite-noodles-of-2026.html
+
+**Trump’s Latest Illegal and Undisciplined Military Attack**\
+`The president’s chaotic foreign policy continues to undermine America’s national interest.`\
+https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html
+
 **Cubans Report Strikes Targeted Industrial Site and Container Terminal**\
 `At least one person was injured, residents and workers at the industrial complex said.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html
@@ -181,18 +193,6 @@ https://www.nytimes.com/2026/12/28/t-magazine/daniela-soto-innes-travel.html
 **Vital Times, America’s Tiniest Newspaper, Comes in an Egg Carton**\
 `Vital Times, a small publication with a big audience, covers the barnyard.`\
 https://www.nytimes.com/2026/12/28/style/vital-times-egg-carton-newspaper-vital-farms.html
-
-**Queensland Pitch Drop Experiment Reaches Its 100th Anniversary**\
-`The Queensland pitch drop has been in continuous operation since 1927, fascinating and frustrating its fans.`\
-https://www.nytimes.com/2026/12/28/science/queensland-pitch-drop-100-anniversary.html
-
-**The Composer Cécile Chaminade Gets Her Flowers at the Vienna Philharmonic**\
-`As part of the 2027 New Year’s Concert, the orchestra will perform a work by Cécile Chaminade.`\
-https://www.nytimes.com/2026/12/28/arts/music/vienna-philharmonic-cecile-chaminade.html
-
-**For the Strauss Brothers, a Nearly 200-Year-Old Rivalry**\
-`The New Year’s Concert in Vienna will pay tribute to Josef Strauss, who was born in 1827.`\
-https://www.nytimes.com/2026/12/28/arts/music/vienna-philarmnic-strauss-family.html
 
 **Live Updates: Trump Says Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump's campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\

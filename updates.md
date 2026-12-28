@@ -1,3 +1,7 @@
+**Cubans Report Strikes Targeted Industrial Site and Container Terminal**\
+`At least one person was injured, residents and workers at the industrial complex said.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html
+
 **How Transgender Sports Rules Could End Up Back at the Supreme Court**\
 `Judges recently blocked ballot measures barring transgender girls from girls’ sports teams, but advocates for the laws think they could ultimately prevail.`\
 https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html
