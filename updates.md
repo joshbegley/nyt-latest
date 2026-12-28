@@ -1,3 +1,7 @@
+**Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
+`The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **Trump Asks Supreme Court to Allow Changes to Homelessness Program**\
 `A federal judge in Rhode Island blocked the administration’s efforts to shift aid away from housing subsidies in favor of treatment for mental illness and addiction.`\
 https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html
