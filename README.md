@@ -1,3 +1,15 @@
+**Historic Preservation Can Help Solve the Housing Crisis**\
+`There’s a pervasive myth that your rent is too high because fussy preservationists are blocking new development.`\
+https://www.nytimes.com/2026/12/28/opinion/historic-building-tax-credit.html
+
+**These 11 People Are the Protesters of the Year**\
+`Throughout 2026, the illustrator Olivier Kugler talked to protesters around the world about what got them out in the streets.`\
+https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html
+
+**NYT Strands Hints for December 29, 2026**\
+`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
+https://www.nytimes.com/2026/12/28/crosswords/strands-sidekick-1031.html
+
 **What to Know About the U.S. Military Strike on Cuba**\
 `American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
@@ -177,16 +189,4 @@ https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.h
 **From the Front Page: The First U.S.-Born ‘Test-Tube’ Baby Arrives on Dec. 28, 1981**\
 `Elizabeth Jordan Carr, conceived through in vitro fertilization, was born in Norfolk, Va.`\
 https://www.nytimes.com/2026/12/28/learning/from-the-front-page-the-first-us-born-test-tube-baby-arrives-on-dec-28-1981.html
-
-**6 Injured in Suspected Targeted Attack at California Sikh Temple**\
-`The authorities detained one person but have not established a connection to the shooting, which happened in Northern California. The severity of the victims’ injuries was not immediately clear.`\
-https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html
-
-**Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War**\
-`Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda.`\
-https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html
-
-**Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks**\
-`The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.`\
-https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html
 
