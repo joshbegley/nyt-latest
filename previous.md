@@ -91,7 +91,7 @@ https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html
 https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html
 
 **Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress**\
-`The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.`\
+`The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html
 
 **The 30 Greatest Living American Songwriters (Encore)**\

@@ -1,3 +1,7 @@
+**Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress**\
+`The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html
+
 **Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight**\
 `The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country.`\
 https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html
