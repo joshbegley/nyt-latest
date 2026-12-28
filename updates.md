@@ -1,3 +1,7 @@
+**How Transgender Sports Rules Could End Up Back at the Supreme Court**\
+`Judges recently blocked ballot measures barring transgender girls from girls’ sports teams, but advocates for the laws think they could ultimately prevail.`\
+https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html
+
 **U.S. Cities Turn to Public Power Amid Outages and Poor Service**\
 `Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.`\
 https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html

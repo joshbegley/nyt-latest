@@ -1,3 +1,7 @@
+**Cubans Report Strikes Targeted Industrial Site and Container Terminal**\
+`At least one person as local residents panicked and hid under tables, residents and workers at the industrial complex said.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html
+
 **How Transgender Sports Rules Could End Up Back at the Supreme Court**\
 `Judges recently blocked ballot measures barring transgender girls from girls’ sports teams, but advocates for the laws think they could ultimately prevail.`\
 https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/arts/music/vienna-philharmonic-cecile-chamina
 **For the Strauss Brothers, a Nearly 200-Year-Old Rivalry**\
 `The New Year’s Concert in Vienna will pay tribute to Josef Strauss, who was born in 1827.`\
 https://www.nytimes.com/2026/12/28/arts/music/vienna-philarmnic-strauss-family.html
-
-**A Musical About Marie Antoinette’s Mother (and an Empress) Is a Hit**\
-`Maria Theresa, who ruled the Hapsburg Empire for 40 years and implemented sweeping changes, is still an enigma for many Austrians.`\
-https://www.nytimes.com/2026/12/28/arts/music/vienna-philharmonic-maria-theresia.html
 
 **Live Updates: Trump Says Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump's campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\

@@ -1,3 +1,7 @@
+**How Transgender Sports Rules Could End Up Back at the Supreme Court**\
+`Judges recently blocked ballot measures barring transgender girls from girls’ sports teams, but advocates for the laws think they could ultimately prevail.`\
+https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html
+
 **U.S. Cities Turn to Public Power Amid Outages and Poor Service**\
 `Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.`\
 https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html
@@ -98,13 +102,13 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 
-**The Animals That Took the Spotlight in 2026**\
-`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
-https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
-
 **$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
 `A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
 https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
+
+**The Animals That Took the Spotlight in 2026**\
+`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
+https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
 
 **This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
 `A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/arts/music/vienna-philarmnic-strauss-family.h
 **A Musical About Marie Antoinette’s Mother (and an Empress) Is a Hit**\
 `Maria Theresa, who ruled the Hapsburg Empire for 40 years and implemented sweeping changes, is still an enigma for many Austrians.`\
 https://www.nytimes.com/2026/12/28/arts/music/vienna-philharmonic-maria-theresia.html
-
-**Three’s Company for a Trio of Actors in Windsor Terrace**\
-`Nate Kelderman, an actor and carpenter, lives with two college friends who also act. He says there’s only jealousy around auditions some of the time.`\
-https://www.nytimes.com/2026/12/28/realestate/threes-company-for-a-trio-of-actors-in-windsor-terrace.html
 
 **Live Updates: Trump Says Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump's campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
