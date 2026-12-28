@@ -1,3 +1,7 @@
+**‘It’s an Unfair Aggression’: Cubans React to U.S. Strikes**\
+`People in Havana condemned the U.S. strikes on a naval shipyard, while Cubans in Miami celebrated the attack. Around the world, people took to the streets to demonstrate in support of Cuba.`\
+https://www.nytimes.com/video/world/americas/100000011368287/cuba-america-strike-havana.html
+
 **After Attack on Cuba, Trump Warns: ‘We’re Not Finished’**\
 `Also, a storm batters the East Coast. Here’s the latest at the end of Monday.`\
 https://www.nytimes.com/2026/12/28/briefing/trump-cuba-attack.html

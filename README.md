@@ -1,3 +1,11 @@
+**Storm Pummels East Coast With Rain, Snow and Strong Winds**\
+`A storm brought flooding rains, snow and strong winds to parts of the Mid-Atlantic and the Northeast on Monday, slowing travel and causing power outages.`\
+https://www.nytimes.com/video/us/100000011369156/noreaster-storm-rain-snow-wind.html
+
+**Satellite Imagery Shows at Least Eight Buildings in Naval Facility Were Damaged or Destroyed**\
+`The buildings appear to be warehouses, offices or possibly maintenance facilities.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html
+
 **‘It’s an Unfair Aggression’: Cubans React to U.S. Strikes**\
 `People in Havana condemned the U.S. strikes on a naval shipyard, while Cubans in Miami celebrated the attack. Around the world, people took to the streets to demonstrate in support of Cuba.`\
 https://www.nytimes.com/video/world/americas/100000011368287/cuba-america-strike-havana.html
@@ -182,15 +190,7 @@ https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli
 `Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html
 
-**Here’s What World Leaders Are Saying About the U.S. Strike on Cuba**\
-`Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html
-
-**Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say**\
-`The administration has cited Cuba’s drone and missile program to justify its strike.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html
-
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
-`The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
+`(No description)`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 
