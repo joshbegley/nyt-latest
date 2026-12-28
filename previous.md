@@ -1,3 +1,7 @@
+**Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say**\
+`The administration has cited Cuba’s drone and missile program to justify its strike.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html
+
 **Big Deals Dominated 2026. Can 2027 Repeat That Success?**\
 `Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.`\
 https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/world/europe/100000011367766/serbia-elections-pres
 **Mamdani Gave Them 15 Seconds of Fame. Did He Solve Their Problems?**\
 `Mayor Zohran Mamdani has personally attended to problems raised by New Yorkers, sometimes including them in videos. But does it help?`\
 https://www.nytimes.com/2026/12/28/nyregion/mamdani-new-yorkers-fame.html
-
-**NYT Spelling Bee Answers for December 28, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/28/crosswords/spelling-bee-forum.html
 
 **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
 `The president said the attack targeted Cuba’s drone and missile program. It was unclear how much of a threat Cuba’s weakened military posed to the United States. Cuba’s president called the U.S. rationale “false.”`\

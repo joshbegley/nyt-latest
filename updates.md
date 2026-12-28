@@ -1,3 +1,7 @@
+**Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say**\
+`The administration has cited Cuba’s drone and missile program to justify its strike.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html
+
 **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
 `The president said the attack targeted Cuba’s drone and missile program. It was unclear how much of a threat Cuba’s weakened military posed to the United States. Cuba’s president called the U.S. rationale “false.”`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
