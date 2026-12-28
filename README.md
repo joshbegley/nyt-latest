@@ -1,6 +1,6 @@
-**Outgunned and Alone, Cuba Has Little Ability to Retaliate**\
+**Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes**\
 `After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.`\
-https://www.nytimes.com/2026/12/28/world/americas/will-cuba-attack-us-retaliation.html
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html
 
 **Trump’s Remarks on Taiwan Hint at Major Policy Change**\
 `President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.`\
