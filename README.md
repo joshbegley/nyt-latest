@@ -1,4 +1,4 @@
-**Cuba Military Strikes Divide 2028 Presidential Hopefuls**\
+**U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates**\
 `The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.`\
 https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html
 

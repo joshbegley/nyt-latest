@@ -1,3 +1,11 @@
+**Cuba Military Strikes Divide 2028 Presidential Hopefuls**\
+`The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.`\
+https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html
+
+**Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy**\
+`In President Trump’s second term, Latin America has been divided into staunch allies and cautious opponents of Washington’s militarized agenda for the region.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html
+
 **Trump Attacked Cuba. What Now?**\
 `In a live conversation, three Opinion contributors make sense of the U.S. strikes on Cuba and what could come next.`\
 https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html

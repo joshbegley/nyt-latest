@@ -1,3 +1,11 @@
+**Cuba Military Strikes Divide 2028 Presidential Hopefuls**\
+`The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.`\
+https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html
+
+**Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy**\
+`In President Trump’s second term, Latin America has been divided into staunch allies and cautious opponents of Washington’s militarized agenda for the region.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html
+
 **Trump Attacked Cuba. What Now?**\
 `In a live conversation, three Opinion contributors make sense of the U.S. strikes on Cuba and what could come next.`\
 https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html
@@ -174,21 +182,13 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 
-**The Animals That Took the Spotlight in 2026**\
-`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
-https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
-
 **$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
 `A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
 https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
 
-**This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
-`A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
-https://www.nytimes.com/2026/12/28/realestate/an-upstate-new-york-home-designed-as-a-tribute-to-a-relationship.html
-
-**Book Review: ‘London,’ by Louis-Ferdinand Céline**\
-`Louis-Ferdinand Céline follows a merry band of thieves, prostitutes, performers and gamblers in this World War I-era tale.`\
-https://www.nytimes.com/2026/12/28/books/review/louis-ferdinand-celine-london.html
+**The Animals That Took the Spotlight in 2026**\
+`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
+https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
