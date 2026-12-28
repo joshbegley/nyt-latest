@@ -1,3 +1,7 @@
+**Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects**\
+`Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.`\
+https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html
+
 **Jaguars Outduel Cowboys in Shootout Game**\
 `The Jacksonville Jaguars came back in the fourth quarter to outlast the Dallas Cowboys on “Sunday Night Football.”`\
 https://www.nytimes.com/video/the-athletic/100000011368612/jaguars-outduel-cowboys-in-shootout-game.html
