@@ -1,3 +1,7 @@
+**Here’s What World Leaders Are Saying About the U.S. Strike on Cuba**\
+`Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html
+
 **Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say**\
 `The administration has cited Cuba’s drone and missile program to justify its strike.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html
@@ -18,9 +22,9 @@ https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html
 `We look at this morning’s military action against Cuba.`\
 https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html
 
-**U.S. Strike on Cuba Draws Swift Rebukes From Lawmakers**\
+**Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress**\
 `The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html
 
 **The 30 Greatest Living American Songwriters (Encore)**\
 `Taylor Swift, Jay-Z and other music legends in their own words.`\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
 **Serbia Elects New President Amid Factory Blast Investigations**\
 `Radomir Saicic, a chemistry professor and political novice, was elected president of Serbia. Accusations that Moscow bombed a Serbian factory will pose one of his first challenges.`\
 https://www.nytimes.com/video/world/europe/100000011367766/serbia-elections-president-radomir-saicic.html
-
-**Mamdani Gave Them 15 Seconds of Fame. Did He Solve Their Problems?**\
-`Mayor Zohran Mamdani has personally attended to problems raised by New Yorkers, sometimes including them in videos. But does it help?`\
-https://www.nytimes.com/2026/12/28/nyregion/mamdani-new-yorkers-fame.html
 
 **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
 `The president said the attack targeted Cuba’s drone and missile program. It was unclear how much of a threat Cuba’s weakened military posed to the United States. Cuba’s president called the U.S. rationale “false.”`\
