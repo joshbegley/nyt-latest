@@ -1,3 +1,11 @@
+**Attacks on Arab Citizens by Israeli Protesters Creates Climate of Fear**\
+`A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.`\
+https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html
+
+**Live Updates: Trump Speaks at Mar-a-Lago After U.S. Attack on Cuba**\
+`President Trump has said the strike was in response to “a large accumulation” of weapons in Cuba. Analysts, though, said it was unclear how much of a threat they posed.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **Trump’s Goals and Justifications for Strike on Cuba Unclear**\
 `Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html
