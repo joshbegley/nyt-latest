@@ -1,3 +1,7 @@
+**Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight**\
+`The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country.`\
+https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html
+
 **Trump’s Strikes on Cuba Are a Cold War Trap**\
 `Trump is courting the same fate in Cuba as his Cold War predecessors: tactical failure if regime change fails, strategic failure if it succeeds, lasting damage either way.`\
 https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html
@@ -134,13 +138,13 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 
-**$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
-`A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
-https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
-
 **The Animals That Took the Spotlight in 2026**\
 `Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
 https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
+
+**$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
+`A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
+https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
 
 **This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
 `A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
@@ -190,11 +194,7 @@ https://www.nytimes.com/2026/12/28/arts/favorite-podcasts-best-of-the-year.html
 `Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.`\
 https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html
 
-**Best Theater Performances of 2026**\
-`From Billy Crystal in “860” to K. Todd Freeman in “Downstate”: Our writers divulge which actors caught their eye this year.`\
-https://www.nytimes.com/2026/12/28/theater/best-theater-performances-of-2026.html
-
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
-`The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
+`The U.S. strikes on a Cuban naval installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 

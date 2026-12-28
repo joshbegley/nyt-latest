@@ -1,3 +1,11 @@
+**Trump’s Strikes on Cuba Are a Cold War Trap**\
+`Trump is courting the same fate in Cuba as his Cold War predecessors: tactical failure if regime change fails, strategic failure if it succeeds, lasting damage either way.`\
+https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html
+
+**What to Know About the U.S. Military Strikes on Cuba**\
+`American officials said the United States had destroyed a military facility and naval shipyard.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
+
 **Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects**\
 `Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.`\
 https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html

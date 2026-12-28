@@ -1,3 +1,7 @@
+**Trump’s Strikes on Cuba Are a Cold War Trap**\
+`Trump is courting the same fate in Cuba as his Cold War predecessors: tactical failure if regime change fails, strategic failure if it succeeds, lasting damage either way.`\
+https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html
+
 **Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects**\
 `Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.`\
 https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html
@@ -123,7 +127,7 @@ https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html
 https://www.nytimes.com/2026/12/28/crosswords/strands-sidekick-1031.html
 
 **What to Know About the U.S. Military Strikes on Cuba**\
-`American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.`\
+`American officials said the United States had destroyed a military facility and naval shipyard.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 
 **Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons**\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html
 **Best Theater Performances of 2026**\
 `From Billy Crystal in “860” to K. Todd Freeman in “Downstate”: Our writers divulge which actors caught their eye this year.`\
 https://www.nytimes.com/2026/12/28/theater/best-theater-performances-of-2026.html
-
-**The Figure Skater Elladj Baldé Finds Dance Poetry on the Wild Ice**\
-`Since leaving competitive figure skating, Elladj Baldé has earned a large online following with his striking videos, often outdoors and set to popular music.`\
-https://www.nytimes.com/2026/12/28/arts/dance/elladj-balde-wild-ice-figure-skating-videos.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
