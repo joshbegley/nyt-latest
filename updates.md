@@ -1,3 +1,7 @@
+**Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks**\
+`The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.`\
+https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html
+
 **The Morning U.S. Missiles Struck a School in Iran**\
 `We interviewed dozens of grieving families and scoured years of satellite imagery to document a school strike that Iran will never forget, and U.S. officials are already beginning to.`\
 https://www.nytimes.com/interactive/2026/12/27/world/middleeast/us-strike-iran-school-victims.html
