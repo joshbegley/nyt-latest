@@ -1,3 +1,7 @@
+**What Trump Wants in Cuba**\
+`The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.`\
+https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html
+
 **How Well Do You Know Harry Potter? Take Our Quiz.**\
 `The long-awaited “Harry Potter” television series on HBO arrived on Friday, and many Potterheads have been waving their wands and casting spells with glee.`\
 https://www.nytimes.com/quiz/2026/12/28/arts/harry-potter-quiz.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html
 **Historic Preservation Can Help Solve the Housing Crisis**\
 `There’s a pervasive myth that your rent is too high because fussy preservationists are blocking new development.`\
 https://www.nytimes.com/2026/12/28/opinion/historic-building-tax-credit.html
-
-**This Is What Change Looked Like in 2026**\
-`Throughout 2026, the illustrator Olivier Kugler talked to protesters around the world about what got them out in the streets.`\
-https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\

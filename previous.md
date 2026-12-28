@@ -190,7 +190,7 @@ https://www.nytimes.com/2026/12/28/opinion/historic-building-tax-credit.html
 `Throughout 2026, the illustrator Olivier Kugler talked to protesters around the world about what got them out in the streets.`\
 https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html
 
-**Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
-`The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
+**Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
+`The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 

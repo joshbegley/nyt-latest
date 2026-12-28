@@ -1,3 +1,7 @@
+**Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
+`The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **How Well Do You Know Harry Potter? Take Our Quiz.**\
 `The long-awaited “Harry Potter” television series on HBO arrived on Friday, and many Potterheads have been waving their wands and casting spells with glee.`\
 https://www.nytimes.com/quiz/2026/12/28/arts/harry-potter-quiz.html
