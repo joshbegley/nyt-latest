@@ -1,3 +1,7 @@
+**Protesters Target Arab Citizens During Antigovernment Demonstrations in Israel**\
+`Right-wing protesters have been attacking Arabs in Israel after Benjamin Netanyahu, the recently ousted prime minister, called on supporters to take to the streets against Israel’s new government.`\
+https://www.nytimes.com/video/world/middleeast/100000011368614/israel-protests-arabs-attacked.html
+
 **How an Evidence Sample and Genetic Genealogy Cracked a 1970 Killing**\
 `Investigators made an arrest nearly 57 years after the body of a teenage girl, who had been sexually assaulted and strangled, was found in Colorado.`\
 https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html

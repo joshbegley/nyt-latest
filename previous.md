@@ -1,3 +1,7 @@
+**Protesters Target Arab Citizens During Antigovernment Demonstrations in Israel**\
+`Right-wing protesters have been attacking Arabs in Israel after Benjamin Netanyahu, the recently ousted prime minister, called on supporters to take to the streets against Israel’s new government.`\
+https://www.nytimes.com/video/world/middleeast/100000011368614/israel-protests-arabs-attacked.html
+
 **How an Evidence Sample and Genetic Genealogy Cracked a 1970 Killing**\
 `Investigators made an arrest nearly 57 years after the body of a teenage girl, who had been sexually assaulted and strangled, was found in Colorado.`\
 https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-h
 **Why Trump has Struggled to Find a Compliant New Leader in Cuba**\
 `Administration officials have pressed spy agencies to identify a potential leader who could take power.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html
-
-**U.S. Strikes on Cuba**\
-`We look at this morning’s military action against Cuba.`\
-https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\

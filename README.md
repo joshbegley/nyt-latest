@@ -1,3 +1,7 @@
+**Hours After U.S. Attacks Havana, Trump Warns: ‘We’re Not Finished’**\
+`The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
+
 **Protesters Target Arab Citizens During Antigovernment Demonstrations in Israel**\
 `Right-wing protesters have been attacking Arabs in Israel after Benjamin Netanyahu, the recently ousted prime minister, called on supporters to take to the streets against Israel’s new government.`\
 https://www.nytimes.com/video/world/middleeast/100000011368614/israel-protests-arabs-attacked.html
@@ -59,7 +63,7 @@ https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.h
 https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html
 
 **Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy**\
-`In President Trump’s second term, Latin America has been divided into staunch allies and cautious opponents of Washington’s militarized agenda for the region.`\
+`On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html
 
 **Trump Attacked Cuba. What Now?**\
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html
 **Cuba Strike Is Trump’s Latest Western Hemisphere Power Play**\
 `The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html
-
-**Why Trump has Struggled to Find a Compliant New Leader in Cuba**\
-`Administration officials have pressed spy agencies to identify a potential leader who could take power.`\
-https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
