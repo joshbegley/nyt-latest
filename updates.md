@@ -1,3 +1,7 @@
+**Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons**\
+`“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
+
 **The Animals That Took the Spotlight in 2026**\
 `Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
 https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
