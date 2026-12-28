@@ -1,3 +1,7 @@
+**Singapore Charges Megaspeed in Nvidia Chip Diversion Case**\
+`The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.`\
+https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html
+
 **‘The Twin,’ And 5 More Things to Watch on TV This Week**\
 `A new thriller starring Jamie Dornan as twins premieres. Networks host New Year’s Eve specials.`\
 https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html
