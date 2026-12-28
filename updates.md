@@ -1,3 +1,7 @@
+**Michelle Cottle’s Winners and Losers of 2026**\
+`Superlatives in a year full of drama. Sorry if your fave isn’t on here.`\
+https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html
+
 **Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says**\
 `Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.`\
 https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html

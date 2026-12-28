@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html
 `A new thriller starring Jamie Dornan as twins premieres. Networks host New Year’s Eve specials.`\
 https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html
 
-**Who Was 2026’s Biggest Loser? Hottest Newcomer? A Politics Yearbook.**\
+**Michelle Cottle’s Winners and Losers of 2026**\
 `Superlatives in a year full of drama. Sorry if your fave isn’t on here.`\
 https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html
 
@@ -142,13 +142,13 @@ https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
-**What My Anorexia Told Me**\
-`Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
-https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
-
 **The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
 `Wasn’t this supposed to get easier?`\
 https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
+
+**What My Anorexia Told Me**\
+`Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
+https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
 
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
