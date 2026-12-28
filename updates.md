@@ -1,3 +1,7 @@
+**Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says**\
+`President Trump said Cuba’s weapons could endanger the United States, though analysts said it was unclear how much of a threat they posed. Cuba rejected the U.S. rationale.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **Residents in U.S. Virgin Islands Face Punishing Blackouts**\
 `Officials in the U.S. Virgin Islands hope recently connected temporary generators and a power barge will supply enough electricity during peak tourism season.`\
 https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html
