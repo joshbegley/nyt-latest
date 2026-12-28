@@ -1,3 +1,15 @@
+**‘The Twin,’ And 5 More Things to Watch on TV This Week**\
+`A new thriller starring Jamie Dornan as twins premieres. Networks host New Year’s Eve specials.`\
+https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html
+
+**Who Was 2026’s Biggest Loser? Hottest Newcomer? A Politics Yearbook.**\
+`Superlatives in a year full of drama. Sorry if your fave isn’t on here.`\
+https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html
+
+**6 Injured in Suspected Targeted Attack at California Sikh Temple**\
+`The authorities detained one person but have not established a connection to the shooting, which happened in Northern California. The severity of the victims’ injuries was not immediately clear.`\
+https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html
+
 **Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says**\
 `Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty if she returns to her homeland.`\
 https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html

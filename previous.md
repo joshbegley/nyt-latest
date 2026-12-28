@@ -1,3 +1,11 @@
+**‘The Twin,’ And 5 More Things to Watch on TV This Week**\
+`A new thriller starring Jamie Dornan as twins premieres. Networks host New Year’s Eve specials.`\
+https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html
+
+**Who Was 2026’s Biggest Loser? Hottest Newcomer? A Politics Yearbook.**\
+`Superlatives in a year full of drama. Sorry if your fave isn’t on here.`\
+https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html
+
 **Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says**\
 `Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty if she returns to her homeland.`\
 https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html
@@ -14,8 +22,8 @@ https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.h
 `Elizabeth Jordan Carr, conceived through in vitro fertilization, was born in Norfolk, Va.`\
 https://www.nytimes.com/2026/12/28/learning/from-the-front-page-the-first-us-born-test-tube-baby-arrives-on-dec-28-1981.html
 
-**6 Injured After Shooting at California Sikh Temple**\
-`The authorities detained one person after the shooting in Northern California. The severity of the victims’ injuries was not immediately clear.`\
+**6 Injured in Suspected Targeted Attack at California Sikh Temple**\
+`The authorities detained one person but have not established a connection to the shooting, which happened in Northern California. The severity of the victims’ injuries was not immediately clear.`\
 https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html
 
 **Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War**\
@@ -130,13 +138,13 @@ https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
-**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
-`Wasn’t this supposed to get easier?`\
-https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
-
 **What My Anorexia Told Me**\
 `Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
 https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
+
+**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
+`Wasn’t this supposed to get easier?`\
+https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
 
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/27/crosswords/editors-memorable-puzzles-2026.htm
 **New Basquiat Exhibition in Miami Illuminates Hidden Imagery in His Paintings**\
 `Special lighting has illuminated figures and phrases within an artwork by Jean-Michel Basquiat. Was it a first draft, or messages he obscured intentionally?`\
 https://www.nytimes.com/2026/12/27/arts/design/basquiat-hidden-imagery-miami.html
-
-**Book Review: ‘Magazine,’ by Ben Lasman**\
-`Ben Lasman’s big-hearted debut finds a downwardly mobile journalist signing on to a dubious dream.`\
-https://www.nytimes.com/2026/12/27/books/review/magazine-ben-lasman.html
-
-**Luca Guadagnino’s ‘Artificial’ and the Man-Children of Tech**\
-`Luca Guadagnino’s new film shows how our would-be tech titans pioneered A.I.: in T-shirts, hoodies and tighty-whities.`\
-https://www.nytimes.com/2026/12/27/style/artificial-altman-guadagnino-silicon-valley-style.html
 
