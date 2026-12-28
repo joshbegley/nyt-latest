@@ -1,3 +1,7 @@
+**Taiwan Rejects Trump’s Claim that Island is Part of China**\
+`President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.`\
+https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
+
 **Key Moments in Trump’s Pressure Campaign Against Cuba**\
 `Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
@@ -170,13 +174,13 @@ https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
-**What My Anorexia Told Me**\
-`Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
-https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
-
 **The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
 `Wasn’t this supposed to get easier?`\
 https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
+
+**What My Anorexia Told Me**\
+`Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
+https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
 
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/27/podcasts/the-daily/play-this-episode.html
 **Today’s Wordle Hints for December 28, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
 https://www.nytimes.com/2026/12/27/crosswords/wordle-review-2018.html
-
-**NYT Strands Hints for December 28, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
-https://www.nytimes.com/2026/12/27/crosswords/strands-sidekick-1030.html
 
