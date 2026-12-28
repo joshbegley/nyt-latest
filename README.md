@@ -1,3 +1,7 @@
+**‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?**\
+`The genre has become a hotbed of clichés. But those clichés have a story of their own to tell.`\
+https://www.nytimes.com/2026/12/28/magazine/asian-american-immigrant-fiction-novels.html
+
 **Taiwan Rejects Trump’s Claim that Island is Part of China**\
 `President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.`\
 https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.htm
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
 https://www.nytimes.com/2026/12/27/podcasts/the-daily/play-this-episode.html
-
-**Today’s Wordle Hints for December 28, 2026**\
-`Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
-https://www.nytimes.com/2026/12/27/crosswords/wordle-review-2018.html
 
