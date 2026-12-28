@@ -1,3 +1,7 @@
+**Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says**\
+`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.`\
+https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html
+
 **Singapore Charges Megaspeed in Nvidia Chip Diversion Case**\
 `The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.`\
 https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html

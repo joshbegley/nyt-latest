@@ -11,7 +11,7 @@ https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-thi
 https://www.nytimes.com/2026/12/28/opinion/who-was-2026s-biggest-loser-hottest-newcomer-a-politics-yearbook.html
 
 **Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says**\
-`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty if she returns to her homeland.`\
+`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.`\
 https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html
 
 **Russia Frees Beach Soccer Star to Return to Brazil**\
@@ -142,13 +142,13 @@ https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
-**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
-`Wasn’t this supposed to get easier?`\
-https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
-
 **What My Anorexia Told Me**\
 `Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
 https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
+
+**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
+`Wasn’t this supposed to get easier?`\
+https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
 
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
