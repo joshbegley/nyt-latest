@@ -1,3 +1,7 @@
+**Alain Carpentier Has Died. His Surgical Innovations Saved Millions.**\
+`A French cardiac surgeon, he developed animal-tissue valves used around the world, as well as repair techniques and an artificial heart. He was 93.`\
+https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html
+
 **Track the Latest Atmospheric River to Hit the West Coast**\
 `See the current rain maps and forecasts.`\
 https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-e
 **The 30 Greatest Living American Songwriters (Encore)**\
 `Taylor Swift, Jay-Z and other music legends in their own words.`\
 https://www.nytimes.com/2026/12/28/podcasts/the-daily/30-greatest-american-songwriters.html
-
-**The Best Sentences of 2026**\
-`A loopy year meant for lively prose.`\
-https://www.nytimes.com/2026/12/28/opinion/best-sentences-2026.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\

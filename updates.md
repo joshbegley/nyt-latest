@@ -1,3 +1,7 @@
+**Alain Carpentier Has Died. His Surgical Innovations Saved Millions.**\
+`A French cardiac surgeon, he developed animal-tissue valves used around the world, as well as repair techniques and an artificial heart. He was 93.`\
+https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html
+
 **Track the Latest Atmospheric River to Hit the West Coast**\
 `See the current rain maps and forecasts.`\
 https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html
