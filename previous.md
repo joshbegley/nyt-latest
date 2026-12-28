@@ -14,7 +14,7 @@ https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html
 `We look at this morning’s military action against Cuba.`\
 https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html
 
-**U.S. Strike on Cuba Draws Swift Rebukes from Lawmakers**\
+**U.S. Strike on Cuba Draws Swift Rebukes From Lawmakers**\
 `The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html
 
