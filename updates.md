@@ -1,3 +1,15 @@
+**The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing**\
+`The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”`\
+https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html
+
+**Can This Seafood Supplier Get Schools Hooked on Fish?**\
+`American fisheries discard millions of pounds of seafood a year. Bay2Tray regards that waste as an opportunity to get fish on lunch trays. Will it work?`\
+https://www.nytimes.com/2026/12/28/dining/can-this-seafood-supplier-get-schools-hooked-on-fish.html
+
+**Trump Says U.S. Has Launched Military Strike on Cuba**\
+`President Trump said on Monday that the United States had attacked Cuba’s weapons programs and warned of more powerful strikes if Cuba retaliated. In response, Cuba announced it had broken diplomatic relations with the United States.`\
+https://www.nytimes.com/video/us/100000011368035/cuba-us-strikes-trump-military.html
+
 **Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear**\
 `A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.`\
 https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html
