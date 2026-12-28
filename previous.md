@@ -1,3 +1,7 @@
+**Attack Bolsters Rubio’s Long-Held Goal of Remaking Cuba**\
+`It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.`\
+https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html
+
 **Protesters Around the World Demonstrate Against U.S. Strike in Cuba**\
 `Protesters in Italy, Germany, Spain and other cities around the world demonstrated against the U.S. airstrikes near Havana on Monday.`\
 https://www.nytimes.com/video/world/americas/100000011368935/cuba-global-protests-strike.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/28/podcasts/the-headlines/trump-attack-cuba.html
 **Today’s Wordle Hints for December 29, 2026**\
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
 https://www.nytimes.com/2026/12/28/crosswords/wordle-review-2019.html
-
-**NYT Connections Answers for December 29, 2026**\
-`Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
-https://www.nytimes.com/2026/12/28/crosswords/connections-companion-1297.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
