@@ -1,3 +1,7 @@
+**Flights Banned Over Cuba as Cancellations Spread**\
+`The agency extended its ban on U.S. commercial flights through Cuban airspace until Tuesday, citing safety risks “associated with ongoing military activity.”`\
+https://www.nytimes.com/2026/12/28/travel/flight-ban-cuba-cancellations.html
+
 **‘Here We Go Again’: Anger After a U.S. Attack on Cuba**\
 `Readers react to the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.`\
 https://www.nytimes.com/2026/12/28/opinion/letters/anger-after-us-attack-on-cuba.html

@@ -1,3 +1,7 @@
+**Flights Banned Over Cuba as Cancellations Spread**\
+`The agency extended its ban on U.S. commercial flights through Cuban airspace until Tuesday, citing safety risks “associated with ongoing military activity.”`\
+https://www.nytimes.com/2026/12/28/travel/flight-ban-cuba-cancellations.html
+
 **‘Here We Go Again’: Anger After a U.S. Attack on Cuba**\
 `Readers react to the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.`\
 https://www.nytimes.com/2026/12/28/opinion/letters/anger-after-us-attack-on-cuba.html
@@ -158,13 +162,13 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 
-**The Animals That Took the Spotlight in 2026**\
-`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
-https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
-
 **$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
 `A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
 https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
+
+**The Animals That Took the Spotlight in 2026**\
+`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
+https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
 
 **This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
 `A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/us/politics/rubio-28-speculation-highlights-a
 **The Trump E.P.A.’s Most Significant Rollbacks in 2026**\
 `Under President Trump, the Environmental Protection Agency has weakened scores of rules designed to protect the air, water, climate and public health.`\
 https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html
-
-**A.I. Images Have Destroyed the Social Institution of Photography**\
-`Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.`\
-https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
