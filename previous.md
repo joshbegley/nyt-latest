@@ -1,3 +1,19 @@
+**Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says**\
+`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty if she returns to her homeland.`\
+https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html
+
+**Russia Frees Beach Soccer Star to Return to Brazil**\
+`In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.`\
+https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html
+
+**France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.**\
+`One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.`\
+https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html
+
+**From the Front Page: The First U.S.-Born ‘Test-Tube’ Baby Arrives on Dec. 28, 1981**\
+`Elizabeth Jordan Carr, conceived through in vitro fertilization, was born in Norfolk, Va.`\
+https://www.nytimes.com/2026/12/28/learning/from-the-front-page-the-first-us-born-test-tube-baby-arrives-on-dec-28-1981.html
+
 **6 Injured After Shooting at California Sikh Temple**\
 `The authorities detained one person after the shooting in Northern California. The severity of the victims’ injuries was not immediately clear.`\
 https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html
@@ -106,13 +122,13 @@ https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
 `When reading the New Testament is an act of rebellion.`\
 https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
 
-**More Americans Are Questioning College. It’s Still a Good Bet.**\
-`Entering a skilled trade or attending college remain strong paths of upward mobility.`\
-https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
-
 **Jell-O Makes Wonder Edible**\
 `As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
 https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
+
+**More Americans Are Questioning College. It’s Still a Good Bet.**\
+`Entering a skilled trade or attending college remain strong paths of upward mobility.`\
+https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
 **The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
 `Wasn’t this supposed to get easier?`\
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/27/books/review/magazine-ben-lasman.html
 **Luca Guadagnino’s ‘Artificial’ and the Man-Children of Tech**\
 `Luca Guadagnino’s new film shows how our would-be tech titans pioneered A.I.: in T-shirts, hoodies and tighty-whities.`\
 https://www.nytimes.com/2026/12/27/style/artificial-altman-guadagnino-silicon-valley-style.html
-
-**Emma Grede Is Not a ‘People Pleaser’**\
-`The entrepreneur, who started Skims and Good American with members of the Kardashian family, has gained fame for blunt and at times contentious business advice.`\
-https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html
-
-**Trump Officials Advance Effort to Disempower Inspectors General**\
-`The Trump administration is accused of meddling in an election for leadership of a body that oversees inspectors general, who are charged with rooting out internal fraud and waste.`\
-https://www.nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html
-
-**In Yemen, an Ancient Port City Girds for War**\
-`Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.`\
-https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html
-
-**How Ukraine Is Fighting Russia Around the World**\
-`Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.`\
-https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html
 

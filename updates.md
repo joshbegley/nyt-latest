@@ -1,3 +1,19 @@
+**Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says**\
+`Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty if she returns to her homeland.`\
+https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html
+
+**Russia Frees Beach Soccer Star to Return to Brazil**\
+`In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.`\
+https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html
+
+**France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.**\
+`One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.`\
+https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html
+
+**From the Front Page: The First U.S.-Born ‘Test-Tube’ Baby Arrives on Dec. 28, 1981**\
+`Elizabeth Jordan Carr, conceived through in vitro fertilization, was born in Norfolk, Va.`\
+https://www.nytimes.com/2026/12/28/learning/from-the-front-page-the-first-us-born-test-tube-baby-arrives-on-dec-28-1981.html
+
 **6 Injured After Shooting at California Sikh Temple**\
 `The authorities detained one person after the shooting in Northern California. The severity of the victims’ injuries was not immediately clear.`\
 https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html
