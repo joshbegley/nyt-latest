@@ -1,3 +1,7 @@
+**Protesters Around the World Demonstrate Against U.S. Strike in Cuba**\
+`Protesters in Italy, Germany, Spain and other countries around the world demonstrated against the U.S. airstrikes near Havana on Monday.`\
+https://www.nytimes.com/video/world/americas/100000011368935/cuba-global-protests-strike.html
+
 **After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’**\
 `The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
