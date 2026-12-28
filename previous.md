@@ -1,3 +1,7 @@
+**After Attack on Cuba, Trump Warns: ‘We’re Not Finished’**\
+`Also, a storm batters the East Coast. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/12/28/briefing/trump-cuba-attack.html
+
 **One Dead in Sikh Temple Shooting as Detained Person Is Released**\
 `The attack at the house of worship in Northern California, which also wounded five men, is not being investigated as a hate crime, the authorities said.`\
 https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reacti
 **Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say**\
 `The administration has cited Cuba’s drone and missile program to justify its strike.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html
-
-**Big Deals Dominated 2026. Can 2027 Repeat That Success?**\
-`Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.`\
-https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\

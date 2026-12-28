@@ -1,3 +1,7 @@
+**After Attack on Cuba, Trump Warns: ‘We’re Not Finished’**\
+`Also, a storm batters the East Coast. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/12/28/briefing/trump-cuba-attack.html
+
 **Protesters Around the World Demonstrate Against U.S. Strike in Cuba**\
 `Protesters in Italy, Germany, Spain and other countries around the world demonstrated against the U.S. airstrikes near Havana on Monday.`\
 https://www.nytimes.com/video/world/americas/100000011368935/cuba-global-protests-strike.html
