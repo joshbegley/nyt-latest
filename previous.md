@@ -1,3 +1,7 @@
+**Witness in Havana Recounts Moment U.S. Attacked**\
+`A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.`\
+https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html
+
 **The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing**\
 `The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”`\
 https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html
@@ -90,13 +94,13 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 
-**$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
-`A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
-https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
-
 **The Animals That Took the Spotlight in 2026**\
 `Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
 https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
+
+**$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
+`A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
+https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
 
 **This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
 `A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/realestate/threes-company-for-a-trio-of-actor
 **The Killer in the Family Might Help Save Her Life**\
 `Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.`\
 https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html
-
-**6 Can’t-Miss 2027 Women’s Sports Events**\
-`Whether it’s watching soccer in Brazil or softball in Australia, fans of women’s elite athletics have their pick of high-stakes competitions in alluring destinations.`\
-https://www.nytimes.com/2026/12/28/travel/womens-sports-events-2027.html
 
 **Live Updates: Trump Speaks at Mar-a-Lago After U.S. Attack on Cuba**\
 `(No description)`\

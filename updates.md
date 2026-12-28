@@ -1,3 +1,7 @@
+**Witness in Havana Recounts Moment U.S. Attacked**\
+`A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.`\
+https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html
+
 **The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing**\
 `The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”`\
 https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html
