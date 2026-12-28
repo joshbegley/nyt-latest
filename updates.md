@@ -1,3 +1,11 @@
+**Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes**\
+`After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html
+
+**U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says**\
+`Smaller bombs were used in the overnight attack, which was launched from outside Cuban airspace, the Joint Chiefs chairman said.`\
+https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html
+
 **Outgunned and Alone, Cuba Has Little Ability to Retaliate**\
 `After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.`\
 https://www.nytimes.com/2026/12/28/world/americas/will-cuba-attack-us-retaliation.html
