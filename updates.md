@@ -1,3 +1,7 @@
+**Atmospheric River Map: Track Rain and Snow in California, Oregon and Washington**\
+`See the current rain maps and forecasts.`\
+https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html
+
 **After Attack on Cuba, Trump Warns: ‘We’re Not Finished’**\
 `Also, a storm batters the East Coast. Here’s the latest at the end of Monday.`\
 https://www.nytimes.com/2026/12/28/briefing/trump-cuba-attack.html

@@ -26,7 +26,7 @@ https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html
 `A French cardiac surgeon, he developed animal-tissue valves used around the world, as well as repair techniques and an artificial heart. He was 93.`\
 https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html
 
-**Track the Latest Atmospheric River to Hit the West Coast**\
+**Atmospheric River Map: Track Rain and Snow in California, Oregon and Washington**\
 `See the current rain maps and forecasts.`\
 https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html
 
