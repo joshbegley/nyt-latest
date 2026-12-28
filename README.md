@@ -86,7 +86,7 @@ https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html
 `Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 29, 2026.`\
 https://www.nytimes.com/2026/12/28/crosswords/strands-sidekick-1031.html
 
-**What to Know About the U.S. Military Strike on Cuba**\
+**What to Know About the U.S. Military Strikes on Cuba**\
 `American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 
