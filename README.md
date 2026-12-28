@@ -75,7 +75,7 @@ https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.ht
 https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html
 
 **Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds**\
-`Mountain regions of New York, Vermont and New Hampshire could get as much as a foot of snow or more. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.`\
+`Mountain regions of New York, Vermont and New Hampshire could get a foot of snow or more. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.`\
 https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html
 
 **Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her**\
@@ -142,13 +142,13 @@ https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.
 `Entering a skilled trade or attending college remain strong paths of upward mobility.`\
 https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 
-**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
-`Wasn’t this supposed to get easier?`\
-https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
-
 **What My Anorexia Told Me**\
 `Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.`\
 https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html
+
+**The Good-Friction Theory of Why A.I. Makes Your Life More Annoying**\
+`Wasn’t this supposed to get easier?`\
+https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html
 
 **Play This Episode**\
 `It’s all fun and games on this special year-end edition of “The Daily.”`\
