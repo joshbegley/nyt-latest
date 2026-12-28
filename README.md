@@ -1,3 +1,7 @@
+**Trump Asks Supreme Court to Allow Changes to Homelessness Program**\
+`A federal judge in Rhode Island blocked the administration’s efforts to shift aid away from housing subsidies in favor of treatment for mental illness and addiction.`\
+https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html
+
 **Cuban Americans in Florida Respond With Jubilation to U.S. Strikes**\
 `Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.`\
 https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html
@@ -142,13 +146,13 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 
-**The Animals That Took the Spotlight in 2026**\
-`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
-https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
-
 **$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
 `A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
 https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
+
+**The Animals That Took the Spotlight in 2026**\
+`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
+https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
 
 **This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
 `A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.ht
 **When Jim Carrey Was the Grinch, the Holidays Turned Hallucinatory**\
 `Ron Howard’s “How the Grinch Stole Christmas” is a grotesque spectacle that showcases the untamed talents of its star.`\
 https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html
-
-**13 Podcasts That Captivated Us in 2026**\
-`Psychedelics and soccer, sex-crimes and “S.N.L.”: The year’s best series offered our Culture writers and editors a rich buffet of intrigue and delight.`\
-https://www.nytimes.com/2026/12/28/arts/favorite-podcasts-best-of-the-year.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban naval installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
