@@ -1,3 +1,99 @@
+**The Animals That Took the Spotlight in 2026**\
+`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
+https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
+
+**$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
+`A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
+https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
+
+**This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
+`A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
+https://www.nytimes.com/2026/12/28/realestate/an-upstate-new-york-home-designed-as-a-tribute-to-a-relationship.html
+
+**Book Review: ‘London,’ by Louis-Ferdinand Céline**\
+`Louis-Ferdinand Céline follows a merry band of thieves, prostitutes, performers and gamblers in this World War I-era tale.`\
+https://www.nytimes.com/2026/12/28/books/review/louis-ferdinand-celine-london.html
+
+**Perception, Reality and Danger in the Subway**\
+`In the aftermath of Liang Jiecai’s fatal beating, the issue of subway safety has again risen to the forefront of public debate.`\
+https://www.nytimes.com/2026/12/28/nyregion/newyorktoday/perception-reality-and-danger-in-the-subway.html
+
+**Rubio ’28 Speculation Highlights a More Political Era at the State Department**\
+`After long being the domain of relatively nonpartisan figures, the office of secretary of state has recently become a perch for ambitious politicians.`\
+https://www.nytimes.com/2026/12/28/us/politics/rubio-28-speculation-highlights-a-more-political-era-at-the-state-department.html
+
+**The Trump E.P.A.’s Most Significant Rollbacks in 2026**\
+`Under President Trump, the Environmental Protection Agency has weakened scores of rules designed to protect the air, water, climate and public health.`\
+https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html
+
+**A.I. Images Have Destroyed the Social Institution of Photography**\
+`Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.`\
+https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html
+
+**Life on These U.S. Islands Was Already Hard. Then Came the Blackouts.**\
+`Officials in the U.S. Virgin Islands hope recently connected temporary generators and a power barge will supply enough electricity during peak tourism season.`\
+https://www.nytimes.com/2026/12/28/us/life-on-these-us-islands-was-already-hard-then-came-the-blackouts.html
+
+**Richard Jones’s ‘La Fanciulla del West’ Opens at the Met Opera on New Year’s Eve**\
+`The Richard Jones production of “La Fanciulla del West,” opening on New Year’s Eve, approaches the work as a theater piece as much as an opera.`\
+https://www.nytimes.com/2026/12/28/arts/music/met-opera-richard-jones-fanciulla-del-west.html
+
+**Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?**\
+`The choice could shape the first year of Democratic power in Texas, which begins next month, and G.O.P. hopes for a comeback in 2028.`\
+https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html
+
+**When Jim Carrey Was the Grinch, the Holidays Turned Hallucinatory**\
+`Ron Howard’s “How the Grinch Stole Christmas” is a grotesque spectacle that showcases the untamed talents of its star.`\
+https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html
+
+**13 Podcasts That Captivated Us in 2026**\
+`Psychedelics and soccer, sex-crimes and “S.N.L.”: The year’s best series offered our Culture writers and editors a rich buffet of intrigue and delight.`\
+https://www.nytimes.com/2026/12/28/arts/favorite-podcasts-best-of-the-year.html
+
+**How One Trader Tried to Ride Out the Nvidia Storm**\
+`Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.`\
+https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html
+
+**Best Theater Performances of 2026**\
+`From Billy Crystal in “860” to K. Todd Freeman in “Downstate”: Our writers divulge which actors caught their eye this year.`\
+https://www.nytimes.com/2026/12/28/theater/best-theater-performances-of-2026.html
+
+**The Figure Skater Elladj Baldé Finds Dance Poetry on the Wild Ice**\
+`Since leaving competitive figure skating, Elladj Baldé has earned a large online following with his striking videos, often outdoors and set to popular music.`\
+https://www.nytimes.com/2026/12/28/arts/dance/elladj-balde-wild-ice-figure-skating-videos.html
+
+**68 Visuals That Capture the Year in Culture**\
+`From snowmen to superstars, on “Baywatch” beaches and the Paris Opera stage, art emerged in the memorable images commissioned for The Times this year.`\
+https://www.nytimes.com/2026/12/28/arts/culture-pictures-that-defined-the-year.html
+
+**A Top Chef on a Giant Corn Festival and an ‘Underrated’ Wine Region**\
+`Daniela Soto-Innes talks about her favorite trips of 2026 — to Mexico’s Pacific Coast, the Austrian Alps and beyond.`\
+https://www.nytimes.com/2026/12/28/t-magazine/daniela-soto-innes-travel.html
+
+**Vital Times, America’s Tiniest Newspaper, Comes in an Egg Carton**\
+`Vital Times, a small publication with a big audience, covers the barnyard.`\
+https://www.nytimes.com/2026/12/28/style/vital-times-egg-carton-newspaper-vital-farms.html
+
+**Queensland Pitch Drop Experiment Reaches Its 100th Anniversary**\
+`The Queensland pitch drop has been in continuous operation since 1927, fascinating and frustrating its fans.`\
+https://www.nytimes.com/2026/12/28/science/queensland-pitch-drop-100-anniversary.html
+
+**The Composer Cécile Chaminade Gets Her Flowers at the Vienna Philharmonic**\
+`As part of the 2027 New Year’s Concert, the orchestra will perform a work by Cécile Chaminade.`\
+https://www.nytimes.com/2026/12/28/arts/music/vienna-philharmonic-cecile-chaminade.html
+
+**For the Strauss Brothers, a Nearly 200-Year-Old Rivalry**\
+`The New Year’s Concert in Vienna will pay tribute to Josef Strauss, who was born in 1827.`\
+https://www.nytimes.com/2026/12/28/arts/music/vienna-philarmnic-strauss-family.html
+
+**A Musical About Marie Antoinette’s Mother (and an Empress) Is a Hit**\
+`Maria Theresa, who ruled the Hapsburg Empire for 40 years and implemented sweeping changes, is still an enigma for many Austrians.`\
+https://www.nytimes.com/2026/12/28/arts/music/vienna-philharmonic-maria-theresia.html
+
+**Three’s Company for a Trio of Actors in Windsor Terrace**\
+`Nate Kelderman, an actor and carpenter, lives with two college friends who also act. He says there’s only jealousy around auditions some of the time.`\
+https://www.nytimes.com/2026/12/28/realestate/threes-company-for-a-trio-of-actors-in-windsor-terrace.html
+
 **The Killer in the Family Might Help Save Her Life**\
 `Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.`\
 https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html
@@ -93,100 +189,4 @@ https://www.nytimes.com/interactive/2026/12/27/world/middleeast/us-strike-iran-s
 **NYT Crossword Answers for Dec. 28, 2026**\
 `Alexander Liebeskind’s Monday crossword is a touch tricky.`\
 https://www.nytimes.com/2026/12/27/crosswords/daily-puzzle-2026-12-28.html
-
-**Trump Says He Will Not Sign A.I. Chip Bill**\
-`The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.`\
-https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html
-
-**Norbert Putnam, Guitarist and Country Music Producer, Dies at 84**\
-`He played on hit records with Elvis Presley, Dolly Parton and Willie Nelson, among others, and he produced albums by Joan Baez and Jimmy Buffett.`\
-https://www.nytimes.com/2026/12/27/obituaries/norbert-putnam-dead.html
-
-**Lawmakers Warn Trump Against Military Action in Cuba**\
-`As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.`\
-https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html
-
-**Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights**\
-`An appellate panel temporarily halted the building of the barrier, which was scheduled to begin on Sunday. A binational tribe has refused to allow access to its roads for the wall’s construction.`\
-https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html
-
-**At Least 21 Killed in Crowd Crush Before French Rapper’s Concert in Cameroon**\
-`At least 21 people were killed as the crowd lined up at a stadium in the capital of Cameroon, officials said. Fans were lining up to see Tiakola, a French-Congolese rapper, Cameroon’s public broadcaster said.`\
-https://www.nytimes.com/video/world/africa/100000011367359/cameroon-crowd-crush-concert-tiakola.html
-
-**A Quest to Undo Extinction**\
-`A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.`\
-https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html
-
-**Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia**\
-`The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.`\
-https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html
-
-**Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds**\
-`Mountain regions of New York, Vermont and New Hampshire could get a foot of snow or more. Other parts of the Northeast face flooding rains, potential power failures and coastal erosion.`\
-https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html
-
-**Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her**\
-`The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.`\
-https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html
-
-**‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales**\
-`The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.`\
-https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html
-
-**Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone**\
-`An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.`\
-https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
-
-**Serbians Head to the Polls, Weeks After Deadly Blast**\
-`Serbia’s presidential election on Sunday is likely to usher in a new political order, just days after accusations that Moscow bombed a Serbian factory.`\
-https://www.nytimes.com/video/world/europe/100000011367253/serbia-presidential-election-russia-explosion.html
-
-**At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon**\
-`Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.`\
-https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html
-
-**Beyond Efficiency, Finding What Really Matters**\
-`Readers praise the joys of the less efficient aspects of daily life. Also: The need to regulate A.I.; Nancy Pelosi’s wardrobe.`\
-https://www.nytimes.com/2026/12/27/opinion/holidays-efficiency.html
-
-**Pear Pancake Cake!**\
-`Finally, a recipe for those of us who like our pancakes big, cakelike and full of caramelized fruit.`\
-https://www.nytimes.com/2026/12/27/dining/pear-pancake-cake.html
-
-**Secret Report Found Air Force Was Unprepared for Iran War**\
-`The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.`\
-https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html
-
-**Netanyahu-Led Unrest Poses Early Test for Israel’s New Government**\
-`Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.`\
-https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html
-
-**Five Weeknight Dinners for However Fancy You Feel**\
-`Go all out with Andy Baraghani’s (actually simple) steak with green olive salsa verde, or keep things easy-cheesy with Ali Slagle’s white bean tomato bake.`\
-https://www.nytimes.com/2026/12/27/dining/five-weeknight-dinners-for-however-fancy-you-feel.html
-
-**New England Braces for Heavy Rainstorm After Damaging Floods**\
-`More flooding is expected on Monday, potentially straining infrastructure and worrying residents in areas already soaked by storms.`\
-https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html
-
-**Our Favorite Fashion Images From 2026**\
-`Standout looks — and poses — from T Magazine.`\
-https://www.nytimes.com/2026/12/27/t-magazine/fashion-editorial-images.html
-
-**News in Motion**\
-`We look back on the year in video reporting.`\
-https://www.nytimes.com/2026/12/27/briefing/year-in-video.html
-
-**When Reading the New Testament Is an Act of Rebellion**\
-`When reading the New Testament is an act of rebellion.`\
-https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html
-
-**Jell-O Makes Wonder Edible**\
-`As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.`\
-https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html
-
-**More Americans Are Questioning College. It’s Still a Good Bet.**\
-`Entering a skilled trade or attending college remain strong paths of upward mobility.`\
-https://www.nytimes.com/2026/12/27/opinion/communities-fund-onegoal-college.html
 

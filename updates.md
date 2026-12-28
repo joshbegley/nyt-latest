@@ -1,3 +1,99 @@
+**The Animals That Took the Spotlight in 2026**\
+`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
+https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
+
+**$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
+`A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
+https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
+
+**This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
+`A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
+https://www.nytimes.com/2026/12/28/realestate/an-upstate-new-york-home-designed-as-a-tribute-to-a-relationship.html
+
+**Book Review: ‘London,’ by Louis-Ferdinand Céline**\
+`Louis-Ferdinand Céline follows a merry band of thieves, prostitutes, performers and gamblers in this World War I-era tale.`\
+https://www.nytimes.com/2026/12/28/books/review/louis-ferdinand-celine-london.html
+
+**Perception, Reality and Danger in the Subway**\
+`In the aftermath of Liang Jiecai’s fatal beating, the issue of subway safety has again risen to the forefront of public debate.`\
+https://www.nytimes.com/2026/12/28/nyregion/newyorktoday/perception-reality-and-danger-in-the-subway.html
+
+**Rubio ’28 Speculation Highlights a More Political Era at the State Department**\
+`After long being the domain of relatively nonpartisan figures, the office of secretary of state has recently become a perch for ambitious politicians.`\
+https://www.nytimes.com/2026/12/28/us/politics/rubio-28-speculation-highlights-a-more-political-era-at-the-state-department.html
+
+**The Trump E.P.A.’s Most Significant Rollbacks in 2026**\
+`Under President Trump, the Environmental Protection Agency has weakened scores of rules designed to protect the air, water, climate and public health.`\
+https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html
+
+**A.I. Images Have Destroyed the Social Institution of Photography**\
+`Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.`\
+https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html
+
+**Life on These U.S. Islands Was Already Hard. Then Came the Blackouts.**\
+`Officials in the U.S. Virgin Islands hope recently connected temporary generators and a power barge will supply enough electricity during peak tourism season.`\
+https://www.nytimes.com/2026/12/28/us/life-on-these-us-islands-was-already-hard-then-came-the-blackouts.html
+
+**Richard Jones’s ‘La Fanciulla del West’ Opens at the Met Opera on New Year’s Eve**\
+`The Richard Jones production of “La Fanciulla del West,” opening on New Year’s Eve, approaches the work as a theater piece as much as an opera.`\
+https://www.nytimes.com/2026/12/28/arts/music/met-opera-richard-jones-fanciulla-del-west.html
+
+**Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?**\
+`The choice could shape the first year of Democratic power in Texas, which begins next month, and G.O.P. hopes for a comeback in 2028.`\
+https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html
+
+**When Jim Carrey Was the Grinch, the Holidays Turned Hallucinatory**\
+`Ron Howard’s “How the Grinch Stole Christmas” is a grotesque spectacle that showcases the untamed talents of its star.`\
+https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html
+
+**13 Podcasts That Captivated Us in 2026**\
+`Psychedelics and soccer, sex-crimes and “S.N.L.”: The year’s best series offered our Culture writers and editors a rich buffet of intrigue and delight.`\
+https://www.nytimes.com/2026/12/28/arts/favorite-podcasts-best-of-the-year.html
+
+**How One Trader Tried to Ride Out the Nvidia Storm**\
+`Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.`\
+https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html
+
+**Best Theater Performances of 2026**\
+`From Billy Crystal in “860” to K. Todd Freeman in “Downstate”: Our writers divulge which actors caught their eye this year.`\
+https://www.nytimes.com/2026/12/28/theater/best-theater-performances-of-2026.html
+
+**The Figure Skater Elladj Baldé Finds Dance Poetry on the Wild Ice**\
+`Since leaving competitive figure skating, Elladj Baldé has earned a large online following with his striking videos, often outdoors and set to popular music.`\
+https://www.nytimes.com/2026/12/28/arts/dance/elladj-balde-wild-ice-figure-skating-videos.html
+
+**68 Visuals That Capture the Year in Culture**\
+`From snowmen to superstars, on “Baywatch” beaches and the Paris Opera stage, art emerged in the memorable images commissioned for The Times this year.`\
+https://www.nytimes.com/2026/12/28/arts/culture-pictures-that-defined-the-year.html
+
+**A Top Chef on a Giant Corn Festival and an ‘Underrated’ Wine Region**\
+`Daniela Soto-Innes talks about her favorite trips of 2026 — to Mexico’s Pacific Coast, the Austrian Alps and beyond.`\
+https://www.nytimes.com/2026/12/28/t-magazine/daniela-soto-innes-travel.html
+
+**Vital Times, America’s Tiniest Newspaper, Comes in an Egg Carton**\
+`Vital Times, a small publication with a big audience, covers the barnyard.`\
+https://www.nytimes.com/2026/12/28/style/vital-times-egg-carton-newspaper-vital-farms.html
+
+**Queensland Pitch Drop Experiment Reaches Its 100th Anniversary**\
+`The Queensland pitch drop has been in continuous operation since 1927, fascinating and frustrating its fans.`\
+https://www.nytimes.com/2026/12/28/science/queensland-pitch-drop-100-anniversary.html
+
+**The Composer Cécile Chaminade Gets Her Flowers at the Vienna Philharmonic**\
+`As part of the 2027 New Year’s Concert, the orchestra will perform a work by Cécile Chaminade.`\
+https://www.nytimes.com/2026/12/28/arts/music/vienna-philharmonic-cecile-chaminade.html
+
+**For the Strauss Brothers, a Nearly 200-Year-Old Rivalry**\
+`The New Year’s Concert in Vienna will pay tribute to Josef Strauss, who was born in 1827.`\
+https://www.nytimes.com/2026/12/28/arts/music/vienna-philarmnic-strauss-family.html
+
+**A Musical About Marie Antoinette’s Mother (and an Empress) Is a Hit**\
+`Maria Theresa, who ruled the Hapsburg Empire for 40 years and implemented sweeping changes, is still an enigma for many Austrians.`\
+https://www.nytimes.com/2026/12/28/arts/music/vienna-philharmonic-maria-theresia.html
+
+**Three’s Company for a Trio of Actors in Windsor Terrace**\
+`Nate Kelderman, an actor and carpenter, lives with two college friends who also act. He says there’s only jealousy around auditions some of the time.`\
+https://www.nytimes.com/2026/12/28/realestate/threes-company-for-a-trio-of-actors-in-windsor-terrace.html
+
 **The Killer in the Family Might Help Save Her Life**\
 `Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.`\
 https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html
