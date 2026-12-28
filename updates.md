@@ -1,3 +1,7 @@
+**U.S. Strikes on Cuba**\
+`We look at this morning’s military action against Cuba.`\
+https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html
+
 **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
 `The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military

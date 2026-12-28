@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-h
 `Administration officials have pressed spy agencies to identify a potential leader who could take power.`\
 https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html
 
-**Cuba Strikes**\
+**U.S. Strikes on Cuba**\
 `We look at this morning’s military action against Cuba.`\
 https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html
 
