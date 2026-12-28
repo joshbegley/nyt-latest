@@ -1,3 +1,11 @@
+**Here’s What World Leaders Are Saying About the U.S. Strike on Cuba**\
+`Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html
+
+**Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress**\
+`The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html
+
 **Life on These U.S. Islands Was Already Hard. Then Came the Blackouts.**\
 `Officials in the U.S. Virgin Islands hope recently connected temporary generators and a power barge will supply enough electricity during peak tourism season.`\
 https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html

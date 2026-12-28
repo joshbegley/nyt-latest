@@ -102,7 +102,7 @@ https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.htm
 `Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.`\
 https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html
 
-**Life on These U.S. Islands Was Already Hard. Then Came the Blackouts.**\
+**Residents in U.S. Virgin Islands Face Punishing Blackouts**\
 `Officials in the U.S. Virgin Islands hope recently connected temporary generators and a power barge will supply enough electricity during peak tourism season.`\
 https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html
 
@@ -194,7 +194,7 @@ https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
 `Radomir Saicic, a chemistry professor and political novice, was elected president of Serbia. Accusations that Moscow bombed a Serbian factory will pose one of his first challenges.`\
 https://www.nytimes.com/video/world/europe/100000011367766/serbia-elections-president-radomir-saicic.html
 
-**Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
-`The president said the attack targeted Cuba’s drone and missile program. It was unclear how much of a threat Cuba’s weakened military posed to the United States. Cuba’s president called the U.S. rationale “false.”`\
+**Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says**\
+`President Trump said Cuba’s weapons could endanger the United States, though analysts said it was unclear how much of a threat they posed. Cuba’s president called the U.S. rationale “false.”`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 
