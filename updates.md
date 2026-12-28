@@ -1,3 +1,11 @@
+**How an Evidence Sample and Genetic Genealogy Cracked a 1970 Killing**\
+`Investigators made an arrest nearly 57 years after the body of a teenage girl, who had been sexually assaulted and strangled, was found in Colorado.`\
+https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html
+
+**How Cold-Case Detectives Turn DNA Into Solved Crimes**\
+`There’s more hope because of forensic investigative genetic genealogy, a relatively new technique that uses DNA matches to find potential suspects.`\
+https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html
+
 **Alain Carpentier Has Died. His Surgical Innovations Saved Millions.**\
 `A French cardiac surgeon, he developed animal-tissue valves used around the world, as well as repair techniques and an artificial heart. He was 93.`\
 https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html

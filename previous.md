@@ -1,3 +1,11 @@
+**How an Evidence Sample and Genetic Genealogy Cracked a 1970 Killing**\
+`Investigators made an arrest nearly 57 years after the body of a teenage girl, who had been sexually assaulted and strangled, was found in Colorado.`\
+https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html
+
+**How Cold-Case Detectives Turn DNA Into Solved Crimes**\
+`There’s more hope because of forensic investigative genetic genealogy, a relatively new technique that uses DNA matches to find potential suspects.`\
+https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html
+
 **Alain Carpentier Has Died. His Surgical Innovations Saved Millions.**\
 `A French cardiac surgeon, he developed animal-tissue valves used around the world, as well as repair techniques and an artificial heart. He was 93.`\
 https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html
@@ -177,14 +185,6 @@ https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html
 **U.S. Strikes on Cuba**\
 `We look at this morning’s military action against Cuba.`\
 https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html
-
-**Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress**\
-`The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html
-
-**The 30 Greatest Living American Songwriters (Encore)**\
-`Taylor Swift, Jay-Z and other music legends in their own words.`\
-https://www.nytimes.com/2026/12/28/podcasts/the-daily/30-greatest-american-songwriters.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
