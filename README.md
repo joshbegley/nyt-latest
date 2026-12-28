@@ -1,3 +1,7 @@
+**Amid U.S. Strikes, Cuba Has No Good Choices**\
+`After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
+
 **Storm Pummels East Coast With Rain, Snow and Strong Winds**\
 `A storm brought flooding rains, snow and strong winds to parts of the Mid-Atlantic and the Northeast on Monday, slowing travel and causing power outages.`\
 https://www.nytimes.com/video/us/100000011369156/noreaster-storm-rain-snow-wind.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/us/100000011368035/cuba-us-strikes-trump-military.
 **Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear**\
 `A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.`\
 https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html
-
-**Trump’s Goals and Justifications for Strike on Cuba Unclear**\
-`Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.`\
-https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `(No description)`\

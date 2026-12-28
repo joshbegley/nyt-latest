@@ -1,3 +1,19 @@
+**Storm Pummels East Coast With Rain, Snow and Strong Winds**\
+`A storm brought flooding rains, snow and strong winds to parts of the Mid-Atlantic and the Northeast on Monday, slowing travel and causing power outages.`\
+https://www.nytimes.com/video/us/100000011369156/noreaster-storm-rain-snow-wind.html
+
+**Satellite Imagery Shows at Least Eight Buildings in Naval Facility Were Damaged or Destroyed**\
+`The buildings appear to be warehouses, offices or possibly maintenance facilities.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html
+
+**People From Around the World React to U.S. Strikes on Cuba**\
+`People in Havana condemned the U.S. strikes on a naval shipyard, while Cubans in Miami celebrated the attack. Around the world, people took to the streets to demonstrate in support of Cuba.`\
+https://www.nytimes.com/video/world/americas/100000011368287/cuba-america-strike-havana.html
+
+**Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **‘It’s an Unfair Aggression’: Cubans React to U.S. Strikes**\
 `People in Havana condemned the U.S. strikes on a naval shipyard, while Cubans in Miami celebrated the attack. Around the world, people took to the streets to demonstrate in support of Cuba.`\
 https://www.nytimes.com/video/world/americas/100000011368287/cuba-america-strike-havana.html
