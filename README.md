@@ -1,4 +1,4 @@
-**Attacks on Arab Citizens by Israeli Protesters Creates Climate of Fear**\
+**Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear**\
 `A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.`\
 https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html
 
@@ -78,13 +78,13 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html
 `“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 
-**The Animals That Took the Spotlight in 2026**\
-`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
-https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
-
 **$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates**\
 `A push to raise the federal rate from $7.25 an hour — where it has been since 2009 — has made the issue central for the party. But some economists say such a jump carries risks.`\
 https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html
+
+**The Animals That Took the Spotlight in 2026**\
+`Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.`\
+https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
 
 **This Couple’s Hudson Home Pays Tribute to Their Rekindled Relationship**\
 `A couple reconnected decades after dating in high school. They renovated their house in Hudson, N.Y., to suit their new union.`\
@@ -195,6 +195,6 @@ https://www.nytimes.com/2026/12/28/magazine/asian-american-immigrant-fiction-nov
 https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
 
 **Live Updates: Trump Speaks at Mar-a-Lago After U.S. Attack on Cuba**\
-`President Trump has said the strike was in response to “a large accumulation” of weapons in Cuba. Analysts, though, said it was unclear how much of a threat they posed.`\
+`(No description)`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 
