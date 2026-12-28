@@ -1,3 +1,7 @@
+**The 30 Greatest Living American Songwriters (Encore)**\
+`Taylor Swift, Jay-Z and other music legends in their own words.`\
+https://www.nytimes.com/2026/12/28/podcasts/the-daily/30-greatest-american-songwriters.html
+
 **The Best Sentences of 2026**\
 `A loopy year meant for lively prose.`\
 https://www.nytimes.com/2026/12/28/opinion/best-sentences-2026.html
