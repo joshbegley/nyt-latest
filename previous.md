@@ -1,3 +1,7 @@
+**Serbia Elects New President Amidst Factory Blast Investigations**\
+`Radomir Saicic, a chemistry professor and political novice, was elected president of Serbia. Accusations that Moscow bombed a Serbian factory will pose one of his first challenges.`\
+https://www.nytimes.com/video/world/europe/100000011367766/serbia-elections-president-radomir-saicic.html
+
 **Mamdani Gave Them 15 Seconds of Fame. Did He Solve Their Problems?**\
 `Mayor Zohran Mamdani has personally attended to problems raised by New Yorkers, sometimes including them in videos. But does it help?`\
 https://www.nytimes.com/2026/12/28/nyregion/mamdani-new-yorkers-fame.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/27/crosswords/strands-sidekick-1030.html
 **NYT Connections Answers for December 28, 2026**\
 `Scroll down for hints and conversation about the puzzle for Monday, Dec. 28, 2026.`\
 https://www.nytimes.com/2026/12/27/crosswords/connections-companion-1296.html
-
-**Wildfire Fighters, Long Exposed to Toxic Smoke, Get New Protections**\
-`Under a new law, the U.S. Forest Service must begin developing a new mask for wildland firefighters and limit how long they can be in dangerous air.`\
-https://www.nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html
 
