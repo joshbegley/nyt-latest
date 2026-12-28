@@ -1,3 +1,7 @@
+**Jaguars Outduel Cowboys in Shootout Game**\
+`The Jacksonville Jaguars came back in the fourth quarter to outlast the Dallas Cowboys on “Sunday Night Football.”`\
+https://www.nytimes.com/video/the-athletic/100000011368612/jaguars-outduel-cowboys-in-shootout-game.html
+
 **Kansas City’s Taylor Swift Era Has Been Good for Business**\
 `The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.`\
 https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/28/arts/dance/elladj-balde-wild-ice-figure-skati
 **68 Visuals That Capture the Year in Culture**\
 `From snowmen to superstars, on “Baywatch” beaches and the Paris Opera stage, art emerged in the memorable images commissioned for The Times this year.`\
 https://www.nytimes.com/2026/12/28/arts/culture-pictures-that-defined-the-year.html
-
-**A Top Chef on a Giant Corn Festival and an ‘Underrated’ Wine Region**\
-`Daniela Soto-Innes talks about her favorite trips of 2026 — to Mexico’s Pacific Coast, the Austrian Alps and beyond.`\
-https://www.nytimes.com/2026/12/28/t-magazine/daniela-soto-innes-travel.html
 
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\

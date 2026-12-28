@@ -1,3 +1,7 @@
+**Jaguars Outduel Cowboys in Shootout Game**\
+`The Jacksonville Jaguars came back in the fourth quarter to outlast the Dallas Cowboys on “Sunday Night Football.”`\
+https://www.nytimes.com/video/the-athletic/100000011368612/jaguars-outduel-cowboys-in-shootout-game.html
+
 **Kansas City’s Taylor Swift Era Has Been Good for Business**\
 `The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.`\
 https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html
