@@ -1,3 +1,11 @@
+**Kansas City’s Taylor Swift Era Has Been Good for Business**\
+`The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.`\
+https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html
+
+**This Is What Change Looked Like in 2026**\
+`Throughout 2026, the illustrator Olivier Kugler talked to protesters around the world about what got them out in the streets.`\
+https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html
+
 **Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack**\
 `The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
