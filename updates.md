@@ -1,3 +1,7 @@
+**Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**\
+`The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **Big Deals Dominated 2026. Can 2027 Repeat That Success?**\
 `Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.`\
 https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html
