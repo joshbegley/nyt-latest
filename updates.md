@@ -1,3 +1,7 @@
+**Life on These U.S. Islands Was Already Hard. Then Came the Blackouts.**\
+`Officials in the U.S. Virgin Islands hope recently connected temporary generators and a power barge will supply enough electricity during peak tourism season.`\
+https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html
+
 **Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say**\
 `The administration has cited Cuba’s drone and missile program to justify its strike.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html
