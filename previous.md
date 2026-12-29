@@ -64,7 +64,7 @@ https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-ec
 
 **What to Know About Elizabeth Holmes’s New Legal Fight**\
 `The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.`\
-https://www.nytimes.com/2026/12/29/technology/elizabeth-holmess-theranos-court.html
+https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html
 
 **‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea**\
 `As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.`\

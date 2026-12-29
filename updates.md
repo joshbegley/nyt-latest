@@ -1,3 +1,7 @@
+**What to Know About Elizabeth Holmes’s New Legal Fight**\
+`The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.`\
+https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html
+
 **Live From the 10th Floor: All of 2026’s Performances at the T Magazine Office**\
 `On shoot days for T’s Live From the 10th Floor series, productivity was down but spirits were high.`\
 https://www.nytimes.com/2026/12/29/t-magazine/live-from-the-10th-floor-video-performance-series.html
