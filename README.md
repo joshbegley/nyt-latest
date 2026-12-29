@@ -1,3 +1,107 @@
+**Corrections: Dec. 29, 2026**\
+`Corrections that appeared in print on Tuesday, Dec. 29, 2026.`\
+https://www.nytimes.com/2026/12/29/pageoneplus/corrections-dec-29-2026.html
+
+**U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts**\
+`For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html
+
+**What to Know About Elizabeth Holmes’s New Legal Fight**\
+`The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.`\
+https://www.nytimes.com/2026/12/29/technology/elizabeth-holmess-theranos-court.html
+
+**‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea**\
+`As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.`\
+https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html
+
+**A Warm, Wet, Wild December in New York**\
+`The city has had the wettest Christmas Eve ever, followed by the wettest Dec. 28. And temperatures have been quite a bit milder than is typical for this time of year.`\
+https://www.nytimes.com/2026/12/29/nyregion/december-weather-nyc.html
+
+**How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters**\
+`The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.`\
+https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html
+
+**Book Review: ‘Paradox Inc.,’ by Forrest Brazeal**\
+`“Paradox Inc.” imagines the impacts of a history-shaping technology while dissecting the corporate world that produced it.`\
+https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
+
+**How the Rush to War in Iran Led to Deadly Consequences**\
+`U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
+https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
+
+**For 903 Days She Didn’t See Daylight. Her Sister Didn’t Stop Fighting for Her.**\
+`Sisterhood is powerful.`\
+https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
+
+**When Naming an Emergency Contact Causes a Crisis of Its Own**\
+`In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
+https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
+
+**As ‘Emily in Paris’ Bids Adieu, Is It a Fond Farewell or Good Riddance?**\
+`A lavish fashion show at the Grand Palais marked the end of the Netflix series. The cast and crew expressed gratitude, but the city had mixed feelings.`\
+https://www.nytimes.com/2026/12/29/arts/television/emily-in-paris-season-6.html
+
+**5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate**\
+`Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.`\
+https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html
+
+**How Megaspeed Became a Conduit for Nvidia Chips to China**\
+`Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.`\
+https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html
+
+**My Stomach’s Upset. What Can I Take?**\
+`Holiday overindulging can lead to gastrointestinal discomfort. A variety of over-the-counter medications can help relieve the distress.`\
+https://www.nytimes.com/2026/12/29/well/stomach-upset-holidays-meds-diarrhea-bloating.html
+
+**‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro**\
+`Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.`\
+https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html
+
+**What the Science Says About Manifesting Your Hopes and Dreams**\
+`Shaping your thoughts to shape your behavior works. Expecting the universe to solve your problems doesn’t.`\
+https://www.nytimes.com/2026/12/29/opinion/manifesting-resolutions-science.html
+
+**I Want to Root for the Christian Left, but It Needs to Offer More Than Words**\
+`Faith should help guide political judgments.`\
+https://www.nytimes.com/2026/12/29/opinion/christian-left-democrats.html
+
+**They Transformed a Colonial-Style Spec House Into a Whimsical Playhouse**\
+`When they moved to the East Coast from the Bay Area, this couple turned a 4,100-foot spec house into a whimsical playhouse that is fun for the whole family.`\
+https://www.nytimes.com/2026/12/29/realestate/-2027-01-07-style-from-spec-house-to-maximalist-playhouse.html
+
+**Rich New Historical Fiction**\
+`Our columnist on four novels worth your time.`\
+https://www.nytimes.com/2026/12/29/books/review/new-historical-fiction-books.html
+
+**When the Stage Is This Small, You Can Taste the Actor’s Soup**\
+`The playwright Billy McEntee’s “Slanted Floors” moves from a small Brooklyn apartment to a bigger space in Manhattan (bigger as in a whopping audience of 30).`\
+https://www.nytimes.com/2026/12/29/theater/slanted-floors-billy-mcentee.html
+
+**6 Ways Newsom Led California That Could Shape a Presidential Campaign**\
+`From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.`\
+https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html
+
+**The Best Longevity Advice of 2026**\
+`These nine tips are backed by research and surprisingly simple.`\
+https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html
+
+**The 90-Year-Old Literary ‘It’ Girl**\
+`Dinah Brooke published four novels more than 50 years ago. She’s being celebrated for it now.`\
+https://www.nytimes.com/2026/12/29/style/dinah-brooke-books-reissued-mcnally.html
+
+**Jean Rondeau Is Mapping His Own Path on the Harpsichord**\
+`Instead of recording an album of works by Louis Couperin, Rondeau assembled an immense 10-disc collection of music by and related to the composer.`\
+https://www.nytimes.com/2026/12/29/arts/music/jean-rondeau-harpsichord-couperin.html
+
+**A Heart-Pumping Quad-Bike Tour of Australia’s Sacred Sand Dunes**\
+`An Indigenous-led quad-bike ride through a landscape of natural and cultural sites offered thrills as well as a chance to connect with Aboriginal history.`\
+https://www.nytimes.com/2026/12/29/travel/australia-quad-bike-tour-aboriginal-culture.html
+
+**Newly Reissued Mystery Novels**\
+`Our columnist on some recent favorites.`\
+https://www.nytimes.com/2026/12/29/books/review/reissued-crime-mystery-books.html
+
 **NYTSpelling Bee Answers for December 29, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/29/crosswords/spelling-bee-forum.html
@@ -93,108 +197,4 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
 **Storm Pummels East Coast With Rain, Snow and Strong Winds**\
 `A storm brought flooding rains, snow and strong winds to parts of the Mid-Atlantic and the Northeast on Monday, slowing travel and causing power outages.`\
 https://www.nytimes.com/video/us/100000011369156/noreaster-storm-rain-snow-wind.html
-
-**Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes**\
-`The buildings appear to be warehouses, offices or possibly maintenance facilities.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html
-
-**People From Around the World React to U.S. Strikes on Cuba**\
-`People in Havana condemned the U.S. strikes on a naval shipyard, while Cubans in Miami celebrated the attack. Around the world, people took to the streets to demonstrate in support of Cuba.`\
-https://www.nytimes.com/video/world/americas/100000011368287/cuba-america-strike-havana.html
-
-**After Attack on Cuba, Trump Warns: ‘We’re Not Finished’**\
-`Also, a storm batters the East Coast. Here’s the latest at the end of Monday.`\
-https://www.nytimes.com/2026/12/28/briefing/trump-cuba-attack.html
-
-**One Dead in Sikh Temple Shooting as Detained Person Is Released**\
-`The attack at the house of worship in Northern California, which also wounded five men, is not being investigated as a hate crime, the authorities said.`\
-https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html
-
-**After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’**\
-`The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat posed by Havana’s weapons.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
-
-**Protesters Target Arab Citizens During Antigovernment Demonstrations in Israel**\
-`Right-wing protesters have been attacking Arabs in Israel after Benjamin Netanyahu, the recently ousted prime minister, called on supporters to take to the streets against Israel’s new government.`\
-https://www.nytimes.com/video/world/middleeast/100000011368614/israel-protests-arabs-attacked.html
-
-**How DNA From 1970 Helped Crack a Long-Cold Murder Case**\
-`Investigators made an arrest nearly 57 years after the body of a teenage girl, who had been sexually assaulted and strangled, was found in Colorado.`\
-https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html
-
-**How Cold-Case Detectives Turn DNA Into Solved Crimes**\
-`There’s more hope because of forensic investigative genetic genealogy, a relatively new technique that uses DNA matches to find potential suspects.`\
-https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html
-
-**Alain Carpentier Has Died. His Surgical Innovations Saved Millions.**\
-`A French cardiac surgeon, he developed animal-tissue valves used around the world, as well as repair techniques and an artificial heart. He was 93.`\
-https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html
-
-**Atmospheric River Map: Track Rain and Snow in California, Oregon and Washington**\
-`See the current rain maps and forecasts.`\
-https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html
-
-**California Storms Bring Heavy Rain, Snow and Winds This Week**\
-`Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.`\
-https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html
-
-**Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes**\
-`It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.`\
-https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html
-
-**Protesters Around the World Demonstrate Against U.S. Strike in Cuba**\
-`Protesters in Italy, Germany, Spain and other countries around the world demonstrated against the U.S. airstrikes near Havana on Monday.`\
-https://www.nytimes.com/video/world/americas/100000011368935/cuba-global-protests-strike.html
-
-**What Trump Wants in Cuba**\
-`The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.`\
-https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html
-
-**How Well Do You Know Harry Potter? Take Our Quiz.**\
-`The long-awaited “Harry Potter” television series on HBO arrived on Friday, and many Potterheads have been waving their wands and casting spells with glee.`\
-https://www.nytimes.com/quiz/2026/12/28/arts/harry-potter-quiz.html
-
-**Trump Says Cuba Posed ‘Direct’ Threat to U.S.**\
-`President Trump accused Cuba of posing a direct military threat to the United States, as he sought to justify ordering airstrikes early Monday on a naval shipyard near Havana.`\
-https://www.nytimes.com/video/us/politics/100000011368587/us-strikes-cuba-military-donald-trump.html
-
-**Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes**\
-`After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html
-
-**Trump’s Remarks on Taiwan Hint at Major Policy Change**\
-`President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.`\
-https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html
-
-**U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says**\
-`Smaller bombs were used in the overnight attack, which was launched from outside Cuban airspace, the Joint Chiefs chairman said.`\
-https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html
-
-**U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates**\
-`The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.`\
-https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html
-
-**Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy**\
-`On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html
-
-**Trump Attacked Cuba. What Now?**\
-`In a live conversation, three Opinion contributors make sense of the U.S. strikes on Cuba and what could come next.`\
-https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html
-
-**Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat**\
-`Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html
-
-**Unclear What Comes Next For Cuba’s Leaders**\
-`After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html
-
-**Flights Banned Over Cuba as Cancellations Spread**\
-`The agency extended its ban on U.S. commercial flights through Cuban airspace until Tuesday, citing safety risks “associated with ongoing military activity.”`\
-https://www.nytimes.com/2026/12/28/travel/flight-ban-cuba-cancellations.html
-
-**Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana**\
-`The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
-https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 
