@@ -1,3 +1,7 @@
+**Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest**\
+`Olivia Kim Quinn was killed by an off-duty federal officer on Dec. 11 after an encounter at a four-way intersection led her to tail him through the city’s streets.`\
+https://www.nytimes.com/2026/12/29/us/san-francisco-road-rage-shooting-autopsy.html
+
 **Venice’s ‘Art Olympics’ Ended in November. Why Are America’s Sculptures Still There?**\
 `The U.S. Pavilion from the Venice Biennale remains filled with stranded artworks after organizers selected by Trump officials ran out of money to bring them home. It could pose a problem for the next exhibition taking the space.`\
 https://www.nytimes.com/2026/12/29/arts/venice-biennale-sculptures-return-us-pavilion.html
