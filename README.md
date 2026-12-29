@@ -46,7 +46,7 @@ https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
 `U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
 https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
 
-**For 903 Days She Didn’t See Daylight. Her Sister Didn’t Stop Fighting for Her.**\
+**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
 `Sisterhood is powerful.`\
 https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
 
