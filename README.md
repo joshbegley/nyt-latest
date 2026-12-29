@@ -34,8 +34,8 @@ https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html
 `President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.`\
 https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html
 
-**Pup Max I: The Vatican Has a New Best Friend**\
-`Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.`\
+**The Vatican Calls Him Max, but Don’t Call Him the Pope’s Dog**\
+`Images of the 6-month-old chow chow started a media frenzy, with reporters asking if he was Pope Leo XIV’s dog. On Tuesday, the Vatican issued a clarification.`\
 https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
 
 **Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest**\
