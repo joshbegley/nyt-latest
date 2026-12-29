@@ -1,3 +1,7 @@
+**Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say**\
+`Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.`\
+https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html
+
 **Cyberattack on Publisher of the Journal Nature Stymies Scientific Research**\
 `The academic publisher’s websites are down after a cybersecurity incident on Dec. 24.`\
 https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/travel/australia-quad-bike-tour-aboriginal-cu
 **Newly Reissued Mystery Novels**\
 `Our columnist on some recent favorites.`\
 https://www.nytimes.com/2026/12/29/books/review/reissued-crime-mystery-books.html
-
-**NYTSpelling Bee Answers for December 29, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/29/crosswords/spelling-bee-forum.html
 
