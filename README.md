@@ -1,3 +1,7 @@
+**Cuba and U.S. Face Off at U.N. Meeting**\
+`Cuban and U.S. representatives sparred at an emergency meeting of the U.N. Security Council on Tuesday. The confrontation came a day after the U.S. attacked a Cuban military installation.`\
+https://www.nytimes.com/video/world/americas/100000011370077/cuba-us-un-meeting-strikes.html
+
 **Attacking Cuba Was a Serious Mistake**\
 `”Sometimes it’s better to let problems lie than to drop bombs on them,” the columnist Nick Kristof argues in this video, in which he says the Trump administration’s choice to attack Cuba was a serious mistake.`\
 https://www.nytimes.com/video/opinion/100000011370130/attacking-cuba-was-a-serious-mistake.html
@@ -181,8 +185,4 @@ https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
-
-**A Visit to Bob Woodward’s House**\
-`The journalist behind Watergate opens up about Deep Throat and why he hates “breaking news.”`\
-https://www.nytimes.com/2026/12/29/podcasts/a-visit-to-bob-woodwards-house.html
 
