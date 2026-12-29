@@ -1,3 +1,7 @@
+**Video Shows Moments After Oregon Officer Fatally Shoots Woman**\
+`A video obtained by The New York Times shows the moments after a police officer fatally shot Katherine Timmerman on Dec. 15 in Burns, Ore. The officer, Dustin Beers, was placed on administrative leave while the investigation is ongoing.`\
+https://www.nytimes.com/video/us/100000011370537/oregon-police-shooting-timmerman.html
+
 **From the Front Page: The Wounded Knee Massacre on Dec. 29, 1890**\
 `U.S. soldiers killed hundreds of Lakota men, women and children near Wounded Knee Creek on the Pine Ridge Reservation in South Dakota.`\
 https://www.nytimes.com/2026/12/29/learning/from-the-front-page-the-wounded-knee-massacre-on-dec-29-1890.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html
 **Corrections: Dec. 29, 2026**\
 `Corrections that appeared in print on Tuesday, Dec. 29, 2026.`\
 https://www.nytimes.com/2026/12/29/pageoneplus/corrections-dec-29-2026.html
-
-**U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts**\
-`For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.`\
-https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html
 

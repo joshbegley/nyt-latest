@@ -1,3 +1,7 @@
+**From the Front Page: The Wounded Knee Massacre on Dec. 29, 1890**\
+`U.S. soldiers killed hundreds of Lakota men, women and children near Wounded Knee Creek on the Pine Ridge Reservation in South Dakota.`\
+https://www.nytimes.com/2026/12/29/learning/from-the-front-page-the-wounded-knee-massacre-on-dec-29-1890.html
+
 **Young Cuban Americans Have Mixed Feelings About the U.S. Attack**\
 `Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.`\
 https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/pageoneplus/corrections-dec-29-2026.html
 **U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts**\
 `For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html
-
-**What to Know About Elizabeth Holmes’s New Legal Fight**\
-`The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.`\
-https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html
 

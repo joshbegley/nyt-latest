@@ -1,3 +1,7 @@
+**From the Front Page: The Wounded Knee Massacre on Dec. 29, 1890**\
+`U.S. soldiers killed hundreds of Lakota men, women and children near Wounded Knee Creek on the Pine Ridge Reservation in South Dakota.`\
+https://www.nytimes.com/2026/12/29/learning/from-the-front-page-the-wounded-knee-massacre-on-dec-29-1890.html
+
 **Young Cuban Americans Have Mixed Feelings About the U.S. Attack**\
 `Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.`\
 https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html
