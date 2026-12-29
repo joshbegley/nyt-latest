@@ -1,3 +1,7 @@
+**Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision**\
+`The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”`\
+https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html
+
 **Hawaii’s Kilauea Volcano Produces 59th Lava Fountaining Episode**\
 `The Kilauea volcano on Hawaii’s Big Island shot fountains of lava about 650 feet into the air on Monday. It has been spewing lava periodically for two years.`\
 https://www.nytimes.com/video/us/100000011369347/hawaii-kilauea-volcano-eruption-lava.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.
 **U.S. Cities Turn to Public Power Amid Outages and Poor Service**\
 `Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.`\
 https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html
-
-**Witness in Havana Recounts Moment U.S. Attacked**\
-`A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.`\
-https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `(No description)`\
