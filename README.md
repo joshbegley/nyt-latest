@@ -1,3 +1,11 @@
+**A Visit to Bob Woodward’s House**\
+`The journalist behind Watergate opens up about Deep Throat and why he hates “breaking news.”`\
+https://www.nytimes.com/2026/12/29/podcasts/a-visit-to-bob-woodwards-house.html
+
+**Exit Interview: Retiring W.N.B.A. Commissioner Cathy Engelbert**\
+`On the league’s past and future and what she hopes her legacy will mean for the next generation of women’s basketball.`\
+https://www.nytimes.com/2026/12/29/podcasts/exit-interview-retiring-wnba-commissioner-cathy-engelbert.html
+
 **What ‘Dune: Part Three’ Forgets About ‘Dune’**\
 `“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return.`\
 https://www.nytimes.com/2026/12/29/opinion/dune-three-frank-herbert.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/us/100000011369347/hawaii-kilauea-volcano-eruption
 **What Is the Guantánamo Bay Base in Cuba?**\
 `The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html
-
-**What We Know About the U.S. Attack on Cuba**\
-`The U.S. military attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strikes could mean for Cuba now.`\
-https://www.nytimes.com/video/world/americas/100000011368259/what-we-know-about-the-us-attack-on-cuba.html
-
-**In Striking Cuba, Trump Defies Post-Midterm Politics**\
-`The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.`\
-https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html
 
