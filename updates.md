@@ -1,3 +1,7 @@
+**Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana**\
+`The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
 **NYT Crossword Answers for Dec. 29, 2026**\
 `This crossword by Drew Schmenner suits just fine.`\
 https://www.nytimes.com/2026/12/28/crosswords/daily-puzzle-2026-12-29.html
