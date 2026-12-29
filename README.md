@@ -47,7 +47,7 @@ https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
 https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
 
 **Live Updates: World Leaders Question U.S. Rationale in Cuba Attack**\
-`The U.N. Security Council also planned an emergency session on Tuesday to discuss the American strikes in Havana.`\
+`Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 
 **A Visit to Bob Woodward’s House**\
