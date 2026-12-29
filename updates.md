@@ -1,3 +1,7 @@
+**Pup Max I: The Vatican Has a New Best Friend**\
+`Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.`\
+https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
+
 **Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest**\
 `Olivia Kim Quinn was killed by an off-duty federal officer on Dec. 11 after an encounter at a four-way intersection led her to tail him through the city’s streets.`\
 https://www.nytimes.com/2026/12/29/us/san-francisco-road-rage-shooting-autopsy.html
