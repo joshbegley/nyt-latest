@@ -1,3 +1,7 @@
+**What Is the Guantánamo Bay Base in Cuba?**\
+`The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.`\
+https://www.nytimes.com/2026/12/28/world/americas/guantanamo-bay-cuba-explainer.html
+
 **What We Know About the U.S. Attack on Cuba**\
 `The Trump administration’s attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strike could mean for Cuba now.`\
 https://www.nytimes.com/video/world/americas/100000011368259/what-we-know-about-the-us-attack-on-cuba.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-atta
 **The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing**\
 `The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”`\
 https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html
-
-**Can This Seafood Supplier Get Schools Hooked on Fish?**\
-`American fisheries discard millions of pounds of seafood a year. Bay2Tray regards that waste as an opportunity to get fish on lunch trays. Will it work?`\
-https://www.nytimes.com/2026/12/28/dining/can-this-seafood-supplier-get-schools-hooked-on-fish.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `(No description)`\
