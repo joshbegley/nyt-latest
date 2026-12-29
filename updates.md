@@ -1,3 +1,11 @@
+**U.S. Clashes With World Leaders Over Cuba Strikes**\
+`Also, A.I. leaders are called to testify on Capitol Hill. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/29/briefing/us-cuba-un-meeting-ai-testify.html
+
+**The Pope Got a Surprise Present: A Puppy**\
+`An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.`\
+https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
+
 **Congress Plans to Vote Next Week on Halting Military Action in Cuba**\
 `Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.`\
 https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html

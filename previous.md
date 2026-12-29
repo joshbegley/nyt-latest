@@ -1,3 +1,7 @@
+**U.S. Clashes With World Leaders Over Cuba Strikes**\
+`Also, A.I. leaders are called to testify on Capitol Hill. Here’s the latest at the end of Tuesday.`\
+https://www.nytimes.com/2026/12/29/briefing/us-cuba-un-meeting-ai-testify.html
+
 **Congress Plans to Vote Next Week on Halting Military Action in Cuba**\
 `Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.`\
 https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html
@@ -34,8 +38,8 @@ https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html
 `President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.`\
 https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html
 
-**The Vatican Calls Him Max, but Don’t Call Him the Pope’s Dog**\
-`Images of the 6-month-old chow chow started a media frenzy, with reporters asking if he was Pope Leo XIV’s dog. On Tuesday, the Vatican issued a clarification.`\
+**The Pope Got a Surprise Present: A Puppy**\
+`An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.`\
 https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
 
 **Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest**\
@@ -181,12 +185,4 @@ https://www.nytimes.com/2026/12/29/podcasts/a-visit-to-bob-woodwards-house.html
 **Exit Interview: Retiring W.N.B.A. Commissioner Cathy Engelbert**\
 `On the league’s past and future and what she hopes her legacy will mean for the next generation of women’s basketball.`\
 https://www.nytimes.com/2026/12/29/podcasts/exit-interview-retiring-wnba-commissioner-cathy-engelbert.html
-
-**What ‘Dune: Part Three’ Forgets About ‘Dune’**\
-`“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return.`\
-https://www.nytimes.com/2026/12/29/opinion/dune-three-frank-herbert.html
-
-**We Already Know How to Open Cuba**\
-`Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.`\
-https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html
 
