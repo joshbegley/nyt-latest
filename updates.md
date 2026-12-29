@@ -1,3 +1,11 @@
+**Google Says Attacker Stole Code From Two of Its A.I. Models**\
+`It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.`\
+https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html
+
+**Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route**\
+`Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.`\
+https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html
+
 **50 Fascinating Facts of 2026**\
 `Every day, New York Times editors comb through the paper to find the most captivating details that appear on our pages. This year, we were delighted by tidbits about pigs, polar bears and panaderías.`\
 https://www.nytimes.com/2026/12/29/insider/50-fascinating-facts-of-2026.html
