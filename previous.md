@@ -30,12 +30,12 @@ https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
 https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
 
-**In the U.S. Strike on Cuba, Unsettling Signals for Taiwan**\
+**Trump’s Strike on Cuba Could Embolden China on Taiwan**\
 `Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
 https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
 
-**Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet**\
-`U.S. allies tempered criticism of the Trump administration’s strike even as they questioned its rationale. The U.N. Security Council planned an emergency session on Tuesday to discuss the attack.`\
+**Live Updates: World Leaders Question U.S. Rationale in Cuba Attack**\
+`The U.N. Security Council also planned an emergency session on Tuesday to discuss the American strikes in Havana.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 
 **A Visit to Bob Woodward’s House**\
@@ -50,7 +50,7 @@ https://www.nytimes.com/2026/12/29/podcasts/exit-interview-retiring-wnba-commiss
 `“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return.`\
 https://www.nytimes.com/2026/12/29/opinion/dune-three-frank-herbert.html
 
-**What Havana’s Empty Skyscrapers Tell Us About the Path to War**\
+**We Already Know How to Open Cuba**\
 `Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.`\
 https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html
 

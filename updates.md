@@ -1,3 +1,15 @@
+**Trump’s Strike on Cuba Could Embolden China on Taiwan**\
+`Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
+https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
+
+**Live Updates: World Leaders Question U.S. Rationale in Cuba Attack**\
+`The U.N. Security Council also planned an emergency session on Tuesday to discuss the American strikes in Havana.`\
+https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
+
+**We Already Know How to Open Cuba**\
+`Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.`\
+https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html
+
 **What to Know About Elizabeth Holmes’s New Legal Fight**\
 `The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.`\
 https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html
