@@ -1,3 +1,7 @@
+**I Backed the Cuban Revolution. It Betrayed Us.**\
+`How a revolutionary turned into a dissident.`\
+https://www.nytimes.com/2026/12/29/opinion/cuba-revolution-castro.html
+
 **Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say**\
 `Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.`\
 https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html

@@ -1,3 +1,7 @@
+**I Backed the Cuban Revolution. It Betrayed Us.**\
+`How a revolutionary turned into a dissident.`\
+https://www.nytimes.com/2026/12/29/opinion/cuba-revolution-castro.html
+
 **Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say**\
 `Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.`\
 https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/arts/music/jean-rondeau-harpsichord-couperin.
 **A Heart-Pumping Quad-Bike Tour of Australia’s Sacred Sand Dunes**\
 `An Indigenous-led quad-bike ride through a landscape of natural and cultural sites offered thrills as well as a chance to connect with Aboriginal history.`\
 https://www.nytimes.com/2026/12/29/travel/australia-quad-bike-tour-aboriginal-culture.html
-
-**Newly Reissued Mystery Novels**\
-`Our columnist on some recent favorites.`\
-https://www.nytimes.com/2026/12/29/books/review/reissued-crime-mystery-books.html
 

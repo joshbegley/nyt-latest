@@ -1,3 +1,11 @@
+**Portland Names a New Villain in Its Drug Crisis: Recycling**\
+`Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.`\
+https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html
+
+**Our Fashion Ins and Outs for 2027**\
+`Thoughts on what we want to carry into the new year and what’s best left behind.`\
+https://www.nytimes.com/2026/12/29/style/2027-in-out-fashion.html
+
 **I Backed the Cuban Revolution. It Betrayed Us.**\
 `How a revolutionary turned into a dissident.`\
 https://www.nytimes.com/2026/12/29/opinion/cuba-revolution-castro.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html
 **The 90-Year-Old Literary ‘It’ Girl**\
 `Dinah Brooke published four novels more than 50 years ago. She’s being celebrated for it now.`\
 https://www.nytimes.com/2026/12/29/style/dinah-brooke-books-reissued-mcnally.html
-
-**Jean Rondeau Is Mapping His Own Path on the Harpsichord**\
-`Instead of recording an album of works by Louis Couperin, Rondeau assembled an immense 10-disc collection of music by and related to the composer.`\
-https://www.nytimes.com/2026/12/29/arts/music/jean-rondeau-harpsichord-couperin.html
-
-**A Heart-Pumping Quad-Bike Tour of Australia’s Sacred Sand Dunes**\
-`An Indigenous-led quad-bike ride through a landscape of natural and cultural sites offered thrills as well as a chance to connect with Aboriginal history.`\
-https://www.nytimes.com/2026/12/29/travel/australia-quad-bike-tour-aboriginal-culture.html
 
