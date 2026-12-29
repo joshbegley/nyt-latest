@@ -1,3 +1,7 @@
+**I Will Be Making This Winter Salad Until the Bitter Greens Are Gone**\
+`It’s from Andy Baraghani’s beautiful (but blessedly unfussy) New Year’s Eve menu.`\
+https://www.nytimes.com/2026/12/29/dining/i-will-be-making-this-winter-salad-until-the-bitter-greens-are-gone.html
+
 **How The New York Times Is Fact-Checking Trump on Cuba Strikes**\
 `Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.`\
 https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insuran
 **A Brutal Killing, a Vitriolic Response and a Fractured City**\
 `The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.`\
 https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html
-
-**The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?**\
-`Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City’s minimum wage. His progressive allies are frustrated that a scheduled increase was paused.`\
-https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html
 
