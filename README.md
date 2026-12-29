@@ -59,7 +59,7 @@ https://www.nytimes.com/video/us/100000011369347/hawaii-kilauea-volcano-eruption
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html
 
 **What We Know About the U.S. Attack on Cuba**\
-`The Trump administration’s attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strike could mean for Cuba now.`\
+`The U.S. military attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strikes could mean for Cuba now.`\
 https://www.nytimes.com/video/world/americas/100000011368259/what-we-know-about-the-us-attack-on-cuba.html
 
 **In Striking Cuba, Trump Defies Post-Midterm Politics**\
