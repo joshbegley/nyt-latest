@@ -1,3 +1,7 @@
+**Cuba Libre?**\
+`We’re taking a closer look at the attacks on Cuba.`\
+https://www.nytimes.com/2026/12/29/briefing/justifying-cuba-attacks.html
+
 **What Havana’s Empty Skyscrapers Tell Us About the Path to War**\
 `Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.`\
 https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html

@@ -1,3 +1,7 @@
+**Cuba Libre?**\
+`We’re taking a closer look at the attacks on Cuba.`\
+https://www.nytimes.com/2026/12/29/briefing/justifying-cuba-attacks.html
+
 **Today’s Wordle Hints for December 30, 2026**\
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
 https://www.nytimes.com/2026/12/29/crosswords/wordle-review-2020.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.h
 **Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits**\
 `We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.`\
 https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html
-
-**Trump Is Racing to Greenlight Construction Projects Before January**\
-`A planning panel is rushing to advance four proposals on New Year’s Eve — before more Democrats arrive.`\
-https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeline.html
 
