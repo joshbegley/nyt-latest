@@ -1,3 +1,7 @@
+**How The New York Times Is Fact-Checking Trump on Cuba Strikes**\
+`Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.`\
+https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html
+
 **Live Updates: World Leaders Question U.S. Rationale in Cuba Attack**\
 `(No description)`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump

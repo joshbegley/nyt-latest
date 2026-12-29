@@ -1,3 +1,7 @@
+**How The New York Times Is Fact-Checking Trump on Cuba Strikes**\
+`Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.`\
+https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html
+
 **Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?**\
 `Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.`\
 https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-pe
 **The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?**\
 `Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City’s minimum wage. His progressive allies are frustrated that a scheduled increase was paused.`\
 https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html
-
-**Mark Kelly: Time to Stop This Reckless President**\
-`Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.`\
-https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html
 
