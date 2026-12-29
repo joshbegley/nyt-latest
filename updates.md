@@ -1,3 +1,7 @@
+**World Leaders React to U.S. Strike on Cuba**\
+`Some American allies appeared to temper their comments about the U.S. military strikes on Cuba to avoid directly criticizing the Trump administration.`\
+https://www.nytimes.com/video/us/100000011369930/cuba-us-strike-world-leaders.html
+
 **Google Says Attacker Stole Code From Two Gemini A.I. Models**\
 `It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.`\
 https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html
