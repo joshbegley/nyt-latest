@@ -1,3 +1,7 @@
+**A Houseboat Floated into Logan Airport in Boston**\
+`The boat is lodged near the runways after floating in on high waters during an intense storm this week, but has not affected operations at the airport.`\
+https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html
+
 **Cuba and U.S. Face Off at U.N. Meeting**\
 `Cuban and U.S. representatives sparred at an emergency meeting of the U.N. Security Council on Tuesday. The confrontation came a day after the U.S. attacked a Cuban military installation.`\
 https://www.nytimes.com/video/world/americas/100000011370077/cuba-us-un-meeting-strikes.html
