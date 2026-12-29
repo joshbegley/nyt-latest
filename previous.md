@@ -1,3 +1,11 @@
+**Cyberattack on Publisher of the Journal Nature Stymies Scientific Research**\
+`The academic publisher’s websites are down after a cybersecurity incident on Dec. 24.`\
+https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html
+
+**Why Trump Ordered Strikes on Cuba**\
+`The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Donald Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway.`\
+https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html
+
 **I Will Be Making This Winter Salad Until the Bitter Greens Are Gone**\
 `It’s from Andy Baraghani’s beautiful (but blessedly unfussy) New Year’s Eve menu.`\
 https://www.nytimes.com/2026/12/29/dining/i-will-be-making-this-winter-salad-until-the-bitter-greens-are-gone.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/29/books/review/reissued-crime-mystery-books.htm
 **NYTSpelling Bee Answers for December 29, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/29/crosswords/spelling-bee-forum.html
-
-**New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay**\
-`New York State is regulating A.I. developers, setting rules to protect children who use chatbots and social media, and limiting lawmakers’ outside income.`\
-https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html
-
-**A Brutal Killing, a Vitriolic Response and a Fractured City**\
-`The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.`\
-https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html
 
