@@ -1,3 +1,11 @@
+**Google Says Attacker Stole Code From Two Gemini A.I. Models**\
+`It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.`\
+https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html
+
+**Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
+`The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
+https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
+
 **Google Says Attacker Stole Code From Two of Its A.I. Models**\
 `It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.`\
 https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html
