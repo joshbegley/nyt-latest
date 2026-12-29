@@ -1,4 +1,4 @@
-**Google Says Attacker Stole Code From Two of Its A.I. Models**\
+**Google Says Attacker Stole Code From Two Gemini A.I. Models**\
 `It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.`\
 https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html
 
@@ -90,8 +90,8 @@ https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
 `Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
 https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
 
-**Live Updates: World Leaders Question U.S. Rationale in Cuba Attack**\
-`(No description)`\
+**Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
+`The U.S. ambassador defended the internationally condemned strikes near Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 
 **A Visit to Bob Woodward’s House**\
