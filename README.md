@@ -1,3 +1,7 @@
+**At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana**\
+`Two planes were especially close to the Cuban capital, according to the data.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html
+
 **Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say**\
 `The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.`\
 https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/quiz/2026/12/28/bookreview/rom-com-adaptations.html
 **Meet My Favorite Noodles of 2026**\
 `I lost count of how many times I made Genevieve Ko’s dan dan noodles this year, and I show no signs of slowing down.`\
 https://www.nytimes.com/2026/12/28/dining/meet-my-favorite-noodles-of-2026.html
-
-**Trump’s Attack on Cuba Is Illegal and Undisciplined**\
-`The president’s chaotic foreign policy continues to undermine America’s national interest.`\
-https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `(No description)`\
