@@ -1,3 +1,11 @@
+**Congress Plans to Vote Next Week on Halting Military Action in Cuba**\
+`Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.`\
+https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html
+
+**The Vatican Calls Him Max, but Don’t Call Him the Pope’s Dog**\
+`Images of the 6-month-old chow chow started a media frenzy, with reporters asking if he was Pope Leo XIV’s dog. On Tuesday, the Vatican issued a clarification.`\
+https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
+
 **Video Shows Moments After Oregon Officer Fatally Shoots Woman**\
 `A video obtained by The New York Times shows the moments after a police officer fatally shot Katherine Timmerman on Dec. 15 in Burns, Ore. The officer, Dustin Beers, was placed on administrative leave while the investigation is ongoing.`\
 https://www.nytimes.com/video/us/100000011370537/oregon-police-shooting-timmerman.html
