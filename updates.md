@@ -1,3 +1,7 @@
+**What Havana’s Empty Skyscrapers Tell Us About the Path to War**\
+`Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.`\
+https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html
+
 **Today’s Wordle Hints for December 30, 2026**\
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
 https://www.nytimes.com/2026/12/29/crosswords/wordle-review-2020.html
