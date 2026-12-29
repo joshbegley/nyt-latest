@@ -190,7 +190,3 @@ https://www.nytimes.com/2026/12/29/arts/design/british-museum-george-osborne-nic
 `Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.`\
 https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html
 
-**Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria**\
-`Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.`\
-https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html
-
