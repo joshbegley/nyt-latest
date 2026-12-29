@@ -1,3 +1,7 @@
+**Hawaii’s Kilauea Volcano Produces 59th Lava Fountaining Episode**\
+`The Kilauea volcano on Hawaii’s Big Island shot fountains of lava about 650 feet into the air on Monday. It has been spewing lava periodically for two years.`\
+https://www.nytimes.com/video/us/100000011369347/hawaii-kilauea-volcano-eruption-lava.html
+
 **What Is the Guantánamo Bay Base in Cuba?**\
 `The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html

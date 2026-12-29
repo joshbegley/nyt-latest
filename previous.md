@@ -1,3 +1,7 @@
+**Hawaii’s Kilauea Volcano Produces 59th Lava Fountaining Episode**\
+`The Kilauea volcano on Hawaii’s Big Island shot fountains of lava about 650 feet into the air on Monday. It has been spewing lava periodically for two years.`\
+https://www.nytimes.com/video/us/100000011369347/hawaii-kilauea-volcano-eruption-lava.html
+
 **What Is the Guantánamo Bay Base in Cuba?**\
 `The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilitie
 **Witness in Havana Recounts Moment U.S. Attacked**\
 `A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.`\
 https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html
-
-**The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing**\
-`The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”`\
-https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `(No description)`\
