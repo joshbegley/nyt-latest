@@ -1,3 +1,7 @@
+**Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba**\
+`The former diplomat, Manuel Rocha, was sentenced to 15 years in prison after pleading guilty in 2024. The Justice Department filed a civil denaturalization action against him in May.`\
+https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html
+
 **World Leaders React to U.S. Strike on Cuba**\
 `Some American allies appeared to temper their comments about the U.S. military strikes on Cuba to avoid directly criticizing the Trump administration.`\
 https://www.nytimes.com/video/us/100000011369930/cuba-us-strike-world-leaders.html
