@@ -1,3 +1,7 @@
+**Live Updates: World Leaders Question U.S. Rationale in Cuba Attack**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
+
 **Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?**\
 `Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.`\
 https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html
