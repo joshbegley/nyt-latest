@@ -1,3 +1,15 @@
+**Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?**\
+`Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.`\
+https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html
+
+**Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety**\
+`In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.`\
+https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html
+
+**Live Updates: World Leaders Question U.S. Rationale in Cuba Attack**\
+`Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.`\
+https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
+
 **Law Experts Condemn Strike on Cuba**\
 `More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html
