@@ -1,3 +1,7 @@
+**Putin Apologized For Missile Over Finland. Here’s What We Know**\
+`A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.`\
+https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html
+
 **How to Best Help Homeless Drug Users**\
 `Readers respond to a guest essay about the dangers of supportive housing for drug users. Also: Why pollution by corporations is morally wrong.`\
 https://www.nytimes.com/2026/12/29/opinion/homeless-drug-use-programs.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo
 **What the Science Says About Manifesting Your Hopes and Dreams**\
 `Shaping your thoughts to shape your behavior works. Expecting the universe to solve your problems doesn’t.`\
 https://www.nytimes.com/2026/12/29/opinion/manifesting-resolutions-science.html
-
-**I Want to Root for the Christian Left, but It Needs to Offer More Than Words**\
-`Faith should help guide political judgments.`\
-https://www.nytimes.com/2026/12/29/opinion/christian-left-democrats.html
 
