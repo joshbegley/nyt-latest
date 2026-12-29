@@ -1,3 +1,7 @@
+**Mark Kelly: Time to Stop This Reckless President**\
+`Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.`\
+https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html
+
 **After U.S. Strikes, Cubans Worry What Comes Next**\
 `Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit
 **As Trump Defends U.S. Strikes on Cuba, He Offers Scant Evidence**\
 `An hourlong news conference by the president and other top officials provided little evidence to back up the president’s claims and left his ultimate aims unclear.`\
 https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html
-
-**Trump Asks Supreme Court to Allow Changes to Homelessness Program**\
-`A federal judge in Rhode Island blocked the administration’s efforts to shift aid away from housing subsidies in favor of treatment for mental illness and addiction.`\
-https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html
 
 **Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
