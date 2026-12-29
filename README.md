@@ -91,7 +91,7 @@ https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
 https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
-`The U.S. ambassador defended the internationally condemned strikes near Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
+`The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 
 **A Visit to Bob Woodward’s House**\
