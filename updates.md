@@ -1,0 +1,196 @@
+**Amid U.S. Strikes, Cuba Has No Good Choices**\
+`After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
+
+**Storm Pummels East Coast With Rain, Snow and Strong Winds**\
+`A storm brought flooding rains, snow and strong winds to parts of the Mid-Atlantic and the Northeast on Monday, slowing travel and causing power outages.`\
+https://www.nytimes.com/video/us/100000011369156/noreaster-storm-rain-snow-wind.html
+
+**Satellite Imagery Shows at Least Eight Buildings in Naval Facility Were Damaged or Destroyed**\
+`The buildings appear to be warehouses, offices or possibly maintenance facilities.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html
+
+**People From Around the World React to U.S. Strikes on Cuba**\
+`People in Havana condemned the U.S. strikes on a naval shipyard, while Cubans in Miami celebrated the attack. Around the world, people took to the streets to demonstrate in support of Cuba.`\
+https://www.nytimes.com/video/world/americas/100000011368287/cuba-america-strike-havana.html
+
+**After Attack on Cuba, Trump Warns: ‘We’re Not Finished’**\
+`Also, a storm batters the East Coast. Here’s the latest at the end of Monday.`\
+https://www.nytimes.com/2026/12/28/briefing/trump-cuba-attack.html
+
+**One Dead in Sikh Temple Shooting as Detained Person Is Released**\
+`The attack at the house of worship in Northern California, which also wounded five men, is not being investigated as a hate crime, the authorities said.`\
+https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html
+
+**After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’**\
+`The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
+
+**Protesters Target Arab Citizens During Antigovernment Demonstrations in Israel**\
+`Right-wing protesters have been attacking Arabs in Israel after Benjamin Netanyahu, the recently ousted prime minister, called on supporters to take to the streets against Israel’s new government.`\
+https://www.nytimes.com/video/world/middleeast/100000011368614/israel-protests-arabs-attacked.html
+
+**How DNA From 1970 Helped Crack a Long-Cold Murder Case**\
+`Investigators made an arrest nearly 57 years after the body of a teenage girl, who had been sexually assaulted and strangled, was found in Colorado.`\
+https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html
+
+**How Cold-Case Detectives Turn DNA Into Solved Crimes**\
+`There’s more hope because of forensic investigative genetic genealogy, a relatively new technique that uses DNA matches to find potential suspects.`\
+https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html
+
+**Alain Carpentier Has Died. His Surgical Innovations Saved Millions.**\
+`A French cardiac surgeon, he developed animal-tissue valves used around the world, as well as repair techniques and an artificial heart. He was 93.`\
+https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html
+
+**Atmospheric River Map: Track Rain and Snow in California, Oregon and Washington**\
+`See the current rain maps and forecasts.`\
+https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html
+
+**California Storms Bring Heavy Rain, Snow and Winds This Week**\
+`Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.`\
+https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html
+
+**Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes**\
+`It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.`\
+https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html
+
+**Protesters Around the World Demonstrate Against U.S. Strike in Cuba**\
+`Protesters in Italy, Germany, Spain and other countries around the world demonstrated against the U.S. airstrikes near Havana on Monday.`\
+https://www.nytimes.com/video/world/americas/100000011368935/cuba-global-protests-strike.html
+
+**What Trump Wants in Cuba**\
+`The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.`\
+https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html
+
+**How Well Do You Know Harry Potter? Take Our Quiz.**\
+`The long-awaited “Harry Potter” television series on HBO arrived on Friday, and many Potterheads have been waving their wands and casting spells with glee.`\
+https://www.nytimes.com/quiz/2026/12/28/arts/harry-potter-quiz.html
+
+**Trump Says Cuba Posed ‘Direct’ Threat to U.S.**\
+`President Trump accused Cuba of posing a direct military threat to the United States, as he sought to justify ordering airstrikes early Monday on a naval shipyard near Havana.`\
+https://www.nytimes.com/video/us/politics/100000011368587/us-strikes-cuba-military-donald-trump.html
+
+**Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes**\
+`After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html
+
+**Trump’s Remarks on Taiwan Hint at Major Policy Change**\
+`President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.`\
+https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html
+
+**U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says**\
+`Smaller bombs were used in the overnight attack, which was launched from outside Cuban airspace, the Joint Chiefs chairman said.`\
+https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html
+
+**U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates**\
+`The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.`\
+https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html
+
+**Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy**\
+`On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html
+
+**Trump Attacked Cuba. What Now?**\
+`In a live conversation, three Opinion contributors make sense of the U.S. strikes on Cuba and what could come next.`\
+https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html
+
+**Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat**\
+`Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html
+
+**Unclear What Comes Next For Cuba’s Leaders**\
+`After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html
+
+**Flights Banned Over Cuba as Cancellations Spread**\
+`The agency extended its ban on U.S. commercial flights through Cuban airspace until Tuesday, citing safety risks “associated with ongoing military activity.”`\
+https://www.nytimes.com/2026/12/28/travel/flight-ban-cuba-cancellations.html
+
+**‘Here We Go Again’: Anger After a U.S. Attack on Cuba**\
+`Readers react to the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.`\
+https://www.nytimes.com/2026/12/28/opinion/letters/anger-after-us-attack-on-cuba.html
+
+**Bill Gates Has Donated at Least $10 Billion to a New Nonprofit**\
+`The Microsoft founder has quietly built an organization that gives him capacity to execute his policy objectives around the globe.`\
+https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html
+
+**As Trump Defends U.S. Strikes on Cuba, He Offers Scant Evidence**\
+`An hourlong news conference by the president and other top officials provided little evidence to back up the president’s claims and left his ultimate aims unclear.`\
+https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html
+
+**Trump Asks Supreme Court to Allow Changes to Homelessness Program**\
+`A federal judge in Rhode Island blocked the administration’s efforts to shift aid away from housing subsidies in favor of treatment for mental illness and addiction.`\
+https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html
+
+**Cuban Americans in Florida Respond With Jubilation to U.S. Strikes**\
+`Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.`\
+https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html
+
+**Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight**\
+`The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country.`\
+https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html
+
+**Trump’s Strikes on Cuba Are a Cold War Trap**\
+`Trump is courting the same fate in Cuba as his Cold War predecessors: tactical failure if regime change fails, strategic failure if it succeeds, lasting damage either way.`\
+https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html
+
+**Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects**\
+`Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.`\
+https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html
+
+**Jaguars Outduel Cowboys in Shootout Game**\
+`The Jacksonville Jaguars came back in the fourth quarter to outlast the Dallas Cowboys on “Sunday Night Football.”`\
+https://www.nytimes.com/video/the-athletic/100000011368612/jaguars-outduel-cowboys-in-shootout-game.html
+
+**Kansas City’s Taylor Swift Era Has Been Good for Business**\
+`The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.`\
+https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html
+
+**Do You Know These Modern Movies Inspired by Popular Literature?**\
+`Looking for a nice romantic comedy over the holiday weekend? Try this quiz to test your knowledge and get suggestions for reading or watching.`\
+https://www.nytimes.com/quiz/2026/12/28/bookreview/rom-com-adaptations.html
+
+**Meet My Favorite Noodles of 2026**\
+`I lost count of how many times I made Genevieve Ko’s dan dan noodles this year, and I show no signs of slowing down.`\
+https://www.nytimes.com/2026/12/28/dining/meet-my-favorite-noodles-of-2026.html
+
+**Trump’s Attack on Cuba Is Illegal and Undisciplined**\
+`The president’s chaotic foreign policy continues to undermine America’s national interest.`\
+https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html
+
+**Cubans Report Strikes Targeted Industrial Site and Container Terminal**\
+`At least one person was injured, residents and workers at the industrial complex said.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html
+
+**How Transgender Sports Rules Could End Up Back at the Supreme Court**\
+`Judges recently blocked ballot measures barring transgender girls from girls’ sports teams, but advocates for the laws think they could ultimately prevail.`\
+https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html
+
+**U.S. Cities Turn to Public Power Amid Outages and Poor Service**\
+`Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.`\
+https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html
+
+**Witness in Havana Recounts Moment U.S. Attacked**\
+`A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.`\
+https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html
+
+**The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing**\
+`The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”`\
+https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html
+
+**Can This Seafood Supplier Get Schools Hooked on Fish?**\
+`American fisheries discard millions of pounds of seafood a year. Bay2Tray regards that waste as an opportunity to get fish on lunch trays. Will it work?`\
+https://www.nytimes.com/2026/12/28/dining/can-this-seafood-supplier-get-schools-hooked-on-fish.html
+
+**Trump Says U.S. Has Launched Military Strike on Cuba**\
+`President Trump said on Monday that the United States had attacked Cuba’s weapons programs and warned of more powerful strikes if Cuba retaliated. In response, Cuba announced it had broken diplomatic relations with the United States.`\
+https://www.nytimes.com/video/us/100000011368035/cuba-us-strikes-trump-military.html
+
+**Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear**\
+`A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.`\
+https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html
+
+**Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
+`(No description)`\
+https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+
