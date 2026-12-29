@@ -1,3 +1,11 @@
+**A Visit to Bob Woodward’s House**\
+`The journalist behind Watergate opens up about Deep Throat and why he hates “breaking news.”`\
+https://www.nytimes.com/2026/12/29/podcasts/a-visit-to-bob-woodwards-house.html
+
+**Exit Interview: Retiring W.N.B.A. Commissioner Cathy Engelbert**\
+`On the league’s past and future and what she hopes her legacy will mean for the next generation of women’s basketball.`\
+https://www.nytimes.com/2026/12/29/podcasts/exit-interview-retiring-wnba-commissioner-cathy-engelbert.html
+
 **What ‘Dune: Part Three’ Forgets About ‘Dune’**\
 `“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return.`\
 https://www.nytimes.com/2026/12/29/opinion/dune-three-frank-herbert.html
