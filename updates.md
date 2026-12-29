@@ -1,3 +1,27 @@
+**After U.S. Strikes, Cubans Worry What Comes Next**\
+`Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
+
+**Quote of the Day: A Progressive State Has Billions to Spend, All From Oil and Gas**\
+`Quotation of the Day for Tuesday, December 29, 2026.`\
+https://www.nytimes.com/2026/12/29/pageoneplus/quote-of-the-day-a-progressive-state-has-billions-to-spend-all-from-oil-and-gas.html
+
+**The British Museum Had a Bayeux Tapestry Bounce. Now What?**\
+`After some difficult years, the museum is riding high on its biggest blockbuster in decades. Its leaders want to convert the good will into a turnaround.`\
+https://www.nytimes.com/2026/12/29/arts/design/british-museum-george-osborne-nick-cullinan.html
+
+**2026 Was a Year of Gold-Fueled Chaos**\
+`Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.`\
+https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html
+
+**Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria**\
+`Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.`\
+https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html
+
+**Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits**\
+`We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.`\
+https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html
+
 **Trump Is Racing to Greenlight Construction Projects Before January**\
 `A planning panel is rushing to advance four proposals on New Year’s Eve — before more Democrats arrive.`\
 https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeline.html

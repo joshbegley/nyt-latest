@@ -1,3 +1,27 @@
+**After U.S. Strikes, Cubans Worry What Comes Next**\
+`Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
+
+**Quote of the Day: A Progressive State Has Billions to Spend, All From Oil and Gas**\
+`Quotation of the Day for Tuesday, December 29, 2026.`\
+https://www.nytimes.com/2026/12/29/pageoneplus/quote-of-the-day-a-progressive-state-has-billions-to-spend-all-from-oil-and-gas.html
+
+**The British Museum Had a Bayeux Tapestry Bounce. Now What?**\
+`After some difficult years, the museum is riding high on its biggest blockbuster in decades. Its leaders want to convert the good will into a turnaround.`\
+https://www.nytimes.com/2026/12/29/arts/design/british-museum-george-osborne-nick-cullinan.html
+
+**2026 Was a Year of Gold-Fueled Chaos**\
+`Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.`\
+https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html
+
+**Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria**\
+`Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.`\
+https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html
+
+**Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits**\
+`We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.`\
+https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html
+
 **Trump Is Racing to Greenlight Construction Projects Before January**\
 `A planning panel is rushing to advance four proposals on New Year’s Eve — before more Democrats arrive.`\
 https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeline.html
@@ -165,30 +189,6 @@ https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference
 **Trump Asks Supreme Court to Allow Changes to Homelessness Program**\
 `A federal judge in Rhode Island blocked the administration’s efforts to shift aid away from housing subsidies in favor of treatment for mental illness and addiction.`\
 https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html
-
-**Cuban Americans in Florida Respond With Jubilation to U.S. Strikes**\
-`Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.`\
-https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html
-
-**Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight**\
-`The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country.`\
-https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html
-
-**Trump’s Strikes on Cuba Are a Cold War Trap**\
-`Trump is courting the same fate in Cuba as his Cold War predecessors: tactical failure if regime change fails, strategic failure if it succeeds, lasting damage either way.`\
-https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html
-
-**Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects**\
-`Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.`\
-https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html
-
-**Jaguars Outduel Cowboys in Shootout Game**\
-`The Jacksonville Jaguars came back in the fourth quarter to outlast the Dallas Cowboys on “Sunday Night Football.”`\
-https://www.nytimes.com/video/the-athletic/100000011368612/jaguars-outduel-cowboys-in-shootout-game.html
-
-**Kansas City’s Taylor Swift Era Has Been Good for Business**\
-`The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.`\
-https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html
 
 **Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
