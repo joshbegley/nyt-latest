@@ -1,3 +1,7 @@
+**Live From the 10th Floor: All of 2026’s Performances at the T Magazine Office**\
+`On shoot days for T’s Live From the 10th Floor series, productivity was down but spirits were high.`\
+https://www.nytimes.com/2026/12/29/t-magazine/live-from-the-10th-floor-video-performance-series.html
+
 **Rally or Roller Coaster? What Could Make or Break Markets in 2027.**\
 `Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.`\
 https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html
@@ -82,13 +86,13 @@ https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
 `U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
 https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
 
-**When Naming an Emergency Contact Causes a Crisis of Its Own**\
-`In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
-https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
-
 **She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
 `Sisterhood is powerful.`\
 https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
+
+**When Naming an Emergency Contact Causes a Crisis of Its Own**\
+`In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
+https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
 
 **As ‘Emily in Paris’ Bids Adieu, Is It a Fond Farewell or Good Riddance?**\
 `A lavish fashion show at the Grand Palais marked the end of the Netflix series. The cast and crew expressed gratitude, but the city had mixed feelings.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/pageoneplus/quote-of-the-day-a-progressive-st
 **The British Museum Had a Bayeux Tapestry Bounce. Now What?**\
 `After some difficult years, the museum is riding high on its biggest blockbuster in decades. Its leaders want to convert the good will into a turnaround.`\
 https://www.nytimes.com/2026/12/29/arts/design/british-museum-george-osborne-nick-cullinan.html
-
-**2026 Was a Year of Gold-Fueled Chaos**\
-`Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.`\
-https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html
 

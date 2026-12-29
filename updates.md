@@ -1,3 +1,7 @@
+**Live From the 10th Floor: All of 2026’s Performances at the T Magazine Office**\
+`On shoot days for T’s Live From the 10th Floor series, productivity was down but spirits were high.`\
+https://www.nytimes.com/2026/12/29/t-magazine/live-from-the-10th-floor-video-performance-series.html
+
 **Many Cubans Worry More About Daily Survival Than Further Attacks**\
 `Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
