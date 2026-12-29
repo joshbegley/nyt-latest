@@ -1,3 +1,7 @@
+**Many Cubans Worry More About Daily Survival Than Further Attacks**\
+`Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
+
 **Most Cubans Worry More About Daily Survival Than Further Attacks**\
 `Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
