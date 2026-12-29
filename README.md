@@ -1,3 +1,19 @@
+**NYTSpelling Bee Answers for December 29, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/29/crosswords/spelling-bee-forum.html
+
+**New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay**\
+`New York State is regulating A.I. developers, setting rules to protect children who use chatbots and social media, and limiting lawmakers’ outside income.`\
+https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html
+
+**A Brutal Killing, a Vitriolic Response and a Fractured City**\
+`The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.`\
+https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html
+
+**The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?**\
+`Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City’s minimum wage. His progressive allies are frustrated that a scheduled increase was paused.`\
+https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html
+
 **Mark Kelly: Time to Stop This Reckless President**\
 `Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.`\
 https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html
@@ -177,18 +193,6 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.ht
 **Flights Banned Over Cuba as Cancellations Spread**\
 `The agency extended its ban on U.S. commercial flights through Cuban airspace until Tuesday, citing safety risks “associated with ongoing military activity.”`\
 https://www.nytimes.com/2026/12/28/travel/flight-ban-cuba-cancellations.html
-
-**‘Here We Go Again’: Anger After a U.S. Attack on Cuba**\
-`Readers react to the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.`\
-https://www.nytimes.com/2026/12/28/opinion/letters/anger-after-us-attack-on-cuba.html
-
-**Bill Gates Has Donated at Least $10 Billion to a New Nonprofit**\
-`The Microsoft founder has quietly built an organization that gives him capacity to execute his policy objectives around the globe.`\
-https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html
-
-**As Trump Defends U.S. Strikes on Cuba, He Offers Scant Evidence**\
-`An hourlong news conference by the president and other top officials provided little evidence to back up the president’s claims and left his ultimate aims unclear.`\
-https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-attack-news-conference.html
 
 **Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
