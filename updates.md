@@ -1,3 +1,7 @@
+**Mark Kelly: Time to Stop This Reckless President**\
+`Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.`\
+https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html
+
 **What We Know About the U.S. Attack on Cuba**\
 `The U.S. military attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strikes could mean for Cuba now.`\
 https://www.nytimes.com/video/world/americas/100000011368259/what-we-know-about-the-us-attack-on-cuba.html
