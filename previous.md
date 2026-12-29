@@ -1,3 +1,7 @@
+**Newsom Ally Joins California’s Top Court as It Weighs Mass Commutations**\
+`Darrell Steinberg, a former lawmaker, was confirmed to the state Supreme Court on Monday. He may be a swing vote as the court considers Gov. Gavin Newsom’s request to commute all death sentences.`\
+https://www.nytimes.com/2026/12/28/us/darrell-steinberg-california-supreme-court.html
+
 **How Trump’s Rush Into the Iran War Endangered U.S. Troops and Left Allies Exposed**\
 `Misjudging the Iranians was only part of the problem in a conflict that left service members in the cross hairs.`\
 https://www.nytimes.com/interactive/2026/12/28/us/politics/iran-war-trump-us-missteps.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html
 **Cubans Report Strikes Targeted Industrial Site and Container Terminal**\
 `At least one person was injured, residents and workers at the industrial complex said.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html
-
-**How Transgender Sports Rules Could End Up Back at the Supreme Court**\
-`Judges recently blocked ballot measures barring transgender girls from girls’ sports teams, but advocates for the laws think they could ultimately prevail.`\
-https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `(No description)`\
