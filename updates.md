@@ -1,3 +1,7 @@
+**What We Know About the U.S. Attack on Cuba**\
+`The Trump administration’s attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strike could mean for Cuba now.`\
+https://www.nytimes.com/video/world/americas/100000011368259/what-we-know-about-the-us-attack-on-cuba.html
+
 **In Striking Cuba, Trump Defies Post-Midterm Politics**\
 `The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.`\
 https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html

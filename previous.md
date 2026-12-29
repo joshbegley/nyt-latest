@@ -1,3 +1,7 @@
+**What We Know About the U.S. Attack on Cuba**\
+`The Trump administration’s attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strike could mean for Cuba now.`\
+https://www.nytimes.com/video/world/americas/100000011368259/what-we-know-about-the-us-attack-on-cuba.html
+
 **In Striking Cuba, Trump Defies Post-Midterm Politics**\
 `The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.`\
 https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html
 **Can This Seafood Supplier Get Schools Hooked on Fish?**\
 `American fisheries discard millions of pounds of seafood a year. Bay2Tray regards that waste as an opportunity to get fish on lunch trays. Will it work?`\
 https://www.nytimes.com/2026/12/28/dining/can-this-seafood-supplier-get-schools-hooked-on-fish.html
-
-**Trump Says U.S. Has Launched Military Strike on Cuba**\
-`President Trump said on Monday that the United States had attacked Cuba’s weapons programs and warned of more powerful strikes if Cuba retaliated. In response, Cuba announced it had broken diplomatic relations with the United States.`\
-https://www.nytimes.com/video/us/100000011368035/cuba-us-strikes-trump-military.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `(No description)`\
