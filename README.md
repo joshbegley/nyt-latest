@@ -50,7 +50,7 @@ https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-cal
 `Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.`\
 https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html
 
-**Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes**\
+**Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes**\
 `It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.`\
 https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html
 

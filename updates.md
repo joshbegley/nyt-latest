@@ -1,3 +1,7 @@
+**Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes**\
+`The buildings appear to be warehouses, offices or possibly maintenance facilities.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html
+
 **Amid U.S. Strikes, Cuba Has No Good Choices**\
 `After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
