@@ -1,3 +1,11 @@
+**Cyberattack on Publisher of the Journal Nature Stymies Scientific Research**\
+`The academic publisher’s websites are down after a cybersecurity incident on Dec. 24.`\
+https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html
+
+**Why Trump Ordered Strikes on Cuba**\
+`The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Donald Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway.`\
+https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html
+
 **I Will Be Making This Winter Salad Until the Bitter Greens Are Gone**\
 `It’s from Andy Baraghani’s beautiful (but blessedly unfussy) New Year’s Eve menu.`\
 https://www.nytimes.com/2026/12/29/dining/i-will-be-making-this-winter-salad-until-the-bitter-greens-are-gone.html
@@ -106,13 +114,13 @@ https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
 `U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
 https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
 
-**When Naming an Emergency Contact Causes a Crisis of Its Own**\
-`In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
-https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
-
 **She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
 `Sisterhood is powerful.`\
 https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
+
+**When Naming an Emergency Contact Causes a Crisis of Its Own**\
+`In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
+https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
 
 **As ‘Emily in Paris’ Bids Adieu, Is It a Fond Farewell or Good Riddance?**\
 `A lavish fashion show at the Grand Palais marked the end of the Netflix series. The cast and crew expressed gratitude, but the city had mixed feelings.`\
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/29/books/review/reissued-crime-mystery-books.htm
 **NYTSpelling Bee Answers for December 29, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/29/crosswords/spelling-bee-forum.html
-
-**New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay**\
-`New York State is regulating A.I. developers, setting rules to protect children who use chatbots and social media, and limiting lawmakers’ outside income.`\
-https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html
-
-**A Brutal Killing, a Vitriolic Response and a Fractured City**\
-`The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.`\
-https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html
 
