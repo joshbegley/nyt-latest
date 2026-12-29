@@ -22,12 +22,12 @@ https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
 https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
 
-**Could Trump’s Strike on Cuba Give China More Room on Taiwan?**\
+**In the U.S. Strike on Cuba, Unsettling Signals for Taiwan**\
 `Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
 https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
 
-**Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’**\
-`Many governments stopped short of directly criticizing the United States after its strikes on a naval shipyard in Havana. The U.N. Security Council planned an emergency meeting on Tuesday to discuss the attack.`\
+**Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet**\
+`U.S. allies and others tempered their criticism of the Trump administration’s strike on a naval shipyard in Havana. The U.N. Security Council planned an emergency meeting on Tuesday to discuss the attack.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 
 **A Visit to Bob Woodward’s House**\

@@ -1,3 +1,11 @@
+**In the U.S. Strike on Cuba, Unsettling Signals for Taiwan**\
+`Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
+https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
+
+**Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet**\
+`U.S. allies and others tempered their criticism of the Trump administration’s strike on a naval shipyard in Havana. The U.N. Security Council planned an emergency meeting on Tuesday to discuss the attack.`\
+https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
+
 **Cuba Libre?**\
 `We’re taking a closer look at the attacks on Cuba.`\
 https://www.nytimes.com/2026/12/29/briefing/justifying-cuba-attacks.html
