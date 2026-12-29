@@ -1,3 +1,7 @@
+**Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes**\
+`It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.`\
+https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html
+
 **Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes**\
 `The buildings appear to be warehouses, offices or possibly maintenance facilities.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html
