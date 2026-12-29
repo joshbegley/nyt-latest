@@ -194,7 +194,3 @@ https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.ht
 `A planning panel is rushing to advance four proposals on New Year’s Eve — before more Democrats arrive.`\
 https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeline.html
 
-**NYT Crossword Answers for Dec. 29, 2026**\
-`This crossword by Drew Schmenner suits just fine.`\
-https://www.nytimes.com/2026/12/28/crosswords/daily-puzzle-2026-12-29.html
-
