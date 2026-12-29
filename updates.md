@@ -1,3 +1,7 @@
+**Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence**\
+`In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud trial.`\
+https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html
+
 **Several Cuban Activists Arrested After U.S. Strike**\
 `Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html

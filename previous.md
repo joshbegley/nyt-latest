@@ -1,3 +1,7 @@
+**Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence**\
+`In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud trial.`\
+https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html
+
 **Several Cuban Activists Arrested After U.S. Strike**\
 `Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html
 **How Megaspeed Became a Conduit for Nvidia Chips to China**\
 `Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.`\
 https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html
-
-**My Stomach’s Upset. What Can I Take?**\
-`Holiday overindulging can lead to gastrointestinal discomfort. A variety of over-the-counter medications can help relieve the distress.`\
-https://www.nytimes.com/2026/12/29/well/stomach-upset-holidays-meds-diarrhea-bloating.html
 
