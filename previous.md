@@ -146,13 +146,13 @@ https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
 `U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
 https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
 
-**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
-`Sisterhood is powerful.`\
-https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
-
 **When Naming an Emergency Contact Causes a Crisis of Its Own**\
 `In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
 https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
+
+**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
+`Sisterhood is powerful.`\
+https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
 
 **As ‘Emily in Paris’ Bids Adieu, Is It a Fond Farewell or Good Riddance?**\
 `A lavish fashion show at the Grand Palais marked the end of the Netflix series. The cast and crew expressed gratitude, but the city had mixed feelings.`\
@@ -185,8 +185,4 @@ https://www.nytimes.com/2026/12/29/opinion/christian-left-democrats.html
 **They Transformed a Colonial-Style Spec House Into a Whimsical Playhouse**\
 `When they moved to the East Coast from the Bay Area, this couple turned a 4,100-foot spec house into a whimsical playhouse that is fun for the whole family.`\
 https://www.nytimes.com/2026/12/29/realestate/-2027-01-07-style-from-spec-house-to-maximalist-playhouse.html
-
-**Rich New Historical Fiction**\
-`Our columnist on four novels worth your time.`\
-https://www.nytimes.com/2026/12/29/books/review/new-historical-fiction-books.html
 
