@@ -1,3 +1,7 @@
+**Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say**\
+`Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.`\
+https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html
+
 **Why Trump Ordered Strikes on Cuba**\
 `The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway.`\
 https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html
