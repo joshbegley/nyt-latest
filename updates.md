@@ -1,3 +1,7 @@
+**Trump Is Racing to Greenlight Construction Projects Before January**\
+`A planning panel is rushing to advance four proposals on New Year’s Eve — before more Democrats arrive.`\
+https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeline.html
+
 **Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
 https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
