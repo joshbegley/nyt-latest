@@ -38,7 +38,7 @@ https://www.nytimes.com/2026/12/29/podcasts/exit-interview-retiring-wnba-commiss
 `“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return.`\
 https://www.nytimes.com/2026/12/29/opinion/dune-three-frank-herbert.html
 
-**Havana Was Once Full of Life. It Can Be Again.**\
+**What Havana’s Empty Skyscrapers Tell Us About the Path to War**\
 `Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.`\
 https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html
 
