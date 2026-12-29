@@ -1,3 +1,11 @@
+**Cuba and U.S. Face Off at U.N. Meeting**\
+`Cuban and U.S. representatives sparred at an emergency meeting of the U.N. Security Council on Tuesday. The confrontation came a day after the U.S. attacked a Cuban military installation.`\
+https://www.nytimes.com/video/world/americas/100000011370077/cuba-us-un-meeting-strikes.html
+
+**Attacking Cuba Was a Serious Mistake**\
+`”Sometimes it’s better to let problems lie than to drop bombs on them,” the columnist Nick Kristof argues in this video, in which he says the Trump administration’s choice to attack Cuba was a serious mistake.`\
+https://www.nytimes.com/video/opinion/100000011370130/attacking-cuba-was-a-serious-mistake.html
+
 **U.S. Clashes With World Leaders Over Cuba Strikes**\
 `Also, A.I. leaders are called to testify on Capitol Hill. Here’s the latest at the end of Tuesday.`\
 https://www.nytimes.com/2026/12/29/briefing/us-cuba-un-meeting-ai-testify.html
