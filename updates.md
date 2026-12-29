@@ -1,3 +1,7 @@
+**‘Trump’s Not Dumb’ vs. ‘Small-Minded Leader’: Americans on the Cuba Strike**\
+`President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.`\
+https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html
+
 **At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant**\
 `In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.`\
 https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html
