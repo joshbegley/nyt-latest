@@ -31,7 +31,7 @@ https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
 https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
 
 **Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet**\
-`U.S. allies and others tempered their criticism of the Trump administration’s strike on a naval shipyard in Havana. The U.N. Security Council planned an emergency meeting on Tuesday to discuss the attack.`\
+`U.S. allies tempered criticism of the Trump administration’s strike even as they questioned its rationale. The U.N. Security Council planned an emergency session on Tuesday to discuss the attack.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 
 **A Visit to Bob Woodward’s House**\
