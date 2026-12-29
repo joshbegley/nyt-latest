@@ -1,3 +1,7 @@
+**Most Cubans Worry More About Daily Survival Than Further Attacks**\
+`Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
+
 **Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet**\
 `U.S. allies tempered criticism of the Trump administration’s strike even as they questioned its rationale. The U.N. Security Council planned an emergency session on Tuesday to discuss the attack.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump

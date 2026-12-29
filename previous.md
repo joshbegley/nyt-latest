@@ -174,7 +174,7 @@ https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.ht
 `Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.`\
 https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html
 
-**After U.S. Strikes, Cubans Worry What Comes Next**\
+**Most Cubans Worry More About Daily Survival Than Further Attacks**\
 `Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
 
