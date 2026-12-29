@@ -1,3 +1,7 @@
+**How Trump’s Rush Into the Iran War Endangered U.S. Troops and Left Allies Exposed**\
+`Misjudging the Iranians was only part of the problem in a conflict that left service members in the cross hairs.`\
+https://www.nytimes.com/interactive/2026/12/28/us/politics/iran-war-trump-us-missteps.html
+
 **Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision**\
 `The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”`\
 https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.
 **How Transgender Sports Rules Could End Up Back at the Supreme Court**\
 `Judges recently blocked ballot measures barring transgender girls from girls’ sports teams, but advocates for the laws think they could ultimately prevail.`\
 https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html
-
-**U.S. Cities Turn to Public Power Amid Outages and Poor Service**\
-`Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.`\
-https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `(No description)`\

@@ -1,3 +1,7 @@
+**How Trump’s Rush Into the Iran War Endangered U.S. Troops and Left Allies Exposed**\
+`Misjudging the Iranians was only part of the problem in a conflict that left service members in the cross hairs.`\
+https://www.nytimes.com/interactive/2026/12/28/us/politics/iran-war-trump-us-missteps.html
+
 **Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision**\
 `The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”`\
 https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html
