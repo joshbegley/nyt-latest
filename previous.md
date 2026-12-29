@@ -1,3 +1,11 @@
+**50 Fascinating Facts of 2026**\
+`Every day, New York Times editors comb through the paper to find the most captivating details that appear on our pages. This year, we were delighted by tidbits about pigs, polar bears and panaderías.`\
+https://www.nytimes.com/2026/12/29/insider/50-fascinating-facts-of-2026.html
+
+**Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route**\
+`Rising tensions in the waterways that pass around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.`\
+https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html
+
 **Portland Names a New Villain in Its Drug Crisis: Recycling**\
 `Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.`\
 https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/29/theater/slanted-floors-billy-mcentee.html
 **6 Ways Newsom Led California That Could Shape a Presidential Campaign**\
 `From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.`\
 https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html
-
-**The Best Longevity Advice of 2026**\
-`These nine tips are backed by research and surprisingly simple.`\
-https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html
-
-**The 90-Year-Old Literary ‘It’ Girl**\
-`Dinah Brooke published four novels more than 50 years ago. She’s being celebrated for it now.`\
-https://www.nytimes.com/2026/12/29/style/dinah-brooke-books-reissued-mcnally.html
 

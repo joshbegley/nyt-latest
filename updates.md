@@ -1,3 +1,11 @@
+**50 Fascinating Facts of 2026**\
+`Every day, New York Times editors comb through the paper to find the most captivating details that appear on our pages. This year, we were delighted by tidbits about pigs, polar bears and panaderías.`\
+https://www.nytimes.com/2026/12/29/insider/50-fascinating-facts-of-2026.html
+
+**Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route**\
+`Rising tensions in the waterways that pass around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.`\
+https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html
+
 **Portland Names a New Villain in Its Drug Crisis: Recycling**\
 `Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.`\
 https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html

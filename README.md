@@ -1,9 +1,13 @@
+**Google Says Attacker Stole Code From Two of Its A.I. Models**\
+`It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.`\
+https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html
+
 **50 Fascinating Facts of 2026**\
 `Every day, New York Times editors comb through the paper to find the most captivating details that appear on our pages. This year, we were delighted by tidbits about pigs, polar bears and panaderías.`\
 https://www.nytimes.com/2026/12/29/insider/50-fascinating-facts-of-2026.html
 
 **Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route**\
-`Rising tensions in the waterways that pass around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.`\
+`Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.`\
 https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html
 
 **Portland Names a New Villain in Its Drug Crisis: Recycling**\
@@ -138,13 +142,13 @@ https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
 `U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
 https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
 
-**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
-`Sisterhood is powerful.`\
-https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
-
 **When Naming an Emergency Contact Causes a Crisis of Its Own**\
 `In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
 https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
+
+**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
+`Sisterhood is powerful.`\
+https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
 
 **As ‘Emily in Paris’ Bids Adieu, Is It a Fond Farewell or Good Riddance?**\
 `A lavish fashion show at the Grand Palais marked the end of the Netflix series. The cast and crew expressed gratitude, but the city had mixed feelings.`\
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/books/review/new-historical-fiction-books.htm
 **When the Stage Is This Small, You Can Taste the Actor’s Soup**\
 `The playwright Billy McEntee’s “Slanted Floors” moves from a small Brooklyn apartment to a bigger space in Manhattan (bigger as in a whopping audience of 30).`\
 https://www.nytimes.com/2026/12/29/theater/slanted-floors-billy-mcentee.html
-
-**6 Ways Newsom Led California That Could Shape a Presidential Campaign**\
-`From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.`\
-https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html
 
