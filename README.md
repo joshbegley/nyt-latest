@@ -1,3 +1,11 @@
+**At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant**\
+`In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.`\
+https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html
+
+**Ripple Effects From the Cuba Strikes**\
+`President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.`\
+https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html
+
 **Pup Max I: The Vatican Has a New Best Friend**\
 `Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.`\
 https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smal
 **Book Review: ‘Paradox Inc.,’ by Forrest Brazeal**\
 `“Paradox Inc.” imagines the impacts of a history-shaping technology while dissecting the corporate world that produced it.`\
 https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
-
-**How the Rush to War in Iran Led to Deadly Consequences**\
-`U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
-https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
-
-**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
-`Sisterhood is powerful.`\
-https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
 
