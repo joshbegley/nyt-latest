@@ -1,3 +1,7 @@
+**In Striking Cuba, Trump Defies Post-Midterm Politics**\
+`The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.`\
+https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html
+
 **Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes**\
 `It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.`\
 https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html
