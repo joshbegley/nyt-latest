@@ -1,3 +1,11 @@
+**Venice’s ‘Art Olympics’ Ended in November. Why Are America’s Sculptures Still There?**\
+`The U.S. Pavilion from the Venice Biennale remains filled with stranded artworks after organizers selected by Trump officials ran out of money to bring them home. It could pose a problem for the next exhibition taking the space.`\
+https://www.nytimes.com/2026/12/29/arts/venice-biennale-sculptures-return-us-pavilion.html
+
+**Dirtier Air, Dirtier Water**\
+`The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.`\
+https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html
+
 **Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence**\
 `In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud trial.`\
 https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html

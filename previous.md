@@ -1,3 +1,11 @@
+**Venice’s ‘Art Olympics’ Ended in November. Why Are America’s Sculptures Still There?**\
+`The U.S. Pavilion from the Venice Biennale remains filled with stranded artworks after organizers selected by Trump officials ran out of money to bring them home. It could pose a problem for the next exhibition taking the space.`\
+https://www.nytimes.com/2026/12/29/arts/venice-biennale-sculptures-return-us-pavilion.html
+
+**Dirtier Air, Dirtier Water**\
+`The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.`\
+https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html
+
 **Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence**\
 `In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud trial.`\
 https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html
@@ -170,23 +178,15 @@ https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
 `U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
 https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
 
-**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
-`Sisterhood is powerful.`\
-https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
-
 **When Naming an Emergency Contact Causes a Crisis of Its Own**\
 `In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
 https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
 
+**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
+`Sisterhood is powerful.`\
+https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
+
 **As ‘Emily in Paris’ Bids Adieu, Is It a Fond Farewell or Good Riddance?**\
 `A lavish fashion show at the Grand Palais marked the end of the Netflix series. The cast and crew expressed gratitude, but the city had mixed feelings.`\
 https://www.nytimes.com/2026/12/29/arts/television/emily-in-paris-season-6.html
-
-**5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate**\
-`Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.`\
-https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html
-
-**How Megaspeed Became a Conduit for Nvidia Chips to China**\
-`Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.`\
-https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html
 
