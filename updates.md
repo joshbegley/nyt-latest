@@ -1,3 +1,19 @@
+**NYTSpelling Bee Answers for December 29, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/29/crosswords/spelling-bee-forum.html
+
+**New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay**\
+`New York State is regulating A.I. developers, setting rules to protect children who use chatbots and social media, and limiting lawmakers’ outside income.`\
+https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html
+
+**A Brutal Killing, a Vitriolic Response and a Fractured City**\
+`The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.`\
+https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html
+
+**The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?**\
+`Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City’s minimum wage. His progressive allies are frustrated that a scheduled increase was paused.`\
+https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html
+
 **Mark Kelly: Time to Stop This Reckless President**\
 `Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.`\
 https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html
