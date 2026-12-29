@@ -1,3 +1,7 @@
+**What We Know About the U.S. Attack on Cuba**\
+`The U.S. military attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strikes could mean for Cuba now.`\
+https://www.nytimes.com/video/world/americas/100000011368259/what-we-know-about-the-us-attack-on-cuba.html
+
 **After U.S. Strikes, Cubans Worry What Comes Next**\
 `Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
