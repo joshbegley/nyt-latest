@@ -1,3 +1,7 @@
+**Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet**\
+`U.S. allies tempered criticism of the Trump administration’s strike even as they questioned its rationale. The U.N. Security Council planned an emergency session on Tuesday to discuss the attack.`\
+https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
+
 **Rally or Roller Coaster? What Could Make or Break Markets in 2027.**\
 `Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.`\
 https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html
