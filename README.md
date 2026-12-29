@@ -186,7 +186,3 @@ https://www.nytimes.com/2026/12/29/opinion/christian-left-democrats.html
 `When they moved to the East Coast from the Bay Area, this couple turned a 4,100-foot spec house into a whimsical playhouse that is fun for the whole family.`\
 https://www.nytimes.com/2026/12/29/realestate/-2027-01-07-style-from-spec-house-to-maximalist-playhouse.html
 
-**Rich New Historical Fiction**\
-`Our columnist on four novels worth your time.`\
-https://www.nytimes.com/2026/12/29/books/review/new-historical-fiction-books.html
-
