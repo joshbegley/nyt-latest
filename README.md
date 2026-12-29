@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
 `A storm brought flooding rains, snow and strong winds to parts of the Mid-Atlantic and the Northeast on Monday, slowing travel and causing power outages.`\
 https://www.nytimes.com/video/us/100000011369156/noreaster-storm-rain-snow-wind.html
 
-**Satellite Imagery Shows at Least Eight Buildings in Naval Facility Were Damaged or Destroyed**\
+**Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes**\
 `The buildings appear to be warehouses, offices or possibly maintenance facilities.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html
 
