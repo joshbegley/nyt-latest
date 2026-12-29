@@ -1,3 +1,11 @@
+**Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?**\
+`Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.`\
+https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html
+
+**Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety**\
+`In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.`\
+https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html
+
 **Law Experts Condemn Strike on Cuba**\
 `More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.ht
 **Mark Kelly: Time to Stop This Reckless President**\
 `Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.`\
 https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html
-
-**Many Cubans Worry More About Daily Survival Than Further Attacks**\
-`Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.`\
-https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
-
-**Quote of the Day: A Progressive State Has Billions to Spend, All From Oil and Gas**\
-`Quotation of the Day for Tuesday, December 29, 2026.`\
-https://www.nytimes.com/2026/12/29/pageoneplus/quote-of-the-day-a-progressive-state-has-billions-to-spend-all-from-oil-and-gas.html
 
