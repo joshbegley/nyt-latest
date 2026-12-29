@@ -1,3 +1,7 @@
+**In Striking Cuba, Trump Defies Post-Midterm Politics**\
+`The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.`\
+https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html
+
 **Amid U.S. Strikes, Cuba Has No Good Choices**\
 `After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/28/dining/can-this-seafood-supplier-get-schools-
 **Trump Says U.S. Has Launched Military Strike on Cuba**\
 `President Trump said on Monday that the United States had attacked Cuba’s weapons programs and warned of more powerful strikes if Cuba retaliated. In response, Cuba announced it had broken diplomatic relations with the United States.`\
 https://www.nytimes.com/video/us/100000011368035/cuba-us-strikes-trump-military.html
-
-**Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear**\
-`A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.`\
-https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html
 
 **Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders**\
 `(No description)`\
