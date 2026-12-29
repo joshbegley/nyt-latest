@@ -1,3 +1,11 @@
+**Several Cuban Activists Arrested After U.S. Strike**\
+`Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html
+
+**Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request**\
+`Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.`\
+https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html
+
 **Putin Apologized For Missile Over Finland. Here’s What We Know**\
 `A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.`\
 https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html
@@ -181,12 +189,4 @@ https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-chin
 **My Stomach’s Upset. What Can I Take?**\
 `Holiday overindulging can lead to gastrointestinal discomfort. A variety of over-the-counter medications can help relieve the distress.`\
 https://www.nytimes.com/2026/12/29/well/stomach-upset-holidays-meds-diarrhea-bloating.html
-
-**‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro**\
-`Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.`\
-https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html
-
-**What the Science Says About Manifesting Your Hopes and Dreams**\
-`Shaping your thoughts to shape your behavior works. Expecting the universe to solve your problems doesn’t.`\
-https://www.nytimes.com/2026/12/29/opinion/manifesting-resolutions-science.html
 
