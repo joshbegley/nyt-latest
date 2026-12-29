@@ -1,3 +1,7 @@
+**Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision**\
+`The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”`\
+https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html
+
 **Hawaii’s Kilauea Volcano Produces 59th Lava Fountaining Episode**\
 `The Kilauea volcano on Hawaii’s Big Island shot fountains of lava about 650 feet into the air on Monday. It has been spewing lava periodically for two years.`\
 https://www.nytimes.com/video/us/100000011369347/hawaii-kilauea-volcano-eruption-lava.html
