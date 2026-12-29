@@ -1,5 +1,9 @@
 **What Is the Guantánamo Bay Base in Cuba?**\
 `The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html
+
+**What Is the Guantánamo Bay Base in Cuba?**\
+`The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.`\
 https://www.nytimes.com/2026/12/28/world/americas/guantanamo-bay-cuba-explainer.html
 
 **What We Know About the U.S. Attack on Cuba**\
