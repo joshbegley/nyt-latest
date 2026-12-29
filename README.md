@@ -1,3 +1,7 @@
+**Young Cuban Americans Have Mixed Feelings About the U.S. Attack**\
+`Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.`\
+https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html
+
 **World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump**\
 `The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.`\
 https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-ec
 **What to Know About Elizabeth Holmes’s New Legal Fight**\
 `The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.`\
 https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html
-
-**‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea**\
-`As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.`\
-https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html
 

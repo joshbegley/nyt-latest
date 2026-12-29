@@ -1,3 +1,7 @@
+**World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump**\
+`The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.`\
+https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html
+
 **Evacuations Ordered on Hawaii’s Big Island as Kona Brush Fire Grows**\
 `At least 2,600 homes were facing a fire threat, forcing about 1,500 people to evacuate, the Federal Emergency Management Agency said.`\
 https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html
