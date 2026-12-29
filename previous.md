@@ -1,4 +1,8 @@
-**‘Trump’s Not Dumb’ vs. ‘Small-Minded Leader’: Americans on the Cuba Strike**\
+**Evacuations Ordered on Hawaii’s Big Island as Kona Brush Fire Grows**\
+`At least 2,600 homes were facing a fire threat, forcing about 1,500 people to evacuate, the Federal Emergency Management Agency said.`\
+https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html
+
+**U.S. Public Grapples With Trump’s Latest Military Action in Cuba**\
 `President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.`\
 https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html
 
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.
 **A Warm, Wet, Wild December in New York**\
 `The city has had the wettest Christmas Eve ever, followed by the wettest Dec. 28. And temperatures have been quite a bit milder than is typical for this time of year.`\
 https://www.nytimes.com/2026/12/29/nyregion/december-weather-nyc.html
-
-**How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters**\
-`The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.`\
-https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html
 
