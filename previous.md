@@ -1,3 +1,7 @@
+**Rally or Roller Coaster? What Could Make or Break Markets in 2027.**\
+`Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.`\
+https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html
+
 **Cuba Libre?**\
 `We’re taking a closer look at the attacks on Cuba.`\
 https://www.nytimes.com/2026/12/29/briefing/justifying-cuba-attacks.html
@@ -78,13 +82,13 @@ https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
 `U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
 https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
 
-**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
-`Sisterhood is powerful.`\
-https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
-
 **When Naming an Emergency Contact Causes a Crisis of Its Own**\
 `In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
 https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
+
+**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
+`Sisterhood is powerful.`\
+https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
 
 **As ‘Emily in Paris’ Bids Adieu, Is It a Fond Farewell or Good Riddance?**\
 `A lavish fashion show at the Grand Palais marked the end of the Netflix series. The cast and crew expressed gratitude, but the city had mixed feelings.`\
@@ -189,8 +193,4 @@ https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled
 **Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria**\
 `Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.`\
 https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html
-
-**Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits**\
-`We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.`\
-https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html
 

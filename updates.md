@@ -1,3 +1,7 @@
+**Rally or Roller Coaster? What Could Make or Break Markets in 2027.**\
+`Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.`\
+https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html
+
 **In the U.S. Strike on Cuba, Unsettling Signals for Taiwan**\
 `Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
 https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
