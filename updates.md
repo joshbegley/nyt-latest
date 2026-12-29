@@ -1,3 +1,23 @@
+**Today’s Wordle Hints for December 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
+https://www.nytimes.com/2026/12/29/crosswords/wordle-review-2020.html
+
+**Experts Question Trump’s Justification for Cuba Strikes, and U.S. Faces a ‘Tripledemic’**\
+`Plus, the rise of luxury water.`\
+https://www.nytimes.com/2026/12/29/podcasts/the-headlines/experts-question-trumps-justification-for-cuba-strikes-and-us-faces-a-tripledemic.html
+
+**NYT Connections Answers for December 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
+https://www.nytimes.com/2026/12/29/crosswords/connections-companion-1298.html
+
+**The U.S. Attack on Cuba**\
+`Our reporter discusses why the attack happened and what could come next.`\
+https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html
+
+**NYT Strands Hints for December 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
+https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
+
 **Could Trump’s Strike on Cuba Give China More Room on Taiwan?**\
 `Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
 https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html

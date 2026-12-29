@@ -1,3 +1,23 @@
+**Today’s Wordle Hints for December 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
+https://www.nytimes.com/2026/12/29/crosswords/wordle-review-2020.html
+
+**Experts Question Trump’s Justification for Cuba Strikes, and U.S. Faces a ‘Tripledemic’**\
+`Plus, the rise of luxury water.`\
+https://www.nytimes.com/2026/12/29/podcasts/the-headlines/experts-question-trumps-justification-for-cuba-strikes-and-us-faces-a-tripledemic.html
+
+**NYT Connections Answers for December 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
+https://www.nytimes.com/2026/12/29/crosswords/connections-companion-1298.html
+
+**The U.S. Attack on Cuba**\
+`Our reporter discusses why the attack happened and what could come next.`\
+https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html
+
+**NYT Strands Hints for December 30, 2026**\
+`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
+https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
+
 **Could Trump’s Strike on Cuba Give China More Room on Taiwan?**\
 `Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
 https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
@@ -177,24 +197,4 @@ https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeli
 **NYT Crossword Answers for Dec. 29, 2026**\
 `This crossword by Drew Schmenner suits just fine.`\
 https://www.nytimes.com/2026/12/28/crosswords/daily-puzzle-2026-12-29.html
-
-**At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana**\
-`Two planes were especially close to the Cuban capital, according to the data.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html
-
-**Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say**\
-`The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.`\
-https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html
-
-**Newsom Ally Joins California’s Top Court as It Weighs Mass Commutations**\
-`Darrell Steinberg, a former lawmaker, was confirmed to the state Supreme Court on Monday. He may be a swing vote as the court considers Gov. Gavin Newsom’s request to commute all death sentences.`\
-https://www.nytimes.com/2026/12/28/us/darrell-steinberg-california-supreme-court.html
-
-**How Trump’s Rush Into the Iran War Endangered U.S. Troops and Left Allies Exposed**\
-`Misjudging the Iranians was only part of the problem in a conflict that left service members in the cross hairs.`\
-https://www.nytimes.com/interactive/2026/12/28/us/politics/iran-war-trump-us-missteps.html
-
-**Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision**\
-`The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”`\
-https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html
 
