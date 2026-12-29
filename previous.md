@@ -1,3 +1,7 @@
+**Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’**\
+`Many governments stopped short of directly criticizing the United States after its strikes on a naval shipyard in Havana. The U.N. Security Council planned an emergency meeting on Tuesday to discuss the attack.`\
+https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
+
 **A Visit to Bob Woodward’s House**\
 `The journalist behind Watergate opens up about Deep Throat and why he hates “breaking news.”`\
 https://www.nytimes.com/2026/12/29/podcasts/a-visit-to-bob-woodwards-house.html
@@ -46,7 +50,7 @@ https://www.nytimes.com/2026/12/29/books/review/forrest-brazeal-paradox-inc.html
 `U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.`\
 https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html
 
-**For 903 Days She Didn’t See Daylight. Her Sister Didn’t Stop Fighting for Her.**\
+**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
 `Sisterhood is powerful.`\
 https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html
 **Hawaii’s Kilauea Volcano Produces 59th Lava Fountaining Episode**\
 `The Kilauea volcano on Hawaii’s Big Island shot fountains of lava about 650 feet into the air on Monday. It has been spewing lava periodically for two years.`\
 https://www.nytimes.com/video/us/100000011369347/hawaii-kilauea-volcano-eruption-lava.html
-
-**What Is the Guantánamo Bay Base in Cuba?**\
-`The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html
 

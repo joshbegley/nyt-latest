@@ -1,3 +1,11 @@
+**Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’**\
+`Many governments stopped short of directly criticizing the United States after its strikes on a naval shipyard in Havana. The U.N. Security Council planned an emergency meeting on Tuesday to discuss the attack.`\
+https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
+
+**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
+`Sisterhood is powerful.`\
+https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
+
 **A Visit to Bob Woodward’s House**\
 `The journalist behind Watergate opens up about Deep Throat and why he hates “breaking news.”`\
 https://www.nytimes.com/2026/12/29/podcasts/a-visit-to-bob-woodwards-house.html
