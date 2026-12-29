@@ -1,3 +1,7 @@
+**Trump Is Racing to Greenlight Construction Projects Before January**\
+`A planning panel is rushing to advance four proposals on New Year’s Eve — before more Democrats arrive.`\
+https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeline.html
+
 **NYT Crossword Answers for Dec. 29, 2026**\
 `This crossword by Drew Schmenner suits just fine.`\
 https://www.nytimes.com/2026/12/28/crosswords/daily-puzzle-2026-12-29.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/video/the-athletic/100000011368612/jaguars-outduel-cowbo
 **Kansas City’s Taylor Swift Era Has Been Good for Business**\
 `The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.`\
 https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html
-
-**Do You Know These Modern Movies Inspired by Popular Literature?**\
-`Looking for a nice romantic comedy over the holiday weekend? Try this quiz to test your knowledge and get suggestions for reading or watching.`\
-https://www.nytimes.com/quiz/2026/12/28/bookreview/rom-com-adaptations.html
 
 **Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana**\
 `The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.`\
