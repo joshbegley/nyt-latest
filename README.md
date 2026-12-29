@@ -1,3 +1,7 @@
+**Congress Plans to Vote Next Week on Halting Military Action in Cuba**\
+`Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.`\
+https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html
+
 **Video Shows Moments After Oregon Officer Fatally Shoots Woman**\
 `A video obtained by The New York Times shows the moments after a police officer fatally shot Katherine Timmerman on Dec. 15 in Burns, Ore. The officer, Dustin Beers, was placed on administrative leave while the investigation is ongoing.`\
 https://www.nytimes.com/video/us/100000011370537/oregon-police-shooting-timmerman.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2026/12/29/opinion/dune-three-frank-herbert.html
 **We Already Know How to Open Cuba**\
 `Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.`\
 https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html
-
-**Corrections: Dec. 29, 2026**\
-`Corrections that appeared in print on Tuesday, Dec. 29, 2026.`\
-https://www.nytimes.com/2026/12/29/pageoneplus/corrections-dec-29-2026.html
 
