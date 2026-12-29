@@ -1,3 +1,7 @@
+**Could Trump’s Strike on Cuba Give China More Room on Taiwan?**\
+`Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
+https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
+
 **Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’**\
 `Many governments stopped short of directly criticizing the United States after its strikes on a naval shipyard in Havana. The U.N. Security Council planned an emergency meeting on Tuesday to discuss the attack.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
