@@ -1,3 +1,11 @@
+**Portland Names a New Villain in Its Drug Crisis: Recycling**\
+`Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.`\
+https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html
+
+**Our Fashion Ins and Outs for 2027**\
+`Thoughts on what we want to carry into the new year and what’s best left behind.`\
+https://www.nytimes.com/2026/12/29/style/2027-in-out-fashion.html
+
 **I Backed the Cuban Revolution. It Betrayed Us.**\
 `How a revolutionary turned into a dissident.`\
 https://www.nytimes.com/2026/12/29/opinion/cuba-revolution-castro.html
