@@ -1,3 +1,11 @@
+**At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant**\
+`In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.`\
+https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html
+
+**Ripple Effects From the Cuba Strikes**\
+`President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.`\
+https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html
+
 **Pup Max I: The Vatican Has a New Best Friend**\
 `Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.`\
 https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
