@@ -1,3 +1,11 @@
+**What ‘Dune: Part Three’ Forgets About ‘Dune’**\
+`“Dune” is best understood as a novel (and a series) haunted by the specter of enchainment that is always threatening to return.`\
+https://www.nytimes.com/2026/12/29/opinion/dune-three-frank-herbert.html
+
+**Havana Was Once Full of Life. It Can Be Again.**\
+`Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.`\
+https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html
+
 **Corrections: Dec. 29, 2026**\
 `Corrections that appeared in print on Tuesday, Dec. 29, 2026.`\
 https://www.nytimes.com/2026/12/29/pageoneplus/corrections-dec-29-2026.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/world/americas/100000011368259/what-we-know-about-
 **In Striking Cuba, Trump Defies Post-Midterm Politics**\
 `The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.`\
 https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html
-
-**Amid U.S. Strikes, Cuba Has No Good Choices**\
-`After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.`\
-https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
-
-**Storm Pummels East Coast With Rain, Snow and Strong Winds**\
-`A storm brought flooding rains, snow and strong winds to parts of the Mid-Atlantic and the Northeast on Monday, slowing travel and causing power outages.`\
-https://www.nytimes.com/video/us/100000011369156/noreaster-storm-rain-snow-wind.html
 
