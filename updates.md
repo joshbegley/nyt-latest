@@ -1,3 +1,7 @@
+**Video Shows Moments After Oregon Officer Fatally Shoots Woman**\
+`A video obtained by The New York Times shows the moments after a police officer fatally shot Katherine Timmerman on Dec. 15 in Burns, Ore. The officer, Dustin Beers, was placed on administrative leave while the investigation is ongoing.`\
+https://www.nytimes.com/video/us/100000011370537/oregon-police-shooting-timmerman.html
+
 **From the Front Page: The Wounded Knee Massacre on Dec. 29, 1890**\
 `U.S. soldiers killed hundreds of Lakota men, women and children near Wounded Knee Creek on the Pine Ridge Reservation in South Dakota.`\
 https://www.nytimes.com/2026/12/29/learning/from-the-front-page-the-wounded-knee-massacre-on-dec-29-1890.html
