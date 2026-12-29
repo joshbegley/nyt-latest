@@ -1,3 +1,7 @@
+**Why Trump Ordered Strikes on Cuba**\
+`The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway.`\
+https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html
+
 **Cyberattack on Publisher of the Journal Nature Stymies Scientific Research**\
 `The academic publisher’s websites are down after a cybersecurity incident on Dec. 24.`\
 https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html
