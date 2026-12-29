@@ -1,6 +1,6 @@
 **Law Experts Condemn Strike on Cuba**\
 `More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.`\
-https://www.nytimes.com/2026/12/29/world/americas/law-experts-condemn-strike-on-cuba.html
+https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html
 
 **Live From the 10th Floor: All of 2026’s Performances at the T Magazine Office**\
 `On shoot days for T’s Live From the 10th Floor series, productivity was down but spirits were high.`\

@@ -1,5 +1,9 @@
 **Law Experts Condemn Strike on Cuba**\
 `More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html
+
+**Law Experts Condemn Strike on Cuba**\
+`More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.`\
 https://www.nytimes.com/2026/12/29/world/americas/law-experts-condemn-strike-on-cuba.html
 
 **Trump’s Strike on Cuba Could Embolden China on Taiwan**\
