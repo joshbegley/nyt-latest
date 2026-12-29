@@ -1,3 +1,7 @@
+**Young Cuban Americans Have Mixed Feelings About the U.S. Attack**\
+`Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.`\
+https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html
+
 **World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump**\
 `The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.`\
 https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html
