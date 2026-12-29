@@ -1,3 +1,7 @@
+**How to Best Help Homeless Drug Users**\
+`Readers respond to a guest essay about the dangers of supportive housing for drug users. Also: Why pollution by corporations is morally wrong.`\
+https://www.nytimes.com/2026/12/29/opinion/homeless-drug-use-programs.html
+
 **Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba**\
 `The former diplomat, Manuel Rocha, was sentenced to 15 years in prison after pleading guilty in 2024. The Justice Department filed a civil denaturalization action against him in May.`\
 https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html
