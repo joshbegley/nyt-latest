@@ -1,3 +1,7 @@
+**Pup Max I: The Vatican Has a New Best Friend**\
+`Max, a 6-month-old chow chow, was a gift to Pope Leo XIV, but is being looked after by the entire papal household, the Vatican said.`\
+https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
+
 **Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest**\
 `Olivia Kim Quinn was killed by an off-duty federal officer on Dec. 11 after an encounter at a four-way intersection led her to tail him through the city’s streets.`\
 https://www.nytimes.com/2026/12/29/us/san-francisco-road-rage-shooting-autopsy.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led
 **When Naming an Emergency Contact Causes a Crisis of Its Own**\
 `In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form.`\
 https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html
-
-**She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.**\
-`Sisterhood is powerful.`\
-https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html
 
