@@ -1,4 +1,8 @@
 **After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’**\
+`The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat posed by Havana’s weapons.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
+
+**After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’**\
 `The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.`\
 https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
 
