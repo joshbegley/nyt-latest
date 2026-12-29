@@ -1,3 +1,7 @@
+**Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say**\
+`The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.`\
+https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html
+
 **Newsom Ally Joins California’s Top Court as It Weighs Mass Commutations**\
 `Darrell Steinberg, a former lawmaker, was confirmed to the state Supreme Court on Monday. He may be a swing vote as the court considers Gov. Gavin Newsom’s request to commute all death sentences.`\
 https://www.nytimes.com/2026/12/28/us/darrell-steinberg-california-supreme-court.html
