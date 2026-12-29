@@ -1,3 +1,11 @@
+**NYT Crossword Answers for Dec. 29, 2026**\
+`This crossword by Drew Schmenner suits just fine.`\
+https://www.nytimes.com/2026/12/28/crosswords/daily-puzzle-2026-12-29.html
+
+**At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana**\
+`Two planes were especially close to the Cuban capital, according to the data.`\
+https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html
+
 **Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say**\
 `The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.`\
 https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html
