@@ -1,3 +1,11 @@
+**How a Far-Right President in France Would Deliver a New Kind of Shock to Europe**\
+`A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
+https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
+
+**Russia Strikes Ukrainian Cities Hours Before a Truce, Again**\
+`At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.`\
+https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html
+
 **The Fed, A.I. and Other Big Questions for 2027**\
 `How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.`\
 https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html
