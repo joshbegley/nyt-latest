@@ -178,13 +178,13 @@ https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.h
 `Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.`\
 https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html
 
-**A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.**\
-`In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.`\
-https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
-
 **How a Far-Right President in France Would Deliver a New Kind of Shock to Europe**\
 `A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
 https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
+
+**A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.**\
+`In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.`\
+https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
 
 **What Just Happened? Wrapping Up a Pivotal Election Year.**\
 `As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.`\
