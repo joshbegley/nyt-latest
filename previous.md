@@ -1,4 +1,8 @@
-**Rubio Spoke on Phone to Castro Grandson After U.S. Attack on Cuba**\
+**HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.**\
+`The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.`\
+https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html
+
+**Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba**\
 `Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.`\
 https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html
 
