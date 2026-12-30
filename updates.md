@@ -1,3 +1,11 @@
+**A Visual Guide to Cuba’s Leaders and Who the U.S. Could Install in Their Place**\
+`The United States wants to oust the Cuban government and install a compliant leader. That may be very difficult.`\
+https://www.nytimes.com/interactive/2026/12/30/world/americas/cuba-leaders-castro-trump.html
+
+**‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe**\
+`Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.`\
+https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html
+
 **‘Extreme’ Avalanche Threat in the Sierra as Storms Slam California**\
 `Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.`\
 https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html

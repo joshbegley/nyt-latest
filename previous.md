@@ -1,4 +1,8 @@
-**‘Extreme’ Avalanche Threat in the Sierra as Storms Slam California**\
+**A Visual Guide to Cuba’s Leaders and Who the U.S. Could Install in Their Place**\
+`The United States wants to oust the Cuban government and install a compliant leader. That may be very difficult.`\
+https://www.nytimes.com/interactive/2026/12/30/world/americas/cuba-leaders-castro-trump.html
+
+**‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe**\
 `Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.`\
 https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-ceas
 **3 Enchanting Games You May Have Missed in 2026**\
 `Queen’s Domain is an ode to an era when games were esoteric puzzle boxes. You can also revel in the mysteries of Monomoon and the absurdity of Denshattack!`\
 https://www.nytimes.com/2026/12/30/arts/queens-domain-review.html
-
-**Mark Rober’s Next Experiment? A Netflix Series**\
-`The YouTube science superstar didn’t like his earlier attempts at traditional TV. But he’s trying again with “Mark Rober’s Schooled!,” a competition show.`\
-https://www.nytimes.com/2026/12/30/arts/television/mark-rober-netflix-youtube.html
 
