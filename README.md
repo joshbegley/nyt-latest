@@ -1,3 +1,11 @@
+**FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv**\
+`The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.`\
+https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html
+
+**6 Ways of Thinking About A.I. in 2027**\
+`A handful of ideas at the start of what will be a very interesting year.`\
+https://www.nytimes.com/2026/12/30/opinion/ai-2027.html
+
 **Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles**\
 `The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.`\
 https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congr
 **Stories They Don’t Tell at the Lucas Museum**\
 `A critic says the museum leaves out too much to deserve the designation “narrative art” in its name.`\
 https://www.nytimes.com/2026/12/30/arts/design/stories-untold-at-lucas-museum.html
-
-**Meet Eldar Isgandarov, the Breakout Star of ‘The Debut' and ‘Club Kid’**\
-`In “The Debut” and “Club Kid,” Eldar Isgandarov surprised directors and audiences alike with his off-the-cuff comic sensibility.`\
-https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.html
-
-**His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes**\
-`Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
-https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
 

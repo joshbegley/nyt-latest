@@ -1,3 +1,7 @@
+**Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles**\
+`The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.`\
+https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html
+
 **Fed Officials Said Progress on Taming Inflation Had ‘Stalled’**\
 `Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.`\
 https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.ht
 **His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes**\
 `Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
 https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
-
-**A Boom in Weight Loss Drugs Has U.S. Factories Humming**\
-`Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.`\
-https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html
 
