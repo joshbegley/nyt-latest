@@ -1,3 +1,11 @@
+**NYT Crossword Answers for Dec. 30, 2026**\
+`Benjamin Panico keeps us in the loop.`\
+https://www.nytimes.com/2026/12/29/crosswords/daily-puzzle-2026-12-30.html
+
+**World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump**\
+`The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.`\
+https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html
+
 **After a Walk on the Wild Side, Tarajia Morrell Found Her Way**\
 `The writer Tarajia Morrell had her share of misadventures in New York, Los Angeles, Barcelona and beyond. Now she has settled into her calling.`\
 https://www.nytimes.com/2026/12/29/style/after-a-walk-on-the-wild-side-she-found-her-way-home.html
