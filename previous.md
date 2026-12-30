@@ -1,3 +1,7 @@
+**Lawyer Is Said to Have Targeted U.S. Diplomats for China**\
+`Also, Russia pounds Ukraine in the hours before a truce. Here’s the latest at the end of Wednesday.`\
+https://www.nytimes.com/2026/12/30/briefing/lawyer-china-spying-snapchat-settlement.html
+
 **Jury Will Not Be Sequestered for Lindsay Clancy’s Retrial, Judge Says**\
 `A judge denied a proposal to sequester jurors for Lindsay Clancy’s second trial. Ms. Clancy was charged with killing her three young children in 2023. Her first trial ended as a mistrial after the jury failed to agree on a verdict.`\
 https://www.nytimes.com/video/us/100000011372659/lindsay-clancy-retrial-jury-sequester.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-r
 **The D.S.A. Extols the Cuban Government, and Some Democrats Wince**\
 `The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”`\
 https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html
-
-**The Most Popular Food Stories of 2026**\
-`The most-read articles this year included a look at Anthony Bourdain’s coming-of-age, an exposé of abuses at Noma and many, many restaurant recommendations.`\
-https://www.nytimes.com/2026/12/30/dining/most-popular-food-stories-2026.html
 

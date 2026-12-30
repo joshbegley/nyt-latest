@@ -1,3 +1,7 @@
+**Lawyer Is Said to Have Targeted U.S. Diplomats for China**\
+`Also, Russia pounds Ukraine in the hours before a truce. Here’s the latest at the end of Wednesday.`\
+https://www.nytimes.com/2026/12/30/briefing/lawyer-china-spying-snapchat-settlement.html
+
 **Jury Will Not Be Sequestered for Lindsay Clancy’s Retrial, Judge Says**\
 `A judge denied a proposal to sequester jurors for Lindsay Clancy’s second trial. Ms. Clancy was charged with killing her three young children in 2023. Her first trial ended as a mistrial after the jury failed to agree on a verdict.`\
 https://www.nytimes.com/video/us/100000011372659/lindsay-clancy-retrial-jury-sequester.html
