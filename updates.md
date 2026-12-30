@@ -1,3 +1,31 @@
+**I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
+`The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.`\
+https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
+
+**Trump Says U.S. Is ‘Not Finished’ With Cuba, and Meta A.I. Chief’s Controversial Comments**\
+`Plus, glimmers of hope in a bad year for the environment.`\
+https://www.nytimes.com/2026/12/30/podcasts/the-headlines/trump-cuba-meta-ai.html
+
+**Is My Phone Even Trying to Get to Know the Real Me?**\
+`Uber knows where I went. Spotify knows what I listened to. Audible knows how much I read. But none of them get what really made the year worthwhile.`\
+https://www.nytimes.com/2026/12/30/opinion/phone-wrapped-year-end-personal.html
+
+**California Should Act to Protect Americans From A.I.**\
+`What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.`\
+https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html
+
+**Today’s Wordle HInts for December 31, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
+https://www.nytimes.com/2026/12/30/crosswords/wordle-review-2021.html
+
+**NYT Connections Answers for December 31, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
+https://www.nytimes.com/2026/12/30/crosswords/connections-companion-1299.html
+
+**America Is Souring on Gambling. Democrats Stand to Gain.**\
+`This should be a Republican issue.`\
+https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html
+
 **NYT Strands Hints for December 31, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
 https://www.nytimes.com/2026/12/30/crosswords/strands-sidekick-1033.html
