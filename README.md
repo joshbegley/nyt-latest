@@ -122,7 +122,7 @@ https://www.nytimes.com/2026/12/30/podcasts/the-headlines/trump-cuba-meta-ai.htm
 `Uber knows where I went. Spotify knows what I listened to. Audible knows how much I read. But none of them get what really made the year worthwhile.`\
 https://www.nytimes.com/2026/12/30/opinion/phone-wrapped-year-end-personal.html
 
-**The A.I. Risks Are Real. America Can Act Even if Trump Won’t.**\
+**We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.**\
 `What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.`\
 https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html
 
