@@ -1,3 +1,7 @@
+**Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says**\
+`Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.`\
+https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html
+
 **Open Letters: Our Opinion-Writing Contest**\
 `We invite students to write public-facing letters to people or groups about issues that matter to them. Contest dates: Feb. 17 to March 31, 2027.`\
 https://www.nytimes.com/2026/12/30/learning/open-letters-our-opinion-writing-contest.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
 **What Just Happened? Wrapping Up a Pivotal Election Year.**\
 `As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.`\
 https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html
-
-**Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce**\
-`At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.`\
-https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html
 
