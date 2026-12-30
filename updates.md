@@ -1,3 +1,7 @@
+**Supreme Court Justices Often Shielded From Increasingly Skeptical Public**\
+`A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.`\
+https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html
+
 **A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market**\
 `A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.`\
 https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html

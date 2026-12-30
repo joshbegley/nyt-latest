@@ -1,3 +1,7 @@
+**Supreme Court Justices Often Shielded From Increasingly Skeptical Public**\
+`A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.`\
+https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html
+
 **A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market**\
 `A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.`\
 https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/well/move/fitness-advice-2026.html
 **Following the Footsteps of Freud in Rome**\
 `The father of psychoanalysis traveled to the Italian capital and nearby Orvieto repeatedly in the early-20th century. The author, also a frequent visitor, decided to find out why.`\
 https://www.nytimes.com/2026/12/30/travel/freud-in-rome-and-orvieto.html
-
-**For These Book Fans, There’s Always Another Copy to Acquire**\
-`Sometimes, affection for a novel turns into a need to have it in various editions, designs and languages — even those you may not speak.`\
-https://www.nytimes.com/2026/12/30/books/review/for-these-readers-one-copy-of-a-book-wont-do.html
 
