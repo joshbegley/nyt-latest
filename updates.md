@@ -1,3 +1,7 @@
+**California Storm Threatens Heavy Rain and Flooding Through New Year’s Day**\
+`Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
+https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
+
 **FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv**\
 `The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.`\
 https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html

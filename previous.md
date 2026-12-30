@@ -134,7 +134,7 @@ https://www.nytimes.com/2026/12/30/crosswords/strands-sidekick-1033.html
 `Our host takes in a game from the biggest team in baseball.`\
 https://www.nytimes.com/2026/12/30/podcasts/the-daily/baseball-savannah-bananas.html
 
-**California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day**\
+**California Storm Threatens Heavy Rain and Flooding Through New Year’s Day**\
 `Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
 https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
 
