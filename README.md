@@ -178,7 +178,7 @@ https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.ht
 `Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
 https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
 
-**America Is Making Drugs Again. Thank GLP-1s.**\
+**A Boom in Weight Loss Drugs Has U.S. Factories Humming**\
 `Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.`\
 https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html
 
