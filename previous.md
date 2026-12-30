@@ -1,3 +1,11 @@
+**NYT Strands Hints for December 31, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
+https://www.nytimes.com/2026/12/30/crosswords/strands-sidekick-1033.html
+
+**Think Baseball Is Boring? The Savannah Bananas Are Here to Fix That. (Encore)**\
+`Our host takes in a game from the biggest team in baseball.`\
+https://www.nytimes.com/2026/12/30/podcasts/the-daily/baseball-savannah-bananas.html
+
 **In a Ceaselessly Stormy Week, California Enters Its Messiest Stretch Yet**\
 `Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
 https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.h
 **Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike**\
 `The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html
-
-**NYT Crossword Answers for Dec. 30, 2026**\
-`Benjamin Panico keeps us in the loop.`\
-https://www.nytimes.com/2026/12/29/crosswords/daily-puzzle-2026-12-30.html
-
-**After a Walk on the Wild Side, Tarajia Morrell Found Her Way**\
-`The writer Tarajia Morrell had her share of misadventures in New York, Los Angeles, Barcelona and beyond. Now she has settled into her calling.`\
-https://www.nytimes.com/2026/12/29/style/after-a-walk-on-the-wild-side-she-found-her-way-home.html
 

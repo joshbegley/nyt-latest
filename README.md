@@ -1,3 +1,31 @@
+**I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
+`The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.`\
+https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
+
+**Trump Says U.S. Is ‘Not Finished’ With Cuba, and Meta A.I. Chief’s Controversial Comments**\
+`Plus, glimmers of hope in a bad year for the environment.`\
+https://www.nytimes.com/2026/12/30/podcasts/the-headlines/trump-cuba-meta-ai.html
+
+**Is My Phone Even Trying to Get to Know the Real Me?**\
+`Uber knows where I went. Spotify knows what I listened to. Audible knows how much I read. But none of them get what really made the year worthwhile.`\
+https://www.nytimes.com/2026/12/30/opinion/phone-wrapped-year-end-personal.html
+
+**California Should Act to Protect Americans From A.I.**\
+`What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.`\
+https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html
+
+**Today’s Wordle HInts for December 31, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
+https://www.nytimes.com/2026/12/30/crosswords/wordle-review-2021.html
+
+**NYT Connections Answers for December 31, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
+https://www.nytimes.com/2026/12/30/crosswords/connections-companion-1299.html
+
+**America Is Souring on Gambling. Democrats Stand to Gain.**\
+`This should be a Republican issue.`\
+https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html
+
 **NYT Strands Hints for December 31, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
 https://www.nytimes.com/2026/12/30/crosswords/strands-sidekick-1033.html
@@ -169,32 +197,4 @@ https://www.nytimes.com/video/us/100000011371590/hawaii-brush-fire-kona.html
 **How Can Congress Help Peace in the Middle East? Acknowledge Reality.**\
 `Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.`\
 https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html
-
-**Killed at Home: The Toll of Israeli Strikes on Iran’s Civilians**\
-`A New York Times investigation has found that the Israeli military repeatedly struck targets in homes and commercial areas in Iran, killing at least 400 civilians.`\
-https://www.nytimes.com/video/world/middleeast/100000011344295/israel-iran-war-civilian-deaths-strikes.html
-
-**Cuba’s Military Suffers From Fuel Shortages and Old Equipment**\
-`The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”`\
-https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html
-
-**Quote of the Day: Altman Is Prepping at New Compound. Is It Cause for Worry?**\
-`Quotation of the Day for Wednesday, December 30, 2026.`\
-https://www.nytimes.com/2026/12/30/pageoneplus/quote-of-the-day-altman-is-prepping-at-new-compound-is-it-cause-for-worry.html
-
-**From the Front Page: A Fire Sweeps Through the Iroquois Theater in Chicago on Dec. 30, 1903**\
-`The deadliest theater blaze in U.S. history killed more than 600 people, many of them women and children attending a holiday matinee, and prompted stricter fire-safety rules.`\
-https://www.nytimes.com/2026/12/30/learning/from-the-front-page-a-fire-sweeps-through-the-iroquois-theater-in-chicago-on-dec-30-1903.html
-
-**After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles**\
-`The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”`\
-https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html
-
-**Long Before Castro, Dictators Ruled Cuba**\
-`The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.`\
-https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html
-
-**Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike**\
-`The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.`\
-https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html
 

@@ -1,3 +1,11 @@
+**NYT Strands Hints for December 31, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
+https://www.nytimes.com/2026/12/30/crosswords/strands-sidekick-1033.html
+
+**Think Baseball Is Boring? The Savannah Bananas Are Here to Fix That. (Encore)**\
+`Our host takes in a game from the biggest team in baseball.`\
+https://www.nytimes.com/2026/12/30/podcasts/the-daily/baseball-savannah-bananas.html
+
 **In a Ceaselessly Stormy Week, California Enters Its Messiest Stretch Yet**\
 `Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
 https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
