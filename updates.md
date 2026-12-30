@@ -1,3 +1,7 @@
+**Fed Officials Said Progress on Taming Inflation Had ‘Stalled’**\
+`Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.`\
+https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html
+
 **Joyce Carol Oates Apologizes for Posts Aimed at Seth Rogen**\
 `The prolific author has been active on social media in the last few years. This week, she said Rogen was “thoroughly unattractive” in “The Invite,” prompting a backlash, including by his own mother.`\
 https://www.nytimes.com/2026/12/30/style/seth-rogen-joyce-carol-oates-the-invite.html

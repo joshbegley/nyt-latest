@@ -1,3 +1,7 @@
+**Fed Officials Said Progress on Taming Inflation Had ‘Stalled’**\
+`Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.`\
+https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html
+
 **Joyce Carol Oates Apologizes for Posts Aimed at Seth Rogen**\
 `The prolific author has been active on social media in the last few years. This week, she said Rogen was “thoroughly unattractive” in “The Invite,” prompting a backlash, including by his own mother.`\
 https://www.nytimes.com/2026/12/30/style/seth-rogen-joyce-carol-oates-the-invite.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.h
 **A Boom in Weight Loss Drugs Has U.S. Factories Humming**\
 `Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.`\
 https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html
-
-**How a Far-Right President in France Would Deliver a New Kind of Shock to Europe**\
-`A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
-https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
 
