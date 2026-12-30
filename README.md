@@ -1,3 +1,11 @@
+**For These Book Fans, There’s Always Another Copy to Acquire**\
+`Sometimes, affection for a novel turns into a need to have it in various editions, designs and languages — even those you may not speak.`\
+https://www.nytimes.com/2026/12/30/books/review/for-these-readers-one-copy-of-a-book-wont-do.html
+
+**How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse**\
+`In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.`\
+https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html
+
 **NYT Spelling Bee Answers for December 30, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/30/crosswords/spelling-bee-forum.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.
 **Several Cuban Activists Arrested After U.S. Strike**\
 `Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html
-
-**Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request**\
-`Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.`\
-https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html
-
-**Putin Apologized For Missile Over Finland. Here’s What We Know**\
-`A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.`\
-https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html
 
 **Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
