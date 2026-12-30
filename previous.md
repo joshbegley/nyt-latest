@@ -1,3 +1,7 @@
+**Tiny Love Stories: ‘Minutes’Til Midnight. I Scan the Crowded Bar.’**\
+`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
+https://www.nytimes.com/2026/12/30/style/tiny-modern-love-stories-minutes-til-midnight-i-scan-the-crowded-bar.html
+
 **How Elon Musk Copied Anthropic’s A.I. and Got Caught**\
 `Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.`\
 https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html
 **The Jazz Church Welcomes All**\
 `For six decades, St. Peter’s Church in Midtown Manhattan has been fusing Lutheran liturgy and jazz music.`\
 https://www.nytimes.com/2026/12/30/arts/music/jazz-church-st-peters-manhattan.html
-
-**12 Trend Predictions for Life in 2027**\
-`What we’ll eat, wear and worry about next year.`\
-https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html
 
