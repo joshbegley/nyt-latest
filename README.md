@@ -1,3 +1,11 @@
+**Searching for Meaning in a ‘Biological Age Test’**\
+`The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.`\
+https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html
+
+**Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims**\
+`The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.`\
+https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html
+
 **Supreme Court Justices Often Shielded From Increasingly Skeptical Public**\
 `A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.`\
 https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html
 **Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026**\
 `A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.`\
 https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html
-
-**Our Favorite Fitness Tips of 2026**\
-`No matter what kind of exerciser you are, this advice can help you stay moving.`\
-https://www.nytimes.com/2026/12/30/well/move/fitness-advice-2026.html
-
-**Following the Footsteps of Freud in Rome**\
-`The father of psychoanalysis traveled to the Italian capital and nearby Orvieto repeatedly in the early-20th century. The author, also a frequent visitor, decided to find out why.`\
-https://www.nytimes.com/2026/12/30/travel/freud-in-rome-and-orvieto.html
 
