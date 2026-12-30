@@ -1,3 +1,7 @@
+**Water Bottles and Disposable Razors Help Solve a 1993 Murder, Officials Say**\
+`Using DNA evidence from household trash, investigators in Pennsylvania made an arrest in the killing of Julie Barnyock, 18, near Philadelphia.`\
+https://www.nytimes.com/2026/12/30/us/julie-barnyock-murder-arrest-pennsylvania-dna.html
+
 **Lawyer Is Said to Have Targeted U.S. Diplomats for China**\
 `Also, Russia pounds Ukraine in the hours before a truce. Here’s the latest at the end of Wednesday.`\
 https://www.nytimes.com/2026/12/30/briefing/lawyer-china-spying-snapchat-settlement.html
@@ -6,8 +10,8 @@ https://www.nytimes.com/2026/12/30/briefing/lawyer-china-spying-snapchat-settlem
 `A judge denied a proposal to sequester jurors for Lindsay Clancy’s second trial. Ms. Clancy was charged with killing her three young children in 2023. Her first trial ended as a mistrial after the jury failed to agree on a verdict.`\
 https://www.nytimes.com/video/us/100000011372659/lindsay-clancy-retrial-jury-sequester.html
 
-**A.I. Threatens Encryption Standards in Wide Use by Businesses, N.S.A. Warns**\
-`The unusual announcement added detail and urgency to a series of recent warnings. The standards at risk include some used by messaging apps, web browsing, online banking and cryptocurrency.`\
+**N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More**\
+`Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.`\
 https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html
 
 **Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/podcasts/the-daily/baseball-savannah-bananas.
 **California Storm Threatens Heavy Rain and Flooding Through New Year’s Day**\
 `Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
 https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
-
-**The D.S.A. Extols the Cuban Government, and Some Democrats Wince**\
-`The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”`\
-https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html
 
