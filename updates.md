@@ -1,3 +1,7 @@
+**How Elon Musk Copied Anthropic’s A.I. and Got Caught**\
+`Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.`\
+https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
+
 **Searching for Meaning in a ‘Biological Age Test’**\
 `The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.`\
 https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html
