@@ -1,3 +1,7 @@
+**After a Walk on the Wild Side, Tarajia Morrell Found Her Way**\
+`The writer Tarajia Morrell had her share of misadventures in New York, Los Angeles, Barcelona and beyond. Now she has settled into her calling.`\
+https://www.nytimes.com/2026/12/29/style/after-a-walk-on-the-wild-side-she-found-her-way-home.html
+
 **He Was Injured in the Cuba Strike. He’s Feeling Better Now**\
 `The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html
 **Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?**\
 `Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.`\
 https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html
-
-**Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety**\
-`In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.`\
-https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
