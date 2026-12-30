@@ -90,8 +90,8 @@ https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html
 `The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.`\
 https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html
 
-**Evacuations Ordered on Hawaii’s Big Island as Kona Brush Fire Grows**\
-`At least 2,600 homes were facing a fire threat, forcing about 1,500 people to evacuate, the Federal Emergency Management Agency said.`\
+**Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island**\
+`The fire threatened at least 2,600 homes, forcing about 1,500 people to evacuate, the authorities said.`\
 https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html
 
 **U.S. Public Grapples With Trump’s Latest Military Action in Cuba**\

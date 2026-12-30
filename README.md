@@ -1,3 +1,7 @@
+**Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike**\
+`The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html
+
 **NYT Crossword Answers for Dec. 30, 2026**\
 `Benjamin Panico keeps us in the loop.`\
 https://www.nytimes.com/2026/12/29/crosswords/daily-puzzle-2026-12-30.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cu
 **I Will Be Making This Winter Salad Until the Bitter Greens Are Gone**\
 `It’s from Andy Baraghani’s beautiful (but blessedly unfussy) New Year’s Eve menu.`\
 https://www.nytimes.com/2026/12/29/dining/i-will-be-making-this-winter-salad-until-the-bitter-greens-are-gone.html
-
-**How The New York Times Is Fact-Checking Trump on Cuba Strikes**\
-`Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.`\
-https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\

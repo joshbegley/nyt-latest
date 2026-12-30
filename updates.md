@@ -1,3 +1,7 @@
+**Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island**\
+`The fire threatened at least 2,600 homes, forcing about 1,500 people to evacuate, the authorities said.`\
+https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html
+
 **NYT Crossword Answers for Dec. 30, 2026**\
 `Benjamin Panico keeps us in the loop.`\
 https://www.nytimes.com/2026/12/29/crosswords/daily-puzzle-2026-12-30.html
