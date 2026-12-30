@@ -1,3 +1,7 @@
+**Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate**\
+`A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.`\
+https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html
+
 **My Parents Want to Stay in Our Rental Unit. Can We Charge Them?**\
 `A reader’s financial plan relies in part on income from a small dwelling on his property, but he is uncomfortable with the idea of charging his parents to use it.`\
 https://www.nytimes.com/2026/12/30/style/charging-family-rent.html
