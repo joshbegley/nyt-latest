@@ -1,3 +1,11 @@
+**Searching for Meaning in a ‘Biological Age Test’**\
+`The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.`\
+https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html
+
+**Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims**\
+`The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.`\
+https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html
+
 **Supreme Court Justices Often Shielded From Increasingly Skeptical Public**\
 `A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.`\
 https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html
