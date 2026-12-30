@@ -1,3 +1,7 @@
+**A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market**\
+`A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.`\
+https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html
+
 **My Parents Want to Stay in Our Rental Unit. Can We Charge Them?**\
 `A reader’s financial plan relies in part on income from a small dwelling on his property, but he is uncomfortable with the idea of charging his parents to use it.`\
 https://www.nytimes.com/2026/12/30/style/charging-family-rent.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/travel/freud-in-rome-and-orvieto.html
 **For These Book Fans, There’s Always Another Copy to Acquire**\
 `Sometimes, affection for a novel turns into a need to have it in various editions, designs and languages — even those you may not speak.`\
 https://www.nytimes.com/2026/12/30/books/review/for-these-readers-one-copy-of-a-book-wont-do.html
-
-**How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse**\
-`In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.`\
-https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html
 
