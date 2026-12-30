@@ -1,3 +1,11 @@
+**Trump’s Biggest Promise Was a Lie**\
+`Trump pledged to keep America out of foreign wars, arguing that war “hurts economies” and “kills people.” So why is he still sending American strikes across sovereign borders?`\
+https://www.nytimes.com/video/opinion/100000011369087/trumps-biggest-promise-was-a-lie.html
+
+**This May Be the Year of an Intelligence Explosion. Then What?**\
+`A handful of ideas at the start of what will be a very interesting year.`\
+https://www.nytimes.com/2026/12/30/opinion/ai-2027.html
+
 **Trump Administration Reinstates Mining Leases Near Boundary Waters Canoe Area**\
 `The move escalated a fight with Minnesota Democrats over a proposed mine near the Boundary Waters Canoe Area Wilderness.`\
 https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html
