@@ -1,3 +1,11 @@
+**Judge Orders Release of Nurse Ann Lawani From ICE Detention**\
+`Ann Lawani is expected to return home and resume teaching at the California university where she oversaw more than 200 nursing students.`\
+https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html
+
+**A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks**\
+`Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.`\
+https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html
+
 **California Storm Threatens Heavy Rain and Flooding Through New Year’s Day**\
 `Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
 https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
