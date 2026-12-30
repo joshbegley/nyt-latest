@@ -1,3 +1,11 @@
+**FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv**\
+`The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.`\
+https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html
+
+**6 Ways of Thinking About A.I. in 2027**\
+`A handful of ideas at the start of what will be a very interesting year.`\
+https://www.nytimes.com/2026/12/30/opinion/ai-2027.html
+
 **Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles**\
 `The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.`\
 https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html
