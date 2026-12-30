@@ -3,7 +3,7 @@
 https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html
 
 **Trump’s Biggest Promise Was a Lie**\
-`Trump pledged to keep America out of foreign wars, arguing that war “hurts economies” and “kills people.” So why is he still sending American strikes across sovereign borders?`\
+`Trump pledged to keep America out of foreign wars, arguing that war “hurts economies.” So why is he still sending American strikes across sovereign borders?`\
 https://www.nytimes.com/video/opinion/100000011369087/trumps-biggest-promise-was-a-lie.html
 
 **Tiny Oregon Town Reels Under the Spotlight After a Police Shooting**\
