@@ -1,3 +1,11 @@
+**Open Letters: Our Opinion-Writing Contest**\
+`We invite students to write public-facing letters to people or groups about issues that matter to them. Contest dates: Feb. 17 to March 31, 2027.`\
+https://www.nytimes.com/2026/12/30/learning/open-letters-our-opinion-writing-contest.html
+
+**A Boom in Weight Loss Drugs Has U.S. Factories Humming**\
+`Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.`\
+https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html
+
 **A Visual Guide to Cuba’s Leaders and Who the U.S. Could Install in Their Place**\
 `The United States wants to oust the Cuban government and install a compliant leader. That may be very difficult.`\
 https://www.nytimes.com/interactive/2026/12/30/world/americas/cuba-leaders-castro-trump.html
