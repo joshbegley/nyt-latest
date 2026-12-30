@@ -51,7 +51,7 @@ https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adopt
 https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html
 
 **Governing by Video: Mamdani Casts Himself as the Star of His First Year**\
-`Mayor Zohran Mamdani has used social media to announce policy, perpetuate feuds and create a video-fueled narrative portraying his first year as an unbridled success.`\
+`Mayor Zohran Mamdani has used social media to announce policy, continue feuds and create a video-fueled narrative portraying his first year as an unbridled success.`\
 https://www.nytimes.com/2026/12/30/nyregion/mamdani-videos-social-media.html
 
 **I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
