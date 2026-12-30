@@ -103,7 +103,7 @@ https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html
 https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html
 
 **Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island**\
-`The fire threatened at least 2,600 homes, forcing about 1,500 people to evacuate, the authorities said.`\
+`The fire prompted mandatory evacuation orders for about 950 homes and apartments, the authorities said. The cause of the fire was under investigation.`\
 https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html
 
 **U.S. Public Grapples With Trump’s Latest Military Action in Cuba**\

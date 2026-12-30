@@ -1,3 +1,7 @@
+**Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island**\
+`The fire prompted mandatory evacuation orders for about 950 homes and apartments, the authorities said. The cause of the fire was under investigation.`\
+https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html
+
 **After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles**\
 `The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”`\
 https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html
