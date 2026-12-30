@@ -1,3 +1,7 @@
+**Joyce Carol Oates Apologizes for Posts Aimed at Seth Rogen**\
+`The prolific author has been active on social media in the last few years. This week, she said Rogen was “thoroughly unattractive” in “The Invite,” prompting a backlash, including by his own mother.`\
+https://www.nytimes.com/2026/12/30/style/seth-rogen-joyce-carol-oates-the-invite.html
+
 **The Local: 5 Minnesotans to watch in 2027**\
 `Also, stories that lit up Gopher State group chats.`\
 https://www.nytimes.com/2026/12/30/briefing/the-local-5-minnesotans-to-watch-in-2027.html

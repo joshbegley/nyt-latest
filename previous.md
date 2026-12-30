@@ -1,3 +1,7 @@
+**Joyce Carol Oates Apologizes for Posts Aimed at Seth Rogen**\
+`The prolific author has been active on social media in the last few years. This week, she said Rogen was “thoroughly unattractive” in “The Invite,” prompting a backlash, including by his own mother.`\
+https://www.nytimes.com/2026/12/30/style/seth-rogen-joyce-carol-oates-the-invite.html
+
 **The Local: 5 Minnesotans to watch in 2027**\
 `Also, stories that lit up Gopher State group chats.`\
 https://www.nytimes.com/2026/12/30/briefing/the-local-5-minnesotans-to-watch-in-2027.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.
 **How a Far-Right President in France Would Deliver a New Kind of Shock to Europe**\
 `A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
 https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
-
-**A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.**\
-`In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.`\
-https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
 
