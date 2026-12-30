@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 30, 2026**\
+`Benjamin Panico keeps us in the loop.`\
+https://www.nytimes.com/2026/12/29/crosswords/daily-puzzle-2026-12-30.html
+
 **After a Walk on the Wild Side, Tarajia Morrell Found Her Way**\
 `The writer Tarajia Morrell had her share of misadventures in New York, Los Angeles, Barcelona and beyond. Now she has settled into her calling.`\
 https://www.nytimes.com/2026/12/29/style/after-a-walk-on-the-wild-side-she-found-her-way-home.html
@@ -83,7 +87,7 @@ https://www.nytimes.com/2026/12/29/learning/from-the-front-page-the-wounded-knee
 https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html
 
 **World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump**\
-`The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.`\
+`The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.`\
 https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html
 
 **Evacuations Ordered on Hawaii’s Big Island as Kona Brush Fire Grows**\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/29/dining/i-will-be-making-this-winter-salad-unt
 **How The New York Times Is Fact-Checking Trump on Cuba Strikes**\
 `Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.`\
 https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html
-
-**Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?**\
-`Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.`\
-https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
