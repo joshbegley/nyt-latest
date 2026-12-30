@@ -1,3 +1,11 @@
+**Killed at Home: The Toll of Israeli Strikes on Iran’s Civilians**\
+`A New York Times investigation has found that the Israeli military repeatedly struck targets in homes and commercial areas in Iran, killing at least 400 civilians.`\
+https://www.nytimes.com/video/world/middleeast/100000011344295/israel-iran-war-civilian-deaths-strikes.html
+
+**He Was Injured in the Cuba Strike. He’s Feeling Better Now**\
+`The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html
+
 **Cuba’s Military Suffers From Fuel Shortages and Old Equipment**\
 `The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”`\
 https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html

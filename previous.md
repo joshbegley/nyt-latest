@@ -1,3 +1,7 @@
+**Killed at Home: The Toll of Israeli Strikes on Iran’s Civilians**\
+`A New York Times investigation has found that the Israeli military repeatedly struck targets in homes and commercial areas in Iran, killing at least 400 civilians.`\
+https://www.nytimes.com/video/world/middleeast/100000011344295/israel-iran-war-civilian-deaths-strikes.html
+
 **Cuba’s Military Suffers From Fuel Shortages and Old Equipment**\
 `The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”`\
 https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html
@@ -31,7 +35,7 @@ https://www.nytimes.com/2026/12/29/crosswords/daily-puzzle-2026-12-30.html
 https://www.nytimes.com/2026/12/29/style/after-a-walk-on-the-wild-side-she-found-her-way-home.html
 
 **He Was Injured in the Cuba Strike. He’s Feeling Better Now**\
-`The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.`\
+`The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html
 
 **‘Act of War’: Mamdani’s Cuba Remarks Reflect a Mayor’s Global Interests**\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shippi
 **Portland Names a New Villain in Its Drug Crisis: Recycling**\
 `Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.`\
 https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html
-
-**Our Fashion Ins and Outs for 2027**\
-`Thoughts on what we want to carry into the new year and what’s best left behind.`\
-https://www.nytimes.com/2026/12/29/style/2027-in-out-fashion.html
 
 **Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
