@@ -1,3 +1,7 @@
+**The Fed, A.I. and Other Big Questions for 2027**\
+`How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.`\
+https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html
+
 **Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93**\
 `Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.`\
 https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/30/nyregion/renita-edmond-empire-sta
 **How Mayor Mamdani Uses Video to Govern**\
 `Mayor Zohran Mamdani of New York City uses viral social media videos for policy and politics, to shape his narratives and sidestep traditional news media. Our City Hall bureau chief, Dana Rubinstein, takes a look at his strategies.`\
 https://www.nytimes.com/video/nyregion/100000011352209/how-mayor-mamdani-uses-video-to-govern.html
-
-**He Moved to Ohio to Die. Then an Odd Thing Happened.**\
-`Brian Cahill had accepted that prostate cancer was going to end his life. Now he’s not so sure about that — or how to handle having a future.`\
-https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html
 
