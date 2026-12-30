@@ -1,3 +1,7 @@
+**In a Ceaselessly Stormy Week, California Enters Its Messiest Stretch Yet**\
+`Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
+https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
+
 **The D.S.A. Extols the Cuban Government, and Some Democrats Wince**\
 `The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”`\
 https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/29/crosswords/daily-puzzle-2026-12-30.html
 **After a Walk on the Wild Side, Tarajia Morrell Found Her Way**\
 `The writer Tarajia Morrell had her share of misadventures in New York, Los Angeles, Barcelona and beyond. Now she has settled into her calling.`\
 https://www.nytimes.com/2026/12/29/style/after-a-walk-on-the-wild-side-she-found-her-way-home.html
-
-**He Was Injured in the Cuba Strike. He’s Feeling Better Now**\
-`The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.`\
-https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html
 
