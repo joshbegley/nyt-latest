@@ -1,3 +1,7 @@
+**Trump’s Biggest Promise Was a Lie**\
+`Trump pledged to keep America out of foreign wars, arguing that war “hurts economies.” So why is he still sending American strikes across sovereign borders?`\
+https://www.nytimes.com/video/opinion/100000011369087/trumps-biggest-promise-was-a-lie.html
+
 **Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines**\
 `A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.`\
 https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html
