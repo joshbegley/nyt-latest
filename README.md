@@ -54,7 +54,7 @@ https://www.nytimes.com/2026/12/30/crosswords/strands-sidekick-1033.html
 `Our host takes in a game from the biggest team in baseball.`\
 https://www.nytimes.com/2026/12/30/podcasts/the-daily/baseball-savannah-bananas.html
 
-**In a Ceaselessly Stormy Week, California Enters Its Messiest Stretch Yet**\
+**California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day**\
 `Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
 https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
 
@@ -142,9 +142,9 @@ https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
 `As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.`\
 https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html
 
-**Russia Strikes Ukrainian Cities Hours Before a Truce, Again**\
+**Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce**\
 `At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.`\
-https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html
+https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html
 
 **3 Enchanting Games You May Have Missed in 2026**\
 `Queen’s Domain is an ode to an era when games were esoteric puzzle boxes. You can also revel in the mysteries of Monomoon and the absurdity of Denshattack!`\
