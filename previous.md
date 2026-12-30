@@ -1,3 +1,11 @@
+**He Was Injured in the Cuba Strike. He’s Feeling Better Now**\
+`The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html
+
+**‘Act of War’: Mamdani’s Cuba Remarks Reflect a Mayor’s Global Interests**\
+`In his denunciation of the Trump administration’s attack on Cuba, Mayor Zohran Mamdani of New York highlighted his leftist views of international affairs.`\
+https://www.nytimes.com/2026/12/29/nyregion/mamdani-cuba-criticism-iran-trump.html
+
 **Leaders of Sikh Temple Say Shooting Stemmed From a Rivalry**\
 `The leaders of the temple in Northern California added that its members had no connection to the attack this week, which killed one and wounded five others.`\
 https://www.nytimes.com/2026/12/29/us/skih-temple-shooting-california.html
@@ -185,14 +193,6 @@ https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html
 **Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety**\
 `In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.`\
 https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html
-
-**Law Experts Condemn Strike on Cuba**\
-`More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.`\
-https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html
-
-**Live From the 10th Floor: All of 2026’s Performances at the T Magazine Office**\
-`On shoot days for T’s Live From the 10th Floor series, productivity was down but spirits were high.`\
-https://www.nytimes.com/2026/12/29/t-magazine/live-from-the-10th-floor-video-performance-series.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\

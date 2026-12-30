@@ -1,3 +1,11 @@
+**He Was Injured in the Cuba Strike. He’s Feeling Better Now**\
+`The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html
+
+**‘Act of War’: Mamdani’s Cuba Remarks Reflect a Mayor’s Global Interests**\
+`In his denunciation of the Trump administration’s attack on Cuba, Mayor Zohran Mamdani of New York highlighted his leftist views of international affairs.`\
+https://www.nytimes.com/2026/12/29/nyregion/mamdani-cuba-criticism-iran-trump.html
+
 **Leaders of Sikh Temple Say Shooting Stemmed From a Rivalry**\
 `The leaders of the temple in Northern California added that its members had no connection to the attack this week, which killed one and wounded five others.`\
 https://www.nytimes.com/2026/12/29/us/skih-temple-shooting-california.html
