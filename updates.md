@@ -1,3 +1,7 @@
+**A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market**\
+`A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.`\
+https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html
+
 **Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate**\
 `A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.`\
 https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html
