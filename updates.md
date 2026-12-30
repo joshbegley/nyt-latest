@@ -1,3 +1,7 @@
+**We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.**\
+`What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.`\
+https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html
+
 **The Lives They Lived**\
 `Remembering six people we lost in 2026 who changed how we see, hear and live.`\
 https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html
