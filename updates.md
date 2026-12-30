@@ -1,3 +1,7 @@
+**After a Walk on the Wild Side, Tarajia Morrell Found Her Way**\
+`The writer Tarajia Morrell had her share of misadventures in New York, Los Angeles, Barcelona and beyond. Now she has settled into her calling.`\
+https://www.nytimes.com/2026/12/29/style/after-a-walk-on-the-wild-side-she-found-her-way-home.html
+
 **He Was Injured in the Cuba Strike. He’s Feeling Better Now**\
 `The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html
