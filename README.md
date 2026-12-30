@@ -1,3 +1,7 @@
+**Behind Trump’s Western Hemisphere Power Play**\
+`The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.`\
+https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html
+
 **Is Cuba Exporting ‘Woke’ to America?**\
 `What does Trump have against Cuba? In a live conversation on “The Opinions,” the columnist Lydia Polgreen explores what a State Department report portraying Cuba as a national security threat reveals about the administration’s view of any power that stands up to America.`\
 https://www.nytimes.com/video/opinion/100000011370145/is-cuba-exporting-woke-to-america.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/29/crosswords/wordle-review-2020.html
 **Experts Question Trump’s Justification for Cuba Strikes, and U.S. Faces a ‘Tripledemic’**\
 `Plus, the rise of luxury water.`\
 https://www.nytimes.com/2026/12/29/podcasts/the-headlines/experts-question-trumps-justification-for-cuba-strikes-and-us-faces-a-tripledemic.html
-
-**NYT Connections Answers for December 30, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
-https://www.nytimes.com/2026/12/29/crosswords/connections-companion-1298.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
