@@ -1,3 +1,7 @@
+**The Year in Photos**\
+`We look back on some of the best images captured by Times photojournalists.`\
+https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html
+
 **Governing by Video: Mamdani Casts Himself as the Star of His First Year**\
 `Mayor Zohran Mamdani has used social media to announce policy, perpetuate feuds and create a video-fueled narrative portraying his first year as an unbridled success.`\
 https://www.nytimes.com/2026/12/30/nyregion/mamdani-videos-social-media.html
@@ -10,7 +14,7 @@ https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
 `Plus, glimmers of hope in a bad year for the environment.`\
 https://www.nytimes.com/2026/12/30/podcasts/the-headlines/trump-cuba-meta-ai.html
 
-**Is My Phone Even Trying to Get to Know the Real Me?**\
+**What My Phone Will Never Know About Me**\
 `Uber knows where I went. Spotify knows what I listened to. Audible knows how much I read. But none of them get what really made the year worthwhile.`\
 https://www.nytimes.com/2026/12/30/opinion/phone-wrapped-year-end-personal.html
 
@@ -22,13 +26,13 @@ https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.h
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
 https://www.nytimes.com/2026/12/30/crosswords/wordle-review-2021.html
 
-**NYT Connections Answers for December 31, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
-https://www.nytimes.com/2026/12/30/crosswords/connections-companion-1299.html
-
 **America Is Souring on Gambling. Democrats Stand to Gain.**\
 `This should be a Republican issue.`\
 https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html
+
+**NYT Connections Answers for December 31, 2026**\
+`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
+https://www.nytimes.com/2026/12/30/crosswords/connections-companion-1299.html
 
 **NYT Strands Hints for December 31, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahi
 **Once Taboo, Nuclear Power Gains Unfamiliar Allies: Democratic Governors**\
 `For the first time in more than half a century, New Jersey is preparing to open the door to construction of an advanced nuclear reactor.`\
 https://www.nytimes.com/2026/12/30/nyregion/new-jersey-nuclear-power-sherrill.html
-
-**Emergency Responders Battle Kona Brush Fire in Hawaii**\
-`A brush fire in the Kona region of Hawaii’s Big Island had spread to about 1,200 acres on Tuesday, a day after it started, the authorities said.`\
-https://www.nytimes.com/video/us/100000011371590/hawaii-brush-fire-kona.html
 

@@ -1,3 +1,11 @@
+**The Year in Photos**\
+`We look back on some of the best images captured by Times photojournalists.`\
+https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html
+
+**What My Phone Will Never Know About Me**\
+`Uber knows where I went. Spotify knows what I listened to. Audible knows how much I read. But none of them get what really made the year worthwhile.`\
+https://www.nytimes.com/2026/12/30/opinion/phone-wrapped-year-end-personal.html
+
 **Governing by Video: Mamdani Casts Himself as the Star of His First Year**\
 `Mayor Zohran Mamdani has used social media to announce policy, perpetuate feuds and create a video-fueled narrative portraying his first year as an unbridled success.`\
 https://www.nytimes.com/2026/12/30/nyregion/mamdani-videos-social-media.html
