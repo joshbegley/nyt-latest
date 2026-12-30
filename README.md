@@ -1,3 +1,11 @@
+**Rubio Spoke on Phone to Castro Grandson After U.S. Attack on Cuba**\
+`Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.`\
+https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html
+
+**Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive**\
+`The president provided no evidence for his assertions that Cuba funded Black Lives Matter and demonstrations in Minnesota. But they reflected administration thinking that Cuba nurtures the American left.`\
+https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html
+
 **Behind Trump’s Western Hemisphere Power Play**\
 `The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.`\
 https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html
@@ -177,14 +185,6 @@ https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027
 **Cuba Libre?**\
 `We’re taking a closer look at the attacks on Cuba.`\
 https://www.nytimes.com/2026/12/29/briefing/justifying-cuba-attacks.html
-
-**Today’s Wordle Hints for December 30, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
-https://www.nytimes.com/2026/12/29/crosswords/wordle-review-2020.html
-
-**Experts Question Trump’s Justification for Cuba Strikes, and U.S. Faces a ‘Tripledemic’**\
-`Plus, the rise of luxury water.`\
-https://www.nytimes.com/2026/12/29/podcasts/the-headlines/experts-question-trumps-justification-for-cuba-strikes-and-us-faces-a-tripledemic.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\

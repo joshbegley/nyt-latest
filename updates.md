@@ -1,3 +1,23 @@
+**Behind Trump’s Western Hemisphere Power Play**\
+`The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.`\
+https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html
+
+**Is Cuba Exporting ‘Woke’ to America?**\
+`What does Trump have against Cuba? In a live conversation on “The Opinions,” the columnist Lydia Polgreen explores what a State Department report portraying Cuba as a national security threat reveals about the administration’s view of any power that stands up to America.`\
+https://www.nytimes.com/video/opinion/100000011370145/is-cuba-exporting-woke-to-america.html
+
+**Xi Jinping Is Creating a Succession Crisis for China**\
+`The Chinese leader’s relentless purges might make China ungovernable.`\
+https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html
+
+**A Houseboat Floated into Logan Airport in Boston**\
+`A houseboat is lodged near the runways at Boston Logan after floating in on high waters during an intense storm this week.`\
+https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html
+
+**I Was a Cuban Revolutionary. I Never Imagined the Misery It Would Bring.**\
+`The Cuban dream died long ago.`\
+https://www.nytimes.com/2026/12/29/opinion/cuba-revolution-castro.html
+
 **Trump’s Cuba Gamble**\
 `President Trump has been hinting at an attack on Cuba for weeks. But why now? In a live conversation on “The Opinions,” the historian Michael Bustamante explains the historical significance of the timing and why Trump may want to act before a Democratic Congress takes office.`\
 https://www.nytimes.com/video/opinion/100000011370139/trumps-cuba-gamble.html
