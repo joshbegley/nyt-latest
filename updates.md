@@ -1,3 +1,7 @@
+**Trump’s Cuba Gamble**\
+`President Trump has been hinting at an attack on Cuba for weeks. But why now? In a live conversation on “The Opinions,” the historian Michael Bustamante explains the historical significance of the timing and why Trump may want to act before a Democratic Congress takes office.`\
+https://www.nytimes.com/video/opinion/100000011370139/trumps-cuba-gamble.html
+
 **A Houseboat Floated into Logan Airport in Boston**\
 `The boat is lodged near the runways after floating in on high waters during an intense storm this week, but has not affected operations at the airport.`\
 https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html

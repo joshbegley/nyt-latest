@@ -1,3 +1,7 @@
+**Trump’s Cuba Gamble**\
+`President Trump has been hinting at an attack on Cuba for weeks. But why now? In a live conversation on “The Opinions,” the historian Michael Bustamante explains the historical significance of the timing and why Trump may want to act before a Democratic Congress takes office.`\
+https://www.nytimes.com/video/opinion/100000011370139/trumps-cuba-gamble.html
+
 **A Houseboat Floated into Logan Airport in Boston**\
 `The boat is lodged near the runways after floating in on high waters during an intense storm this week, but has not affected operations at the airport.`\
 https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html
 **NYT Strands Hints for December 30, 2026**\
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
 https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
-
-**Trump’s Strike on Cuba Could Embolden China on Taiwan**\
-`Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.`\
-https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
