@@ -1,3 +1,11 @@
+**Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex**\
+`The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.`\
+https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html
+
+**Tiny Love Stories: ‘Minutes ’Til Midnight. I Scan the Crowded Bar.’**\
+`Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
+https://www.nytimes.com/2026/12/30/style/tiny-modern-love-stories-minutes-til-midnight-i-scan-the-crowded-bar.html
+
 **Tiny Love Stories: ‘Minutes’Til Midnight. I Scan the Crowded Bar.’**\
 `Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
 https://www.nytimes.com/2026/12/30/style/tiny-modern-love-stories-minutes-til-midnight-i-scan-the-crowded-bar.html
