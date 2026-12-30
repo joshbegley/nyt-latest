@@ -1,3 +1,127 @@
+**The D.S.A. Extols the Cuban Government, and Some Democrats Wince**\
+`The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”`\
+https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html
+
+**The Most Popular Food Stories of 2026**\
+`The most-read articles this year included a look at Anthony Bourdain’s coming-of-age, an exposé of abuses at Noma and many, many restaurant recommendations.`\
+https://www.nytimes.com/2026/12/30/dining/most-popular-food-stories-2026.html
+
+**Corrections: Dec. 30, 2026**\
+`No corrections appeared in print on Wednesday, Dec. 30, 2026.`\
+https://www.nytimes.com/2026/12/30/pageoneplus/corrections-dec-30-2026.html
+
+**Restaurant Review: Brasserie Boulud in New York**\
+`Brasserie Boulud swallowed up Bar Boulud and Boulud Sud, leaving Lincoln Center with a bistro that offers familiar highs and unfamiliar lows.`\
+https://www.nytimes.com/2026/12/30/dining/restaurant-review-brasserie-boulud-nyc.html
+
+**Winter Has Arrived. Do You Have Your Parka?**\
+`These men’s styles will equip you to face the cold with courage and even swagger.`\
+https://www.nytimes.com/2026/12/30/t-magazine/mens-parkas.html
+
+**A Year in New York in Pictures**\
+`A look back at some of the photos that defined the city in 2026.`\
+https://www.nytimes.com/2026/12/30/nyregion/pictures-2026-nyc.html
+
+**‘Goodbye South, Goodbye’: On a Road to Nowhere**\
+`Hou Hsiao-hsien’s action-packed film was poorly received at Cannes, but a new 4K restoration brings it into the new year with a bang.`\
+https://www.nytimes.com/2026/12/30/movies/goodbye-south-goodbye-film-lincoln-center.html
+
+**Which $500,000 Home Would You Choose?**\
+`This week’s properties are in Baltimore, Warwick, R.I., and Nashville.`\
+https://www.nytimes.com/2026/12/30/realestate/which-500000-home-would-you-choose.html
+
+**A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang**\
+`Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.`\
+https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html
+
+**Where the Fashion Designer Rachel Scott Goes to Unwind**\
+`In a 2026 filled with work trips, the Proenza Schouler creative director escaped to Grenada and Jamaica.`\
+https://www.nytimes.com/2026/12/30/t-magazine/rachel-scott-travel.html
+
+**New Thrillers Taut With Treachery and Suspense**\
+`Our columnist on three excellent new books.`\
+https://www.nytimes.com/2026/12/30/books/review/new-thriller-books.html
+
+**The Best TV Pairs of 2026**\
+`Many shows this year featured multilayered portrayals of complex relationships. These were 10 of the best.`\
+https://www.nytimes.com/2026/12/30/arts/television/the-best-tv-pairs-of-2026.html
+
+**The Latest Luxury Apartment Perk? A Celebrity Connection**\
+`Real estate developers are enlisting athletes, chefs and other stars who not only lend their names, but their expertise, to state-of-the-art amenities.`\
+https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html
+
+**After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans**\
+`The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill.`\
+https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html
+
+**Stories They Don’t Tell at the Lucas Museum**\
+`A critic says the museum leaves out too much to deserve the designation “narrative art” in its name.`\
+https://www.nytimes.com/2026/12/30/arts/design/stories-untold-at-lucas-museum.html
+
+**Meet Eldar Isgandarov, the Breakout Star of ‘The Debut' and ‘Club Kid’**\
+`In “The Debut” and “Club Kid,” Eldar Isgandarov surprised directors and audiences alike with his off-the-cuff comic sensibility.`\
+https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.html
+
+**He Helped Beat Back Heroin, but Worries About the Next Drug War**\
+`Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
+https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
+
+**America Is Making Drugs Again. Thank GLP-1s.**\
+`Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.`\
+https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html
+
+**A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.**\
+`In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.`\
+https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
+
+**A Far-Right Ascent in France Casts a Shadow Over the European Project**\
+`The election of Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
+https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
+
+**What Just Happened? Wrapping Up a Pivotal Election Year.**\
+`As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.`\
+https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html
+
+**Russia Strikes Ukrainian Cities Hours Before a Truce, Again**\
+`At least nine regions of the country reported major power cuts as Russia tries to break the backs of cities by shutting off the heat and electricity.`\
+https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html
+
+**3 Enchanting Games You May Have Missed in 2026**\
+`Queen’s Domain is an ode to an era when games were esoteric puzzle boxes. You can also revel in the mysteries of Monomoon and the absurdity of Denshattack!`\
+https://www.nytimes.com/2026/12/30/arts/queens-domain-review.html
+
+**Mark Rober’s Next Experiment? A Netflix Series**\
+`The YouTube science superstar didn’t like his earlier attempts at traditional TV. But he’s trying again with “Mark Rober’s Schooled!,” a competition show.`\
+https://www.nytimes.com/2026/12/30/arts/television/mark-rober-netflix-youtube.html
+
+**Books by New York Times Journalists in 2026**\
+`On top of editing, reporting, researching and writing for the organization, many colleagues also published a book this year.`\
+https://www.nytimes.com/2026/12/30/books/review/nyt-journalists-books.html
+
+**Work Requirements Are Coming for Medicaid. Are Families Ready?**\
+`A wave of states  will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls, but they expect “chaos.”`\
+https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html
+
+**The Jazz Church Welcomes All**\
+`For six decades, St. Peter’s Church in Midtown Manhattan has been fusing Lutheran liturgy and jazz music.`\
+https://www.nytimes.com/2026/12/30/arts/music/jazz-church-st-peters-manhattan.html
+
+**12 Trend Predictions for Life in 2027**\
+`What we’ll eat, wear and worry about next year.`\
+https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html
+
+**Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026**\
+`A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.`\
+https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html
+
+**Our Favorite Fitness Tips of 2026**\
+`No matter what kind of exerciser you are, this advice can help you stay moving.`\
+https://www.nytimes.com/2026/12/30/well/move/fitness-advice-2026.html
+
+**Following the Footsteps of Freud in Rome**\
+`The father of psychoanalysis traveled to the Italian capital and nearby Orvieto repeatedly in the early-20th century. The author, also a frequent visitor, decided to find out why.`\
+https://www.nytimes.com/2026/12/30/travel/freud-in-rome-and-orvieto.html
+
 **For These Book Fans, There’s Always Another Copy to Acquire**\
 `Sometimes, affection for a novel turns into a need to have it in various editions, designs and languages — even those you may not speak.`\
 https://www.nytimes.com/2026/12/30/books/review/for-these-readers-one-copy-of-a-book-wont-do.html
@@ -73,128 +197,4 @@ https://www.nytimes.com/2026/12/29/style/after-a-walk-on-the-wild-side-she-found
 **He Was Injured in the Cuba Strike. He’s Feeling Better Now**\
 `The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.`\
 https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html
-
-**‘Act of War’: Mamdani’s Cuba Remarks Reflect a Mayor’s Global Interests**\
-`In his denunciation of the Trump administration’s attack on Cuba, Mayor Zohran Mamdani of New York highlighted his leftist views of international affairs.`\
-https://www.nytimes.com/2026/12/29/nyregion/mamdani-cuba-criticism-iran-trump.html
-
-**Leaders of Sikh Temple Say Shooting Stemmed From a Rivalry**\
-`The leaders of the temple in Northern California added that its members had no connection to the attack this week, which killed one and wounded five others.`\
-https://www.nytimes.com/2026/12/29/us/skih-temple-shooting-california.html
-
-**U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders**\
-`The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.`\
-https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html
-
-**Dogs Escape From Brooklyn Kennel, and 2 Are Killed by Cars**\
-`Dog owners on vacation got shocking calls telling them their pets had run out of a boarding facility. Video shows that gates were not secured.`\
-https://www.nytimes.com/2026/12/29/nyregion/brooklyn-kennel-dogs-escape-killed.html
-
-**HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.**\
-`The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.`\
-https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html
-
-**Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba**\
-`Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.`\
-https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html
-
-**Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive**\
-`The president provided no evidence for his assertions that Cuba funded Black Lives Matter and demonstrations in Minnesota. But they reflected administration thinking that Cuba nurtures the American left.`\
-https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html
-
-**Behind Trump’s Western Hemisphere Power Play**\
-`The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.`\
-https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html
-
-**Is Cuba Exporting ‘Woke’ to America?**\
-`What does Trump have against Cuba? In a live conversation on “The Opinions,” the columnist Lydia Polgreen explores what a State Department report portraying Cuba as a national security threat reveals about the administration’s view of any power that stands up to America.`\
-https://www.nytimes.com/video/opinion/100000011370145/is-cuba-exporting-woke-to-america.html
-
-**Xi Jinping Is Creating a Succession Crisis for China**\
-`The Chinese leader’s relentless purges might make China ungovernable.`\
-https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html
-
-**Trump’s Cuba Gamble**\
-`President Trump has been hinting at an attack on Cuba for weeks. But why now? In a live conversation on “The Opinions,” the historian Michael Bustamante explains the historical significance of the timing and why Trump may want to act before a Democratic Congress takes office.`\
-https://www.nytimes.com/video/opinion/100000011370139/trumps-cuba-gamble.html
-
-**A Houseboat Floated into Logan Airport in Boston**\
-`A houseboat is lodged near the runways at Boston Logan after floating in on high waters during an intense storm this week.`\
-https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html
-
-**Cuba and U.S. Face Off at U.N. Meeting**\
-`Cuban and U.S. representatives sparred at an emergency meeting of the U.N. Security Council on Tuesday. The confrontation came a day after the U.S. attacked a Cuban military installation.`\
-https://www.nytimes.com/video/world/americas/100000011370077/cuba-us-un-meeting-strikes.html
-
-**Attacking Cuba Was a Serious Mistake**\
-`”Sometimes it’s better to let problems lie than to drop bombs on them,” the columnist Nick Kristof argues in this video, in which he says the Trump administration’s choice to attack Cuba was a serious mistake.`\
-https://www.nytimes.com/video/opinion/100000011370130/attacking-cuba-was-a-serious-mistake.html
-
-**U.S. Clashes With World Leaders Over Cuba Strikes**\
-`Also, A.I. leaders are called to testify on Capitol Hill. Here’s the latest at the end of Tuesday.`\
-https://www.nytimes.com/2026/12/29/briefing/us-cuba-un-meeting-ai-testify.html
-
-**Congress Plans to Vote Next Week on Halting Military Action in Cuba**\
-`Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.`\
-https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html
-
-**Video Shows Moments After Oregon Officer Fatally Shoots Woman**\
-`A video obtained by The New York Times shows the moments after a police officer fatally shot Katherine Timmerman on Dec. 15 in Burns, Ore. The officer, Dustin Beers, was placed on administrative leave while the investigation is ongoing.`\
-https://www.nytimes.com/video/us/100000011370537/oregon-police-shooting-timmerman.html
-
-**From the Front Page: The Wounded Knee Massacre on Dec. 29, 1890**\
-`U.S. soldiers killed hundreds of Lakota men, women and children near Wounded Knee Creek on the Pine Ridge Reservation in South Dakota.`\
-https://www.nytimes.com/2026/12/29/learning/from-the-front-page-the-wounded-knee-massacre-on-dec-29-1890.html
-
-**Young Cuban Americans Have Mixed Feelings About the U.S. Attack**\
-`Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.`\
-https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html
-
-**World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump**\
-`The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.`\
-https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html
-
-**Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island**\
-`The fire prompted mandatory evacuation orders for about 950 homes and apartments, the authorities said. The cause of the fire was under investigation.`\
-https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html
-
-**U.S. Public Grapples With Trump’s Latest Military Action in Cuba**\
-`President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.`\
-https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html
-
-**At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant**\
-`In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.`\
-https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html
-
-**Ripple Effects From the Cuba Strikes**\
-`President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.`\
-https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html
-
-**The Pope Got a Surprise Present: A Puppy**\
-`An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.`\
-https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
-
-**Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest**\
-`Olivia Kim Quinn was killed by an off-duty federal officer on Dec. 11 after an encounter at a four-way intersection led her to tail him through the city’s streets.`\
-https://www.nytimes.com/2026/12/29/us/san-francisco-road-rage-shooting-autopsy.html
-
-**Venice’s ‘Art Olympics’ Ended in November. Why Are America’s Sculptures Still There?**\
-`The U.S. Pavilion from the Venice Biennale remains filled with stranded artworks after organizers selected by Trump officials ran out of money to bring them home. It could pose a problem for the next exhibition taking the space.`\
-https://www.nytimes.com/2026/12/29/arts/venice-biennale-sculptures-return-us-pavilion.html
-
-**Dirtier Air, Dirtier Water**\
-`The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.`\
-https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html
-
-**Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence**\
-`In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud trial.`\
-https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html
-
-**Several Cuban Activists Arrested After U.S. Strike**\
-`Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.`\
-https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html
-
-**Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana**\
-`The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
-https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 

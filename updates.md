@@ -1,3 +1,11 @@
+**For These Book Fans, There’s Always Another Copy to Acquire**\
+`Sometimes, affection for a novel turns into a need to have it in various editions, designs and languages — even those you may not speak.`\
+https://www.nytimes.com/2026/12/30/books/review/for-these-readers-one-copy-of-a-book-wont-do.html
+
+**How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse**\
+`In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.`\
+https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html
+
 **How Can Congress Help Peace in the Middle East? Acknowledge Reality.**\
 `Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.`\
 https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html
