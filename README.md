@@ -1,3 +1,7 @@
+**Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines**\
+`A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.`\
+https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html
+
 **Trump’s Biggest Promise Was a Lie**\
 `Trump pledged to keep America out of foreign wars, arguing that war “hurts economies” and “kills people.” So why is he still sending American strikes across sovereign borders?`\
 https://www.nytimes.com/video/opinion/100000011369087/trumps-biggest-promise-was-a-lie.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/pageoneplus/corrections-dec-30-2026.html
 **Restaurant Review: Brasserie Boulud in New York**\
 `Brasserie Boulud swallowed up Bar Boulud and Boulud Sud, leaving Lincoln Center with a bistro that offers familiar highs and unfamiliar lows.`\
 https://www.nytimes.com/2026/12/30/dining/restaurant-review-brasserie-boulud-nyc.html
-
-**Winter Has Arrived. Do You Have Your Parka?**\
-`These men’s styles will equip you to face the cold with courage and even swagger.`\
-https://www.nytimes.com/2026/12/30/t-magazine/mens-parkas.html
 
