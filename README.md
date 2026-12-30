@@ -1,9 +1,17 @@
+**Is Cuba Exporting ‘Woke’ to America?**\
+`What does Trump have against Cuba? In a live conversation on “The Opinions,” the columnist Lydia Polgreen explores what a State Department report portraying Cuba as a national security threat reveals about the administration’s view of any power that stands up to America.`\
+https://www.nytimes.com/video/opinion/100000011370145/is-cuba-exporting-woke-to-america.html
+
+**Xi Jinping Is Creating a Succession Crisis for China**\
+`The Chinese leader’s relentless purges might make China ungovernable.`\
+https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html
+
 **Trump’s Cuba Gamble**\
 `President Trump has been hinting at an attack on Cuba for weeks. But why now? In a live conversation on “The Opinions,” the historian Michael Bustamante explains the historical significance of the timing and why Trump may want to act before a Democratic Congress takes office.`\
 https://www.nytimes.com/video/opinion/100000011370139/trumps-cuba-gamble.html
 
 **A Houseboat Floated into Logan Airport in Boston**\
-`The boat is lodged near the runways after floating in on high waters during an intense storm this week, but has not affected operations at the airport.`\
+`A houseboat is lodged near the runways at Boston Logan after floating in on high waters during an intense storm this week.`\
 https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html
 
 **Cuba and U.S. Face Off at U.N. Meeting**\
@@ -118,8 +126,8 @@ https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.ht
 `Thoughts on what we want to carry into the new year and what’s best left behind.`\
 https://www.nytimes.com/2026/12/29/style/2027-in-out-fashion.html
 
-**I Backed the Cuban Revolution. It Betrayed Us.**\
-`How a revolutionary turned into a dissident.`\
+**I Was a Cuban Revolutionary. I Never Imagined the Misery It Would Bring.**\
+`The Cuban dream died long ago.`\
 https://www.nytimes.com/2026/12/29/opinion/cuba-revolution-castro.html
 
 **Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say**\
@@ -177,14 +185,6 @@ https://www.nytimes.com/2026/12/29/podcasts/the-headlines/experts-question-trump
 **NYT Connections Answers for December 30, 2026**\
 `Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
 https://www.nytimes.com/2026/12/29/crosswords/connections-companion-1298.html
-
-**The U.S. Attack on Cuba**\
-`Our reporter discusses why the attack happened and what could come next.`\
-https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html
-
-**NYT Strands Hints for December 30, 2026**\
-`Scroll down for hints and conversation about the puzzle for Wednesday, Dec. 30, 2026.`\
-https://www.nytimes.com/2026/12/29/crosswords/strands-sidekick-1032.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
