@@ -1,3 +1,7 @@
+**‘Extreme’ Avalanche Threat in the Sierra as Storms Slam California**\
+`Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.`\
+https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html
+
 **Russia Attacks Ukraine Hours Before a Truce**\
 `Russia struck Ukraine overnight into Wednesday, hours before a cease-fire. The attacks caused major power cuts, and at least one person was reportedly killed near the capital.`\
 https://www.nytimes.com/video/world/europe/100000011371769/russia-ukraine-attack-new-year-ceasefire.html
