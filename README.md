@@ -1,3 +1,11 @@
+**California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses**\
+`People up and down the state are facing days of heavy rain and snow.`\
+https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html
+
+**Chief of Troubled Queens Hospital Is Out After Hochul Orders Inquiry**\
+`Dr. Donald Morrish’s departure from St. John’s Episcopal Hospital follows two state citations related to putting pregnant women at risk.`\
+https://www.nytimes.com/2026/12/30/nyregion/st-johns-episcopal-hospital-chief-departs.html
+
 **1921 Tulsa Race Massacre Site Is Named a National Monument**\
 `President Trump signed a bill designating the site of one of the worst episodes of racial terror in U.S. history as a national monument.`\
 https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/30/realestate/which-500000-home-would-you-choose
 **A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang**\
 `Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.`\
 https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html
-
-**Where the Fashion Designer Rachel Scott Goes to Unwind**\
-`In a 2026 filled with work trips, the Proenza Schouler creative director escaped to Grenada and Jamaica.`\
-https://www.nytimes.com/2026/12/30/t-magazine/rachel-scott-travel.html
-
-**New Thrillers Taut With Treachery and Suspense**\
-`Our columnist on three excellent new books.`\
-https://www.nytimes.com/2026/12/30/books/review/new-thriller-books.html
 

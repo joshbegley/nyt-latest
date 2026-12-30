@@ -1,3 +1,7 @@
+**I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
+`The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.`\
+https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
+
 **1921 Tulsa Race Massacre Site Is Named a National Monument**\
 `President Trump signed a bill designating the site of one of the worst episodes of racial terror in U.S. history as a national monument.`\
 https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html
