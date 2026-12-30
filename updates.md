@@ -1,3 +1,7 @@
+**Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93**\
+`Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.`\
+https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html
+
 **Award-Winning Australian Writer Denies Using A.I.**\
 `Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.`\
 https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html
