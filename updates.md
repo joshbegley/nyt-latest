@@ -1,3 +1,7 @@
+**In a Ceaselessly Stormy Week, California Enters Its Messiest Stretch Yet**\
+`Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
+https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
+
 **He Helped Beat Back Heroin but Worries About the Next Drug War**\
 `Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
 https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
