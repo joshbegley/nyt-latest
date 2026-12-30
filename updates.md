@@ -1,3 +1,7 @@
+**1921 Tulsa Race Massacre Site Is Named a National Monument**\
+`President Trump signed a bill designating the site of one of the worst episodes of racial terror in U.S. history as a national monument.`\
+https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html
+
 **We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.**\
 `What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.`\
 https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html

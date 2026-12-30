@@ -1,3 +1,7 @@
+**1921 Tulsa Race Massacre Site Is Named a National Monument**\
+`President Trump signed a bill designating the site of one of the worst episodes of racial terror in U.S. history as a national monument.`\
+https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html
+
 **The Lives They Lived**\
 `Remembering six people we lost in 2026 who changed how we see, hear and live.`\
 https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/t-magazine/rachel-scott-travel.html
 **New Thrillers Taut With Treachery and Suspense**\
 `Our columnist on three excellent new books.`\
 https://www.nytimes.com/2026/12/30/books/review/new-thriller-books.html
-
-**The Best TV Pairs of 2026**\
-`Many shows this year featured multilayered portrayals of complex relationships. These were 10 of the best.`\
-https://www.nytimes.com/2026/12/30/arts/television/the-best-tv-pairs-of-2026.html
 
