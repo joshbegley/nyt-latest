@@ -1,3 +1,7 @@
+**Peace in the Middle East Is Not a Zero-Sum Game**\
+`Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.`\
+https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html
+
 **Killed at Home: The Toll of Israeli Strikes on Iran’s Civilians**\
 `A New York Times investigation has found that the Israeli military repeatedly struck targets in homes and commercial areas in Iran, killing at least 400 civilians.`\
 https://www.nytimes.com/video/world/middleeast/100000011344295/israel-iran-war-civilian-deaths-strikes.html
