@@ -1,3 +1,7 @@
+**How Elon Musk Copied Anthropic’s A.I. and Got Caught**\
+`Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.`\
+https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
+
 **Searching for Meaning in a ‘Biological Age Test’**\
 `The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.`\
 https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/arts/music/jazz-church-st-peters-manhattan.ht
 **12 Trend Predictions for Life in 2027**\
 `What we’ll eat, wear and worry about next year.`\
 https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html
-
-**Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026**\
-`A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.`\
-https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html
 
