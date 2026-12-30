@@ -1,3 +1,7 @@
+**Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93**\
+`Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.`\
+https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html
+
 **The Year in Photos**\
 `We look back on some of the best images captured by Times photojournalists.`\
 https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html
@@ -182,7 +186,7 @@ https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/30/crosswords/spelling-bee-forum.html
 
-**Who is the ‘Guardian Angel’ of the Empire State Building?**\
+**Who Is the ‘Guardian Angel’ of the Empire State Building?**\
 `Two million people visit “the world’s most iconic building” each year. For many of them, Renita Edmond’s smile and New Yawk patter will shape their experience.`\
 https://www.nytimes.com/interactive/2026/12/30/nyregion/renita-edmond-empire-state-building-ambassador.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/nyregion/100000011352209/how-mayor-mamdani-uses-vi
 **He Moved to Ohio to Die. Then an Odd Thing Happened.**\
 `Brian Cahill had accepted that prostate cancer was going to end his life. Now he’s not so sure about that — or how to handle having a future.`\
 https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html
-
-**Once Taboo, Nuclear Power Gains Unfamiliar Allies: Democratic Governors**\
-`For the first time in more than half a century, New Jersey is preparing to open the door to construction of an advanced nuclear reactor.`\
-https://www.nytimes.com/2026/12/30/nyregion/new-jersey-nuclear-power-sherrill.html
 
