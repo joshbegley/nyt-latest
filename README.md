@@ -115,7 +115,7 @@ https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html
 https://www.nytimes.com/2026/12/30/nyregion/mamdani-videos-social-media.html
 
 **I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
-`The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.`\
+`The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.`\
 https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
 
 **Trump Says U.S. Is ‘Not Finished’ With Cuba, and Meta A.I. Chief’s Controversial Comments**\
