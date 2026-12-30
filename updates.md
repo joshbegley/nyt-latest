@@ -1,3 +1,15 @@
+**Trump Administration Reinstates Mining Leases Near Wilderness Area**\
+`The move escalated a fight with Minnesota Democrats over a proposed mine near the Boundary Waters Canoe Area Wilderness.`\
+https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html
+
+**California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses**\
+`People up and down the state are facing days of heavy rain and snow.`\
+https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html
+
+**Chief of Troubled Queens Hospital Is Out After Hochul Orders Inquiry**\
+`Dr. Donald Morrish’s departure from St. John’s Episcopal Hospital follows two state citations related to putting pregnant women at risk.`\
+https://www.nytimes.com/2026/12/30/nyregion/st-johns-episcopal-hospital-chief-departs.html
+
 **I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
 `The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.`\
 https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
