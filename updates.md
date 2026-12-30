@@ -1,3 +1,15 @@
+**Cuba’s Military Suffers From Fuel Shortages and Old Equipment**\
+`The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”`\
+https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html
+
+**Quote of the Day: Altman Is Prepping at New Compound. Is It Cause for Worry?**\
+`Quotation of the Day for Wednesday, December 30, 2026.`\
+https://www.nytimes.com/2026/12/30/pageoneplus/quote-of-the-day-altman-is-prepping-at-new-compound-is-it-cause-for-worry.html
+
+**From the Front Page: A Fire Sweeps Through the Iroquois Theater in Chicago on Dec. 30, 1903**\
+`The deadliest theater blaze in U.S. history killed more than 600 people, many of them women and children attending a holiday matinee, and prompted stricter fire-safety rules.`\
+https://www.nytimes.com/2026/12/30/learning/from-the-front-page-a-fire-sweeps-through-the-iroquois-theater-in-chicago-on-dec-30-1903.html
+
 **Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island**\
 `The fire prompted mandatory evacuation orders for about 950 homes and apartments, the authorities said. The cause of the fire was under investigation.`\
 https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html
