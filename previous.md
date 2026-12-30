@@ -1,5 +1,5 @@
 **Dogs Escape From Brooklyn Kennel, and 2 Are Killed by Cars**\
-`Dog owners on vacations got shocking phone calls telling them their pets had run out of a boarding facility. The gates were not properly secured, the kennel said.`\
+`Dog owners on vacation got shocking calls telling them their pets had run out of a boarding facility. Video shows that gates were not secured.`\
 https://www.nytimes.com/2026/12/29/nyregion/brooklyn-kennel-dogs-escape-killed.html
 
 **HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.**\
@@ -191,6 +191,6 @@ https://www.nytimes.com/2026/12/29/t-magazine/live-from-the-10th-floor-video-per
 https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
-`The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
+`The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 
