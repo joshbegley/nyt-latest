@@ -1,3 +1,7 @@
+**The Lives They Lived**\
+`Remembering six people we lost in 2026 who changed how we see, hear and live.`\
+https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html
+
 **Judge Orders Release of Nurse Ann Lawani From ICE Detention**\
 `Ann Lawani is expected to return home and resume teaching at the California university where she oversaw more than 200 nursing students.`\
 https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/books/review/new-thriller-books.html
 **The Best TV Pairs of 2026**\
 `Many shows this year featured multilayered portrayals of complex relationships. These were 10 of the best.`\
 https://www.nytimes.com/2026/12/30/arts/television/the-best-tv-pairs-of-2026.html
-
-**The Latest Luxury Apartment Perk? A Celebrity Connection.**\
-`Real estate developers are enlisting athletes, chefs and other stars who not only lend their names, but their expertise, to state-of-the-art amenities.`\
-https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html
 

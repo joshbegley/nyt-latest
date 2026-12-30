@@ -1,3 +1,7 @@
+**The Lives They Lived**\
+`Remembering six people we lost in 2026 who changed how we see, hear and live.`\
+https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html
+
 **Judge Orders Release of Nurse Ann Lawani From ICE Detention**\
 `Ann Lawani is expected to return home and resume teaching at the California university where she oversaw more than 200 nursing students.`\
 https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html
