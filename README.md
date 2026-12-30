@@ -168,7 +168,7 @@ https://www.nytimes.com/2026/12/30/books/review/nyt-journalists-books.html
 
 **Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate**\
 `A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.`\
-https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html
+https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html
 
 **The Jazz Church Welcomes All**\
 `For six decades, St. Peter’s Church in Midtown Manhattan has been fusing Lutheran liturgy and jazz music.`\
