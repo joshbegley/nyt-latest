@@ -1,3 +1,7 @@
+**Award-Winning Australian Writer Denies Using A.I.**\
+`Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.`\
+https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html
+
 **In California, the Worst Flooding Is Yet to Come**\
 `Areas around San Francisco flooded on Tuesday as a series of storms hit California this week. The strongest is expected to bring more than a month’s worth of rain to parts of the state through New Year’s Day.`\
 https://www.nytimes.com/video/world/americas/100000011371805/california-storms-rain-flooding.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.
 **NYT Spelling Bee Answers for December 30, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/30/crosswords/spelling-bee-forum.html
-
-**Who Is the ‘Guardian Angel’ of the Empire State Building?**\
-`Two million people visit “the world’s most iconic building” each year. For many of them, Renita Edmond’s smile and New Yawk patter will shape their experience.`\
-https://www.nytimes.com/interactive/2026/12/30/nyregion/renita-edmond-empire-state-building-ambassador.html
 
