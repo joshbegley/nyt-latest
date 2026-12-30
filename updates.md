@@ -1,3 +1,11 @@
+**California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day**\
+`Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
+https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
+
+**Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce**\
+`At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.`\
+https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html
+
 **In California, the Worst Flooding Is Yet to Come**\
 `Areas around San Francisco flooded on Tuesday as a series of storms hit California this week. The strongest is expected to bring more than a month’s worth of rain to parts of the state through New Year’s Day.`\
 https://www.nytimes.com/video/world/americas/100000011371805/california-storms-rain-flooding.html
