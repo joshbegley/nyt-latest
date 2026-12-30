@@ -1,3 +1,7 @@
+**Emergency Responders Battle Kona Brush Fire in Hawaii**\
+`A brush fire in the Kona region of Hawaii’s Big Island had spread to about 1,200 acres on Tuesday, a day after it started, the authorities said.`\
+https://www.nytimes.com/video/us/100000011371590/hawaii-brush-fire-kona.html
+
 **Peace in the Middle East Is Not a Zero-Sum Game**\
 `Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.`\
 https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-mode
 **50 Fascinating Facts of 2026**\
 `Every day, New York Times editors comb through the paper to find the most captivating details that appear on our pages. This year, we were delighted by tidbits about pigs, polar bears and panaderías.`\
 https://www.nytimes.com/2026/12/29/insider/50-fascinating-facts-of-2026.html
-
-**Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route**\
-`Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.`\
-https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html
 
 **Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
