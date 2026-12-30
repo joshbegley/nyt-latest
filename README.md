@@ -1,3 +1,7 @@
+**Jury Will Not Be Sequestered for Lindsay Clancy’s Retrial, Judge Says**\
+`A judge denied a proposal to sequester jurors for Lindsay Clancy’s second trial. Ms. Clancy was charged with killing her three young children in 2023. Her first trial ended as a mistrial after the jury failed to agree on a verdict.`\
+https://www.nytimes.com/video/us/100000011372659/lindsay-clancy-retrial-jury-sequester.html
+
 **A.I. Threatens Encryption Standards in Wide Use by Businesses, N.S.A. Warns**\
 `The unusual announcement added detail and urgency to a series of recent warnings. The standards at risk include some used by messaging apps, web browsing, online banking and cryptocurrency.`\
 https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.ht
 **The Most Popular Food Stories of 2026**\
 `The most-read articles this year included a look at Anthony Bourdain’s coming-of-age, an exposé of abuses at Noma and many, many restaurant recommendations.`\
 https://www.nytimes.com/2026/12/30/dining/most-popular-food-stories-2026.html
-
-**Corrections: Dec. 30, 2026**\
-`No corrections appeared in print on Wednesday, Dec. 30, 2026.`\
-https://www.nytimes.com/2026/12/30/pageoneplus/corrections-dec-30-2026.html
 
