@@ -1,3 +1,7 @@
+**Trump’s Biggest Promise Was a Lie**\
+`Trump pledged to keep America out of foreign wars, arguing that war “hurts economies” and “kills people.” So why is he still sending American strikes across sovereign borders?`\
+https://www.nytimes.com/video/opinion/100000011369087/trumps-biggest-promise-was-a-lie.html
+
 **Tiny Oregon Town Reels Under the Spotlight After a Police Shooting**\
 `The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.`\
 https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html
@@ -38,7 +42,7 @@ https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html
 `The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.`\
 https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html
 
-**6 Ways of Thinking About A.I. in 2027**\
+**This May Be the Year of an Intelligence Explosion. Then What?**\
 `A handful of ideas at the start of what will be a very interesting year.`\
 https://www.nytimes.com/2026/12/30/opinion/ai-2027.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/dining/restaurant-review-brasserie-boulud-nyc
 **Winter Has Arrived. Do You Have Your Parka?**\
 `These men’s styles will equip you to face the cold with courage and even swagger.`\
 https://www.nytimes.com/2026/12/30/t-magazine/mens-parkas.html
-
-**A Year in New York in Pictures**\
-`A look back at some of the photos that defined the city in 2026.`\
-https://www.nytimes.com/2026/12/30/nyregion/pictures-2026-nyc.html
 
