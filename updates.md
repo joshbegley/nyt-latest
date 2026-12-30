@@ -1,3 +1,7 @@
+**U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders**\
+`The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.`\
+https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html
+
 **Dogs Escape From Brooklyn Kennel, and 2 Are Killed by Cars**\
 `Dog owners on vacation got shocking calls telling them their pets had run out of a boarding facility. Video shows that gates were not secured.`\
 https://www.nytimes.com/2026/12/29/nyregion/brooklyn-kennel-dogs-escape-killed.html

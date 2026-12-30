@@ -1,3 +1,7 @@
+**U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders**\
+`The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.`\
+https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html
+
 **Dogs Escape From Brooklyn Kennel, and 2 Are Killed by Cars**\
 `Dog owners on vacation got shocking calls telling them their pets had run out of a boarding facility. Video shows that gates were not secured.`\
 https://www.nytimes.com/2026/12/29/nyregion/brooklyn-kennel-dogs-escape-killed.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.ht
 **Live From the 10th Floor: All of 2026’s Performances at the T Magazine Office**\
 `On shoot days for T’s Live From the 10th Floor series, productivity was down but spirits were high.`\
 https://www.nytimes.com/2026/12/29/t-magazine/live-from-the-10th-floor-video-performance-series.html
-
-**Rally or Roller Coaster? What Could Make or Break Markets in 2027.**\
-`Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.`\
-https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
