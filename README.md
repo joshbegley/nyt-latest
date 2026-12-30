@@ -1,3 +1,7 @@
+**In California, the Worst Flooding Is Yet to Come**\
+`Areas around San Francisco flooded on Tuesday as a series of storms hit California this week. The strongest is expected to bring more than a month’s worth of rain to parts of the state through New Year’s Day.`\
+https://www.nytimes.com/video/world/americas/100000011371805/california-storms-rain-flooding.html
+
 **The Fed, A.I. and Other Big Questions for 2027**\
 `How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.`\
 https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html
@@ -126,13 +130,13 @@ https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.h
 `Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.`\
 https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html
 
-**A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.**\
-`In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.`\
-https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
-
 **How a Far-Right President in France Would Deliver a New Kind of Shock to Europe**\
 `A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
 https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
+
+**A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.**\
+`In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.`\
+https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
 
 **What Just Happened? Wrapping Up a Pivotal Election Year.**\
 `As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/crosswords/spelling-bee-forum.html
 **Who Is the ‘Guardian Angel’ of the Empire State Building?**\
 `Two million people visit “the world’s most iconic building” each year. For many of them, Renita Edmond’s smile and New Yawk patter will shape their experience.`\
 https://www.nytimes.com/interactive/2026/12/30/nyregion/renita-edmond-empire-state-building-ambassador.html
-
-**How Mayor Mamdani Uses Video to Govern**\
-`Mayor Zohran Mamdani of New York City uses viral social media videos for policy and politics, to shape his narratives and sidestep traditional news media. Our City Hall bureau chief, Dana Rubinstein, takes a look at his strategies.`\
-https://www.nytimes.com/video/nyregion/100000011352209/how-mayor-mamdani-uses-video-to-govern.html
 
