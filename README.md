@@ -12,7 +12,7 @@ https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.h
 
 **Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93**\
 `Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.`\
-https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html
+https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html
 
 **The Year in Photos**\
 `We look back on some of the best images captured by Times photojournalists.`\

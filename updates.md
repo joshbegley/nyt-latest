@@ -1,3 +1,7 @@
+**Award-Winning Australian Writer Denies Using A.I.**\
+`Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.`\
+https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html
+
 **California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day**\
 `Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.`\
 https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html
