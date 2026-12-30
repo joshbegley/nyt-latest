@@ -1,3 +1,7 @@
+**Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says**\
+`Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.`\
+https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html
+
 **Open Letters: Our Opinion-Writing Contest**\
 `We invite students to write public-facing letters to people or groups about issues that matter to them. Contest dates: Feb. 17 to March 31, 2027.`\
 https://www.nytimes.com/2026/12/30/learning/open-letters-our-opinion-writing-contest.html
