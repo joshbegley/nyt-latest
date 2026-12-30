@@ -1,3 +1,7 @@
+**Russia Attacks Ukraine Hours Before a Truce**\
+`Russia struck Ukraine overnight into Wednesday, hours before a cease-fire. The attacks caused major power cuts, and at least one person was reportedly killed near the capital.`\
+https://www.nytimes.com/video/world/europe/100000011371769/russia-ukraine-attack-new-year-ceasefire.html
+
 **Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex**\
 `The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.`\
 https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/arts/television/mark-rober-netflix-youtube.ht
 **Books by New York Times Journalists in 2026**\
 `On top of editing, reporting, researching and writing for the organization, many colleagues also published a book this year.`\
 https://www.nytimes.com/2026/12/30/books/review/nyt-journalists-books.html
-
-**Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate**\
-`A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.`\
-https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html
 

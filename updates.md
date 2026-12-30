@@ -1,3 +1,7 @@
+**Russia Attacks Ukraine Hours Before a Truce**\
+`Russia struck Ukraine overnight into Wednesday, hours before a cease-fire. The attacks caused major power cuts, and at least one person was reportedly killed near the capital.`\
+https://www.nytimes.com/video/world/europe/100000011371769/russia-ukraine-attack-new-year-ceasefire.html
+
 **Governing by Video: Mamdani Casts Himself as the Star of His First Year**\
 `Mayor Zohran Mamdani has used social media to announce policy, continue feuds and create a video-fueled narrative portraying his first year as an unbridled success.`\
 https://www.nytimes.com/2026/12/30/nyregion/mamdani-videos-social-media.html
