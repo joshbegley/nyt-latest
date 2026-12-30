@@ -1,3 +1,7 @@
+**Trump Administration Reinstates Mining Leases Near Wilderness Area**\
+`The move escalated a fight with Minnesota Democrats over a proposed mine near the Boundary Waters Canoe Area Wilderness.`\
+https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html
+
 **California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses**\
 `People up and down the state are facing days of heavy rain and snow.`\
 https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/movies/goodbye-south-goodbye-film-lincoln-cen
 **Which $500,000 Home Would You Choose?**\
 `This week’s properties are in Baltimore, Warwick, R.I., and Nashville.`\
 https://www.nytimes.com/2026/12/30/realestate/which-500000-home-would-you-choose.html
-
-**A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang**\
-`Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.`\
-https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html
 
