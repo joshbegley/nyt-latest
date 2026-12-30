@@ -1,3 +1,23 @@
+**NYT Spelling Bee Answers for December 30, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/30/crosswords/spelling-bee-forum.html
+
+**Who is the ‘Guardian Angel’ of the Empire State Building?**\
+`Two million people visit “the world’s most iconic building” each year. For many of them, Renita Edmond’s smile and New Yawk patter will shape their experience.`\
+https://www.nytimes.com/interactive/2026/12/30/nyregion/renita-edmond-empire-state-building-ambassador.html
+
+**How Mayor Mamdani Uses Video to Govern**\
+`Mayor Zohran Mamdani of New York City uses viral social media videos for policy and politics, to shape his narratives and sidestep traditional news media. Our City Hall bureau chief, Dana Rubinstein, takes a look at his strategies.`\
+https://www.nytimes.com/video/nyregion/100000011352209/how-mayor-mamdani-uses-video-to-govern.html
+
+**He Moved to Ohio to Die. Then an Odd Thing Happened.**\
+`Brian Cahill had accepted that prostate cancer was going to end his life. Now he’s not so sure about that — or how to handle having a future.`\
+https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html
+
+**Once Taboo, Nuclear Power Gains Unfamiliar Allies: Democratic Governors**\
+`For the first time in more than half a century, New Jersey is preparing to open the door to construction of an advanced nuclear reactor.`\
+https://www.nytimes.com/2026/12/30/nyregion/new-jersey-nuclear-power-sherrill.html
+
 **Emergency Responders Battle Kona Brush Fire in Hawaii**\
 `A brush fire in the Kona region of Hawaii’s Big Island had spread to about 1,200 acres on Tuesday, a day after it started, the authorities said.`\
 https://www.nytimes.com/video/us/100000011371590/hawaii-brush-fire-kona.html
