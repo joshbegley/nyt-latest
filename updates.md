@@ -1,3 +1,7 @@
+**He Helped Beat Back Heroin but Worries About the Next Drug War**\
+`Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
+https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
+
 **The D.S.A. Extols the Cuban Government, and Some Democrats Wince**\
 `The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”`\
 https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html
