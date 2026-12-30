@@ -1,3 +1,7 @@
+**In California, the Worst Flooding Is Yet to Come**\
+`Areas around San Francisco flooded on Tuesday as a series of storms hit California this week. The strongest is expected to bring more than a month’s worth of rain to parts of the state through New Year’s Day.`\
+https://www.nytimes.com/video/world/americas/100000011371805/california-storms-rain-flooding.html
+
 **The Fed, A.I. and Other Big Questions for 2027**\
 `How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.`\
 https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html
@@ -102,7 +106,7 @@ https://www.nytimes.com/2026/12/30/books/review/new-thriller-books.html
 `Many shows this year featured multilayered portrayals of complex relationships. These were 10 of the best.`\
 https://www.nytimes.com/2026/12/30/arts/television/the-best-tv-pairs-of-2026.html
 
-**The Latest Luxury Apartment Perk? A Celebrity Connection**\
+**The Latest Luxury Apartment Perk? A Celebrity Connection.**\
 `Real estate developers are enlisting athletes, chefs and other stars who not only lend their names, but their expertise, to state-of-the-art amenities.`\
 https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html
 
@@ -118,7 +122,7 @@ https://www.nytimes.com/2026/12/30/arts/design/stories-untold-at-lucas-museum.ht
 `In “The Debut” and “Club Kid,” Eldar Isgandarov surprised directors and audiences alike with his off-the-cuff comic sensibility.`\
 https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.html
 
-**He Helped Beat Back Heroin but Worries About the Next Drug War**\
+**His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes**\
 `Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
 https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
 
@@ -154,8 +158,8 @@ https://www.nytimes.com/2026/12/30/arts/television/mark-rober-netflix-youtube.ht
 `On top of editing, reporting, researching and writing for the organization, many colleagues also published a book this year.`\
 https://www.nytimes.com/2026/12/30/books/review/nyt-journalists-books.html
 
-**Work Requirements Are Coming for Medicaid. Are Families Ready?**\
-`A wave of states  will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls, but they expect “chaos.”`\
+**Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate**\
+`A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.`\
 https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html
 
 **The Jazz Church Welcomes All**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/crosswords/spelling-bee-forum.html
 **Who Is the ‘Guardian Angel’ of the Empire State Building?**\
 `Two million people visit “the world’s most iconic building” each year. For many of them, Renita Edmond’s smile and New Yawk patter will shape their experience.`\
 https://www.nytimes.com/interactive/2026/12/30/nyregion/renita-edmond-empire-state-building-ambassador.html
-
-**How Mayor Mamdani Uses Video to Govern**\
-`Mayor Zohran Mamdani of New York City uses viral social media videos for policy and politics, to shape his narratives and sidestep traditional news media. Our City Hall bureau chief, Dana Rubinstein, takes a look at his strategies.`\
-https://www.nytimes.com/video/nyregion/100000011352209/how-mayor-mamdani-uses-video-to-govern.html
 

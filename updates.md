@@ -1,3 +1,19 @@
+**In California, the Worst Flooding Is Yet to Come**\
+`Areas around San Francisco flooded on Tuesday as a series of storms hit California this week. The strongest is expected to bring more than a month’s worth of rain to parts of the state through New Year’s Day.`\
+https://www.nytimes.com/video/world/americas/100000011371805/california-storms-rain-flooding.html
+
+**The Latest Luxury Apartment Perk? A Celebrity Connection.**\
+`Real estate developers are enlisting athletes, chefs and other stars who not only lend their names, but their expertise, to state-of-the-art amenities.`\
+https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html
+
+**His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes**\
+`Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
+https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
+
+**Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate**\
+`A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.`\
+https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html
+
 **How a Far-Right President in France Would Deliver a New Kind of Shock to Europe**\
 `A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
 https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
