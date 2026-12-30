@@ -1,3 +1,7 @@
+**How a Reunion of Actors From ‘The Wire’ Led to a Social Media Firestorm**\
+`Four members of the fourth season cast of the acclaimed HBO series staged a 20th anniversary photo shoot at a Harlem brownstone. Here’s what we know about what happened next.`\
+https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html
+
 **Water Bottles and Disposable Razors Help Solve a 1993 Murder, Officials Say**\
 `Using DNA evidence from household trash, investigators in Pennsylvania made an arrest in the killing of Julie Barnyock, 18, near Philadelphia.`\
 https://www.nytimes.com/2026/12/30/us/julie-barnyock-murder-arrest-pennsylvania-dna.html
