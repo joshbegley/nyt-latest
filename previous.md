@@ -1,3 +1,7 @@
+**The Local: 5 Minnesotans to watch in 2027**\
+`Also, stories that lit up Gopher State group chats.`\
+https://www.nytimes.com/2026/12/30/briefing/the-local-5-minnesotans-to-watch-in-2027.html
+
 **Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says**\
 `Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.`\
 https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
 **A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.**\
 `In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.`\
 https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
-
-**What Just Happened? Wrapping Up a Pivotal Election Year.**\
-`As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.`\
-https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html
 

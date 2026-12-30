@@ -1,3 +1,7 @@
+**The Local: 5 Minnesotans to watch in 2027**\
+`Also, stories that lit up Gopher State group chats.`\
+https://www.nytimes.com/2026/12/30/briefing/the-local-5-minnesotans-to-watch-in-2027.html
+
 **Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says**\
 `Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.`\
 https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html
