@@ -1,3 +1,127 @@
+**The D.S.A. Extols the Cuban Government, and Some Democrats Wince**\
+`The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”`\
+https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html
+
+**The Most Popular Food Stories of 2026**\
+`The most-read articles this year included a look at Anthony Bourdain’s coming-of-age, an exposé of abuses at Noma and many, many restaurant recommendations.`\
+https://www.nytimes.com/2026/12/30/dining/most-popular-food-stories-2026.html
+
+**Corrections: Dec. 30, 2026**\
+`No corrections appeared in print on Wednesday, Dec. 30, 2026.`\
+https://www.nytimes.com/2026/12/30/pageoneplus/corrections-dec-30-2026.html
+
+**Restaurant Review: Brasserie Boulud in New York**\
+`Brasserie Boulud swallowed up Bar Boulud and Boulud Sud, leaving Lincoln Center with a bistro that offers familiar highs and unfamiliar lows.`\
+https://www.nytimes.com/2026/12/30/dining/restaurant-review-brasserie-boulud-nyc.html
+
+**Winter Has Arrived. Do You Have Your Parka?**\
+`These men’s styles will equip you to face the cold with courage and even swagger.`\
+https://www.nytimes.com/2026/12/30/t-magazine/mens-parkas.html
+
+**A Year in New York in Pictures**\
+`A look back at some of the photos that defined the city in 2026.`\
+https://www.nytimes.com/2026/12/30/nyregion/pictures-2026-nyc.html
+
+**‘Goodbye South, Goodbye’: On a Road to Nowhere**\
+`Hou Hsiao-hsien’s action-packed film was poorly received at Cannes, but a new 4K restoration brings it into the new year with a bang.`\
+https://www.nytimes.com/2026/12/30/movies/goodbye-south-goodbye-film-lincoln-center.html
+
+**Which $500,000 Home Would You Choose?**\
+`This week’s properties are in Baltimore, Warwick, R.I., and Nashville.`\
+https://www.nytimes.com/2026/12/30/realestate/which-500000-home-would-you-choose.html
+
+**A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang**\
+`Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.`\
+https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html
+
+**Where the Fashion Designer Rachel Scott Goes to Unwind**\
+`In a 2026 filled with work trips, the Proenza Schouler creative director escaped to Grenada and Jamaica.`\
+https://www.nytimes.com/2026/12/30/t-magazine/rachel-scott-travel.html
+
+**New Thrillers Taut With Treachery and Suspense**\
+`Our columnist on three excellent new books.`\
+https://www.nytimes.com/2026/12/30/books/review/new-thriller-books.html
+
+**The Best TV Pairs of 2026**\
+`Many shows this year featured multilayered portrayals of complex relationships. These were 10 of the best.`\
+https://www.nytimes.com/2026/12/30/arts/television/the-best-tv-pairs-of-2026.html
+
+**The Latest Luxury Apartment Perk? A Celebrity Connection**\
+`Real estate developers are enlisting athletes, chefs and other stars who not only lend their names, but their expertise, to state-of-the-art amenities.`\
+https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html
+
+**After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans**\
+`The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill.`\
+https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html
+
+**Stories They Don’t Tell at the Lucas Museum**\
+`A critic says the museum leaves out too much to deserve the designation “narrative art” in its name.`\
+https://www.nytimes.com/2026/12/30/arts/design/stories-untold-at-lucas-museum.html
+
+**Meet Eldar Isgandarov, the Breakout Star of ‘The Debut' and ‘Club Kid’**\
+`In “The Debut” and “Club Kid,” Eldar Isgandarov surprised directors and audiences alike with his off-the-cuff comic sensibility.`\
+https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.html
+
+**He Helped Beat Back Heroin, but Worries About the Next Drug War**\
+`Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
+https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
+
+**America Is Making Drugs Again. Thank GLP-1s.**\
+`Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.`\
+https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html
+
+**A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.**\
+`In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.`\
+https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
+
+**A Far-Right Ascent in France Casts a Shadow Over the European Project**\
+`The election of Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
+https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
+
+**What Just Happened? Wrapping Up a Pivotal Election Year.**\
+`As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.`\
+https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html
+
+**Russia Strikes Ukrainian Cities Hours Before a Truce, Again**\
+`At least nine regions of the country reported major power cuts as Russia tries to break the backs of cities by shutting off the heat and electricity.`\
+https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html
+
+**3 Enchanting Games You May Have Missed in 2026**\
+`Queen’s Domain is an ode to an era when games were esoteric puzzle boxes. You can also revel in the mysteries of Monomoon and the absurdity of Denshattack!`\
+https://www.nytimes.com/2026/12/30/arts/queens-domain-review.html
+
+**Mark Rober’s Next Experiment? A Netflix Series**\
+`The YouTube science superstar didn’t like his earlier attempts at traditional TV. But he’s trying again with “Mark Rober’s Schooled!,” a competition show.`\
+https://www.nytimes.com/2026/12/30/arts/television/mark-rober-netflix-youtube.html
+
+**Books by New York Times Journalists in 2026**\
+`On top of editing, reporting, researching and writing for the organization, many colleagues also published a book this year.`\
+https://www.nytimes.com/2026/12/30/books/review/nyt-journalists-books.html
+
+**Work Requirements Are Coming for Medicaid. Are Families Ready?**\
+`A wave of states  will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls, but they expect “chaos.”`\
+https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html
+
+**The Jazz Church Welcomes All**\
+`For six decades, St. Peter’s Church in Midtown Manhattan has been fusing Lutheran liturgy and jazz music.`\
+https://www.nytimes.com/2026/12/30/arts/music/jazz-church-st-peters-manhattan.html
+
+**12 Trend Predictions for Life in 2027**\
+`What we’ll eat, wear and worry about next year.`\
+https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html
+
+**Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026**\
+`A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.`\
+https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html
+
+**Our Favorite Fitness Tips of 2026**\
+`No matter what kind of exerciser you are, this advice can help you stay moving.`\
+https://www.nytimes.com/2026/12/30/well/move/fitness-advice-2026.html
+
+**Following the Footsteps of Freud in Rome**\
+`The father of psychoanalysis traveled to the Italian capital and nearby Orvieto repeatedly in the early-20th century. The author, also a frequent visitor, decided to find out why.`\
+https://www.nytimes.com/2026/12/30/travel/freud-in-rome-and-orvieto.html
+
 **For These Book Fans, There’s Always Another Copy to Acquire**\
 `Sometimes, affection for a novel turns into a need to have it in various editions, designs and languages — even those you may not speak.`\
 https://www.nytimes.com/2026/12/30/books/review/for-these-readers-one-copy-of-a-book-wont-do.html
