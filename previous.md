@@ -1,3 +1,11 @@
+**Tiny Oregon Town Reels Under the Spotlight After a Police Shooting**\
+`The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.`\
+https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html
+
+**Trump Threatens to Ban U.S. Remittances to Somalia**\
+`President Trump announced plans to ban U.S. remittances to Somalia, arguing without evidence that the money benefited terrorists and threatening a vital source of cash for millions.`\
+https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
+
 **Trump Administration Reinstates Mining Leases Near Wilderness Area**\
 `The move escalated a fight with Minnesota Democrats over a proposed mine near the Boundary Waters Canoe Area Wilderness.`\
 https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/30/t-magazine/mens-parkas.html
 **A Year in New York in Pictures**\
 `A look back at some of the photos that defined the city in 2026.`\
 https://www.nytimes.com/2026/12/30/nyregion/pictures-2026-nyc.html
-
-**‘Goodbye South, Goodbye’: On a Road to Nowhere**\
-`Hou Hsiao-hsien’s action-packed film was poorly received at Cannes, but a new 4K restoration brings it into the new year with a bang.`\
-https://www.nytimes.com/2026/12/30/movies/goodbye-south-goodbye-film-lincoln-center.html
-
-**Which $500,000 Home Would You Choose?**\
-`This week’s properties are in Baltimore, Warwick, R.I., and Nashville.`\
-https://www.nytimes.com/2026/12/30/realestate/which-500000-home-would-you-choose.html
 

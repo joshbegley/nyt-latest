@@ -1,3 +1,11 @@
+**Tiny Oregon Town Reels Under the Spotlight After a Police Shooting**\
+`The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.`\
+https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html
+
+**Trump Threatens to Ban U.S. Remittances to Somalia**\
+`President Trump announced plans to ban U.S. remittances to Somalia, arguing without evidence that the money benefited terrorists and threatening a vital source of cash for millions.`\
+https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
+
 **Trump Administration Reinstates Mining Leases Near Wilderness Area**\
 `The move escalated a fight with Minnesota Democrats over a proposed mine near the Boundary Waters Canoe Area Wilderness.`\
 https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html
