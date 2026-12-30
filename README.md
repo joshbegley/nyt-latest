@@ -1,3 +1,11 @@
+**Judge Orders Release of Nurse Ann Lawani From ICE Detention**\
+`Ann Lawani is expected to return home and resume teaching at the California university where she oversaw more than 200 nursing students.`\
+https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html
+
+**A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks**\
+`Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.`\
+https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html
+
 **FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv**\
 `The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.`\
 https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/30/arts/television/the-best-tv-pairs-of-2026.htm
 **The Latest Luxury Apartment Perk? A Celebrity Connection.**\
 `Real estate developers are enlisting athletes, chefs and other stars who not only lend their names, but their expertise, to state-of-the-art amenities.`\
 https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html
-
-**After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans**\
-`The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill.`\
-https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html
-
-**Stories They Don’t Tell at the Lucas Museum**\
-`A critic says the museum leaves out too much to deserve the designation “narrative art” in its name.`\
-https://www.nytimes.com/2026/12/30/arts/design/stories-untold-at-lucas-museum.html
 
