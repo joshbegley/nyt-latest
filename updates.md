@@ -1,3 +1,7 @@
+**My Parents Want to Stay in Our Rental Unit. Can We Charge Them?**\
+`A reader’s financial plan relies in part on income from a small dwelling on his property, but he is uncomfortable with the idea of charging his parents to use it.`\
+https://www.nytimes.com/2026/12/30/style/charging-family-rent.html
+
 **Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93**\
 `Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.`\
 https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html

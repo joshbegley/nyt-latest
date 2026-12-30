@@ -1,3 +1,7 @@
+**My Parents Want to Stay in Our Rental Unit. Can We Charge Them?**\
+`A reader’s financial plan relies in part on income from a small dwelling on his property, but he is uncomfortable with the idea of charging his parents to use it.`\
+https://www.nytimes.com/2026/12/30/style/charging-family-rent.html
+
 **Award-Winning Australian Writer Denies Using A.I.**\
 `Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.`\
 https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/books/review/for-these-readers-one-copy-of-a-
 **How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse**\
 `In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.`\
 https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html
-
-**NYT Spelling Bee Answers for December 30, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/30/crosswords/spelling-bee-forum.html
 
