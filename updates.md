@@ -1,3 +1,19 @@
+**After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles**\
+`The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”`\
+https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html
+
+**Long Before Castro, Dictators Ruled Cuba**\
+`The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.`\
+https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html
+
+**Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike**\
+`The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html
+
+**Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana**\
+`The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
+https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
+
 **Kona Brush Fire Prompts Evacuations on Hawaii’s Big Island**\
 `The fire threatened at least 2,600 homes, forcing about 1,500 people to evacuate, the authorities said.`\
 https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html

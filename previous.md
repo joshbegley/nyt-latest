@@ -1,3 +1,15 @@
+**After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles**\
+`The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”`\
+https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html
+
+**Long Before Castro, Dictators Ruled Cuba**\
+`The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.`\
+https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html
+
+**Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike**\
+`The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.`\
+https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html
+
 **NYT Crossword Answers for Dec. 30, 2026**\
 `Benjamin Panico keeps us in the loop.`\
 https://www.nytimes.com/2026/12/29/crosswords/daily-puzzle-2026-12-30.html
@@ -182,19 +194,7 @@ https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-ho
 `The academic publisher’s websites are down after a cybersecurity incident on Dec. 24.`\
 https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html
 
-**Why Trump Ordered Strikes on Cuba**\
-`The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway.`\
-https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html
-
-**I Will Be Making This Winter Salad Until the Bitter Greens Are Gone**\
-`It’s from Andy Baraghani’s beautiful (but blessedly unfussy) New Year’s Eve menu.`\
-https://www.nytimes.com/2026/12/29/dining/i-will-be-making-this-winter-salad-until-the-bitter-greens-are-gone.html
-
-**How The New York Times Is Fact-Checking Trump on Cuba Strikes**\
-`Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.`\
-https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html
-
-**Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
+**Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 
