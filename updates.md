@@ -1,3 +1,7 @@
+**How Can Congress Help Peace in the Middle East? Acknowledge Reality.**\
+`Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.`\
+https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html
+
 **NYT Spelling Bee Answers for December 30, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/30/crosswords/spelling-bee-forum.html

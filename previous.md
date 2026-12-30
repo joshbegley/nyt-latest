@@ -22,7 +22,7 @@ https://www.nytimes.com/2026/12/30/nyregion/new-jersey-nuclear-power-sherrill.ht
 `A brush fire in the Kona region of Hawaii’s Big Island had spread to about 1,200 acres on Tuesday, a day after it started, the authorities said.`\
 https://www.nytimes.com/video/us/100000011371590/hawaii-brush-fire-kona.html
 
-**Peace in the Middle East Is Not a Zero-Sum Game**\
+**How Can Congress Help Peace in the Middle East? Acknowledge Reality.**\
 `Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.`\
 https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html
 
