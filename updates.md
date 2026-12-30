@@ -1,3 +1,11 @@
+**Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest**\
+`An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.`\
+https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html
+
+**Trump Blocks Somalis From Sending Money Home?**\
+`President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.`\
+https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
+
 **New York City’s Jail System Sees 15th Inmate Death of 2026**\
 `The death toll in the troubled complex mirrors last year’s, as Mayor Zohran Mamdani faces a looming deadline to shutter Rikers Island.`\
 https://www.nytimes.com/2026/12/30/nyregion/nyc-rikers-inmate-death-jail.html

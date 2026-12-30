@@ -1,3 +1,7 @@
+**Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest**\
+`An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.`\
+https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html
+
 **New York City’s Jail System Sees 15th Inmate Death of 2026**\
 `The death toll in the troubled complex mirrors last year’s, as Mayor Zohran Mamdani faces a looming deadline to shutter Rikers Island.`\
 https://www.nytimes.com/2026/12/30/nyregion/nyc-rikers-inmate-death-jail.html
@@ -34,8 +38,8 @@ https://www.nytimes.com/video/opinion/100000011369087/trumps-biggest-promise-was
 `The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.`\
 https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html
 
-**Trump Threatens to Ban U.S. Remittances to Somalia**\
-`President Trump announced plans to ban U.S. remittances to Somalia, arguing without evidence that the money benefited terrorists and threatening a vital source of cash for millions.`\
+**Trump Blocks Somalis From Sending Money Home?**\
+`President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.`\
 https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
 
 **Trump Administration Reinstates Mining Leases Near Boundary Waters Canoe Area**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.htm
 **NYT Connections Answers for December 31, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
 https://www.nytimes.com/2026/12/30/crosswords/connections-companion-1299.html
-
-**NYT Strands Hints for December 31, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
-https://www.nytimes.com/2026/12/30/crosswords/strands-sidekick-1033.html
 
