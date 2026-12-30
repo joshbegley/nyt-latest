@@ -102,7 +102,7 @@ https://www.nytimes.com/2026/12/30/books/review/new-thriller-books.html
 `Many shows this year featured multilayered portrayals of complex relationships. These were 10 of the best.`\
 https://www.nytimes.com/2026/12/30/arts/television/the-best-tv-pairs-of-2026.html
 
-**The Latest Luxury Apartment Perk? A Celebrity Connection**\
+**The Latest Luxury Apartment Perk? A Celebrity Connection.**\
 `Real estate developers are enlisting athletes, chefs and other stars who not only lend their names, but their expertise, to state-of-the-art amenities.`\
 https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html
 
@@ -118,7 +118,7 @@ https://www.nytimes.com/2026/12/30/arts/design/stories-untold-at-lucas-museum.ht
 `In “The Debut” and “Club Kid,” Eldar Isgandarov surprised directors and audiences alike with his off-the-cuff comic sensibility.`\
 https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.html
 
-**He Helped Beat Back Heroin but Worries About the Next Drug War**\
+**His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes**\
 `Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?`\
 https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
 
@@ -126,13 +126,13 @@ https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.h
 `Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.`\
 https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html
 
-**How a Far-Right President in France Would Deliver a New Kind of Shock to Europe**\
-`A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
-https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
-
 **A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.**\
 `In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.`\
 https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html
+
+**How a Far-Right President in France Would Deliver a New Kind of Shock to Europe**\
+`A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
+https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
 
 **What Just Happened? Wrapping Up a Pivotal Election Year.**\
 `As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.`\
@@ -154,8 +154,8 @@ https://www.nytimes.com/2026/12/30/arts/television/mark-rober-netflix-youtube.ht
 `On top of editing, reporting, researching and writing for the organization, many colleagues also published a book this year.`\
 https://www.nytimes.com/2026/12/30/books/review/nyt-journalists-books.html
 
-**Work Requirements Are Coming for Medicaid. Are Families Ready?**\
-`A wave of states  will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls, but they expect “chaos.”`\
+**Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate**\
+`A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.`\
 https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html
 
 **The Jazz Church Welcomes All**\
