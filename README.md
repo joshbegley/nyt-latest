@@ -1,3 +1,23 @@
+**NYT Spelling Bee Answers for December 30, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/30/crosswords/spelling-bee-forum.html
+
+**Who is the ‘Guardian Angel’ of the Empire State Building?**\
+`Two million people visit “the world’s most iconic building” each year. For many of them, Renita Edmond’s smile and New Yawk patter will shape their experience.`\
+https://www.nytimes.com/interactive/2026/12/30/nyregion/renita-edmond-empire-state-building-ambassador.html
+
+**How Mayor Mamdani Uses Video to Govern**\
+`Mayor Zohran Mamdani of New York City uses viral social media videos for policy and politics, to shape his narratives and sidestep traditional news media. Our City Hall bureau chief, Dana Rubinstein, takes a look at his strategies.`\
+https://www.nytimes.com/video/nyregion/100000011352209/how-mayor-mamdani-uses-video-to-govern.html
+
+**He Moved to Ohio to Die. Then an Odd Thing Happened.**\
+`Brian Cahill had accepted that prostate cancer was going to end his life. Now he’s not so sure about that — or how to handle having a future.`\
+https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html
+
+**Once Taboo, Nuclear Power Gains Unfamiliar Allies: Democratic Governors**\
+`For the first time in more than half a century, New Jersey is preparing to open the door to construction of an advanced nuclear reactor.`\
+https://www.nytimes.com/2026/12/30/nyregion/new-jersey-nuclear-power-sherrill.html
+
 **Emergency Responders Battle Kona Brush Fire in Hawaii**\
 `A brush fire in the Kona region of Hawaii’s Big Island had spread to about 1,200 acres on Tuesday, a day after it started, the authorities said.`\
 https://www.nytimes.com/video/us/100000011371590/hawaii-brush-fire-kona.html
@@ -173,26 +193,6 @@ https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html
 **Putin Apologized For Missile Over Finland. Here’s What We Know**\
 `A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.`\
 https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html
-
-**How to Best Help Homeless Drug Users**\
-`Readers respond to a guest essay about the dangers of supportive housing for drug users. Also: Why pollution by corporations is morally wrong.`\
-https://www.nytimes.com/2026/12/29/opinion/homeless-drug-use-programs.html
-
-**Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba**\
-`The former diplomat, Manuel Rocha, was sentenced to 15 years in prison after pleading guilty in 2024. The Justice Department filed a civil denaturalization action against him in May.`\
-https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html
-
-**World Leaders React to U.S. Strike on Cuba**\
-`Some American allies appeared to temper their comments about the U.S. military strikes on Cuba to avoid directly criticizing the Trump administration.`\
-https://www.nytimes.com/video/us/100000011369930/cuba-us-strike-world-leaders.html
-
-**Google Says Attacker Stole Code From Two Gemini A.I. Models**\
-`It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.`\
-https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html
-
-**50 Fascinating Facts of 2026**\
-`Every day, New York Times editors comb through the paper to find the most captivating details that appear on our pages. This year, we were delighted by tidbits about pigs, polar bears and panaderías.`\
-https://www.nytimes.com/2026/12/29/insider/50-fascinating-facts-of-2026.html
 
 **Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
