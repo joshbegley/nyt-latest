@@ -1,3 +1,7 @@
+**Trump Administration Reinstates Mining Leases Near Boundary Waters Canoe Area**\
+`The move escalated a fight with Minnesota Democrats over a proposed mine near the Boundary Waters Canoe Area Wilderness.`\
+https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html
+
 **Tiny Oregon Town Reels Under the Spotlight After a Police Shooting**\
 `The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.`\
 https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html

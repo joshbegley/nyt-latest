@@ -6,7 +6,7 @@ https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html
 `President Trump announced plans to ban U.S. remittances to Somalia, arguing without evidence that the money benefited terrorists and threatening a vital source of cash for millions.`\
 https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
 
-**Trump Administration Reinstates Mining Leases Near Wilderness Area**\
+**Trump Administration Reinstates Mining Leases Near Boundary Waters Canoe Area**\
 `The move escalated a fight with Minnesota Democrats over a proposed mine near the Boundary Waters Canoe Area Wilderness.`\
 https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html
 
