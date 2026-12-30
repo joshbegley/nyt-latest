@@ -1,5 +1,5 @@
 **Dogs Escape From Brooklyn Kennel, and 2 Are Killed by Cars**\
-`Dog owners on vacations got shocking phone calls telling them their pets had run out of a boarding facility. The gates were not properly secured, the kennel said.`\
+`Dog owners on vacation got shocking calls telling them their pets had run out of a boarding facility. Video shows that gates were not secured.`\
 https://www.nytimes.com/2026/12/29/nyregion/brooklyn-kennel-dogs-escape-killed.html
 
 **HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.**\
