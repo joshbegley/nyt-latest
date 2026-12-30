@@ -1,3 +1,11 @@
+**Rubio Spoke on Phone to Castro Grandson After U.S. Attack on Cuba**\
+`Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.`\
+https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html
+
+**Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive**\
+`The president provided no evidence for his assertions that Cuba funded Black Lives Matter and demonstrations in Minnesota. But they reflected administration thinking that Cuba nurtures the American left.`\
+https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html
+
 **Behind Trump’s Western Hemisphere Power Play**\
 `The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.`\
 https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html
