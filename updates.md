@@ -1,3 +1,15 @@
+**Governing by Video: Mamdani Casts Himself as the Star of His First Year**\
+`Mayor Zohran Mamdani has used social media to announce policy, perpetuate feuds and create a video-fueled narrative portraying his first year as an unbridled success.`\
+https://www.nytimes.com/2026/12/30/nyregion/mamdani-videos-social-media.html
+
+**The A.I. Risks Are Real. America Can Act Even if Trump Won’t.**\
+`What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.`\
+https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html
+
+**Le Pen’s Ascent in France Casts a Shadow Over the E.U.**\
+`A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.`\
+https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
+
 **I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
 `The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.`\
 https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
