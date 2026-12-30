@@ -1,3 +1,7 @@
+**Dogs Escape From Brooklyn Kennel, and 2 Are Killed by Cars**\
+`Dog owners on vacations got shocking phone calls telling them their pets had run out of a boarding facility. The gates were not properly secured, the kennel said.`\
+https://www.nytimes.com/2026/12/29/nyregion/brooklyn-kennel-dogs-escape-killed.html
+
 **HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.**\
 `The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.`\
 https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html
@@ -185,10 +189,6 @@ https://www.nytimes.com/2026/12/29/t-magazine/live-from-the-10th-floor-video-per
 **Rally or Roller Coaster? What Could Make or Break Markets in 2027.**\
 `Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.`\
 https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html
-
-**Cuba Libre?**\
-`We’re taking a closer look at the attacks on Cuba.`\
-https://www.nytimes.com/2026/12/29/briefing/justifying-cuba-attacks.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\

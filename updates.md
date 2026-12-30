@@ -1,3 +1,7 @@
+**Dogs Escape From Brooklyn Kennel, and 2 Are Killed by Cars**\
+`Dog owners on vacations got shocking phone calls telling them their pets had run out of a boarding facility. The gates were not properly secured, the kennel said.`\
+https://www.nytimes.com/2026/12/29/nyregion/brooklyn-kennel-dogs-escape-killed.html
+
 **HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.**\
 `The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.`\
 https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html
