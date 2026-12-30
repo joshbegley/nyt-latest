@@ -1,3 +1,11 @@
+**Water Bottles and Disposable Razors Help Solve a 1993 Murder, Officials Say**\
+`Using DNA evidence from household trash, investigators in Pennsylvania made an arrest in the killing of Julie Barnyock, 18, near Philadelphia.`\
+https://www.nytimes.com/2026/12/30/us/julie-barnyock-murder-arrest-pennsylvania-dna.html
+
+**N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More**\
+`Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.`\
+https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html
+
 **Lawyer Is Said to Have Targeted U.S. Diplomats for China**\
 `Also, Russia pounds Ukraine in the hours before a truce. Here’s the latest at the end of Wednesday.`\
 https://www.nytimes.com/2026/12/30/briefing/lawyer-china-spying-snapchat-settlement.html
