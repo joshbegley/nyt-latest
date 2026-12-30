@@ -1,3 +1,15 @@
+**Cuba’s Military Suffers From Fuel Shortages and Old Equipment**\
+`The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”`\
+https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html
+
+**Quote of the Day: Altman Is Prepping at New Compound. Is It Cause for Worry?**\
+`Quotation of the Day for Wednesday, December 30, 2026.`\
+https://www.nytimes.com/2026/12/30/pageoneplus/quote-of-the-day-altman-is-prepping-at-new-compound-is-it-cause-for-worry.html
+
+**From the Front Page: A Fire Sweeps Through the Iroquois Theater in Chicago on Dec. 30, 1903**\
+`The deadliest theater blaze in U.S. history killed more than 600 people, many of them women and children attending a holiday matinee, and prompted stricter fire-safety rules.`\
+https://www.nytimes.com/2026/12/30/learning/from-the-front-page-a-fire-sweeps-through-the-iroquois-theater-in-chicago-on-dec-30-1903.html
+
 **After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles**\
 `The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”`\
 https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html
@@ -181,18 +193,6 @@ https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.ht
 **Our Fashion Ins and Outs for 2027**\
 `Thoughts on what we want to carry into the new year and what’s best left behind.`\
 https://www.nytimes.com/2026/12/29/style/2027-in-out-fashion.html
-
-**I Was a Cuban Revolutionary. I Never Imagined the Misery It Would Bring.**\
-`The Cuban dream died long ago.`\
-https://www.nytimes.com/2026/12/29/opinion/cuba-revolution-castro.html
-
-**Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say**\
-`Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.`\
-https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html
-
-**Cyberattack on Publisher of the Journal Nature Stymies Scientific Research**\
-`The academic publisher’s websites are down after a cybersecurity incident on Dec. 24.`\
-https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html
 
 **Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana**\
 `The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
