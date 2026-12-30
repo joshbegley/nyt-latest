@@ -1,3 +1,11 @@
+**New York City’s Jail System Sees 15th Inmate Death of 2026**\
+`The death toll in the troubled complex mirrors last year’s, as Mayor Zohran Mamdani faces a looming deadline to shutter Rikers Island.`\
+https://www.nytimes.com/2026/12/30/nyregion/nyc-rikers-inmate-death-jail.html
+
+**Judge Orders Release of Nurse Ann Lawani From ICE Detention**\
+`After more than three months in detention, Ann Lawani is returning home and will resume training more than 200 nurses at a California university.`\
+https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html
+
 **How a Reunion of Actors From ‘The Wire’ Led to a Social Media Firestorm**\
 `Four members of the fourth season cast of the acclaimed HBO series staged a 20th anniversary photo shoot at a Harlem brownstone. Here’s what we know about what happened next.`\
 https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html

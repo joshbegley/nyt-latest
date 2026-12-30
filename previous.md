@@ -1,3 +1,7 @@
+**New York City’s Jail System Sees 15th Inmate Death of 2026**\
+`The death toll in the troubled complex mirrors last year’s, as Mayor Zohran Mamdani faces a looming deadline to shutter Rikers Island.`\
+https://www.nytimes.com/2026/12/30/nyregion/nyc-rikers-inmate-death-jail.html
+
 **How a Reunion of Actors From ‘The Wire’ Led to a Social Media Firestorm**\
 `Four members of the fourth season cast of the acclaimed HBO series staged a 20th anniversary photo shoot at a Harlem brownstone. Here’s what we know about what happened next.`\
 https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html
@@ -55,7 +59,7 @@ https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monumen
 https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html
 
 **Judge Orders Release of Nurse Ann Lawani From ICE Detention**\
-`Ann Lawani is expected to return home and resume teaching at the California university where she oversaw more than 200 nursing students.`\
+`After more than three months in detention, Ann Lawani is returning home and will resume training more than 200 nurses at a California university.`\
 https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html
 
 **A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/crosswords/connections-companion-1299.html
 **NYT Strands Hints for December 31, 2026**\
 `Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
 https://www.nytimes.com/2026/12/30/crosswords/strands-sidekick-1033.html
-
-**Think Baseball Is Boring? The Savannah Bananas Are Here to Fix That. (Encore)**\
-`Our host takes in a game from the biggest team in baseball.`\
-https://www.nytimes.com/2026/12/30/podcasts/the-daily/baseball-savannah-bananas.html
 
