@@ -191,6 +191,6 @@ https://www.nytimes.com/2026/12/29/t-magazine/live-from-the-10th-floor-video-per
 https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html
 
 **Live Updates: U.S. and Cuba Spar at U.N. Meeting**\
-`The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.`\
+`The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.`\
 https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
 
