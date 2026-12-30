@@ -1,3 +1,11 @@
+**Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93**\
+`Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.`\
+https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html
+
+**Who Is the ‘Guardian Angel’ of the Empire State Building?**\
+`Two million people visit “the world’s most iconic building” each year. For many of them, Renita Edmond’s smile and New Yawk patter will shape their experience.`\
+https://www.nytimes.com/interactive/2026/12/30/nyregion/renita-edmond-empire-state-building-ambassador.html
+
 **The Year in Photos**\
 `We look back on some of the best images captured by Times photojournalists.`\
 https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html
