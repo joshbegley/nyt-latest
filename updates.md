@@ -1,3 +1,11 @@
+**NYT Crossword Answers for Dec. 31, 2026**\
+`Sala Wanetick and Emily Biegas divine what’s to come through the stars.`\
+https://www.nytimes.com/2026/12/30/crosswords/daily-puzzle-2026-12-31.html
+
+**Trump Weighs New Round of Major Strikes Against Iran**\
+`Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.`\
+https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html
+
 **‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy**\
 `It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.`\
 https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html
