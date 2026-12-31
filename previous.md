@@ -1,3 +1,11 @@
+**Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects**\
+`The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.`\
+https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
+
+**Powerful Storm Batters California, Forcing New Year’s Cancellations**\
+`The worst of the rain will fall in Southern California, the National Weather Service said. Hundreds of residents in Los Angeles County were ordered to evacuate.`\
+https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
+
 **Justification and Judgment on the U.S. Attack on Cuba**\
 `Readers react with criticism, cheers and cautions after President Trump’s missile strike on a shipyard in Havana. Also: Preventing juvenile crime with good parenting; protesting with pies.`\
 https://www.nytimes.com/2026/12/31/opinion/trump-us-cuba.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.htm
 **Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.**\
 `As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.`\
 https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html
-
-**From the Front Page: Roberto Clemente Dies in a Plane Crash on Dec. 31, 1972**\
-`The baseball star was leaving Puerto Rico to accompany supplies for earthquake victims in Nicaragua when the aircraft went down shortly after takeoff.`\
-https://www.nytimes.com/2026/12/31/learning/from-the-front-page-roberto-clemente-dies-in-a-plane-crash-on-dec-31-1972.html
-
-**Rose Parade Postponed as Storms Hit Southern California**\
-`Organizers postponed the Tournament of Roses Parade in Pasadena, Calif., as winds and heavy rain that have slammed California this week are expected to continue through New Year’s Day.`\
-https://www.nytimes.com/video/weather/100000011372711/california-rain-storm-rose-parade.html
 

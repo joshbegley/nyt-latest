@@ -1,3 +1,7 @@
+**Read the Judge’s Ruling on the Planning Commission’s Meeting**\
+`A federal judge ruled on Wednesday that the National Capital Planning Commission could meet on Thursday to advance proposals on several of President Trump’s construction projects.`\
+https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting.html
+
 **Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects**\
 `The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-d
 **‘The Quiet American’ Is Popular Again, Even if America Has Changed**\
 `Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.`\
 https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html
-
-**Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.**\
-`As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.`\
-https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html
 

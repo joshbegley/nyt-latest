@@ -1,3 +1,11 @@
+**Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects**\
+`The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.`\
+https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
+
+**Powerful Storm Batters California, Forcing New Year’s Cancellations**\
+`The worst of the rain will fall in Southern California, the National Weather Service said. Hundreds of residents in Los Angeles County were ordered to evacuate.`\
+https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
+
 **Justification and Judgment on the U.S. Attack on Cuba**\
 `Readers react with criticism, cheers and cautions after President Trump’s missile strike on a shipyard in Havana. Also: Preventing juvenile crime with good parenting; protesting with pies.`\
 https://www.nytimes.com/2026/12/31/opinion/trump-us-cuba.html
