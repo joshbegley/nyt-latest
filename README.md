@@ -1,3 +1,19 @@
+**Netanyahu Isn’t Going Quietly, Including From Prime Minister’s Home**\
+`Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.`\
+https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html
+
+**The Veggie, in Review (Part II)**\
+`Can you guess this year’s No. 1 recipe?`\
+https://www.nytimes.com/2026/12/31/dining/the-veggie-in-review-part-ii.html
+
+**What’s Going On in This Picture? | Jan. 11, 2027**\
+`Look closely at this image, stripped of its caption, and join the moderated conversation about what you and other students see.`\
+https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-picture-jan-11-2027.html
+
+**What’s Going On in This Graph? | Jan. 13, 2027**\
+`Where are Americans moving to? Where are they moving from?`\
+https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-graph-jan-13-2027.html
+
 **Our Super Unofficial Story Superlatives for 2026**\
 `Longest article. Trickiest Connections game. Busiest live news day. We look back at stories that shaped the year.`\
 https://www.nytimes.com/2026/12/31/insider/2026-story-superlatives.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html
 **Stock Investors Survived 2026, but Few of Their Early Assumptions Did**\
 `Entering the final trading day, the S&P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.`\
 https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html
-
-**Inside Ukraine’s Largest Counteroffensive of the Year**\
-`Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.`\
-https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html
-
-**Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.**\
-`A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.`\
-https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html
-
-**Street Names and Numbers Are Coming to Rural Canadian Communities**\
-`In the Northwest Territories, small communities are adopting street names for the first time as they face pressure to modernize.`\
-https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html
-
-**Homes for Sale in Manhattan and Queens**\
-`This week’s properties are in Lenox Hill, Midtown East and Sunnyside.`\
-https://www.nytimes.com/2026/12/31/realestate/homes-for-sale-in-manhattan-and-queens.html
 
