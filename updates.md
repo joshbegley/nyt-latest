@@ -1,3 +1,15 @@
+**Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’**\
+`Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.`\
+https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html
+
+**Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions**\
+`The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.`\
+https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html
+
+**Trump Weighing New Round of Major Strikes Against Iran**\
+`Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.`\
+https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html
+
 **Trump Weighing New Round of Major Strikes Against Iran**\
 `Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.`\
 https://www.nytimes.com/2026/12/30/us/politics/trump-weighing-new-round-of-major-strikes-against-iran.html

@@ -1,6 +1,14 @@
+**Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’**\
+`Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.`\
+https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html
+
+**Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions**\
+`The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.`\
+https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html
+
 **Trump Weighing New Round of Major Strikes Against Iran**\
 `Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.`\
-https://www.nytimes.com/2026/12/30/us/politics/trump-weighing-new-round-of-major-strikes-against-iran.html
+https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html
 
 **What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series**\
 `Phoenix Bar in Manhattan was nearly empty when a bartender turned on HBO’s hit “Harry Potter” show at a customer’s request. Soon, the social media commenters were legion.`\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
 **Trump Says U.S. Is ‘Not Finished’ With Cuba, and Meta A.I. Chief’s Controversial Comments**\
 `Plus, glimmers of hope in a bad year for the environment.`\
 https://www.nytimes.com/2026/12/30/podcasts/the-headlines/trump-cuba-meta-ai.html
-
-**What My Phone Will Never Know About Me**\
-`Uber knows where I went. Spotify knows what I listened to. Audible knows how much I read. But none of them get what really made the year worthwhile.`\
-https://www.nytimes.com/2026/12/30/opinion/phone-wrapped-year-end-personal.html
-
-**We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.**\
-`What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.`\
-https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html
 
