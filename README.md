@@ -1,3 +1,7 @@
+**Who’s in Charge in Cuba**\
+`Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.`\
+https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html
+
 **Audio Reveals Bryan Kohberger Discussed Idaho Killings With Family**\
 `The New York Times obtained audio of an interview between the F.B.I. and Bryan Kohberger’s sister Amanda Kohberger in which she learns that he has been arrested in the killings of four University of Idaho students. During the interview, Ms. Kohberger tells an agent that she and Mr. Kohberger discussed the killings before he was arrested.`\
 https://www.nytimes.com/video/us/100000011372647/bryan-kohberger-fbi-audio.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html
 **Governing by Video: Mamdani Casts Himself as the Star of His First Year**\
 `Mayor Zohran Mamdani has used social media to announce policy, continue feuds and create a video-fueled narrative portraying his first year as an unbridled success.`\
 https://www.nytimes.com/2026/12/30/nyregion/mamdani-videos-social-media.html
-
-**I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
-`The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.`\
-https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
 
