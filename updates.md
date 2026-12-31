@@ -1,4 +1,8 @@
 **Audio Reveals Bryan Kohberger Discussed Idaho Killings With Family**\
+`The New York Times obtained audio of an interview between the F.B.I. and Bryan Kohberger’s sister Amanda Kohberger in which she learns that he has been arrested in the killings of four University of Idaho students. During the interview, Ms. Kohberger tells an agent that she and Mr. Kohberger discussed the killings before he was arrested.`\
+https://www.nytimes.com/video/us/100000011372647/bryan-kohberger-fbi-audio.html
+
+**Audio Reveals Bryan Kohberger Discussed Idaho Killings With Family**\
 `The New York Times obtained audio of an interview between the F.B.I. and Bryan Kohberger’s sister, Amanda Kohberger, in which she learns that he has been arrested in the killings of four University of Idaho students. During the interview, Ms. Kohberger tells an agent that she and Mr. Kohberger discussed the killings before he was arrested.`\
 https://www.nytimes.com/video/us/100000011372647/bryan-kohberger-fbi-audio.html
 
