@@ -1,3 +1,7 @@
+**‘What If the World Starts Falling Apart?’: Inside a Tech War Room on Y2K**\
+`On Dec. 31, 1999, the Hewlett-Packard millennium-transition team was prepared for anything. Here’s what they remember.`\
+https://www.nytimes.com/interactive/2026/12/30/magazine/new-years-y2k-hewlett-packard.html
+
 **Who’s in Charge in Cuba**\
 `Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.`\
 https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adopt
 **The Year in Photos**\
 `We look back on some of the best images captured by Times photojournalists.`\
 https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html
-
-**Governing by Video: Mamdani Casts Himself as the Star of His First Year**\
-`Mayor Zohran Mamdani has used social media to announce policy, continue feuds and create a video-fueled narrative portraying his first year as an unbridled success.`\
-https://www.nytimes.com/2026/12/30/nyregion/mamdani-videos-social-media.html
 
