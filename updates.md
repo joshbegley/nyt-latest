@@ -1,3 +1,7 @@
+**Chancellor Friedrich Merz of Germany Delivers New Year’s Speech**\
+`A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.`\
+https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html
+
 **Inside Ukraine’s Largest Counteroffensive of the Year**\
 `Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.`\
 https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html

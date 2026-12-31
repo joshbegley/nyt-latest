@@ -1,3 +1,15 @@
+**Unemployment’s Down. Why Aren’t Wages Up?**\
+`Despite low unemployment, wage growth is lagging.`\
+https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html
+
+**Baked Brie Is My Jam**\
+`(No description)`\
+https://www.nytimes.com/2026/12/31/dining/baked-brie-is-my-jam.html
+
+**‘Pendulum’ Review: Swung Along**\
+`Joseph Gordon-Levitt and Phoebe Dynevor bounce through a series of creepy-cult clichés.`\
+https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html
+
 **Chancellor Friedrich Merz of Germany Delivers New Year’s Speech**\
 `A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.`\
 https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-s
 **Burlesque Is the Family Business**\
 `At 24, Veronica Habacker is bringing Gen Z energy to the anything-goes New York institution founded by her parents.`\
 https://www.nytimes.com/2026/12/31/style/burlesque-is-the-family-business.html
-
-**In a Washington Suburb, an End to a War Over Décor**\
-`Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.`\
-https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html
-
-**Take Stock of Your Mental Health for the New Year**\
-`Consider these 7 areas of reflection for the new year.`\
-https://www.nytimes.com/2026/12/31/well/mind/mental-health-best-stories-2026.html
-
-**Two Design Connoisseurs Looked for a House to Care For in Los Angeles County**\
-`A couple with a passion for historic preservation combed Los Angeles and Pasadena in search of a home with a story to tell.`\
-https://www.nytimes.com/quiz/2026/12/31/realestate/los-angeles-pasadena-homes-sale.html
 
