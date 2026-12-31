@@ -1,3 +1,7 @@
+**Tour Bus Crash in Turkey Kills at Least 23**\
+`A passenger bus in Erzurum Province, in northeastern Turkey, ran off a road and rolled down a snowy slope during icy conditions. An investigation is underway.`\
+https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-new-year-bus-crash.html
+
 **Al Jazeera Journalist Killed in Strikes on Sudan Hotel**\
 `The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
 https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
@@ -50,13 +54,13 @@ https://www.nytimes.com/2026/12/31/opinion/democrats-police-crime-bill.html
 `Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
 https://www.nytimes.com/2026/12/31/crosswords/connections-companion-1300.html
 
-**Don’t Like Tariffs? Try Getting Rid of Them.**\
-`Some people hate President Trump’s tariffs. The alternatives are worse.`\
-https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
-
 **Why You Should Still Drink Wine, Despite Everything**\
 `Drinking wine still enhances our lives, and involves only a relatively small health trade-off.`\
 https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html
+
+**Don’t Like Tariffs? Try Getting Rid of Them.**\
+`Some people hate President Trump’s tariffs. The alternatives are worse.`\
+https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
 
 **NYT Strands Hints for January 1, 2027**\
 `Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.h
 **U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets**\
 `Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.`\
 https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html
-
-**How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War**\
-`An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.`\
-https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html
 
