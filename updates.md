@@ -1,3 +1,7 @@
+**‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy**\
+`It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.`\
+https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html
+
 **‘What If the World Starts Falling Apart?’: Inside a Tech War Room on Y2K**\
 `On Dec. 31, 1999, the Hewlett-Packard millennium-transition team was prepared for anything. Here’s what they remember.`\
 https://www.nytimes.com/interactive/2026/12/30/magazine/new-years-y2k-hewlett-packard.html

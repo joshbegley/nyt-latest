@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Dec. 31, 2026**\
+`Sala Wanetick and Emily Biegas divine what’s to come through the stars.`\
+https://www.nytimes.com/2026/12/30/crosswords/daily-puzzle-2026-12-31.html
+
 **‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy**\
 `It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.`\
 https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/world/americas/100000011371805/california-storms-r
 **The Fed, A.I. and Other Big Questions for 2027**\
 `How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.`\
 https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html
-
-**Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93**\
-`Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.`\
-https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html
 
