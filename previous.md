@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/12/31/realestate/data-center-noise.html
 `In her work with the Builders Association, she collaborated with designers, scientists and others to explore the effects of tech on human life. She was 66.`\
 https://www.nytimes.com/2026/12/31/theater/marianne-weems-dead.html
 
-**Unemployment’s Down. Why Aren’t Wages Up?**\
+**Unemployment Stats Look Good. Why Aren’t People Getting Raises?**\
 `Despite low unemployment, wage growth is lagging.`\
 https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html
 

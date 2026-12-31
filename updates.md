@@ -1,3 +1,7 @@
+**Unemployment Stats Look Good. Why Aren’t People Getting Raises?**\
+`Despite low unemployment, wage growth is lagging.`\
+https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html
+
 **Cities Kick Off New Year’s Celebrations**\
 `People in Australia, New Zealand and South Korea were among the first to usher in 2027 with celebrations. Here’s what it looked like.`\
 https://www.nytimes.com/video/world/asia/100000011373509/new-years-celebrations-2027-world.html
