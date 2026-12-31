@@ -1,3 +1,11 @@
+**Islamic State Militants Behead 34 Catholics in Mozambique**\
+`An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.`\
+https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html
+
+**New Year’s Plans Scrapped as Strong Rains Drench California**\
+`The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate, and the Rose Parade was pushed back.`\
+https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
+
 **Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died**\
 `With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.`\
 https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html
