@@ -1,3 +1,7 @@
+**Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years**\
+`The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.`\
+https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html
+
 **Why the Strait of Hormuz Never Crashed the Global Economy**\
 `Resilience in the face of high oil prices was stretched to the limit, and ultimately held.`\
 https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html
 **Russia Attacks Ukraine Hours Before a Truce**\
 `Russia struck Ukraine overnight into Wednesday, hours before a cease-fire. The attacks caused major power cuts, and at least one person was reportedly killed near the capital.`\
 https://www.nytimes.com/video/world/europe/100000011371769/russia-ukraine-attack-new-year-ceasefire.html
-
-**Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex**\
-`The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.`\
-https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html
 
