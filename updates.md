@@ -1,3 +1,11 @@
+**January Reading Challenge: How to Read More in 2027**\
+`Want more books in your life? Reading for just 20 minutes a day is a great place to start.`\
+https://www.nytimes.com/interactive/2026/12/31/books/reading-challenge-2027.html
+
+**Tell Us About Your January Reading Challenge**\
+`Did you read along with us this month? We want to know how it went.`\
+https://www.nytimes.com/2026/12/31/books/january-reading-challenge-feedback.html
+
 **El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say**\
 `In relentless storms, researchers see a preview of a hotter planet with more extreme weather.`\
 https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html
