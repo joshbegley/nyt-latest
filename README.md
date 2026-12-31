@@ -1,3 +1,7 @@
+**Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died**\
+`With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.`\
+https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html
+
 **Dozens Dead and Missing After Avalanche Buries Kashmiri Village**\
 `Extreme weather hampered rescue efforts to save those trapped in Gund Gul Sheikh, a small village in the Indian-controlled part of Kashmir.`\
 https://www.nytimes.com/video/world/asia/100000011373575/avalanche-buries-india-village.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html
 **The State of Bill Belichick’s Inner Circle**\
 `Pablo tries to answer questions about public money and public romance at the University of North Carolina.`\
 https://www.nytimes.com/2026/12/31/podcasts/the-state-of-bill-belichicks-inner-circle.html
-
-**Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes**\
-`The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
-https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html
 
