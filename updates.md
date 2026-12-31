@@ -1,3 +1,7 @@
+**California Faces Flooding as Storm Disrupts New Years Plans**\
+`The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate, and the Rose Parade was pushed back.`\
+https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
+
 **Islamic State Militants Behead 34 Catholics in Mozambique**\
 `An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.`\
 https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html
