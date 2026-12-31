@@ -146,7 +146,7 @@ https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting
 `The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
 
-**New Year’s Plans Scrapped as Strong Rains Drench California**\
+**California Faces Flooding as Storm Disrupts New Years Plans**\
 `The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate, and the Rose Parade was pushed back.`\
 https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
 
