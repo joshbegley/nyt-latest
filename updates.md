@@ -1,3 +1,7 @@
+**See Trump’s Contentious Plan for a Lincoln Memorial Promenade**\
+`A federal planning commission will review the proposal on New Year’s Eve, before Democrats gain two seats on the panel next month.`\
+https://www.nytimes.com/interactive/2026/12/31/us/lincoln-memorial-promenade-trump.html
+
 **Ukrainians Welcome New Year’s Truce**\
 `A 48-hour cease-fire with Russia brought rare respite to Ukraine on Thursday. Residents in Kyiv, the capital, were set to ring in the new year with restrained hope for an eventual end to the yearslong war.`\
 https://www.nytimes.com/video/world/europe/100000011373454/ukrainians-welcome-new-years-truce.html
