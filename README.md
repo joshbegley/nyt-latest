@@ -1,3 +1,11 @@
+**January Reading Challenge: How to Read More in 2027**\
+`Want more books in your life? Reading for just 20 minutes a day is a great place to start.`\
+https://www.nytimes.com/interactive/2026/12/31/books/reading-challenge-2027.html
+
+**Tell Us About Your January Reading Challenge**\
+`Did you read along with us this month? We want to know how it went.`\
+https://www.nytimes.com/2026/12/31/books/january-reading-challenge-feedback.html
+
 **El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say**\
 `In relentless storms, researchers see a preview of a hotter planet with more extreme weather.`\
 https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/us/100000011372190/california-apples-martinellis.h
 **A Month’s Rain in a Few Days: What to Know About California’s Storm**\
 `This winter’s El Niño is helping to drive powerful weather systems.`\
 https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html
-
-**‘Hasan vs. Ronny’ Review:  A.I. Anxiety Fuels Comics’ Battle**\
-`Hasan Minhaj and Ronny Chieng revive the double act and inject an element of unpredictability as they spar, goosed by a fictional intelligence.`\
-https://www.nytimes.com/2026/12/31/arts/in-hasan-vs-ronny-a-comics-battle-taps-into-ai-anxiety.html
-
-**The Best Movies of 2026, According to Times Readers: ‘Club Kid,’ ‘Michael’ and More**\
-`What was the best film of the year? We asked you to vote, and while there were overlaps with our critics and experts, you surprised us, too.`\
-https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html
 
