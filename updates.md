@@ -1,3 +1,47 @@
+**Justification and Judgment on the U.S. Attack on Cuba**\
+`Readers react with criticism, cheers and cautions after President Trump’s missile strike on a shipyard in Havana. Also: Preventing juvenile crime with good parenting; protesting with pies.`\
+https://www.nytimes.com/2026/12/31/opinion/trump-us-cuba.html
+
+**Cuba Can Change. But Not Like This.**\
+`The island’s future must be decided in Havana, not in Washington.`\
+https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html
+
+**Why ‘Avengers: Doomsday’ Is So Boring**\
+`Many of the superheroes of ”Avengers: Doomsday” have become good dads, and are now superboring.`\
+https://www.nytimes.com/2026/12/31/opinion/avengers-doomsday-mcu-dads.html
+
+**21 New Year’s Resolutions That Won’t Make You Hate Yourself**\
+`We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.`\
+https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html
+
+**Today’s Wordle Hints for January 1, 2027**\
+`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
+https://www.nytimes.com/2026/12/31/crosswords/01wordle-review-2022.html
+
+**Democrats Need a Do-Over on Crime**\
+`After decades of inaction, congressional Democrats should take the opportunity to lead on this issue.`\
+https://www.nytimes.com/2026/12/31/opinion/democrats-police-crime-bill.html
+
+**NYT Connections Answers for January 1, 2027**\
+`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
+https://www.nytimes.com/2026/12/31/crosswords/connections-companion-1300.html
+
+**Don’t Like Tariffs? Try Getting Rid of Them.**\
+`Some people hate President Trump’s tariffs. The alternatives are worse.`\
+https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
+
+**Why You Should Still Drink Wine, Despite Everything**\
+`Drinking wine still enhances our lives, and involves only a relatively small health trade-off.`\
+https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html
+
+**NYT Strands Hints for January 1, 2027**\
+`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
+https://www.nytimes.com/2026/12/31/crosswords/strands-sidekick-1034.html
+
+**How a 1,000-Year-Old Tapestry Took London by Storm (Encore)**\
+`The Bayeux Tapestry has arrived in Britain, and it’s causing a sensation.`\
+https://www.nytimes.com/2026/12/31/podcasts/the-daily/bayeaux-tapestry-london-art.html
+
 **What You Followed**\
 `We look back at the year’s most-read stories.`\
 https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html

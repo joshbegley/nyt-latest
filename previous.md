@@ -1,3 +1,47 @@
+**Justification and Judgment on the U.S. Attack on Cuba**\
+`Readers react with criticism, cheers and cautions after President Trump’s missile strike on a shipyard in Havana. Also: Preventing juvenile crime with good parenting; protesting with pies.`\
+https://www.nytimes.com/2026/12/31/opinion/trump-us-cuba.html
+
+**Cuba Can Change. But Not Like This.**\
+`The island’s future must be decided in Havana, not in Washington.`\
+https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html
+
+**Why ‘Avengers: Doomsday’ Is So Boring**\
+`Many of the superheroes of ”Avengers: Doomsday” have become good dads, and are now superboring.`\
+https://www.nytimes.com/2026/12/31/opinion/avengers-doomsday-mcu-dads.html
+
+**21 New Year’s Resolutions That Won’t Make You Hate Yourself**\
+`We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.`\
+https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html
+
+**Today’s Wordle Hints for January 1, 2027**\
+`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
+https://www.nytimes.com/2026/12/31/crosswords/01wordle-review-2022.html
+
+**Democrats Need a Do-Over on Crime**\
+`After decades of inaction, congressional Democrats should take the opportunity to lead on this issue.`\
+https://www.nytimes.com/2026/12/31/opinion/democrats-police-crime-bill.html
+
+**NYT Connections Answers for January 1, 2027**\
+`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
+https://www.nytimes.com/2026/12/31/crosswords/connections-companion-1300.html
+
+**Don’t Like Tariffs? Try Getting Rid of Them.**\
+`Some people hate President Trump’s tariffs. The alternatives are worse.`\
+https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
+
+**Why You Should Still Drink Wine, Despite Everything**\
+`Drinking wine still enhances our lives, and involves only a relatively small health trade-off.`\
+https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html
+
+**NYT Strands Hints for January 1, 2027**\
+`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
+https://www.nytimes.com/2026/12/31/crosswords/strands-sidekick-1034.html
+
+**How a 1,000-Year-Old Tapestry Took London by Storm (Encore)**\
+`The Bayeux Tapestry has arrived in Britain, and it’s causing a sensation.`\
+https://www.nytimes.com/2026/12/31/podcasts/the-daily/bayeaux-tapestry-london-art.html
+
 **What You Followed**\
 `We look back at the year’s most-read stories.`\
 https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html
@@ -153,48 +197,4 @@ https://www.nytimes.com/2026/12/31/learning/from-the-front-page-roberto-clemente
 **Rose Parade Postponed as Storms Hit Southern California**\
 `Organizers postponed the Tournament of Roses Parade in Pasadena, Calif., as winds and heavy rain that have slammed California this week are expected to continue through New Year’s Day.`\
 https://www.nytimes.com/video/weather/100000011372711/california-rain-storm-rose-parade.html
-
-**Luxury C.E.O. Apologizes After Calling Clients ‘Crazy’ and ‘Cows’**\
-`The chief executive of Gucci’s parent company has apologized after suggesting the brand’s richest customers were “crazy” and “cows.”`\
-https://www.nytimes.com/video/fashion/100000011373164/gucci-ceo-cows.html
-
-**NYT Crossword Answers for Dec. 31, 2026**\
-`Sala Wanetick and Emily Biegas divine what’s to come through the stars.`\
-https://www.nytimes.com/2026/12/30/crosswords/daily-puzzle-2026-12-31.html
-
-**‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy**\
-`It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.`\
-https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html
-
-**‘What If the World Starts Falling Apart?’: Inside a Tech War Room on Y2K**\
-`On Dec. 31, 1999, the Hewlett-Packard millennium-transition team was prepared for anything. Here’s what they remember.`\
-https://www.nytimes.com/interactive/2026/12/30/magazine/new-years-y2k-hewlett-packard.html
-
-**Who’s in Charge in Cuba**\
-`Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.`\
-https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html
-
-**Audio Reveals Bryan Kohberger Discussed Idaho Killings With Family**\
-`The New York Times obtained audio of an interview between the F.B.I. and Bryan Kohberger’s sister Amanda Kohberger in which she learns that he has been arrested in the killings of four University of Idaho students. During the interview, Ms. Kohberger tells an agent that she and Mr. Kohberger discussed the killings before he was arrested.`\
-https://www.nytimes.com/video/us/100000011372647/bryan-kohberger-fbi-audio.html
-
-**Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’**\
-`Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.`\
-https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html
-
-**Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions**\
-`The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.`\
-https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html
-
-**Trump Weighs New Round of Major Strikes Against Iran**\
-`Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.`\
-https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html
-
-**What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series**\
-`Phoenix Bar in Manhattan was nearly empty when a bartender turned on HBO’s hit “Harry Potter” show at a customer’s request. Soon, the social media commenters were legion.`\
-https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html
-
-**Rose Parade Postponed for First Time Ever as Storms Hit Southern California**\
-`Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.`\
-https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html
 
