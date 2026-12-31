@@ -1,3 +1,15 @@
+**Unemployment’s Down. Why Aren’t Wages Up?**\
+`Despite low unemployment, wage growth is lagging.`\
+https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html
+
+**Baked Brie Is My Jam**\
+`(No description)`\
+https://www.nytimes.com/2026/12/31/dining/baked-brie-is-my-jam.html
+
+**‘Pendulum’ Review: Swung Along**\
+`Joseph Gordon-Levitt and Phoebe Dynevor bounce through a series of creepy-cult clichés.`\
+https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html
+
 **Chancellor Friedrich Merz of Germany Delivers New Year’s Speech**\
 `A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.`\
 https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html
