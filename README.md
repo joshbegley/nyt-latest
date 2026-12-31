@@ -6,8 +6,8 @@ https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassad
 `The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.`\
 https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
 
-**Trump Raises Tariffs on Canadian Cars, Reigniting Trade War**\
-`The move fulfills a threat the president issued in August, and came as Democrats prepare to try to undo his duties.`\
+**Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War**\
+`The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.`\
 https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
 
 **Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat**\

@@ -1,3 +1,7 @@
+**Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.**\
+`In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.`\
+https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html
+
 **Rose Parade Will Proceed Saturday, One Day Late**\
 `The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.`\
 https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/opinion/democrats-police-crime-bill.html
 **NYT Connections Answers for January 1, 2027**\
 `Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
 https://www.nytimes.com/2026/12/31/crosswords/connections-companion-1300.html
-
-**Why You Should Still Drink Wine, Despite Everything**\
-`Drinking wine still enhances our lives, and involves only a relatively small health trade-off.`\
-https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html
 
