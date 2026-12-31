@@ -1,3 +1,11 @@
+**Al Jazeera Journalist Killed in Strikes on Sudan Hotel**\
+`The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
+https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
+
+**Deadly Avalanche Smothers Village in Kashmir**\
+`At least 34 people were killed and dozens more trapped after an avalanche struck a remote Himalayan community.`\
+https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
+
 **Oil Prices Jump on Prospect of U.S. Strikes on Iran**\
 `Reports that President Trump is considering a resumption of attacks have jolted oil traders.`\
 https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html

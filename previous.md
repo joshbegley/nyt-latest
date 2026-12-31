@@ -1,3 +1,11 @@
+**Al Jazeera Journalist Killed in Strikes on Sudan Hotel**\
+`The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
+https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
+
+**Deadly Avalanche Smothers Village in Kashmir**\
+`At least 34 people were killed and dozens more trapped after an avalanche struck a remote Himalayan community.`\
+https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
+
 **Oil Prices Jump on Prospect of U.S. Strikes on Iran**\
 `Reports that President Trump is considering a resumption of attacks have jolted oil traders.`\
 https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html
 **How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War**\
 `An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.`\
 https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html
-
-**Quote of the Day: Cuban Military: Once Robust, Now Threadbare**\
-`Quotation of the Day for Thursday, December 31, 2026.`\
-https://www.nytimes.com/2026/12/31/pageoneplus/quote-of-the-day-cuban-military-once-robust-now-threadbare.html
-
-**Cuban Officials Say They Are Digging In for a Fight**\
-`The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.`\
-https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html
 
