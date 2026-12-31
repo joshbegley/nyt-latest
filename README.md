@@ -96,7 +96,7 @@ https://www.nytimes.com/2026/12/31/podcasts/the-state-of-bill-belichicks-inner-c
 
 **Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes**\
 `The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
-https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html
+https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html
 
 **Martinelli’s Pivots to Cheaper Apples in Washington, Leaving California Growers Feeling Sour**\
 `S. Martinelli & Co. has relied on Newtown Pippin apples from the Pajaro Valley in California for generations. Now, economic shifts are pushing the company to source its apples from Washington State instead.`\
@@ -126,13 +126,13 @@ https://www.nytimes.com/interactive/2026/12/31/travel/things-to-do-manhattan.htm
 `Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.`\
 https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html
 
-**The Year When Ukraine Went Back on the Offensive**\
-`Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.`\
-https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html
-
 **Stock Investors Survived 2026, but Few of Their Early Assumptions Did**\
 `Entering the final trading day, the S&P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.`\
 https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html
+
+**The Year When Ukraine Went Back on the Offensive**\
+`Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.`\
+https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html
 
 **Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.**\
 `A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.`\
@@ -194,7 +194,7 @@ https://www.nytimes.com/quiz/2026/12/31/realestate/los-angeles-pasadena-homes-sa
 `In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.`\
 https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
 
-**Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
+**Brooklyn Nightclubs Boost New Year’s Security After 4th Clubgoer Is Found Dead in Newtown Creek**\
 `The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. The authorities say they do not suspect foul play.`\
 https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html
 
