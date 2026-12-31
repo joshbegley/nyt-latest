@@ -179,7 +179,7 @@ https://www.nytimes.com/quiz/2026/12/31/realestate/los-angeles-pasadena-homes-sa
 https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
 
 **Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
-`The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. Authorities say they do not suspect foul play.`\
+`The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. The authorities say they do not suspect foul play.`\
 https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html
 
 **NYT Spelling Bee Answers for December 31, 2026**\
