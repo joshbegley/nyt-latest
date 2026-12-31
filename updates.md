@@ -1,3 +1,7 @@
+**Inside Ukraine’s Largest Counteroffensive of the Year**\
+`Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.`\
+https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html
+
 **New Year’s 2027: Celebrations Around the World**\
 `See how people across the globe ushered in the new year.`\
 https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html

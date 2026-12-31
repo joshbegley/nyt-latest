@@ -1,3 +1,7 @@
+**Chancellor Friedrich Merz of Germany Delivers New Year’s Speech**\
+`A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.`\
+https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html
+
 **New Year’s 2027: Celebrations Around the World**\
 `See how people across the globe ushered in the new year.`\
 https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html
@@ -130,13 +134,13 @@ https://www.nytimes.com/interactive/2026/12/31/travel/things-to-do-manhattan.htm
 `Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.`\
 https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html
 
-**Inside Ukraine’s Largest Counteroffensive of the Year**\
-`Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.`\
-https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html
-
 **Stock Investors Survived 2026, but Few of Their Early Assumptions Did**\
 `Entering the final trading day, the S&P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.`\
 https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html
+
+**Inside Ukraine’s Largest Counteroffensive of the Year**\
+`Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.`\
+https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html
 
 **Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.**\
 `A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/well/mind/mental-health-best-stories-2026.htm
 **Two Design Connoisseurs Looked for a House to Care For in Los Angeles County**\
 `A couple with a passion for historic preservation combed Los Angeles and Pasadena in search of a home with a story to tell.`\
 https://www.nytimes.com/quiz/2026/12/31/realestate/los-angeles-pasadena-homes-sale.html
-
-**Tour Bus Crash in Turkey Kills at Least 23**\
-`In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.`\
-https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
 
