@@ -1,3 +1,11 @@
+**Dozens Dead and Missing After Avalanche Buries Kashmiri Village**\
+`Extreme weather hampered rescue efforts to save those trapped in Gund Gul Sheikh, a small village in the Indian-controlled part of Kashmir.`\
+https://www.nytimes.com/video/world/asia/100000011373575/avalanche-buries-india-village.html
+
+**Books Our Editors Loved This Week**\
+`Reading recommendations from critics and editors at The New York Times.`\
+https://www.nytimes.com/2026/12/31/books/review/new-recommended-books.html
+
 **January Reading Challenge: How to Read More in 2027**\
 `Want more books in your life? Reading for just 20 minutes a day is a great place to start.`\
 https://www.nytimes.com/interactive/2026/12/31/books/reading-challenge-2027.html
