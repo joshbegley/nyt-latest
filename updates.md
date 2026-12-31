@@ -1,3 +1,7 @@
+**What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series**\
+`Phoenix Bar in Manhattan was nearly empty when a bartender turned on HBO’s hit “Harry Potter” show at a customer’s request. Soon, the social media commenters were legion.`\
+https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html
+
 **Rose Parade Postponed for First Time Ever as Storms Hit Southern California**\
 `Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.`\
 https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html

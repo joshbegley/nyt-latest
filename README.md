@@ -1,3 +1,7 @@
+**Trump Weighing New Round of Major Strikes Against Iran**\
+`Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.`\
+https://www.nytimes.com/2026/12/30/us/politics/trump-weighing-new-round-of-major-strikes-against-iran.html
+
 **What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series**\
 `Phoenix Bar in Manhattan was nearly empty when a bartender turned on HBO’s hit “Harry Potter” show at a customer’s request. Soon, the social media commenters were legion.`\
 https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/opinion/phone-wrapped-year-end-personal.html
 **We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.**\
 `What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.`\
 https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html
-
-**Today’s Wordle HInts for December 31, 2026**\
-`Scroll down for hints and conversation about the puzzle for Thursday, Dec. 31, 2026.`\
-https://www.nytimes.com/2026/12/30/crosswords/wordle-review-2021.html
 
