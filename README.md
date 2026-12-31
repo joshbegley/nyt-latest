@@ -1,3 +1,7 @@
+**10 Data Points and Discoveries That Got Us Thinking in 2026**\
+`A behind-the-scenes look at where some of The Upshot’s favorite story ideas came from.`\
+https://www.nytimes.com/interactive/2026/12/31/upshot/year-in-review.html
+
 **Fact-Checking Trump on Cuba**\
 `As 2026 wraps up, we’re sharing some standout stories, reporting feats and memorable moments. But first: Cuba.`\
 https://www.nytimes.com/2026/12/31/insider/fact-checking-trump-on-cuba.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/realestate/homes-for-sale-in-manhattan-and-qu
 **Homes for Sale in New York and Connecticut**\
 `This week’s properties are a four-bedroom house in Cutchogue, N.Y., and a six-bedroom home in Ridgefield, Conn.`\
 https://www.nytimes.com/2026/12/31/realestate/housing-market-near-nyc.html
-
-**9 Memorable Marriage Proposals from the Couples We Featured**\
-`From a magic trick to an Egyptian exhibit to a very strange dream, here’s a look back at the question-popping that preceded a few weddings we covered in 2026.`\
-https://www.nytimes.com/2026/12/31/style/9-memorable-marriage-proposals-from-the-couples-we-featured.html
 
