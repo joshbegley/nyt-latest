@@ -1,3 +1,7 @@
+**‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy**\
+`It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.`\
+https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html
+
 **‘What If the World Starts Falling Apart?’: Inside a Tech War Room on Y2K**\
 `On Dec. 31, 1999, the Hewlett-Packard millennium-transition team was prepared for anything. Here’s what they remember.`\
 https://www.nytimes.com/interactive/2026/12/30/magazine/new-years-y2k-hewlett-packard.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.h
 **Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93**\
 `Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.`\
 https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html
-
-**The Year in Photos**\
-`We look back on some of the best images captured by Times photojournalists.`\
-https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html
 
