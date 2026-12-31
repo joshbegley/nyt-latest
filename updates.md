@@ -1,3 +1,7 @@
+**Rose Parade Postponed for First Time Ever as Storms Hit Southern California**\
+`Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.`\
+https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html
+
 **Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest**\
 `An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.`\
 https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html
