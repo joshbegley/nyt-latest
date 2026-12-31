@@ -1,4 +1,8 @@
 **California Fines State Farm $2.5 Million Over 2025 Wildfires**\
+`Policyholders also will get a second chance to recover on claims after accusing State Farm of repeated delays and denials. But the penalty has been derided as a slap on the wrist.`\
+https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html
+
+**California Fines State Farm $2.5 Million Over 2025 Wildfires**\
 `The settlement follows thousands of complaints in which policyholders accused State Farm of repeated delays and claim denials. But the penalty has been derided as a slap on the wrist.`\
 https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html
 
