@@ -1,3 +1,11 @@
+**Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
+`The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. Authorities say they do not suspect foul play.`\
+https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html
+
+**NYT Spelling Bee Answers for December 31, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/31/crosswords/spelling-bee-forum.html
+
 **The Surprising Reason the World Escaped an Economic Crisis This Year**\
 `Resilience in the face of high oil prices was stretched to the limit, and ultimately held.`\
 https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html

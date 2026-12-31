@@ -1,3 +1,11 @@
+**Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
+`The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. Authorities say they do not suspect foul play.`\
+https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html
+
+**NYT Spelling Bee Answers for December 31, 2026**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2026/12/31/crosswords/spelling-bee-forum.html
+
 **Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years**\
 `The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/30/learning/open-letters-our-opinion-writing-con
 **A Visual Guide to Cuba’s Leaders and Who the U.S. Could Install in Their Place**\
 `The United States wants to oust the Cuban government and install a compliant leader. That may be very difficult.`\
 https://www.nytimes.com/interactive/2026/12/30/world/americas/cuba-leaders-castro-trump.html
-
-**‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe**\
-`Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.`\
-https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html
-
-**Russia Attacks Ukraine Hours Before a Truce**\
-`Russia struck Ukraine overnight into Wednesday, hours before a cease-fire. The attacks caused major power cuts, and at least one person was reportedly killed near the capital.`\
-https://www.nytimes.com/video/world/europe/100000011371769/russia-ukraine-attack-new-year-ceasefire.html
 
