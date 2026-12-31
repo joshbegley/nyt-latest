@@ -1,3 +1,11 @@
+**Why Data Center Noise Is Different**\
+`Noise ordinances generally discount the low frequencies produced by data centers, allowing them to comply with laws yet still cause harm.`\
+https://www.nytimes.com/2026/12/31/realestate/data-center-noise.html
+
+**Marianne Weems Has Died. Her Theater Company Explores Technology.**\
+`In her work with the Builders Association, she collaborated with designers, scientists and others to explore the effects of tech on human life. She was 66.`\
+https://www.nytimes.com/2026/12/31/theater/marianne-weems-dead.html
+
 **Unemployment’s Down. Why Aren’t Wages Up?**\
 `Despite low unemployment, wage growth is lagging.`\
 https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html
