@@ -1,3 +1,7 @@
+**Tour Bus Crash in Turkey Kills at Least 23**\
+`In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.`\
+https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
+
 **Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
 `The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. Authorities say they do not suspect foul play.`\
 https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html

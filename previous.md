@@ -1,3 +1,7 @@
+**Tour Bus Crash in Turkey Kills at Least 23**\
+`In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.`\
+https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
+
 **Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
 `The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. Authorities say they do not suspect foul play.`\
 https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html
 **Open Letters: Our Opinion-Writing Contest**\
 `We invite students to write public-facing letters to people or groups about issues that matter to them. Contest dates: Feb. 17 to March 31, 2027.`\
 https://www.nytimes.com/2026/12/30/learning/open-letters-our-opinion-writing-contest.html
-
-**A Visual Guide to Cuba’s Leaders and Who the U.S. Could Install in Their Place**\
-`The United States wants to oust the Cuban government and install a compliant leader. That may be very difficult.`\
-https://www.nytimes.com/interactive/2026/12/30/world/americas/cuba-leaders-castro-trump.html
 
