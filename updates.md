@@ -1,3 +1,7 @@
+**Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
+`The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. The authorities say they do not suspect foul play.`\
+https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html
+
 **Tour Bus Crash in Turkey Kills at Least 23**\
 `A passenger bus in Erzurum Province, in northeastern Turkey, ran off a road and rolled down a snowy slope during icy conditions. An investigation is underway.`\
 https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-new-year-bus-crash.html
