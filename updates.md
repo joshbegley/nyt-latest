@@ -1,3 +1,11 @@
+**Rose Parade Will Proceed Saturday, One Day Late**\
+`The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.`\
+https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
+
+**Trump Raises Tariffs on Canadian Cars, Reigniting Trade War**\
+`The move fulfills a threat the president issued in August, and came as Democrats prepare to try to undo his duties.`\
+https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
+
 **It’s Tariffs or Income Taxes. I Know What I Would Choose.**\
 `Some people hate President Trump’s tariffs. The alternatives are worse.`\
 https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
