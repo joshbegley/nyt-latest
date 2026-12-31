@@ -1,3 +1,15 @@
+**Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal**\
+`Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.`\
+https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html
+
+**Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones**\
+`Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.`\
+https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
+
+**Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects**\
+`The panel in an unusual meeting on New Year’s Eve approved President Trump’s project converting a public golf course in Washington into a championship-caliber course.`\
+https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
+
 **Canadian Auto Industry, Battered by Tariffs, Prepares for New Ones**\
 `Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.`\
 https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html

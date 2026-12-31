@@ -1,3 +1,7 @@
+**Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal**\
+`Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.`\
+https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html
+
 **Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court**\
 `In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.`\
 https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html
@@ -26,7 +30,7 @@ https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
 `The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.`\
 https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
 
-**Canadian Auto Industry, Battered by Tariffs, Prepares for New Ones**\
+**Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones**\
 `Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.`\
 https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
 
@@ -179,7 +183,7 @@ https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
 https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting.html
 
 **Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects**\
-`The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.`\
+`The panel in an unusual meeting on New Year’s Eve approved President Trump’s project converting a public golf course in Washington into a championship-caliber course.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
 
 **California Faces Flooding as Storm Disrupts New Years Plans**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/opinion/trump-us-cuba.html
 **Trump Thinks He Can Break Cuba. He’s Wrong.**\
 `The island’s future must be decided in Havana, not in Washington.`\
 https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html
-
-**Why ‘Avengers: Doomsday’ Is So Boring**\
-`Many of the superheroes of ”Avengers: Doomsday” have become good dads, and are now superboring.`\
-https://www.nytimes.com/2026/12/31/opinion/avengers-doomsday-mcu-dads.html
 
