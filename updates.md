@@ -1,3 +1,7 @@
+**Luxury C.E.O. Apologizes After Calling Clients ‘Crazy’ and ‘Cows’**\
+`The chief executive of Gucci’s parent company has apologized after suggesting the brand’s richest customers were “crazy” and “cows.”`\
+https://www.nytimes.com/video/fashion/100000011373164/gucci-ceo-cows.html
+
 **Tour Bus Crash in Turkey Kills at Least 23**\
 `In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.`\
 https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html

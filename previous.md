@@ -50,7 +50,7 @@ https://www.nytimes.com/2026/12/31/learning/from-the-front-page-roberto-clemente
 `Organizers postponed the Tournament of Roses Parade in Pasadena, Calif., as winds and heavy rain that have slammed California this week are expected to continue through New Year’s Day.`\
 https://www.nytimes.com/video/weather/100000011372711/california-rain-storm-rose-parade.html
 
-**Luxury C.E.O. Apologizes After Calling Clients “Crazy” and “Cows”**\
+**Luxury C.E.O. Apologizes After Calling Clients ‘Crazy’ and ‘Cows’**\
 `The chief executive of Gucci’s parent company has apologized after suggesting the brand’s richest customers were “crazy” and “cows.”`\
 https://www.nytimes.com/video/fashion/100000011373164/gucci-ceo-cows.html
 
