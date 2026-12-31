@@ -1,3 +1,7 @@
+**Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects**\
+`The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.`\
+https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
+
 **See Trump’s Contentious Plan for a Lincoln Memorial Promenade**\
 `A federal planning commission will review the proposal on New Year’s Eve, before Democrats gain two seats on the panel next month.`\
 https://www.nytimes.com/interactive/2026/12/31/us/lincoln-memorial-promenade-trump.html
