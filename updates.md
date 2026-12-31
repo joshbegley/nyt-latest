@@ -1,3 +1,15 @@
+**Ukrainians Welcome New Year’s Truce**\
+`A 48-hour cease-fire with Russia brought rare respite to Ukraine on Thursday. Residents in Kyiv, the capital, were set to ring in the new year with restrained hope for an eventual end to the yearslong war.`\
+https://www.nytimes.com/video/world/europe/100000011373454/ukrainians-welcome-new-years-truce.html
+
+**Are Leather Daddies Back in Fashion?**\
+`How did the leather daddy become such a major archetype in men’s fashion? In the latest episode of Anatomy of a Trend, Nick Haramis, an editor at large for T magazine, considers the history of the style, from the origin of leather clothing in the Paleolithic period to Marlon Brando’s Schott Perfecto jacket in the 1953 film “The Wild One” to Willy Chavarria’s spring 2027 pants.`\
+https://www.nytimes.com/video/t-magazine/100000011373552/are-leather-daddies-back-in-fashion.html
+
+**Today’s Wordle Hints for January 1, 2027**\
+`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
+https://www.nytimes.com/2026/12/31/crosswords/wordle-review-2022.html
+
 **Trump Thinks He Can Break Cuba. He’s Wrong.**\
 `The island’s future must be decided in Havana, not in Washington.`\
 https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html
