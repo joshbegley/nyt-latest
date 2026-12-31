@@ -1,3 +1,7 @@
+**El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say**\
+`In relentless storms, researchers see a preview of a hotter planet with more extreme weather.`\
+https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html
+
 **California Fines State Farm $2.5 Million Over 2025 Wildfires**\
 `Policyholders also will get a second chance to recover on claims after accusing State Farm of repeated delays and denials. But the penalty has been derided as a slap on the wrist.`\
 https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html
@@ -99,7 +103,7 @@ https://www.nytimes.com/2026/12/31/t-magazine/most-popular-long-reads.html
 https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-new-year-bus-crash.html
 
 **Al Jazeera Journalist Killed in Strikes on Sudan Hotel**\
-`The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
+`Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
 https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
 
 **Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/arts/in-hasan-vs-ronny-a-comics-battle-taps-i
 **The Best Movies of 2026, According to Times Readers: ‘Club Kid,’ ‘Michael’ and More**\
 `What was the best film of the year? We asked you to vote, and while there were overlaps with our critics and experts, you surprised us, too.`\
 https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html
-
-**Corrections: Dec. 31, 2026**\
-`No corrections appeared in print on Thursday, Dec. 31, 2026.`\
-https://www.nytimes.com/2026/12/31/pageoneplus/corrections-dec-31-2026.html
 

@@ -1,3 +1,11 @@
+**El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say**\
+`In relentless storms, researchers see a preview of a hotter planet with more extreme weather.`\
+https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html
+
+**Al Jazeera Journalist Killed in Strikes on Sudan Hotel**\
+`Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
+https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
+
 **California Fines State Farm $2.5 Million Over 2025 Wildfires**\
 `Policyholders also will get a second chance to recover on claims after accusing State Farm of repeated delays and denials. But the penalty has been derided as a slap on the wrist.`\
 https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html
