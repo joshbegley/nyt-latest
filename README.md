@@ -1,3 +1,7 @@
+**Mailing Abortion Pills Is Akin to Starting a War, Three States Say**\
+`The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills`\
+https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html
+
 **Trump Signs Legislation Making Ocmulgee Mounds Georgia’s First National Park**\
 `Ocmulgee Mounds, which preserves more than 12,000 years of history tied to the Muscogee Nation, is the state’s first national park and the United States’ 65th.`\
 https://www.nytimes.com/2026/12/31/travel/georgia-ocmulgee-mounds-national-park.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/style/9-memorable-marriage-proposals-from-the
 **Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set**\
 `Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).`\
 https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html
-
-**California Apples Made Martinelli’s Fizz. Now the Market Has Gone Flat.**\
-`Newtown Pippins and other apples grown in California’s Pajaro Valley helped Martinelli’s establish its signature juice flavor. But growers are struggling to keep up with better orchards out of state.`\
-https://www.nytimes.com/2026/12/31/us/california-apples-made-martinellis-fizz-now-the-market-has-gone-flat.html
 
