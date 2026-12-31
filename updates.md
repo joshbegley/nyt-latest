@@ -1,3 +1,7 @@
+**Canadian Auto Industry, Battered by Tariffs, Prepares for New Ones**\
+`Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.`\
+https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
+
 **Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court**\
 `In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.`\
 https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html
