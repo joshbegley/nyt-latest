@@ -1,3 +1,7 @@
+**What You Followed**\
+`We look back at the year’s most-read stories.`\
+https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html
+
 **The State of Bill Belichick’s Inner Circle**\
 `Pablo tries to answer questions about public money and public romance at the University of North Carolina.`\
 https://www.nytimes.com/2026/12/31/podcasts/the-state-of-bill-belichicks-inner-circle.html
