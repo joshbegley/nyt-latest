@@ -1,3 +1,7 @@
+**‘What If the World Starts Falling Apart?’: Inside a Tech War Room on Y2K**\
+`On Dec. 31, 1999, the Hewlett-Packard millennium-transition team was prepared for anything. Here’s what they remember.`\
+https://www.nytimes.com/interactive/2026/12/30/magazine/new-years-y2k-hewlett-packard.html
+
 **Trump Considers Blocking Somalis From Sending Money Home**\
 `President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.`\
 https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
