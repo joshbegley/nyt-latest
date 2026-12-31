@@ -1,3 +1,7 @@
+**Islamic State Militants Behead 34 Catholics in Mozambique**\
+`An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.`\
+https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html
+
 **Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died**\
 `With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.`\
 https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/podcasts/the-daily/bayeaux-tapestry-london-ar
 **What You Followed**\
 `We look back at the year’s most-read stories.`\
 https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html
-
-**The State of Bill Belichick’s Inner Circle**\
-`Pablo tries to answer questions about public money and public romance at the University of North Carolina.`\
-https://www.nytimes.com/2026/12/31/podcasts/the-state-of-bill-belichicks-inner-circle.html
 
