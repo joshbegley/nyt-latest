@@ -1,3 +1,7 @@
+**Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War**\
+`The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.`\
+https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
+
 **Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.**\
 `In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.`\
 https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html
