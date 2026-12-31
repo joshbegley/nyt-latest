@@ -154,13 +154,13 @@ https://www.nytimes.com/2026/12/31/opinion/democrats-police-crime-bill.html
 `Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
 https://www.nytimes.com/2026/12/31/crosswords/connections-companion-1300.html
 
-**Why You Should Still Drink Wine, Despite Everything**\
-`Drinking wine still enhances our lives, and involves only a relatively small health trade-off.`\
-https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html
-
 **Don’t Like Tariffs? Try Getting Rid of Them.**\
 `Some people hate President Trump’s tariffs. The alternatives are worse.`\
 https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
+
+**Why You Should Still Drink Wine, Despite Everything**\
+`Drinking wine still enhances our lives, and involves only a relatively small health trade-off.`\
+https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html
 
 **NYT Strands Hints for January 1, 2027**\
 `Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
