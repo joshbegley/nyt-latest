@@ -1,4 +1,8 @@
-**Netanyahu Isn’t Going Quietly, Including From Prime Minister’s Home**\
+**N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients**\
+`Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.`\
+https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html
+
+**Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel**\
 `Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.`\
 https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html
 
@@ -14,7 +18,7 @@ https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-picture-jan-1
 `Where are Americans moving to? Where are they moving from?`\
 https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-graph-jan-13-2027.html
 
-**Our Super Unofficial Story Superlatives for 2026**\
+**The Times’s Unofficial Superlatives for 2026: Longest Article, Most-Watched TikTok and More**\
 `Longest article. Trickiest Connections game. Busiest live news day. We look back at stories that shaped the year.`\
 https://www.nytimes.com/2026/12/31/insider/2026-story-superlatives.html
 
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/31/travel/things-to-do-manhattan.htm
 **What Are You Doing New Year’s Eve?**\
 `Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.`\
 https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html
-
-**Stock Investors Survived 2026, but Few of Their Early Assumptions Did**\
-`Entering the final trading day, the S&P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.`\
-https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html
 
