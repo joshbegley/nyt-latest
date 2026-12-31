@@ -1,3 +1,11 @@
+**T Magazine’s Most Popular Long Reads of 2026**\
+`Deep dives in T Magazine that informed, captivated and inspired.`\
+https://www.nytimes.com/2026/12/31/t-magazine/most-popular-long-reads.html
+
+**Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead**\
+`At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.`\
+https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
+
 **Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
 `The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. The authorities say they do not suspect foul play.`\
 https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html
