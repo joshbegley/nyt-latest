@@ -1,3 +1,7 @@
+**U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets**\
+`Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.`\
+https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html
+
 **How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War**\
 `An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.`\
 https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html
