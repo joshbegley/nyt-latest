@@ -1,3 +1,7 @@
+**10 Data Points and Discoveries That Got Us Thinking in 2026**\
+`A behind-the-scenes look at where some of The Upshot’s favorite story ideas came from.`\
+https://www.nytimes.com/interactive/2026/12/31/upshot/year-in-review.html
+
 **Fact-Checking Trump on Cuba**\
 `As 2026 wraps up, we’re sharing some standout stories, reporting feats and memorable moments. But first: Cuba.`\
 https://www.nytimes.com/2026/12/31/insider/fact-checking-trump-on-cuba.html
