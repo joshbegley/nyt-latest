@@ -1,3 +1,7 @@
+**See How Much Rain Has Fallen Across California This Week**\
+`“We haven’t even gotten to the heaviest of the rain that we’re expecting,” one forecaster said early Thursday.`\
+https://www.nytimes.com/2026/12/31/weather/california-rain-totals.html
+
 **N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients**\
 `Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.`\
 https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/pageoneplus/corrections-dec-31-2026.html
 **36 Hours in Manhattan: Things to Do and See**\
 `There’s no way to see everything on this magical, gritty, ever-changing island — and true enjoyment arrives once you stop trying.`\
 https://www.nytimes.com/interactive/2026/12/31/travel/things-to-do-manhattan.html
-
-**What Are You Doing New Year’s Eve?**\
-`Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.`\
-https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html
 
