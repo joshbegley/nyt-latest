@@ -1,3 +1,15 @@
+**Mailing Abortion Pills Is Akin to Starting a War, Three States Say**\
+`The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills`\
+https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html
+
+**Trump Signs Legislation Making Ocmulgee Mounds Georgia’s First National Park**\
+`Ocmulgee Mounds, which preserves more than 12,000 years of history tied to the Muscogee Nation, is the state’s first national park and the United States’ 65th.`\
+https://www.nytimes.com/2026/12/31/travel/georgia-ocmulgee-mounds-national-park.html
+
+**Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll**\
+`Reports that President Trump is considering a resumption of attacks have jolted oil traders.`\
+https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
+
 **Unemployment Stats Look Good. Why Aren’t People Getting Raises?**\
 `Despite low unemployment, wage growth is lagging.`\
 https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html

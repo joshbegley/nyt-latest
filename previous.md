@@ -1,3 +1,11 @@
+**Mailing Abortion Pills Is Akin to Starting a War, Three States Say**\
+`The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills`\
+https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html
+
+**Trump Signs Legislation Making Ocmulgee Mounds Georgia’s First National Park**\
+`Ocmulgee Mounds, which preserves more than 12,000 years of history tied to the Muscogee Nation, is the state’s first national park and the United States’ 65th.`\
+https://www.nytimes.com/2026/12/31/travel/georgia-ocmulgee-mounds-national-park.html
+
 **Cities Kick Off New Year’s Celebrations**\
 `People in Australia, New Zealand and South Korea were among the first to usher in 2027 with celebrations. Here’s what it looked like.`\
 https://www.nytimes.com/video/world/asia/100000011373509/new-years-celebrations-2027-world.html
@@ -58,7 +66,7 @@ https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan
 `At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.`\
 https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
 
-**Oil Prices Jump on Prospect of U.S. Strikes on Iran**\
+**Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll**\
 `Reports that President Trump is considering a resumption of attacks have jolted oil traders.`\
 https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
 
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/31/style/9-memorable-marriage-proposals-from-the
 **Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set**\
 `Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).`\
 https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html
-
-**California Apples Made Martinelli’s Fizz. Now the Market Has Gone Flat.**\
-`Newtown Pippins and other apples grown in California’s Pajaro Valley helped Martinelli’s establish its signature juice flavor. But growers are struggling to keep up with better orchards out of state.`\
-https://www.nytimes.com/2026/12/31/us/california-apples-made-martinellis-fizz-now-the-market-has-gone-flat.html
-
-**21 New Books to Read in January: Sarah J. Maas, Karl Ove Knausgaard and More**\
-`Novels by Sarah J. Maas, Karl Ove Knausgaard and Tim O’Brien; nonfiction by Pamela Druckerman and Jay Caspian Kang; a Toni Morrison biography; and more.`\
-https://www.nytimes.com/2026/12/31/books/new-january-books.html
 
