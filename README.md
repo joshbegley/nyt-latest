@@ -1,3 +1,7 @@
+**Fact-Checking Trump on Cuba**\
+`As 2026 wraps up, we’re sharing some standout stories, reporting feats and memorable moments. But first: Cuba.`\
+https://www.nytimes.com/2026/12/31/insider/fact-checking-trump-on-cuba.html
+
 **Mailing Abortion Pills Is Akin to Starting a War, Three States Say**\
 `The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills`\
 https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/realestate/housing-market-near-nyc.html
 **9 Memorable Marriage Proposals from the Couples We Featured**\
 `From a magic trick to an Egyptian exhibit to a very strange dream, here’s a look back at the question-popping that preceded a few weddings we covered in 2026.`\
 https://www.nytimes.com/2026/12/31/style/9-memorable-marriage-proposals-from-the-couples-we-featured.html
-
-**Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set**\
-`Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).`\
-https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html
 
