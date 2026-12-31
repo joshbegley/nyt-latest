@@ -1,3 +1,7 @@
+**Cities Kick Off New Year’s Celebrations**\
+`People in Australia, New Zealand and South Korea were among the first to usher in 2027 with celebrations. Here’s what it looked like.`\
+https://www.nytimes.com/video/world/asia/100000011373509/new-years-celebrations-2027-world.html
+
 **Why Data Center Noise Is Different**\
 `Noise ordinances generally discount the low frequencies produced by data centers, allowing them to comply with laws yet still cause harm.`\
 https://www.nytimes.com/2026/12/31/realestate/data-center-noise.html
