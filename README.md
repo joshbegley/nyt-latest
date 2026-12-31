@@ -26,8 +26,8 @@ https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html
 `The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.`\
 https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html
 
-**Trump Weighing New Round of Major Strikes Against Iran**\
-`Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.`\
+**Trump Weighs New Round of Major Strikes Against Iran**\
+`Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.`\
 https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html
 
 **What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series**\
