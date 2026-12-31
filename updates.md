@@ -1,3 +1,7 @@
+**D.H.S. Extends T.P.S. for Over 100,000 Ukrainians**\
+`The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.`\
+https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html
+
 **California Faces Flooding as Storm Disrupts New Years Plans**\
 `The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate, and the Rose Parade was pushed back.`\
 https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html

@@ -1,3 +1,7 @@
+**Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat**\
+`President Trump said he would double tariffs on Canadian-made cars and auto parts. If he carries through with the threat, some warn, it may stall industry on both sides of the border.`\
+https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
+
 **D.H.S. Extends T.P.S. for Over 100,000 Ukrainians**\
 `The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.`\
 https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html
 **NYT Strands Hints for January 1, 2027**\
 `Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
 https://www.nytimes.com/2026/12/31/crosswords/strands-sidekick-1034.html
-
-**How a 1,000-Year-Old Tapestry Took London by Storm (Encore)**\
-`The Bayeux Tapestry has arrived in Britain, and it’s causing a sensation.`\
-https://www.nytimes.com/2026/12/31/podcasts/the-daily/bayeaux-tapestry-london-art.html
 
