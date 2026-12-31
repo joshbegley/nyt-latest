@@ -1,3 +1,7 @@
+**T Magazine’s Most Popular Long Reads of 2026**\
+`Deep dives in T Magazine that informed, captivated and inspired.`\
+https://www.nytimes.com/2026/12/31/t-magazine/most-popular-long-reads.html
+
 **Tour Bus Crash in Turkey Kills at Least 23**\
 `A passenger bus in Erzurum Province, in northeastern Turkey, ran off a road and rolled down a snowy slope during icy conditions. An investigation is underway.`\
 https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-new-year-bus-crash.html
@@ -6,8 +10,8 @@ https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-
 `The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
 https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
 
-**Deadly Avalanche Smothers Village in Kashmir**\
-`At least 34 people were killed and dozens more trapped after an avalanche struck a remote Himalayan community.`\
+**Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead**\
+`At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.`\
 https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
 
 **Oil Prices Jump on Prospect of U.S. Strikes on Iran**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html
 **The Surprising Reason the World Escaped an Economic Crisis This Year**\
 `Resilience in the face of high oil prices was stretched to the limit, and ultimately held.`\
 https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html
-
-**U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets**\
-`Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.`\
-https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html
 
