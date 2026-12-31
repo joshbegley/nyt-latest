@@ -1,3 +1,19 @@
+**Netanyahu Isn’t Going Quietly, Including From Prime Minister’s Home**\
+`Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.`\
+https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html
+
+**The Veggie, in Review (Part II)**\
+`Can you guess this year’s No. 1 recipe?`\
+https://www.nytimes.com/2026/12/31/dining/the-veggie-in-review-part-ii.html
+
+**What’s Going On in This Picture? | Jan. 11, 2027**\
+`Look closely at this image, stripped of its caption, and join the moderated conversation about what you and other students see.`\
+https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-picture-jan-11-2027.html
+
+**What’s Going On in This Graph? | Jan. 13, 2027**\
+`Where are Americans moving to? Where are they moving from?`\
+https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-graph-jan-13-2027.html
+
 **Our Super Unofficial Story Superlatives for 2026**\
 `Longest article. Trickiest Connections game. Busiest live news day. We look back at stories that shaped the year.`\
 https://www.nytimes.com/2026/12/31/insider/2026-story-superlatives.html
