@@ -1,3 +1,7 @@
+**Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court**\
+`In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.`\
+https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html
+
 **As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to**\
 `The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html
 **Why ‘Avengers: Doomsday’ Is So Boring**\
 `Many of the superheroes of ”Avengers: Doomsday” have become good dads, and are now superboring.`\
 https://www.nytimes.com/2026/12/31/opinion/avengers-doomsday-mcu-dads.html
-
-**Nearly 400 Readers Told Us Their Silliest New Year’s Resolutions. These Are Our Favorites.**\
-`We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.`\
-https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html
 
