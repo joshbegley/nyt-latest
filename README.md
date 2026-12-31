@@ -1,4 +1,32 @@
-**Luxury C.E.O. Apologies After Calling Clients “Crazy” and “Cows”**\
+**How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War**\
+`An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.`\
+https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html
+
+**Quote of the Day: Cuban Military: Once Robust, Now Threadbare**\
+`Quotation of the Day for Thursday, December 31, 2026.`\
+https://www.nytimes.com/2026/12/31/pageoneplus/quote-of-the-day-cuban-military-once-robust-now-threadbare.html
+
+**Cuban Officials Say They Are Digging In for a Fight**\
+`The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.`\
+https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html
+
+**‘The Quiet American’ Is Popular Again, Even if America Has Changed**\
+`Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.`\
+https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html
+
+**Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.**\
+`As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.`\
+https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html
+
+**From the Front Page: Roberto Clemente Dies in a Plane Crash on Dec. 31, 1972**\
+`The baseball star was leaving Puerto Rico to accompany supplies for earthquake victims in Nicaragua when the aircraft went down shortly after takeoff.`\
+https://www.nytimes.com/2026/12/31/learning/from-the-front-page-roberto-clemente-dies-in-a-plane-crash-on-dec-31-1972.html
+
+**Rose Parade Postponed as Storms Hit Southern California**\
+`Organizers postponed the Tournament of Roses Parade in Pasadena, Calif., as winds and heavy rain that have slammed California this week are expected to continue through New Year’s Day.`\
+https://www.nytimes.com/video/weather/100000011372711/california-rain-storm-rose-parade.html
+
+**Luxury C.E.O. Apologizes After Calling Clients “Crazy” and “Cows”**\
 `The chief executive of Gucci’s parent company has apologized after suggesting the brand’s richest customers were “crazy” and “cows.”`\
 https://www.nytimes.com/video/fashion/100000011373164/gucci-ceo-cows.html
 
@@ -169,32 +197,4 @@ https://www.nytimes.com/2026/12/30/style/tiny-modern-love-stories-minutes-til-mi
 **How Elon Musk Copied Anthropic’s A.I. and Got Caught**\
 `Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.`\
 https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
-
-**Searching for Meaning in a ‘Biological Age Test’**\
-`The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.`\
-https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html
-
-**Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims**\
-`The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.`\
-https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html
-
-**Supreme Court Justices Often Shielded From Increasingly Skeptical Public**\
-`A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.`\
-https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html
-
-**A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market**\
-`A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.`\
-https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html
-
-**My Parents Want to Stay in Our Rental Unit. Can We Charge Them?**\
-`A reader’s financial plan relies in part on income from a small dwelling on his property, but he is uncomfortable with the idea of charging his parents to use it.`\
-https://www.nytimes.com/2026/12/30/style/charging-family-rent.html
-
-**Award-Winning Australian Writer Denies Using A.I.**\
-`Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.`\
-https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html
-
-**In California, the Worst Flooding Is Yet to Come**\
-`Areas around San Francisco flooded on Tuesday as a series of storms hit California this week. The strongest is expected to bring more than a month’s worth of rain to parts of the state through New Year’s Day.`\
-https://www.nytimes.com/video/world/americas/100000011371805/california-storms-rain-flooding.html
 
