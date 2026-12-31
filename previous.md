@@ -1,3 +1,7 @@
+**New Year’s 2027: Celebrations Around the World**\
+`See how people across the globe ushered in the new year.`\
+https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html
+
 **See Trump’s Contentious Plan for a Lincoln Memorial Promenade**\
 `A federal planning commission will review the proposal on New Year’s Eve, before Democrats gain two seats on the panel next month.`\
 https://www.nytimes.com/interactive/2026/12/31/us/lincoln-memorial-promenade-trump.html
@@ -96,7 +100,7 @@ https://www.nytimes.com/2026/12/31/podcasts/the-state-of-bill-belichicks-inner-c
 
 **Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes**\
 `The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
-https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html
+https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html
 
 **Martinelli’s Pivots to Cheaper Apples in Washington, Leaving California Growers Feeling Sour**\
 `S. Martinelli & Co. has relied on Newtown Pippin apples from the Pajaro Valley in California for generations. Now, economic shifts are pushing the company to source its apples from Washington State instead.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/quiz/2026/12/31/realestate/los-angeles-pasadena-homes-sa
 **Tour Bus Crash in Turkey Kills at Least 23**\
 `In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.`\
 https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
-
-**Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
-`The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. The authorities say they do not suspect foul play.`\
-https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html
 

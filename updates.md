@@ -1,3 +1,11 @@
+**New Year’s 2027: Celebrations Around the World**\
+`See how people across the globe ushered in the new year.`\
+https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html
+
+**Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes**\
+`The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
+https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html
+
 **Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects**\
 `The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
