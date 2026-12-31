@@ -1,3 +1,7 @@
+**See Trump’s Contentious Plan for a Lincoln Memorial Promenade**\
+`A federal planning commission will review the proposal on New Year’s Eve, before Democrats gain two seats on the panel next month.`\
+https://www.nytimes.com/interactive/2026/12/31/us/lincoln-memorial-promenade-trump.html
+
 **Ukrainians Welcome New Year’s Truce**\
 `A 48-hour cease-fire with Russia brought rare respite to Ukraine on Thursday. Residents in Kyiv, the capital, were set to ring in the new year with restrained hope for an eventual end to the yearslong war.`\
 https://www.nytimes.com/video/world/europe/100000011373454/ukrainians-welcome-new-years-truce.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
 **Nightspots Bolster New Year’s Security After 4th Clubgoer Is Found Dead**\
 `The four men have been found in the past three years floating nearby in Newtown Creek in East Williamsburg, Brooklyn. The authorities say they do not suspect foul play.`\
 https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-creek-safety.html
-
-**NYT Spelling Bee Answers for December 31, 2026**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2026/12/31/crosswords/spelling-bee-forum.html
 
