@@ -1,5 +1,5 @@
 **Read the Judge’s Ruling on the Planning Commission’s Meeting**\
-`A federal judge ruled on Wednesday that the National Capital Planning Commission could meet on Thursday to advance proposals on several of President Trump’s construction projects.`\
+`A federal judge ruled on Wednesday that the National Capital Planning Commission could meet to advance proposals on several of President Trump’s construction projects.`\
 https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting.html
 
 **Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects**\
