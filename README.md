@@ -186,8 +186,8 @@ https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
 `A federal judge ruled on Wednesday that the National Capital Planning Commission could meet to advance proposals on several of President Trump’s construction projects.`\
 https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting.html
 
-**Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects**\
-`The panel in an unusual meeting on New Year’s Eve approved President Trump’s project converting a public golf course in Washington into a championship-caliber course.`\
+**Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control**\
+`The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
 
 **California Faces Flooding as Storm Disrupts New Years Plans**\

@@ -1,3 +1,7 @@
+**Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86**\
+`John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.`\
+https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html
+
 **Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal**\
 `Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.`\
 https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html
