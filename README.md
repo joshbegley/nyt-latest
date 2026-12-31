@@ -1,3 +1,11 @@
+**Ukrainians Welcome New Year’s Truce**\
+`A 48-hour cease-fire with Russia brought rare respite to Ukraine on Thursday. Residents in Kyiv, the capital, were set to ring in the new year with restrained hope for an eventual end to the yearslong war.`\
+https://www.nytimes.com/video/world/europe/100000011373454/ukrainians-welcome-new-years-truce.html
+
+**Are Leather Daddies Back in Fashion?**\
+`How did the leather daddy become such a major archetype in men’s fashion? In the latest episode of Anatomy of a Trend, Nick Haramis, an editor at large for T magazine, considers the history of the style, from the origin of leather clothing in the Paleolithic period to Marlon Brando’s Schott Perfecto jacket in the 1953 film “The Wild One” to Willy Chavarria’s spring 2027 pants.`\
+https://www.nytimes.com/video/t-magazine/100000011373552/are-leather-daddies-back-in-fashion.html
+
 **T Magazine’s Most Popular Long Reads of 2026**\
 `Deep dives in T Magazine that informed, captivated and inspired.`\
 https://www.nytimes.com/2026/12/31/t-magazine/most-popular-long-reads.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/31/nyregion/brooklyn-nightclub-deaths-newtown-cr
 **NYT Spelling Bee Answers for December 31, 2026**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2026/12/31/crosswords/spelling-bee-forum.html
-
-**Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years**\
-`The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.`\
-https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html
-
-**The Surprising Reason the World Escaped an Economic Crisis This Year**\
-`Resilience in the face of high oil prices was stretched to the limit, and ultimately held.`\
-https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html
 
