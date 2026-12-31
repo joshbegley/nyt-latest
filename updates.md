@@ -1,3 +1,95 @@
+**Martinelli’s Pivots to Cheaper Apples in Washington, Leaving California Growers Feeling Sour**\
+`S. Martinelli & Co. has relied on Newtown Pippin apples from the Pajaro Valley in California for generations. Now, economic shifts are pushing the company to source its apples from Washington State instead.`\
+https://www.nytimes.com/video/us/100000011372190/california-apples-martinellis.html
+
+**A Month’s Rain in a Few Days: What to Know About California’s Storm**\
+`This winter’s El Niño is helping to drive powerful weather systems.`\
+https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html
+
+**‘Hasan vs. Ronny’ Review:  A.I. Anxiety Fuels Comics’ Battle**\
+`Hasan Minhaj and Ronny Chieng revive the double act and inject an element of unpredictability as they spar, goosed by a fictional intelligence.`\
+https://www.nytimes.com/2026/12/31/arts/in-hasan-vs-ronny-a-comics-battle-taps-into-ai-anxiety.html
+
+**The Best Movies of 2026, According to Times Readers: ‘Club Kid,’ ‘Michael’ and More**\
+`What was the best film of the year? We asked you to vote, and while there were overlaps with our critics and experts, you surprised us, too.`\
+https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html
+
+**Corrections: Dec. 31, 2026**\
+`No corrections appeared in print on Thursday, Dec. 31, 2026.`\
+https://www.nytimes.com/2026/12/31/pageoneplus/corrections-dec-31-2026.html
+
+**36 Hours in Manhattan: Things to Do and See**\
+`There’s no way to see everything on this magical, gritty, ever-changing island — and true enjoyment arrives once you stop trying.`\
+https://www.nytimes.com/interactive/2026/12/31/travel/things-to-do-manhattan.html
+
+**What Are You Doing New Year’s Eve?**\
+`Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.`\
+https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html
+
+**Stock Investors Survived 2026, but Few of Their Early Assumptions Did**\
+`Entering the final trading day, the S&P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.`\
+https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html
+
+**The Year When Ukraine Went Back on the Offensive**\
+`Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.`\
+https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html
+
+**Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.**\
+`A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.`\
+https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html
+
+**Street Names and Numbers Are Coming to Rural Canadian Communities**\
+`In the Northwest Territories, small communities are adopting street names for the first time as they face pressure to modernize.`\
+https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html
+
+**Homes for Sale in Manhattan and Queens**\
+`This week’s properties are in Lenox Hill, Midtown East and Sunnyside.`\
+https://www.nytimes.com/2026/12/31/realestate/homes-for-sale-in-manhattan-and-queens.html
+
+**Homes for Sale in New York and Connecticut**\
+`This week’s properties are a four-bedroom house in Cutchogue, N.Y., and a six-bedroom home in Ridgefield, Conn.`\
+https://www.nytimes.com/2026/12/31/realestate/housing-market-near-nyc.html
+
+**9 Memorable Marriage Proposals from the Couples We Featured**\
+`From a magic trick to an Egyptian exhibit to a very strange dream, here’s a look back at the question-popping that preceded a few weddings we covered in 2026.`\
+https://www.nytimes.com/2026/12/31/style/9-memorable-marriage-proposals-from-the-couples-we-featured.html
+
+**Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set**\
+`Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).`\
+https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html
+
+**California Apples Made Martinelli’s Fizz. Now the Market Has Gone Flat.**\
+`Newtown Pippins and other apples grown in California’s Pajaro Valley helped Martinelli’s establish its signature juice flavor. But growers are struggling to keep up with better orchards out of state.`\
+https://www.nytimes.com/2026/12/31/us/california-apples-made-martinellis-fizz-now-the-market-has-gone-flat.html
+
+**21 New Books to Read in January: Sarah J. Maas, Karl Ove Knausgaard and More**\
+`Novels by Sarah J. Maas, Karl Ove Knausgaard and Tim O’Brien; nonfiction by Pamela Druckerman and Jay Caspian Kang; a Toni Morrison biography; and more.`\
+https://www.nytimes.com/2026/12/31/books/new-january-books.html
+
+**The Mysterious Superlative That Exposes Our Deepest Fear**\
+`“Generational” means something completely new to every generation.`\
+https://www.nytimes.com/2026/12/31/magazine/generational-history.html
+
+**‘An Imaginary Future Where I Am Not’: A.L.S. Strikes a Young Mother**\
+`Evan Campa has lost most of her ability to walk, speak and eat. But she does everything she can to be there for her children.`\
+https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html
+
+**Burlesque Is the Family Business**\
+`At 24, Veronica Habacker is bringing Gen Z energy to the anything-goes New York institution founded by her parents.`\
+https://www.nytimes.com/2026/12/31/style/burlesque-is-the-family-business.html
+
+**In a Washington Suburb, an End to a War Over Décor**\
+`Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.`\
+https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html
+
+**Take Stock of Your Mental Health for the New Year**\
+`Consider these 7 areas of reflection for the new year.`\
+https://www.nytimes.com/2026/12/31/well/mind/mental-health-best-stories-2026.html
+
+**Two Design Connoisseurs Looked for a House to Care For in Los Angeles County**\
+`A couple with a passion for historic preservation combed Los Angeles and Pasadena in search of a home with a story to tell.`\
+https://www.nytimes.com/quiz/2026/12/31/realestate/los-angeles-pasadena-homes-sale.html
+
 **Luxury C.E.O. Apologizes After Calling Clients ‘Crazy’ and ‘Cows’**\
 `The chief executive of Gucci’s parent company has apologized after suggesting the brand’s richest customers were “crazy” and “cows.”`\
 https://www.nytimes.com/video/fashion/100000011373164/gucci-ceo-cows.html
