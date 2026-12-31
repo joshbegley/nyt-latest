@@ -1,3 +1,7 @@
+**Rose Parade, Postponed by California Storms, Will Proceed on Saturday**\
+`The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.`\
+https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
+
 **TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence**\
 `“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.`\
 https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html

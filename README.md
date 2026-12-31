@@ -1,3 +1,7 @@
+**As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to**\
+`The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.`\
+https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html
+
 **TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence**\
 `“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.`\
 https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/opinion/avengers-doomsday-mcu-dads.html
 **Nearly 400 Readers Told Us Their Silliest New Year’s Resolutions. These Are Our Favorites.**\
 `We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.`\
 https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html
-
-**Today’s Wordle Hints for January 1, 2027**\
-`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
-https://www.nytimes.com/2026/12/31/crosswords/wordle-review-2022.html
 
