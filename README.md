@@ -1,3 +1,11 @@
+**Rose Parade Will Proceed Saturday, One Day Late**\
+`The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.`\
+https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
+
+**Trump Raises Tariffs on Canadian Cars, Reigniting Trade War**\
+`The move fulfills a threat the president issued in August, and came as Democrats prepare to try to undo his duties.`\
+https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
+
 **Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat**\
 `President Trump said he would double tariffs on Canadian-made cars and auto parts. If he carries through with the threat, some warn, it may stall industry on both sides of the border.`\
 https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/31/crosswords/connections-companion-1300.html
 **Why You Should Still Drink Wine, Despite Everything**\
 `Drinking wine still enhances our lives, and involves only a relatively small health trade-off.`\
 https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html
-
-**It’s Tariffs or Income Taxes. I Know What I Would Choose.**\
-`Some people hate President Trump’s tariffs. The alternatives are worse.`\
-https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
-
-**NYT Strands Hints for January 1, 2027**\
-`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
-https://www.nytimes.com/2026/12/31/crosswords/strands-sidekick-1034.html
 

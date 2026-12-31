@@ -1,3 +1,7 @@
+**It’s Tariffs or Income Taxes. I Know What I Would Choose.**\
+`Some people hate President Trump’s tariffs. The alternatives are worse.`\
+https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
+
 **Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat**\
 `President Trump said he would double tariffs on Canadian-made cars and auto parts. If he carries through with the threat, some warn, it may stall industry on both sides of the border.`\
 https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
