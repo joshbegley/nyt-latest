@@ -1,3 +1,7 @@
+**The State of Bill Belichick’s Inner Circle**\
+`Pablo tries to answer questions about public money and public romance at the University of North Carolina.`\
+https://www.nytimes.com/2026/12/31/podcasts/the-state-of-bill-belichicks-inner-circle.html
+
 **Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes**\
 `The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
 https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html
 **Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest**\
 `An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.`\
 https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html
-
-**New York City’s Jail System Sees 15th Inmate Death of 2026**\
-`The death toll in the troubled complex mirrors last year’s, as Mayor Zohran Mamdani faces a looming deadline to shutter Rikers Island.`\
-https://www.nytimes.com/2026/12/30/nyregion/nyc-rikers-inmate-death-jail.html
 
