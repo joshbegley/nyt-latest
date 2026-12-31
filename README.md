@@ -1,3 +1,95 @@
+**Martinelli’s Pivots to Cheaper Apples in Washington, Leaving California Growers Feeling Sour**\
+`S. Martinelli & Co. has relied on Newtown Pippin apples from the Pajaro Valley in California for generations. Now, economic shifts are pushing the company to source its apples from Washington State instead.`\
+https://www.nytimes.com/video/us/100000011372190/california-apples-martinellis.html
+
+**A Month’s Rain in a Few Days: What to Know About California’s Storm**\
+`This winter’s El Niño is helping to drive powerful weather systems.`\
+https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html
+
+**‘Hasan vs. Ronny’ Review:  A.I. Anxiety Fuels Comics’ Battle**\
+`Hasan Minhaj and Ronny Chieng revive the double act and inject an element of unpredictability as they spar, goosed by a fictional intelligence.`\
+https://www.nytimes.com/2026/12/31/arts/in-hasan-vs-ronny-a-comics-battle-taps-into-ai-anxiety.html
+
+**The Best Movies of 2026, According to Times Readers: ‘Club Kid,’ ‘Michael’ and More**\
+`What was the best film of the year? We asked you to vote, and while there were overlaps with our critics and experts, you surprised us, too.`\
+https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html
+
+**Corrections: Dec. 31, 2026**\
+`No corrections appeared in print on Thursday, Dec. 31, 2026.`\
+https://www.nytimes.com/2026/12/31/pageoneplus/corrections-dec-31-2026.html
+
+**36 Hours in Manhattan: Things to Do and See**\
+`There’s no way to see everything on this magical, gritty, ever-changing island — and true enjoyment arrives once you stop trying.`\
+https://www.nytimes.com/interactive/2026/12/31/travel/things-to-do-manhattan.html
+
+**What Are You Doing New Year’s Eve?**\
+`Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.`\
+https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html
+
+**Stock Investors Survived 2026, but Few of Their Early Assumptions Did**\
+`Entering the final trading day, the S&P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.`\
+https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html
+
+**The Year When Ukraine Went Back on the Offensive**\
+`Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.`\
+https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html
+
+**Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.**\
+`A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.`\
+https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html
+
+**Street Names and Numbers Are Coming to Rural Canadian Communities**\
+`In the Northwest Territories, small communities are adopting street names for the first time as they face pressure to modernize.`\
+https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html
+
+**Homes for Sale in Manhattan and Queens**\
+`This week’s properties are in Lenox Hill, Midtown East and Sunnyside.`\
+https://www.nytimes.com/2026/12/31/realestate/homes-for-sale-in-manhattan-and-queens.html
+
+**Homes for Sale in New York and Connecticut**\
+`This week’s properties are a four-bedroom house in Cutchogue, N.Y., and a six-bedroom home in Ridgefield, Conn.`\
+https://www.nytimes.com/2026/12/31/realestate/housing-market-near-nyc.html
+
+**9 Memorable Marriage Proposals from the Couples We Featured**\
+`From a magic trick to an Egyptian exhibit to a very strange dream, here’s a look back at the question-popping that preceded a few weddings we covered in 2026.`\
+https://www.nytimes.com/2026/12/31/style/9-memorable-marriage-proposals-from-the-couples-we-featured.html
+
+**Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set**\
+`Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).`\
+https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html
+
+**California Apples Made Martinelli’s Fizz. Now the Market Has Gone Flat.**\
+`Newtown Pippins and other apples grown in California’s Pajaro Valley helped Martinelli’s establish its signature juice flavor. But growers are struggling to keep up with better orchards out of state.`\
+https://www.nytimes.com/2026/12/31/us/california-apples-made-martinellis-fizz-now-the-market-has-gone-flat.html
+
+**21 New Books to Read in January: Sarah J. Maas, Karl Ove Knausgaard and More**\
+`Novels by Sarah J. Maas, Karl Ove Knausgaard and Tim O’Brien; nonfiction by Pamela Druckerman and Jay Caspian Kang; a Toni Morrison biography; and more.`\
+https://www.nytimes.com/2026/12/31/books/new-january-books.html
+
+**The Mysterious Superlative That Exposes Our Deepest Fear**\
+`“Generational” means something completely new to every generation.`\
+https://www.nytimes.com/2026/12/31/magazine/generational-history.html
+
+**‘An Imaginary Future Where I Am Not’: A.L.S. Strikes a Young Mother**\
+`Evan Campa has lost most of her ability to walk, speak and eat. But she does everything she can to be there for her children.`\
+https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html
+
+**Burlesque Is the Family Business**\
+`At 24, Veronica Habacker is bringing Gen Z energy to the anything-goes New York institution founded by her parents.`\
+https://www.nytimes.com/2026/12/31/style/burlesque-is-the-family-business.html
+
+**In a Washington Suburb, an End to a War Over Décor**\
+`Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.`\
+https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html
+
+**Take Stock of Your Mental Health for the New Year**\
+`Consider these 7 areas of reflection for the new year.`\
+https://www.nytimes.com/2026/12/31/well/mind/mental-health-best-stories-2026.html
+
+**Two Design Connoisseurs Looked for a House to Care For in Los Angeles County**\
+`A couple with a passion for historic preservation combed Los Angeles and Pasadena in search of a home with a story to tell.`\
+https://www.nytimes.com/quiz/2026/12/31/realestate/los-angeles-pasadena-homes-sale.html
+
 **Tour Bus Crash in Turkey Kills at Least 23**\
 `In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.`\
 https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
@@ -105,96 +197,4 @@ https://www.nytimes.com/2026/12/30/nyregion/nyc-rikers-inmate-death-jail.html
 **How a Reunion of Actors From ‘The Wire’ Led to a Social Media Firestorm**\
 `Four members of the fourth season cast of the acclaimed HBO series staged a 20th anniversary photo shoot at a Harlem brownstone. Here’s what we know about what happened next.`\
 https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html
-
-**Water Bottles and Disposable Razors Help Solve a 1993 Murder, Officials Say**\
-`Using DNA evidence from household trash, investigators in Pennsylvania made an arrest in the killing of Julie Barnyock, 18, near Philadelphia.`\
-https://www.nytimes.com/2026/12/30/us/julie-barnyock-murder-arrest-pennsylvania-dna.html
-
-**Lawyer Is Said to Have Targeted U.S. Diplomats for China**\
-`Also, Russia pounds Ukraine in the hours before a truce. Here’s the latest at the end of Wednesday.`\
-https://www.nytimes.com/2026/12/30/briefing/lawyer-china-spying-snapchat-settlement.html
-
-**Jury Will Not Be Sequestered for Lindsay Clancy’s Retrial, Judge Says**\
-`A judge denied a proposal to sequester jurors for Lindsay Clancy’s second trial. Ms. Clancy was charged with killing her three young children in 2023. Her first trial ended as a mistrial after the jury failed to agree on a verdict.`\
-https://www.nytimes.com/video/us/100000011372659/lindsay-clancy-retrial-jury-sequester.html
-
-**N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More**\
-`Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.`\
-https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html
-
-**Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines**\
-`A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.`\
-https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html
-
-**Trump’s Biggest Promise Was a Lie**\
-`Trump pledged to keep America out of foreign wars, arguing that war “hurts economies.” So why is he still sending American strikes across sovereign borders?`\
-https://www.nytimes.com/video/opinion/100000011369087/trumps-biggest-promise-was-a-lie.html
-
-**Tiny Oregon Town Reels Under the Spotlight After a Police Shooting**\
-`The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.`\
-https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html
-
-**Trump Considers Blocking Somalis From Sending Money Home**\
-`President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.`\
-https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
-
-**Trump Administration Reinstates Mining Leases Near Boundary Waters Canoe Area**\
-`The move escalated a fight with Minnesota Democrats over a proposed mine near the Boundary Waters Canoe Area Wilderness.`\
-https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html
-
-**California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses**\
-`People up and down the state are facing days of heavy rain and snow.`\
-https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html
-
-**Chief of Troubled Queens Hospital Is Out After Hochul Orders Inquiry**\
-`Dr. Donald Morrish’s departure from St. John’s Episcopal Hospital follows two state citations related to putting pregnant women at risk.`\
-https://www.nytimes.com/2026/12/30/nyregion/st-johns-episcopal-hospital-chief-departs.html
-
-**1921 Tulsa Race Massacre Site Is Named a National Monument**\
-`President Trump signed a bill designating the site of one of the worst episodes of racial terror in U.S. history as a national monument.`\
-https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html
-
-**The Lives They Lived**\
-`Remembering six people we lost in 2026 who changed how we see, hear and live.`\
-https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html
-
-**Judge Orders Release of Nurse Ann Lawani From ICE Detention**\
-`After more than three months in detention, Ann Lawani is returning home and will resume training more than 200 nurses at a California university.`\
-https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html
-
-**A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks**\
-`Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.`\
-https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html
-
-**FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv**\
-`The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.`\
-https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html
-
-**This May Be the Year of an Intelligence Explosion. Then What?**\
-`A handful of ideas at the start of what will be a very interesting year.`\
-https://www.nytimes.com/2026/12/30/opinion/ai-2027.html
-
-**Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles**\
-`The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.`\
-https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html
-
-**Fed Officials Said Progress on Taming Inflation Had ‘Stalled’**\
-`Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.`\
-https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html
-
-**Joyce Carol Oates Apologizes for Posts Aimed at Seth Rogen**\
-`The prolific author has been active on social media in the last few years. This week, she said Rogen was “thoroughly unattractive” in “The Invite,” prompting a backlash, including by his own mother.`\
-https://www.nytimes.com/2026/12/30/style/seth-rogen-joyce-carol-oates-the-invite.html
-
-**The Local: 5 Minnesotans to watch in 2027**\
-`Also, stories that lit up Gopher State group chats.`\
-https://www.nytimes.com/2026/12/30/briefing/the-local-5-minnesotans-to-watch-in-2027.html
-
-**Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says**\
-`Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.`\
-https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html
-
-**Open Letters: Our Opinion-Writing Contest**\
-`We invite students to write public-facing letters to people or groups about issues that matter to them. Contest dates: Feb. 17 to March 31, 2027.`\
-https://www.nytimes.com/2026/12/30/learning/open-letters-our-opinion-writing-contest.html
 
