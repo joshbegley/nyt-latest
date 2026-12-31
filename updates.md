@@ -1,3 +1,7 @@
+**As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to**\
+`The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.`\
+https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html
+
 **Rose Parade, Postponed by California Storms, Will Proceed on Saturday**\
 `The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.`\
 https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
