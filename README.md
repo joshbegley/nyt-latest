@@ -103,7 +103,7 @@ https://www.nytimes.com/2026/12/31/t-magazine/most-popular-long-reads.html
 https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-new-year-bus-crash.html
 
 **Al Jazeera Journalist Killed in Strikes on Sudan Hotel**\
-`The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
+`Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
 https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
 
 **Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead**\
