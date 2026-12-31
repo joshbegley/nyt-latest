@@ -1,3 +1,7 @@
+**Luxury C.E.O. Apologies After Calling Clients “Crazy” and “Cows”**\
+`The chief executive of Gucci’s parent company has apologized after suggesting the brand’s richest customers were “crazy” and “cows.”`\
+https://www.nytimes.com/video/fashion/100000011373164/gucci-ceo-cows.html
+
 **NYT Crossword Answers for Dec. 31, 2026**\
 `Sala Wanetick and Emily Biegas divine what’s to come through the stars.`\
 https://www.nytimes.com/2026/12/30/crosswords/daily-puzzle-2026-12-31.html

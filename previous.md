@@ -1,3 +1,7 @@
+**Luxury C.E.O. Apologies After Calling Clients “Crazy” and “Cows”**\
+`The chief executive of Gucci’s parent company has apologized after suggesting the brand’s richest customers were “crazy” and “cows.”`\
+https://www.nytimes.com/video/fashion/100000011373164/gucci-ceo-cows.html
+
 **NYT Crossword Answers for Dec. 31, 2026**\
 `Sala Wanetick and Emily Biegas divine what’s to come through the stars.`\
 https://www.nytimes.com/2026/12/30/crosswords/daily-puzzle-2026-12-31.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html
 **In California, the Worst Flooding Is Yet to Come**\
 `Areas around San Francisco flooded on Tuesday as a series of storms hit California this week. The strongest is expected to bring more than a month’s worth of rain to parts of the state through New Year’s Day.`\
 https://www.nytimes.com/video/world/americas/100000011371805/california-storms-rain-flooding.html
-
-**The Fed, A.I. and Other Big Questions for 2027**\
-`How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.`\
-https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html
 
