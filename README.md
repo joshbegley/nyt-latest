@@ -1,3 +1,7 @@
+**U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets**\
+`Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.`\
+https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html
+
 **How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War**\
 `An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.`\
 https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.ht
 **Tiny Love Stories: ‘Minutes ’Til Midnight. I Scan the Crowded Bar.’**\
 `Modern Love in miniature, featuring reader-submitted stories of no more than 100 words.`\
 https://www.nytimes.com/2026/12/30/style/tiny-modern-love-stories-minutes-til-midnight-i-scan-the-crowded-bar.html
-
-**How Elon Musk Copied Anthropic’s A.I. and Got Caught**\
-`Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.`\
-https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
 
