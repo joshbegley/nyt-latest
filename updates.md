@@ -1,3 +1,7 @@
+**Who’s in Charge in Cuba**\
+`Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.`\
+https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html
+
 **I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
 `The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.`\
 https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
