@@ -26,7 +26,7 @@ https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
 `The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.`\
 https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
 
-**Already Battered by U.S. Tariffs, Canada’s Auto Industry Just Got Hit With New Ones**\
+**Canadian Auto Industry, Battered by Tariffs, Prepares for New Ones**\
 `Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.`\
 https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
 
