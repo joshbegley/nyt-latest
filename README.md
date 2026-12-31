@@ -1,3 +1,7 @@
+**Audio Reveals Bryan Kohberger Discussed Idaho Killings With Family**\
+`The New York Times obtained audio of an interview between the F.B.I. and Bryan Kohberger’s sister, Amanda Kohberger, in which she learns that he has been arrested in the killings of four University of Idaho students. During the interview, Ms. Kohberger tells an agent that she and Mr. Kohberger discussed the killings before he was arrested.`\
+https://www.nytimes.com/video/us/100000011372647/bryan-kohberger-fbi-audio.html
+
 **Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’**\
 `Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.`\
 https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/nyregion/mamdani-videos-social-media.html
 **I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.**\
 `The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.`\
 https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html
-
-**Trump Says U.S. Is ‘Not Finished’ With Cuba, and Meta A.I. Chief’s Controversial Comments**\
-`Plus, glimmers of hope in a bad year for the environment.`\
-https://www.nytimes.com/2026/12/30/podcasts/the-headlines/trump-cuba-meta-ai.html
 
