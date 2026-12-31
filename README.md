@@ -1,3 +1,7 @@
+**Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes**\
+`The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
+https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html
+
 **Martinelli’s Pivots to Cheaper Apples in Washington, Leaving California Growers Feeling Sour**\
 `S. Martinelli & Co. has relied on Newtown Pippin apples from the Pajaro Valley in California for generations. Now, economic shifts are pushing the company to source its apples from Washington State instead.`\
 https://www.nytimes.com/video/us/100000011372190/california-apples-martinellis.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html
 **New York City’s Jail System Sees 15th Inmate Death of 2026**\
 `The death toll in the troubled complex mirrors last year’s, as Mayor Zohran Mamdani faces a looming deadline to shutter Rikers Island.`\
 https://www.nytimes.com/2026/12/30/nyregion/nyc-rikers-inmate-death-jail.html
-
-**How a Reunion of Actors From ‘The Wire’ Led to a Social Media Firestorm**\
-`Four members of the fourth season cast of the acclaimed HBO series staged a 20th anniversary photo shoot at a Harlem brownstone. Here’s what we know about what happened next.`\
-https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html
 
