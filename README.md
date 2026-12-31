@@ -66,7 +66,7 @@ https://www.nytimes.com/video/opinion/100000011369087/trumps-biggest-promise-was
 `The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.`\
 https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html
 
-**Trump Blocks Somalis From Sending Money Home?**\
+**Trump Considers Blocking Somalis From Sending Money Home**\
 `President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.`\
 https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
 
