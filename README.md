@@ -1,3 +1,11 @@
+**TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence**\
+`“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.`\
+https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html
+
+**The World Celebrates a New Year**\
+`Also, California is battered by powerful storms. Here’s the latest at the end of Thursday.`\
+https://www.nytimes.com/2026/12/31/briefing/new-years-eve-california-storms.html
+
 **Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.**\
 `In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.`\
 https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html
 **Today’s Wordle Hints for January 1, 2027**\
 `Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
 https://www.nytimes.com/2026/12/31/crosswords/wordle-review-2022.html
-
-**We Know What Stops Crime. Democrats Need to Do It.**\
-`After decades of inaction, congressional Democrats should take the opportunity to lead on this issue.`\
-https://www.nytimes.com/2026/12/31/opinion/democrats-police-crime-bill.html
-
-**NYT Connections Answers for January 1, 2027**\
-`Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
-https://www.nytimes.com/2026/12/31/crosswords/connections-companion-1300.html
 
