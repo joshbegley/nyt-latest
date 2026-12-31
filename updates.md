@@ -1,3 +1,7 @@
+**The State of Bill Belichick’s Inner Circle**\
+`Pablo tries to answer questions about public money and public romance at the University of North Carolina.`\
+https://www.nytimes.com/2026/12/31/podcasts/the-state-of-bill-belichicks-inner-circle.html
+
 **Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes**\
 `The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
 https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html
