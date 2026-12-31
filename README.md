@@ -2,7 +2,7 @@
 `The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html
 
-**Why the Strait of Hormuz Never Crashed the Global Economy**\
+**The Surprising Reason the World Escaped an Economic Crisis This Year**\
 `Resilience in the face of high oil prices was stretched to the limit, and ultimately held.`\
 https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html
 
