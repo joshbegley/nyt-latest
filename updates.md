@@ -1,3 +1,35 @@
+**How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War**\
+`An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.`\
+https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html
+
+**Quote of the Day: Cuban Military: Once Robust, Now Threadbare**\
+`Quotation of the Day for Thursday, December 31, 2026.`\
+https://www.nytimes.com/2026/12/31/pageoneplus/quote-of-the-day-cuban-military-once-robust-now-threadbare.html
+
+**Cuban Officials Say They Are Digging In for a Fight**\
+`The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.`\
+https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html
+
+**‘The Quiet American’ Is Popular Again, Even if America Has Changed**\
+`Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.`\
+https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html
+
+**Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.**\
+`As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.`\
+https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html
+
+**From the Front Page: Roberto Clemente Dies in a Plane Crash on Dec. 31, 1972**\
+`The baseball star was leaving Puerto Rico to accompany supplies for earthquake victims in Nicaragua when the aircraft went down shortly after takeoff.`\
+https://www.nytimes.com/2026/12/31/learning/from-the-front-page-roberto-clemente-dies-in-a-plane-crash-on-dec-31-1972.html
+
+**Rose Parade Postponed as Storms Hit Southern California**\
+`Organizers postponed the Tournament of Roses Parade in Pasadena, Calif., as winds and heavy rain that have slammed California this week are expected to continue through New Year’s Day.`\
+https://www.nytimes.com/video/weather/100000011372711/california-rain-storm-rose-parade.html
+
+**Luxury C.E.O. Apologizes After Calling Clients “Crazy” and “Cows”**\
+`The chief executive of Gucci’s parent company has apologized after suggesting the brand’s richest customers were “crazy” and “cows.”`\
+https://www.nytimes.com/video/fashion/100000011373164/gucci-ceo-cows.html
+
 **Luxury C.E.O. Apologies After Calling Clients “Crazy” and “Cows”**\
 `The chief executive of Gucci’s parent company has apologized after suggesting the brand’s richest customers were “crazy” and “cows.”`\
 https://www.nytimes.com/video/fashion/100000011373164/gucci-ceo-cows.html
