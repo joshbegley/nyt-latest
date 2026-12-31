@@ -1,3 +1,7 @@
+**Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died**\
+`With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.`\
+https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html
+
 **Dozens Dead and Missing After Avalanche Buries Kashmiri Village**\
 `Extreme weather hampered rescue efforts to save those trapped in Gund Gul Sheikh, a small village in the Indian-controlled part of Kashmir.`\
 https://www.nytimes.com/video/world/asia/100000011373575/avalanche-buries-india-village.html
