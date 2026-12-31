@@ -1,3 +1,7 @@
+**Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes**\
+`The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
+https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html
+
 **Martinelli’s Pivots to Cheaper Apples in Washington, Leaving California Growers Feeling Sour**\
 `S. Martinelli & Co. has relied on Newtown Pippin apples from the Pajaro Valley in California for generations. Now, economic shifts are pushing the company to source its apples from Washington State instead.`\
 https://www.nytimes.com/video/us/100000011372190/california-apples-martinellis.html
