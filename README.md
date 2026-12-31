@@ -1,3 +1,7 @@
+**D.H.S. Extends T.P.S. for Over 100,000 Ukrainians**\
+`The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.`\
+https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html
+
 **Islamic State Militants Behead 34 Catholics in Mozambique**\
 `An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.`\
 https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/crosswords/strands-sidekick-1034.html
 **How a 1,000-Year-Old Tapestry Took London by Storm (Encore)**\
 `The Bayeux Tapestry has arrived in Britain, and it’s causing a sensation.`\
 https://www.nytimes.com/2026/12/31/podcasts/the-daily/bayeaux-tapestry-london-art.html
-
-**What You Followed**\
-`We look back at the year’s most-read stories.`\
-https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html
 
