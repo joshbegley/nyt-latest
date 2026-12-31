@@ -1,3 +1,7 @@
+**Oil Prices Jump on Prospect of U.S. Strikes on Iran**\
+`Reports that President Trump is considering a resumption of attacks have jolted oil traders.`\
+https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
+
 **Read the Judge’s Ruling on the Planning Commission’s Meeting**\
 `A federal judge ruled on Wednesday that the National Capital Planning Commission could meet to advance proposals on several of President Trump’s construction projects.`\
 https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/pageoneplus/quote-of-the-day-cuban-military-o
 **Cuban Officials Say They Are Digging In for a Fight**\
 `The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.`\
 https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html
-
-**‘The Quiet American’ Is Popular Again, Even if America Has Changed**\
-`Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.`\
-https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html
 
