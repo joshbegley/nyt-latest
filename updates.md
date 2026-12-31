@@ -1,3 +1,11 @@
+**TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence**\
+`“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.`\
+https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html
+
+**The World Celebrates a New Year**\
+`Also, California is battered by powerful storms. Here’s the latest at the end of Thursday.`\
+https://www.nytimes.com/2026/12/31/briefing/new-years-eve-california-storms.html
+
 **Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War**\
 `The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.`\
 https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
