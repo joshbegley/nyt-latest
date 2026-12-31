@@ -1,3 +1,7 @@
+**Trump Weighing New Round of Major Strikes Against Iran**\
+`Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.`\
+https://www.nytimes.com/2026/12/30/us/politics/trump-weighing-new-round-of-major-strikes-against-iran.html
+
 **What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series**\
 `Phoenix Bar in Manhattan was nearly empty when a bartender turned on HBO’s hit “Harry Potter” show at a customer’s request. Soon, the social media commenters were legion.`\
 https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html
