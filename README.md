@@ -1,3 +1,7 @@
+**California Fines State Farm $2.5 Million Over 2025 Wildfires**\
+`The settlement follows thousands of complaints in which policyholders accused State Farm of repeated delays and claim denials. But the penalty has been derided as a slap on the wrist.`\
+https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html
+
 **See How Much Rain Has Fallen Across California This Week**\
 `“We haven’t even gotten to the heaviest of the rain that we’re expecting,” one forecaster said early Thursday.`\
 https://www.nytimes.com/2026/12/31/weather/california-rain-totals.html
@@ -54,13 +58,13 @@ https://www.nytimes.com/2026/12/31/realestate/data-center-noise.html
 `In her work with the Builders Association, she collaborated with designers, scientists and others to explore the effects of tech on human life. She was 66.`\
 https://www.nytimes.com/2026/12/31/theater/marianne-weems-dead.html
 
-**Unemployment Stats Look Good. Why Aren’t People Getting Raises?**\
-`Despite low unemployment, wage growth is lagging.`\
-https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html
-
 **Baked Brie Is My Jam**\
 `(No description)`\
 https://www.nytimes.com/2026/12/31/dining/baked-brie-is-my-jam.html
+
+**Unemployment Stats Look Good. Why Aren’t People Getting Raises?**\
+`Despite low unemployment, wage growth is lagging.`\
+https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html
 
 **‘Pendulum’ Review: Swung Along**\
 `Joseph Gordon-Levitt and Phoebe Dynevor bounce through a series of creepy-cult clichés.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-e
 **Corrections: Dec. 31, 2026**\
 `No corrections appeared in print on Thursday, Dec. 31, 2026.`\
 https://www.nytimes.com/2026/12/31/pageoneplus/corrections-dec-31-2026.html
-
-**36 Hours in Manhattan: Things to Do and See**\
-`There’s no way to see everything on this magical, gritty, ever-changing island — and true enjoyment arrives once you stop trying.`\
-https://www.nytimes.com/interactive/2026/12/31/travel/things-to-do-manhattan.html
 
