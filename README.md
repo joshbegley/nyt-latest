@@ -1,3 +1,11 @@
+**Dozens Dead and Missing After Avalanche Buries Kashmiri Village**\
+`Extreme weather hampered rescue efforts to save those trapped in Gund Gul Sheikh, a small village in the Indian-controlled part of Kashmir.`\
+https://www.nytimes.com/video/world/asia/100000011373575/avalanche-buries-india-village.html
+
+**Books Our Editors Loved This Week**\
+`Reading recommendations from critics and editors at The New York Times.`\
+https://www.nytimes.com/2026/12/31/books/review/new-recommended-books.html
+
 **January Reading Challenge: How to Read More in 2027**\
 `Want more books in your life? Reading for just 20 minutes a day is a great place to start.`\
 https://www.nytimes.com/interactive/2026/12/31/books/reading-challenge-2027.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2026/12/31/podcasts/the-state-of-bill-belichicks-inner-c
 **Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes**\
 `The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
 https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html
-
-**Martinelli’s Pivots to Cheaper Apples in Washington, Leaving California Growers Feeling Sour**\
-`S. Martinelli & Co. has relied on Newtown Pippin apples from the Pajaro Valley in California for generations. Now, economic shifts are pushing the company to source its apples from Washington State instead.`\
-https://www.nytimes.com/video/us/100000011372190/california-apples-martinellis.html
-
-**A Month’s Rain in a Few Days: What to Know About California’s Storm**\
-`This winter’s El Niño is helping to drive powerful weather systems.`\
-https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html
 
