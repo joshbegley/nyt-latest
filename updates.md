@@ -1,3 +1,7 @@
+**Why the Strait of Hormuz Never Crashed the Global Economy**\
+`Resilience in the face of high oil prices was stretched to the limit, and ultimately held.`\
+https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html
+
 **U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets**\
 `Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.`\
 https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html
