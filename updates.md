@@ -1,3 +1,11 @@
+**Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court**\
+`In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.`\
+https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html
+
+**Already Battered by U.S. Tariffs, Canada’s Auto Industry Just Got Hit With New Ones**\
+`Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.`\
+https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
+
 **As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to**\
 `The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html

@@ -1,3 +1,7 @@
+**Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court**\
+`In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.`\
+https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html
+
 **As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to**\
 `The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html
@@ -22,8 +26,8 @@ https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
 `The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.`\
 https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
 
-**Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat**\
-`President Trump said he would double tariffs on Canadian-made cars and auto parts. If he carries through with the threat, some warn, it may stall industry on both sides of the border.`\
+**Already Battered by U.S. Tariffs, Canada’s Auto Industry Just Got Hit With New Ones**\
+`Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.`\
 https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
 
 **D.H.S. Extends T.P.S. for Over 100,000 Ukrainians**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html
 **Why ‘Avengers: Doomsday’ Is So Boring**\
 `Many of the superheroes of ”Avengers: Doomsday” have become good dads, and are now superboring.`\
 https://www.nytimes.com/2026/12/31/opinion/avengers-doomsday-mcu-dads.html
-
-**Nearly 400 Readers Told Us Their Silliest New Year’s Resolutions. These Are Our Favorites.**\
-`We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.`\
-https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html
 
