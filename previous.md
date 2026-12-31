@@ -1,3 +1,7 @@
+**Our Super Unofficial Story Superlatives for 2026**\
+`Longest article. Trickiest Connections game. Busiest live news day. We look back at stories that shaped the year.`\
+https://www.nytimes.com/2026/12/31/insider/2026-story-superlatives.html
+
 **10 Data Points and Discoveries That Got Us Thinking in 2026**\
 `A behind-the-scenes look at where some of The Upshot’s favorite story ideas came from.`\
 https://www.nytimes.com/interactive/2026/12/31/upshot/year-in-review.html
@@ -118,13 +122,13 @@ https://www.nytimes.com/2026/12/31/opinion/democrats-police-crime-bill.html
 `Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
 https://www.nytimes.com/2026/12/31/crosswords/connections-companion-1300.html
 
-**Don’t Like Tariffs? Try Getting Rid of Them.**\
-`Some people hate President Trump’s tariffs. The alternatives are worse.`\
-https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
-
 **Why You Should Still Drink Wine, Despite Everything**\
 `Drinking wine still enhances our lives, and involves only a relatively small health trade-off.`\
 https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html
+
+**Don’t Like Tariffs? Try Getting Rid of Them.**\
+`Some people hate President Trump’s tariffs. The alternatives are worse.`\
+https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html
 
 **NYT Strands Hints for January 1, 2027**\
 `Scroll down for hints and conversation about the puzzle for Friday, Jan. 1, 2027.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-number
 **Homes for Sale in Manhattan and Queens**\
 `This week’s properties are in Lenox Hill, Midtown East and Sunnyside.`\
 https://www.nytimes.com/2026/12/31/realestate/homes-for-sale-in-manhattan-and-queens.html
-
-**Homes for Sale in New York and Connecticut**\
-`This week’s properties are a four-bedroom house in Cutchogue, N.Y., and a six-bedroom home in Ridgefield, Conn.`\
-https://www.nytimes.com/2026/12/31/realestate/housing-market-near-nyc.html
 

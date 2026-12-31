@@ -1,3 +1,7 @@
+**Our Super Unofficial Story Superlatives for 2026**\
+`Longest article. Trickiest Connections game. Busiest live news day. We look back at stories that shaped the year.`\
+https://www.nytimes.com/2026/12/31/insider/2026-story-superlatives.html
+
 **10 Data Points and Discoveries That Got Us Thinking in 2026**\
 `A behind-the-scenes look at where some of The Upshot’s favorite story ideas came from.`\
 https://www.nytimes.com/interactive/2026/12/31/upshot/year-in-review.html
