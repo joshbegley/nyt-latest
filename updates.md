@@ -1,3 +1,15 @@
+**Trump Thinks He Can Break Cuba. He’s Wrong.**\
+`The island’s future must be decided in Havana, not in Washington.`\
+https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html
+
+**Nearly 400 Readers Told Us Their Silliest New Year’s Resolutions. These Are Our Favorites.**\
+`We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.`\
+https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html
+
+**We Know What Stops Crime. Democrats Need to Do It.**\
+`After decades of inaction, congressional Democrats should take the opportunity to lead on this issue.`\
+https://www.nytimes.com/2026/12/31/opinion/democrats-police-crime-bill.html
+
 **Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes**\
 `The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.`\
 https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html
