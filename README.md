@@ -10,7 +10,7 @@ https://www.nytimes.com/2026/12/31/briefing/new-years-eve-california-storms.html
 `In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.`\
 https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html
 
-**Rose Parade Will Proceed Saturday, One Day Late**\
+**Rose Parade, Postponed by California Storms, Will Proceed on Saturday**\
 `The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.`\
 https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
 
