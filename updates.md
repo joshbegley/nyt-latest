@@ -1,3 +1,7 @@
+**California Fines State Farm $2.5 Million Over 2025 Wildfires**\
+`The settlement follows thousands of complaints in which policyholders accused State Farm of repeated delays and claim denials. But the penalty has been derided as a slap on the wrist.`\
+https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html
+
 **See How Much Rain Has Fallen Across California This Week**\
 `“We haven’t even gotten to the heaviest of the rain that we’re expecting,” one forecaster said early Thursday.`\
 https://www.nytimes.com/2026/12/31/weather/california-rain-totals.html
