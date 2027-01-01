@@ -1,3 +1,7 @@
+**JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport**\
+`Passengers were evacuated from the aircraft after it came to rest at the Fort Lauderdale-Hollywood International Airport on Friday evening.`\
+https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html
+
 **Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind**\
 `The outpost at Guantánamo Bay, on the extreme opposite end of the island from Havana, still exists in a bubble, with an undisclosed number of military reinforcements.`\
 https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/podcasts/100000011373741/geese-on-the-precarity-of
 **How to Set New Years Goals That Stick**\
 `Pushing past roadblocks that threaten to derail your resolutions is tough, but here are a few ways to do it.`\
 https://www.nytimes.com/2027/01/01/well/goals-resolutions-new-years.html
-
-**Corrections: Jan. 1, 2027**\
-`Corrections that appeared in print on Friday, Jan. 1, 2027.`\
-https://www.nytimes.com/2027/01/01/pageoneplus/corrections-jan-1-2027.html
 

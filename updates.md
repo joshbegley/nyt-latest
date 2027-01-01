@@ -1,3 +1,7 @@
+**Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind**\
+`The outpost at Guantánamo Bay, on the extreme opposite end of the island from Havana, still exists in a bubble, with an undisclosed number of military reinforcements.`\
+https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html
+
 **Tornadoes Are Unusual in Southern California. It’s Had Two This Week.**\
 `“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.`\
 https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html
