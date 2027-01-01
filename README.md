@@ -1,3 +1,7 @@
+**At Least 29 Killed in Colombia Airstrike Targeting Paramilitaries**\
+`The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.`\
+https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html
+
 **JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport**\
 `Passengers were evacuated from the aircraft after it came to rest at the Fort Lauderdale-Hollywood International Airport on Friday evening.`\
 https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/podcasts/100000011373829/geese-responds-to-being-c
 **Geese on the Precarity of Rock Stardom**\
 `“This whole thing is going to come down in flames before the interview is over,” said the band’s singer-songwriter Cameron Winter.`\
 https://www.nytimes.com/video/podcasts/100000011373741/geese-on-the-precarity-of-rock-stardom.html
-
-**How to Set New Years Goals That Stick**\
-`Pushing past roadblocks that threaten to derail your resolutions is tough, but here are a few ways to do it.`\
-https://www.nytimes.com/2027/01/01/well/goals-resolutions-new-years.html
 
