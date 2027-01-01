@@ -1,3 +1,35 @@
+**What to Know About the UK’s New Smoking Ban, And Who It Affects**\
+`Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.`\
+https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html
+
+**Quote of the Day: Cuba Envoy to Mexico Rules Out Surrender**\
+`Quotation of the Day for Friday, January 1, 2027.`\
+https://www.nytimes.com/2027/01/01/pageoneplus/quote-of-the-day-cuba-envoy-to-mexico-rules-out-surrender.html
+
+**Australia’s Economy Is Faltering and Fears of Recession Are Growing**\
+`Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.`\
+https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html
+
+**The Men Who Taught Me How to Drive**\
+`Getting behind the wheel for the first time at 30 was scary for both me and my teachers.`\
+https://www.nytimes.com/2027/01/01/style/modern-love-the-men-who-taught-me-how-to-drive.html
+
+**Fifteen Years of Squash Courts Led to One Big Match**\
+`TJ Dembinski and Kayley Leonard first met in 2009. With her brother’s help, they reconnected years later.`\
+https://www.nytimes.com/2027/01/01/style/kayley-leonard-tj-dembinski-wedding.html
+
+**Now You See Them Married**\
+`Matthew Pomeroy and Natasha Lamb, both magicians from the United Kingdom, have spent much of the last decade together as partners in work and life.`\
+https://www.nytimes.com/2027/01/01/style/natasha-lamb-matthew-pomeroy-wedding.html
+
+**A Cozy Kitchen Proposal, and a Raucous Reception at Balthazar**\
+`Olivia Bastianich and Nicholas Stinn love the holidays. Their wedding felt like a big Christmas party, complete with sleigh bells.`\
+https://www.nytimes.com/2027/01/01/style/olivia-bastianich-nicholas-stinn-wedding.html
+
+**On This Day: Jan. 1**\
+`Fulgencio Batista resigned as president and fled the country, clearing the way for a revolutionary government.`\
+https://www.nytimes.com/2027/01/01/learning/from-the-front-page-fidel-castro-takes-power-in-cuba-on-jan-1-1959.html
+
 **Louie Pérez, Co-Founder of Los Lobos, Dies at 73**\
 `The band’s version of the Mexican folk song “La Bamba” topped charts and led to decades of international success, including four Grammy Awards.`\
 https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html

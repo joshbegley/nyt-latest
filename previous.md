@@ -1,3 +1,35 @@
+**What to Know About the UK’s New Smoking Ban, And Who It Affects**\
+`Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.`\
+https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html
+
+**Quote of the Day: Cuba Envoy to Mexico Rules Out Surrender**\
+`Quotation of the Day for Friday, January 1, 2027.`\
+https://www.nytimes.com/2027/01/01/pageoneplus/quote-of-the-day-cuba-envoy-to-mexico-rules-out-surrender.html
+
+**Australia’s Economy Is Faltering and Fears of Recession Are Growing**\
+`Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.`\
+https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html
+
+**The Men Who Taught Me How to Drive**\
+`Getting behind the wheel for the first time at 30 was scary for both me and my teachers.`\
+https://www.nytimes.com/2027/01/01/style/modern-love-the-men-who-taught-me-how-to-drive.html
+
+**Fifteen Years of Squash Courts Led to One Big Match**\
+`TJ Dembinski and Kayley Leonard first met in 2009. With her brother’s help, they reconnected years later.`\
+https://www.nytimes.com/2027/01/01/style/kayley-leonard-tj-dembinski-wedding.html
+
+**Now You See Them Married**\
+`Matthew Pomeroy and Natasha Lamb, both magicians from the United Kingdom, have spent much of the last decade together as partners in work and life.`\
+https://www.nytimes.com/2027/01/01/style/natasha-lamb-matthew-pomeroy-wedding.html
+
+**A Cozy Kitchen Proposal, and a Raucous Reception at Balthazar**\
+`Olivia Bastianich and Nicholas Stinn love the holidays. Their wedding felt like a big Christmas party, complete with sleigh bells.`\
+https://www.nytimes.com/2027/01/01/style/olivia-bastianich-nicholas-stinn-wedding.html
+
+**On This Day: Jan. 1**\
+`Fulgencio Batista resigned as president and fled the country, clearing the way for a revolutionary government.`\
+https://www.nytimes.com/2027/01/01/learning/from-the-front-page-fidel-castro-takes-power-in-cuba-on-jan-1-1959.html
+
 **Louie Pérez, Co-Founder of Los Lobos, Dies at 73**\
 `The band’s version of the Mexican folk song “La Bamba” topped charts and led to decades of international success, including four Grammy Awards.`\
 https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html
@@ -165,36 +197,4 @@ https://www.nytimes.com/2026/12/31/theater/marianne-weems-dead.html
 **Baked Brie Is My Jam**\
 `(No description)`\
 https://www.nytimes.com/2026/12/31/dining/baked-brie-is-my-jam.html
-
-**Unemployment Stats Look Good. Why Aren’t People Getting Raises?**\
-`Despite low unemployment, wage growth is lagging.`\
-https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html
-
-**‘Pendulum’ Review: Swung Along**\
-`Joseph Gordon-Levitt and Phoebe Dynevor bounce through a series of creepy-cult clichés.`\
-https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html
-
-**Chancellor Friedrich Merz of Germany Delivers New Year’s Speech**\
-`A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.`\
-https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html
-
-**New Year’s 2027: Celebrations Around the World**\
-`See how people across the globe ushered in the new year.`\
-https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html
-
-**See Trump’s Contentious Plan for a Lincoln Memorial Promenade**\
-`A federal planning commission will review the proposal on New Year’s Eve, before Democrats gain two seats on the panel next month.`\
-https://www.nytimes.com/interactive/2026/12/31/us/lincoln-memorial-promenade-trump.html
-
-**Ukrainians Welcome New Year’s Truce**\
-`A 48-hour cease-fire with Russia brought rare respite to Ukraine on Thursday. Residents in Kyiv, the capital, were set to ring in the new year with restrained hope for an eventual end to the yearslong war.`\
-https://www.nytimes.com/video/world/europe/100000011373454/ukrainians-welcome-new-years-truce.html
-
-**Are Leather Daddies Back in Fashion?**\
-`How did the leather daddy become such a major archetype in men’s fashion? In the latest episode of Anatomy of a Trend, Nick Haramis, an editor at large for T magazine, considers the history of the style, from the origin of leather clothing in the Paleolithic period to Marlon Brando’s Schott Perfecto jacket in the 1953 film “The Wild One” to Willy Chavarria’s spring 2027 pants.`\
-https://www.nytimes.com/video/t-magazine/100000011373552/are-leather-daddies-back-in-fashion.html
-
-**T Magazine’s Most Popular Long Reads of 2026**\
-`Deep dives in T Magazine that informed, captivated and inspired.`\
-https://www.nytimes.com/2026/12/31/t-magazine/most-popular-long-reads.html
 
