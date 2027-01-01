@@ -1,3 +1,7 @@
+**Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers**\
+`At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.`\
+https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html
+
 **Newsom Opts California Into Trump’s Federal School Choice Program**\
 `Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.`\
 https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html
