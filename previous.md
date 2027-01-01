@@ -1,3 +1,7 @@
+**Fireworks and Celebrations Welcome in 2027 Across The World**\
+`People across the world have welcomed in and celebrated 2027 with fireworks, bell ringing and balloons.`\
+https://www.nytimes.com/video/world/100000011374645/new-year-2027-fireworks.html
+
 **Knickson, Jalen, Zohran: The Baby Names That Saluted Famous New Yorkers**\
 `Among babies born in 2026, there were also a smattering of Kylians, a raft of Leahs and a persistence of Noahs.`\
 https://www.nytimes.com/2027/01/01/nyregion/jalen-zohran-knicks-baby-names.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/insider/fact-checking-trump-on-cuba.html
 **Mailing Abortion Pills Is Akin to Starting a War, Three States Say**\
 `The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills`\
 https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html
-
-**Trump Signs Legislation Making Ocmulgee Mounds Georgia’s First National Park**\
-`Ocmulgee Mounds, which preserves more than 12,000 years of history tied to the Muscogee Nation, is the state’s first national park and the United States’ 65th.`\
-https://www.nytimes.com/2026/12/31/travel/georgia-ocmulgee-mounds-national-park.html
 

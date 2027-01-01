@@ -1,3 +1,7 @@
+**Fireworks and Celebrations Welcome in 2027 Across The World**\
+`People across the world have welcomed in and celebrated 2027 with fireworks, bell ringing and balloons.`\
+https://www.nytimes.com/video/world/100000011374645/new-year-2027-fireworks.html
+
 **Knickson, Jalen, Zohran: The Baby Names That Saluted Famous New Yorkers**\
 `Among babies born in 2026, there were also a smattering of Kylians, a raft of Leahs and a persistence of Noahs.`\
 https://www.nytimes.com/2027/01/01/nyregion/jalen-zohran-knicks-baby-names.html
