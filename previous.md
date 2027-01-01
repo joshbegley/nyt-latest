@@ -1,3 +1,7 @@
+**Pope Leo XIV Calls for Peace on New Year’s Day**\
+`Pope Leo XIV called for peace during his homily at New Year’s Day Mass in St. Peter’s Basilica. The Vatican celebrates its World Day for Peace on the first day of the year.`\
+https://www.nytimes.com/video/world/europe/100000011375051/pope-leo-xiv-new-years-speech-peace.html
+
 **Himalayan Residents Say Government Ignored Warnings Before Avalanche Hit**\
 `Five survivors and dozens of bodies have been found after a deadly avalanche hit India-controlled Kashmir earlier this week. Some locals say officials ignored pleas to build a protective barrier before the avalanche hit.`\
 https://www.nytimes.com/video/world/asia/100000011375095/kashmir-avalanche-india-rescue.html
@@ -27,7 +31,7 @@ https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html
 https://www.nytimes.com/video/nyregion/100000011375164/new-york-box-truck-explosion.html
 
 **Box Truck Explosion in NYC Leaves 8 Injured**\
-`The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
+`The explosion, which occurred Friday in the East Village, appears to have been accidental and caused by a propane tank attached to a makeshift stove inside the vehicle, the police said.`\
 https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
 
 **Kiefer Sutherland Charged With Assaulting, Threatening Uber Driver**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.
 **Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1**\
 `On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.`\
 https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html
-
-**Patti LuPone, ‘Real Housewives’ and More Star in Off Broadway Shows in January**\
-`Patti LuPone portrays the Vogue editor Diana Vreeland, Aasif Mandvi returns to the stage with “A Work in Progress,” and reality television stars take on Neil Simon’s “Rumors.”`\
-https://www.nytimes.com/2027/01/01/theater/16-off-broadway-shows-to-savor-this-january.html
 

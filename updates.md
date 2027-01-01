@@ -1,3 +1,11 @@
+**Pope Leo XIV Calls for Peace on New Year’s Day**\
+`Pope Leo XIV called for peace during his homily at New Year’s Day Mass in St. Peter’s Basilica. The Vatican celebrates its World Day for Peace on the first day of the year.`\
+https://www.nytimes.com/video/world/europe/100000011375051/pope-leo-xiv-new-years-speech-peace.html
+
+**Box Truck Explosion in NYC Leaves 8 Injured**\
+`The explosion, which occurred Friday in the East Village, appears to have been accidental and caused by a propane tank attached to a makeshift stove inside the vehicle, the police said.`\
+https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
+
 **Himalayan Residents Say Government Ignored Warnings Before Avalanche Hit**\
 `Five survivors and dozens of bodies have been found after a deadly avalanche hit India-controlled Kashmir earlier this week. Some locals say officials ignored pleas to build a protective barrier before the avalanche hit.`\
 https://www.nytimes.com/video/world/asia/100000011375095/kashmir-avalanche-india-rescue.html
