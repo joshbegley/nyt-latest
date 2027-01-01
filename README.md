@@ -1,3 +1,7 @@
+**Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod**\
+`Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.`\
+https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html
+
 **Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada**\
 `The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.`\
 https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html
 **A New Dilemma for Republicans in Congress: Cooperate or Capitulate**\
 `G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.`\
 https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html
-
-**23 Fun Things to Do in N.Y.C. in January**\
-`Kick off the new year with festivals of lights, adorable dogs, “Dolly,” Candace Bushnell and Urban Bush Women.`\
-https://www.nytimes.com/2027/01/01/arts/fun-things-to-do-nyc-january.html
 

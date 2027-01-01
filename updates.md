@@ -1,3 +1,7 @@
+**Truck Explodes in Lower Manhattan, Injuring 8**\
+`The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
+https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
+
 **Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada**\
 `The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.`\
 https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html
