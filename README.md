@@ -1,3 +1,11 @@
+**Lebanon Says 24 Security Officers Hurt in Hezbollah Protests**\
+`The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html
+
+**Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera**\
+`Vida Mikneviciute made a magnificent debut at the Metropolitan Opera in the title role of Puccini’s “La Fanciulla del West.”`\
+https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html
+
 **Five Horror Movies to Stream Now**\
 `Kick off the new year with religious nuttery, middle school body horror and a mermaid from hell.`\
 https://www.nytimes.com/2027/01/01/movies/five-horror-movies-to-stream-now.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2027/01/01/arts/tv-movie-art-picks-2027.html
 **The Coming Collision Between Congress’s Wish List and Social Security**\
 `Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.`\
 https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html
-
-**How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others**\
-`We asked filmmakers, stars and executives, including Christopher Nolan, Matt Stone and Trey Parker, and Brit Marling, about the changes overtaking their industry.`\
-https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html
-
-**From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon**\
-`Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.`\
-https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html
 

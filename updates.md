@@ -1,3 +1,15 @@
+**Five Horror Movies to Stream Now**\
+`Kick off the new year with religious nuttery, middle school body horror and a mermaid from hell.`\
+https://www.nytimes.com/2027/01/01/movies/five-horror-movies-to-stream-now.html
+
+**Ask a Journalist: Reporting on Health and Science**\
+`Jancee Dunn, a writer for The Times’s personal health section, joins us in January. Teenagers, post your comments and questions for her by Jan. 20.`\
+https://www.nytimes.com/2027/01/01/learning/lesson-plans/ask-a-journalist-reporting-on-health-and-science.html
+
+**Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them**\
+`Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.`\
+https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html
+
 **Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.**\
 `The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.`\
 https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html
