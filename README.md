@@ -2,7 +2,7 @@
 `The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
 https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
 
-**Kiefer Sutherland Charged With Assaulting, Threatening Uber driver**\
+**Kiefer Sutherland Charged With Assaulting, Threatening Uber Driver**\
 `The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.`\
 https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html
 
