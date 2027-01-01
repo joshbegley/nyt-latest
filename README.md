@@ -30,13 +30,13 @@ https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
 
-**Banning Chinese E.V.s Won’t Help U.S. Automakers**\
-`Banning Chinese EVs will put Detroit further behind the curve.`\
-https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
-
 **2026 Was Unpredictable. 2027 Will Be Impossible.**\
 `“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”`\
 https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html
+
+**Banning Chinese E.V.s Won’t Help U.S. Automakers**\
+`Banning Chinese EVs will put Detroit further behind the curve.`\
+https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
 
 **2026 Was Unpredictable. 2027 Will Be Impossible.**\
 `Max Read calls up 11 friends of “Hard Fork” to get their surprising predictions for 2027.`\
