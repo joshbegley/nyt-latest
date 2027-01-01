@@ -1,3 +1,11 @@
+**Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?**\
+`Banning Chinese E.V.s will put Detroit further behind the curve.`\
+https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
+
+**What a Different Kind of Calendar Can Teach Us**\
+`Egyptians once used special page-a-day calendars to track their year. We can still learn from that model as we consider what a new year should be.`\
+https://www.nytimes.com/2027/01/01/opinion/new-year-calendar-ancient-egypt-islam-christian.html
+
 **Pope Leo XIV Calls for Peace on New Year’s Day**\
 `Pope Leo XIV called for peace during his homily at New Year’s Day Mass in St. Peter’s Basilica. The Vatican celebrates its World Day for Peace on the first day of the year.`\
 https://www.nytimes.com/video/world/europe/100000011375051/pope-leo-xiv-new-years-speech-peace.html
