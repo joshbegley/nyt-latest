@@ -1,3 +1,7 @@
+**The Writer Who Created a Baby Beatnik and a Lesbian Detective Has Died**\
+`Sandra Scoppettone wrote a parody of the Eloise stories and a crime-fiction series starring an unconventional private eye, among other works. She was 90.`\
+https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html
+
 **Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?**\
 `Banning Chinese E.V.s will put Detroit further behind the curve.`\
 https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
