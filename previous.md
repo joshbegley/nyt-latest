@@ -35,7 +35,7 @@ https://www.nytimes.com/2027/01/01/style/olivia-bastianich-nicholas-stinn-weddin
 https://www.nytimes.com/2027/01/01/learning/from-the-front-page-fidel-castro-takes-power-in-cuba-on-jan-1-1959.html
 
 **Louie Pérez, Co-Founder of Los Lobos, Dies at 73**\
-`The band’s version of the Mexican folk song “La Bamba” topped charts and led to decades of international success, including four Grammy Awards.`\
+`The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.`\
 https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html
 
 **NYT Crossword Answers for Jan. 01, 2027**\
