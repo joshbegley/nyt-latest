@@ -1,5 +1,5 @@
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
-`The attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
+`Aerial, missile and drone attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 
 **Rose Bowl Fans Are Undeterred After Storm Forces Game Postponement**\
@@ -66,8 +66,8 @@ https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.htm
 `The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.`\
 https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html
 
-**Live Updates: Southern California Officials Give Storm Updates After Rose Bowl Postponed**\
-`The college football playoff game was rescheduled for Saturday. The Los Angeles area experienced high water, sinkholes and tornadoes as the weather intensified.`\
+**Live Updates: Southern California Dams to Release Water as Storm Soaks Region**\
+`Los Angeles County officials said the dam releases were planned to deal with extremely high water as major storms hit the area. Officials said residents may notice higher water levels but should not be alarmed.`\
 https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
 
 **The Role of Trump’s Trustees in the Kennedy Center Chaos**\
@@ -173,16 +173,4 @@ https://www.nytimes.com/2027/01/01/opinion/new-year-calendar-ancient-egypt-islam
 **I Miss When Technology Was Just Annoying**\
 `Thirty years ago, Microsoft debuted Clippy, an animated assistant intended to ease users into the computer era. Have we learned nothing since then?`\
 https://www.nytimes.com/2027/01/01/opinion/technology-ai-microsoft-clippy-assistant.html
-
-**NYT Strands Hints for January 2, 2027**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
-https://www.nytimes.com/2027/01/01/crosswords/strands-sidekick-1035.html
-
-**How Democrats Can Win in 2028**\
-`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
-https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.html
-
-**Cambodia Says It Arrested a North Korean Cyber Scammer**\
-`North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.`\
-https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html
 

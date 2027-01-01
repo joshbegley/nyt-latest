@@ -1,3 +1,7 @@
+**Winter Storm Prompts Rescues Across Southern California**\
+`A dangerous storm system in Southern California brought heavy rain and flash flooding. Emergency responders performed several swift-water rescues across the region.`\
+https://www.nytimes.com/video/weather/100000011375440/california-storm-flooding.html
+
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
 `Aerial, missile and drone attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
@@ -161,16 +165,4 @@ https://www.nytimes.com/2027/01/01/opinion/vibe-shift-culture-politics.html
 **Today’s Wordle Hints for January 2, 2027**\
 `Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
 https://www.nytimes.com/2027/01/01/crosswords/wordle-review-2023.html
-
-**NYT Connections Answers for January 2, 2027**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
-https://www.nytimes.com/2027/01/01/crosswords/connections-companion-1301.html
-
-**What a Different Kind of Calendar Can Teach Us**\
-`Egyptians once used special page-a-day calendars to track their year. We can still learn from that model as we consider what a new year should be.`\
-https://www.nytimes.com/2027/01/01/opinion/new-year-calendar-ancient-egypt-islam-christian.html
-
-**I Miss When Technology Was Just Annoying**\
-`Thirty years ago, Microsoft debuted Clippy, an animated assistant intended to ease users into the computer era. Have we learned nothing since then?`\
-https://www.nytimes.com/2027/01/01/opinion/technology-ai-microsoft-clippy-assistant.html
 
