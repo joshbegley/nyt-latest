@@ -1,3 +1,11 @@
+**Live Updates: Rose Bowl Postponed as Storm Soaks Southern California**\
+`The college football playoff game was rescheduled for Saturday. Forecasters warned of floods, mudslides and tornadoes in the Los Angeles area, where the weather is intensifying.`\
+https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
+
+**Israeli Strikes Kill 18 People in Gaza, Health Officials Say**\
+`The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
+
 **Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod**\
 `Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.`\
 https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html

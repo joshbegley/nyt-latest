@@ -26,6 +26,10 @@ https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.htm
 `The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.`\
 https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html
 
+**Live Updates: Rose Bowl Postponed as Storm Soaks Southern California**\
+`The college football playoff game was rescheduled for Saturday. Forecasters warned of floods, mudslides and tornadoes in the Los Angeles area, where the weather is intensifying.`\
+https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
+
 **The Role of Trump’s Trustees in the Kennedy Center Chaos**\
 `By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.`\
 https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html
@@ -67,7 +71,7 @@ https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-
 https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html
 
 **Israeli Strikes Kill 18 People in Gaza, Health Officials Say**\
-`The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.`\
+`The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
 
 **As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/realestate/caribbean-homes-nevis-tortola.html
 **He Spent His Life Collecting Art, but Couldn’t Escape His Family’s Past**\
 `Friedrich Christian Flick built one of Europe’s great contemporary art collections, but his Nazi-era fortune overshadowed his legacy. He has died at 82.`\
 https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html
-
-**A New Dilemma for Republicans in Congress: Cooperate or Capitulate**\
-`G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.`\
-https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html
 
