@@ -1,3 +1,11 @@
+**Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert**\
+`In a letter to Congress, U.S. intelligence agencies said Cuba’s efforts to build attack drones could threaten America. Democrats in Congress are skeptical.`\
+https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html
+
+**Box Truck Explosion Leaves 8 Injured, Officials Say**\
+`A box truck exploded in Lower Manhattan on Friday, injuring at least eight people, the Fire Department said. A preliminary investigation indicated that the explosion was accidental, according to a law enforcement official with knowledge of the matter.`\
+https://www.nytimes.com/video/nyregion/100000011375164/new-york-box-truck-explosion.html
+
 **Vehicle Explodes in Lower Manhattan, Injuring 8**\
 `The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
 https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/2027/01/01/crosswords/exercise-special-crossword.html
 **Applying for Disaster Aid Will Be Easier in 2027**\
 `Congress stopped short of approving any major changes to the Federal Emergency Management Agency. But it did take steps to help disaster survivors access help.`\
 https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html
-
-**Photo Quiz: Guess the Year**\
-`To ring in 2027, we’ve selected five pictures from the millions in our archives. All of them were taken on Jan. 1 — but can you guess the year?`\
-https://www.nytimes.com/interactive/2027/01/01/arts/photo-quiz-game-new-years.html
-
-**Geese on the Grammys, Psyop Accusations and the Perils of Being Cool**\
-`The breakout rock band`\
-https://www.nytimes.com/2027/01/01/arts/music/geese-popcast-interview-cameron-winter-grammys.html
 

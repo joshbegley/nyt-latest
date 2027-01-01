@@ -1,3 +1,11 @@
+**Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert**\
+`In a letter to Congress, U.S. intelligence agencies said Cuba’s efforts to build attack drones could threaten America. Democrats in Congress are skeptical.`\
+https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html
+
+**Box Truck Explosion Leaves 8 Injured, Officials Say**\
+`A box truck exploded in Lower Manhattan on Friday, injuring at least eight people, the Fire Department said. A preliminary investigation indicated that the explosion was accidental, according to a law enforcement official with knowledge of the matter.`\
+https://www.nytimes.com/video/nyregion/100000011375164/new-york-box-truck-explosion.html
+
 **Lebanon Says 24 Security Officers Hurt in Hezbollah Protests**\
 `The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html
