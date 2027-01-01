@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Jan. 01, 2027**\
+`Pravan Chakravarthy and Matthew Stock greet the new year.`\
+https://www.nytimes.com/2026/12/31/crosswords/daily-puzzle-2027-01-01.html
+
 **California Supreme Court Rejects Newsom’s Request to Clear Death Row**\
 `The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.`\
 https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/t-magazine/most-popular-long-reads.html
 **Tour Bus Crash in Turkey Kills at Least 23**\
 `A passenger bus in Erzurum Province, in northeastern Turkey, ran off a road and rolled down a snowy slope during icy conditions. An investigation is underway.`\
 https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-new-year-bus-crash.html
-
-**Al Jazeera Journalist Killed in Strikes on Sudan Hotel**\
-`Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
-https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
 

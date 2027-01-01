@@ -1,3 +1,7 @@
+**NYT Crossword Answers for Jan. 01, 2027**\
+`Pravan Chakravarthy and Matthew Stock greet the new year.`\
+https://www.nytimes.com/2026/12/31/crosswords/daily-puzzle-2027-01-01.html
+
 **California Supreme Court Rejects Newsom’s Request to Clear Death Row**\
 `The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.`\
 https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html
