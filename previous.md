@@ -118,13 +118,13 @@ https://www.nytimes.com/2027/01/01/arts/16-off-broadway-shows-to-savor-this-janu
 `For less than $2 million, buyers can find hilltop villas with distinctive designs in the British Virgin Islands and on Nevis.`\
 https://www.nytimes.com/2027/01/01/realestate/caribbean-homes-nevis-tortola.html
 
-**He Spent His Life Collecting Art, but Couldn’t Escape His Family’s Past**\
-`Friedrich Christian Flick built one of Europe’s great contemporary art collections, but his Nazi-era fortune overshadowed his legacy. He has died at 82.`\
-https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html
-
 **A New Dilemma for Republicans in Congress: Cooperate or Capitulate**\
 `G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.`\
 https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html
+
+**He Spent His Life Collecting Art, but Couldn’t Escape His Family’s Past**\
+`Friedrich Christian Flick built one of Europe’s great contemporary art collections, but his Nazi-era fortune overshadowed his legacy. He has died at 82.`\
+https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html
 
 **23 Fun Things to Do in N.Y.C. in January**\
 `Kick off the new year with festivals of lights, adorable dogs, “Dolly,” Candace Bushnell and Urban Bush Women.`\
