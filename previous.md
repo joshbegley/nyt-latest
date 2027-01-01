@@ -6,7 +6,7 @@ https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 `As a major storm lashed Pasadena, many fans who had traveled across country found solace in reports of sun on Saturday.`\
 https://www.nytimes.com/2027/01/01/weather/rose-bowl-fans-game-postponement.html
 
-**At Least 29 Killed in Colombia Airstrike Targeting Paramilitaries**\
+**At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries**\
 `The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.`\
 https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html
 

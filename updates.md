@@ -1,3 +1,7 @@
+**At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries**\
+`The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.`\
+https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html
+
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
 `The attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
