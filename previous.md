@@ -1,3 +1,7 @@
+**We Know How to Start Wars. We’ve Forgotten How to End Them.**\
+`With wars multiplying, the world is sorely in need of a global peacemaker.`\
+https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html
+
 **What to Know About the UK’s New Smoking Ban, And Who It Affects**\
 `Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.`\
 https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/realestate/data-center-noise.html
 **Marianne Weems Has Died. Her Theater Company Explores Technology.**\
 `In her work with the Builders Association, she collaborated with designers, scientists and others to explore the effects of tech on human life. She was 66.`\
 https://www.nytimes.com/2026/12/31/theater/marianne-weems-dead.html
-
-**Baked Brie Is My Jam**\
-`(No description)`\
-https://www.nytimes.com/2026/12/31/dining/baked-brie-is-my-jam.html
 
