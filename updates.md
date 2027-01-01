@@ -1,3 +1,7 @@
+**JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport**\
+`Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.`\
+https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html
+
 **Israeli Strikes Kill at Least 18, Gaza Health Officials Say**\
 `Israeli strikes killed at least 18 people in Gaza, local health officials said. The Israeli military said it had targeted Palestinian militants in the enclave, including one who had participated in the Hamas-led attack on Oct. 7, 2023.`\
 https://www.nytimes.com/video/world/middleeast/100000011375442/gaza-israel-strikes.html

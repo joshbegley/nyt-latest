@@ -1,3 +1,11 @@
+**Roxane Gay’s Literary Magazine Removed Works Flagged as Using A.I., Critics Say**\
+`The move came shortly after the author’s online magazine, The Rumpus, was embroiled in an online controversy over generative technology.`\
+https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.html
+
+**Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes**\
+`The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html
+
 **Israeli Strikes Kill at Least 18, Gaza Health Officials Say**\
 `Israeli strikes killed at least 18 people in Gaza, local health officials said. The Israeli military said it had targeted Palestinian militants in the enclave, including one who had participated in the Hamas-led attack on Oct. 7, 2023.`\
 https://www.nytimes.com/video/world/middleeast/100000011375442/gaza-israel-strikes.html
@@ -18,7 +26,7 @@ https://www.nytimes.com/2027/01/01/weather/rose-bowl-fans-game-postponement.html
 `The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.`\
 https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html
 
-**JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport**\
+**JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up**\
 `Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.`\
 https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html
 
@@ -141,20 +149,4 @@ https://www.nytimes.com/2027/01/01/opinion/rowling-trans-rights.html
 **How Democrats Can Win in 2028**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/video/opinion/100000011372761/how-democrats-win-in-2028.html
-
-**Kevin McCarthy: My Advice to Hakeem Jeffries**\
-`Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.`\
-https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html
-
-**How Democrats Can Form a Lasting Governing Majority**\
-`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
-https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
-
-**2026 Was Unpredictable. 2027 Will Be Impossible.**\
-`“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”`\
-https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html
-
-**Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?**\
-`Banning Chinese E.V.s will put Detroit further behind the curve.`\
-https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
 
