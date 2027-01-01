@@ -1,3 +1,11 @@
+**How Democrats Can Win in 2028**\
+`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
+https://www.nytimes.com/video/opinion/100000011372761/how-democrats-win-in-2028.html
+
+**How Can Democrats Form a Lasting Governing Majority**\
+`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
+https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
+
 **The Role of Trump’s Trustees in the Kennedy Center Chaos**\
 `By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.`\
 https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html
