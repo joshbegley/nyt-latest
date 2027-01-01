@@ -1,3 +1,7 @@
+**Winter Storm Prompts Rescues Across Southern California**\
+`A dangerous storm system in Southern California brought heavy rain and flash flooding. Emergency responders performed several swift-water rescues across the region.`\
+https://www.nytimes.com/video/weather/100000011375440/california-storm-flooding.html
+
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
 `Aerial, missile and drone attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
