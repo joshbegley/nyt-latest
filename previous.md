@@ -1,3 +1,7 @@
+**As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace**\
+`The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”`\
+https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html
+
 **Iran to Host Talks With Regional Powers as Trump Weighs Strikes**\
 `The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html
