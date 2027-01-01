@@ -1,3 +1,43 @@
+**How Democrats Form a Lasting Governing Majority**\
+`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
+https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
+
+**Banning Chinese E.V.s Won’t Help U.S. Automakers**\
+`Banning Chinese EVs will put Detroit further behind the curve.`\
+https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
+
+**2026 Was Unpredictable. 2027 Will Be Impossible.**\
+`“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”`\
+https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html
+
+**2026 Was Unpredictable. 2027 Will Be Impossible.**\
+`Max Read calls up 11 friends of “Hard Fork” to get their surprising predictions for 2027.`\
+https://www.nytimes.com/video/podcasts/100000011363799/2026-was-unpredictable-2027-will-be-impossible.html
+
+**Vibes Are Not a Thing**\
+`The vibe has become an all-purpose explanation for whatever you currently wish, fear, imagine or project onto the world.`\
+https://www.nytimes.com/2027/01/01/opinion/vibe-shift-culture-politics.html
+
+**Today’s Wordle Hints for January 2, 2027**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
+https://www.nytimes.com/2027/01/01/crosswords/wordle-review-2023.html
+
+**NYT Connections Answers for January 2, 2027**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
+https://www.nytimes.com/2027/01/01/crosswords/connections-companion-1301.html
+
+**What a Different Kind of Calendar Can Teach Us**\
+`Egyptians once used special page-a-day calendars to track their year. We can still learn from that model as we each consider what a new year should be.`\
+https://www.nytimes.com/2027/01/01/opinion/new-year-calendar-ancient-egypt-islam-christian.html
+
+**I Miss When Technology Was Just Annoying**\
+`Thirty years ago, Microsoft debuted Clippy, an animated assistant intended to ease users into the computer era. Have we learned nothing since then?`\
+https://www.nytimes.com/2027/01/01/opinion/technology-ai-microsoft-clippy-assistant.html
+
+**NYT Strands Hints for January 2, 2027**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
+https://www.nytimes.com/2027/01/01/crosswords/strands-sidekick-1035.html
+
 **How Democrats Win in 2028**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.html
@@ -153,44 +193,4 @@ https://www.nytimes.com/video/world/100000011374645/new-year-2027-fireworks.html
 **Knickson, Jalen, Zohran: The Baby Names That Saluted Famous New Yorkers**\
 `Among babies born in 2026, there were also a smattering of Kylians, a raft of Leahs and a persistence of Noahs.`\
 https://www.nytimes.com/2027/01/01/nyregion/jalen-zohran-knicks-baby-names.html
-
-**Mamdani Ran on Big Promises. How Has He Done So Far?**\
-`Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.`\
-https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html
-
-**NYT Spelling Bee Answers for January 1, 2027**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2027/01/01/crosswords/spelling-bee-forum.html
-
-**Who Will Keep Us Out of World War III?**\
-`With wars multiplying, the world is sorely in need of a global peacemaker.`\
-https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html
-
-**What to Know About the UK’s New Smoking Ban, And Who It Affects**\
-`Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.`\
-https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html
-
-**Quote of the Day: Cuba Envoy to Mexico Rules Out Surrender**\
-`Quotation of the Day for Friday, January 1, 2027.`\
-https://www.nytimes.com/2027/01/01/pageoneplus/quote-of-the-day-cuba-envoy-to-mexico-rules-out-surrender.html
-
-**Australia’s Economy Is Faltering and Fears of Recession Are Growing**\
-`Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.`\
-https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html
-
-**The Men Who Taught Me How to Drive**\
-`Getting behind the wheel for the first time at 30 was scary for both me and my teachers.`\
-https://www.nytimes.com/2027/01/01/style/modern-love-the-men-who-taught-me-how-to-drive.html
-
-**Fifteen Years of Squash Courts Led to One Big Match**\
-`TJ Dembinski and Kayley Leonard first met in 2009. With her brother’s help, they reconnected years later.`\
-https://www.nytimes.com/2027/01/01/style/kayley-leonard-tj-dembinski-wedding.html
-
-**Now You See Them Married**\
-`Matthew Pomeroy and Natasha Lamb, both magicians from the United Kingdom, have spent much of the last decade together as partners in work and life.`\
-https://www.nytimes.com/2027/01/01/style/natasha-lamb-matthew-pomeroy-wedding.html
-
-**A Cozy Kitchen Proposal, and a Raucous Reception at Balthazar**\
-`Olivia Bastianich and Nicholas Stinn love the holidays. Their wedding felt like a big Christmas party, complete with sleigh bells.`\
-https://www.nytimes.com/2027/01/01/style/olivia-bastianich-nicholas-stinn-wedding.html
 
