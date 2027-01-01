@@ -1,3 +1,7 @@
+**Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve**\
+`Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html
+
 **Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump**\
 `Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.`\
 https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2027/01/01/learning/from-the-front-page-fidel-castro-tak
 **Louie Pérez, Co-Founder of Los Lobos, Dies at 73**\
 `The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.`\
 https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html
-
-**NYT Crossword Answers for Jan. 01, 2027**\
-`Pravan Chakravarthy and Matthew Stock greet the new year.`\
-https://www.nytimes.com/2026/12/31/crosswords/daily-puzzle-2027-01-01.html
 
