@@ -14,7 +14,7 @@ https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html
 `A box truck exploded in Lower Manhattan on Friday, injuring at least eight people, the Fire Department said. A preliminary investigation indicated that the explosion was accidental, according to a law enforcement official with knowledge of the matter.`\
 https://www.nytimes.com/video/nyregion/100000011375164/new-york-box-truck-explosion.html
 
-**Vehicle Explodes in Lower Manhattan, Injuring 8**\
+**Truck Explodes in Lower Manhattan, Injuring 8**\
 `The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
 https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
 

@@ -1,3 +1,11 @@
+**Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada**\
+`The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.`\
+https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html
+
+**Britain Implements Cigarette Ban for People Born After 2008**\
+`A new measure that went into effect on Friday bans the sale of cigarettes and other tobacco products to anyone born on or after Jan. 1, 2009.`\
+https://www.nytimes.com/video/world/europe/100000011374982/britain-cigarette-ban.html
+
 **Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert**\
 `In a letter to Congress, U.S. intelligence agencies said Cuba’s efforts to build attack drones could threaten America. Democrats in Congress are skeptical.`\
 https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html
