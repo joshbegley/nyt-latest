@@ -1,3 +1,11 @@
+**California Supreme Court Rejects Newsom’s Request to Clear Death Row**\
+`The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.`\
+https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html
+
+**Ethics Review Faults Nancy Mace Over Charges for Housing Expenses**\
+`A House Ethics Committee report said she had charged a special housing fund an extra $11,000 for expenses on a Washington townhouse she owned with her fiancé at the time.`\
+https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html
+
 **Who Are the People Celebrating New Year’s Eve in Times Square?**\
 `Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.`\
 https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html

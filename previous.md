@@ -1,3 +1,11 @@
+**California Supreme Court Rejects Newsom’s Request to Clear Death Row**\
+`The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.`\
+https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html
+
+**Ethics Review Faults Nancy Mace Over Charges for Housing Expenses**\
+`A House Ethics Committee report said she had charged a special housing fund an extra $11,000 for expenses on a Washington townhouse she owned with her fiancé at the time.`\
+https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html
+
 **Who Are the People Celebrating New Year’s Eve in Times Square?**\
 `Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.`\
 https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html
@@ -189,12 +197,4 @@ https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-
 **Al Jazeera Journalist Killed in Strikes on Sudan Hotel**\
 `Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
 https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
-
-**Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead**\
-`At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.`\
-https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
-
-**Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll**\
-`Reports that President Trump is considering a resumption of attacks have jolted oil traders.`\
-https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
 
