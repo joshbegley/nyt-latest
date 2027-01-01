@@ -1,3 +1,7 @@
+**Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.**\
+`The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.`\
+https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html
+
 **During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside**\
 `The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.`\
 https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html
@@ -84,7 +88,7 @@ https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-a
 
 **Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump**\
 `Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.`\
-https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html
+https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html
 
 **Trump’s Ban on Payments to Somalia May Backfire**\
 `Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/us/one-suspect-4-sets-of-bones-and-absolutely
 **How A.I. Coaxes Us to Turn Our Brains Off**\
 `The alarming consequences of offloading our cognitive tasks to machines.`\
 https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html
-
-**9 Easy Upgrades for Your Home**\
-`Take a tip from one of the designers featured in our Design Finds column in 2026 to give a room in your home a simple refresh this year.`\
-https://www.nytimes.com/2027/01/01/realestate/easy-home-decor-upgrades.html
 
