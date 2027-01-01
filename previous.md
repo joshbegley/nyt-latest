@@ -1,3 +1,7 @@
+**Iran to Host Talks With Regional Powers as Trump Weighs Strikes**\
+`The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html
+
 **Your Anti-Resolutions**\
 `What readers are resolving not to do in 2027`\
 https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2027/01/01/travel/ski-mountains-new-york-belleayre-white
 **Southern California Braces for Peak of an Already Powerful Storm System**\
 `The region has been inundated with heavy rains, mudslides and even a tornado this week. Forecasters expect the worst of the storm to last until the afternoon.`\
 https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html
-
-**The New York Times News Quiz, January 1, 2027**\
-`Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
-https://www.nytimes.com/quiz/2027/01/01/briefing/weekly-news-quiz.html
 
