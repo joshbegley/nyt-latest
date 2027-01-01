@@ -71,7 +71,7 @@ https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-
 https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html
 
 **Israeli Strikes Kill 18 People in Gaza, Health Officials Say**\
-`The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.`\
+`The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
 
 **As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace**\
