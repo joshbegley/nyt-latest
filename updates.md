@@ -1,3 +1,7 @@
+**Louie Pérez, Co-Founder of Los Lobos, Dies at 73**\
+`The band’s version of the Mexican folk song “La Bamba” topped charts and led to decades of international success, including four Grammy Awards.`\
+https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html
+
 **NYT Crossword Answers for Jan. 01, 2027**\
 `Pravan Chakravarthy and Matthew Stock greet the new year.`\
 https://www.nytimes.com/2026/12/31/crosswords/daily-puzzle-2027-01-01.html

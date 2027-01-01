@@ -1,3 +1,7 @@
+**Louie Pérez, Co-Founder of Los Lobos, Dies at 73**\
+`The band’s version of the Mexican folk song “La Bamba” topped charts and led to decades of international success, including four Grammy Awards.`\
+https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html
+
 **NYT Crossword Answers for Jan. 01, 2027**\
 `Pravan Chakravarthy and Matthew Stock greet the new year.`\
 https://www.nytimes.com/2026/12/31/crosswords/daily-puzzle-2027-01-01.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/t-magazine/100000011373552/are-leather-daddies-bac
 **T Magazine’s Most Popular Long Reads of 2026**\
 `Deep dives in T Magazine that informed, captivated and inspired.`\
 https://www.nytimes.com/2026/12/31/t-magazine/most-popular-long-reads.html
-
-**Tour Bus Crash in Turkey Kills at Least 23**\
-`A passenger bus in Erzurum Province, in northeastern Turkey, ran off a road and rolled down a snowy slope during icy conditions. An investigation is underway.`\
-https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-new-year-bus-crash.html
 
