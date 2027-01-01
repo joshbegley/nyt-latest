@@ -1,0 +1,200 @@
+**Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86**\
+`John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.`\
+https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html
+
+**Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal**\
+`Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.`\
+https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html
+
+**Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court**\
+`In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.`\
+https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html
+
+**As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to**\
+`The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.`\
+https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html
+
+**TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence**\
+`“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.`\
+https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html
+
+**The World Celebrates a New Year**\
+`Also, California is battered by powerful storms. Here’s the latest at the end of Thursday.`\
+https://www.nytimes.com/2026/12/31/briefing/new-years-eve-california-storms.html
+
+**Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.**\
+`In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.`\
+https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html
+
+**Rose Parade, Postponed by California Storms, Will Proceed on Saturday**\
+`The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.`\
+https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
+
+**Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War**\
+`The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.`\
+https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
+
+**Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones**\
+`Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.`\
+https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
+
+**D.H.S. Extends T.P.S. for Over 100,000 Ukrainians**\
+`The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.`\
+https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html
+
+**Islamic State Militants Behead 34 Catholics in Mozambique**\
+`An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.`\
+https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html
+
+**Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died**\
+`With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.`\
+https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html
+
+**Dozens Dead and Missing After Avalanche Buries Kashmiri Village**\
+`Extreme weather hampered rescue efforts to save those trapped in Gund Gul Sheikh, a small village in the Indian-controlled part of Kashmir.`\
+https://www.nytimes.com/video/world/asia/100000011373575/avalanche-buries-india-village.html
+
+**Books Our Editors Loved This Week**\
+`Reading recommendations from critics and editors at The New York Times.`\
+https://www.nytimes.com/2026/12/31/books/review/new-recommended-books.html
+
+**January Reading Challenge: How to Read More in 2027**\
+`Want more books in your life? Reading for just 20 minutes a day is a great place to start.`\
+https://www.nytimes.com/interactive/2026/12/31/books/reading-challenge-2027.html
+
+**Tell Us About Your January Reading Challenge**\
+`Did you read along with us this month? We want to know how it went.`\
+https://www.nytimes.com/2026/12/31/books/january-reading-challenge-feedback.html
+
+**El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say**\
+`In relentless storms, researchers see a preview of a hotter planet with more extreme weather.`\
+https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html
+
+**California Fines State Farm $2.5 Million Over 2025 Wildfires**\
+`Policyholders also will get a second chance to recover on claims after accusing State Farm of repeated delays and denials. But the penalty has been derided as a slap on the wrist.`\
+https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html
+
+**See How Much Rain Has Fallen Across California This Week**\
+`“We haven’t even gotten to the heaviest of the rain that we’re expecting,” one forecaster said early Thursday.`\
+https://www.nytimes.com/2026/12/31/weather/california-rain-totals.html
+
+**N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients**\
+`Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.`\
+https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html
+
+**Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel**\
+`Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.`\
+https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html
+
+**The Veggie, in Review (Part II)**\
+`Can you guess this year’s No. 1 recipe?`\
+https://www.nytimes.com/2026/12/31/dining/the-veggie-in-review-part-ii.html
+
+**What’s Going On in This Picture? | Jan. 11, 2027**\
+`Look closely at this image, stripped of its caption, and join the moderated conversation about what you and other students see.`\
+https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-picture-jan-11-2027.html
+
+**What’s Going On in This Graph? | Jan. 13, 2027**\
+`Where are Americans moving to? Where are they moving from?`\
+https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-graph-jan-13-2027.html
+
+**The Times’s Unofficial Superlatives for 2026: Longest Article, Most-Watched TikTok and More**\
+`Longest article. Trickiest Connections game. Busiest live news day. We look back at stories that shaped the year.`\
+https://www.nytimes.com/2026/12/31/insider/2026-story-superlatives.html
+
+**10 Data Points and Discoveries That Got Us Thinking in 2026**\
+`A behind-the-scenes look at where some of The Upshot’s favorite story ideas came from.`\
+https://www.nytimes.com/interactive/2026/12/31/upshot/year-in-review.html
+
+**Fact-Checking Trump on Cuba**\
+`As 2026 wraps up, we’re sharing some standout stories, reporting feats and memorable moments. But first: Cuba.`\
+https://www.nytimes.com/2026/12/31/insider/fact-checking-trump-on-cuba.html
+
+**Mailing Abortion Pills Is Akin to Starting a War, Three States Say**\
+`The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills`\
+https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html
+
+**Trump Signs Legislation Making Ocmulgee Mounds Georgia’s First National Park**\
+`Ocmulgee Mounds, which preserves more than 12,000 years of history tied to the Muscogee Nation, is the state’s first national park and the United States’ 65th.`\
+https://www.nytimes.com/2026/12/31/travel/georgia-ocmulgee-mounds-national-park.html
+
+**Cities Kick Off New Year’s Celebrations**\
+`People in Australia, New Zealand and South Korea were among the first to usher in 2027 with celebrations. Here’s what it looked like.`\
+https://www.nytimes.com/video/world/asia/100000011373509/new-years-celebrations-2027-world.html
+
+**Why Data Center Noise Is Different**\
+`Noise ordinances generally discount the low frequencies produced by data centers, allowing them to comply with laws yet still cause harm.`\
+https://www.nytimes.com/2026/12/31/realestate/data-center-noise.html
+
+**Marianne Weems Has Died. Her Theater Company Explores Technology.**\
+`In her work with the Builders Association, she collaborated with designers, scientists and others to explore the effects of tech on human life. She was 66.`\
+https://www.nytimes.com/2026/12/31/theater/marianne-weems-dead.html
+
+**Baked Brie Is My Jam**\
+`(No description)`\
+https://www.nytimes.com/2026/12/31/dining/baked-brie-is-my-jam.html
+
+**Unemployment Stats Look Good. Why Aren’t People Getting Raises?**\
+`Despite low unemployment, wage growth is lagging.`\
+https://www.nytimes.com/2026/12/31/opinion/unemployments-down-why-arent-wages-up.html
+
+**‘Pendulum’ Review: Swung Along**\
+`Joseph Gordon-Levitt and Phoebe Dynevor bounce through a series of creepy-cult clichés.`\
+https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html
+
+**Chancellor Friedrich Merz of Germany Delivers New Year’s Speech**\
+`A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.`\
+https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html
+
+**New Year’s 2027: Celebrations Around the World**\
+`See how people across the globe ushered in the new year.`\
+https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html
+
+**See Trump’s Contentious Plan for a Lincoln Memorial Promenade**\
+`A federal planning commission will review the proposal on New Year’s Eve, before Democrats gain two seats on the panel next month.`\
+https://www.nytimes.com/interactive/2026/12/31/us/lincoln-memorial-promenade-trump.html
+
+**Ukrainians Welcome New Year’s Truce**\
+`A 48-hour cease-fire with Russia brought rare respite to Ukraine on Thursday. Residents in Kyiv, the capital, were set to ring in the new year with restrained hope for an eventual end to the yearslong war.`\
+https://www.nytimes.com/video/world/europe/100000011373454/ukrainians-welcome-new-years-truce.html
+
+**Are Leather Daddies Back in Fashion?**\
+`How did the leather daddy become such a major archetype in men’s fashion? In the latest episode of Anatomy of a Trend, Nick Haramis, an editor at large for T magazine, considers the history of the style, from the origin of leather clothing in the Paleolithic period to Marlon Brando’s Schott Perfecto jacket in the 1953 film “The Wild One” to Willy Chavarria’s spring 2027 pants.`\
+https://www.nytimes.com/video/t-magazine/100000011373552/are-leather-daddies-back-in-fashion.html
+
+**T Magazine’s Most Popular Long Reads of 2026**\
+`Deep dives in T Magazine that informed, captivated and inspired.`\
+https://www.nytimes.com/2026/12/31/t-magazine/most-popular-long-reads.html
+
+**Tour Bus Crash in Turkey Kills at Least 23**\
+`A passenger bus in Erzurum Province, in northeastern Turkey, ran off a road and rolled down a snowy slope during icy conditions. An investigation is underway.`\
+https://www.nytimes.com/video/world/asia/100000011373438/turkey-erzurum-georgia-new-year-bus-crash.html
+
+**Al Jazeera Journalist Killed in Strikes on Sudan Hotel**\
+`Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.`\
+https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
+
+**Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead**\
+`At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.`\
+https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
+
+**Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll**\
+`Reports that President Trump is considering a resumption of attacks have jolted oil traders.`\
+https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
+
+**Read the Judge’s Ruling on the Planning Commission’s Meeting**\
+`A federal judge ruled on Wednesday that the National Capital Planning Commission could meet to advance proposals on several of President Trump’s construction projects.`\
+https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting.html
+
+**Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control**\
+`The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.`\
+https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
+
+**California Faces Flooding as Storm Disrupts New Years Plans**\
+`The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate, and the Rose Parade was pushed back.`\
+https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
+
+**Justification and Judgment on the U.S. Attack on Cuba**\
+`Readers react with criticism, cheers and cautions after President Trump’s missile strike on a shipyard in Havana. Also: Preventing juvenile crime with good parenting; protesting with pies.`\
+https://www.nytimes.com/2026/12/31/opinion/trump-us-cuba.html
+
