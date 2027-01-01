@@ -58,7 +58,7 @@ https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html
 `Readers respond to a guest essay about how the reputation of the author of the Harry Potter series has been affected by her views on trans people. Also: Guatemala’s past and present.`\
 https://www.nytimes.com/2027/01/01/opinion/rowling-trans-rights.html
 
-**How Democrats Win in 2028**\
+**How Democrats Can Win in 2028**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/video/opinion/100000011372761/how-democrats-win-in-2028.html
 
@@ -66,7 +66,7 @@ https://www.nytimes.com/video/opinion/100000011372761/how-democrats-win-in-2028.
 `Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.`\
 https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html
 
-**How Democrats Form a Lasting Governing Majority**\
+**How Can Democrats Form a Lasting Governing Majority**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
 
