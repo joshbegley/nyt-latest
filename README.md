@@ -1,3 +1,7 @@
+**Millions Face Flooding in Central and Southern California**\
+`Millions of people in Central and Southern California faced flooding on Thursday as a powerful storm system continued to move through the state.`\
+https://www.nytimes.com/video/weather/100000011374402/california-storms-flooding.html
+
 **Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers**\
 `At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.`\
 https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
 **Read the Judge’s Ruling on the Planning Commission’s Meeting**\
 `A federal judge ruled on Wednesday that the National Capital Planning Commission could meet to advance proposals on several of President Trump’s construction projects.`\
 https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting.html
-
-**Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control**\
-`The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.`\
-https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
 
