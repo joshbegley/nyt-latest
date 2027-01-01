@@ -1,3 +1,7 @@
+**Flashback: Your Weekly History Quiz, Jan. 2, 2027**\
+`Can you sort 8 historical events?`\
+https://www.nytimes.com/interactive/2027/01/01/upshot/flashback.html
+
 **The Writer Who Created a Baby Beatnik and a Lesbian Detective Has Died**\
 `Sandra Scoppettone wrote a  parody of the Eloise stories and a crime-fiction series starring an unconventional private eye, among other works. She was 90.`\
 https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ah
 **How One Democrat Overcame Attacks on Transgender Issues**\
 `In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.`\
 https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html
-
-**8 Things Our Critics Are Looking Forward to in 2027**\
-`Greta Gerwig takes on C.S. Lewis, the Brooklyn Museum opens a new permanent gallery and the Wooster Group plans a trip for the audience.`\
-https://www.nytimes.com/2027/01/01/arts/tv-movie-art-picks-2027.html
 

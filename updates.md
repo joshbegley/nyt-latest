@@ -1,3 +1,7 @@
+**Flashback: Your Weekly History Quiz, Jan. 2, 2027**\
+`Can you sort 8 historical events?`\
+https://www.nytimes.com/interactive/2027/01/01/upshot/flashback.html
+
 **The Writer Who Created a Baby Beatnik and a Lesbian Detective Has Died**\
 `Sandra Scoppettone wrote a  parody of the Eloise stories and a crime-fiction series starring an unconventional private eye, among other works. She was 90.`\
 https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html
