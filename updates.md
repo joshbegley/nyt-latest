@@ -1,3 +1,7 @@
+**How One Democrat Overcame Attacks on Transgender Issues**\
+`In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.`\
+https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html
+
 **As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace**\
 `The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”`\
 https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html
