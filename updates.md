@@ -1,3 +1,7 @@
+**Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod**\
+`Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.`\
+https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html
+
 **Truck Explodes in Lower Manhattan, Injuring 8**\
 `The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
 https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
