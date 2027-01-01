@@ -1,4 +1,8 @@
 **California Faces Flooding as Storm Disrupts New Years Plans**\
+`The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.`\
+https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
+
+**California Faces Flooding as Storm Disrupts New Years Plans**\
 `The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate.`\
 https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
 
