@@ -1,3 +1,11 @@
+**How Democrats Can Form a Lasting Governing Majority**\
+`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
+https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
+
+**Banning Chinese E.V.s Won’t Help U.S. Automakers**\
+`Banning Chinese E.V.s will put Detroit further behind the curve.`\
+https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
+
 **How Democrats Can Win in 2028**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/video/opinion/100000011372761/how-democrats-win-in-2028.html

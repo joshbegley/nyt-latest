@@ -66,7 +66,7 @@ https://www.nytimes.com/video/opinion/100000011372761/how-democrats-win-in-2028.
 `Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.`\
 https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html
 
-**How Can Democrats Form a Lasting Governing Majority**\
+**How Democrats Can Form a Lasting Governing Majority**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
 
@@ -75,7 +75,7 @@ https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
 https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html
 
 **Banning Chinese E.V.s Won’t Help U.S. Automakers**\
-`Banning Chinese EVs will put Detroit further behind the curve.`\
+`Banning Chinese E.V.s will put Detroit further behind the curve.`\
 https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
 
 **2026 Was Unpredictable. 2027 Will Be Impossible.**\
