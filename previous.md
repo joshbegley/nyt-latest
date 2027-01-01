@@ -19,7 +19,7 @@ https://www.nytimes.com/interactive/2027/01/01/upshot/flashback.html
 https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html
 
 **Lebanon Says 24 Security Officers Hurt in Hezbollah Protests**\
-`The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
+`The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html
 
 **Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera**\
@@ -158,7 +158,7 @@ https://www.nytimes.com/2027/01/01/science/doomsday-ai.html
 `Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.`\
 https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html
 
-**Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1**\
+**Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1**\
 `On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.`\
 https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html
 

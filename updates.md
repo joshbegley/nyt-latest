@@ -1,3 +1,11 @@
+**Lebanon Says 24 Security Officers Hurt in Hezbollah Protests**\
+`The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html
+
+**Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1**\
+`On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.`\
+https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html
+
 **Vehicle Explodes in Lower Manhattan, Injuring 8**\
 `The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
 https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
