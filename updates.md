@@ -1,3 +1,7 @@
+**JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport**\
+`Passengers were evacuated from the aircraft after it came to rest at the Fort Lauderdale-Hollywood International Airport on Friday evening.`\
+https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html
+
 **Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind**\
 `The outpost at Guantánamo Bay, on the extreme opposite end of the island from Havana, still exists in a bubble, with an undisclosed number of military reinforcements.`\
 https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html
