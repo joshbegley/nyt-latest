@@ -1,3 +1,139 @@
+**Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump**\
+`Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.`\
+https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html
+
+**Trump’s Ban on Payments to Somalia May Backfire**\
+`Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.`\
+https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html
+
+**Geese Responds to Being Called a ‘Psyop’**\
+`Cameron Winter and Max Bassin of the breakout rock band Geese discuss the allegations they’ve faced this year of being a “psyop” after the digital marketers known as Chaotic Good claimed some credit for the group’s success.`\
+https://www.nytimes.com/video/podcasts/100000011373829/geese-responds-to-being-called-a-psyop.html
+
+**Geese on the Precarity of Rock Stardom**\
+`“This whole thing is going to come down in flames before the interview is over,” said the band’s singer-songwriter Cameron Winter.`\
+https://www.nytimes.com/video/podcasts/100000011373741/geese-on-the-precarity-of-rock-stardom.html
+
+**How to Set New Years Goals That Stick**\
+`Pushing past roadblocks that threaten to derail your resolutions is tough, but here are a few ways to do it.`\
+https://www.nytimes.com/2027/01/01/well/goals-resolutions-new-years.html
+
+**Corrections: Jan. 1, 2027**\
+`Corrections that appeared in print on Friday, Jan. 1, 2027.`\
+https://www.nytimes.com/2027/01/01/pageoneplus/corrections-jan-1-2027.html
+
+**It’s the End of the World as We Know It, Again**\
+`A new year offers a new chance to predict humanity’s wholesale destruction. At least we’re bad at it.`\
+https://www.nytimes.com/2027/01/01/science/doomsday-ai.html
+
+**Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.**\
+`Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.`\
+https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html
+
+**Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1**\
+`On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.`\
+https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html
+
+**16 Off Broadway Shows to Savor This January**\
+`Patti LuPone portrays the Vogue editor Diana Vreeland, Aasif Mandvi returns to the stage with “A Work in Progress,” and reality television stars take on Neil Simon’s “Rumors.”`\
+https://www.nytimes.com/2027/01/01/arts/16-off-broadway-shows-to-savor-this-january.html
+
+**Pick Your Favorite Hillside Home in the Caribbean**\
+`For less than $2 million, buyers can find hilltop villas with distinctive designs in the British Virgin Islands and on Nevis.`\
+https://www.nytimes.com/2027/01/01/realestate/caribbean-homes-nevis-tortola.html
+
+**He Spent His Life Collecting Art, but Couldn’t Escape His Family’s Past**\
+`Friedrich Christian Flick built one of Europe’s great contemporary art collections, but his Nazi-era fortune overshadowed his legacy. He has died at 82.`\
+https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html
+
+**A New Dilemma for Republicans in Congress: Cooperate or Capitulate**\
+`G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.`\
+https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html
+
+**23 Fun Things to Do in N.Y.C. in January**\
+`Kick off the new year with festivals of lights, adorable dogs, “Dolly,” Candace Bushnell and Urban Bush Women.`\
+https://www.nytimes.com/2027/01/01/arts/fun-things-to-do-nyc-january.html
+
+**Solve an Exercise Themed Special Crossword**\
+`This puzzle, constructed by Rena Cohen, focuses on workouts and other ways to move your body.`\
+https://www.nytimes.com/2027/01/01/crosswords/exercise-special-crossword.html
+
+**Applying for Disaster Aid Will Be Easier in 2027**\
+`Congress stopped short of approving any major changes to the Federal Emergency Management Agency. But it did take steps to help disaster survivors access help.`\
+https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html
+
+**Photo Quiz: Guess the Year**\
+`To ring in 2027, we’ve selected five pictures from the millions in our archives. All of them were taken on Jan. 1 — but can you guess the year?`\
+https://www.nytimes.com/interactive/2027/01/01/arts/photo-quiz-game-new-years.html
+
+**Geese on the Grammys, Psyop Accusations and the Perils of Being Cool**\
+`The breakout rock band`\
+https://www.nytimes.com/2027/01/01/arts/music/geese-popcast-interview-cameron-winter-grammys.html
+
+**Inside Geese’s Wild 2026: 180 Days on Tour, 5 Grammy Noms & ‘Psyop’ Accusations**\
+`Watch the full ‘Popcast’ conversation with Geese here. Edited excerpts from the interview are below.`\
+https://www.nytimes.com/video/podcasts/100000011369310/inside-geeses-wild-2026-180-days-on-tour-5-grammy-noms-psyop-accusations.html
+
+**Texas Attorney General Nathan Johnson Takes Aim at GOP Policies**\
+`Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.`\
+https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html
+
+**How One Democrat Overcame Attacks on Transgender Issues**\
+`In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. This year, he found a new approach.`\
+https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html
+
+**8 Things Our Critics Are Looking Forward to in 2027**\
+`Greta Gerwig takes on C.S. Lewis, the Brooklyn Museum opens a new permanent gallery and the Wooster Group plans a trip for the audience.`\
+https://www.nytimes.com/2027/01/01/arts/tv-movie-art-picks-2027.html
+
+**The Coming Collision Between Congress’s Wish List and Social Security**\
+`Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.`\
+https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html
+
+**How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others**\
+`We asked filmmakers, stars and executives, including Christopher Nolan, Matt Stone and Trey Parker, and Brit Marling, about the changes overtaking their industry.`\
+https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html
+
+**From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon**\
+`Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.`\
+https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html
+
+**What Should Happen to Prisoners on Death Row? States Diverge Wildly on the Answer.**\
+`Support for capital punishment is falling. And we’re putting more people to death.`\
+https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html
+
+**One Suspect, 4 Sets of Bones and ‘Absolutely No Justice’**\
+`Public records reveal a pattern of alarming behavior by a deceased Michigan man who investigators believe killed at least four women who vanished about a decade ago.`\
+https://www.nytimes.com/2027/01/01/us/one-suspect-4-sets-of-bones-and-absolutely-no-justice.html
+
+**How A.I. Coaxes Us to Turn Our Brains Off**\
+`The alarming consequences of offloading our cognitive tasks to machines.`\
+https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html
+
+**9 Easy Upgrades for Your Home**\
+`Take a tip from one of the designers featured in our Design Finds column in 2026 to give a room in your home a simple refresh this year.`\
+https://www.nytimes.com/2027/01/01/realestate/easy-home-decor-upgrades.html
+
+**Exploring New York’s Public Ski Mountains**\
+`New York State operates three ski areas with a wide range of terrain, comfortable lodges and prices well below marquee rates. One skier put them to the schuss test.`\
+https://www.nytimes.com/2027/01/01/travel/ski-mountains-new-york-belleayre-whiteface-gore-adirondacks.html
+
+**Southern California Braces for Peak of an Already Powerful Storm System**\
+`The region has been inundated with heavy rains, mudslides and even a tornado this week. Forecasters expect the worst of the storm to last until the afternoon.`\
+https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html
+
+**The New York Times News Quiz, January 1, 2027**\
+`Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
+https://www.nytimes.com/quiz/2027/01/01/briefing/weekly-news-quiz.html
+
+**Is It OK to Put Milk in the Fridge Door?**\
+`A ruling on a food-safety debate.`\
+https://www.nytimes.com/quiz/2027/01/01/magazine/milk-fridge-door-hodgman-quiz.html
+
+**How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests**\
+`For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html
+
 **Fireworks and Celebrations Welcome in 2027 Across The World**\
 `People across the world have welcomed in and celebrated 2027 with fireworks, bell ringing and balloons.`\
 https://www.nytimes.com/video/world/100000011374645/new-year-2027-fireworks.html
@@ -57,144 +193,4 @@ https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html
 **NYT Crossword Answers for Jan. 01, 2027**\
 `Pravan Chakravarthy and Matthew Stock greet the new year.`\
 https://www.nytimes.com/2026/12/31/crosswords/daily-puzzle-2027-01-01.html
-
-**California Supreme Court Rejects Newsom’s Request to Clear Death Row**\
-`The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.`\
-https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html
-
-**Ethics Review Faults Nancy Mace Over Charges for Housing Expenses**\
-`A House Ethics Committee report said she had charged a special housing fund an extra $11,000 for expenses on a Washington townhouse she owned with her fiancé at the time.`\
-https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html
-
-**Who Are the People Celebrating New Year’s Eve in Times Square?**\
-`Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.`\
-https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html
-
-**Millions Face Risk of Flooding in Central and Southern California**\
-`Millions of people in Central and Southern California faced the risk of flooding on Thursday as a powerful storm system continued to move through the state.`\
-https://www.nytimes.com/video/weather/100000011374402/california-storms-flooding.html
-
-**Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers**\
-`At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.`\
-https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html
-
-**Newsom Opts California Into Trump’s Federal School Choice Program**\
-`Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.`\
-https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html
-
-**Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86**\
-`John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.`\
-https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html
-
-**Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal**\
-`Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.`\
-https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html
-
-**Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court**\
-`In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.`\
-https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html
-
-**As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to**\
-`The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.`\
-https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html
-
-**TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence**\
-`“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.`\
-https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html
-
-**The World Celebrates a New Year**\
-`Also, California is battered by powerful storms. Here’s the latest at the end of Thursday.`\
-https://www.nytimes.com/2026/12/31/briefing/new-years-eve-california-storms.html
-
-**Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.**\
-`In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.`\
-https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html
-
-**Rose Parade, Postponed by California Storms, Will Proceed on Saturday**\
-`The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.`\
-https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
-
-**Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War**\
-`The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.`\
-https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
-
-**Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones**\
-`Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.`\
-https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
-
-**D.H.S. Extends T.P.S. for Over 100,000 Ukrainians**\
-`The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.`\
-https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html
-
-**Islamic State Militants Behead 34 Catholics in Mozambique**\
-`An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.`\
-https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html
-
-**Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died**\
-`With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.`\
-https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html
-
-**Dozens Dead and Missing After Avalanche Buries Kashmiri Village**\
-`Extreme weather hampered rescue efforts to save those trapped in Gund Gul Sheikh, a small village in the Indian-controlled part of Kashmir.`\
-https://www.nytimes.com/video/world/asia/100000011373575/avalanche-buries-india-village.html
-
-**Books Our Editors Loved This Week**\
-`Reading recommendations from critics and editors at The New York Times.`\
-https://www.nytimes.com/2026/12/31/books/review/new-recommended-books.html
-
-**January Reading Challenge: How to Read More in 2027**\
-`Want more books in your life? Reading for just 20 minutes a day is a great place to start.`\
-https://www.nytimes.com/interactive/2026/12/31/books/reading-challenge-2027.html
-
-**Tell Us About Your January Reading Challenge**\
-`Did you read along with us this month? We want to know how it went.`\
-https://www.nytimes.com/2026/12/31/books/january-reading-challenge-feedback.html
-
-**El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say**\
-`In relentless storms, researchers see a preview of a hotter planet with more extreme weather.`\
-https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html
-
-**California Fines State Farm $2.5 Million Over 2025 Wildfires**\
-`Policyholders also will get a second chance to recover on claims after accusing State Farm of repeated delays and denials. But the penalty has been derided as a slap on the wrist.`\
-https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html
-
-**See How Much Rain Has Fallen Across California This Week**\
-`“We haven’t even gotten to the heaviest of the rain that we’re expecting,” one forecaster said early Thursday.`\
-https://www.nytimes.com/2026/12/31/weather/california-rain-totals.html
-
-**N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients**\
-`Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.`\
-https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html
-
-**Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel**\
-`Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.`\
-https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html
-
-**The Veggie, in Review (Part II)**\
-`Can you guess this year’s No. 1 recipe?`\
-https://www.nytimes.com/2026/12/31/dining/the-veggie-in-review-part-ii.html
-
-**What’s Going On in This Picture? | Jan. 11, 2027**\
-`Look closely at this image, stripped of its caption, and join the moderated conversation about what you and other students see.`\
-https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-picture-jan-11-2027.html
-
-**What’s Going On in This Graph? | Jan. 13, 2027**\
-`Where are Americans moving to? Where are they moving from?`\
-https://www.nytimes.com/2026/12/31/learning/whats-going-on-in-this-graph-jan-13-2027.html
-
-**The Times’s Unofficial Superlatives for 2026: Longest Article, Most-Watched TikTok and More**\
-`Longest article. Trickiest Connections game. Busiest live news day. We look back at stories that shaped the year.`\
-https://www.nytimes.com/2026/12/31/insider/2026-story-superlatives.html
-
-**10 Data Points and Discoveries That Got Us Thinking in 2026**\
-`A behind-the-scenes look at where some of The Upshot’s favorite story ideas came from.`\
-https://www.nytimes.com/interactive/2026/12/31/upshot/year-in-review.html
-
-**Fact-Checking Trump on Cuba**\
-`As 2026 wraps up, we’re sharing some standout stories, reporting feats and memorable moments. But first: Cuba.`\
-https://www.nytimes.com/2026/12/31/insider/fact-checking-trump-on-cuba.html
-
-**Mailing Abortion Pills Is Akin to Starting a War, Three States Say**\
-`The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills`\
-https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html
 
