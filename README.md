@@ -1,3 +1,7 @@
+**Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers**\
+`At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.`\
+https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html
+
 **Newsom Opts California Into Trump’s Federal School Choice Program**\
 `Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.`\
 https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting
 **Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control**\
 `The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.`\
 https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html
-
-**California Faces Flooding as Storm Disrupts New Years Plans**\
-`The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.`\
-https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
 
