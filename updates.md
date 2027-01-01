@@ -1,3 +1,7 @@
+**Lake Tahoe Area Faces More Snow as Winter Storm Hits Sierra**\
+`The storm has brought dangerous travel conditions and heightened the risk of avalanches.`\
+https://www.nytimes.com/2027/01/01/weather/lake-tahoe-snow-winter-storm-avalanche.html
+
 **Live Updates: Rose Bowl Postponed as Storm Soaks Southern California**\
 `The college football playoff game was rescheduled for Saturday. Forecasters warned of floods, mudslides and tornadoes in the Los Angeles area, where the weather is intensifying.`\
 https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods

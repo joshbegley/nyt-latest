@@ -1,3 +1,7 @@
+**Lake Tahoe Area Faces More Snow as Winter Storm Hits Sierra**\
+`The storm has brought dangerous travel conditions and heightened the risk of avalanches.`\
+https://www.nytimes.com/2027/01/01/weather/lake-tahoe-snow-winter-storm-avalanche.html
+
 **Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod**\
 `Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.`\
 https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/theater/16-off-broadway-shows-to-savor-this-j
 **Pick Your Favorite Hillside Home in the Caribbean**\
 `For less than $2 million, buyers can find hilltop villas with distinctive designs in the British Virgin Islands and on Nevis.`\
 https://www.nytimes.com/2027/01/01/realestate/caribbean-homes-nevis-tortola.html
-
-**He Spent His Life Collecting Art, but Couldn’t Escape His Family’s Past**\
-`Friedrich Christian Flick built one of Europe’s great contemporary art collections, but his Nazi-era fortune overshadowed his legacy. He has died at 82.`\
-https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html
 
