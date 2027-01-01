@@ -1,3 +1,11 @@
+**Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
+`The attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
+https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
+
+**Rose Bowl Fans Are Undeterred After Storm Forces Game Postponement**\
+`As a major storm lashed Pasadena, many fans who had traveled across country found solace in reports of sun on Saturday.`\
+https://www.nytimes.com/2027/01/01/weather/rose-bowl-fans-game-postponement.html
+
 **At Least 29 Killed in Colombia Airstrike Targeting Paramilitaries**\
 `The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.`\
 https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html
@@ -58,8 +66,8 @@ https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.htm
 `The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.`\
 https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html
 
-**Live Updates: Rose Bowl Postponed as Storm Soaks Southern California**\
-`The college football playoff game was rescheduled for Saturday. Forecasters warned of floods, mudslides and tornadoes in the Los Angeles area, where the weather is intensifying.`\
+**Live Updates: Southern California Officials Give Storm Updates After Rose Bowl Postponed**\
+`The college football playoff game was rescheduled for Saturday. The Los Angeles area experienced high water, sinkholes and tornadoes as the weather intensified.`\
 https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
 
 **The Role of Trump’s Trustees in the Kennedy Center Chaos**\
@@ -189,12 +197,4 @@ https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-governme
 **Trump’s Ban on Payments to Somalia May Backfire**\
 `Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.`\
 https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html
-
-**Geese Responds to Being Called a ‘Psyop’**\
-`Cameron Winter and Max Bassin of the breakout rock band Geese discuss the allegations they’ve faced this year of being a “psyop” after the digital marketers known as Chaotic Good claimed some credit for the group’s success.`\
-https://www.nytimes.com/video/podcasts/100000011373829/geese-responds-to-being-called-a-psyop.html
-
-**Geese on the Precarity of Rock Stardom**\
-`“This whole thing is going to come down in flames before the interview is over,” said the band’s singer-songwriter Cameron Winter.`\
-https://www.nytimes.com/video/podcasts/100000011373741/geese-on-the-precarity-of-rock-stardom.html
 
