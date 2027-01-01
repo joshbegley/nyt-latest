@@ -1,3 +1,7 @@
+**Kiefer Sutherland Charged With Assaulting, Threatening Uber driver**\
+`The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.`\
+https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html
+
 **How Democrats Can Win in 2028**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.html

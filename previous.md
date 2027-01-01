@@ -1,3 +1,7 @@
+**Kiefer Sutherland Charged With Assaulting, Threatening Uber driver**\
+`The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.`\
+https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html
+
 **The Role of Trump’s Trustees in the Kennedy Center Chaos**\
 `By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.`\
 https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/arts/music/geese-popcast-interview-cameron-wi
 **Inside Geese’s Wild 2026: 180 Days on Tour, 5 Grammy Noms & ‘Psyop’ Accusations**\
 `Watch the full ‘Popcast’ conversation with Geese here. Edited excerpts from the interview are below.`\
 https://www.nytimes.com/video/podcasts/100000011369310/inside-geeses-wild-2026-180-days-on-tour-5-grammy-noms-psyop-accusations.html
-
-**Texas Attorney General Nathan Johnson Takes Aim at GOP Policies**\
-`Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.`\
-https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html
 
