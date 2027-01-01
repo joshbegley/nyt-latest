@@ -1,3 +1,7 @@
+**Newsom Opts California Into Trump’s Federal School Choice Program**\
+`Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.`\
+https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html
+
 **Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86**\
 `John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.`\
 https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-pl
 **California Faces Flooding as Storm Disrupts New Years Plans**\
 `The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.`\
 https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
-
-**Justification and Judgment on the U.S. Attack on Cuba**\
-`Readers react with criticism, cheers and cautions after President Trump’s missile strike on a shipyard in Havana. Also: Preventing juvenile crime with good parenting; protesting with pies.`\
-https://www.nytimes.com/2026/12/31/opinion/trump-us-cuba.html
 
