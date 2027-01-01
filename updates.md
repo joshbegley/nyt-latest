@@ -1,3 +1,7 @@
+**Millions Face Flooding in Central and Southern California**\
+`Millions of people in Central and Southern California faced flooding on Thursday as a powerful storm system continued to move through the state.`\
+https://www.nytimes.com/video/weather/100000011374402/california-storms-flooding.html
+
 **Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers**\
 `At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.`\
 https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html
