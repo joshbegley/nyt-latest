@@ -1,3 +1,11 @@
+**Lebanon Says 24 Security Officers Hurt in Hezbollah Protests**\
+`The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html
+
+**Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera**\
+`Vida Mikneviciute made a magnificent debut at the Metropolitan Opera in the title role of Puccini’s “La Fanciulla del West.”`\
+https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html
+
 **Five Horror Movies to Stream Now**\
 `Kick off the new year with religious nuttery, middle school body horror and a mermaid from hell.`\
 https://www.nytimes.com/2027/01/01/movies/five-horror-movies-to-stream-now.html
