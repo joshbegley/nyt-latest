@@ -1,3 +1,7 @@
+**How Democrats Can Win in 2028**\
+`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
+https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.html
+
 **How Democrats Can Form a Lasting Governing Majority**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html

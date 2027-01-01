@@ -106,7 +106,7 @@ https://www.nytimes.com/2027/01/01/opinion/technology-ai-microsoft-clippy-assist
 `Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
 https://www.nytimes.com/2027/01/01/crosswords/strands-sidekick-1035.html
 
-**How Democrats Win in 2028**\
+**How Democrats Can Win in 2028**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.html
 
