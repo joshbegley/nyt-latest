@@ -1,3 +1,15 @@
+**Five Horror Movies to Stream Now**\
+`Kick off the new year with religious nuttery, middle school body horror and a mermaid from hell.`\
+https://www.nytimes.com/2027/01/01/movies/five-horror-movies-to-stream-now.html
+
+**Ask a Journalist: Reporting on Health and Science**\
+`Jancee Dunn, a writer for The Times’s personal health section, joins us in January. Teenagers, post your comments and questions for her by Jan. 20.`\
+https://www.nytimes.com/2027/01/01/learning/lesson-plans/ask-a-journalist-reporting-on-health-and-science.html
+
+**Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them**\
+`Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.`\
+https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html
+
 **Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.**\
 `The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.`\
 https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-
 **From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon**\
 `Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.`\
 https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html
-
-**What Should Happen to Prisoners on Death Row? States Diverge Wildly on the Answer.**\
-`Support for capital punishment is falling. And we’re putting more people to death.`\
-https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html
-
-**One Suspect, 4 Sets of Bones and ‘Absolutely No Justice’**\
-`Public records reveal a pattern of alarming behavior by a deceased Michigan man who investigators believe killed at least four women who vanished about a decade ago.`\
-https://www.nytimes.com/2027/01/01/us/one-suspect-4-sets-of-bones-and-absolutely-no-justice.html
-
-**How A.I. Coaxes Us to Turn Our Brains Off**\
-`The alarming consequences of offloading our cognitive tasks to machines.`\
-https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html
 
