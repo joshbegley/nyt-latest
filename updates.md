@@ -1,3 +1,47 @@
+**How Democrats Form a Lasting Governing Majority**\
+`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
+https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
+
+**Banning Chinese E.V.s Won’t Help U.S. Automakers**\
+`Banning Chinese EVs will put Detroit further behind the curve.`\
+https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
+
+**2026 Was Unpredictable. 2027 Will Be Impossible.**\
+`“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”`\
+https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html
+
+**2026 Was Unpredictable. 2027 Will Be Impossible.**\
+`Max Read calls up 11 friends of “Hard Fork” to get their surprising predictions for 2027.`\
+https://www.nytimes.com/video/podcasts/100000011363799/2026-was-unpredictable-2027-will-be-impossible.html
+
+**Vibes Are Not a Thing**\
+`The vibe has become an all-purpose explanation for whatever you currently wish, fear, imagine or project onto the world.`\
+https://www.nytimes.com/2027/01/01/opinion/vibe-shift-culture-politics.html
+
+**Today’s Wordle Hints for January 2, 2027**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
+https://www.nytimes.com/2027/01/01/crosswords/wordle-review-2023.html
+
+**NYT Connections Answers for January 2, 2027**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
+https://www.nytimes.com/2027/01/01/crosswords/connections-companion-1301.html
+
+**What a Different Kind of Calendar Can Teach Us**\
+`Egyptians once used special page-a-day calendars to track their year. We can still learn from that model as we each consider what a new year should be.`\
+https://www.nytimes.com/2027/01/01/opinion/new-year-calendar-ancient-egypt-islam-christian.html
+
+**I Miss When Technology Was Just Annoying**\
+`Thirty years ago, Microsoft debuted Clippy, an animated assistant intended to ease users into the computer era. Have we learned nothing since then?`\
+https://www.nytimes.com/2027/01/01/opinion/technology-ai-microsoft-clippy-assistant.html
+
+**NYT Strands Hints for January 2, 2027**\
+`Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
+https://www.nytimes.com/2027/01/01/crosswords/strands-sidekick-1035.html
+
+**How Democrats Win in 2028**\
+`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
+https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.html
+
 **Cambodia Says It Arrested a North Korean Cyber Scammer**\
 `North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.`\
 https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html

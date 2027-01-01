@@ -1,3 +1,19 @@
+**Your Anti-Resolutions**\
+`What readers are resolving not to do in 2027`\
+https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html
+
+**J.K. Rowling, Her Books and Her Beliefs**\
+`Readers respond to a guest essay about how the reputation of the author of the Harry Potter series has been affected by her views on trans people. Also: Guatemala’s past and present.`\
+https://www.nytimes.com/2027/01/01/opinion/rowling-trans-rights.html
+
+**How Democrats Win in 2028**\
+`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
+https://www.nytimes.com/video/opinion/100000011372761/how-democrats-win-in-2028.html
+
+**Kevin McCarthy: My Advice to Hakeem Jeffries**\
+`Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.`\
+https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html
+
 **How Democrats Form a Lasting Governing Majority**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
@@ -177,20 +193,4 @@ https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html
 **The New York Times News Quiz, January 1, 2027**\
 `Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.`\
 https://www.nytimes.com/quiz/2027/01/01/briefing/weekly-news-quiz.html
-
-**Is It OK to Put Milk in the Fridge Door?**\
-`A ruling on a food-safety debate.`\
-https://www.nytimes.com/quiz/2027/01/01/magazine/milk-fridge-door-hodgman-quiz.html
-
-**How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests**\
-`For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html
-
-**Fireworks and Celebrations Welcome in 2027 Across The World**\
-`People across the world have welcomed in and celebrated 2027 with fireworks, bell ringing and balloons.`\
-https://www.nytimes.com/video/world/100000011374645/new-year-2027-fireworks.html
-
-**Knickson, Jalen, Zohran: The Baby Names That Saluted Famous New Yorkers**\
-`Among babies born in 2026, there were also a smattering of Kylians, a raft of Leahs and a persistence of Noahs.`\
-https://www.nytimes.com/2027/01/01/nyregion/jalen-zohran-knicks-baby-names.html
 
