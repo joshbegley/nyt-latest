@@ -1,3 +1,7 @@
+**Cambodia Says It Arrested a North Korean Cyber Scammer**\
+`North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.`\
+https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html
+
 **Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve**\
 `Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html

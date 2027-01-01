@@ -1,3 +1,7 @@
+**Cambodia Says It Arrested a North Korean Cyber Scammer**\
+`North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.`\
+https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html
+
 **Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve**\
 `Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2027/01/01/style/olivia-bastianich-nicholas-stinn-weddin
 **On This Day: Jan. 1**\
 `Fulgencio Batista resigned as president and fled the country, clearing the way for a revolutionary government.`\
 https://www.nytimes.com/2027/01/01/learning/from-the-front-page-fidel-castro-takes-power-in-cuba-on-jan-1-1959.html
-
-**Louie Pérez, Co-Founder of Los Lobos, Dies at 73**\
-`The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.`\
-https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html
 
