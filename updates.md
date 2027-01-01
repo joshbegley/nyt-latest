@@ -1,3 +1,7 @@
+**During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside**\
+`The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.`\
+https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html
+
 **Israeli Strikes Kill 14 People in Gaza, Health Officials Say**\
 `The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html

@@ -1,3 +1,7 @@
+**During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside**\
+`The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.`\
+https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html
+
 **Israeli Strikes Kill 14 People in Gaza, Health Officials Say**\
 `The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.
 **9 Easy Upgrades for Your Home**\
 `Take a tip from one of the designers featured in our Design Finds column in 2026 to give a room in your home a simple refresh this year.`\
 https://www.nytimes.com/2027/01/01/realestate/easy-home-decor-upgrades.html
-
-**Exploring New York’s Public Ski Mountains**\
-`New York State operates three ski areas with a wide range of terrain, comfortable lodges and prices well below marquee rates. One skier put them to the schuss test.`\
-https://www.nytimes.com/2027/01/01/travel/ski-mountains-new-york-belleayre-whiteface-gore-adirondacks.html
 
