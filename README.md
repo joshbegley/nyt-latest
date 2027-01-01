@@ -19,7 +19,7 @@ https://www.nytimes.com/2027/01/01/weather/rose-bowl-fans-game-postponement.html
 https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html
 
 **JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport**\
-`Passengers were evacuated from the aircraft after it came to rest at the Fort Lauderdale-Hollywood International Airport on Friday evening.`\
+`Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.`\
 https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html
 
 **Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind**\
@@ -157,8 +157,4 @@ https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html
 **Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?**\
 `Banning Chinese E.V.s will put Detroit further behind the curve.`\
 https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
-
-**2026 Was Unpredictable. 2027 Will Be Impossible.**\
-`Max Read calls up 11 friends of “Hard Fork” to get their surprising predictions for 2027.`\
-https://www.nytimes.com/video/podcasts/100000011363799/2026-was-unpredictable-2027-will-be-impossible.html
 

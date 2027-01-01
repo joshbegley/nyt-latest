@@ -1,3 +1,7 @@
+**Israeli Strikes Kill at Least 18, Gaza Health Officials Say**\
+`Israeli strikes killed at least 18 people in Gaza, local health officials said. The Israeli military said it had targeted Palestinian militants in the enclave, including one who had participated in the Hamas-led attack on Oct. 7, 2023.`\
+https://www.nytimes.com/video/world/middleeast/100000011375442/gaza-israel-strikes.html
+
 **Winter Storm Prompts Rescues Across Southern California**\
 `A dangerous storm system in Southern California brought heavy rain and flash flooding. Emergency responders performed several swift-water rescues across the region.`\
 https://www.nytimes.com/video/weather/100000011375440/california-storm-flooding.html
@@ -157,12 +161,4 @@ https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
 **2026 Was Unpredictable. 2027 Will Be Impossible.**\
 `Max Read calls up 11 friends of “Hard Fork” to get their surprising predictions for 2027.`\
 https://www.nytimes.com/video/podcasts/100000011363799/2026-was-unpredictable-2027-will-be-impossible.html
-
-**Bad, Vibe. Very Bad.**\
-`The vibe has become an all-purpose explanation for whatever you currently wish, fear, imagine or project onto the world.`\
-https://www.nytimes.com/2027/01/01/opinion/vibe-shift-culture-politics.html
-
-**Today’s Wordle Hints for January 2, 2027**\
-`Scroll down for hints and conversation about the puzzle for Saturday, Jan. 2, 2027.`\
-https://www.nytimes.com/2027/01/01/crosswords/wordle-review-2023.html
 

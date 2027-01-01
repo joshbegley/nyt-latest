@@ -1,3 +1,7 @@
+**Israeli Strikes Kill at Least 18, Gaza Health Officials Say**\
+`Israeli strikes killed at least 18 people in Gaza, local health officials said. The Israeli military said it had targeted Palestinian militants in the enclave, including one who had participated in the Hamas-led attack on Oct. 7, 2023.`\
+https://www.nytimes.com/video/world/middleeast/100000011375442/gaza-israel-strikes.html
+
 **Winter Storm Prompts Rescues Across Southern California**\
 `A dangerous storm system in Southern California brought heavy rain and flash flooding. Emergency responders performed several swift-water rescues across the region.`\
 https://www.nytimes.com/video/weather/100000011375440/california-storm-flooding.html
