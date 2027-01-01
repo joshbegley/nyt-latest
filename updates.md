@@ -1,3 +1,7 @@
+**California Faces Flooding as Storm Disrupts New Years Plans**\
+`The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate.`\
+https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html
+
 **Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War**\
 `The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.`\
 https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
