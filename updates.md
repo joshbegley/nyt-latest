@@ -1,3 +1,7 @@
+**Box Truck Explosion in NYC Leaves 8 Injured**\
+`The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
+https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
+
 **Lake Tahoe Area Faces More Snow as Winter Storm Hits Sierra**\
 `The storm has brought dangerous travel conditions and heightened the risk of avalanches.`\
 https://www.nytimes.com/2027/01/01/weather/lake-tahoe-snow-winter-storm-avalanche.html
