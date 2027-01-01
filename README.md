@@ -1,5 +1,5 @@
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
-`The attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
+`Aerial, missile and drone attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 
 **Rose Bowl Fans Are Undeterred After Storm Forces Game Postponement**\
@@ -181,8 +181,4 @@ https://www.nytimes.com/2027/01/01/crosswords/strands-sidekick-1035.html
 **How Democrats Can Win in 2028**\
 `The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
 https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.html
-
-**Cambodia Says It Arrested a North Korean Cyber Scammer**\
-`North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.`\
-https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html
 

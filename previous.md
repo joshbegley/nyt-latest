@@ -186,11 +186,3 @@ https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.
 `North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.`\
 https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html
 
-**Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve**\
-`Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html
-
-**Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump**\
-`Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.`\
-https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html
-
