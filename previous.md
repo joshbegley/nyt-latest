@@ -1,5 +1,5 @@
-**Millions Face Flooding in Central and Southern California**\
-`Millions of people in Central and Southern California faced flooding on Thursday as a powerful storm system continued to move through the state.`\
+**Millions Face Risk of Flooding in Central and Southern California**\
+`Millions of people in Central and Southern California faced the risk of flooding on Thursday as a powerful storm system continued to move through the state.`\
 https://www.nytimes.com/video/weather/100000011374402/california-storms-flooding.html
 
 **Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers**\
