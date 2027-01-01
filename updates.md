@@ -1,3 +1,7 @@
+**Himalayan Residents Say Government Ignored Warnings Before Avalanche Hit**\
+`Five survivors and dozens of bodies have been found after a deadly avalanche hit India-controlled Kashmir earlier this week. Some locals say officials ignored pleas to build a protective barrier before the avalanche hit.`\
+https://www.nytimes.com/video/world/asia/100000011375095/kashmir-avalanche-india-rescue.html
+
 **Box Truck Explosion in NYC Leaves 8 Injured**\
 `The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
 https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html

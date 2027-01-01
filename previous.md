@@ -1,3 +1,7 @@
+**Himalayan Residents Say Government Ignored Warnings Before Avalanche Hit**\
+`Five survivors and dozens of bodies have been found after a deadly avalanche hit India-controlled Kashmir earlier this week. Some locals say officials ignored pleas to build a protective barrier before the avalanche hit.`\
+https://www.nytimes.com/video/world/asia/100000011375095/kashmir-avalanche-india-rescue.html
+
 **Lake Tahoe Area Faces More Snow as Winter Storm Hits Sierra**\
 `The storm has brought dangerous travel conditions and heightened the risk of avalanches.`\
 https://www.nytimes.com/2027/01/01/weather/lake-tahoe-snow-winter-storm-avalanche.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html
 **Patti LuPone, ‘Real Housewives’ and More Star in Off Broadway Shows in January**\
 `Patti LuPone portrays the Vogue editor Diana Vreeland, Aasif Mandvi returns to the stage with “A Work in Progress,” and reality television stars take on Neil Simon’s “Rumors.”`\
 https://www.nytimes.com/2027/01/01/theater/16-off-broadway-shows-to-savor-this-january.html
-
-**Pick Your Favorite Hillside Home in the Caribbean**\
-`For less than $2 million, buyers can find hilltop villas with distinctive designs in the British Virgin Islands and on Nevis.`\
-https://www.nytimes.com/2027/01/01/realestate/caribbean-homes-nevis-tortola.html
 
