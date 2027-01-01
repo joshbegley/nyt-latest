@@ -1,3 +1,7 @@
+**Tornadoes Are Unusual in Southern California. It’s Had Two This Week.**\
+`“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.`\
+https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html
+
 **Zohran Mamdani Adopts Cats Lovey and Dovey After Months of Allergy Treatments**\
 `After months of treatments for allergies, Mayor Zohran Mamdani announced that Lovey and Dovey, a pair of rescue cats, were the latest four-legged residents of Gracie Mansion.`\
 https://www.nytimes.com/2027/01/01/nyregion/mamdani-cats-lovey-dovey.html

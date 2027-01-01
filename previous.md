@@ -1,3 +1,7 @@
+**Tornadoes Are Unusual in Southern California. It’s Had Two This Week.**\
+`“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.`\
+https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html
+
 **Zohran Mamdani Adopts Cats Lovey and Dovey After Months of Allergy Treatments**\
 `After months of treatments for allergies, Mayor Zohran Mamdani announced that Lovey and Dovey, a pair of rescue cats, were the latest four-legged residents of Gracie Mansion.`\
 https://www.nytimes.com/2027/01/01/nyregion/mamdani-cats-lovey-dovey.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/pageoneplus/corrections-jan-1-2027.html
 **It’s the End of the World as We Know It, Again**\
 `A new year offers a new chance to predict humanity’s wholesale destruction. At least we’re bad at it.`\
 https://www.nytimes.com/2027/01/01/science/doomsday-ai.html
-
-**Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.**\
-`Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.`\
-https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html
 
