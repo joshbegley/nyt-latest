@@ -118,7 +118,7 @@ https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html
 `“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”`\
 https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html
 
-**Banning Chinese E.V.s Won’t Help U.S. Automakers**\
+**Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?**\
 `Banning Chinese E.V.s will put Detroit further behind the curve.`\
 https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html
 
@@ -139,7 +139,7 @@ https://www.nytimes.com/2027/01/01/crosswords/wordle-review-2023.html
 https://www.nytimes.com/2027/01/01/crosswords/connections-companion-1301.html
 
 **What a Different Kind of Calendar Can Teach Us**\
-`Egyptians once used special page-a-day calendars to track their year. We can still learn from that model as we each consider what a new year should be.`\
+`Egyptians once used special page-a-day calendars to track their year. We can still learn from that model as we consider what a new year should be.`\
 https://www.nytimes.com/2027/01/01/opinion/new-year-calendar-ancient-egypt-islam-christian.html
 
 **I Miss When Technology Was Just Annoying**\
