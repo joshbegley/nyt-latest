@@ -1,3 +1,15 @@
+**Knickson, Jalen, Zohran: The Baby Names That Saluted Famous New Yorkers**\
+`Among babies born in 2026, there were also a smattering of Kylians, a raft of Leahs and a persistence of Noahs.`\
+https://www.nytimes.com/2027/01/01/nyregion/jalen-zohran-knicks-baby-names.html
+
+**Mamdani Ran on Big Promises. How Has He Done So Far?**\
+`Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.`\
+https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html
+
+**NYT Spelling Bee Answers for January 1, 2027**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2027/01/01/crosswords/spelling-bee-forum.html
+
 **Who Will Keep Us Out of World War III?**\
 `With wars multiplying, the world is sorely in need of a global peacemaker.`\
 https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html

@@ -1,3 +1,15 @@
+**Knickson, Jalen, Zohran: The Baby Names That Saluted Famous New Yorkers**\
+`Among babies born in 2026, there were also a smattering of Kylians, a raft of Leahs and a persistence of Noahs.`\
+https://www.nytimes.com/2027/01/01/nyregion/jalen-zohran-knicks-baby-names.html
+
+**Mamdani Ran on Big Promises. How Has He Done So Far?**\
+`Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.`\
+https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html
+
+**NYT Spelling Bee Answers for January 1, 2027**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2027/01/01/crosswords/spelling-bee-forum.html
+
 **Who Will Keep Us Out of World War III?**\
 `With wars multiplying, the world is sorely in need of a global peacemaker.`\
 https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html
@@ -185,16 +197,4 @@ https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-aborti
 **Trump Signs Legislation Making Ocmulgee Mounds Georgia’s First National Park**\
 `Ocmulgee Mounds, which preserves more than 12,000 years of history tied to the Muscogee Nation, is the state’s first national park and the United States’ 65th.`\
 https://www.nytimes.com/2026/12/31/travel/georgia-ocmulgee-mounds-national-park.html
-
-**Cities Kick Off New Year’s Celebrations**\
-`People in Australia, New Zealand and South Korea were among the first to usher in 2027 with celebrations. Here’s what it looked like.`\
-https://www.nytimes.com/video/world/asia/100000011373509/new-years-celebrations-2027-world.html
-
-**Why Data Center Noise Is Different**\
-`Noise ordinances generally discount the low frequencies produced by data centers, allowing them to comply with laws yet still cause harm.`\
-https://www.nytimes.com/2026/12/31/realestate/data-center-noise.html
-
-**Marianne Weems Has Died. Her Theater Company Explores Technology.**\
-`In her work with the Builders Association, she collaborated with designers, scientists and others to explore the effects of tech on human life. She was 66.`\
-https://www.nytimes.com/2026/12/31/theater/marianne-weems-dead.html
 
