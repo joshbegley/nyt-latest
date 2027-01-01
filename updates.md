@@ -1,3 +1,15 @@
+**Israeli Strikes Kill 14 People in Gaza, Health Officials Say**\
+`The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
+
+**Bad, Vibe. Very Bad.**\
+`The vibe has become an all-purpose explanation for whatever you currently wish, fear, imagine or project onto the world.`\
+https://www.nytimes.com/2027/01/01/opinion/vibe-shift-culture-politics.html
+
+**Patti LuPone, ‘Real Housewives’ and More Star in Off Broadway Shows in January**\
+`Patti LuPone portrays the Vogue editor Diana Vreeland, Aasif Mandvi returns to the stage with “A Work in Progress,” and reality television stars take on Neil Simon’s “Rumors.”`\
+https://www.nytimes.com/2027/01/01/theater/16-off-broadway-shows-to-savor-this-january.html
+
 **How One Democrat Overcame Attacks on Transgender Issues**\
 `In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.`\
 https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html

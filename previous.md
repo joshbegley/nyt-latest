@@ -1,3 +1,7 @@
+**Israeli Strikes Kill 14 People in Gaza, Health Officials Say**\
+`The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
+
 **As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace**\
 `The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”`\
 https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html
@@ -38,7 +42,7 @@ https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html
 `Max Read calls up 11 friends of “Hard Fork” to get their surprising predictions for 2027.`\
 https://www.nytimes.com/video/podcasts/100000011363799/2026-was-unpredictable-2027-will-be-impossible.html
 
-**Vibes Are Not a Thing**\
+**Bad, Vibe. Very Bad.**\
 `The vibe has become an all-purpose explanation for whatever you currently wish, fear, imagine or project onto the world.`\
 https://www.nytimes.com/2027/01/01/opinion/vibe-shift-culture-politics.html
 
@@ -110,9 +114,9 @@ https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.
 `On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.`\
 https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html
 
-**16 Off Broadway Shows to Savor This January**\
+**Patti LuPone, ‘Real Housewives’ and More Star in Off Broadway Shows in January**\
 `Patti LuPone portrays the Vogue editor Diana Vreeland, Aasif Mandvi returns to the stage with “A Work in Progress,” and reality television stars take on Neil Simon’s “Rumors.”`\
-https://www.nytimes.com/2027/01/01/arts/16-off-broadway-shows-to-savor-this-january.html
+https://www.nytimes.com/2027/01/01/theater/16-off-broadway-shows-to-savor-this-january.html
 
 **Pick Your Favorite Hillside Home in the Caribbean**\
 `For less than $2 million, buyers can find hilltop villas with distinctive designs in the British Virgin Islands and on Nevis.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/realestate/easy-home-decor-upgrades.html
 **Exploring New York’s Public Ski Mountains**\
 `New York State operates three ski areas with a wide range of terrain, comfortable lodges and prices well below marquee rates. One skier put them to the schuss test.`\
 https://www.nytimes.com/2027/01/01/travel/ski-mountains-new-york-belleayre-whiteface-gore-adirondacks.html
-
-**Southern California Braces for Peak of an Already Powerful Storm System**\
-`The region has been inundated with heavy rains, mudslides and even a tornado this week. Forecasters expect the worst of the storm to last until the afternoon.`\
-https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html
 
