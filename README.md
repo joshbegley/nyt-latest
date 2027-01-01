@@ -1,3 +1,7 @@
+**How Democrats Win in 2028**\
+`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
+https://www.nytimes.com/video/opinion/100000011341030/how-democrats-win-in-2028.html
+
 **Cambodia Says It Arrested a North Korean Cyber Scammer**\
 `North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.`\
 https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2027/01/01/style/natasha-lamb-matthew-pomeroy-wedding.ht
 **A Cozy Kitchen Proposal, and a Raucous Reception at Balthazar**\
 `Olivia Bastianich and Nicholas Stinn love the holidays. Their wedding felt like a big Christmas party, complete with sleigh bells.`\
 https://www.nytimes.com/2027/01/01/style/olivia-bastianich-nicholas-stinn-wedding.html
-
-**On This Day: Jan. 1**\
-`Fulgencio Batista resigned as president and fled the country, clearing the way for a revolutionary government.`\
-https://www.nytimes.com/2027/01/01/learning/from-the-front-page-fidel-castro-takes-power-in-cuba-on-jan-1-1959.html
 
