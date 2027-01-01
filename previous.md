@@ -1,3 +1,7 @@
+**The Role of Trump’s Trustees in the Kennedy Center Chaos**\
+`By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.`\
+https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html
+
 **Flashback: Your Weekly History Quiz, Jan. 2, 2027**\
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2027/01/01/upshot/flashback.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/video/podcasts/100000011369310/inside-geeses-wild-2026-1
 **Texas Attorney General Nathan Johnson Takes Aim at GOP Policies**\
 `Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.`\
 https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html
-
-**How One Democrat Overcame Attacks on Transgender Issues**\
-`In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.`\
-https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html
 

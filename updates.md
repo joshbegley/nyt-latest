@@ -1,3 +1,7 @@
+**The Role of Trump’s Trustees in the Kennedy Center Chaos**\
+`By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.`\
+https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html
+
 **Flashback: Your Weekly History Quiz, Jan. 2, 2027**\
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2027/01/01/upshot/flashback.html
