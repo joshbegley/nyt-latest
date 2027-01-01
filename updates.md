@@ -1,3 +1,11 @@
+**Vehicle Explodes in Lower Manhattan, Injuring 3**\
+`The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
+https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
+
+**Israeli Strikes Kill 18 People in Gaza, Health Officials Say**\
+`The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
+
 **Kiefer Sutherland Charged With Assaulting, Threatening Uber driver**\
 `The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.`\
 https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html

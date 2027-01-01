@@ -1,3 +1,7 @@
+**Vehicle Explodes in Lower Manhattan, Injuring 3**\
+`The vehicle exploded late Friday morning in the East Village, officials said. The explosion appears to have been accidental, according to a law enforcement official with knowledge of the matter.`\
+https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
+
 **Kiefer Sutherland Charged With Assaulting, Threatening Uber driver**\
 `The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.`\
 https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html
@@ -42,8 +46,8 @@ https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-
 `The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.`\
 https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html
 
-**Israeli Strikes Kill 14 People in Gaza, Health Officials Say**\
-`The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.`\
+**Israeli Strikes Kill 18 People in Gaza, Health Officials Say**\
+`The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
 
 **As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace**\
@@ -193,8 +197,4 @@ https://www.nytimes.com/interactive/2027/01/01/arts/photo-quiz-game-new-years.ht
 **Geese on the Grammys, Psyop Accusations and the Perils of Being Cool**\
 `The breakout rock band`\
 https://www.nytimes.com/2027/01/01/arts/music/geese-popcast-interview-cameron-winter-grammys.html
-
-**Inside Geese’s Wild 2026: 180 Days on Tour, 5 Grammy Noms & ‘Psyop’ Accusations**\
-`Watch the full ‘Popcast’ conversation with Geese here. Edited excerpts from the interview are below.`\
-https://www.nytimes.com/video/podcasts/100000011369310/inside-geeses-wild-2026-180-days-on-tour-5-grammy-noms-psyop-accusations.html
 
