@@ -1,3 +1,7 @@
+**Who Will Keep Us Out of World War III?**\
+`With wars multiplying, the world is sorely in need of a global peacemaker.`\
+https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html
+
 **Louie Pérez, Co-Founder of Los Lobos, Dies at 73**\
 `The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.`\
 https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html

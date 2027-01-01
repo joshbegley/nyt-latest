@@ -1,4 +1,4 @@
-**We Know How to Start Wars. We’ve Forgotten How to End Them.**\
+**Who Will Keep Us Out of World War III?**\
 `With wars multiplying, the world is sorely in need of a global peacemaker.`\
 https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html
 
