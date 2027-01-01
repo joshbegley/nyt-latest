@@ -1,3 +1,7 @@
+**The Writer Who Created a Baby Beatnik and a Lesbian Detective Has Died**\
+`Sandra Scoppettone wrote a  parody of the Eloise stories and a crime-fiction series starring an unconventional private eye, among other works. She was 90.`\
+https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html
+
 **Lebanon Says 24 Security Officers Hurt in Hezbollah Protests**\
 `The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html

@@ -1,3 +1,7 @@
+**The Writer Who Created a Baby Beatnik and a Lesbian Detective Has Died**\
+`Sandra Scoppettone wrote a  parody of the Eloise stories and a crime-fiction series starring an unconventional private eye, among other works. She was 90.`\
+https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html
+
 **Lebanon Says 24 Security Officers Hurt in Hezbollah Protests**\
 `The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html
@@ -150,13 +154,13 @@ https://www.nytimes.com/2027/01/01/theater/16-off-broadway-shows-to-savor-this-j
 `For less than $2 million, buyers can find hilltop villas with distinctive designs in the British Virgin Islands and on Nevis.`\
 https://www.nytimes.com/2027/01/01/realestate/caribbean-homes-nevis-tortola.html
 
-**A New Dilemma for Republicans in Congress: Cooperate or Capitulate**\
-`G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.`\
-https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html
-
 **He Spent His Life Collecting Art, but Couldn’t Escape His Family’s Past**\
 `Friedrich Christian Flick built one of Europe’s great contemporary art collections, but his Nazi-era fortune overshadowed his legacy. He has died at 82.`\
 https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html
+
+**A New Dilemma for Republicans in Congress: Cooperate or Capitulate**\
+`G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.`\
+https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html
 
 **23 Fun Things to Do in N.Y.C. in January**\
 `Kick off the new year with festivals of lights, adorable dogs, “Dolly,” Candace Bushnell and Urban Bush Women.`\
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-
 **8 Things Our Critics Are Looking Forward to in 2027**\
 `Greta Gerwig takes on C.S. Lewis, the Brooklyn Museum opens a new permanent gallery and the Wooster Group plans a trip for the audience.`\
 https://www.nytimes.com/2027/01/01/arts/tv-movie-art-picks-2027.html
-
-**The Coming Collision Between Congress’s Wish List and Social Security**\
-`Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.`\
-https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html
 
