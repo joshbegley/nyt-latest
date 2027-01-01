@@ -1,3 +1,7 @@
+**Zohran Mamdani Adopts Cats Lovey and Dovey After Months of Allergy Treatments**\
+`After months of treatments for allergies, Mayor Zohran Mamdani announced that Lovey and Dovey, a pair of rescue cats, were the latest four-legged residents of Gracie Mansion.`\
+https://www.nytimes.com/2027/01/01/nyregion/mamdani-cats-lovey-dovey.html
+
 **Pope Leo XIV Calls for Peace on New Year’s Day**\
 `Pope Leo XIV called for peace during his homily at New Year’s Day Mass in St. Peter’s Basilica. The Vatican celebrates its World Day for Peace on the first day of the year.`\
 https://www.nytimes.com/video/world/europe/100000011375051/pope-leo-xiv-new-years-speech-peace.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/science/doomsday-ai.html
 **Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.**\
 `Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.`\
 https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html
-
-**Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1**\
-`On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.`\
-https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html
 
