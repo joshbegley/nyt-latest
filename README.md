@@ -155,7 +155,7 @@ https://www.nytimes.com/video/podcasts/100000011369310/inside-geeses-wild-2026-1
 https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html
 
 **How One Democrat Overcame Attacks on Transgender Issues**\
-`In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. This year, he found a new approach.`\
+`In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.`\
 https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html
 
 **8 Things Our Critics Are Looking Forward to in 2027**\
