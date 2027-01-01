@@ -1,3 +1,7 @@
+**Zohran Mamdani Adopts Cats Lovey and Dovey After Months of Allergy Treatments**\
+`After months of treatments for allergies, Mayor Zohran Mamdani announced that Lovey and Dovey, a pair of rescue cats, were the latest four-legged residents of Gracie Mansion.`\
+https://www.nytimes.com/2027/01/01/nyregion/mamdani-cats-lovey-dovey.html
+
 **The Writer Who Created a Baby Beatnik and a Lesbian Detective Has Died**\
 `Sandra Scoppettone wrote a parody of the Eloise stories and a crime-fiction series starring an unconventional private eye, among other works. She was 90.`\
 https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html
