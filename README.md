@@ -1,3 +1,7 @@
+**Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind**\
+`The outpost at Guantánamo Bay, on the extreme opposite end of the island from Havana, still exists in a bubble, with an undisclosed number of military reinforcements.`\
+https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html
+
 **Tornadoes Are Unusual in Southern California. It’s Had Two This Week.**\
 `“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.`\
 https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/well/goals-resolutions-new-years.html
 **Corrections: Jan. 1, 2027**\
 `Corrections that appeared in print on Friday, Jan. 1, 2027.`\
 https://www.nytimes.com/2027/01/01/pageoneplus/corrections-jan-1-2027.html
-
-**It’s the End of the World as We Know It, Again**\
-`A new year offers a new chance to predict humanity’s wholesale destruction. At least we’re bad at it.`\
-https://www.nytimes.com/2027/01/01/science/doomsday-ai.html
 
