@@ -31,7 +31,7 @@ https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassad
 https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html
 
 **Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War**\
-`The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.`\
+`The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.`\
 https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
 
 **Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones**\

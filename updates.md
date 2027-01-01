@@ -1,3 +1,7 @@
+**Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War**\
+`The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.`\
+https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html
+
 **Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86**\
 `John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.`\
 https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html
