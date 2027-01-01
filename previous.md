@@ -1,3 +1,7 @@
+**Who Are the People Celebrating New Year’s Eve in Times Square?**\
+`Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.`\
+https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html
+
 **Millions Face Risk of Flooding in Central and Southern California**\
 `Millions of people in Central and Southern California faced the risk of flooding on Thursday as a powerful storm system continued to move through the state.`\
 https://www.nytimes.com/video/weather/100000011374402/california-storms-flooding.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
 **Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll**\
 `Reports that President Trump is considering a resumption of attacks have jolted oil traders.`\
 https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html
-
-**Read the Judge’s Ruling on the Planning Commission’s Meeting**\
-`A federal judge ruled on Wednesday that the National Capital Planning Commission could meet to advance proposals on several of President Trump’s construction projects.`\
-https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting.html
 
