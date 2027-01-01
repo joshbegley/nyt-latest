@@ -194,7 +194,3 @@ https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-a
 `Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.`\
 https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html
 
-**Trump’s Ban on Payments to Somalia May Backfire**\
-`Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.`\
-https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html
-

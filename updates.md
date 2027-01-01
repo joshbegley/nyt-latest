@@ -1,3 +1,15 @@
+**Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
+`The attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
+https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
+
+**Rose Bowl Fans Are Undeterred After Storm Forces Game Postponement**\
+`As a major storm lashed Pasadena, many fans who had traveled across country found solace in reports of sun on Saturday.`\
+https://www.nytimes.com/2027/01/01/weather/rose-bowl-fans-game-postponement.html
+
+**Live Updates: Southern California Officials Give Storm Updates After Rose Bowl Postponed**\
+`The college football playoff game was rescheduled for Saturday. The Los Angeles area experienced high water, sinkholes and tornadoes as the weather intensified.`\
+https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
+
 **At Least 29 Killed in Colombia Airstrike Targeting Paramilitaries**\
 `The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.`\
 https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html
