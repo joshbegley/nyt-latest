@@ -1,3 +1,7 @@
+**What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran**\
+`The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html
+
 **Why Targeting Iran’s Leadership Hasn’t Brought Regime Change**\
 `It was not immediately clear whether Ayatollah Mojtaba Khamenei had been killed in the latest strikes. But Iran has tried to show that its government is not dependent on any one man.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html
