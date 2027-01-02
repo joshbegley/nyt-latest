@@ -1,3 +1,11 @@
+**Trump Praises Iran Strikes and Blames Democrats but Says Little About ‘Why Now?’**\
+`In a news conference on Saturday, the president boasted about the new round of strikes against Iran but provided scant reasoning for why he restarted a war he has said he won.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
+
+**More Than 200 Killed Across Persian Gulf as War With Iran Resumes**\
+`Nearly 1,000 others have been injured across Iran, Iraq and neighboring Gulf states.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-persian-gulf-death-toll.html
+
 **More Than 200 Killed Across Persian Gulf as War With Iran Resumes**\
 `Nearly 1,000 others have been injured across Iran, Iraq and neighboring Gulf states.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/first-day-death-toll.html

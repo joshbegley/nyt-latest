@@ -194,7 +194,7 @@ https://www.nytimes.com/2027/01/02/obituaries/george-braithwaite-overlooked.html
 `Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia. Matina Stevis-Gridneff, The New York Times’s Canada bureau chief, reports from Vancouver.`\
 https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html
 
-**Live Updates: Trump Says Iran’s Supreme Leader and Top Generals Killed**\
-`The president announced Ayatollah Mojtaba Khamenei’s death in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes, citing increased threats.`\
+**Live Updates: Trump Says Iran’s Supreme Leader Was Killed**\
+`The president announced the deaths of Ayatollah Mojtaba Khamenei and top Iranian generals in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
 
