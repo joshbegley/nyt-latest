@@ -1,3 +1,11 @@
+**Democrats Vowed to End the Iran War. What Can Congress Do?**\
+`Newly empowered Democrats plan to pass legislation to halt military action and use their spending power to limit the conflict. But President Trump can reject their measures.`\
+https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html
+
+**What to Know About the New U.S.-Israeli Attacks on Iran**\
+`The strikes came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.`\
+https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html
+
 **Tolkien, Austen and Jack London Could All Agree on This One Thing**\
 `I don’t need a fireplace to stay warm; I need one to stay human.`\
 https://www.nytimes.com/2027/01/02/opinion/fire-winter-fireplace.html
