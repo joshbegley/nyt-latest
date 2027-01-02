@@ -14,7 +14,7 @@ https://www.nytimes.com/2027/01/02/us/politics/trump-iran.html
 `Newly empowered Democrats plan to pass legislation to halt military action and use their spending power to limit the conflict. But President Trump can reject their measures.`\
 https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html
 
-**John Kerry: We Have Weakened Our Position in the World**\
+**John Kerry: We Bomb Countries on a Whim**\
 `America is turning friends into adversaries and adversaries into friends.`\
 https://www.nytimes.com/2027/01/02/opinion/iran-us-war-trump-strikes.html
 
