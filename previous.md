@@ -1,3 +1,7 @@
+**Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran**\
+`The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”`\
+https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html
+
 **With Waters Rising, They Fled Through the Window**\
 `A family in Riverside, Calif., scrambled to safety with water flowing through their home. The dogs found high ground.`\
 https://www.nytimes.com/2027/01/01/weather/california-storm-dogs.html
@@ -45,8 +49,4 @@ https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
 `Iran’s supreme leader was targeted for assassination, Israeli officials said. The aerial, missile and drone attacks ordered by President Trump reignited a costly and unpopular conflict days before Democrats take control of Congress.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
-
-**Rose Bowl Fans Are Undeterred After Storm Forces Game Postponement**\
-`As a major storm lashed Pasadena, many fans who had traveled across country found solace in reports of sun on Saturday.`\
-https://www.nytimes.com/2027/01/01/weather/rose-bowl-fans-game-postponement.html
 

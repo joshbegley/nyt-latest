@@ -1,3 +1,7 @@
+**Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran**\
+`The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”`\
+https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html
+
 **With Waters Rising, They Fled Through the Window**\
 `A family in Riverside, Calif., scrambled to safety with water flowing through their home. The dogs found high ground.`\
 https://www.nytimes.com/2027/01/01/weather/california-storm-dogs.html
