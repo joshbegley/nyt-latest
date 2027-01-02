@@ -1,3 +1,11 @@
+**Live Updates: Flood Risk in Southern California Recedes Ahead of Delayed Rose Parade**\
+`Forecasters lifted a flash flood alert, though runoff from days of heavy rainfall remained a concern. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
+https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
+
+**What sites have been targeted by the U.S., Israel and Iran?**\
+`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
+
 **What sites have been targeted by the U.S., Israel and Iran?**\
 `After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html

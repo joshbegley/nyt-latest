@@ -46,8 +46,8 @@ https://www.nytimes.com/2027/01/02/crosswords/strands-sidekick-1036.html
 `Scroll down for hints and conversation about the puzzle for Sunday, Jan. 3, 2027.`\
 https://www.nytimes.com/2027/01/02/crosswords/wordle-reivew-2024.html
 
-**Live Updates: Southern California Faces Flood Threat Ahead of Delayed Rose Parade**\
-`Forecasters expected the rain to ease, though runoff from days of heavy rainfall remained a concern. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
+**Live Updates: Flood Risk in Southern California Recedes Ahead of Delayed Rose Parade**\
+`Forecasters lifted a flash flood alert, though runoff from days of heavy rainfall remained a concern. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
 
 **Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back**\
@@ -151,7 +151,7 @@ https://www.nytimes.com/2027/01/02/obituaries/george-braithwaite-overlooked.html
 https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html
 
 **What sites have been targeted by the U.S., Israel and Iran?**\
-`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.`\
+`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
 
 **Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes**\
