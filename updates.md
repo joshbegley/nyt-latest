@@ -1,3 +1,15 @@
+**NYT Spelling Bee Answers for January 2, 2027**\
+`Feeling stuck on today’s puzzle? We can help.`\
+https://www.nytimes.com/2027/01/02/crosswords/spelling-bee-forum.html
+
+**Where to Go When You Gotta Go? These N.Y.U. Students Know.**\
+`New York University dispatched 53 graduate students to the front lines of the city’s public restroom crisis. Their findings were not encouraging.`\
+https://www.nytimes.com/2027/01/02/nyregion/nyc-public-bathrooms-nyu-study.html
+
+**From the Front Page: Russian Forces Surrender Port Arthur to Japan on Jan. 2, 1905**\
+`The fall of the city, home to a strategic naval base, ended a monthslong siege. It was a major turning point in the Russo-Japanese War.`\
+https://www.nytimes.com/2027/01/02/learning/from-the-front-page-russian-forces-surrender-port-arthur-to-japan-on-jan-2-1905.html
+
 **After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions**\
 `The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses starting to recover.`\
 https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html
