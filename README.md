@@ -1,4 +1,4 @@
-**Oil Prices Expected to Jump When Trading Resumes After Latest Strikes**\
+**Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes**\
 `Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.`\
 https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html
 
@@ -58,11 +58,11 @@ https://www.nytimes.com/2027/01/02/crosswords/wordle-reivew-2024.html
 `Forecasters lifted a flash flood alert, though runoff from days of heavy rainfall remained a concern. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
 
-**Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back**\
+**Gulf States Face Iranian Attacks Despite Urging Trump Against War**\
 `America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html
 
-**For Eisenkot, a War He Didn’t Want Has Political Advantages**\
+**Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu**\
 `Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html
 
