@@ -2,7 +2,7 @@
 `Contrasting public reactions from JD Vance, Marco Rubio, Ted Cruz and others highlighted a growing point of tension as the party looks for its next standard-bearer.`\
 https://www.nytimes.com/2027/01/02/us/politics/trump-iran-republican-divisions-2028.html
 
-**Trump Says Little to Clarify Why He Restarted a War He Claims to Have Already Won**\
+**Trump Offers Little Explanation for Renewing Iran Strikes in War He Said He’d Already Won**\
 `In a news conference on Saturday, the president boasted about the new round of strikes and blamed Democrats for opposing the war.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
 
