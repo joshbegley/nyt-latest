@@ -1,3 +1,7 @@
+**Live Updates: Rose Parade Takes Place in Southern California as Weather Damage is Assessed**\
+`Forecasters lifted flood and storm warnings after several days of severe weather which left at least one person dead. Pasadena moved its New Year’s parade and the Rose Bowl game back by a day.`\
+https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
+
 **Trump Says Little to Clarify Why He Restarted a War He Claims to Have Already Won**\
 `In a news conference on Saturday, the president boasted about the new round of strikes and blamed Democrats for opposing the war.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
