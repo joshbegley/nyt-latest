@@ -1,3 +1,19 @@
+**This Is So Much Bigger Than Cuba**\
+`The greatest impact of Trump’s Donroe Doctrine may be not on the Americas but on Europe and Asia.`\
+https://www.nytimes.com/2027/01/02/opinion/cuba-trump-putin-xi.html
+
+**Why 2026 Was One of the Best Years in Human History**\
+`Pause the gloom for a nanosecond of celebration for all that is going right.`\
+https://www.nytimes.com/2027/01/02/opinion/good-news-2026.html
+
+**The Case Against Dry January**\
+`Why you should become a regular at a bar.`\
+https://www.nytimes.com/2027/01/02/opinion/dry-january-bars.html
+
+**A Public School Fight Pitting Boomers Against Young Families**\
+`The conversation about closing schools should start with the needs of children.`\
+https://www.nytimes.com/2027/01/02/opinion/public-school-closure-low-birthrate-new-hampshire.html
+
 **A Chatbot Graduated From College. What Did We Learn?**\
 `Readers respond to a guest essay by Riley Walz about his experiment using A.I. to get a degree.`\
 https://www.nytimes.com/2027/01/02/opinion/ai-college-degree.html
@@ -181,20 +197,4 @@ https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html
 **Massive Strikes in Iran and Trump’s Unclear End Game**\
 `President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.`\
 https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html
-
-**What I Saw at the Cuban Site Bombed by the U.S.**\
-`Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.`\
-https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html
-
-**The Los Angeles Flood Control System Confronts a Deluge**\
-`The system can hold vast amounts, and what it cannot is channeled to the aquifer.`\
-https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html
-
-**Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal**\
-`The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html
-
-**Congressional Democrats Vow to Curb Trump’s Use of Military Force**\
-`“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html
 

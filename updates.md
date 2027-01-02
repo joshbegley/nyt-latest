@@ -1,3 +1,19 @@
+**This Is So Much Bigger Than Cuba**\
+`The greatest impact of Trump’s Donroe Doctrine may be not on the Americas but on Europe and Asia.`\
+https://www.nytimes.com/2027/01/02/opinion/cuba-trump-putin-xi.html
+
+**Why 2026 Was One of the Best Years in Human History**\
+`Pause the gloom for a nanosecond of celebration for all that is going right.`\
+https://www.nytimes.com/2027/01/02/opinion/good-news-2026.html
+
+**The Case Against Dry January**\
+`Why you should become a regular at a bar.`\
+https://www.nytimes.com/2027/01/02/opinion/dry-january-bars.html
+
+**A Public School Fight Pitting Boomers Against Young Families**\
+`The conversation about closing schools should start with the needs of children.`\
+https://www.nytimes.com/2027/01/02/opinion/public-school-closure-low-birthrate-new-hampshire.html
+
 **A Chatbot Graduated From College. What Did We Learn?**\
 `Readers respond to a guest essay by Riley Walz about his experiment using A.I. to get a degree.`\
 https://www.nytimes.com/2027/01/02/opinion/ai-college-degree.html
