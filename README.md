@@ -194,7 +194,3 @@ https://www.nytimes.com/2027/01/02/pageoneplus/quote-of-the-day-scotlands-peat-r
 `The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.`\
 https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html
 
-**Massive Strikes in Iran and Trump’s Unclear End Game**\
-`President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.`\
-https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html
-

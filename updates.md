@@ -1,3 +1,7 @@
+**What Sites Have Been targeted by the U.S., Israel and Iran?**\
+`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
+
 **This Is So Much Bigger Than Cuba**\
 `The greatest impact of Trump’s Donroe Doctrine may be not on the Americas but on Europe and Asia.`\
 https://www.nytimes.com/2027/01/02/opinion/cuba-trump-putin-xi.html
