@@ -102,7 +102,3 @@ https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.ht
 `Los Angeles County officials said the dam releases were planned to deal with extremely high water as major storms hit the area. Officials said residents may notice higher water levels but should not be alarmed.`\
 https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
 
-**The Role of Trump’s Trustees in the Kennedy Center Chaos**\
-`By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.`\
-https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html
-
