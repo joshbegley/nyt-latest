@@ -1,3 +1,7 @@
+**Why Targeting Iran’s Leadership Hasn’t Brought Regime Change**\
+`It was not immediately clear whether Ayatollah Mojtaba Khamenei had been killed in the latest strikes. But Iran has tried to show that its government is not dependent on any one man.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html
+
 **U.S. and Israel Renew Strikes Against Iran**\
 `The United States and Israel launched widespread strikes on Iran early Saturday, with President Trump saying he was “not looking for a deal.”`\
 https://www.nytimes.com/video/world/middleeast/100000011375949/iran-war-trump-strikes.html
@@ -81,10 +85,6 @@ https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html
 **Newsom Asks California Supreme Court to Reconsider Death Row Decision**\
 `Gov. Gavin Newsom asked the court to re-evaluate its rejection of mass commutations, and blamed the court’s decision on a procedural failure. He leaves office on Monday.`\
 https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html
-
-**Roxane Gay’s Literary Magazine Removed Works Flagged as Using A.I., Critics Say**\
-`The move came shortly after the author’s online magazine, The Rumpus, was embroiled in an online controversy over generative technology.`\
-https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.html
 
 **Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes**\
 `(No description)`\

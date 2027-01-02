@@ -1,3 +1,7 @@
+**Why Targeting Iran’s Leadership Hasn’t Brought Regime Change**\
+`It was not immediately clear whether Ayatollah Mojtaba Khamenei had been killed in the latest strikes. But Iran has tried to show that its government is not dependent on any one man.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html
+
 **Iran Has Upended How Oil Is Shipped With Attacks on Tankers**\
 `The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.`\
 https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html
