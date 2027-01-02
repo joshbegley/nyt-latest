@@ -1,3 +1,7 @@
+**Airstrikes on Tehran Target Iran’s Senior Leadership**\
+`A bunker sheltering Mojtaba Khamenei, the supreme leader, and other leaders was struck, Iranian officials said.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html
+
 **A Sinkhole Opened Under a Home as Storm Battered Southern California**\
 `A Hollywood Hills resident was awakened by the sound of a sinkhole opening up under her house as a powerful storm battered Southern California. Someone fell into a hole elsewhere in the city and was rescued.`\
 https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html
@@ -105,12 +109,4 @@ https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html
 **Flashback: Your Weekly History Quiz, Jan. 2, 2027**\
 `Can you sort 8 historical events?`\
 https://www.nytimes.com/interactive/2027/01/01/upshot/flashback.html
-
-**The Writer Who Created a Baby Beatnik and a Lesbian Detective Has Died**\
-`Sandra Scoppettone wrote a parody of the Eloise stories and a crime-fiction series starring an unconventional private eye, among other works. She was 90.`\
-https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html
-
-**Lebanon Says 24 Security Officers Hurt in Hezbollah Protests**\
-`The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html
 

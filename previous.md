@@ -22,6 +22,10 @@ https://www.nytimes.com/video/world/middleeast/100000011375442/gaza-israel-strik
 `A dangerous storm system in Southern California brought heavy rain and flash flooding. Emergency responders performed several swift-water rescues across the region.`\
 https://www.nytimes.com/video/weather/100000011375440/california-storm-flooding.html
 
+**Early strikes appear to have targeted Iran’s supreme leader.**\
+`(No description)`\
+https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html
+
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
 `Iran’s supreme leader was targeted for assassination, Israeli officials said. The aerial, missile and drone attacks ordered by President Trump reignited a costly and unpopular conflict days before Democrats take control of Congress.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
@@ -109,12 +113,4 @@ https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html
 **Lebanon Says 24 Security Officers Hurt in Hezbollah Protests**\
 `The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html
-
-**Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera**\
-`Vida Mikneviciute made a magnificent debut at the Metropolitan Opera in the title role of Puccini’s “La Fanciulla del West.”`\
-https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-opera-review.html
-
-**Five Horror Movies to Stream Now**\
-`Kick off the new year with religious nuttery, middle school body horror and a mermaid from hell.`\
-https://www.nytimes.com/2027/01/01/movies/five-horror-movies-to-stream-now.html
 

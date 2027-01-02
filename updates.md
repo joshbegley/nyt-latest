@@ -1,3 +1,7 @@
+**Early strikes appear to have targeted Iran’s supreme leader.**\
+`(No description)`\
+https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html
+
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
 `Iran’s supreme leader was targeted for assassination, Israeli officials said. The aerial, missile and drone attacks ordered by President Trump reignited a costly and unpopular conflict days before Democrats take control of Congress.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
