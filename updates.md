@@ -1,3 +1,7 @@
+**Live Updates: Delayed Rose Parade Begins in Southern California as Weather Risks Recede**\
+`Forecasters lifted flood and storm warnings after several days of severe weather which left at least one person dead. Pasadena moved its New Year’s parade and the Rose Bowl game back by a day.`\
+https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
+
 **The Enduring Appeal of an Unnecessary Fire**\
 `I don’t need a fireplace to stay warm; I need one to stay human.`\
 https://www.nytimes.com/2027/01/02/opinion/fire-winter-fireplace.html
