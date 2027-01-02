@@ -1,3 +1,7 @@
+**Return to War**\
+`The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.`\
+https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html
+
 **In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread**\
 `Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html

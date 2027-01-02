@@ -1,3 +1,7 @@
+**Return to War**\
+`The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.`\
+https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html
+
 **In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread**\
 `Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-co
 **Winter Air**\
 `Sam Ezersky’s latest themeless puzzle puts us on the right track.`\
 https://www.nytimes.com/2027/01/01/crosswords/daily-puzzle-2027-01-02.html
-
-**Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires**\
-`After half of the area’s homes were razed by fire, torrential rains and a tornado tore through the area and turned construction sites into mud.`\
-https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html
 
