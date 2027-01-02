@@ -71,6 +71,6 @@ https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.ht
 https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html
 
 **Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes**\
-`Explosions were heard across the Middle East as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
+`At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 

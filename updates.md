@@ -1,3 +1,7 @@
+**Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes**\
+`At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
+https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
+
 **The Los Angeles Flood Control System Confronts a Deluge**\
 `The system can hold vast amounts, and what it cannot is channeled to the aquifer.`\
 https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html
