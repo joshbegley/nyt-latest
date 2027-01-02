@@ -71,7 +71,7 @@ https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html
 
 **Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu**\
-`Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.`\
+`Without mentioning his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his approach to Iran and that of Benjamin Netanyahu.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html
 
 **Corrections: Jan. 2, 2027**\

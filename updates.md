@@ -1,3 +1,7 @@
+**Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu**\
+`Without mentioning his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his approach to Iran and that of Benjamin Netanyahu.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html
+
 **Live Updates: Flood Risk in Southern California Recedes Ahead of Delayed Rose Parade**\
 `Forecasters lifted flood and storm warnings after several days of severe weather which left at least one person dead. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
