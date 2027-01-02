@@ -38,7 +38,7 @@ https://www.nytimes.com/2027/01/02/business/tesla-sales-elon-musk.html
 `The leaders decided to launch the new joint military action last week during their first face-to-face meeting since Gadi Eisenkot became prime minister of Israel.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html
 
-**The Enduring Appeal of an Unnecessary Fire**\
+**Tolkien, Austen and Jack London Could All Agree on This One Thing**\
 `I don’t need a fireplace to stay warm; I need one to stay human.`\
 https://www.nytimes.com/2027/01/02/opinion/fire-winter-fireplace.html
 

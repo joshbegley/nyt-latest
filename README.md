@@ -2,7 +2,7 @@
 `President Trump ordered large-scale new strikes even though he had already declared the war won, as recently as in November.`\
 https://www.nytimes.com/2027/01/02/us/politics/trump-iran.html
 
-**Democrats Vowed to End the War, but Congress’s Options Are Limited**\
+**Democrats Vowed to End the Iran War. What Can Congress Do?**\
 `Newly empowered Democrats plan to pass legislation to halt military action and use their spending power to limit the conflict. But President Trump can reject their measures.`\
 https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html
 
@@ -47,7 +47,7 @@ https://www.nytimes.com/2027/01/02/opinion/fire-winter-fireplace.html
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-strikes-global-reaction.html
 
 **What to Know About the New U.S.-Israeli Attacks on Iran**\
-`The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.`\
+`The strikes came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.`\
 https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html
 
 **Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes**\

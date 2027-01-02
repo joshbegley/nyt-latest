@@ -1,3 +1,7 @@
+**Tolkien, Austen and Jack London Could All Agree on This One Thing**\
+`I don’t need a fireplace to stay warm; I need one to stay human.`\
+https://www.nytimes.com/2027/01/02/opinion/fire-winter-fireplace.html
+
 **Trump’s Pivot on Iran: From Victory Lap to a New Bombardment**\
 `President Trump ordered large-scale new strikes even though he had already declared the war won, as recently as in November.`\
 https://www.nytimes.com/2027/01/02/us/politics/trump-iran.html
