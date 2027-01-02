@@ -1,3 +1,7 @@
+**What I Saw at the Cuban Site Bombed by the U.S.**\
+`Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.`\
+https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html
+
 **Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes**\
 `At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
