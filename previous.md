@@ -108,7 +108,7 @@ https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html
 
 **Turkish Investment Funds Collapse Creates a Headache for Erdogan**\
 `Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.`\
-https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html
+https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html
 
 **India’s Darjeeling Tea Faces an Uncertain Future**\
 `Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.`\

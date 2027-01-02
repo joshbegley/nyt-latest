@@ -1,3 +1,7 @@
+**Turkish Investment Funds Collapse Creates a Headache for Erdogan**\
+`Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.`\
+https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html
+
 **Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran**\
 `Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
