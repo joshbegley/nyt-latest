@@ -1,3 +1,7 @@
+**Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say**\
+`Iran’s leaders hope to make the conflict “so painful for everyone that the U.S. and Israel would not do this again,” one analyst said.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html
+
 **Turkish Investment Funds Collapse Creates a Headache for Erdogan**\
 `Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.`\
 https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html

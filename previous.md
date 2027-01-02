@@ -2,6 +2,10 @@
 `Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.`\
 https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html
 
+**Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say**\
+`Iran’s leaders hope to make the conflict “so painful for everyone that the U.S. and Israel would not do this again,” one analyst said.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html
+
 **This Is So Much Bigger Than Cuba**\
 `The greatest impact of Trump’s Donroe Doctrine may be not on the Americas but on Europe and Asia.`\
 https://www.nytimes.com/2027/01/02/opinion/cuba-trump-putin-xi.html
