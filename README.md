@@ -1,3 +1,7 @@
+**JetBlue Plane Lands With Retracted Nose Gear at Florida Airport**\
+`A JetBlue plane made an emergency landing at the Fort Lauderdale-Hollywood International Airport on Friday. Officials said the plane had landed with its nose gear up and partially slid off the runway.`\
+https://www.nytimes.com/video/us/100000011376318/jetblue-plane-crash-fort-lauderdale.html
+
 **Iran’s Supreme Leader Is Killed, Trump Says**\
 `In a news conference on Saturday, President Trump defended the renewed attacks on Iran, accusing the country of developing chemical weapons and targeting U.S. officials. Trump later said on Truth Social that the overnight strikes had killed Iran’s supreme leader, Ayatollah Mojtaba Khamenei.`\
 https://www.nytimes.com/video/world/middleeast/100000011376199/iran-war-trump-ayatollah.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2027/01/02/style/ai-in-relationships.html
 **Denis Villeneuve Says Goodbye to Paul Atreides and Hello to Bond**\
 `The director is “at peace” with the “Dune” trilogy, even if he thinks it isn’t perfect. He admits his heart is still with Arrakis as he heads to 007.`\
 https://www.nytimes.com/2027/01/02/movies/denis-villeneuves-dune-james-bond.html
-
-**New Year, New Book Recommendations for Your Mood**\
-`MJ Franklin, an editor at The New York Times Book Review, has book recommendations to kickoff 2027.`\
-https://www.nytimes.com/video/books/100000011284016/new-year-new-book-recommendations-for-your-mood.html
 
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed in Strikes**\
 `The U.S. president and the Israeli prime minister separately announced the killing of Ayatollah Mojtaba Khamenei as Israel began a second night of strikes on Iran. Iran has not confirmed the supreme leader’s death.`\

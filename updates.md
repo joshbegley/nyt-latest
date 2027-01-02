@@ -1,3 +1,7 @@
+**Iran’s Supreme Leader Is Killed, Trump Says**\
+`In a news conference on Saturday, President Trump defended the renewed attacks on Iran, accusing the country of developing chemical weapons and targeting U.S. officials. Trump later said on Truth Social that the overnight strikes had killed Iran’s supreme leader, Ayatollah Mojtaba Khamenei.`\
+https://www.nytimes.com/video/world/middleeast/100000011376199/iran-war-trump-ayatollah.html
+
 **In Reviving Iran War, Trump Risks Tougher Fight Against Inflation**\
 `The return to hostilities threatens to drive up oil and gas prices as the Federal Reserve is already struggling to keep costs in check.`\
 https://www.nytimes.com/2027/01/02/us/politics/iran-war-trump-inflation.html
