@@ -1,3 +1,11 @@
+**Winter Air**\
+`Sam Ezersky’s latest themeless puzzle puts us on the right track.`\
+https://www.nytimes.com/2027/01/01/crosswords/daily-puzzle-2027-01-02.html
+
+**Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires**\
+`After half of the area’s homes were razed by fire, torrential rains and a tornado tore through the area and turned construction sites into mud.`\
+https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html
+
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
 `Iran said it was retaliating, and President Trump said he was “not looking for a deal” with the country. Israeli officials said Iran’s supreme leader had been targeted for assassination.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes

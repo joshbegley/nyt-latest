@@ -1,3 +1,11 @@
+**Winter Air**\
+`Sam Ezersky’s latest themeless puzzle puts us on the right track.`\
+https://www.nytimes.com/2027/01/01/crosswords/daily-puzzle-2027-01-02.html
+
+**Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires**\
+`After half of the area’s homes were razed by fire, torrential rains and a tornado tore through the area and turned construction sites into mud.`\
+https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html
+
 **Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died**\
 `A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.`\
 https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html
