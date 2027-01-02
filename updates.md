@@ -1,3 +1,7 @@
+**A Chatbot Graduated From College. What Did We Learn?**\
+`Readers respond to a guest essay by Riley Walz about his experiment using A.I. to get a degree.`\
+https://www.nytimes.com/2027/01/02/opinion/ai-college-degree.html
+
 **Return to War**\
 `The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.`\
 https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html
