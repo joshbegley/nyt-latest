@@ -1,3 +1,11 @@
+**Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died**\
+`A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.`\
+https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html
+
+**Facing a New Political Order, Trump Shows That He Can Still Set the Agenda**\
+`Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.`\
+https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html
+
 **Trump Declassifies Sensitive Intelligence on Iran**\
 `The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.`\
 https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html
