@@ -1,3 +1,11 @@
+**With Waters Rising, They Fled Through the Window**\
+`A family in Riverside, Calif., scrambled to safety with water flowing through their home. The dogs found high ground.`\
+https://www.nytimes.com/2027/01/01/weather/california-storm-dogs.html
+
+**Eisenkot Says Diplomatic Efforts With Iran Were ‘Exhausted’ Before Attack**\
+`Prime Minister Gadi Eisenkot of Israel said in a video on Saturday that Israel and the U.S. attacked Iran after its regime accelerated efforts to develop nuclear capabilities.`\
+https://www.nytimes.com/video/embedded/world/middleeast/100000011375764/eisenkot-israel-iran.html
+
 **Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA**\
 `The demonstrator spoke out against U.S. military aid to Israel after shaking paint out of a bottle onto the protective glass that covers one of the museum’s most popular paintings.`\
 https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html
@@ -41,20 +49,4 @@ https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 **Rose Bowl Fans Are Undeterred After Storm Forces Game Postponement**\
 `As a major storm lashed Pasadena, many fans who had traveled across country found solace in reports of sun on Saturday.`\
 https://www.nytimes.com/2027/01/01/weather/rose-bowl-fans-game-postponement.html
-
-**At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries**\
-`The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.`\
-https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html
-
-**JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up**\
-`Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.`\
-https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html
-
-**Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind**\
-`The outpost at Guantánamo Bay, on the extreme opposite end of the island from Havana, still exists in a bubble, with an undisclosed number of military reinforcements.`\
-https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html
-
-**Tornadoes Are Unusual in Southern California. It’s Had Two This Week.**\
-`“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.`\
-https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html
 
