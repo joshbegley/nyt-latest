@@ -118,7 +118,3 @@ https://www.nytimes.com/2027/01/01/arts/music/la-fanciulla-del-west-puccini-met-
 `Kick off the new year with religious nuttery, middle school body horror and a mermaid from hell.`\
 https://www.nytimes.com/2027/01/01/movies/five-horror-movies-to-stream-now.html
 
-**Ask a Journalist: Reporting on Health and Science**\
-`Jancee Dunn, a writer for The Times’s personal health section, joins us in January. Teenagers, post your comments and questions for her by Jan. 20.`\
-https://www.nytimes.com/2027/01/01/learning/lesson-plans/ask-a-journalist-reporting-on-health-and-science.html
-
