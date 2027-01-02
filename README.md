@@ -1,3 +1,7 @@
+**A Chatbot Graduated From College. What Did We Learn?**\
+`Readers respond to a guest essay by Riley Walz about his experiment using A.I. to get a degree.`\
+https://www.nytimes.com/2027/01/02/opinion/ai-college-degree.html
+
 **Return to War**\
 `The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.`\
 https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html
@@ -193,8 +197,4 @@ https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.
 **Congressional Democrats Vow to Curb Trump’s Use of Military Force**\
 `“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html
-
-**Winter Air**\
-`Sam Ezersky’s latest themeless puzzle puts us on the right track.`\
-https://www.nytimes.com/2027/01/01/crosswords/daily-puzzle-2027-01-02.html
 
