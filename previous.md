@@ -1,3 +1,7 @@
+**Trump’s Pivot on Iran: From Victory Lap to a New Bombardment**\
+`President Trump ordered large-scale new strikes even though he had already declared the war won, as recently as in November.`\
+https://www.nytimes.com/2027/01/02/us/politics/trump-iran.html
+
 **Democrats Vowed to End the War, but Congress’s Options Are Limited**\
 `Newly empowered Democrats plan to pass legislation to halt military action and use their spending power to limit the conflict. But President Trump can reject their measures.`\
 https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipel
 **Do Some People Really Remember Being Babies?**\
 `Scientists are doubtful. But even if infantile memories are quickly forgotten, they may still shape the adult mind.`\
 https://www.nytimes.com/2027/01/02/science/infantile-amnesia-babies-memories.html
-
-**Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29**\
-`Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.`\
-https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html
 
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed in Strikes**\
 `The U.S. president and the Israeli prime minister separately announced the killing of Ayatollah Mojtaba Khamenei as Israel began a second night of strikes on Iran. Iran has not confirmed the supreme leader’s death.`\

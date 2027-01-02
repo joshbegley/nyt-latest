@@ -1,3 +1,7 @@
+**Trump’s Pivot on Iran: From Victory Lap to a New Bombardment**\
+`President Trump ordered large-scale new strikes even though he had already declared the war won, as recently as in November.`\
+https://www.nytimes.com/2027/01/02/us/politics/trump-iran.html
+
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed in Strikes**\
 `The U.S. president and the Israeli prime minister separately announced the killing of Ayatollah Mojtaba Khamenei as Israel began a second night of strikes on Iran. Iran has not confirmed the supreme leader’s death.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
