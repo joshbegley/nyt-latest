@@ -1,3 +1,11 @@
+**Cuba Is a Distraction. A Bigger Global Game Is Afoot.**\
+`The greatest impact of Trump’s Donroe Doctrine may be not on the Americas but on Europe and Asia.`\
+https://www.nytimes.com/2027/01/02/opinion/cuba-trump-putin-xi.html
+
+**Angry Retirees, Empty Classrooms and the Future of Low Birthrates**\
+`The conversation about closing schools should start with the needs of children.`\
+https://www.nytimes.com/2027/01/02/opinion/public-school-closure-low-birthrate-new-hampshire.html
+
 **Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say**\
 `Iran’s leaders hope to make the conflict “so painful for everyone that the U.S. and Israel would not do this again,” one analyst said.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html

@@ -6,7 +6,7 @@ https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html
 `Iran’s leaders hope to make the conflict “so painful for everyone that the U.S. and Israel would not do this again,” one analyst said.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html
 
-**This Is So Much Bigger Than Cuba**\
+**Cuba Is a Distraction. A Bigger Global Game Is Afoot.**\
 `The greatest impact of Trump’s Donroe Doctrine may be not on the Americas but on Europe and Asia.`\
 https://www.nytimes.com/2027/01/02/opinion/cuba-trump-putin-xi.html
 
@@ -18,7 +18,7 @@ https://www.nytimes.com/2027/01/02/opinion/good-news-2026.html
 `Why you should become a regular at a bar.`\
 https://www.nytimes.com/2027/01/02/opinion/dry-january-bars.html
 
-**A Public School Fight Pitting Boomers Against Young Families**\
+**Angry Retirees, Empty Classrooms and the Future of Low Birthrates**\
 `The conversation about closing schools should start with the needs of children.`\
 https://www.nytimes.com/2027/01/02/opinion/public-school-closure-low-birthrate-new-hampshire.html
 
