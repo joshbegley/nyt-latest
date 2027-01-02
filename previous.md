@@ -1,3 +1,7 @@
+**John Kerry: We Have Weakened Our Position in the World**\
+`America is turning friends into adversaries and adversaries into friends.`\
+https://www.nytimes.com/2027/01/02/opinion/iran-us-war-trump-strikes.html
+
 **Trump’s Escalation of Iran War Stokes Republican Divisions Ahead of 2028**\
 `Contrasting public reactions from JD Vance, Marco Rubio, Ted Cruz and others highlighted a growing point of tension as the party looks for its next standard-bearer.`\
 https://www.nytimes.com/2027/01/02/us/politics/trump-iran-republican-divisions-2028.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age
 **Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.**\
 `Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.`\
 https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html
-
-**Ping-Pong Led This American to Mao’s China. Fame Was Harder to Reach.**\
-`George Braithwaite rose to the sport’s top ranks and participated in a geopolitical drama that marked the end of China’s decades-long isolation from much of the world.`\
-https://www.nytimes.com/2027/01/02/obituaries/george-braithwaite-overlooked.html
 
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed**\
 `The president announced the deaths of Ayatollah Mojtaba Khamenei and top Iranian generals in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes.`\
