@@ -70,7 +70,7 @@ https://www.nytimes.com/video/weather/100000011375440/california-storm-flooding.
 `(No description)`\
 https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html
 
-**Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
-`Iran said it was retaliating, and President Trump said he was “not looking for a deal” with the country. Israeli officials said Iran’s supreme leader had been targeted for assassination.`\
+**Live Updates: U.S.-Israeli Strikes Rock Iran as Trump Says He Wants ‘Victory,’ not a Deal**\
+`Iran said it was retaliating, and President Trump said he was not interested in more negotiations. Israeli officials said Iran’s supreme leader had been targeted for assassination.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 
