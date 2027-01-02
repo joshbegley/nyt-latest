@@ -134,13 +134,13 @@ https://www.nytimes.com/2027/01/02/pageoneplus/corrections-jan-2-2027.html
 `About 35 million voters returned an absentee ballot in the 2026 midterm elections. That was on pace with the totals from 2022.`\
 https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html
 
-**Book Review: ‘Sisters Alone,’ by Shifa Saltagi Safadi**\
-`In “Sisters Alone,” an award-winning novelist moves away from politics and focuses on the perils of being forced from one’s home.`\
-https://www.nytimes.com/2027/01/02/books/review/sisters-alone-shifa-saltagi-safadi.html
-
 **Help! Our Homeowners Association Manager Is Stealing Our Funds**\
 `Owners at a Houston condominium complex believe that the management has been siphoning millions of dollars from them. Is there any legal recourse?`\
 https://www.nytimes.com/2027/01/02/realestate/homeowners-association-manager-stealing-funds.html
+
+**Book Review: ‘Sisters Alone,’ by Shifa Saltagi Safadi**\
+`In “Sisters Alone,” an award-winning novelist moves away from politics and focuses on the perils of being forced from one’s home.`\
+https://www.nytimes.com/2027/01/02/books/review/sisters-alone-shifa-saltagi-safadi.html
 
 **Trump Accounts Have Parents Balancing Their Wallets and Their Politics**\
 `Millions of Trump accounts remain unclaimed, even though they already contain funds.`\
