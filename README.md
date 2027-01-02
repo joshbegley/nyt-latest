@@ -151,7 +151,7 @@ https://www.nytimes.com/2027/01/02/obituaries/george-braithwaite-overlooked.html
 https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html
 
 **What sites have been targeted by the U.S., Israel and Iran?**\
-`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.`\
+`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
 
 **Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes**\
