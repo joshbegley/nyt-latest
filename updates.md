@@ -1,3 +1,11 @@
+**In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread**\
+`Iranians woke up to explosions in the early hours of Saturday, as sites across the country were attacked by the United States and Israel.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html
+
+**Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say**\
+`Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated in U.S.-Israeli strikes. There was no immediate comment from the Iranian government about Ayatollah Khamenei’s fate.`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
 **Live Updates: Flood Risk in Southern California Recedes Ahead of Delayed Rose Parade**\
 `Forecasters lifted a flash flood alert, though runoff from days of heavy rainfall remained a concern. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
