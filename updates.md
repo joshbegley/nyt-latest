@@ -1,3 +1,7 @@
+**Winter Storm Knocks Out Power to Thousands Across California**\
+`Severe flooding hampered repair efforts by utility crews in places such as Los Angeles, where underground equipment filled with water.`\
+https://www.nytimes.com/2027/01/01/weather/tens-of-thousands-across-california-lose-power-as-storms-intensify.html
+
 **Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be**\
 `Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html
