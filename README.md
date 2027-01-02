@@ -63,7 +63,7 @@ https://www.nytimes.com/2027/01/02/crosswords/strands-sidekick-1036.html
 https://www.nytimes.com/2027/01/02/crosswords/wordle-reivew-2024.html
 
 **Live Updates: Flood Risk in Southern California Recedes Ahead of Delayed Rose Parade**\
-`Forecasters lifted a flash flood alert, though runoff from days of heavy rainfall remained a concern. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
+`Forecasters lifted flood and storm warnings after several days of severe weather which left at least one person dead. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
 
 **Gulf States Face Iranian Attacks Despite Urging Trump Against War**\
@@ -170,7 +170,7 @@ https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-ne
 `After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
 
-**Live Updates: Trump Addresses the U.S. After Heavy Strikes on Iran**\
+**Live Updates: Trump Officials Address the U.S. After Heavy Strikes on Iran**\
 `President Trump said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat. Israeli officials said that Israel assessed that Iran’s supreme leader was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
 

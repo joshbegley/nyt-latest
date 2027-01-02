@@ -1,3 +1,15 @@
+**World Leaders Condemn Strikes on Iran, Fearing Wider Conflict**\
+`The latest round of U.S. and Israeli-led strikes and Iranian counterattacks have raised concerns that the global economy will be disrupted.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/world-leaders-condemn-strikes-on-iran.html
+
+**What to Know About the New U.S.-Israeli Attacks on Iran**\
+`The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.`\
+https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html
+
+**From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.**\
+`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
+
 **Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes**\
 `Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.`\
 https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html
