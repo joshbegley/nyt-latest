@@ -194,7 +194,7 @@ https://www.nytimes.com/2027/01/02/science/infantile-amnesia-babies-memories.htm
 `Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.`\
 https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html
 
-**Live Updates: Trump Says Iran’s Supreme Leader Was Killed**\
-`The president announced the deaths of Ayatollah Mojtaba Khamenei and top Iranian generals in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes.`\
+**Live Updates: Trump Says Iran’s Supreme Leader Was Killed in Strikes**\
+`The U.S. president and the Israeli prime minister separately announced the killing of Ayatollah Mojtaba Khamenei, even as Israel began a second night of strikes on Iran.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
 
