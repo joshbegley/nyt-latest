@@ -66,8 +66,8 @@ https://www.nytimes.com/2027/01/02/crosswords/strands-sidekick-1036.html
 `Scroll down for hints and conversation about the puzzle for Sunday, Jan. 3, 2027.`\
 https://www.nytimes.com/2027/01/02/crosswords/wordle-reivew-2024.html
 
-**Live Updates: Flood Risk in Southern California Recedes Ahead of Delayed Rose Parade**\
-`Forecasters lifted flood and storm warnings after several days of severe weather which left at least one person dead. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
+**Live Updates: Delayed Rose Parade Begins in Southern California as Weather Risks Recede**\
+`Forecasters lifted flood and storm warnings after several days of severe weather which left at least one person dead. Pasadena moved its New Year’s parade and the Rose Bowl game back by a day.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
 
 **Gulf States Face Iranian Attacks Despite Urging Trump Against War**\

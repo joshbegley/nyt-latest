@@ -1,3 +1,23 @@
+**The Enduring Appeal of an Unnecessary Fire**\
+`I don’t need a fireplace to stay warm; I need one to stay human.`\
+https://www.nytimes.com/2027/01/02/opinion/fire-winter-fireplace.html
+
+**World Leaders Condemn Strikes on Iran, Fearing Wider Conflict**\
+`The latest round of U.S. and Israeli-led strikes and Iranian counterattacks have raised concerns that the global economy will be disrupted.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-strikes-global-reaction.html
+
+**Targets of Recent Strikes Include Nuclear Complexes and Embassies**\
+`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
+
+**Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats**\
+`The president said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat, but it was unclear if the new round of fighting could achieve the sweeping objectives he set out.`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
+**After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions**\
+`The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses that had started to recover.`\
+https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html
+
 **Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu**\
 `Without mentioning his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his approach to Iran and that of Benjamin Netanyahu.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html
