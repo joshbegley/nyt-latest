@@ -1,3 +1,11 @@
+**Live Updates: Flood Risk in Southern California Recedes Ahead of Delayed Rose Parade**\
+`Forecasters lifted flood and storm warnings after several days of severe weather which left at least one person dead. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
+https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
+
+**Live Updates: Trump Officials Address the U.S. After Heavy Strikes on Iran**\
+`President Trump said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat. Israeli officials said that Israel assessed that Iran’s supreme leader was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
 **World Leaders Condemn Strikes on Iran, Fearing Wider Conflict**\
 `The latest round of U.S. and Israeli-led strikes and Iranian counterattacks have raised concerns that the global economy will be disrupted.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/world-leaders-condemn-strikes-on-iran.html
