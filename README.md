@@ -1,3 +1,7 @@
+**Winter Storm Knocks Out Power to Thousands Across California**\
+`Severe flooding hampered repair efforts by utility crews in places such as Los Angeles, where underground equipment filled with water.`\
+https://www.nytimes.com/2027/01/01/weather/tens-of-thousands-across-california-lose-power-as-storms-intensify.html
+
 **Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran**\
 `The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”`\
 https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html
