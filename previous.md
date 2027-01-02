@@ -1,3 +1,7 @@
+**More Than 200 Killed Across Persian Gulf as War With Iran Resumes**\
+`Nearly 1,000 others have been injured across Iran, Iraq and neighboring Gulf states.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/first-day-death-toll.html
+
 **Tournament of Roses Parade Kicks Off a Day Late, but Under Sunny Skies**\
 `Storms that brought torrential rain and flooding to Southern California forced the postponement of the parade, which traditionally takes place on New Year’s Day.`\
 https://www.nytimes.com/2027/01/02/us/rose-parade-california-storms.html
@@ -190,7 +194,7 @@ https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-ne
 `After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
 
-**Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats**\
-`The president said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat, but it was unclear if the new round of fighting could achieve the sweeping objectives he set out.`\
+**Live Updates: Trump Says Iran’s Supreme Leader and Top Generals Killed**\
+`The president announced Ayatollah Mojtaba Khamenei’s death in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes, citing increased threats.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
 

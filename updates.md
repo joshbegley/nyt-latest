@@ -1,3 +1,11 @@
+**More Than 200 Killed Across Persian Gulf as War With Iran Resumes**\
+`Nearly 1,000 others have been injured across Iran, Iraq and neighboring Gulf states.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/first-day-death-toll.html
+
+**Live Updates: Trump Says Iran’s Supreme Leader and Top Generals Killed**\
+`The president announced Ayatollah Mojtaba Khamenei’s death in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes, citing increased threats.`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
 **Tournament of Roses Parade Kicks Off a Day Late, but Under Sunny Skies**\
 `Storms that brought torrential rain and flooding to Southern California forced the postponement of the parade, which traditionally takes place on New Year’s Day.`\
 https://www.nytimes.com/2027/01/02/us/rose-parade-california-storms.html
