@@ -1,3 +1,7 @@
+**Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
+`Iran said it was retaliating, and President Trump said he was “not looking for a deal” with the country. Israeli officials said Iran’s supreme leader had been targeted for assassination.`\
+https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
+
 **Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died**\
 `A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.`\
 https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html
