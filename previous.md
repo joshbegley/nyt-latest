@@ -14,7 +14,7 @@ https://www.nytimes.com/video/embedded/world/middleeast/100000011375764/eisenkot
 `The demonstrator spoke out against U.S. military aid to Israel after shaking paint out of a bottle onto the protective glass that covers one of the museum’s most popular paintings.`\
 https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html
 
-**Airstrikes on Tehran Target Iran’s Senior Leadership**\
+**Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be**\
 `Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html
 

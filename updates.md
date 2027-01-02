@@ -1,3 +1,7 @@
+**Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be**\
+`Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html
+
 **Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran**\
 `The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”`\
 https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html
