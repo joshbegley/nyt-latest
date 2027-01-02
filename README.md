@@ -23,7 +23,7 @@ https://www.nytimes.com/2027/01/02/opinion/ai-college-degree.html
 https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html
 
 **In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread**\
-`Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.`\
+`Iranians woke up to explosions in the early hours of Saturday, as sites across the country were attacked by the United States and Israel.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html
 
 **A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply**\
