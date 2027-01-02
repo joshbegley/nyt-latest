@@ -1,3 +1,7 @@
+**Live Updates: U.S.-Israeli Strikes Rock Iran as Trump Says He Wants ‘Victory,’ not a Deal**\
+`Iran said it was retaliating, and President Trump said he was not interested in more negotiations. Israeli officials said Iran’s supreme leader had been targeted for assassination.`\
+https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
+
 **Winter Air**\
 `Sam Ezersky’s latest themeless puzzle puts us on the right track.`\
 https://www.nytimes.com/2027/01/01/crosswords/daily-puzzle-2027-01-02.html
