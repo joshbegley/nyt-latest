@@ -1,3 +1,7 @@
+**Trump and Eisenkot Agreed Iran Strikes at Mar-a-Lago Talks, Israeli Official Says**\
+`The leaders decided to launch the new joint military action last week during their first face-to-face meeting since Gadi Eisenkot became prime minister of Israel.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html
+
 **Live Updates: Delayed Rose Parade Begins in Southern California as Weather Risks Recede**\
 `Forecasters lifted flood and storm warnings after several days of severe weather which left at least one person dead. Pasadena moved its New Year’s parade and the Rose Bowl game back by a day.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding

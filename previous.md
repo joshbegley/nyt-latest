@@ -1,3 +1,7 @@
+**Trump and Eisenkot Agreed Iran Strikes at Mar-a-Lago Talks, Israeli Official Says**\
+`The leaders decided to launch the new joint military action last week during their first face-to-face meeting since Gadi Eisenkot became prime minister of Israel.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html
+
 **The Enduring Appeal of an Unnecessary Fire**\
 `I don’t need a fireplace to stay warm; I need one to stay human.`\
 https://www.nytimes.com/2027/01/02/opinion/fire-winter-fireplace.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2027/01/02/nyregion/nyc-public-bathrooms-nyu-study.html
 **From the Front Page: Russian Forces Surrender Port Arthur to Japan on Jan. 2, 1905**\
 `The fall of the city, home to a strategic naval base, ended a monthslong siege. It was a major turning point in the Russo-Japanese War.`\
 https://www.nytimes.com/2027/01/02/learning/from-the-front-page-russian-forces-surrender-port-arthur-to-japan-on-jan-2-1905.html
-
-**After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions**\
-`The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses that had started to recover.`\
-https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html
 
