@@ -1,3 +1,11 @@
+**With Waters Rising, They Fled Through the Window**\
+`A family in Riverside, Calif., scrambled to safety with water flowing through their home. The dogs found high ground.`\
+https://www.nytimes.com/2027/01/01/weather/california-storm-dogs.html
+
+**Eisenkot Says Diplomatic Efforts With Iran Were ‘Exhausted’ Before Attack**\
+`Prime Minister Gadi Eisenkot of Israel said in a video on Saturday that Israel and the U.S. attacked Iran after its regime accelerated efforts to develop nuclear capabilities.`\
+https://www.nytimes.com/video/embedded/world/middleeast/100000011375764/eisenkot-israel-iran.html
+
 **Zohran Mamdani Adopts Cats Lovey and Dovey After Months of Allergy Treatments**\
 `After months of treatments for allergies, Mayor Zohran Mamdani announced that a pair of rescue cats were the latest four-legged residents of Gracie Mansion.`\
 https://www.nytimes.com/2027/01/01/nyregion/mamdani-cats-lovey-dovey.html
