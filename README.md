@@ -1,3 +1,7 @@
+**Newsom Asks California Supreme Court to Reconsider Death Row Decision**\
+`Gov. Gavin Newsom asked the court to re-evaluate its rejection of mass commutations, and blamed the court’s decision on a procedural failure. He leaves office on Monday.`\
+https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html
+
 **Roxane Gay’s Literary Magazine Removed Works Flagged as Using A.I., Critics Say**\
 `The move came shortly after the author’s online magazine, The Rumpus, was embroiled in an online controversy over generative technology.`\
 https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.html
@@ -133,8 +137,4 @@ https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
 **As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace**\
 `The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”`\
 https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html
-
-**Iran to Host Talks With Regional Powers as Trump Weighs Strikes**\
-`The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html
 

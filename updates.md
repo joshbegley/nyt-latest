@@ -1,3 +1,7 @@
+**Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes**\
+`The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html
+
 **Roxane Gay’s Literary Magazine Removed Works Flagged as Using A.I., Critics Say**\
 `The move came shortly after the author’s online magazine, The Rumpus, was embroiled in an online controversy over generative technology.`\
 https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.html
