@@ -1,4 +1,4 @@
-**What We Know About the U.S.-Israeli Strikes, and Iran’s Retaliation**\
+**What sites have been targeted by the U.S., Israel and Iran?**\
 `After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html
 
