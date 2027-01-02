@@ -1,3 +1,7 @@
+**In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread**\
+`Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html
+
 **Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back**\
 `America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html
