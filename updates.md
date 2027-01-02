@@ -1,3 +1,7 @@
+**Trump’s Escalation of Iran War Stokes Republican Divisions Ahead of 2028**\
+`Contrasting public reactions from JD Vance, Marco Rubio, Ted Cruz and others highlighted a growing point of tension as the party looks for its next standard-bearer.`\
+https://www.nytimes.com/2027/01/02/us/politics/trump-iran-republican-divisions-2028.html
+
 **Live Updates: Rose Parade Takes Place in Southern California as Weather Damage is Assessed**\
 `Forecasters lifted flood and storm warnings after several days of severe weather which left at least one person dead. Pasadena moved its New Year’s parade and the Rose Bowl game back by a day.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding

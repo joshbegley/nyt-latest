@@ -1,3 +1,7 @@
+**Trump’s Escalation of Iran War Stokes Republican Divisions Ahead of 2028**\
+`Contrasting public reactions from JD Vance, Marco Rubio, Ted Cruz and others highlighted a growing point of tension as the party looks for its next standard-bearer.`\
+https://www.nytimes.com/2027/01/02/us/politics/trump-iran-republican-divisions-2028.html
+
 **Trump Says Little to Clarify Why He Restarted a War He Claims to Have Already Won**\
 `In a news conference on Saturday, the president boasted about the new round of strikes and blamed Democrats for opposing the war.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-o
 **Ping-Pong Led This American to Mao’s China. Fame Was Harder to Reach.**\
 `George Braithwaite rose to the sport’s top ranks and participated in a geopolitical drama that marked the end of China’s decades-long isolation from much of the world.`\
 https://www.nytimes.com/2027/01/02/obituaries/george-braithwaite-overlooked.html
-
-**Why Canada Wants a New Oil Pipeline**\
-`Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia. Matina Stevis-Gridneff, The New York Times’s Canada bureau chief, reports from Vancouver.`\
-https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html
 
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed**\
 `The president announced the deaths of Ayatollah Mojtaba Khamenei and top Iranian generals in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes.`\
