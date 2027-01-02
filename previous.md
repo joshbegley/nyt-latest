@@ -1,3 +1,7 @@
+**Massive Strikes and an Unclear End Game**\
+`President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.`\
+https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html
+
 **What I Saw at the Cuban Site Bombed by the U.S.**\
 `Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.`\
 https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html
@@ -8,11 +12,11 @@ https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html
 
 **Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal**\
 `The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html
+https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html
 
 **Congressional Democrats Vow to Curb Trump’s Use of Military Force**\
 `“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/congressional-democrats-vow-to-curb-trumps-use-of-military-force.html
+https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html
 
 **Winter Air**\
 `Sam Ezersky’s latest themeless puzzle puts us on the right track.`\
