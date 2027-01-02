@@ -1,3 +1,7 @@
+**Tournament of Roses Parade Kicks Off a Day Late, but Under Sunny Skies**\
+`Storms that brought torrential rain and flooding to Southern California forced the postponement of the parade, which traditionally takes place on New Year’s Day.`\
+https://www.nytimes.com/2027/01/02/us/rose-parade-california-storms.html
+
 **Trump Accuses Iran of Assassination Plots but Provides Few Specifics**\
 `The president said Iran was “hellbent” on attacking U.S. officials, but much of the declassified intelligence he released on Friday was heavily redacted.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-t
 **Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats**\
 `The president said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat, but it was unclear if the new round of fighting could achieve the sweeping objectives he set out.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
-
-**NYT Spelling Bee Answers for January 2, 2027**\
-`Feeling stuck on today’s puzzle? We can help.`\
-https://www.nytimes.com/2027/01/02/crosswords/spelling-bee-forum.html
 

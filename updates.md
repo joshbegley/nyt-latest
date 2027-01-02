@@ -1,3 +1,7 @@
+**Tournament of Roses Parade Kicks Off a Day Late, but Under Sunny Skies**\
+`Storms that brought torrential rain and flooding to Southern California forced the postponement of the parade, which traditionally takes place on New Year’s Day.`\
+https://www.nytimes.com/2027/01/02/us/rose-parade-california-storms.html
+
 **Trump Accuses Iran of Assassination Plots but Provides Few Specifics**\
 `The president said Iran was “hellbent” on attacking U.S. officials, but much of the declassified intelligence he released on Friday was heavily redacted.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html
