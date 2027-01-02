@@ -1,3 +1,7 @@
+**Airstrikes on Tehran Target Iran’s Senior Leadership**\
+`A bunker sheltering Mojtaba Khamenei, the supreme leader, and other leaders was struck, Iranian officials said.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html
+
 **Early strikes appear to have targeted Iran’s supreme leader.**\
 `(No description)`\
 https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html
