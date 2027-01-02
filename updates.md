@@ -1,3 +1,11 @@
+**A.I. Chip Bill Becomes Law Even as Trump Refuses to Sign It**\
+`It is rare for presidents to take no action on bills approved by Congress, but President Trump has done so more than any other since Richard Nixon.`\
+https://www.nytimes.com/2027/01/02/us/politics/ai-chips-bill-trump.html
+
+**Trump’s Return to War Against Iran Sharpens Vance-Rubio Divide**\
+`Secretary of State Marco Rubio has embraced the president’s decision to restart major combat in Iran. Vice President JD Vance, who has viewed the war as misguided and politically fatal, has not.`\
+https://www.nytimes.com/2027/01/02/us/politics/trump-vance-rubio.html
+
 **JetBlue Plane Lands With Retracted Nose Gear at Florida Airport**\
 `A JetBlue plane made an emergency landing at the Fort Lauderdale-Hollywood International Airport on Friday. Officials said the plane had landed with its nose gear up and partially slid off the runway.`\
 https://www.nytimes.com/video/us/100000011376318/jetblue-plane-crash-fort-lauderdale.html

@@ -1,3 +1,11 @@
+**A.I. Chip Bill Becomes Law Even as Trump Refuses to Sign It**\
+`It is rare for presidents to take no action on bills approved by Congress, but President Trump has done so more than any other since Richard Nixon.`\
+https://www.nytimes.com/2027/01/02/us/politics/ai-chips-bill-trump.html
+
+**Trump’s Return to War Against Iran Sharpens Vance-Rubio Divide**\
+`Secretary of State Marco Rubio has embraced the president’s decision to restart major combat in Iran. Vice President JD Vance, who has viewed the war as misguided and politically fatal, has not.`\
+https://www.nytimes.com/2027/01/02/us/politics/trump-vance-rubio.html
+
 **JetBlue Plane Lands With Retracted Nose Gear at Florida Airport**\
 `A JetBlue plane made an emergency landing at the Fort Lauderdale-Hollywood International Airport on Friday. Officials said the plane had landed with its nose gear up and partially slid off the runway.`\
 https://www.nytimes.com/video/us/100000011376318/jetblue-plane-crash-fort-lauderdale.html
@@ -174,25 +182,17 @@ https://www.nytimes.com/2027/01/02/arts/television/ronny-chieng-netflix-comedy.h
 `A tradition with ancient roots allows people to pass on values and life lessons to loved ones while there’s still time.`\
 https://www.nytimes.com/2027/01/02/well/legacy-letter-writing.html
 
-**Among ICE’s New Hires, Dozens With Red Flags, Including Agent in N.Y. Shooting**\
-`A New York Times analysis identified 44 officers with troubling backgrounds. One was Jason Delgado, the agent who shot an immigrant in New York in October.`\
-https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html
-
 **Turkish Investment Funds Collapse Creates a Headache for Erdogan**\
 `Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.`\
 https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html
 
+**Among ICE’s New Hires, Dozens With Red Flags, Including Agent in N.Y. Shooting**\
+`A New York Times analysis identified 44 officers with troubling backgrounds. One was Jason Delgado, the agent who shot an immigrant in New York in October.`\
+https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html
+
 **India’s Darjeeling Tea Faces an Uncertain Future**\
 `Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.`\
 https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html
-
-**For These Couples, A.I. Is Part of the Relationship**\
-`More and more, bots are joining private life.`\
-https://www.nytimes.com/2027/01/02/style/ai-in-relationships.html
-
-**Denis Villeneuve Says Goodbye to Paul Atreides and Hello to Bond**\
-`The director is “at peace” with the “Dune” trilogy, even if he thinks it isn’t perfect. He admits his heart is still with Arrakis as he heads to 007.`\
-https://www.nytimes.com/2027/01/02/movies/denis-villeneuves-dune-james-bond.html
 
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed in Strikes**\
 `The U.S. president and the Israeli prime minister separately announced the killing of Ayatollah Mojtaba Khamenei as Israel began a second night of strikes on Iran. Iran has not confirmed the supreme leader’s death.`\
