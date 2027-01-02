@@ -1,3 +1,7 @@
+**Live Updates: Rose Parade Takes Place in Southern California as Weather Damage Is Assessed**\
+`Forecasters lifted flood and storm warnings after several days of severe weather, which left at least one person dead. Pasadena moved its New Year’s parade and the Rose Bowl game back by a day.`\
+https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
+
 **John Kerry: We Have Weakened Our Position in the World**\
 `America is turning friends into adversaries and adversaries into friends.`\
 https://www.nytimes.com/2027/01/02/opinion/iran-us-war-trump-strikes.html
