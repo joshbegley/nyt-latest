@@ -1,3 +1,7 @@
+**Trump Accuses Iran of Assassination Plots but Provides Few Specifics**\
+`The president said Iran was “hellbent” on attacking U.S. officials, but much of the declassified intelligence he released on Friday was heavily redacted.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html
+
 **U.S. Reveals Iranian Assassination Plots but Provides Few Specifics**\
 `President Trump said Iran was “hellbent” on attacking U.S. officials but much of the declassified intelligence was heavily redacted.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html
