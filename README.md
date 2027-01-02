@@ -1,3 +1,7 @@
+**A Sinkhole Opened Under a Home as Storm Battered Southern California**\
+`A Hollywood Hills resident was awakened by the sound of a sinkhole opening up under her house as a powerful storm battered Southern California. Someone fell into a hole elsewhere in the city and was rescued.`\
+https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html
+
 **Newsom Asks California Supreme Court to Reconsider Death Row Decision**\
 `Gov. Gavin Newsom asked the court to re-evaluate its rejection of mass commutations, and blamed the court’s decision on a procedural failure. He leaves office on Monday.`\
 https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html
@@ -117,24 +121,4 @@ https://www.nytimes.com/2027/01/01/movies/five-horror-movies-to-stream-now.html
 **Ask a Journalist: Reporting on Health and Science**\
 `Jancee Dunn, a writer for The Times’s personal health section, joins us in January. Teenagers, post your comments and questions for her by Jan. 20.`\
 https://www.nytimes.com/2027/01/01/learning/lesson-plans/ask-a-journalist-reporting-on-health-and-science.html
-
-**Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them**\
-`Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.`\
-https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html
-
-**Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.**\
-`The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.`\
-https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html
-
-**During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside**\
-`The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.`\
-https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html
-
-**Israeli Strikes Kill 18 People in Gaza, Health Officials Say**\
-`The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
-
-**As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace**\
-`The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”`\
-https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html
 
