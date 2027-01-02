@@ -1,3 +1,7 @@
+**What I Saw at the Cuban Site Bombed by the U.S.**\
+`Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.`\
+https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html
+
 **The Los Angeles Flood Control System Confronts a Deluge**\
 `The system can hold vast amounts, and what it cannot is channeled to the aquifer.`\
 https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html
