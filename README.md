@@ -1,3 +1,7 @@
+**Quote of the Day: Scotland’s Peat Raises the Risk of Wildfires in a Warming Climate**\
+`Quotation of the Day for Saturday, January 2, 2027.`\
+https://www.nytimes.com/2027/01/02/pageoneplus/quote-of-the-day-scotlands-peat-raises-the-risk-of-wildfires-in-a-warming-climate.html
+
 **Massive Strikes and an Unclear End Game**\
 `President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.`\
 https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html
@@ -73,10 +77,6 @@ https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html
 **Roxane Gay’s Literary Magazine Removed Works Flagged as Using A.I., Critics Say**\
 `The move came shortly after the author’s online magazine, The Rumpus, was embroiled in an online controversy over generative technology.`\
 https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.html
-
-**Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes**\
-`The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html
 
 **Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes**\
 `At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
