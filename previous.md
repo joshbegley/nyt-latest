@@ -1,8 +1,12 @@
+**U.S. and Israel Renew Strikes Against Iran**\
+`The United States and Israel launched widespread strikes on Iran early Saturday, with President Trump saying he was “not looking for a deal.”`\
+https://www.nytimes.com/video/world/middleeast/100000011375949/iran-war-trump-strikes.html
+
 **Quote of the Day: Scotland’s Peat Raises the Risk of Wildfires in a Warming Climate**\
 `Quotation of the Day for Saturday, January 2, 2027.`\
 https://www.nytimes.com/2027/01/02/pageoneplus/quote-of-the-day-scotlands-peat-raises-the-risk-of-wildfires-in-a-warming-climate.html
 
-**Iran has upended oil markets for months with attacks on ships.**\
+**Iran Has Upended Oil Markets for Months With Attacks on Ships**\
 `The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.`\
 https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html
 
