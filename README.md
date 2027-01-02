@@ -138,11 +138,3 @@ https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html
 `The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html
 
-**Your Anti-Resolutions**\
-`What readers are resolving not to do in 2027`\
-https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html
-
-**J.K. Rowling, Her Books and Her Beliefs**\
-`Readers respond to a guest essay about how the reputation of the author of the Harry Potter series has been affected by her views on trans people. Also: Guatemala’s past and present.`\
-https://www.nytimes.com/2027/01/01/opinion/rowling-trans-rights.html
-
