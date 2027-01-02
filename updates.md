@@ -1,3 +1,7 @@
+**A Sinkhole Opened Under a Home as Storm Battered Southern California**\
+`A Hollywood Hills resident was awakened by the sound of a sinkhole opening up under her house as a powerful storm battered Southern California. Someone fell into a hole elsewhere in the city and was rescued.`\
+https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html
+
 **Newsom Asks California Supreme Court to Reconsider Death Row Decision**\
 `Gov. Gavin Newsom asked the court to re-evaluate its rejection of mass commutations, and blamed the court’s decision on a procedural failure. He leaves office on Monday.`\
 https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html

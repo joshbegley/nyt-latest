@@ -23,7 +23,7 @@ https://www.nytimes.com/video/world/middleeast/100000011375442/gaza-israel-strik
 https://www.nytimes.com/video/weather/100000011375440/california-storm-flooding.html
 
 **Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
-`Aerial, missile and drone attacks ordered by President Trump signaled the resumption of major combat operations and reignited a costly and unpopular conflict in the Middle East.`\
+`Iran’s supreme leader was targeted for assassination, Israeli officials said. The aerial, missile and drone attacks ordered by President Trump reignited a costly and unpopular conflict days before Democrats take control of Congress.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 
 **Rose Bowl Fans Are Undeterred After Storm Forces Game Postponement**\
