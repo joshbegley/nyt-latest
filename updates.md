@@ -1,3 +1,7 @@
+**Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran**\
+`Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
 **Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say**\
 `Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated in U.S.-Israeli strikes. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
