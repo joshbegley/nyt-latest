@@ -1,3 +1,11 @@
+**Iran Has Upended How Oil Is Shipped With Attacks on Tankers**\
+`The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.`\
+https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html
+
+**Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes**\
+`(No description)`\
+https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
+
 **Iran Has Upended How Oil Is Shipped With Attacks on Ships**\
 `The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.`\
 https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html

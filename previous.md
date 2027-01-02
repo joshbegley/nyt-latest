@@ -6,7 +6,7 @@ https://www.nytimes.com/video/world/middleeast/100000011375949/iran-war-trump-st
 `Quotation of the Day for Saturday, January 2, 2027.`\
 https://www.nytimes.com/2027/01/02/pageoneplus/quote-of-the-day-scotlands-peat-raises-the-risk-of-wildfires-in-a-warming-climate.html
 
-**Iran Has Upended How Oil Is Shipped With Attacks on Ships**\
+**Iran Has Upended How Oil Is Shipped With Attacks on Tankers**\
 `The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.`\
 https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html
 
@@ -87,6 +87,6 @@ https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html
 https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.html
 
 **Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes**\
-`At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
+`(No description)`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 
