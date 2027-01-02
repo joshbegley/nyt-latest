@@ -1,6 +1,10 @@
+**Trump Praises Iran Strikes and Blames Democrats but Says Little About ‘Why Now?’**\
+`In a news conference on Saturday, the president boasted about the new round of strikes against Iran but provided scant reasoning for why he restarted a war he has said he won.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
+
 **More Than 200 Killed Across Persian Gulf as War With Iran Resumes**\
 `Nearly 1,000 others have been injured across Iran, Iraq and neighboring Gulf states.`\
-https://www.nytimes.com/2027/01/02/world/middleeast/first-day-death-toll.html
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-persian-gulf-death-toll.html
 
 **Tournament of Roses Parade Kicks Off a Day Late, but Under Sunny Skies**\
 `Storms that brought torrential rain and flooding to Southern California forced the postponement of the parade, which traditionally takes place on New Year’s Day.`\
@@ -189,10 +193,6 @@ https://www.nytimes.com/2027/01/02/obituaries/george-braithwaite-overlooked.html
 **Why Canada Wants a New Oil Pipeline**\
 `Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia. Matina Stevis-Gridneff, The New York Times’s Canada bureau chief, reports from Vancouver.`\
 https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html
-
-**Targets of Recent Strikes Include Nuclear Complexes and Embassies**\
-`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
-https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
 
 **Live Updates: Trump Says Iran’s Supreme Leader and Top Generals Killed**\
 `The president announced Ayatollah Mojtaba Khamenei’s death in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes, citing increased threats.`\
