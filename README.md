@@ -1,3 +1,7 @@
+**Tesla Sales Rise as E.V.s Gain Popularity Outside the U.S.**\
+`Higher fuel prices have led to increased sales of electric vehicles in Europe and many other regions, offsetting weak sales in the United States.`\
+https://www.nytimes.com/2027/01/02/business/tesla-sales-elon-musk.html
+
 **Trump and Eisenkot Agreed Iran Strikes at Mar-a-Lago Talks, Israeli Official Says**\
 `The leaders decided to launch the new joint military action last week during their first face-to-face meeting since Gadi Eisenkot became prime minister of Israel.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/2027/01/02/crosswords/spelling-bee-forum.html
 **Where to Go When You Gotta Go? These N.Y.U. Students Know.**\
 `New York University dispatched 53 graduate students to the front lines of the city’s public restroom crisis. Their findings were not encouraging.`\
 https://www.nytimes.com/2027/01/02/nyregion/nyc-public-bathrooms-nyu-study.html
-
-**From the Front Page: Russian Forces Surrender Port Arthur to Japan on Jan. 2, 1905**\
-`The fall of the city, home to a strategic naval base, ended a monthslong siege. It was a major turning point in the Russo-Japanese War.`\
-https://www.nytimes.com/2027/01/02/learning/from-the-front-page-russian-forces-surrender-port-arthur-to-japan-on-jan-2-1905.html
 
