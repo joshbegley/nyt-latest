@@ -1,3 +1,7 @@
+**What sites have been targeted by the U.S., Israel and Iran?**\
+`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
+
 **What Sites Have Been targeted by the U.S., Israel and Iran?**\
 `After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
