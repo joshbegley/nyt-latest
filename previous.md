@@ -24,7 +24,7 @@ https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
 
 **Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back**\
 `America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.`\
-https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html
 
 **For Eisenkot, a War He Didn’t Want Has Political Advantages**\
 `Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.`\

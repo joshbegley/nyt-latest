@@ -1,3 +1,7 @@
+**Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back**\
+`America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html
+
 **A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply**\
 `Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.`\
 https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html
