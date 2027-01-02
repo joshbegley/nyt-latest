@@ -4,7 +4,7 @@ https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.ht
 
 **Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes**\
 `The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.`\
-https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html
+https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html
 
 **Israeli Strikes Kill at Least 18, Gaza Health Officials Say**\
 `Israeli strikes killed at least 18 people in Gaza, local health officials said. The Israeli military said it had targeted Palestinian militants in the enclave, including one who had participated in the Hamas-led attack on Oct. 7, 2023.`\
@@ -145,8 +145,4 @@ https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html
 **J.K. Rowling, Her Books and Her Beliefs**\
 `Readers respond to a guest essay about how the reputation of the author of the Harry Potter series has been affected by her views on trans people. Also: Guatemala’s past and present.`\
 https://www.nytimes.com/2027/01/01/opinion/rowling-trans-rights.html
-
-**How Democrats Can Win in 2028**\
-`The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.`\
-https://www.nytimes.com/video/opinion/100000011372761/how-democrats-win-in-2028.html
 
