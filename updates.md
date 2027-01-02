@@ -1,3 +1,7 @@
+**Oil Prices Expected to Jump When Trading Resumes After Latest Strikes**\
+`Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.`\
+https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html
+
 **In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread**\
 `Iranians woke up to explosions in the early hours of Saturday, as sites across the country were attacked by the United States and Israel.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html
