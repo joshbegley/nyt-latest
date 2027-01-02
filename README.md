@@ -1,3 +1,7 @@
+**After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions**\
+`The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses starting to recover.`\
+https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html
+
 **What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran**\
 `The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html
