@@ -1,3 +1,31 @@
+**A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply**\
+`Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.`\
+https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html
+
+**NYT Connections Answers for January 3, 2027**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Jan. 3, 2027.`\
+https://www.nytimes.com/2027/01/02/crosswords/connections-companion-1302.html
+
+**My Mother Is a Difficult Houseguest. Can We Limit Her Visits?**\
+`My husband has finally had enough.`\
+https://www.nytimes.com/2027/01/02/magazine/mother-difficult-houseguest.html
+
+**NYT Strands Hints for January 3, 2027**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Jan. 3, 2027.`\
+https://www.nytimes.com/2027/01/02/crosswords/strands-sidekick-1036.html
+
+**Today’s Wordle Hints January 3, 2027**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Jan. 3, 2027.`\
+https://www.nytimes.com/2027/01/02/crosswords/wordle-reivew-2024.html
+
+**Live Updates: Southern California Faces Flood Threat Ahead of Delayed Rose Parade**\
+`Forecasters expected the rain to ease, though runoff from days of heavy rainfall remained a concern. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
+https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
+
+**Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back**\
+`America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html
+
 **For Eisenkot, a War He Didn’t Want Has Political Advantages**\
 `Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html
@@ -169,24 +197,4 @@ https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html
 **Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died**\
 `A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.`\
 https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html
-
-**Facing a New Political Order, Trump Shows That He Can Still Set the Agenda**\
-`Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.`\
-https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html
-
-**Trump Declassifies Sensitive Intelligence on Iran**\
-`The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.`\
-https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html
-
-**Winter Storm Knocks Out Power to Thousands Across California**\
-`Severe flooding hampered repair efforts by utility crews in places such as Los Angeles, where underground equipment filled with water.`\
-https://www.nytimes.com/2027/01/01/weather/tens-of-thousands-across-california-lose-power-as-storms-intensify.html
-
-**Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran**\
-`The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”`\
-https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html
-
-**Iran Retaliates After Widespread U.S.-Israeli Strikes**\
-`At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
-https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 

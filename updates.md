@@ -1,3 +1,31 @@
+**A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply**\
+`Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.`\
+https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html
+
+**NYT Connections Answers for January 3, 2027**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Jan. 3, 2027.`\
+https://www.nytimes.com/2027/01/02/crosswords/connections-companion-1302.html
+
+**My Mother Is a Difficult Houseguest. Can We Limit Her Visits?**\
+`My husband has finally had enough.`\
+https://www.nytimes.com/2027/01/02/magazine/mother-difficult-houseguest.html
+
+**NYT Strands Hints for January 3, 2027**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Jan. 3, 2027.`\
+https://www.nytimes.com/2027/01/02/crosswords/strands-sidekick-1036.html
+
+**Today’s Wordle Hints January 3, 2027**\
+`Scroll down for hints and conversation about the puzzle for Sunday, Jan. 3, 2027.`\
+https://www.nytimes.com/2027/01/02/crosswords/wordle-reivew-2024.html
+
+**Live Updates: Southern California Faces Flood Threat Ahead of Delayed Rose Parade**\
+`Forecasters expected the rain to ease, though runoff from days of heavy rainfall remained a concern. Pasadena was set to hold its New Year’s parade and the Rose Bowl game a day late.`\
+https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
+
+**Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back**\
+`America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html
+
 **For Eisenkot, a War He Didn’t Want Has Political Advantages**\
 `Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html
