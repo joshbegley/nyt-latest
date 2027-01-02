@@ -14,7 +14,7 @@ https://www.nytimes.com/2027/01/02/us/politics/trump-iran-republican-divisions-2
 `In a news conference on Saturday, the president boasted about the new round of strikes and blamed Democrats for opposing the war.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
 
-**More Than 200 Killed Across Persian Gulf as War With Iran Resumes**\
+**More Than 270 Killed Across Persian Gulf as War With Iran Resumes**\
 `Nearly 1,000 others have been injured across Iran, Iraq and neighboring Gulf states.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-persian-gulf-death-toll.html
 
