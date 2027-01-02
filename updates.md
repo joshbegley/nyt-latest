@@ -1,3 +1,7 @@
+**U.S. Reveals Iranian Assassination Plots but Provides Few Specifics**\
+`President Trump said Iran was “hellbent” on attacking U.S. officials but much of the declassified intelligence was heavily redacted.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html
+
 **Tesla Sales Rise as E.V.s Gain Popularity Outside the U.S.**\
 `Higher fuel prices have led to increased sales of electric vehicles in Europe and many other regions, offsetting weak sales in the United States.`\
 https://www.nytimes.com/2027/01/02/business/tesla-sales-elon-musk.html
