@@ -1,3 +1,7 @@
+**In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread**\
+`Iranians woke up to explosions early Saturday, as sites across the country were attacked by the United States and Israel.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html
+
 **Trump Offers Little Explanation for Renewing Iran Strikes in War He Said He’d Already Won**\
 `In a news conference on Saturday, the president boasted about the new round of strikes and blamed Democrats for opposing the war.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
