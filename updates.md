@@ -1,3 +1,7 @@
+**Trump Says Little to Clarify Why He Restarted a War He Claims to Have Already Won**\
+`In a news conference on Saturday, the president boasted about the new round of strikes and blamed Democrats for opposing the war.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
+
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed**\
 `The president announced the deaths of Ayatollah Mojtaba Khamenei and top Iranian generals in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes

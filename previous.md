@@ -1,5 +1,5 @@
-**Trump Praises Iran Strikes and Blames Democrats but Says Little About ‘Why Now?’**\
-`In a news conference on Saturday, the president boasted about the new round of strikes against Iran but provided scant reasoning for why he restarted a war he has said he won.`\
+**Trump Says Little to Clarify Why He Restarted a War He Claims to Have Already Won**\
+`In a news conference on Saturday, the president boasted about the new round of strikes and blamed Democrats for opposing the war.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
 
 **More Than 200 Killed Across Persian Gulf as War With Iran Resumes**\
