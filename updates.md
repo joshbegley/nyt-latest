@@ -1,3 +1,7 @@
+**Live Updates: Explosions Rock Iran in New Wave of U.S. and Israeli Strikes**\
+`Iran’s supreme leader was targeted for assassination, Israeli officials said. The aerial, missile and drone attacks ordered by President Trump reignited a costly and unpopular conflict days before Democrats take control of Congress.`\
+https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
+
 **A Sinkhole Opened Under a Home as Storm Battered Southern California**\
 `A Hollywood Hills resident was awakened by the sound of a sinkhole opening up under her house as a powerful storm battered Southern California. Someone fell into a hole elsewhere in the city and was rescued.`\
 https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html
