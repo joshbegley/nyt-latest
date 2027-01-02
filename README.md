@@ -195,6 +195,6 @@ https://www.nytimes.com/2027/01/02/science/infantile-amnesia-babies-memories.htm
 https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html
 
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed in Strikes**\
-`The U.S. president and the Israeli prime minister separately announced the killing of Ayatollah Mojtaba Khamenei, even as Israel began a second night of strikes on Iran.`\
+`The U.S. president and the Israeli prime minister separately announced the killing of Ayatollah Mojtaba Khamenei as Israel began a second night of strikes on Iran. Iran has not confirmed the supreme leader’s death.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
 
