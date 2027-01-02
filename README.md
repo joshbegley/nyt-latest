@@ -59,7 +59,7 @@ https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html
 https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html
 
 **Zohran Mamdani Adopts Cats Lovey and Dovey After Months of Allergy Treatments**\
-`After months of treatments for allergies, Mayor Zohran Mamdani announced that Lovey and Dovey, a pair of rescue cats, were the latest four-legged residents of Gracie Mansion.`\
+`After months of treatments for allergies, Mayor Zohran Mamdani announced that a pair of rescue cats were the latest four-legged residents of Gracie Mansion.`\
 https://www.nytimes.com/2027/01/01/nyregion/mamdani-cats-lovey-dovey.html
 
 **Pope Leo XIV Calls for Peace on New Year’s Day**\
@@ -73,12 +73,4 @@ https://www.nytimes.com/video/world/asia/100000011375095/kashmir-avalanche-india
 **Lake Tahoe Area Faces More Snow as Winter Storm Hits Sierra**\
 `The storm has brought dangerous travel conditions and heightened the risk of avalanches.`\
 https://www.nytimes.com/2027/01/01/weather/lake-tahoe-snow-winter-storm-avalanche.html
-
-**Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod**\
-`Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.`\
-https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html
-
-**Live Updates: Water Courses Over Spillways of Southern California Dams as Storm Soaks Region**\
-`Los Angeles County officials said the water flowing through the spillways is occurring amid extremely high water levels as major storms hit the area. Officials said residents should not be alarmed.`\
-https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
 

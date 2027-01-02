@@ -1,3 +1,7 @@
+**Live Updates: Water Courses Over Spillways of Southern California Dams as Storm Soaks Region**\
+`Los Angeles County officials said the water flowing through the spillways is occurring amid extremely high water levels as major storms hit the area. Officials said residents should not be alarmed.`\
+https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
+
 **Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA**\
 `The demonstrator spoke out against U.S. military aid to Israel after shaking paint out of a bottle onto the protective glass that covers one of the museum’s most popular paintings.`\
 https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html
