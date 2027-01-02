@@ -1,3 +1,7 @@
+**Zohran Mamdani Adopts Cats Lovey and Dovey After Months of Allergy Treatments**\
+`After months of treatments for allergies, Mayor Zohran Mamdani announced that a pair of rescue cats were the latest four-legged residents of Gracie Mansion.`\
+https://www.nytimes.com/2027/01/01/nyregion/mamdani-cats-lovey-dovey.html
+
 **Live Updates: Water Courses Over Spillways of Southern California Dams as Storm Soaks Region**\
 `Los Angeles County officials said the water flowing through the spillways is occurring amid extremely high water levels as major storms hit the area. Officials said residents should not be alarmed.`\
 https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
