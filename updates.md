@@ -1,3 +1,7 @@
+**For Eisenkot, a War He Didn’t Want Has Political Advantages**\
+`Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html
+
 **Corrections: Jan. 2, 2027**\
 `Corrections that appeared in print on Saturday, Jan. 2, 2027.`\
 https://www.nytimes.com/2027/01/02/pageoneplus/corrections-jan-2-2027.html

@@ -1,3 +1,7 @@
+**For Eisenkot, a War He Didn’t Want Has Political Advantages**\
+`Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html
+
 **Corrections: Jan. 2, 2027**\
 `Corrections that appeared in print on Saturday, Jan. 2, 2027.`\
 https://www.nytimes.com/2027/01/02/pageoneplus/corrections-jan-2-2027.html
@@ -181,10 +185,6 @@ https://www.nytimes.com/2027/01/01/weather/tens-of-thousands-across-california-l
 **Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran**\
 `The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”`\
 https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html
-
-**With Waters Rising, They Fled Through the Window**\
-`A family in Riverside, Calif., scrambled to safety with water flowing through their home. The dogs found high ground.`\
-https://www.nytimes.com/2027/01/01/weather/california-storm-dogs.html
 
 **Iran Retaliates After Widespread U.S.-Israeli Strikes**\
 `At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
