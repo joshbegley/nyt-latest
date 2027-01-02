@@ -1,3 +1,7 @@
+**Live Updates: Trump Says Iran’s Supreme Leader Was Killed**\
+`The president announced the deaths of Ayatollah Mojtaba Khamenei and top Iranian generals in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes.`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
 **Trump Praises Iran Strikes and Blames Democrats but Says Little About ‘Why Now?’**\
 `In a news conference on Saturday, the president boasted about the new round of strikes against Iran but provided scant reasoning for why he restarted a war he has said he won.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html
