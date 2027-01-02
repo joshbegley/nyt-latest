@@ -158,8 +158,8 @@ https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-ne
 `After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
 
-**Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say**\
-`Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated in U.S.-Israeli strikes. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
+**Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran**\
+`Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
 
 **NYT Spelling Bee Answers for January 2, 2027**\
