@@ -1,3 +1,15 @@
+**Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes**\
+`Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.`\
+https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html
+
+**Gulf States Face Iranian Attacks Despite Urging Trump Against War**\
+`America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html
+
+**Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu**\
+`Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html
+
 **Live Updates: Trump Addresses the U.S. After Heavy Strikes on Iran**\
 `President Trump said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat. Israeli officials said that Israel assessed that Iran’s supreme leader was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes

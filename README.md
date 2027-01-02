@@ -1,3 +1,11 @@
+**World Leaders Condemn Strikes on Iran, Fearing Wider Conflict**\
+`The latest round of U.S. and Israeli-led strikes and Iranian counterattacks have raised concerns that the global economy will be disrupted.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/world-leaders-condemn-strikes-on-iran.html
+
+**What to Know About the New U.S.-Israeli Attacks on Iran**\
+`The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.`\
+https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html
+
 **Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes**\
 `Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.`\
 https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html
@@ -158,7 +166,7 @@ https://www.nytimes.com/2027/01/02/obituaries/george-braithwaite-overlooked.html
 `Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia. Matina Stevis-Gridneff, The New York Times’s Canada bureau chief, reports from Vancouver.`\
 https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html
 
-**What sites have been targeted by the U.S., Israel and Iran?**\
+**From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.**\
 `After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
 
@@ -185,12 +193,4 @@ https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.
 **What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran**\
 `The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html
-
-**Why Targeting Iran’s Leadership Hasn’t Brought Regime Change**\
-`It was not immediately clear whether Ayatollah Mojtaba Khamenei had been killed in the latest strikes. But Iran has tried to show that its government is not dependent on any one man.`\
-https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html
-
-**U.S. and Israel Renew Strikes Against Iran**\
-`The United States and Israel launched widespread strikes on Iran early Saturday, with President Trump saying he was “not looking for a deal.”`\
-https://www.nytimes.com/video/world/middleeast/100000011375949/iran-war-trump-strikes.html
 
