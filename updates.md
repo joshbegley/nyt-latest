@@ -1,3 +1,15 @@
+**Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal**\
+`The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html
+
+**Congressional Democrats Vow to Curb Trump’s Use of Military Force**\
+`“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/congressional-democrats-vow-to-curb-trumps-use-of-military-force.html
+
+**Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes**\
+`Explosions were heard across the Middle East as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
+https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
+
 **Live Updates: U.S.-Israeli Strikes Rock Iran as Trump Says He Wants ‘Victory,’ not a Deal**\
 `Iran said it was retaliating, and President Trump said he was not interested in more negotiations. Israeli officials said Iran’s supreme leader had been targeted for assassination.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
