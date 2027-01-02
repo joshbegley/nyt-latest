@@ -1,3 +1,7 @@
+**Live Updates: Trump Addresses the U.S. After Heavy Strikes on Iran**\
+`President Trump said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat. Israeli officials said that Israel assessed that Iran’s supreme leader was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
 **Cuba Is a Distraction. A Bigger Global Game Is Afoot.**\
 `The greatest impact of Trump’s Donroe Doctrine may be not on the Americas but on Europe and Asia.`\
 https://www.nytimes.com/2027/01/02/opinion/cuba-trump-putin-xi.html
