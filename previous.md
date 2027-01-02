@@ -1,3 +1,7 @@
+**Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes**\
+`The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
 **NYT Spelling Bee Answers for January 2, 2027**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2027/01/02/crosswords/spelling-bee-forum.html
@@ -102,7 +106,7 @@ https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-l
 `A Hollywood Hills resident was awakened by the sound of a sinkhole opening up under her house as a powerful storm battered Southern California. Someone fell into a hole elsewhere in the city and was rescued.`\
 https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html
 
-**Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes**\
-`(No description)`\
+**Iran Retaliates After Widespread U.S.-Israeli Strikes**\
+`At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.`\
 https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes
 

@@ -1,3 +1,7 @@
+**What We Know About the U.S.-Israeli Strikes, and Iran’s Retaliation**\
+`After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html
+
 **Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes**\
 `The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
