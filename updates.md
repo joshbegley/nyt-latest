@@ -1,3 +1,7 @@
+**Democrats Vowed to End the War, but Congress’s Options Are Limited**\
+`Newly empowered Democrats plan to pass legislation to halt military action and use their spending power to limit the conflict. But President Trump can reject their measures.`\
+https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html
+
 **Live Updates: Rose Parade Takes Place in Southern California as Weather Damage Is Assessed**\
 `Forecasters lifted flood and storm warnings after several days of severe weather, which left at least one person dead. Pasadena moved its New Year’s parade and the Rose Bowl game back by a day.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding

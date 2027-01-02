@@ -1,3 +1,7 @@
+**Democrats Vowed to End the War, but Congress’s Options Are Limited**\
+`Newly empowered Democrats plan to pass legislation to halt military action and use their spending power to limit the conflict. But President Trump can reject their measures.`\
+https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html
+
 **John Kerry: We Have Weakened Our Position in the World**\
 `America is turning friends into adversaries and adversaries into friends.`\
 https://www.nytimes.com/2027/01/02/opinion/iran-us-war-trump-strikes.html
@@ -189,10 +193,6 @@ https://www.nytimes.com/2027/01/02/science/infantile-amnesia-babies-memories.htm
 **Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29**\
 `Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.`\
 https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html
-
-**Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.**\
-`Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.`\
-https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html
 
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed**\
 `The president announced the deaths of Ayatollah Mojtaba Khamenei and top Iranian generals in a social media post. At a news conference earlier, Mr. Trump vowed to keep up large-scale strikes.`\
