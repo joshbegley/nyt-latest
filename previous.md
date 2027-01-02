@@ -1,5 +1,5 @@
-**Airstrikes on Tehran Target Iran’s Senior Leadership**\
-`A bunker sheltering Mojtaba Khamenei, the supreme leader, and other leaders was struck, Iranian officials said.`\
+**Airstrikes on Tehran targeted Iran’s senior leadership.**\
+`Mojtaba Khamenei, the supreme`\
 https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html
 
 **A Sinkhole Opened Under a Home as Storm Battered Southern California**\
@@ -85,18 +85,6 @@ https://www.nytimes.com/video/world/europe/100000011374982/britain-cigarette-ban
 **Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert**\
 `In a letter to Congress, U.S. intelligence agencies said Cuba’s efforts to build attack drones could threaten America. Democrats in Congress are skeptical.`\
 https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html
-
-**Box Truck Explosion Leaves 8 Injured, Officials Say**\
-`A box truck exploded in Lower Manhattan on Friday, injuring at least eight people, the Fire Department said. A preliminary investigation indicated that the explosion was accidental, according to a law enforcement official with knowledge of the matter.`\
-https://www.nytimes.com/video/nyregion/100000011375164/new-york-box-truck-explosion.html
-
-**Box Truck Explosion in NYC Leaves 8 Injured**\
-`The explosion, which occurred Friday in the East Village, appears to have been accidental and caused by a propane tank attached to a makeshift stove inside the vehicle, the police said.`\
-https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html
-
-**Kiefer Sutherland Charged With Assaulting, Threatening Uber Driver**\
-`The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.`\
-https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html
 
 **Live Updates: Southern California Dams to Release Water as Storm Soaks Region**\
 `Los Angeles County officials said the dam releases were planned to deal with extremely high water as major storms hit the area. Officials said residents may notice higher water levels but should not be alarmed.`\

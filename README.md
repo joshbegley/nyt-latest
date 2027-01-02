@@ -1,6 +1,10 @@
-**Airstrikes on Tehran targeted Iran’s senior leadership.**\
-`Mojtaba Khamenei, the supreme`\
-https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html
+**Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA**\
+`The demonstrator spoke out against U.S. military aid to Israel after shaking paint out of a bottle onto the protective glass that covers one of the museum’s most popular paintings.`\
+https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html
+
+**Airstrikes on Tehran Target Iran’s Senior Leadership**\
+`Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html
 
 **A Sinkhole Opened Under a Home as Storm Battered Southern California**\
 `A Hollywood Hills resident was awakened by the sound of a sinkhole opening up under her house as a powerful storm battered Southern California. Someone fell into a hole elsewhere in the city and was rescued.`\
@@ -81,10 +85,6 @@ https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.ht
 **Britain Implements Cigarette Ban for People Born After 2008**\
 `A new measure that went into effect on Friday bans the sale of cigarettes and other tobacco products to anyone born on or after Jan. 1, 2009.`\
 https://www.nytimes.com/video/world/europe/100000011374982/britain-cigarette-ban.html
-
-**Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert**\
-`In a letter to Congress, U.S. intelligence agencies said Cuba’s efforts to build attack drones could threaten America. Democrats in Congress are skeptical.`\
-https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html
 
 **Live Updates: Southern California Dams to Release Water as Storm Soaks Region**\
 `Los Angeles County officials said the dam releases were planned to deal with extremely high water as major storms hit the area. Officials said residents may notice higher water levels but should not be alarmed.`\
