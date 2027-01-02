@@ -1,3 +1,7 @@
+**Massive Strikes in Iran and Trump’s Unclear End Game**\
+`President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.`\
+https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html
+
 **Quote of the Day: Scotland’s Peat Raises the Risk of Wildfires in a Warming Climate**\
 `Quotation of the Day for Saturday, January 2, 2027.`\
 https://www.nytimes.com/2027/01/02/pageoneplus/quote-of-the-day-scotlands-peat-raises-the-risk-of-wildfires-in-a-warming-climate.html
