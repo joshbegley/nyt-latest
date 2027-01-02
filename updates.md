@@ -1,3 +1,7 @@
+**Newsom Asks California Supreme Court to Reconsider Death Row Decision**\
+`Gov. Gavin Newsom asked the court to re-evaluate its rejection of mass commutations, and blamed the court’s decision on a procedural failure. He leaves office on Monday.`\
+https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html
+
 **Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes**\
 `The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.`\
 https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html
