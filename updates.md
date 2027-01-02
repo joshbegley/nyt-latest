@@ -1,3 +1,7 @@
+**Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say**\
+`Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated in U.S.-Israeli strikes. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
 **Oil Prices Expected to Jump When Trading Resumes After Latest Strikes**\
 `Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.`\
 https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html
