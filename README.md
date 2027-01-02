@@ -1,3 +1,7 @@
+**U.S. Reveals Iranian Assassination Plots but Provides Few Specifics**\
+`President Trump said Iran was “hellbent” on attacking U.S. officials but much of the declassified intelligence was heavily redacted.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html
+
 **Tesla Sales Rise as E.V.s Gain Popularity Outside the U.S.**\
 `Higher fuel prices have led to increased sales of electric vehicles in Europe and many other regions, offsetting weak sales in the United States.`\
 https://www.nytimes.com/2027/01/02/business/tesla-sales-elon-musk.html
@@ -189,8 +193,4 @@ https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
 **NYT Spelling Bee Answers for January 2, 2027**\
 `Feeling stuck on today’s puzzle? We can help.`\
 https://www.nytimes.com/2027/01/02/crosswords/spelling-bee-forum.html
-
-**Where to Go When You Gotta Go? These N.Y.U. Students Know.**\
-`New York University dispatched 53 graduate students to the front lines of the city’s public restroom crisis. Their findings were not encouraging.`\
-https://www.nytimes.com/2027/01/02/nyregion/nyc-public-bathrooms-nyu-study.html
 
