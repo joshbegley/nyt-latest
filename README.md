@@ -1,3 +1,7 @@
+**Trump Declassifies Sensitive Intelligence on Iran**\
+`The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.`\
+https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html
+
 **Winter Storm Knocks Out Power to Thousands Across California**\
 `Severe flooding hampered repair efforts by utility crews in places such as Los Angeles, where underground equipment filled with water.`\
 https://www.nytimes.com/2027/01/01/weather/tens-of-thousands-across-california-lose-power-as-storms-intensify.html
