@@ -154,8 +154,8 @@ https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-ne
 `After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
 
-**Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes**\
-`The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”`\
+**Live Updates: Israel Believes Strikes Killed Iran’s Supreme Leader, Israeli Officials Say**\
+`Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated in U.S.-Israeli strikes. There was no immediate comment from the Iranian government about Ayatollah Khamenei’s fate.`\
 https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
 
 **NYT Spelling Bee Answers for January 2, 2027**\
@@ -189,8 +189,4 @@ https://www.nytimes.com/video/world/middleeast/100000011375949/iran-war-trump-st
 **Quote of the Day: Scotland’s Peat Raises the Risk of Wildfires in a Warming Climate**\
 `Quotation of the Day for Saturday, January 2, 2027.`\
 https://www.nytimes.com/2027/01/02/pageoneplus/quote-of-the-day-scotlands-peat-raises-the-risk-of-wildfires-in-a-warming-climate.html
-
-**Iran Has Upended How Oil Is Shipped With Attacks on Tankers**\
-`The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.`\
-https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html
 
