@@ -1,3 +1,19 @@
+**In Reviving Iran War, Trump Risks Tougher Fight Against Inflation**\
+`The return to hostilities threatens to drive up oil and gas prices as the Federal Reserve is already struggling to keep costs in check.`\
+https://www.nytimes.com/2027/01/02/us/politics/iran-war-trump-inflation.html
+
+**Mohamed Mounir, Egypt’s ‘King’ Who Sang of Hopes and Sorrows, Dies at 72**\
+`With hits like “Shababeek” and “An Egyptian Story,” he provided a musical backdrop to the 2011 uprising, giving voice to the widespread yearning for something better.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/mohamed-mounir-dead.html
+
+**John Kerry: We Bomb Countries on a Whim**\
+`America is turning friends into adversaries and adversaries into friends.`\
+https://www.nytimes.com/2027/01/02/opinion/iran-us-war-trump-strikes.html
+
+**Live Updates: State of Emergency Declared in Southern California to Aid Storm Cleanup**\
+`From Los Angeles County to Del Norte County on the Oregon border, the order from Gov. Gavin Newsom authorizes services in 25 counties to help storm recovery efforts.`\
+https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
+
 **Democrats Vowed to End the Iran War. What Can Congress Do?**\
 `Newly empowered Democrats plan to pass legislation to halt military action and use their spending power to limit the conflict. But President Trump can reject their measures.`\
 https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html

@@ -1,3 +1,11 @@
+**In Reviving Iran War, Trump Risks Tougher Fight Against Inflation**\
+`The return to hostilities threatens to drive up oil and gas prices as the Federal Reserve is already struggling to keep costs in check.`\
+https://www.nytimes.com/2027/01/02/us/politics/iran-war-trump-inflation.html
+
+**Mohamed Mounir, Egypt’s ‘King’ Who Sang of Hopes and Sorrows, Dies at 72**\
+`With hits like “Shababeek” and “An Egyptian Story,” he provided a musical backdrop to the 2011 uprising, giving voice to the widespread yearning for something better.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/mohamed-mounir-dead.html
+
 **Trump’s Pivot on Iran: From Victory Lap to a New Bombardment**\
 `President Trump ordered large-scale new strikes even though he had already declared the war won, as recently as in November.`\
 https://www.nytimes.com/2027/01/02/us/politics/trump-iran.html
@@ -6,7 +14,7 @@ https://www.nytimes.com/2027/01/02/us/politics/trump-iran.html
 `Newly empowered Democrats plan to pass legislation to halt military action and use their spending power to limit the conflict. But President Trump can reject their measures.`\
 https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html
 
-**John Kerry: We Have Weakened Our Position in the World**\
+**John Kerry: We Bomb Countries on a Whim**\
 `America is turning friends into adversaries and adversaries into friends.`\
 https://www.nytimes.com/2027/01/02/opinion/iran-us-war-trump-strikes.html
 
@@ -106,8 +114,8 @@ https://www.nytimes.com/2027/01/02/crosswords/strands-sidekick-1036.html
 `Scroll down for hints and conversation about the puzzle for Sunday, Jan. 3, 2027.`\
 https://www.nytimes.com/2027/01/02/crosswords/wordle-reivew-2024.html
 
-**Live Updates: Rose Parade Takes Place in Southern California as Weather Damage Is Assessed**\
-`Forecasters lifted flood and storm warnings after several days of severe weather, which left at least one person dead. Pasadena moved its New Year’s parade and the Rose Bowl game back by a day.`\
+**Live Updates: State of Emergency Declared in Southern California to Aid Storm Cleanup**\
+`From Los Angeles County to Del Norte County on the Oregon border, the order from Gov. Gavin Newsom authorizes services in 25 counties to help storm recovery efforts.`\
 https://www.nytimes.com/live/2027/01/02/weather/california-storm-rain-flooding
 
 **Gulf States Face Iranian Attacks Despite Urging Trump Against War**\
@@ -185,14 +193,6 @@ https://www.nytimes.com/video/books/100000011284016/new-year-new-book-recommenda
 **7 Exercises Aging Experts Want You to Start Now**\
 `Practicing these moves in midlife can help preserve your strength, balance and mobility for decades to come.`\
 https://www.nytimes.com/2027/01/02/well/move/exercises-aging-fitness-strength-training-mobility.html
-
-**Canada’s New Oil Pipeline Worries Indigenous Groups**\
-`A decade ago, a small oil spill off Canada’s Pacific Coast devastated an Indigenous community. With a new pipeline in the works, coastal First Nations worry it was a cautionary tale of what’s to come. Our Canada bureau chief, Matina Stevis-Gridneff, visited the Heiltsuk Nation to learn more about the spill’s impact.`\
-https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html
-
-**Do Some People Really Remember Being Babies?**\
-`Scientists are doubtful. But even if infantile memories are quickly forgotten, they may still shape the adult mind.`\
-https://www.nytimes.com/2027/01/02/science/infantile-amnesia-babies-memories.html
 
 **Live Updates: Trump Says Iran’s Supreme Leader Was Killed in Strikes**\
 `The U.S. president and the Israeli prime minister separately announced the killing of Ayatollah Mojtaba Khamenei as Israel began a second night of strikes on Iran. Iran has not confirmed the supreme leader’s death.`\
