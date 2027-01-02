@@ -1,3 +1,7 @@
+**Trump and Eisenkot Agreed on Iran Strikes at Mar-a-Lago Talks, Israeli Official Says**\
+`The leaders decided to launch the new joint military action last week during their first face-to-face meeting since Gadi Eisenkot became prime minister of Israel.`\
+https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html
+
 **In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread**\
 `Iranians woke up to explosions early Saturday, as sites across the country were attacked by the United States and Israel.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html
