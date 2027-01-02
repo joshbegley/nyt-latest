@@ -1,3 +1,7 @@
+**Oil Prices Expected to Jump When Trading Resumes After Latest Strikes**\
+`Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.`\
+https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html
+
 **This Is So Much Bigger Than Cuba**\
 `The greatest impact of Trump’s Donroe Doctrine may be not on the Americas but on Europe and Asia.`\
 https://www.nytimes.com/2027/01/02/opinion/cuba-trump-putin-xi.html
@@ -185,8 +189,4 @@ https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-
 **U.S. and Israel Renew Strikes Against Iran**\
 `The United States and Israel launched widespread strikes on Iran early Saturday, with President Trump saying he was “not looking for a deal.”`\
 https://www.nytimes.com/video/world/middleeast/100000011375949/iran-war-trump-strikes.html
-
-**Quote of the Day: Scotland’s Peat Raises the Risk of Wildfires in a Warming Climate**\
-`Quotation of the Day for Saturday, January 2, 2027.`\
-https://www.nytimes.com/2027/01/02/pageoneplus/quote-of-the-day-scotlands-peat-raises-the-risk-of-wildfires-in-a-warming-climate.html
 
