@@ -1,3 +1,7 @@
+**The Enduring Appeal of an Unnecessary Fire**\
+`I don’t need a fireplace to stay warm; I need one to stay human.`\
+https://www.nytimes.com/2027/01/02/opinion/fire-winter-fireplace.html
+
 **World Leaders Condemn Strikes on Iran, Fearing Wider Conflict**\
 `The latest round of U.S. and Israeli-led strikes and Iranian counterattacks have raised concerns that the global economy will be disrupted.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-strikes-global-reaction.html
@@ -166,7 +170,7 @@ https://www.nytimes.com/2027/01/02/obituaries/george-braithwaite-overlooked.html
 `Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia. Matina Stevis-Gridneff, The New York Times’s Canada bureau chief, reports from Vancouver.`\
 https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html
 
-**From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.**\
+**Targets of Recent Strikes Include Nuclear Complexes and Embassies**\
 `After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.`\
 https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html
 
@@ -189,8 +193,4 @@ https://www.nytimes.com/2027/01/02/learning/from-the-front-page-russian-forces-s
 **After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions**\
 `The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses that had started to recover.`\
 https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html
-
-**What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran**\
-`The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal.`\
-https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html
 
