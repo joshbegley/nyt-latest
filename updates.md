@@ -1,3 +1,11 @@
+**Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA**\
+`The demonstrator spoke out against U.S. military aid to Israel after shaking paint out of a bottle onto the protective glass that covers one of the museum’s most popular paintings.`\
+https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html
+
+**Airstrikes on Tehran Target Iran’s Senior Leadership**\
+`Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.`\
+https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html
+
 **Airstrikes on Tehran targeted Iran’s senior leadership.**\
 `Mojtaba Khamenei, the supreme`\
 https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html

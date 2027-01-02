@@ -78,15 +78,7 @@ https://www.nytimes.com/2027/01/01/weather/lake-tahoe-snow-winter-storm-avalanch
 `Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.`\
 https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html
 
-**Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada**\
-`The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.`\
-https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html
-
-**Britain Implements Cigarette Ban for People Born After 2008**\
-`A new measure that went into effect on Friday bans the sale of cigarettes and other tobacco products to anyone born on or after Jan. 1, 2009.`\
-https://www.nytimes.com/video/world/europe/100000011374982/britain-cigarette-ban.html
-
-**Live Updates: Southern California Dams to Release Water as Storm Soaks Region**\
-`Los Angeles County officials said the dam releases were planned to deal with extremely high water as major storms hit the area. Officials said residents may notice higher water levels but should not be alarmed.`\
+**Live Updates: Water Courses Over Spillways of Southern California Dams as Storm Soaks Region**\
+`Los Angeles County officials said the water flowing through the spillways is occurring amid extremely high water levels as major storms hit the area. Officials said residents should not be alarmed.`\
 https://www.nytimes.com/live/2027/01/01/weather/southern-california-storm-rain-floods
 
