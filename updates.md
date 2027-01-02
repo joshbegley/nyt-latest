@@ -1,3 +1,7 @@
+**Live Updates: Trump Says Iran’s Supreme Leader Was Killed in Strikes**\
+`The U.S. president and the Israeli prime minister separately announced the killing of Ayatollah Mojtaba Khamenei, even as Israel began a second night of strikes on Iran.`\
+https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes
+
 **Democrats Vowed to End the War, but Congress’s Options Are Limited**\
 `Newly empowered Democrats plan to pass legislation to halt military action and use their spending power to limit the conflict. But President Trump can reject their measures.`\
 https://www.nytimes.com/2027/01/02/us/politics/democrats-iran-war.html
